@@ -1,5 +1,5 @@
 {
-  "count": 9318,
+  "count": 9338,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10858,6 +10858,37 @@
       "summary": "公式READMEは、単一メッシュの.GLBキャラクターバストから髪・顔ひげのストランドを生成し、ブラウザー上でグルーミングできるツールと説明している。Head Hair、Mustache、Beard、Stubble、Eyebrowの5グループ、7種のスカルプトブラシ、物理シミュレーション、Ogawa Alembic（."
     },
     {
+      "name": "HairMesh",
+      "genre": "3d-motion",
+      "url": "https://github.com/riel-gab/hairmesh",
+      "repo": "riel-gab/hairmesh",
+      "license": "GPL-3.0",
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-12-05",
+      "forks": 24,
+      "open_issues": 4,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 15201,
+      "archived": false,
+      "stars": 323,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123793496381485245"
+      ],
+      "fetched_at": "2026-12-26T02:33:20.717206+00:00",
+      "path": "entries/3d-motion/riel-gab-hairmesh.md",
+      "summary": "Blender上で頭部メッシュにカーブを描き、隣り合うカーブ間に壁を作ってヘアロックを形成できます。ロックをクアッドメッシュに変換した後もカーブを編集して再変換でき、変更されたメッシュだけを再構築するとREADMEは説明しています。ガイド、クラウン、接合、対称化や複数のモディファイアも利用できます。"
+    },
+    {
       "name": "splashsurf",
       "genre": "3d-motion",
       "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
@@ -20315,6 +20346,30 @@
       ],
       "fetched_at": "2026-12-25T20:13:27.526858+00:00",
       "path": "articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md"
+    },
+    {
+      "name": "Apple Depth Pro 2 Focal",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/apple/DepthPro2-focal",
+      "model": "apple/DepthPro2-focal",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みの利用はApple Machine Learning Research Model licenseに基づく非商用の科学研究・学術開発に限定される。単体利用例は焦点距離の推定までで、深度推定にはDepthPro2本体のモデルも必要。",
+      "downloads": 2157,
+      "likes": 26,
+      "created": "2026-11-19",
+      "updated": "2026-11-20",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123780820649578589"
+      ],
+      "fetched_at": "2026-12-26T02:20:46.263027+00:00",
+      "path": "models/3d-motion/apple-depthpro2-focal.md",
+      "summary": "写真、または動画クリップのフレームから焦点距離を推定する23.5Mパラメータのモデル。Depth Pro 2の各サイズと組み合わせる用途も示されている。"
     },
     {
       "name": "Apple Depth Pro 2 H+ (DepthPro2-H)",
@@ -32280,6 +32335,37 @@
       "summary": "複数エージェントがサブタスクを発見・取得し、結果の検証と進捗の統合を非同期で行う。Copilot、Codex、Claude Code、Piを単一エージェントのバックエンドとしてサポートする。作者は最大1,024エージェントでの実験を報告している。"
     },
     {
+      "name": "LLM for Unity（LLMUnity）",
+      "genre": "agent-framework",
+      "url": "https://github.com/undreamai/LLMUnity",
+      "repo": "undreamai/LLMUnity",
+      "license": "Apache-2.0",
+      "stars": 1753,
+      "language": "C#",
+      "created": "2023-12-27",
+      "updated": "2026-04-29",
+      "forks": 197,
+      "open_issues": 28,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 22720,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるQwen3-4B GGUFの具体的な推奨、モデル自体のApache-2.0適用、複数NPCでのモデル共有方法は、確認したREADMEでは確認できない。モデルの利用条件は個別確認が必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136426661298204849"
+      ],
+      "fetched_at": "2026-12-26T02:31:32.671009+00:00",
+      "path": "entries/agent-framework/undreamai-llmunity.md",
+      "summary": "UnityにLLMを組み込み、LLMAgentを通じたキャラクターとの会話を実装できる。READMEはローカル実行、インターネット接続なしでの利用、RAGによるデータ検索も機能として説明している。"
+    },
+    {
       "name": "Gamer",
       "genre": "agent-framework",
       "url": "https://github.com/RainBowLuoCS/Gamer",
@@ -40852,6 +40938,37 @@
       "summary": "READMEによると、Codex主導の制御プレーンと専門ワーカーのチーム、共有メッセージバス、タスクボード、成果物交換、調停を備える複数エージェント調整ランタイム。fast、default、deepのYAML動作プロファイルを切り替えられ、max_threads=6の上限内で適応的にfan-outする構成を掲げている。"
     },
     {
+      "name": "Deterministic Voice IVR",
+      "genre": "agent-framework",
+      "url": "https://github.com/nayeemrahman13/voice-ivr",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用条件は不明。対応する自然言語もREADMEからは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "nayeemrahman13/voice-ivr",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 497,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123770926877552734"
+      ],
+      "fetched_at": "2026-12-26T02:29:57.871157+00:00",
+      "path": "entries/agent-framework/nayeemrahman13-voice-ivr.md",
+      "summary": "READMEによると、TypeSafe Jevで電話メニューの意図分類や選択肢抽出を行い、承認済みの固定スクリプトをTTSで再生する構成を提供する。自由形式の分岐はhandoff_llmで下流のLLMへ渡せる。Pythonパッケージとjev-ivr CLI、IVR編集・試行用のWeb Studioが含まれる。これらはR"
+    },
+    {
       "name": "Hikoo",
       "genre": "agent-framework",
       "url": "https://github.com/hikoohq/hikoo",
@@ -40972,6 +41089,37 @@
       "fetched_at": "2026-12-22T21:04:53.994593+00:00",
       "path": "entries/agent-framework/kengggg-grok-senpai.md",
       "summary": "READMEによると、Grok Buildを既定のオーケストレーターとして、Claude CodeとCodex CLIのワーカーに作業を割り当てるマルチエージェント用テンプレート。Task Packet、Result Packet、Review Packetを使い、実装後に別モデルのレビューと人間の承認を行う構成を説明"
+    },
+    {
+      "name": "razer-jev",
+      "genre": "agent-framework",
+      "url": "https://github.com/jasonsuhari/razer-jev",
+      "repo": "jasonsuhari/razer-jev",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Swift",
+      "created": "2026-11-12",
+      "updated": "2026-11-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 358,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行条件はmacOS 14以降、Xcode command line tools、TypeSafe APIキー、Input MonitoringとScreen & System Audio Recordingの権限、およびRazer Cobraです。README記載の手順や動作は独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123770926877552734"
+      ],
+      "fetched_at": "2026-12-26T02:29:44.458107+00:00",
+      "path": "entries/agent-framework/jasonsuhari-razer-jev.md",
+      "summary": "ポインター下の画面をキャプチャし、Jevに画像内容を判定させ、その回答に応じてRazer Cobraのライトの色を変更します。JSONファイルで判定モードを追加できます。"
     },
     {
       "name": "Agent Skills",
@@ -79182,6 +79330,37 @@
       "summary": "/poteto-mode に作業内容を渡すと、23のプレイブック（investigation、bug fix、perf、hillclimb、refactoring、feature、prototype、visual parity、eval、babysit、shipping、autonomous run、orchestra"
     },
     {
+      "name": "OpenWiki",
+      "genre": "coding-agent",
+      "url": "https://github.com/langchain-ai/openwiki",
+      "repo": "langchain-ai/openwiki",
+      "license": "MIT",
+      "stars": 18469,
+      "language": "TypeScript",
+      "created": "2026-06-22",
+      "updated": "2026-12-25",
+      "forks": 1364,
+      "open_issues": 275,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 39386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2123790971087499585"
+      ],
+      "fetched_at": "2026-12-26T02:32:39.200527+00:00",
+      "path": "entries/coding-agent/langchain-ai-openwiki.md",
+      "summary": "コードベースと知識ソースを、利用者が所有するリンク付きMarkdown wikiにまとめるリポジトリです。READMEでは、ソースの根拠を追跡して変更された内容に応じた更新を行い、コーディングエージェントから質問・検索に使えるほか、CLIによるリポジトリ文書の作成、個人知識、定期更新にも対応すると説明されています。"
+    },
+    {
       "name": "AI Design Skills",
       "genre": "coding-agent",
       "url": "https://github.com/elayadesign/ai-design-skills",
@@ -89705,6 +89884,37 @@
       "summary": "PDFまたはレンダリング済みページ上で文章を選択し、数式や図を囲って変更内容を指示できる。READMEによると、エージェントには該当箇所のソース行が渡され、変更はPDF上の組版前後で確認して承認・却下・コメントできる。READMEはOverleafとの双方向ライブ同期、各タスクをGit worktreeで分離して承認済"
     },
     {
+      "name": "xibe",
+      "genre": "coding-agent",
+      "url": "https://github.com/xibe-ai/xibe",
+      "repo": "xibe-ai/xibe",
+      "license": "MIT",
+      "stars": 584,
+      "language": "C++",
+      "created": "2026-04-17",
+      "updated": "2026-12-25",
+      "forks": 37,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 64642,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "起動時間・メモリ等のベンチマークはREADMEに記載されたプロジェクト側の測定結果です。独立した追試結果としては扱っていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2136414801899221189"
+      ],
+      "fetched_at": "2026-12-26T02:32:02.678326+00:00",
+      "path": "entries/coding-agent/xibe-ai-xibe.md",
+      "summary": "ターミナルで動くコーディングエージェント用ハーネス。Claude、ChatGPT、GitHub Copilot、Kimiのサブスクリプション、APIキー対応プロバイダー、Ollama経由のローカルモデルを利用でき、会話途中のモデル切り替えにも対応するとREADMEにあります。シェル実行のサンドボックス、コード検索などの"
+    },
+    {
       "name": "AI tools for research",
       "genre": "coding-agent",
       "url": "https://github.com/claesbackman/AI-research-feedback",
@@ -95475,6 +95685,37 @@
       "summary": "Remotionでのアニメーション制作向けに、要素の動き方を扱うklik-anim、カメラ移動を扱うklik-cam、プロンプトから動画制作までの工程を扱うklik-remotion-methodを提供する。READMEは、klik-animをイージング・タイミング・振付・視線誘導・チェックリストなどの指針、klik-"
     },
     {
+      "name": "Godot Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/EL4CTEO/godot-skills",
+      "repo": "EL4CTEO/godot-skills",
+      "license": "MIT",
+      "stars": 106,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-12",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 479,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123781058621833369"
+      ],
+      "fetched_at": "2026-12-26T02:22:07.505463+00:00",
+      "path": "entries/coding-agent/el4cteo-godot-skills.md",
+      "summary": "Godot 4.8向けに、GDScriptとC#/.NETの開発、2D・3D、物理、UI、アニメーション、シェーダー、音声、ネットワーク、性能、エクスポート、テスト、ナビゲーションAIなどを扱う23個のスキルを提供する。READMEによると、導入したエージェントはインストール済みエンジンのAPIを参照し、Godotを通"
+    },
+    {
       "name": "Claude x Jev",
       "genre": "coding-agent",
       "url": "https://github.com/charlesdove977/claude-x-jev",
@@ -99117,6 +99358,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/teddarific-skills.md",
       "summary": "Claude Code、OpenCode、Codex、Antigravity向けのエージェントスキルを提供します。掲載スキル「anatomy-asset」は、ランディングページや製品サイト向けのアイソメトリックSVGイラストを作るものと説明されています。"
+    },
+    {
+      "name": "ludo-cli",
+      "genre": "coding-agent",
+      "url": "https://github.com/Ludo-AI/ludo-cli",
+      "repo": "Ludo-AI/ludo-cli",
+      "license": "MIT",
+      "stars": 20,
+      "language": "TypeScript",
+      "created": "2026-09-24",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が挙げる `model info`、`model contact`、`asset manifest`、それらの出力内容、および v0.5.0 に36種の素材処理ツールがあるという主張は、提示されたREADME本文では確認できない。READMEは `ludo toolbox` がローカル・オフラインでアカウント、APIキー、クレジット不要と説明する一方、生成機能はログインとAPI利用を案内している。README添付本文が途中で切れているため、3Dモデル向けローカルツールの有無や依存関係・実行条件の全容は不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136481831319216247"
+      ],
+      "fetched_at": "2026-12-26T02:25:31.762222+00:00",
+      "path": "entries/coding-agent/ludo-ai-ludo-cli.md",
+      "summary": "公式READMEによると、ludo toolbox にはローカルで実行できる素材処理ツールがあり、スプライトシートや音声などに利用できる。例として、フォルダ内の音声情報取得、画像の一括スケーリング、スプライトのメトリクス取得、スプライトシートの分割・結合・フレーム編集・ループ測定、画像情報取得が記載されている。READ"
     },
     {
       "name": "pi-superagent",
@@ -108044,6 +108316,37 @@
       "summary": "AES-1.5Bによる推論とAES-7Bなどのチェックポイントを使った数学ベンチマーク評価の手順を提供する。READMEによると、AESはGRPO学習時に正解応答のうち最短のものを基準にし、長い正解応答の超過部分にある高エントロピートークンを選択的にペナルティ対象とする。"
     },
     {
+      "name": "Jev Plays Snake",
+      "genre": "eval",
+      "url": "https://github.com/switty42/Jev_Plays_Snake",
+      "repo": "switty42/Jev_Plays_Snake",
+      "license": "unknown",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-11-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2458,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のスコア、応答時間、APIエラー数、費用は作者報告で、独立した実測ではありません。記載されたUbuntu・Python・tmux環境やTypeSafe APIでの再現性、現在のAPI料金・利用条件は確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123770926877552734"
+      ],
+      "fetched_at": "2026-12-26T02:29:07.413846+00:00",
+      "path": "entries/eval/switty42-jev_plays_snake.md",
+      "summary": "ターミナル上のSnakeを、画面を読み取って矢印キーを押す外部ボットにプレイさせます。各手で盤面をテキスト化し、ルールと合法手をJevに渡して方向を選ばせます。比較用に、組み込みの経路探索プレイヤーも利用できます。"
+    },
+    {
       "name": "OpenImageQC",
       "genre": "eval",
       "url": "https://github.com/nobodyexists66/OpenImageQC",
@@ -115837,6 +116140,37 @@
       "summary": "適応型RSI、SMC構造分析、VWAP、出来高プロファイル、相対強度ランキング、複数時間足のSupertrendなどのソースを収録。流動性反転戦略はリスク割合による数量計算と成績表示を備えると作者は説明している。"
     },
     {
+      "name": "chanlun-engine-skill",
+      "genre": "finance-quant",
+      "url": "https://github.com/adsorgcn/chanlun-engine-skill",
+      "repo": "adsorgcn/chanlun-engine-skill",
+      "license": "MIT",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-08-24",
+      "updated": "2026-12-06",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 163,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "売買判定・スキャン速度・構造一致率などはREADME内のプロジェクト側の主張で、独立検証は確認できていない。日足ベースで分足の次級別確認がなく、最新シグナルは翌日に変わる可能性がある。背馳のMACD判定は近似とREADMEに記載。出力は利益を保証せず、投資助言ではないとREADMEに明記されている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136636173661725023"
+      ],
+      "fetched_at": "2026-12-26T02:23:47.143348+00:00",
+      "path": "entries/finance-quant/adsorgcn-chanlun-engine-skill.md",
+      "summary": "READMEによると、包含関係を処理して分型・筆・線段・中枢を計算し、一買・二買・三買などの売買候補と失効価格を提示する。MACDを用いた背馳の近似判定、A株の一括スキャン、日足と週足の分析にも対応すると作者は説明している。これらの機能・性能はREADME上の説明であり、独立検証は確認できていない。"
+    },
+    {
       "name": "Excursion Probability Levels",
       "genre": "finance-quant",
       "url": "https://github.com/NQ-stats-MX/excursion-probability-levels",
@@ -115897,6 +116231,37 @@
       "fetched_at": "2026-12-24T08:47:37.992306+00:00",
       "path": "entries/finance-quant/edyatl-impulse-macd.md",
       "summary": "README掲載のPythonコードは、Impulse MACDの計算例としてSMMA、ZLEMA、MACD系の値とシグナルを算出し、TradingView形式のプロット処理を示しています。"
+    },
+    {
+      "name": "Volume Profile LVN",
+      "genre": "finance-quant",
+      "url": "https://github.com/riannnpr/LVN-Volume-Profile",
+      "repo": "riannnpr/LVN-Volume-Profile",
+      "license": "unknown",
+      "stars": 17,
+      "language": "unknown",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 651,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは分析・教育用で金融助言ではないと説明しています。収益性や売買シグナルの有効性を示すバックテスト・独立検証の情報はREADMEにありません。投稿本文が説明するChanlun機能やAI連携は、このリポジトリのREADMEでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136636173661725023"
+      ],
+      "fetched_at": "2026-12-26T02:24:00.798348+00:00",
+      "path": "entries/finance-quant/riannnpr-lvn-volume-profile.md",
+      "summary": "TradingView向けのVolume Profileインジケーターです。トレンド中のスイングを検出し、各レッグに出来高プロファイルを描画して、POCに近いLow Volume Node（LVN）を表示します。POC、VAH、VALを表示でき、LVNゾーンはローソク足の実体全体が抜けるまで右方向へ延長されます。未確定"
     },
     {
       "name": "pumpclaw",
@@ -116767,6 +117132,37 @@
       "fetched_at": "2026-12-22T00:19:24.103158+00:00",
       "path": "entries/finance-quant/pallaoro-polymarket-ai-trading.md",
       "summary": "公式READMEの説明では、Polymarketの公開Gamma APIから市場データを取得し、市場品質スコア、mean-reversionシグナル、OpenRouter経由のLLM判定、fractional-Kelly sizingを使ってpaper-trading台帳を更新する。ポジションのmark-to-mark"
+    },
+    {
+      "name": "SignalCheckerHQ TradingView scripts",
+      "genre": "finance-quant",
+      "url": "https://github.com/signalcheckerhq/tradingview-scripts",
+      "repo": "signalcheckerhq/tradingview-scripts",
+      "license": "MPL-2.0",
+      "stars": 2,
+      "language": "unknown",
+      "created": "2026-11-08",
+      "updated": "2026-12-08",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 56,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "過去価格を用いる分析ツールであり、結果はチャートのデータと時間足に依存するとREADMEに記載。利益や戦略の優位性は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136413373332119781"
+      ],
+      "fetched_at": "2026-12-26T02:34:01.435057+00:00",
+      "path": "entries/finance-quant/signalcheckerhq-tradingview-scripts.md",
+      "summary": "READMEでは、Pine Script v6のTradingView用インジケーターとストラテジーテンプレート計10種を案内。コールのエントリー・損切り・利確判定、清算価格と損切りの比較、グリッド／DCAボットの損益表示、手数料込みバックテスト、TP/SL分析、EMA設定のサンプル外テスト、ストップ幅の分析、レバレッ"
     },
     {
       "name": "TradingView Edge Pack",
@@ -130011,6 +130407,25 @@
       "summary": "Blender上でリグやシーン内オブジェクトを視覚的なボタンから操作するアドオン。"
     },
     {
+      "name": "SAM 3D Body: 3D Human Mesh Extraction From Video",
+      "genre": "link-asset",
+      "url": "https://comfy.org/hub/workflows/sam-3d-body-human-mesh-from-video/",
+      "pricing": "paid",
+      "pricing_detail": "Comfy Cloudで実行する場合は有料Cloudプランとクレジットが必要。ページ上でサインインが必要と表示。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CY160909/status/2136623276545741025"
+      ],
+      "fetched_at": "2026-12-26T02:20:39.212398+00:00",
+      "path": "links/link-asset/comfy.org-sam-3d-body-3d-human-mesh-extraction-from-video.md",
+      "summary": "動画から人物の3Dボディメッシュと姿勢データを生成するComfyワークフロー。"
+    },
+    {
       "name": "Scenario Blender Animation（scenario-labs）",
       "genre": "link-asset",
       "url": "https://www.typingmind.com/skills/scenario-labs-scenario-blender-animation",
@@ -142783,6 +143198,37 @@
       "fetched_at": "2026-12-24T19:27:55.764426+00:00",
       "path": "entries/mcp-server/dhruvdumra-deployment-harness.md",
       "summary": "Claude Code向けのMCPサーバー devops-mcp と承認CLI devops-approve を提供。READMEでは、Kubernetesの構造化読み取り・変更提案、環境別ポリシー、変更前のdry runとdiff記録、人間の承認、適用前の再確認、出力の秘匿情報マスキング、追記型JSONL監査ログを説"
+    },
+    {
+      "name": "jev-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/rgryta/jev-mcp",
+      "repo": "rgryta/jev-mcp",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Rust",
+      "created": "2026-11-12",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 50,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスは不明でした。READMEにもライセンスの記載がなく、利用条件は確認できていません。応答時間と費用の記述はREADME上の作者の説明で、独立した測定結果ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123770926877552734"
+      ],
+      "fetched_at": "2026-12-26T02:30:10.237715+00:00",
+      "path": "entries/mcp-server/rgryta-jev-mcp.md",
+      "summary": "Jevモデルに対し、yes/no確率を返す質問、定義した選択肢から選ぶ質問、基準に沿ったスコア付けを行えます。複数候補に同じyes/no質問を行い、確率順に並べるrank機能もあります。READMEはJevが文章を生成せず、送信された内容について型付きの回答を返すと説明しています。"
     },
     {
       "name": "polymarket-web3-intel-mcp",
@@ -157712,6 +158158,30 @@
       "fetched_at": "2026-12-15T06:52:31.531796+00:00",
       "path": "models/model-serving/quasar-qat-swift-qwen4-35b-a3b-gguf.md",
       "summary": "Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@"
+    },
+    {
+      "name": "Tencent Hy4-FP8",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/tencent/Hy4-FP8",
+      "model": "tencent/Hy4-FP8",
+      "license": "other",
+      "downloads": 3126,
+      "likes": 23,
+      "created": "2026-11-18",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tencent Hy Licenseの利用条件はライセンス本文を確認して判断すること。自然言語の対応範囲と日本語対応はモデルカードに明記なし。公開者の性能・効果に関する説明は独立評価ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123781154449035646"
+      ],
+      "fetched_at": "2026-12-26T02:22:26.026786+00:00",
+      "path": "models/model-serving/tencent-hy4-fp8.md",
+      "summary": "Tencentのモデルカードによると、テキストと画像を入力して応答するマルチモーダル指示追従モデル。画像理解、コーディング、研究・業務支援などの用途例が挙げられている。用途やベンチマーク上の性能説明は公開者による記載。"
     },
     {
       "name": "Tencent Hy4-flash",
@@ -186066,6 +186536,37 @@
       "summary": "公式READMEによると、画面を定期的にスクリーンショットとして保存し、画像内のテキストや画像を検索可能にして、キーワード検索や履歴のスクロールで過去の活動を見返せます。READMEはローカルAI処理、ローカル保存、Windows・macOS・Linux対応も説明しています。これらはREADME記載の機能説明であり、独"
     },
     {
+      "name": "Smooth",
+      "genre": "other",
+      "url": "https://github.com/fursonek/smooth",
+      "repo": "fursonek/smooth",
+      "license": "GPL-3.0",
+      "stars": 2974,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 264,
+      "open_issues": 261,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 73,
+      "size_kb": 4794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは状態を「0.5, early」とし、Windows 11 build 26300の1ビルドで動作したと記載。README記載の対応条件はWindows 11 x64。日本語UI対応は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136571434667528400"
+      ],
+      "fetched_at": "2026-12-26T02:22:14.295262+00:00",
+      "path": "entries/other/fursonek-smooth.md",
+      "summary": "Windows 11のタスクバー、スタートメニュー、Alt+Tab、クイック設定を置き換えるRust製シェル。アプリやシステム情報を表示するバー、クリップボード履歴、スクリーンショット、検索、ウィンドウ切り替えなどを備えるとREADMEに記載。"
+    },
+    {
       "name": "HatchZip",
       "genre": "other",
       "url": "https://github.com/xevrion/hatchzip",
@@ -198112,6 +198613,37 @@
       "fetched_at": "2026-12-23T02:10:54.843144+00:00",
       "path": "entries/other/zenvyzenshiro-zenlink.md",
       "summary": "READMEでは、ZenLinkをWindows向けのiPhone/iPad/Android画面ミラーリングアプリと説明している。Apple DriverまたはZenLink Studioを選び、USBまたはWi-Fiで接続する。ZenLink Studioはライブ配信向けとして紹介され、AirPlay受信またはUSB"
+    },
+    {
+      "name": "Yarn Spinner for Unity",
+      "genre": "other",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner-Unity",
+      "repo": "YarnSpinnerTool/YarnSpinner-Unity",
+      "license": "MIT",
+      "stars": 863,
+      "language": "C#",
+      "created": "2020-06-03",
+      "updated": "2026-12-17",
+      "forks": 134,
+      "open_issues": 7,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 70,
+      "size_kb": 117438,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123793236317638866"
+      ],
+      "fetched_at": "2026-12-26T02:33:07.357492+00:00",
+      "path": "entries/other/yarnspinnertool-yarnspinner-unity.md",
+      "summary": "脚本形式でインタラクティブな会話を記述し、ゲーム内で実行できます。会話の実行中、ゲーム側へ表示用の台詞、プレイヤーが選ぶ選択肢、シーン内で動作を起こすコマンドを送ります。"
     },
     {
       "name": "loaders.gl",
@@ -212418,6 +212950,37 @@
       "fetched_at": "2026-12-25T17:04:43.173913+00:00",
       "path": "entries/other/baai-brain-inspired-group-braintoken.md",
       "summary": "人間・サル・マウスの神経活動および行動・生理記録を、時空間位置を保った離散トークンに符号化し、トークンから各モダリティの信号を復元する。README記載の対象はEEG、iEEG、MEG、fNIRS、fMRI、スパイク、カルシウム記録、行動・生理データ。"
+    },
+    {
+      "name": "Edgar.Godot",
+      "genre": "other",
+      "url": "https://github.com/RickyYCheng/Edgar.Godot",
+      "repo": "RickyYCheng/Edgar.Godot",
+      "license": "MIT",
+      "stars": 29,
+      "language": "GDScript",
+      "created": "2025-02-28",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 87,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 7643,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はGodotの対応版を記載していない。READMEでは例をGodot 4.8で開くよう案内している。投稿にある「プラグイン支持」の説明は作者資料の記載に基づくもので、ここでは独立した動作確認をしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136507240391827892"
+      ],
+      "fetched_at": "2026-12-26T02:24:56.076332+00:00",
+      "path": "entries/other/rickyycheng-edgar.godot.md",
+      "summary": "部屋グラフで接続関係を定義し、手作りの部屋テンプレートから異なるレイアウトを生成する。READMEによると、seedを変えても設計した接続・分岐・ショートカットは保たれる。2D描画にはEdgarRenderer2Dを使ってGodotまたはTiledのテンプレートをTileMapLayerへ配置できる。3Dでは生成結果を"
     },
     {
       "name": "FigSmith",
@@ -229335,6 +229898,37 @@
       "fetched_at": "2026-11-09T21:42:11Z",
       "path": "entries/rag/fulcradynamics-agent-skills.md",
       "summary": "エージェントの記憶をFulcraのファイルストアに書き出す。1エージェントごとに agent/<agent-name>/ を作り、index.md（目次）、log.md（更新履歴）、progress.md（直近の作業と次にやること）、role.md（役割・手順）、session/（セッション要約）、task/（複数セッ"
+    },
+    {
+      "name": "Oxylabs Web API",
+      "genre": "rag",
+      "url": "https://github.com/oxylabs/web-api",
+      "repo": "oxylabs/web-api",
+      "license": "unknown",
+      "stars": 11,
+      "language": "unknown",
+      "created": "2026-10-29",
+      "updated": "2026-12-07",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 281,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金、無料試用の承認条件、利用上限はREADMEから確認できない。掲載されたPython例のAuthorizationヘッダー行は構文が崩れており、そのままでは実行できない可能性がある。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Tech_Ai_Alan/status/2123781626429866428"
+      ],
+      "fetched_at": "2026-12-26T02:25:12.596250+00:00",
+      "path": "entries/rag/oxylabs-web-api.md",
+      "summary": "READMEによると、Oxylabs Web APIはWeb検索とWebページ取得を行うREST API。/searchは検索語からランキング付きの結果を返し、/scrapeはURLのページ内容をMarkdown、HTML、JSON、スクリーンショット等で取得する。READMEではJavaScript描画、トラフィック"
     },
     {
       "name": "ComfyUI-EmbeddingQuery",
