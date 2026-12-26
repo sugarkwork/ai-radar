@@ -1,5 +1,5 @@
 {
-  "count": 10787,
+  "count": 10801,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -85107,6 +85107,24 @@
       "path": "articles/2026-11-25-author-ai-claude-code.md"
     },
     {
+      "name": "動画編集が速くなるAI機能 12選",
+      "genre": "article",
+      "url": "https://x.com/midori_tatsuta/status/2131753871035011247",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文と紹介者の説明から機能名・分類を確認。各機能の具体的な操作手順、対応ソフト、効果は確認できていない。紹介者の「時短」評価は独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132309860960350283"
+      ],
+      "fetched_at": "2026-12-26T21:08:52.224339+00:00",
+      "path": "articles/2026-12-12-author-ai-12.md"
+    },
+    {
       "name": "動画編集で使える、読みやすい字幕のルール",
       "genre": "article",
       "url": "https://x.com/midori_tatsuta/status/2130652992609374452",
@@ -86440,6 +86458,24 @@
       ],
       "fetched_at": "2026-11-10T04:03:59Z",
       "path": "articles/2026-10-09-bernat-vadell-b4c1fb04.md"
+    },
+    {
+      "name": "業務用シーラーの選び方｜卓上・足踏み式・電動の違いと日付印字、富士インパルスのインパルスシーラー",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/sealer-erabikata-fuji-impulse",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に掲載された機種別の目安・仕様は記事とメーカー資料の記載に基づく。個別の包装材での適合性や印字結果は確認していないため、記事が案内するメーカーへの確認・印字テストが必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132410366126686552"
+      ],
+      "fetched_at": "2026-12-26T21:05:04.447426+00:00",
+      "path": "articles/2026-12-13-author-04986737.md"
     },
     {
       "name": "楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AI駆動のECサイトへ｜AIに対応したKurage Vibe-CartでX-Directの全業務をAIで回す",
@@ -117856,6 +117892,37 @@
       "summary": "編集可能な.mjsのThree.jsシーンからミニチュア3Dアイコンを作成し、共有のicons.jsonでカメラ、照明、配色、出力サイズを設定する。ローカルレンダラーで透過画像を書き出し、ライト・色付き・ダーク背景やテキストの横に並べたギャラリーで表示を確認できる。READMEではPNG、WebP、AVIFの出力例を案"
     },
     {
+      "name": "Awesome Claude Code & Codex Extensions",
+      "genre": "coding-agent",
+      "url": "https://github.com/omgits0mar/awesome-claude-code-extensions",
+      "repo": "omgits0mar/awesome-claude-code-extensions",
+      "license": "CC0-1.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-07-26",
+      "updated": "2026-07-28",
+      "forks": 3,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1123,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "索引の網羅性や掲載物の安全性・品質は保証されない。READMEは掲載を安全性の保証ではなく探索情報として位置付け、利用前に各上流のソースやライセンスを確認するよう案内している。投稿本文の件数はREADME記載と一致するが、各項目の現時点での有効性は個別確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2124398771719270633"
+      ],
+      "fetched_at": "2026-12-26T21:19:21.932460+00:00",
+      "path": "entries/coding-agent/omgits0mar-awesome-claude-code-extensions.md",
+      "summary": "Claude CodeとCodex向けの拡張を、プラグイン、Agent Skills、agents、commands、hooks、workflows、MCP servers、interfaces、supporting toolsなどの種類で探せる索引。README記載では2,465件を収録し、Webカタログでは対応クラ"
+    },
+    {
       "name": "Hermes House Rules",
       "genre": "coding-agent",
       "url": "https://github.com/AIverflow/hermes-house-rules",
@@ -125861,6 +125928,37 @@
       "fetched_at": "2026-12-22T00:00:40.468474+00:00",
       "path": "entries/eval/a2sys-ai-agent-studio.md",
       "summary": "公式READMEの説明では、ベンチマークタスクセット上でエージェントを実行してタスクごとのスコアを得られる。試行のモデル呼び出し・ツール呼び出しをトレースで確認し、完了した試行を任意のステップから分岐して、指示・ツール結果・モデルを変更して再実行できる。実験の実行結果、コスト、タスクごとの結果を比較できる。これらはRE"
+    },
+    {
+      "name": "tiny-eco",
+      "genre": "eval",
+      "url": "https://github.com/n4ze3m/tiny-eco",
+      "repo": "n4ze3m/tiny-eco",
+      "license": "Apache-2.0",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 11215,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WER 11.37%は作者が公開7評価セットで得たと記載する値です。READMEによると評価セットは開発中に繰り返し参照されており、未見データでの評価ではありません。学習データの一部は非公開です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132310876732408195"
+      ],
+      "fetched_at": "2026-12-26T21:08:29.173773+00:00",
+      "path": "entries/eval/n4ze3m-tiny-eco.md",
+      "summary": "16 kHz・モノラルのWAV音声を読み込み、英語の音声認識を行います。Node.jsから音声ファイルを文字起こしでき、ブラウザー版ではファイル、マイク、ブラウザータブからの音声に対応するとREADMEにあります。ライブ字幕では400 msごとに更新し、発話から約1.2秒後に語が確定すると記載されています。出力は小文字"
     },
     {
       "name": "Paint-RL",
@@ -161285,6 +161383,37 @@
       "summary": "React向けのマイクロインタラクション部品を提供する。READMEによると、各部品は動作を担うheadless hookと、hookを使ったスタイル付きコンポーネントで構成され、スタイル付き部分は置き換えられる。Claude Code、Codex、Cursor、VS Code向けの利用案内もある。動作や使い勝手に関す"
     },
     {
+      "name": "Gearboy",
+      "genre": "mcp-server",
+      "url": "https://github.com/drhelius/Gearboy",
+      "repo": "drhelius/Gearboy",
+      "stars": 1252,
+      "forks": 175,
+      "open_issues": 3,
+      "size_kb": 87806,
+      "language": "C++",
+      "created": "2012-07-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 59,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124397468351713583"
+      ],
+      "fetched_at": "2026-12-26T21:18:43.070119+00:00",
+      "path": "entries/mcp-server/drhelius-gearboy.md",
+      "summary": "Game Boy、Game Boy Color、Super Game Boyのエミュレーター。セーブステートのプレビューと巻き戻し、入力遅延を減らすrun-ahead、デスクトップ版とlibretro coreでの2インスタンス間リンクケーブルに対応。デバッガーには逆アセンブラ、ブレークポイント、メモリエディター、VR"
+    },
+    {
       "name": "OpenAI MCP Extensions",
       "genre": "mcp-server",
       "url": "https://github.com/openai/mcp-extensions",
@@ -171192,6 +171321,37 @@
       "summary": "各ユーザーターン冒頭でプロンプトの複雑さを判定し、fast（Haiku）/ balanced（Sonnet）/ strong（Opus）/ long（Fable）の tier を選んで実モデルIDへ差し替える。Claude Code と OpenAI Codex の両方に対応。"
     },
     {
+      "name": "Xolotl",
+      "genre": "model-serving",
+      "url": "https://github.com/Indras-Mirror/Xolotl",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README中の速度、品質、ベンチマーク値はリポジトリ作者の報告であり、独立検証されていない。",
+      "repo": "Indras-Mirror/Xolotl",
+      "stars": 642,
+      "forks": 88,
+      "open_issues": 24,
+      "size_kb": 107135,
+      "language": "C++",
+      "created": "2026-10-06",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124383887883112472"
+      ],
+      "fetched_at": "2026-12-26T21:06:19.143654+00:00",
+      "path": "entries/model-serving/indras-mirror-xolotl.md",
+      "summary": "複数のモデルエンジンを備え、GGUFとEXL3形式などのモデルを実行できる。OpenAIおよびAnthropic互換のサーバーとして提供するとREADMEに記載されている。XQ、XQT、XQ-EXL3形式はXolotl独自エンジンが必要で、upstream llama.cpp、Ollama、LM Studioでは扱えな"
+    },
+    {
       "name": "NInfer-all",
       "genre": "model-serving",
       "url": "https://github.com/iamwavecut/ninfer-all",
@@ -179202,6 +179362,30 @@
       "summary": "配布者は、DeepSeek-V4.1-Flash-1214をabliterationで加工し、拒否を減らしたGGUFモデルとして説明している。拒否低減の程度や能力・品質の独立評価は確認できない。"
     },
     {
+      "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは安全フィルタが大幅に低減され、出力に注意が必要と記載。モデルカードの定量化ファイル一覧とOllama側のSwift版タグ一覧は一致範囲を全件照合していないため、個別タグの対応関係は不明。実機での動作・性能は未検証。",
+      "downloads": 4370322,
+      "likes": 861,
+      "created": "2026-12-09",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/support_huihui/status/2132301138087248338"
+      ],
+      "fetched_at": "2026-12-26T21:10:06Z",
+      "path": "models/model-serving/huihui-ai-huihui-qwen4-35b-a3b-abliterated-gguf.md",
+      "summary": "Qwen4-35B-A3Bを基にしたabliteration済みGGUFモデル。作者は「拒否応答を取り除く」試験的実装と説明し、Ollamaでの実行例を案内している。作者の説明であり、拒否応答低減の程度を独立に測定した結果ではない。"
+    },
+    {
       "name": "Hy4 Flash MLX 8-bit MTP",
       "genre": "model-serving",
       "url": "https://huggingface.co/TensorFold/Hy4-flash-MLX-8bit-MTP",
@@ -179591,6 +179775,30 @@
       "fetched_at": "2026-12-15T08:30:51Z",
       "path": "models/model-serving/ista-daslab-inkling-2-mini-gsq-rco-gguf.md",
       "summary": "Inkling-2-MiniをGSQとRCOでテンソルごとに異なる精度へ量子化した、標準GGUF形式のモデルをllama.cppで推論に利用できる。カード掲載のIQ3_Sは3.50 bpw、合計11.43 GB。配布者の評価では、AIME25・GPQA-Diamond・LiveCodeBench v6のタスク平均でベー"
+    },
+    {
+      "name": "Inkling-2-Mini LookAtMyQuant 8.9GB",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-8.9GB",
+      "model": "shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-8.9GB",
+      "license": "不明",
+      "downloads": 8216,
+      "likes": 24,
+      "created": "2026-11-21",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは配布ページで確認できず、継承元モデルの利用条件もこの確認範囲では確定できない。対応言語の具体的な一覧と日本語対応も確認できていない。評価値は配布者による報告で、独立実測ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124358896181784995"
+      ],
+      "fetched_at": "2026-12-26T21:12:37Z",
+      "path": "models/model-serving/shinmegamiboson-inkling-2-mini-lookatmyquant-8.9gb.md",
+      "summary": "Inkling-2-Miniを8.849 GBの量子化チェックポイントとして利用できる。モデルカードにはApple Silicon上のMLXとNVIDIA CUDA向けの起動例が掲載されている。"
     },
     {
       "name": "Inkling-2-Mini-GGUF (AtomicChat)",
@@ -198769,6 +198977,37 @@
       "summary": "プロンプト、アップロードした文書、またはPowerPointデザインからプレゼンテーションを生成し、ドラッグ編集で手直しして、編集可能なPPTXやPDFに書き出せるとREADMEは説明しています。組み込みテンプレートの利用や独自テンプレートの作成にも対応するとしています。"
     },
     {
+      "name": "Vega",
+      "genre": "other",
+      "url": "https://github.com/vega/vega",
+      "repo": "vega/vega",
+      "license": "BSD-3-Clause",
+      "stars": 12086,
+      "language": "JavaScript",
+      "created": "2013-02-03",
+      "updated": "2026-12-26",
+      "forks": 1647,
+      "open_issues": 565,
+      "commits_30d": 86,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 112765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「単一のプロンプトから」生成できるという説明や、Codexとの連携はREADMEで確認できません。READMEにある用途・導入方法を掲載対象とします。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132406823734882453"
+      ],
+      "fetched_at": "2026-12-26T21:15:48.570237+00:00",
+      "path": "entries/other/vega-vega.md",
+      "summary": "JSON形式でデータ可視化を記述し、HTML5 CanvasまたはSVGを使ってインタラクティブなビューを生成できます。"
+    },
+    {
       "name": "Earthly",
       "genre": "other",
       "url": "https://github.com/earthly/earthly",
@@ -205937,6 +206176,37 @@
       "summary": "オープンソースフォントを個別のNPMパッケージとして管理し、自サイトで配信できる。READMEはバージョン固定とオフライン読み込みを利点として挙げている。"
     },
     {
+      "name": "Leva",
+      "genre": "other",
+      "url": "https://github.com/pmndrs/leva",
+      "repo": "pmndrs/leva",
+      "license": "MIT",
+      "stars": 6286,
+      "language": "TypeScript",
+      "created": "2020-11-07",
+      "updated": "2025-11-09",
+      "forks": 238,
+      "open_issues": 129,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10723,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/naka_1717/status/2132407750667702420"
+      ],
+      "fetched_at": "2026-12-26T21:14:44.023182+00:00",
+      "path": "entries/other/pmndrs-leva.md",
+      "summary": "Reactアプリにカスタマイズ可能なGUIコントロールを追加できます。READMEは12種類以上の入力、入力型の自動認識、プラグイン作成、キーボード操作への対応を機能として挙げています。"
+    },
+    {
       "name": "1Remote",
       "genre": "other",
       "url": "https://github.com/1Remote/1Remote",
@@ -206247,6 +206517,37 @@
       "fetched_at": "2026-12-22T13:20:13.701653+00:00",
       "path": "entries/other/cgal-cgal.md",
       "summary": "C++で計算幾何アルゴリズムを利用するためのライブラリ。凸包や3次元三角形分割に関するパッケージを含む。"
+    },
+    {
+      "name": "cobe",
+      "genre": "other",
+      "url": "https://github.com/shuding/cobe",
+      "repo": "shuding/cobe",
+      "license": "MIT",
+      "stars": 6159,
+      "language": "TypeScript",
+      "created": "2021-11-18",
+      "updated": "2026-12-15",
+      "forks": 368,
+      "open_issues": 43,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 34828,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/naka_1717/status/2132407750667702420"
+      ],
+      "fetched_at": "2026-12-26T21:14:17.887502+00:00",
+      "path": "entries/other/shuding-cobe.md",
+      "summary": "HTML canvasに地球儀を描画し、マーカーや地点間の弧を追加できる。flattenで球体から平面地図へ変形でき、マーカーや弧も追従する。READMEはDOM要素をバインド可能なマーカーとして使えること、CSS遷移・アニメーション・フィルター・インタラクションが機能すると説明している。"
     },
     {
       "name": "Asspp",
@@ -208595,6 +208896,37 @@
       "fetched_at": "2026-11-17T13:11:58.567951+00:00",
       "path": "entries/other/arxhr007-aliens_eye.md",
       "summary": "READMEでは、ユーザー名を7,700以上のプラットフォームで非同期に検索し、見つかったプロフィールの表示名・自己紹介・アバターを抽出する機能を説明しています。アバターや自己紹介などによるプロフィールの相関分析、リンク先ユーザー名の再帰検索、ドメイン確認、定期再スキャン、途中再開、JSON・CSV・HTML・Mark"
+    },
+    {
+      "name": "OGL",
+      "genre": "other",
+      "url": "https://github.com/oframe/ogl",
+      "repo": "oframe/ogl",
+      "license": "unknown",
+      "stars": 4804,
+      "language": "JavaScript",
+      "created": "2018-05-25",
+      "updated": "2025-04-13",
+      "forks": 254,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29139,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132406823734882453"
+      ],
+      "fetched_at": "2026-12-26T21:15:57.952472+00:00",
+      "path": "entries/other/oframe-ogl.md",
+      "summary": "READMEでは、WebGLを使って独自シェーダーを含む描画を組み立てるための、小さく抽象化の少ないライブラリと説明されています。カメラ、ジオメトリ、プログラム、メッシュ、テクスチャなどの構成要素があり、例として回転する立方体やフルスクリーンシェーダーを掲載しています。"
     },
     {
       "name": "Blockscout",
@@ -252965,6 +253297,30 @@
       "summary": "Inkling 2 MiniをベースにしたGGUFモデルを、llama.cpp、LM Studio、Ollamaなどでローカル実行するための配布ページ。配布者は、元モデルの拒否動作を取り除き、Prime add-onを加えたモデルと説明している。テキストと画像の入力に対応するとの説明があり、画像入力には別途mmproj"
     },
     {
+      "name": "Inkling-2-Mini-XQ-Uncensored",
+      "genre": "other",
+      "url": "https://huggingface.co/IndrasMirror/Inkling-2-Mini-XQ-Uncensored",
+      "model": "IndrasMirror/Inkling-2-Mini-XQ-Uncensored",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・評価値は配布者が記載した測定結果で、独立検証ではない。評価条件やサンプル数に限りがあるものも含まれる。日本語対応は確認できない。",
+      "downloads": 7695,
+      "likes": 11,
+      "created": "2026-11-20",
+      "updated": "2026-12-01",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124383887883112472"
+      ],
+      "fetched_at": "2026-12-26T21:05:49Z",
+      "path": "models/other/indrasmirror-inkling-2-mini-xq-uncensored.md",
+      "summary": "配布者のモデルカードでは、テキストと画像を扱うGGUFモデルとして説明されている。画像入力にはvision encoderファイルと対応する推論エンジンの設定が必要。配布者は、コーディング等の評価結果や画像タスクの評価値も掲載しているが、これらは同カード内の報告値。"
+    },
+    {
       "name": "Inkling-2-Mini-tweet-v5",
       "genre": "other",
       "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
@@ -256139,6 +256495,30 @@
       "fetched_at": "2026-12-25T08:31:05.782641+00:00",
       "path": "entries/other/mayobimu-notion-lite.md",
       "summary": "Notionの読み取り結果から重複したラッパーを除き、指定列をTSV・Markdown・JSONLに変換するCLI。notion-cliの出力、rows／SQL結果、fetch形式、REST APIのページオブジェクトに対応する。ページ本文の取得、自動ページ送り、RESTの25件超の省略通知には対応しない。"
+    },
+    {
+      "name": "tiny-eco",
+      "genre": "other",
+      "url": "https://huggingface.co/n4ze3m/tiny-eco",
+      "model": "n4ze3m/tiny-eco",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WERなどの評価値は作者報告で、独立実測ではない。作者は評価セットを開発中に繰り返し参照したため未見ではないと明記している。また、学習データの一部に作者作成の非公開データセットが含まれる。",
+      "downloads": 0,
+      "likes": 12,
+      "created": "2026-12-12",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132310876732408195"
+      ],
+      "fetched_at": "2026-12-26T21:08:59Z",
+      "path": "models/other/n4ze3m-tiny-eco.md",
+      "summary": "作者のモデルカードとREADMEによると、英語の16 kHzモノラル音声を読み取り、ファイルの文字起こしとライブ字幕を出力する。ライブ字幕は発話から約1.2秒遅れると説明されている。出力は小文字の単語で、句読点・大文字・数字は含まれない。"
     },
     {
       "name": "voicecom-jev",
