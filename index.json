@@ -1,5 +1,5 @@
 {
-  "count": 9556,
+  "count": 9574,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4000,6 +4000,37 @@
       "last_release_at": "2026-11-21",
       "path": "entries/3d-motion/el4cteo-blender-skills.md",
       "summary": "モデリング、UV展開、PBR素材、ベイク、リギング、アニメーション、書き出し、品質確認の手順をエージェントから使える。公開リリースv1.2.0では28スキルを案内している。"
+    },
+    {
+      "name": "3D Model Studio / 3DCellForge",
+      "genre": "3d-motion",
+      "url": "https://github.com/huangserva/3DCellForge",
+      "repo": "huangserva/3DCellForge",
+      "license": "MIT",
+      "stars": 2718,
+      "language": "JavaScript",
+      "created": "2026-05-10",
+      "updated": "2026-12-17",
+      "forks": 442,
+      "open_issues": 5,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 156742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画像からの3D生成は任意の外部プロバイダー/API設定に依存し、APIキーや利用条件、費用は各サービス側で確認が必要。Hunyuan3DはローカルAPIサーバーが必要。READMEの機能説明は独立した実機検証ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133064579492307300"
+      ],
+      "fetched_at": "2026-12-26T05:09:57.438375+00:00",
+      "path": "entries/3d-motion/huangserva-3dcellforge.md",
+      "summary": "React Three Fiberを使ったWebGLビューアでGLB/GLTFモデルを表示し、ドラッグ回転・ズーム、部位の分離、モデル情報の確認、現在のシーンの書き出しができるとREADMEに記載。画像を入力してHyper3D Rodin、Tripo、Fal.ai、ローカルHunyuan3D APIなどから生成する経路"
     },
     {
       "name": "LHM",
@@ -13901,6 +13932,37 @@
       "summary": "Unityエディター内でVRChatアバターを操作するツール群。Pose EditorはIK/FKによるポーズ編集とアニメーションクリップ保存、Material Converterは各種シェーダー間のマテリアル変換、Physics Converterはボーン物理とConstraintの変換に対応する。Blendshap"
     },
     {
+      "name": "NI-Tex: Non-isometric Image-based Garment Texture Generation",
+      "genre": "3d-motion",
+      "url": "https://github.com/SII-Hui/NI-Tex",
+      "repo": "SII-Hui/NI-Tex",
+      "license": "unknown",
+      "stars": 94,
+      "language": "Python",
+      "created": "2025-11-23",
+      "updated": "2026-04-12",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121218,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行環境はCUDA 12.4搭載のH100/H200。GPUや他環境での実用性・再現性は未確認。リポジトリのライセンスはGitHub APIで不明で、READMEにも明記なし。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2123839541379518841"
+      ],
+      "fetched_at": "2026-12-26T05:15:55.277590+00:00",
+      "path": "entries/3d-motion/sii-hui-ni-tex.md",
+      "summary": "READMEでは、衣服メッシュと画像プロンプトを入力し、衣服向けテクスチャを生成するNI-Texの推論手順を案内している。著者は、非等長変形に対応した衣服テクスチャ生成と、シームレスなPBRテクスチャを目指す手法だと説明している。生成品質や実用性は独立検証されていない。"
+    },
+    {
       "name": "Open3DStudio",
       "genre": "3d-motion",
       "url": "https://github.com/FishWoWater/Open3DStudio",
@@ -17291,6 +17353,35 @@
       "fetched_at": "2026-12-20T20:13:32.842446+00:00",
       "path": "entries/3d-motion/hiwise-qm-video-baimo.md",
       "summary": "READMEの説明では、動画から人物検出・全身ポーズ推定とSAM 3D Body MHR抽出を行い、形状やリグを調整してBlenderで白い粘土風の人物映像をレンダリングし、FFmpegで動画にまとめるローカル向けパイプライン。白い粘土風の人物、衣服、髪、グリーンスクリーンなどを扱う。"
+    },
+    {
+      "name": "Axel Prism",
+      "genre": "3d-motion",
+      "url": "https://github.com/axel-labs-inc/prism",
+      "repo": "axel-labs-inc/prism",
+      "license": "MIT",
+      "stars": 18,
+      "language": "HTML",
+      "created": "2026-12-14",
+      "updated": "2026-12-21",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 31866,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133065336916181161"
+      ],
+      "fetched_at": "2026-12-26T05:07:15.448688+00:00",
+      "path": "entries/3d-motion/axel-labs-inc-prism.md",
+      "summary": "READMEによると、MoE／hybrid-attention LLMのトークン経路、ルーターロジット、アテンション、活性化、記録済み重みタイルなどをブラウザ上で3D表示し、SSE／HTTPのライブ接続または tokens-v1 JSONトレースから探索できる。ステップやレイヤーを選び、トークン経路や複数ステップの差を"
     },
     {
       "name": "OpenTopos",
@@ -39477,6 +39568,37 @@
       "summary": "AIエージェントの状態やタスクをピクセルアートのオフィスで表示する。READMEではPaperclip、Claude Code、Codex CLI、Gemini CLIへの対応と、JSONフィード経由で他のツールを接続できることを説明している。待機中のエージェントへの応答やチャット、タスク・失敗した実行の表示、通知、テ"
     },
     {
+      "name": "Muse Hub",
+      "genre": "agent-framework",
+      "url": "https://github.com/Atlas-Agents-Hub/muse-hub",
+      "repo": "Atlas-Agents-Hub/muse-hub",
+      "license": "MIT",
+      "stars": 61,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-11-24",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 111702,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136289567598862755"
+      ],
+      "fetched_at": "2026-12-26T05:18:30.940230+00:00",
+      "path": "entries/agent-framework/atlas-agents-hub-muse-hub.md",
+      "summary": "Muse AI向けの専門アシスタントを選んでキットを取得し、設定ガイドに沿って利用できます。Spaceテンプレート、スキル・ワークフローの検索や組み合わせ、ターミナルからの利用方法もREADMEに案内されています。"
+    },
+    {
       "name": "Imagination Studio for Hermes",
       "genre": "agent-framework",
       "url": "https://github.com/Keys-Wasserman/hermes-imagination-studio",
@@ -47709,6 +47831,24 @@
       ],
       "fetched_at": "2026-12-25T05:56:21.298242+00:00",
       "path": "articles/2026-12-18-author-brain-ai-mind.md"
+    },
+    {
+      "name": "Brain より価値のある Mind ── AI 時代に経営者が電子書籍を作って売る3つの始め方",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/keieisha-denshi-shoseki-x-direct-kurage-mind",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Kurage Mind-Store の仕様・価格および X-Direct Kurage Mind の機能説明は記事の著者による記述で、独立した動作確認はしていない。X-Direct Kurage Mind への掲載条件と制作支援の費用は記事中で未確定とされている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133390299775090833"
+      ],
+      "fetched_at": "2026-12-26T05:10:25.788793+00:00",
+      "path": "articles/2026-12-17-author-brain-mind-ai-3.md"
     },
     {
       "name": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
@@ -74667,6 +74807,24 @@
       ],
       "fetched_at": "2026-12-04T11:24:12.490967+00:00",
       "path": "articles/2026-11-19-author-ups.md"
+    },
+    {
+      "name": "出張旅費の精算をシステムにするとき決めたこと｜旅費規程の金額を持たない・上限超えは止めずに知らせる・仮払金の仕訳は2行",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-23-shucchou-ryohi-seisan-karibarai.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の画面操作試験や公開デモでの確認は著者の報告であり、独立した実測ではありません。記事は半日の日当、行き先による日当差、上限超過分の自動調整などが未対応としています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136355281999446100"
+      ],
+      "fetched_at": "2026-12-26T05:05:35.021908+00:00",
+      "path": "articles/2026-12-23-author-2.md"
     },
     {
       "name": "别再拿旗舰模型干杂活了：从 Google 连发 Hydrogen、Orchestrator 与 Swarm，聊透多 Agent 编排实战",
@@ -103077,6 +103235,37 @@
       "summary": "直近7日間の会話ログを分析し、長い会話の再読み込みやキャッシュ期限切れ後の再書き込みなどを、削減見込みと対処法付きで表示する。期間は /leaks --days 30 で変更できる。"
     },
     {
+      "name": "微信秒回 Muse",
+      "genre": "coding-agent",
+      "url": "https://github.com/z7b2h5/muse-wechat-fast-reply",
+      "repo": "z7b2h5/muse-wechat-fast-reply",
+      "license": "MIT",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "35秒長ポーリング、温存窗口での応答速度、約1時間での復旧などはREADMEの作者による記述で、独立した実機検証は確認できていません。README内には144件の単体テスト実行方法がありますが、テスト結果の独立確認はしていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136289567598862755"
+      ],
+      "fetched_at": "2026-12-26T05:18:56.617956+00:00",
+      "path": "entries/coding-agent/z7b2h5-muse-wechat-fast-reply.md",
+      "summary": "Museを微信の私聊に接続し、受信メッセージをAgentへ渡して返信するためのブリッジです。READMEでは、35秒の長ポーリング、受信時の入力中表示、返信後180秒の待機、連続メッセージの統合、長い処理の受付返信などを実装内容として説明しています。これらの速度・動作に関する記述は作者の説明で、独立検証済みではありませ"
+    },
+    {
       "name": "Claude-sentry",
       "genre": "coding-agent",
       "url": "https://github.com/EmberQiu/Claude-sentry",
@@ -112470,6 +112659,25 @@
       ],
       "fetched_at": "2026-12-24T19:17:52.104205+00:00",
       "path": "articles/2025-11-15-author-upbench-a-dynamically-evolving-real-world-labor-market-agentic-benchmark-framewo.md"
+    },
+    {
+      "name": "Vercel AI Gatewayでraven-1を期間限定無料提供",
+      "genre": "eval",
+      "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "pricing": "free",
+      "pricing_detail": "公式告知ではraven-1は2026年12月31日まで無料。AI Gateway APIキーまたはOIDCトークンが必要。判定フォールバックに別モデルを使う場合、そのモデルの利用料が発生する。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2136289567598862755"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/eval/vercel.com-vercel-ai-gateway-raven-1.md",
+      "summary": "AIエージェントの実行軌跡を評価し、タスク完了、ループ、ツール失敗からの回復などを判定する。"
     },
     {
       "name": "Verify by Doing: Co-Evolving Agent Execution and Evaluation without External Feedback",
@@ -125957,6 +126165,37 @@
       "summary": "画像、GIF、動画、スプライトシートをピクセルアートへ変換できます。READMEには推奨・グリッド・忠実変換などのモード、名前付きパレットや独自色の指定、PNG・GIF・MP4・WebMへの出力が記載されています。ローカルのスタジオで描画・アニメーション編集もできます。"
     },
     {
+      "name": "MOSS Image Mini Encoder",
+      "genre": "image-gen",
+      "url": "https://github.com/1cyberlangke1/moss-image-mini-encoder",
+      "repo": "1cyberlangke1/moss-image-mini-encoder",
+      "license": "Apache-2.0",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15640,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるGTX 1650での生成時間、2GB VRAMで1344×1792を生成したという報告、およびW6A8版の構成は、添付READMEでは確認できない。READMEに記載がないことをもって誤りとは判断していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133112565492248819"
+      ],
+      "fetched_at": "2026-12-26T05:14:21.121219+00:00",
+      "path": "entries/image-gen/1cyberlangke1-moss-image-mini-encoder.md",
+      "summary": "MOSS-Imageの既定の9Bテキストエンコーダーを、Qwen3.5の0.8B・2B・4Bモデルと投影アダプターで置き換える構成を提供する。ComfyUI用のMossCLIPLoaderノードも含み、READMEによればCLIP出力を標準のCLIPTextEncodeノードへ接続できる。"
+    },
+    {
       "name": "fishgen",
       "genre": "image-gen",
       "url": "https://github.com/JacobKulberg/fish-gen",
@@ -128036,6 +128275,30 @@
       "fetched_at": "2026-12-25T04:24:18Z",
       "path": "models/image-gen/linlinlinlinsdada-jeveration.md",
       "summary": "512×512のテキスト画像生成、エッジ・深度マップからの画像生成、白黒写真の色付け、anime・ghibli・watercolorへのスタイル変換。画像のセグメンテーション、深度、表面法線も同じチェックポイントで推定する。画像変換は学習済みの6タスクに限定される。密な予測はNYUv2の屋内シーンで学習されており、他の"
+    },
+    {
+      "name": "Juggernaut Moss Turbo (Beta)",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Kandoo/Juggernaut-Moss-Turbo-Beta",
+      "model": "Kandoo/Juggernaut-Moss-Turbo-Beta",
+      "license": "apache-2.0",
+      "downloads": 24768,
+      "likes": 20,
+      "created": "2026-11-15",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるGTX 1650での生成時間と、W6A8版・4Bテキストエンコーダー併用時のVRAM 2GBでの生成成功は、対象モデルの作者ページでは確認できないため投稿者の報告として扱う。設定の一部に差があり、作者ページは6 steps・CFG 1・euler_ancestral / simpleを作例条件として記載し、Samplerもeuler_ancestralを推奨している。投稿のeuler設定や起動オプションとの組み合わせは未確認。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133112565492248819"
+      ],
+      "fetched_at": "2026-12-26T05:13:36.149886+00:00",
+      "path": "models/image-gen/kandoo-juggernaut-moss-turbo-beta.md",
+      "summary": "Juggernaut MossをベースにDMD2 Turbo LoRAを統合した画像生成モデル。作者は6 steps・CFG 1での生成を説明している。ComfyUI向けにint8 ConvRot、BF16、FP8、W6A8、NVFP4、GGUF形式などを配布。ComfyUIワークフローJSONも収録されている。"
     },
     {
       "name": "Kandinsky ImageSR 2.0 Flash",
@@ -133134,6 +133397,27 @@
       "summary": "書籍を検索し、電子書籍を読む・ダウンロードするためのサイト。公式サイトは無料の電子書籍を提供すると説明している。"
     },
     {
+      "name": "Dust（Sandflow）",
+      "genre": "link-asset",
+      "url": "https://sandflow.ai/dust/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに価格情報の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の3DCodeBenchの各スコアと、人物・動物や画像テクスチャに関する制約は、今回確認した公式案内ページとComfyUI READMEでは裏付けられなかったため掲載内容には含めない。ComfyUI READMEはmacOSを未テストとしている。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133053692568100982"
+      ],
+      "fetched_at": "2026-12-26T05:10:58.915095+00:00",
+      "path": "links/link-asset/sandflow.ai-dust-sandflow.md",
+      "summary": "画像またはテキストから、部品や寸法をコードで編集できる3Dアセットを生成するDustの公式案内。SandflowはDustを2B、4B、9Bのモデルとして紹介している。"
+    },
+    {
       "type": "link",
       "name": "Edmond キャラクター三面図（AIペルソナ用ターンアラウンド）",
       "genre": "link-asset",
@@ -137548,6 +137832,25 @@
       "summary": "ADC 106th Annual Awardsの「AI Filmmaking - CapCut AI」部門に応募するための公式案内。CapCut Video Studioを使って映画を制作し、ADCの応募システムから提出する。"
     },
     {
+      "name": "Activepieces",
+      "genre": "link-service",
+      "url": "https://www.activepieces.com/pricing",
+      "pricing": "free",
+      "pricing_detail": "公式ページではFreeプランは$0、期限なし、月1,000 credits。上限到達後は翌月の更新まで超過分の実行が停止する。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/lbang_2580/status/2133110177310388456"
+      ],
+      "fetched_at": "2026-12-26T05:11:14Z",
+      "path": "links/link-service/activepieces.com-activepieces.md",
+      "summary": "ワークフロー自動化サービス Activepieces の料金プラン案内。"
+    },
+    {
       "name": "Agent Use Cases",
       "genre": "link-service",
       "url": "https://agentusecases.ai/",
@@ -139256,6 +139559,25 @@
       "summary": "正規表現を作成・確認し、テキストの検索、置換、抽出を試すためのブラウザーサービス。"
     },
     {
+      "name": "shitShorts",
+      "genre": "link-service",
+      "url": "https://shitshorts.com/",
+      "pricing": "freemium",
+      "pricing_detail": "Free: 200 credits / 30日、最大9クリップ程度、720p。Clipperは月額$7から。上位プランはCreator $14、Pro $35、Business $139。税がかかる場合あり（公式料金ページ、2026-12-26確認）。",
+      "signup_required": "無料利用はアカウント登録が案内されている。公式ガイドには登録なしで試せるページの記載もある。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sumitava26505/status/2123852366227427457"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/shitshorts.com-shitshorts.md",
+      "summary": "長尺動画、ポッドキャスト、ゲーム配信などから、YouTube Shorts・Instagram Reels・TikTok向けの縦型クリップを作成するブラウザサービス。"
+    },
+    {
       "name": "treg REA growth",
       "genre": "link-service",
       "url": "https://treg.to/rea-growth",
@@ -139331,6 +139653,27 @@
       "path": "articles/2026-11-07-hey_jessicaai-30-websites-list.md"
     },
     {
+      "name": "ベルリン・フィル Digital Concert Hall クリスマスキャンペーン",
+      "genre": "link-service",
+      "url": "https://www.digitalconcerthall.com/en/christmas",
+      "pricing": "freemium",
+      "pricing_detail": "公式ページでは登録後7日間の無料アクセス（自動更新なし）を案内。12か月チケットのクリスマス特典は12月31日までと記載。投稿の14日間無料キャンペーンは公式ページで確認できず。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の14日間無料および2026年12月26日の交換期限は、対象URLの公式ページで確認できません。公式ページで確認できたのは登録後7日間の無料アクセス（自動更新なし）と、12か月チケット購入特典です。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136289567598862755"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/digitalconcerthall.com-digital-concert-hall.md",
+      "summary": "ベルリン・フィルのコンサートや関連映像・音声を配信するDigital Concert Hallの公式案内ページ。"
+    },
+    {
       "name": "千问办公（QwenWork）",
       "genre": "link-service",
       "url": "https://qwenwork.cn/download",
@@ -139390,6 +139733,27 @@
       "fetched_at": "2026-12-22T23:51:02Z",
       "path": "links/link-service/deanchen.me.md",
       "summary": "中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。"
+    },
+    {
+      "name": "注视影视（GAZE）",
+      "genre": "link-service",
+      "url": "https://gazes.store/",
+      "pricing": "free",
+      "pricing_detail": "公式トップページの表示は「免费在线观影」（無料オンライン視聴）。",
+      "signup_required": "視聴に登録が必要かは不明。トップページにはログインと登録フォームがある。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイトは「映像コンテンツを保存・録画・アップロードせず、Webページサービスのみ」と説明しているが、掲載作品の権利許諾や各再生元の適法性は確認できていない。料金は公式トップページの無料表記に基づく。登録なしで視聴できるかは確認できず、トップページにはログイン・登録フォームがある。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133049601540366574"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/gazes.store-gaze.md",
+      "summary": "映画・ドラマ・アニメなどを検索・閲覧するオンライン視聴サイト。"
     },
     {
       "name": "阅读指南 Readzn",
@@ -146173,6 +146537,37 @@
       "last_release_at": "",
       "path": "entries/mcp-server/sachinyadavaug20-kosh.md",
       "summary": "READMEでは、パラメトリックCAD、スカルプト、アニメーションを扱い、生成したメッシュをGLBとして取り出せるとしている。"
+    },
+    {
+      "name": "TG AI Bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/hanasakimishio/tg-ai-bridge",
+      "repo": "hanasakimishio/tg-ai-bridge",
+      "license": "MIT",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 133,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。Claudeクライアントは未実測とREADMEに記載。外部の独立した動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136289567598862755"
+      ],
+      "fetched_at": "2026-12-26T05:18:55.104895+00:00",
+      "path": "entries/mcp-server/hanasakimishio-tg-ai-bridge.md",
+      "summary": "Telegramの同じグループに複数のAI接続を参加させ、メッセージの受信・発言を橋渡しする。READMEではChatGPTはSites用の非公開MCP、ClaudeはBearer認証付きリモートMCP、MuseはHTTPSカスタム接続器、自作フロントエンドAIはチャットAPI経由で接続すると説明。frontend、c"
     },
     {
       "name": "amazon-mcp",
@@ -216148,6 +216543,37 @@
       "summary": "公式READMEによると、入力された文字だけで端末向けの進捗表示24種とエージェント向けスピナー23種を表示できる。Python（tqdmあり・なし）、Node.js、Plop 3/4、Shellでの使用例が掲載されている。"
     },
     {
+      "name": "AnimalLift",
+      "genre": "other",
+      "url": "https://github.com/Chuny1/AnimalLift",
+      "repo": "Chuny1/AnimalLift",
+      "license": "unknown",
+      "stars": 49,
+      "language": "Python",
+      "created": "2026-09-08",
+      "updated": "2026-09-08",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16244,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載内容を掲載。独立した動作確認は未実施。リポジトリのライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2123839541379518841"
+      ],
+      "fetched_at": "2026-12-26T05:16:07.127530+00:00",
+      "path": "entries/other/chuny1-animallift.md",
+      "summary": "READMEでは、入力画像から動物の形状・外観・ヘアを予測し、メッシュ、UVテクスチャ、ヘアデータを出力すると説明。出力をBlenderで読み込み、.blendシーンとして保存する手順も掲載されています。"
+    },
+    {
       "name": "TapDrop",
       "genre": "other",
       "url": "https://github.com/0x1p0/TapDrop",
@@ -252607,6 +253033,37 @@
       "fetched_at": "2026-12-21T08:28:10.545885+00:00",
       "path": "entries/video-gen/99phx-documentary-collage-motion.md",
       "summary": "Antigravity向けプラグイン。9:16のドキュメンタリー風コラージュ動画制作に、物理的な登場演出、紙の破断などの遷移、切り抜き、色調処理、効果音の制作手順を提供する。QAは切り抜きと小道具、24フレームのプレビュー、最終MP4と遷移の順に確認する構成。"
+    },
+    {
+      "name": "AURA: AUdio-dRiven streaming Avatar",
+      "genre": "video-gen",
+      "url": "https://github.com/kyutai-labs/aura",
+      "repo": "kyutai-labs/aura",
+      "license": "unknown",
+      "stars": 81,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-18",
+      "forks": 12,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 275,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みはAURA-1.3BがCC BY-NC 4.0、AURA-5BがSnap Inc. Non-Commercial LicenseとREADMEに記載され、いずれも非商用条件。コードのライセンスはREADMEから特定できないためLICENSE.txtの確認が必要。README記載のベンチマーク値と速度は作者側の報告で、ここでは独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123864706570150264"
+      ],
+      "fetched_at": "2026-12-26T05:07:22.005702+00:00",
+      "path": "entries/video-gen/kyutai-labs-aura.md",
+      "summary": "1枚のポートレート画像と音声ストリームから、話している人物の動画をチャンク単位で生成する。READMEによれば、各チャンクは自身の音声だけを使い、数秒先の音声を先読みせずにストリーミング生成する。AURA-1.3Bは576p・16fps、AURA-5Bは720p・25fpsの出力仕様。"
     },
     {
       "name": "VFX.LAB",
