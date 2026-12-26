@@ -1,5 +1,5 @@
 {
-  "count": 10282,
+  "count": 10295,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40847,6 +40847,37 @@
       "summary": "Pi coding agentからWindowsアプリやブラウザーのウィンドウを読み取り、クリック、入力、ドラッグなどを行い、操作後の状態を再確認するための拡張です。UI Automationのツリーとスクリーンショット、変更箇所の表示、PlaywrightによるWebページ操作をREADMEが説明しています。"
     },
     {
+      "name": "Beacon（烽火台）",
+      "genre": "agent-framework",
+      "url": "https://github.com/AiyaFun/beacon",
+      "repo": "AiyaFun/beacon",
+      "license": "AGPL-3.0",
+      "stars": 101,
+      "language": "TypeScript",
+      "created": "2026-08-06",
+      "updated": "2026-12-13",
+      "forks": 30,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 266629,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2136662033181647229"
+      ],
+      "fetched_at": "2026-12-26T14:11:59.385173+00:00",
+      "path": "entries/agent-framework/aiyafun-beacon.md",
+      "summary": "READMEでは、微博・抖音・B站・知乎・百度・YouTubeなどのトレンド集約、競合アカウントの監視、AIによる企画提案、AI原稿作成とプラットフォーム別改稿、敏感語チェック、データダッシュボード、ワークフロー、MCPサーバーを説明しています。公众号の競合監視には外部データ源またはファイル取込が必要とし、動画号は公開"
+    },
+    {
       "name": "CoEvoSkills",
       "genre": "agent-framework",
       "url": "https://github.com/Zhang-Henry/CoEvoSkills",
@@ -44221,6 +44252,37 @@
       "summary": "Hermes Agentのグループチャット（ルーム）の作成、メンバー変更、名称・設定の管理、退出・解散、およびエージェントの作成、改名、画像・表示設定、削除をCLIで行う。チャット内でメインエージェントに依頼して操作するスキルも含む。READMEでは、変更前のバックアップ、変更ログ、削除時の確認動作を説明している。"
     },
     {
+      "name": "Jev Hold'em",
+      "genre": "agent-framework",
+      "url": "https://github.com/lawsirlawsir-png/jev-holdem",
+      "repo": "lawsirlawsir-png/jev-holdem",
+      "license": "unknown",
+      "stars": 4,
+      "language": "JavaScript",
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 36,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリにライセンスファイルまたは明示的なライセンス情報が見当たらず、利用条件は不明。README記載の機能は作者の説明で、独立した実機検証は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124133334456373652"
+      ],
+      "fetched_at": "2026-12-26T14:10:44.057396+00:00",
+      "path": "entries/agent-framework/lawsirlawsir-png-jev-holdem.md",
+      "summary": "READMEでは、2人対戦のノーリミット・テキサスホールデムを遊べるWebアプリとして説明されている。ローカル側がカード、ハンド評価、ポットオッズ、合法アクションを扱い、Jevの型付き回答をポリシー層がフォールド、チェック、コール、ベット、レイズ、オールイン等へ変換する。APIエラー時はカテゴリベースのローカルヒューリ"
+    },
+    {
       "name": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
       "genre": "agent-framework",
       "url": "https://github.com/AIGeeksGroup/JevBot",
@@ -44653,6 +44715,37 @@
       "fetched_at": "2026-12-22T12:48:38.950994+00:00",
       "path": "entries/agent-framework/gipppp121-claude-fang.md",
       "summary": "READMEによると、ノートから主張・URL・GitHubリポジトリ・arXiv引用を抽出し、監査結果をVERIFIED、STALE、BROKEN、UNCHECKEDに分類してMarkdownに出力する。GitHub、arXiv、Hacker News、RSS/Atomの検索と、Webページからの文章抽出にも対応する。"
+    },
+    {
+      "name": "Frontier Orchestration",
+      "genre": "agent-framework",
+      "url": "https://github.com/bebecap/frontier-orchestration",
+      "repo": "bebecap/frontier-orchestration",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 1158,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの評価値は2026-11-16の小規模データセットでの測定として記載されており、作者の報告。利用者の環境やタスクでの効果は未確認。READMEに記載のない料金・各サービスの利用条件は不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124133334456373652"
+      ],
+      "fetched_at": "2026-12-26T14:10:33.093044+00:00",
+      "path": "entries/agent-framework/bebecap-frontier-orchestration.md",
+      "summary": "タスクごとにモデルを選び、判定ゲートで act・ESCALATE・REJECT を決める。1〜4件のブラインドレビューを並列で実行し、指摘を triage で分類する。学習用の記録台帳も備える。READMEは、別ベンダーのモデルによるレビューや複数の判定エンジンを説明している。"
     },
     {
       "name": "Jev Feedback Triage",
@@ -99870,6 +99963,37 @@
       "summary": "Claude Code、Codex CLI、Cursorなどの設定ファイルを静的に検査する。READMEではCLAUDE.md、SKILL.md、フック、MCP設定などを対象としている。診断、修正のプレビュー、安全な修正の適用に対応すると説明されている。"
     },
     {
+      "name": "Skill Store Marketplace Repository",
+      "genre": "coding-agent",
+      "url": "https://github.com/aiskillstore/marketplace",
+      "repo": "aiskillstore/marketplace",
+      "license": "unknown",
+      "stars": 518,
+      "language": "Python",
+      "created": "2025-12-20",
+      "updated": "2026-12-26",
+      "forks": 56,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1390754,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "監査結果は報告用で、リスク判定だけでは承認済みスキルの公開を自動停止しないとREADMEに記載。個々のスキルには個別のライセンスが適用されるため、利用前に各スキルのLICENSEを確認する必要がある。投稿文は「監査済みスキルはすべて審査を通過」と述べるが、READMEでは自動スキャンに加えてメンテナーの審査があると説明している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2124150087454507045"
+      ],
+      "fetched_at": "2026-12-26T14:05:16.940047+00:00",
+      "path": "entries/coding-agent/aiskillstore-marketplace.md",
+      "summary": "承認済みAgent Skill、対応する記録、自動セキュリティ監査結果を公開するカタログリポジトリ。READMEはClaude CodeとCodex向けのCLI導入を案内しており、導入コマンドは npx skillstore add author/skill-name。例として npx skillstore add a"
+    },
+    {
       "name": "sakurai-skill",
       "genre": "coding-agent",
       "url": "https://github.com/kociden/sakurai-skill",
@@ -115753,6 +115877,30 @@
       "summary": "Qwen4-35B-A3Bを基にした日本語向けテキスト生成モデル。モデルカードには、日本語回答の外国語混入低減、thinking token削減、拒否応答の変化が作者の評価結果として記載されている。コード・エージェント課題とツール呼び出し評価も掲載されているが、モデルカードの記載値であり独立実測ではない。"
     },
     {
+      "name": "Qwen4-35B-A3B-opencode-adapted",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-opencode-adapted",
+      "model": "harness-hub/Qwen4-35B-A3B-opencode-adapted",
+      "license": "apache-2.0",
+      "downloads": 392,
+      "likes": 47,
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は配布者が記載した特定条件下の報告であり、独立した再検証ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/alfredplpl/status/2136721742081196303"
+      ],
+      "fetched_at": "2026-12-26T14:04:50.102236+00:00",
+      "path": "models/coding-agent/harness-hub-qwen4-35b-a3b-opencode-adapted.md",
+      "summary": "Qwen/Qwen4-35B-A3BをOpenCodeの背後で使うためのLoRAアダプター。low、high、xhighの推論強度に同じアダプターを利用できる。モデルカードにはvLLMでの提供方法、OpenCodeの接続設定、ベースモデルへのマージ手順がある。"
+    },
+    {
       "name": "Qwen4-35B-A3B-pi-adapted",
       "genre": "coding-agent",
       "url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted",
@@ -129821,6 +129969,37 @@
       ],
       "fetched_at": "2026-12-21T08:13:26.009210+00:00",
       "path": "articles/2026-11-02-author-how-to-build-an-ai-powered-crypto-exchange-platform.md"
+    },
+    {
+      "name": "Jev Ledger",
+      "genre": "finance-quant",
+      "url": "https://github.com/kayyoo-naru/jev-ledger",
+      "repo": "kayyoo-naru/jev-ledger",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 36,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの利用例はChaseのPDF明細を対象としている。別の銀行のPDF形式への対応は確認できない。TypeSafe APIの無料クレジットは新規アカウント向けとの記載のみで、金額・期限・利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124133334456373652"
+      ],
+      "fetched_at": "2026-12-26T14:11:09.790869+00:00",
+      "path": "entries/finance-quant/kayyoo-naru-jev-ledger.md",
+      "summary": "READMEによると、銀行明細を読み込み、Jevが取引の損益計算書上の分類と口座間振替かどうかを判断し、コードが計算と照合を行う。出力は損益計算書、貸借対照表、銀行キャッシュフロー、コントロールレポート、各数値の監査証跡。金額に応じた信頼度条件、振替の照合、月次変動の警告、レビュー済み項目や保存ルールの適用がREADM"
     },
     {
       "repo": "valuecodes/jev-on-air",
@@ -150085,6 +150264,25 @@
       "fetched_at": "2026-12-22T00:00:00Z",
       "path": "links/link-service/qwenwork.cn-qwenwork.md",
       "summary": "千问办公（QwenWork）の公式ダウンロードページ。公式告知に、デスクトップ版初回有効化特典の参加手順が掲載されています。"
+    },
+    {
+      "name": "教辅百宝箱｜在线练习纸与课堂工具",
+      "genre": "link-service",
+      "url": "https://edu.zmpai.com/all-tools",
+      "pricing": "free",
+      "pricing_detail": "サイトは無料の小学练习纸生成・打印工具と案内。ツールの利用は免ログインで可能。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Manorgw/status/2132559247301083252"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/edu.zmpai.com.md",
+      "summary": "小学向けの練習用プリントを作成し、授業や家庭学習で使うためのオンラインツール一覧。"
     },
     {
       "name": "智谱 AutoClaw",
@@ -174018,6 +174216,30 @@
       "fetched_at": "2026-12-26T02:22:26.026786+00:00",
       "path": "models/model-serving/tencent-hy4-fp8.md",
       "summary": "Tencentのモデルカードによると、テキストと画像を入力して応答するマルチモーダル指示追従モデル。画像理解、コーディング、研究・業務支援などの用途例が挙げられている。用途やベンチマーク上の性能説明は公開者による記載。"
+    },
+    {
+      "name": "Tencent Hy4-base",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/tencent/Hy4-base",
+      "model": "tencent/Hy4-base",
+      "license": "other",
+      "downloads": 1851,
+      "likes": 14,
+      "created": "2026-11-18",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は配布者の評価結果で、独立実測ではない。モデルカードは合成指示データへの中間学習によりfew-shot評価の回答形式が崩れ、スコアに影響する場合があると説明している。Tencent Hy Licenseには大規模MaaS向けの追加条件があるため、利用前にLICENSE全文を確認すること。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124155888403657124"
+      ],
+      "fetched_at": "2026-12-26T14:04:53.183259+00:00",
+      "path": "models/model-serving/tencent-hy4-base.md",
+      "summary": "Tencentの説明では、テキスト・画像・動画フレームを扱う770BパラメータのMoE基盤モデル。言語バックボーンは1トークンあたり49Bを活性化し、コンテキスト長は最大1,048,576トークン。事前学習済みのbaseモデルで、指示調整済みチャットモデルではない。"
     },
     {
       "name": "Tencent Hy4-flash",
@@ -220402,6 +220624,37 @@
       "summary": "READMEによると、動画リンクから文字起こし、投稿者情報、説明、チャプター、言語、出典情報を含むMarkdownノートを作成します。字幕が取得できるYouTube動画ではメディアをダウンロードせず字幕を取得し、画面上の情報が必要な場合は別スクリプトでフレームを抽出できます。Instagram、TikTok、X、Vim"
     },
     {
+      "name": "VideoHighlighter",
+      "genre": "other",
+      "url": "https://github.com/Aseiel/VideoHighlighter",
+      "repo": "Aseiel/VideoHighlighter",
+      "license": "AGPL-3.0",
+      "stars": 562,
+      "language": "Python",
+      "created": "2025-09-19",
+      "updated": "2026-12-23",
+      "forks": 81,
+      "open_issues": 2,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 247579,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124137001859313979"
+      ],
+      "fetched_at": "2026-12-26T14:09:55.902344+00:00",
+      "path": "entries/other/aseiel-videohighlighter.md",
+      "summary": "ローカルのデスクトップアプリで動画を解析し、シーン、動き、音声、物体、動作、文字起こしなどの信号から見どころを採点します。信号ごとの点数や検出内容をタイムラインとレポートで確認でき、ハイライト動画と個別クリップを書き出せます。READMEでは、長時間動画のハイライト抽出、チャプターや字幕の作成などの用途も案内されていま"
+    },
+    {
       "name": "说吧！ (SayIt)",
       "genre": "other",
       "url": "https://github.com/henjicc/say-it",
@@ -238419,6 +238672,37 @@
       "summary": "公式READMEによると、指定したファイル、ログ、シェル履歴、エージェントまたはMCP設定をローカルで調べ、公開レポート由来のARTEX指標や挙動パターンに一致する項目を報告します。--liveでは実行中プロセスのコマンドラインとTCP待受ポートも検査します。検出結果は調査の手掛かりであり、感染の確定ではありません。"
     },
     {
+      "name": "Ad Library Saver",
+      "genre": "other",
+      "url": "https://github.com/jimbanks/ad-library-saver",
+      "repo": "jimbanks/ad-library-saver",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 18,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではFacebookのUIが英語以外だと保存されないと説明されています。作者は架空広告3件で各質問をテストしたと記載していますが、実際の広告でのタグ精度はサンプル確認が必要です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124133334456373652"
+      ],
+      "fetched_at": "2026-12-26T14:11:05.531286+00:00",
+      "path": "entries/other/jimbanks-ad-library-saver.md",
+      "summary": "Chrome拡張がMeta Ad Libraryで表示された広告を保存し、広告形式・CTA・ファネル段階をJevでタグ付けしてCSVに出力します。保存とCSV出力はTypeSafe APIキーなしで使え、タグ付けにはキーが必要です。"
+    },
+    {
       "name": "AutoGarmentCode",
       "genre": "other",
       "url": "https://github.com/HaiLin545/AutoGarmentCode",
@@ -244112,6 +244396,37 @@
       "fetched_at": "2026-12-25T08:31:05.782641+00:00",
       "path": "entries/other/mayobimu-notion-lite.md",
       "summary": "Notionの読み取り結果から重複したラッパーを除き、指定列をTSV・Markdown・JSONLに変換するCLI。notion-cliの出力、rows／SQL結果、fetch形式、REST APIのページオブジェクトに対応する。ページ本文の取得、自動ページ送り、RESTの25件超の省略通知には対応しない。"
+    },
+    {
+      "name": "voicecom-jev",
+      "genre": "other",
+      "url": "https://github.com/MatthewRuizDiaz/voicecom-jev",
+      "repo": "MatthewRuizDiaz/voicecom-jev",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-19",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 34,
+      "size_kb": 1189,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された速度・料金・判定精度などは作者の説明で、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124133334456373652"
+      ],
+      "fetched_at": "2026-12-26T14:10:50.847838+00:00",
+      "path": "entries/other/matthewruizdiaz-voicecom-jev.md",
+      "summary": "キーを押しながら話した音声をfaster-whisperでMac上で文字起こしし、Jevにコマンド選択・文の分割・危険度・フィラー判定などを問い合わせて、結果に応じてMacの操作を行う。複数コマンドの連続実行、ボタン名でのクリック、曖昧または危険な操作の確認画面、フィラー音声の無視に対応するとREADMEは説明している"
     },
     {
       "name": "π1: Expanding the Horizon of Physical Autonomy",
@@ -262017,6 +262332,37 @@
       "summary": "READMEによると、人物の外見と声のクローン作成、テキストまたは音声によるアバター動画生成、音声に合わせた口の動きの同期に対応する。作者はオフライン動作と複数モデルの管理を説明している。"
     },
     {
+      "name": "VideoCaptioner",
+      "genre": "video-gen",
+      "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+      "repo": "WEIFENG2333/VideoCaptioner",
+      "license": "GPL-3.0",
+      "stars": 16874,
+      "language": "Python",
+      "created": "2024-10-31",
+      "updated": "2026-09-12",
+      "forks": 1469,
+      "open_issues": 225,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 65745,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「识别准确率高」「效率高」などの効果を述べていますが、独立した検証結果は確認していません。LLM中継サービスの料金・利用条件はREADMEの記載だけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124137001859313979"
+      ],
+      "fetched_at": "2026-12-26T14:08:23.734305+00:00",
+      "path": "entries/video-gen/weifeng2333-videocaptioner.md",
+      "summary": "公式READMEによると、音声認識、字幕の最適化・翻訳、字幕に基づく配音、字幕の動画への合成、動画のダウンロードをCLIから実行でき、GUIデスクトップ版も提供されています。README記載の認識エンジンにはfaster-whisper、whisper-api、bijian、jianying、whisper-cppがあ"
+    },
+    {
       "type": "repo",
       "repo": "jub0t/Concat",
       "name": "Concat",
@@ -267359,6 +267705,37 @@
       "fetched_at": "2026-12-26T02:55:16.298784+00:00",
       "path": "entries/video-gen/larryvrh-comfyui-minimax-h3-turbo.md",
       "summary": "MiniMax-H3向けTurbo LoRAノードとTurbo SamplerノードをComfyUIに追加し、公式H3のtext-to-videoおよびimage-to-videoワークフローで使う方法をREADMEが説明する。READMEには同期音声、推奨4〜8 sampling steps、4 stepsで大きく速"
+    },
+    {
+      "name": "LakonLab / pi-H3",
+      "genre": "video-gen",
+      "url": "https://github.com/Lakonik/LakonLab",
+      "repo": "Lakonik/LakonLab",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるB200で768p動画がリアルタイムより高速、RTX 3090でComfyUIを使い768p動画が40秒未満という性能値は、添付READMEでは確認できない。READMEの一般的なpi-H3紹介と投稿者の性能主張を区別している。",
+      "stars": 647,
+      "forks": 41,
+      "open_issues": 16,
+      "size_kb": 21512,
+      "language": "Python",
+      "created": "2025-10-16",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/HanshengCh/status/2124140029715087809"
+      ],
+      "fetched_at": "2026-12-26T14:12:13.951319+00:00",
+      "path": "entries/video-gen/lakonik-lakonlab.md",
+      "summary": "READMEはLakonLabを大規模拡散モデルの実験用コードベースとし、pi-H3を「Video Generation in 2–4 Steps Without a VAE Decoder」として掲載している。"
     },
     {
       "name": "ClipsAI",
