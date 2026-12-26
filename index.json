@@ -1,5 +1,5 @@
 {
-  "count": 10427,
+  "count": 10446,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18217,6 +18217,37 @@
       "fetched_at": "2026-12-21T19:50:10.322283+00:00",
       "path": "entries/3d-motion/gokayfem-spectral.md",
       "summary": "公式READMEによると、WebGL 2で動くGaussian Splattingエディター。内蔵の中庭シーンでは物体の追加・削除、材質変更、照明プリセット、3Dブラシ編集、比較、PNGスナップショットが利用できます。READMEでは、カメラを動かしても材質マップが表面に固定されると説明されています。PLYまたはSPL"
+    },
+    {
+      "name": "VideoIntoBlenderModel (v2bm)",
+      "genre": "3d-motion",
+      "url": "https://github.com/s0ck3t/VideoIntoBlenderModel",
+      "repo": "s0ck3t/VideoIntoBlenderModel",
+      "license": "Apache-2.0",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-11-03",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 64846,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる抽出済みモーションデータの個別保存・後日の再利用、および投稿記載の一連の操作手順は、提供されたREADME部分では確認できない。READMEの機能説明は作者による記述であり、独立した実機検証ではない。対応言語は不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136782698811408652"
+      ],
+      "fetched_at": "2026-12-26T16:01:31.652785+00:00",
+      "path": "entries/3d-motion/s0ck3t-videointoblendermodel.md",
+      "summary": "公式READMEは、単眼動画から全身の人間の動きを抽出し、スキニング済みの3D人型キャラクターへ転送して、Blenderなどで利用できるGLBとして出力する機能を説明している。Blender 4.2以降および5.2 LTS向け拡張も案内されている。これらはREADME上の機能説明で、独立した動作確認ではない。"
     },
     {
       "name": "humanoid-clips",
@@ -47967,6 +47998,24 @@
       "path": "articles/2026-05-16-author-ai-voice-comic-maker.md"
     },
     {
+      "name": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/?type=AI",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Instinct CEOの発言として報じられた提供状況・利用者数などは、記事内で独立実測された結果ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132495938392379599"
+      ],
+      "fetched_at": "2026-12-26T16:04:38.169703+00:00",
+      "path": "articles/2026-12-10-author-ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal-f49ef3c7d8.md"
+    },
+    {
       "name": "AI being used to target benefit claimants, DWP confirms",
       "genre": "article",
       "url": "https://www.independent.co.uk/news/uk/home-news/dwp-universal-credit-review-sanctions-ai-jobcentre-b3087347.html",
@@ -50366,6 +50415,24 @@
       ],
       "fetched_at": "2026-12-23T07:28:11.554553+00:00",
       "path": "articles/2026-11-17-author-anthropic-paid-rubio-s-ex-chief-of-staff-s-firm-740-000.-after-the-jensen-memo-i.md"
+    },
+    {
+      "name": "Anthropic is Not a Safe AI Company",
+      "genre": "article",
+      "url": "https://safe.ai/news/anthropic-is-not-a-safe-ai-company",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "これはCAISが公表した立場と主張をまとめた記事であり、記事内の告発や評価を独立に検証したものではない。掲載された根拠リンク先の内容や、Anthropic側の反論との照合はこの確認では行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124193627286929729"
+      ],
+      "fetched_at": "2026-12-26T15:52:26.564985+00:00",
+      "path": "articles/2026-11-18-author-anthropic-is-not-a-safe-ai-company.md"
     },
     {
       "name": "Anthropic is working on a system to prove AI models’ identity",
@@ -57246,6 +57313,24 @@
       ],
       "fetched_at": "2026-12-14T07:38:19.891643+00:00",
       "path": "articles/2023-09-12-author-efficient-memory-management-for-large-language-model-serving-with-pagedattention.md"
+    },
+    {
+      "name": "Efficient Multimodal Agents for Auditing 3D Worlds",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.25543v1",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と効果は論文著者らの実験報告であり、独立した再現確認はしていない。ベンチマークは異常を埋め込んだ213課題で、実環境全般のQA性能を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124269122607562879"
+      ],
+      "fetched_at": "2026-12-26T15:54:15.996848+00:00",
+      "path": "articles/2026-11-19-author-efficient-multimodal-agents-for-auditing-3d-worlds.md"
     },
     {
       "name": "EfficientSkillの精査とコードレビュー用スキルでの再現報告",
@@ -67248,6 +67333,24 @@
       "path": "articles/2026-12-23-author-mitsuba-3.10.0.md"
     },
     {
+      "name": "Mixture of Heterogeneous Grouped Experts for Language Modeling (MoHGE)",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2604.23108",
+      "published": "2026-04-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約20%のパラメータ削減と性能維持は論文著者の報告であり、ここでは独立検証していない。投稿にあるQwen4-35B-A3Bの生成速度・PCIe転送量の数値は、この論文の結果として確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136796417259635096"
+      ],
+      "fetched_at": "2026-12-26T15:57:10.248019+00:00",
+      "path": "articles/2026-04-25-author-mixture-of-heterogeneous-grouped-experts-for-language-modeling-mohge.md"
+    },
+    {
       "name": "Mixture of experts enables efficient, effective and interpretable protein representation",
       "genre": "article",
       "url": "https://www.nature.com/articles/s41592-026-03410-5",
@@ -67474,6 +67577,24 @@
       ],
       "fetched_at": "2026-12-22T02:14:46.782193+00:00",
       "path": "articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md"
+    },
+    {
+      "name": "Motorwayの販売者向け音声AIエージェント構成と導入事例",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/motorway",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "10,000人超の利用と最大30%の自律解決は記事が報告する早期結果。算出方法、対象期間、対象会話の範囲、独立検証は記事に示されておらず、一般化できる実績としては未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132495938392379599"
+      ],
+      "fetched_at": "2026-12-26T16:03:51.099606+00:00",
+      "path": "articles/2026-12-14-author-motorway-ai.md"
     },
     {
       "name": "Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起",
@@ -68519,6 +68640,24 @@
       "path": "articles/2026-11-10-author-neurons-as-an-interpretable-basis.md"
     },
     {
+      "name": "Neushade：リアルタイム神経パストレーシングの開発者投稿",
+      "genre": "article",
+      "url": "https://x.com/FrostPunchDev/status/2136277906972172299",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "60fps、RTX 4070での動作、屈折・パストレース反射への対応は作者の投稿内容であり、独立した実測や再現確認はない。解像度、計測条件、アップスケーリングの有無などは投稿から確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136802226668716409"
+      ],
+      "fetched_at": "2026-12-26T16:01:42.680204+00:00",
+      "path": "articles/2026-12-25-author-neushade.md"
+    },
+    {
       "name": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "genre": "article",
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
@@ -68553,6 +68692,24 @@
       ],
       "fetched_at": "2026-12-04T11:33:38.603712+00:00",
       "path": "articles/2026-10-09-author-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.md"
+    },
+    {
+      "name": "Nihon Keiei launches LibraAI to help hospitals analyze revenue changes and test ward management proposals",
+      "genre": "article",
+      "url": "https://pr-cast.jp/en/releases/8257",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供元発表に基づく機能・利用例であり、独立した精度評価や収益改善効果の比較検証は確認できない。無償トライアルのAI利用上限の具体値と通常契約価格は記事・発表資料に記載なし。病院データの取扱条件は導入前に提供元へ確認が必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132495938392379599"
+      ],
+      "fetched_at": "2026-12-26T16:04:22.534865+00:00",
+      "path": "articles/2026-12-14-author-nihon-keiei-launches-libraai-to-help-hospitals-analyze-revenue-changes-and-test.md"
     },
     {
       "name": "No Second Run: Does RSI Stop at Frontier Pre-training?",
@@ -73320,6 +73477,24 @@
       "path": "articles/2026-12-19-author-seedance-2.6-2.5-happywan.md"
     },
     {
+      "name": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.04349",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者らが記載した評価結果で、独立実測ではない。公式リポジトリでは学習・推論コードとチェックポイントを準備中としており、公開下書きの説明どおり利用できる実装は確認できない。実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132475715580838012"
+      ],
+      "fetched_at": "2026-12-26T15:55:39.407119+00:00",
+      "path": "articles/2026-12-02-author-seeing-motion-from-the-right-perspective-improving-mllms-with-question-aligned-r.md"
+    },
+    {
       "name": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.18856",
@@ -74992,6 +75167,24 @@
       ],
       "fetched_at": "2026-12-26T03:16:30.347885+00:00",
       "path": "articles/2026-11-16-author-the-llm-api-free-tier-pack-what-s-in-it-and-how-to-use-it.md"
+    },
+    {
+      "name": "The MisAnthropic Statement",
+      "genre": "article",
+      "url": "https://misanthropicstatement.com/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Anthropicの安全性や政策対応についての記述は署名者側の主張。ここでは個々の主張を独立に検証していないため、事実認定とは区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124193627286929729"
+      ],
+      "fetched_at": "2026-12-26T15:52:18.803430+00:00",
+      "path": "articles/2026-11-18-author-the-misanthropic-statement.md"
     },
     {
       "name": "The Modular Geometric Brain & Weights-Only Frontier MRI (CORTEX Paper III v49.0)",
@@ -92454,6 +92647,37 @@
       "summary": "コーディングエージェント向けのスキル。アプリの画面やコードを確認し、見た目や操作上の問題を診断して、依頼に応じて修正する。READMEは、モバイル向けにSwiftUI、UIKit、Jetpack Compose、React Native、Expo、Flutter、Ionic、Capacitor、Angular Nati"
     },
     {
+      "name": "Unity-MCP（AI Game Developer for Unity）",
+      "genre": "coding-agent",
+      "url": "https://github.com/IvanMurzak/Unity-MCP",
+      "repo": "IvanMurzak/Unity-MCP",
+      "license": "Apache-2.0",
+      "stars": 4896,
+      "language": "C#",
+      "created": "2025-04-02",
+      "updated": "2026-12-26",
+      "forks": 439,
+      "open_issues": 77,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 313924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では2.2.1の機能として説明されていますが、添付README本文だけではその版固有の挙動や投稿記載の画面操作手順を確認できません。投稿者が述べる機能・ワークフローとして扱い、独立した動作確認とは区別してください。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136799647956156865"
+      ],
+      "fetched_at": "2026-12-26T16:02:15.479245+00:00",
+      "path": "entries/coding-agent/ivanmurzak-unity-mcp.md",
+      "summary": "Unity EditorにMCP経由でAIエージェントを接続し、シーン、Prefab、アセット、C#コードを読み書きし、テスト実行やスクリーンショット取得を行うツールとしてREADMEに記載されています。実行中のビルド内でツールを呼ぶ機能や、CLI、Skills生成にも対応するとREADMEは説明しています。投稿者は、"
+    },
+    {
       "name": "Drama Skills",
       "genre": "coding-agent",
       "url": "https://github.com/zenstory-ai/drama-skills",
@@ -108883,6 +109107,37 @@
       "summary": "ゲーム更新時にSQLite翻訳メモリと新しいリソースを照合し、既存のレビュー済み訳を再利用します。注意が必要な項目を表示し、元の形式でローカライズ済みファイルを生成します。CLI、Webダッシュボード、Windowsアプリで利用でき、Gettext PO/MO、ParaTranz JSON、Paradox YAMLに対"
     },
     {
+      "name": "Open3DBuilds",
+      "genre": "coding-agent",
+      "url": "https://github.com/limin112/Open3DBuilds",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、macOSでは利用実績があり、LinuxとWindowsはChromiumで自動テストが通過したものの、利用報告はまだない。強度や適切な嵌合を保証する機能ではなく、造形後の確認が必要。",
+      "repo": "limin112/Open3DBuilds",
+      "stars": 45,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 16757,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2136661780005109763"
+      ],
+      "fetched_at": "2026-12-26T15:58:03.618775+00:00",
+      "path": "entries/coding-agent/limin112-open3dbuilds.md",
+      "summary": "Claude CodeやCodexなどのコーディングエージェントに、寸法を指定した3Dプリント用部品の設計を依頼できる。READMEでは、CAD操作を順に表示するブラウザーキャンバス、モデル上の位置を指定した変更指示、パラメーター変更、部品の干渉・隙間・壁厚・プリンター制限の確認、3MF・STL・STEPなどの出力を説"
+    },
+    {
       "name": "Pixel Worlds",
       "genre": "coding-agent",
       "url": "https://github.com/aimrdy/pixel-worlds",
@@ -112775,6 +113030,37 @@
       "summary": "ターミナルで使うAIコーディングエージェント。READMEは、完了タスクの記録を要約に置き換えるsmartCompact、タスクごとにモデルクラスを選ぶAutoJev、冗長なシェル出力や検索結果などの圧縮、コードベースのメモリ、待機中にプロンプトキャッシュを維持する機能を説明している。Claude Codeモードも記載"
     },
     {
+      "name": "PzzaCode",
+      "genre": "coding-agent",
+      "url": "https://github.com/pzzaworks/pzza-code",
+      "repo": "pzzaworks/pzza-code",
+      "license": "MIT",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-09-03",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29670,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べたOpus 5.6／GPT-6.3 Astraの相互レビュー手順、0.84ドルの費用、脆弱性発見例は独立確認されていない。READMEはデスクトップアプリの実行条件をmacOS Apple Siliconとし、リモートデバイスはApple Silicon MacまたはLinuxとしている。投稿中の「29種」はREADME記載と一致するが、READMEでは20種を通常対応、9種を限定サポートとしている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136662734553116819"
+      ],
+      "fetched_at": "2026-12-26T15:51:46.531045+00:00",
+      "path": "entries/coding-agent/pzzaworks-pzza-code.md",
+      "summary": "PzzaCodeは、Claude Code、Codex、OpenCodeなどのコーディングエージェントや通常のシェルを、tmuxセッションに接続したターミナルタイルとしてグリッド表示するmacOSアプリ。READMEはエージェント29種を掲載し、うち20種を通常対応、9種を限定サポートとしている。複数エージェントをそれ"
+    },
+    {
       "name": "pi-openai-compat",
       "genre": "coding-agent",
       "url": "https://github.com/BillJr99/pi-openai-compat",
@@ -114753,6 +115039,37 @@
       "fetched_at": "2026-12-26T07:01:45.688563+00:00",
       "path": "entries/coding-agent/potatoler-pi-time-machine.md",
       "summary": "セッション内の各地点をマップで確認し、別の地点への移動、新しい分岐の作成、分岐間での知見の受け渡し、分岐の統合、別地点への質問ができるとREADMEに記載されています。"
+    },
+    {
+      "name": "派活（paihuo-skill）",
+      "genre": "coding-agent",
+      "url": "https://github.com/GreatSage2026/paihuo-skill",
+      "repo": "GreatSage2026/paihuo-skill",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 40,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の費用・所要時間・テスト結果は作者による少数回の試行報告で、独立実測ではない。DeepSeek、Kimi、智谱の実モデル接続はREADME上、本機の假接口でのみ確認され、真モデルでは未実行。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136659830433784096"
+      ],
+      "fetched_at": "2026-12-26T15:58:12.841183+00:00",
+      "path": "entries/coding-agent/greatsage2026-paihuo-skill.md",
+      "summary": "READMEによると、Claude CodeまたはCodexを総指揮役にして、設計と作業手順をタスク票にまとめ、別のモデルへ実装やコード調査を割り当て、最後に受け入れ確認を行う。担当モデルや作業の深さを設定でき、小規模な作業は総指揮役自身で行う判断も含む。"
     },
     {
       "name": "Berth",
@@ -137156,6 +137473,37 @@
       "fetched_at": "2026-11-27T01:13:55.605435+00:00",
       "path": "entries/image-gen/ayanoby-hexanima.md",
       "summary": "スマートフォン上でAnima系モデルなどを使った画像生成、Qwen-ImageやMage-Flowによる写真編集、MOSS-ImageやQwen-Imageでの画像生成、LTX-2.5による短い動画生成に対応するとREADMEに記載されています。モデルのダウンロード・再開・SHA-256検証、LoRA利用、生成履歴、画"
+    },
+    {
+      "name": "WSMs: World Snapshot Models",
+      "genre": "image-gen",
+      "url": "https://github.com/World-Snapshot/WSMs",
+      "repo": "World-Snapshot/WSMs",
+      "license": "unknown",
+      "stars": 36,
+      "language": "Jupyter Notebook",
+      "created": "2026-11-19",
+      "updated": "2026-12-08",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 55,
+      "size_kb": 441237,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ自体のライセンスはAPI上unknownで、README抜粋から確認できません。README記載の性能・効果は作者の説明であり、独立検証済みとは確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2124245968807936063"
+      ],
+      "fetched_at": "2026-12-26T16:00:46.951820+00:00",
+      "path": "entries/image-gen/world-snapshot-wsms.md",
+      "summary": "READMEでは、WSM v1が画像を介してgeometry、motion、pose、physics、materials、semantics、audioなどの情報を扱う統一形式を掲げています。作者は1つの生成モデルで1,148の視覚タスクを検証したと説明しています。この数値や「視覚タスクを統合できる」という効果はREA"
     },
     {
       "name": "G-STAR",
@@ -217224,6 +217572,37 @@
       "summary": "macOS、Windows、Linux向けの画面録画ツール。ディスプレイ・ウィンドウ・範囲の録画、カメラ映像、マイク・システム音声の収録、注釈、カーソル追従やクリックに基づくズーム、字幕機能をREADMEで案内している。Linuxでは範囲選択に未対応で、編集時にクロップする。"
     },
     {
+      "name": "PicoGK",
+      "genre": "other",
+      "url": "https://github.com/leap71/PicoGK",
+      "repo": "leap71/PicoGK",
+      "license": "Apache-2.0",
+      "stars": 1205,
+      "language": "C#",
+      "created": "2023-10-09",
+      "updated": "2026-12-15",
+      "forks": 204,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 65717,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132471906951733319"
+      ],
+      "fetched_at": "2026-12-26T15:54:42.700395+00:00",
+      "path": "entries/other/leap71-picogk.md",
+      "summary": "READMEは、PicoGKを工学用途の計算幾何を作成するためのコンパクトな幾何カーネルと説明している。電動モーター、熱交換器、3Dプリントロケットエンジン、生体模倣構造などの形状生成基盤として使われるとLEAP 71は述べている。具体的なAPI使用手順は、提供されたREADME本文には記載されていない。"
+    },
+    {
       "name": "Web Interface Guidelines",
       "genre": "other",
       "url": "https://github.com/vercel-labs/web-interface-guidelines",
@@ -231672,6 +232051,37 @@
       "summary": "C++23製のリアルタイム3Dゲーム向けレンダラー。READMEによると、同じC++とSlangシェーダーからWindows向けDirect3D 12実行ファイルとWebGPUページをビルドできる。物理ベースマテリアル、画像ベース照明、太陽光のカスケードシャドウ、多数のローカルライト、スケルタルアニメーションなどを備え"
     },
     {
+      "name": "MDA: Modeling Depth Ambiguity for Flying-Point-Free Depth Estimation",
+      "genre": "other",
+      "url": "https://github.com/biansy000/MDA",
+      "repo": "biansy000/MDA",
+      "stars": 135,
+      "forks": 7,
+      "open_issues": 5,
+      "size_kb": 10953,
+      "language": "Python",
+      "created": "2026-06-02",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136634958177579280"
+      ],
+      "fetched_at": "2026-12-26T15:51:50.685805+00:00",
+      "path": "entries/other/biansy000-mda.md",
+      "summary": "画素ごとに複数の深度仮説と確率を予測する混合密度表現を使った深度推定。READMEではDA3とVGGTのバックボーンに対応すると説明されている。画像・画像フォルダー・動画を入力するデモがあり、推論後に点群ビューアを起動できる。"
+    },
+    {
       "repo": "christianmat/jev-pokemon",
       "name": "Jev Plays Pokémon Red",
       "genre": "other",
@@ -244581,6 +244991,30 @@
       "fetched_at": "2026-12-15T08:10:59Z",
       "path": "models/other/jstarks-inkling-2-mini-weight-space-programming.md",
       "summary": "作者のREADMEは、thinkingmachines/Inkling-2-Mini向けに勾配降下を使わず合計6.32 MBのrank-8 GGUF LoRAアダプター2個を作成し、用途に応じて切り替える構成を説明している。README記載の155課題比較では、軽量2アダプター構成が136/155、ベースが133/15"
+    },
+    {
+      "name": "Inkling-2-Mini-Base-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Base-GGUF",
+      "model": "AtomicChat/Inkling-2-Mini-Base-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "量子化評価は配布者による同一データ上の評価で、各ファイル1回の測定。別データでは差が変わる可能性があると配布者が記載している。",
+      "downloads": 27359,
+      "likes": 15,
+      "created": "2026-12-12",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2132477443084886466"
+      ],
+      "fetched_at": "2026-12-26T15:51:14+00:00",
+      "path": "models/other/atomicchat-inkling-2-mini-base-gguf.md",
+      "summary": "Inkling 2 Mini BaseのGGUF量子化モデルによるテキスト補完。モデルカードには任意のF16 vision projectorを併用する画像入力例も掲載されている。会話用に調整されたchat版ではなく、raw text completionと研究向けのBaseチェックポイント。"
     },
     {
       "name": "Inkling-2-Mini-tweet-v5",
@@ -278978,6 +279412,24 @@
       "fetched_at": "2026-12-25T06:52:41Z",
       "path": "models/video-gen/comfy-org-longcat-video-avatar.md",
       "summary": "音声に合わせて人物の動画を生成するLongCat-Video-Avatar 1.6をComfyUIで利用するための重みを配布。原版の作者は音声・テキストからの動画生成、参照画像を加えた生成、動画の継続生成を説明している。口の動きや長尺生成の安定性の改善は原版作者の報告で、当該再パッケージでの独立実測はない。"
+    },
+    {
+      "name": "ComfyUI + MiniMax H3 + Telaでのキャラクター置換の調整手順",
+      "genre": "video-gen",
+      "url": "https://x.com/fanju_ai/status/2132475699047039041",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文に記載された完全なワークフロー、モデル／LoRAの正確な配布元・版、入力素材は確認できていない。各数値は投稿者の設定例であり、再現性や一般的な効果は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fanju_ai/status/2132475699047039041"
+      ],
+      "fetched_at": "2026-12-26T15:53:28.177992+00:00",
+      "path": "articles/2026-12-15-author-comfyui-minimax-h3-tela.md"
     },
     {
       "name": "ComfyUI-MiniMaxH3-Accelerator v1.1.0：Residual ForecastとReference Cacheの仕組み・設定・作者計測",
