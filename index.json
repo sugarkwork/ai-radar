@@ -1,5 +1,5 @@
 {
-  "count": 10268,
+  "count": 10282,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14395,6 +14395,37 @@
       "summary": "Unityエディター内でVRChatアバターを操作するツール群。Pose EditorはIK/FKによるポーズ編集とアニメーションクリップ保存、Material Converterは各種シェーダー間のマテリアル変換、Physics Converterはボーン物理とConstraintの変換に対応する。Blendshap"
     },
     {
+      "name": "Gaussian splat to Blender nodes",
+      "genre": "3d-motion",
+      "url": "https://github.com/gokayfem/gaussian-splat-to-blender-nodes",
+      "repo": "gokayfem/gaussian-splat-to-blender-nodes",
+      "stars": 95,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 734,
+      "language": "Python",
+      "created": "2026-10-24",
+      "updated": "2026-10-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132566042283258350"
+      ],
+      "fetched_at": "2026-12-26T13:50:45.833034+00:00",
+      "path": "entries/3d-motion/gokayfem-gaussian-splat-to-blender-nodes.md",
+      "summary": "Gaussian splatを観測資料として、意味のある形状・パラメータ・マテリアルを持つ編集可能なBlenderシーンへ再構成するエージェント向けワークフロー。Geometry NodesとShader Nodesによる構築、共通カメラからのレンダリング比較、シーン構造監査、任意のキャプチャ外観マッピングを含む。RE"
+    },
+    {
       "name": "NI-Tex: Non-isometric Image-based Garment Texture Generation",
       "genre": "3d-motion",
       "url": "https://github.com/SII-Hui/NI-Tex",
@@ -23445,6 +23476,37 @@
       ],
       "fetched_at": "2026-12-25T06:42:17.741677+00:00",
       "path": "articles/2026-10-08-author-hi3d-3.0-twinkle3d-object-specific-3d-asset-generation-with-high-resolution.md"
+    },
+    {
+      "name": "HIGH TIDE",
+      "genre": "3d-motion",
+      "url": "https://github.com/flxrnc/high-tide",
+      "repo": "flxrnc/high-tide",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 13724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済み情報で確認できず不明。README記載のレンダリング条件や手順は作者の説明で、独立した実機検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/flxrnc/status/2132551236650250669"
+      ],
+      "fetched_at": "2026-12-26T13:56:45.610898+00:00",
+      "path": "entries/3d-motion/flxrnc-high-tide.md",
+      "summary": "作者のREADMEによると、PythonとOpenGL/GLSLでゲーム風のアニメーション短編を生成し、静止画、プレビュー、全編のレンダリング、映像の確認・結合を行えます。建物、魚の鱗やひれ、水、UI、音楽もコードから生成すると説明されています。"
     },
     {
       "type": "link",
@@ -39227,6 +39289,37 @@
       "summary": "Claude Code、CodexなどのAIエージェント向け調査Skill。READMEによると、対応するソーシャルプラットフォームの投稿・コメントを調べ、競合価格や財務・業界レポートなどの市場情報も調査してレポートを作成する。主な調査結果には元投稿へのリンクを付ける。対応プラットフォーム一覧にはXが含まれる。"
     },
     {
+      "name": "Mercury",
+      "genre": "agent-framework",
+      "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+      "repo": "itsflownium/mercury-hermes-rust-rewrite",
+      "license": "MIT",
+      "stars": 244,
+      "language": "Rust",
+      "created": "2026-11-23",
+      "updated": "2026-12-26",
+      "forks": 32,
+      "open_issues": 84,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 61162,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイズ・メモリ等の数値はREADME掲載の作者側ベンチマーク。比較条件の詳細はREADME本文から確認できないため、独立実測とは扱わない。Hermesの公式リリースではなく独立コミュニティプロジェクト。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132687212470804569"
+      ],
+      "fetched_at": "2026-12-26T13:59:14.583226+00:00",
+      "path": "entries/agent-framework/itsflownium-mercury-hermes-rust-rewrite.md",
+      "summary": "Hermes向けのRust製デスクトップアプリ兼エージェントエンジン。READMEによると、チャットやツール承認、スキル、MCP、定期実行、Webhookなどのデスクトップ機能を備える。ウィンドウを閉じてもローカルのゲートウェイで作業を継続でき、再起動後に同じシェルへ再接続できるとしている。"
+    },
+    {
       "name": "Jev-Interaction",
       "genre": "agent-framework",
       "url": "https://github.com/native-bond-lab/Jev-Interaction",
@@ -40345,6 +40438,37 @@
       "fetched_at": "2026-12-10T12:27:47.365551+00:00",
       "path": "entries/agent-framework/peterfriese-system-one-foundation-models.md",
       "summary": "READMEによると、Swift 6でApple Foundation ModelsのLanguageModel、LanguageModelExecutor、@GenerableとSystem One decision modelsをつなぐブリッジです。READMEはオンデバイスCore ML、セルフホストHTTP、C"
+    },
+    {
+      "name": "MangaAgentsStudio-A（漫画制作キット）",
+      "genre": "agent-framework",
+      "url": "https://github.com/potechitakusan/MangaAgentsStudio-A",
+      "repo": "potechitakusan/MangaAgentsStudio-A",
+      "license": "MIT",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-12-22",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 86484,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2124137047426568557"
+      ],
+      "fetched_at": "2026-12-26T13:56:11.261743+00:00",
+      "path": "entries/agent-framework/potechitakusan-mangaagentsstudio-a.md",
+      "summary": "漫画の企画・字コンテ・ネーム、コマ割り設計、作品やページのレビュー、画像生成手段を使った作画、フキダシ・縦書き文字の組版、PNGプレビューを支援します。希望時にはレイヤー分けPSDの作成・検証にも対応するとREADMEに記載されています。動画での演出試作は任意機能です。"
     },
     {
       "name": "OpenDive",
@@ -43418,6 +43542,37 @@
       "summary": "READMEによると、Claude CodeとCodex向けのスキルとして、テーマまたは手持ちの資料から動画制作を進める。役割として調査、台本、音声、デザイン、3D制作、音響、品質確認を挙げ、調査結果の引用、台本の事実確認、音声の試聴、デザイン案の選択、実音声に合わせた粗編集を説明している。映像はコードで構築・レンダリ"
     },
     {
+      "name": "Grey2Art",
+      "genre": "agent-framework",
+      "url": "https://github.com/hbzheng0942/grey2art",
+      "repo": "hbzheng0942/grey2art",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-11-02",
+      "updated": "2026-11-03",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 73466,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132558744479564224"
+      ],
+      "fetched_at": "2026-12-26T13:57:18.583985+00:00",
+      "path": "entries/agent-framework/hbzheng0942-grey2art.md",
+      "summary": "READMEによると、Grey2ArtはCodex、Claude Code、WorkBuddy向けのAgent Skillです。既存のプレイ可能なグレーボックスから複数のアートスタイルのプロトタイプを作るほか、ゲームの brief や参考資料からグレーボックスを先に作る手順も案内します。GodotまたはUnityで編集"
+    },
+    {
       "name": "Hermes Super Agent",
       "genre": "agent-framework",
       "url": "https://github.com/JerryLiu369/hermes-super-agent",
@@ -43634,6 +43789,37 @@
       "fetched_at": "2026-11-29T03:34:32.821242+00:00",
       "path": "entries/agent-framework/beatapi-beatcmo.md",
       "summary": "Claude Code、Codex、Cursor、Gemini CLIなどのエージェント向けに、マーケティング調査・戦略策定・施策作成を行う29の専門CMOスキルと制御用の/start-hereを提供する。READMEではWeb検索、JavaScript描画ページの読み取り、SEOデータ取得、複数ソーシャルプラットフォ"
+    },
+    {
+      "name": "Hermes Quality Router",
+      "genre": "agent-framework",
+      "url": "https://github.com/JediPieHut/hermes-quality-router",
+      "repo": "JediPieHut/hermes-quality-router",
+      "license": "MIT",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-17",
+      "forks": 1,
+      "open_issues": 3,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 1222,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132687212470804569"
+      ],
+      "fetched_at": "2026-12-26T14:00:08.565584+00:00",
+      "path": "entries/agent-framework/jedipiehut-hermes-quality-router.md",
+      "summary": "Hermesの会話で、タスクの役割やモードに応じてサブエージェントへモデルを割り当てる。READMEでは9種類の役割、Auto・Everyday・Professional・Exceptionalの4モード、利用枠に応じた振り分け、フォールバック、デスクトップでの実行履歴表示などを説明している。"
     },
     {
       "name": "lampstand",
@@ -49636,6 +49822,24 @@
       ],
       "fetched_at": "2026-12-18T09:19:25.065891+00:00",
       "path": "articles/2026-11-07-author-antigravity.md"
+    },
+    {
+      "name": "Antigravityを他社AIから操作すると「垢BAN」？　注意点をGoogle Cloud日本法人に聞いた",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/20/2000003353/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の法人向けプランの扱いやGoogle担当者の発言は、記事が報じた取材内容として記載。第三者による独立検証は確認していない。法人利用も無制限に許容されるわけではなく、記事は組織管理者のポリシー等を条件としている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2124141064743465410"
+      ],
+      "fetched_at": "2026-12-26T13:51:16.376537+00:00",
+      "path": "articles/2026-11-20-author-antigravity-ai-ban-google-cloud.md"
     },
     {
       "name": "Any Model Suggestion for making seamless-loop gif",
@@ -81862,6 +82066,24 @@
       "path": "articles/2026-12-20-author-web.md"
     },
     {
+      "name": "海光信息发布新一代DCU产品“深算四号”，已向重点客户送样验证",
+      "genre": "article",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34697304",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・互換性・効率に関する内容は記事および海光信息の発表に基づく説明で、独立した実測や顧客検証結果は確認できない。記事では顧客向けサンプル提供とエコシステム適合の段階で、量産販売収入はまだないとしている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2132550495961293229"
+      ],
+      "fetched_at": "2026-12-26T13:56:33.620234+00:00",
+      "path": "articles/2026-12-14-author-dcu.md"
+    },
+    {
       "type": "article",
       "name": "海外版noteで日本語の知識を英語圏に販売するAI活用記事",
       "genre": "article",
@@ -110566,6 +110788,37 @@
       "fetched_at": "2026-12-24T11:20:00Z",
       "path": "entries/coding-agent/nitzangames-headless-game-balance.md",
       "summary": "固定seedと明示したプレイポリシーでゲームのheadless simulationを行い、勝敗、到達ステージ、スコアや資源などをrunごとに記録して、バランス変更の前後を比較するための手順を示す。ゲーム本体と同じゲームロジックをシミュレーターから呼び出すこと、seedをrun中に変更しないこと、率にはサンプル数とポリ"
+    },
+    {
+      "name": "Hermes Composer Predictions",
+      "genre": "coding-agent",
+      "url": "https://github.com/xuhuawork/hermes-composer-predictions",
+      "repo": "xuhuawork/hermes-composer-predictions",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-11-18",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 9696,
+      "archived": false,
+      "stars": 12,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132687212470804569"
+      ],
+      "fetched_at": "2026-12-26T14:00:05.522769+00:00",
+      "path": "entries/coding-agent/xuhuawork-hermes-composer-predictions.md",
+      "summary": "Hermes DesktopのPortal Composerに、会話の次に使える入力候補カードを表示するプラグイン。候補をクリックまたはEnterで編集可能な草稿に反映し、自動送信はしないとREADMEに記載。候補数、表示レイアウト、表示行数、起動方法、草稿への反映方法、言語設定などを変更できる。これらはREADMEの"
     },
     {
       "repo": "davekiss/mods",
@@ -146614,6 +146867,27 @@
       "summary": "地域別の出生データを使い、仮に生まれ直す場合の地域などを表示するオンラインシミュレーター。"
     },
     {
+      "name": "英语学习资源导航",
+      "genre": "link-inspiration",
+      "url": "https://en.knowledgefxg.com/",
+      "pricing": "unknown",
+      "pricing_detail": "サイト全体の料金表示を確認できず不明。掲載先ごとの料金条件は個別確認が必要。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト全体の利用料金と登録要否は確認できず不明。個々の掲載先には別途利用条件がある場合がある。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2132575856576897282"
+      ],
+      "fetched_at": "2026-12-26T13:57:34Z",
+      "path": "links/link-inspiration/en.knowledgefxg.com.md",
+      "summary": "英語学習に使えるウェブサイト、音声・動画、教材、練習ツールなどをカテゴリ別に探すためのリソースナビゲーション。"
+    },
+    {
       "name": "LocalSend",
       "genre": "link-service",
       "url": "https://github.com/localsend/localsend",
@@ -148678,6 +148952,25 @@
       "fetched_at": "2026-12-26T00:00:00Z",
       "path": "links/link-service/perq.sh-llm-api-free-tiers-and-signup-credits-compared-perq.md",
       "summary": "LLM・埋め込みAPIプロバイダーの無料枠、日次クォータ、新規登録クレジットを比較する一覧。ページは掲載オファーに申請不要と説明している。"
+    },
+    {
+      "name": "LLM Memory Calculator",
+      "genre": "link-service",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "pricing": "unknown",
+      "pricing_detail": "ページ上に計算器の料金情報は見当たらない。無料とは確認できず、料金は不明。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132656995199070434"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/sebastianraschka.com-llm-memory-calculator.md",
+      "summary": "LLM推論時のモデル重みとKVキャッシュのメモリ量を見積もり、GPUメモリ予算に合うモデルを探すためのブラウザー計算器。"
     },
     {
       "name": "LLM Router",
@@ -230685,6 +230978,37 @@
       "summary": "GameAnalyticsをGodotに接続するSDK。READMEのサンプルでは対応イベントの送信、ユーザーID、A/Bテスト情報、リモート設定の表示を説明している。進行イベントにはスコア付きの呼び出しもある。"
     },
     {
+      "name": "NostrFace",
+      "genre": "other",
+      "url": "https://github.com/nostrface/nostrface",
+      "repo": "nostrface/nostrface",
+      "license": "MIT",
+      "stars": 66,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-26",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23230,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・規模に関する記述はプロジェクト側の説明で、独立検証は未確認。投稿のモデル数・容量などの数値はREADMEの記載と異なるため採用していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2132590855018123701"
+      ],
+      "fetched_at": "2026-12-26T13:52:33.941647+00:00",
+      "path": "entries/other/nostrface-nostrface.md",
+      "summary": "Nostr上でAIモデル、データセット、静的Spacesを発見・検証し、BitTorrentを中心にP2P配布するためのレイヤーを提供するとREADMEは説明している。Schnorr署名付きマニフェストやファイル単位のSHA-256検証を掲げ、TypeScript版CLIのほかRust版・Go版CLIにも言及している。"
+    },
+    {
       "name": "Varda VJ",
       "genre": "other",
       "url": "https://github.com/im-knots/varda",
@@ -250449,6 +250773,37 @@
       "summary": "JavaScript製のインメモリ全文検索エンジン。完全一致、prefix検索、fuzzy検索、フィールドのboost、検索候補の提示、検索結果のランキングに対応し、文書の追加・削除ができる。READMEではNode.jsとブラウザーで利用でき、ローカルメモリ上のインデックスによりオフライン動作とネットワーク遅延のない"
     },
     {
+      "name": "AutoRAG",
+      "genre": "rag",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "repo": "Marker-Inc-Korea/AutoRAG",
+      "license": "Apache-2.0",
+      "stars": 6085,
+      "language": "TypeScript",
+      "created": "2024-01-10",
+      "updated": "2026-12-26",
+      "forks": 576,
+      "open_issues": 159,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 116308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたベンチマーク結果と性能効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132546216705593789"
+      ],
+      "fetched_at": "2026-12-26T13:57:09.196098+00:00",
+      "path": "entries/rag/marker-inc-korea-autorag.md",
+      "summary": "READMEでは、PDF、Office/HWP文書、音声・動画、メール、チャット、コーディングセッションなどをローカルで検索するRAGツールとして説明されている。単独利用のほか、Claude Code、OpenCode、Codex、Cursor、Gemini CLIなどやMCPクライアントへの接続を案内している。検索履"
+    },
+    {
       "name": "Smart Connections",
       "genre": "rag",
       "url": "https://github.com/brianpetro/obsidian-smart-connections",
@@ -268491,6 +268846,37 @@
       "fetched_at": "2026-11-10T12:48:23Z",
       "path": "entries/video-gen/1weiho-skills.md",
       "summary": "製品UIの斜めからの接写、浅い被写界深度、緩やかなカメラ移動、操作に合わせたカットを、告知動画の分鏡に落とし込む。同じ画づくりをヒーロー画像やSNSカードにも応用できる。 [README](https://raw.githubusercontent.com/1weiho/skills/main/README.md)"
+    },
+    {
+      "name": "TaoMate-FVSR",
+      "genre": "video-gen",
+      "url": "https://github.com/TaoLiveAIGC/TaoMate-FVSR",
+      "repo": "TaoLiveAIGC/TaoMate-FVSR",
+      "license": "Apache-2.0",
+      "stars": 232,
+      "language": "Python",
+      "created": "2026-11-02",
+      "updated": "2026-12-12",
+      "forks": 25,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 1102247,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるLinux＋H20での実行条件、約14.975 GiBのVRAM使用量、Windowsおよび16 GB GPUの検証状況、ComfyUIのノード数と中国語ガイドの内容は、確認できたREADME本文では裏付けられない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/haishenling/status/2136669291877433457"
+      ],
+      "fetched_at": "2026-12-26T13:59:57.054768+00:00",
+      "path": "entries/video-gen/taoliveaigc-taomate-fvsr.md",
+      "summary": "READMEによると、音声・まばらな視覚参照・生成済みフレーム履歴を条件に顔動画を復元する。元の音声を使った復元に加えて、差し替えた音声に合わせた口元の映像生成に対応すると説明されている。全動画向けの処理はDWPoseによるクロップ、顔復元、色・マスクのブレンド、元画面への合成で構成される。"
     },
     {
       "name": "YTB Edit Kit",
