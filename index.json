@@ -1,5 +1,5 @@
 {
-  "count": 10736,
+  "count": 10756,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23532,6 +23532,24 @@
       "path": "articles/2026-12-26-author-claude-opus-5.6-blender-dune-4.md"
     },
     {
+      "name": "CoRelate: Coordinated Human-Object Motion Synthesis through Interaction Relations",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.25166",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の評価結果は著者らの報告であり、独立した再現・検証は確認していない。実用時の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124382367997476894"
+      ],
+      "fetched_at": "2026-12-26T20:48:28.539579+00:00",
+      "path": "articles/2026-11-18-author-corelate-coordinated-human-object-motion-synthesis-through-interaction-relations.md"
+    },
+    {
       "name": "CodexとC++で原画から3Dアバターを作る手順の紹介",
       "genre": "3d-motion",
       "url": "https://x.com/tetumemo/status/2132294526291296346",
@@ -25409,6 +25427,24 @@
       "fetched_at": "2026-11-07T10:59:19Z",
       "path": "links/3d-motion/sandflow.ai-sand3d-sand3d.md",
       "summary": "3D 形状を「部品ごとの短い Python プログラム」として記述するためのライブラリ。座標を手計算せず、名前付きの部品・辺・面を操作するので、LLM が数百トークンで物体を書き、人間がそのまま読める。"
+    },
+    {
+      "name": "SceneAnything: 単一動画から編集可能なBlenderシーンを構成するエージェント方式",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.25340",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は論文著者による報告で、独立実測ではありません。新規視点の比較指標は元動画への内容類似度であり、未観測形状の正確さを測るものではありません。ハーネス、エージェント指示、ライブラリ、シーンは論文で公開予定とされており、配布済みとは確認できません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124374820737470684"
+      ],
+      "fetched_at": "2026-12-26T20:36:50.821028+00:00",
+      "path": "articles/2026-11-19-author-sceneanything-blender.md"
     },
     {
       "name": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
@@ -42964,6 +43000,37 @@
       "summary": "音声・CLI・RaycastからmacOS操作を実行する。ローカル文法、アクセシビリティ、Spotlight、Apple Vision OCRを段階的に利用し、複雑な視覚タスクではモデルに処理を引き継ぐ。操作の取り消し、画面監視、Tailscale経由のiPhone操作も説明されている。"
     },
     {
+      "name": "Sprite Style Transfer",
+      "genre": "agent-framework",
+      "url": "https://github.com/hunmer/sprite-style-transfer",
+      "repo": "hunmer/sprite-style-transfer",
+      "license": "unknown",
+      "stars": 74,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 2266,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「11種全通過」やモデル比較、精度に関する記述は作者による報告で、独立検証は確認できていない。GitHub API上のライセンス情報はunknownだが、README末尾にはMITと記載されているため、リポジトリのライセンス登録状況は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132309350781948362"
+      ],
+      "fetched_at": "2026-12-26T20:38:56.249526+00:00",
+      "path": "entries/agent-framework/hunmer-sprite-style-transfer.md",
+      "summary": "既存の複数キャラクター入りスプライトシートを画風参照に使い、キャラクター画像をその画風へ移す手順を提供する。READMEでは、空き枠を使う方法と、既存キャラクターの輪郭・平塗り色をガイドにする方法を説明している。画像の前処理、生成、枠の切り抜き、透明PNG化を行うスクリプトとプロンプトテンプレートが含まれる。オプション"
+    },
+    {
       "name": "multiBot",
       "genre": "agent-framework",
       "url": "https://github.com/simo255/multiBot",
@@ -50610,6 +50677,24 @@
     {
       "name": "API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします",
       "genre": "article",
+      "url": "https://x.com/i/article/2132041252593909760",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "5分32秒の生成例、Tasks上での動作、処理速度や追加料金の条件は記事著者の報告であり、独立確認していない。専用スキル本体と詳細レシピは有料エリア。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132314414540038452"
+      ],
+      "fetched_at": "2026-12-26T20:34:48.734467+00:00",
+      "path": "articles/2026-12-17-author-api-5-gemini-tasks-notebook-0-c28231050f8207b2.md"
+    },
+    {
+      "name": "API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします",
+      "genre": "article",
       "url": "https://x.com/tetumemo/status/2131314250203451731",
       "published": "2026-12-17",
       "flags": [
@@ -58024,6 +58109,24 @@
       ],
       "fetched_at": "2026-12-26T16:37:05.557008+00:00",
       "path": "articles/2026-12-14-author-deepseek-computer-use.md"
+    },
+    {
+      "name": "DeepSeek Harnessで複数エージェントを使った3Dボクセルゲーム制作の報告",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2132296021891784958",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "並列数、コンテキスト長、速度、トークン量、GPU、Swift Q8の動作、制作結果は投稿者の報告で、独立確認されていません。確認したDeepSeek Harness公式READMEは現行のAgent Team機能を説明していますが、投稿のAGENT.md・/plan手順や記載の数値は裏付けていません。記載手順の実用性・再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132296021891784958"
+      ],
+      "fetched_at": "2026-12-26T20:42:43.582581+00:00",
+      "path": "articles/2026-12-14-author-deepseek-harness-3d.md"
     },
     {
       "name": "DeepSeek Opens Its App Tools to API Users",
@@ -73548,6 +73651,24 @@
       ],
       "fetched_at": "2026-11-29T09:23:55.075212+00:00",
       "path": "articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md"
+    },
+    {
+      "name": "Qwen4 35B A3B Q8とDeepseek Harnessで作ったボクセル作品の構成・所感",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yj20zc/built_with_qwen_4_35ba3b_q8_took_an_afternoon_and/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の報告にあるハードウェア構成の詳細や再現手順は本文で確認できず、速度・コンテキスト値・自律動作の独立検証もない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132296022776754320"
+      ],
+      "fetched_at": "2026-12-26T20:45:28.701413+00:00",
+      "path": "articles/2026-12-12-author-qwen4-35b-a3b-q8-deepseek-harness.md"
     },
     {
       "name": "Qwen4 35BのMTP更新を勧める投稿",
@@ -123013,6 +123134,35 @@
       "summary": "2枚の画像を比較し、差分ピクセル数を返して差分画像を書き出すJavaScriptライブラリ。READMEではアンチエイリアス検出、知覚的な色差、差分を局所領域ごとに数えるwindowSizeオプションが説明されている。CLIではPNG画像を比較できる。"
     },
     {
+      "name": "Future AGI",
+      "genre": "eval",
+      "url": "https://github.com/future-agi/future-agi",
+      "repo": "future-agi/future-agi",
+      "license": "Apache-2.0",
+      "stars": 6398,
+      "language": "Python",
+      "created": "2026-04-23",
+      "updated": "2026-12-26",
+      "forks": 798,
+      "open_issues": 1154,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1392646,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136912431771418895"
+      ],
+      "fetched_at": "2026-12-26T20:38:11.042615+00:00",
+      "path": "entries/eval/future-agi-future-agi.md",
+      "summary": "READMEでは、エージェントの実行トレース、評価、シミュレーション、プロンプト最適化、ゲートウェイとガードレールを提供すると説明している。トレースやデータセットを共有して各機能を組み合わせる構成も記載されている。"
+    },
+    {
       "name": "Dubias",
       "genre": "eval",
       "url": "https://github.com/Ikaleio/dubias",
@@ -124572,6 +124722,37 @@
       "fetched_at": "2026-12-25T20:04:11.388841+00:00",
       "path": "entries/eval/effl-lab-weight-space-programming.md",
       "summary": "LLMが重みを手書きしてモデルを構成するweight-space programming（WSP）の研究コード。ARCタスク用のモデル構築・実行・採点、サンドボックス、ベースライン、公開済みモデル例を含む。"
+    },
+    {
+      "name": "auto-hillclimb",
+      "genre": "eval",
+      "url": "https://github.com/interstellarninja/auto-hillclimb",
+      "repo": "interstellarninja/auto-hillclimb",
+      "license": "MIT",
+      "stars": 64,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-15",
+      "forks": 7,
+      "open_issues": 5,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 64,
+      "size_kb": 2846,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のHermes実験は18件の小規模タスクによる作者側のデモで、一般的な性能向上を示すベンチマークではない。実験結果や各連携先の実運用条件は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2132305072444899740"
+      ],
+      "fetched_at": "2026-12-26T20:39:13.663297+00:00",
+      "path": "entries/eval/interstellarninja-auto-hillclimb.md",
+      "summary": "エージェントハーネスを対象に、提案者が作った変更案を評価し、基準を超えた場合に保持候補とする反復最適化ループを提供する。対象は指示、ツール説明、設定、コードなど。ケースセットを実行前に固定してハッシュ化し、変更前のハーネスを2回評価してノイズを測定する。各変更案を変更なしの対照と比較し、探索に使っていないケースでも勝者"
     },
     {
       "name": "CS329Z Assignment 2: Building an Evaluation Task",
@@ -152761,6 +152942,37 @@
       "summary": "公式READMEによると、同梱の精选库から抖音事例を業界・形式・再生数・いいね数・投稿日で絞り込み、リンクや共有文を入力して作品を保存し、商品・対象客層・転換目標をもとに改編指令を作成できます。改編指令のコピーは動画ファイルを生成しません。README記載の2026-12-21公開スナップショットは91事例、17業界、"
     },
     {
+      "name": "Scene",
+      "genre": "link-inspiration",
+      "url": "https://github.com/p10node/scene",
+      "repo": "p10node/scene",
+      "license": "MIT",
+      "stars": 35,
+      "language": "TypeScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-13",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 7279,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の内容には人による出典との行単位照合がなく、READMEも誤りが残ると明記している。記事の正確性には未確認の点がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132294510998892870"
+      ],
+      "fetched_at": "2026-12-26T20:44:02.065233+00:00",
+      "path": "entries/link-inspiration/p10node-scene.md",
+      "summary": "映画技法158項目を、再生可能なシミュレーションと記事で参照できる。記事には技法の説明、使う理由、手順、よくある失敗、映画の例、歴史が含まれる。カメララボでは焦点距離・距離・高さを調整し、できたショットサイズ・角度・レンズを確認できる。観客に感じさせたいこと22項目から関連技法を探す機能や、映画技法の年表・検索もある。"
+    },
+    {
       "name": "Awesome AI Drama",
       "genre": "link-inspiration",
       "url": "https://github.com/DU8866-nice/awesome-ai-drama",
@@ -161070,6 +161282,37 @@
       "summary": "公式READMEによると、KelvinはKiCad 10プロジェクトを開いて保存するオープンソースのPCBエディタです。回路図、基板、Gerber、3Dなどのビューを備え、MCPサーバーとして接続すると、エージェントがプロジェクトを開き、編集操作を行い、チェックやレンダリングを実行できます。これらはREADMEに記載さ"
     },
     {
+      "name": "Audio Studio MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/kanaworksai-hue/audio-studio-mcp",
+      "repo": "kanaworksai-hue/audio-studio-mcp",
+      "license": "MIT",
+      "stars": 777,
+      "language": "Python",
+      "created": "2026-10-18",
+      "updated": "2026-12-11",
+      "forks": 62,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 74,
+      "size_kb": 27564,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・生成結果の評価はリポジトリ作者の説明です。独立した性能検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132302086746558548"
+      ],
+      "fetched_at": "2026-12-26T20:42:03.777522+00:00",
+      "path": "entries/mcp-server/kanaworksai-hue-audio-studio-mcp.md",
+      "summary": "READMEによると、Claude Code、Claude Desktop、CursorなどのMCPクライアントから、Stable Audio 3を使ったBGM・効果音の生成、音声の再スタイル、範囲再生成、延長、ループ処理、フェード、ラウドネス調整、WAV・OGG・FLAC形式への書き出しを行えます。オプションのYuE"
+    },
+    {
       "name": "crawlseo",
       "genre": "mcp-server",
       "url": "https://github.com/crawlseo/crawlseo",
@@ -168334,6 +168577,37 @@
       "fetched_at": "2026-12-25T19:45:54.698786+00:00",
       "path": "entries/model-serving/flashinfer-ai-flashinfer.md",
       "summary": "Attention、GEMM、MoE向けの統一APIと複数バックエンドを提供します。READMEはprefill・decode・混合バッチ向けの最適化、KV cache対応、量子化演算、samplingなどを機能として説明しています。対応GPUでも機能ごとに対応状況が異なるとREADMEに注記があります。"
+    },
+    {
+      "name": "apfel",
+      "genre": "model-serving",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "repo": "Arthur-Ficial/apfel",
+      "license": "MIT",
+      "stars": 6681,
+      "language": "Swift",
+      "created": "2026-03-24",
+      "updated": "2026-12-13",
+      "forks": 256,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 88,
+      "size_kb": 8502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はmacOS 27で8Kコンテキストと述べるが、READMEでは8192トークン窓の条件をmacOS 27、M3以降、12GB以上としている。M1/M2およびmacOS 26は4096トークン。 投稿はmacOS 27で8Kコンテキストと述べていますが、READMEによると8192トークン窓はmacOS 27かつM3以降・メモリ12GB以上の場合です。M1/M2およびmacOS 26では4096トークンです。約3Bというモデル規模と、投稿記載の localhost:11434/v1 という具体的なエンドポイントは、提示されたREADME本文では確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/BlockInsight214/status/2124375069610897728"
+      ],
+      "fetched_at": "2026-12-26T20:38:27.305300+00:00",
+      "path": "entries/model-serving/arthur-ficial-apfel.md",
+      "summary": "Apple Foundation ModelsをUNIXコマンドとローカルのOpenAI互換サーバーとして利用できる。READMEには、MCPツール呼び出し、ファイル入力、PDF・画像のテキスト抽出とOCR、JSON出力およびスキーマ指定出力が記載されている。推論はオンデバイスで行うとREADMEが説明している。"
     },
     {
       "name": "Weave Router",
@@ -213144,6 +213418,37 @@
       "summary": "React NativeアプリにMapboxマップを組み込むライブラリ。READMEにはMapView、カメラ制御、ユーザー位置、地形・大気、ベクター・図形・ラスターソース、シンボル・ヒートマップなどのレイヤー、オフライン管理、スナップショット管理が記載されています。"
     },
     {
+      "name": "CPUI",
+      "genre": "other",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "repo": "DEEIX-AI/cpui",
+      "license": "Apache-2.0",
+      "stars": 2915,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "updated": "2026-12-26",
+      "forks": 176,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5374,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のメモリ使用量、実行ファイルサイズ、描画速度はプロジェクト側の説明であり、独立した実測値としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132302931429134372"
+      ],
+      "fetched_at": "2026-12-26T20:40:09.327821+00:00",
+      "path": "entries/other/deeix-ai-cpui.md",
+      "summary": "Rustのデスクトップアプリ向けUIフレームワーク。CPUで描画し、GPUやブラウザー／スクリプトランタイムを必要としないとREADMEに記載されています。40種類以上のウィジェットを含みます。"
+    },
+    {
       "name": "Spider",
       "genre": "other",
       "url": "https://github.com/spider-rs/spider",
@@ -216436,6 +216741,37 @@
       "summary": "実アプリに対する操作をさまざまな順序で実行し、各ステップで不変条件を確認するテストツール。並行実行や非同期タスクの順序制御、TypeScript・Rust・Swiftのプロパティベーステスト、失敗ケースの縮小、リプレイ、実行記録の閲覧をREADMEが説明している。"
     },
     {
+      "name": "Machine Learning Visualized",
+      "genre": "other",
+      "url": "https://github.com/gavinkhung/machine-learning-visualized",
+      "repo": "gavinkhung/machine-learning-visualized",
+      "license": "MIT",
+      "stars": 2179,
+      "language": "TeX",
+      "created": "2025-03-15",
+      "updated": "2026-08-19",
+      "forks": 209,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19148,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、各アルゴリズムのノートブックは別リポジトリにあり、このリポジトリには含まれない。投稿が述べる学習過程の可視化や収束の説明はREADME上の記述であり、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132305072507990249"
+      ],
+      "fetched_at": "2026-12-26T20:39:37.200534+00:00",
+      "path": "entries/other/gavinkhung-machine-learning-visualized.md",
+      "summary": "機械学習アルゴリズムのノートブックを集めたJupyter Bookを構成してビルドできる。READMEによると、ノートブックの出力には学習中のアルゴリズム可視化が含まれ、Marimo製の対話型ノートブックでは重みが損失関数に与える影響を確認できる。各アルゴリズムのノートブックは別のGitHubリポジトリで管理され、この"
+    },
+    {
       "name": "Spot Micro Quadruped Project",
       "genre": "other",
       "url": "https://github.com/mike4192/spotMicro",
@@ -218880,6 +219216,37 @@
       "summary": "READMEによると、ブラウザー向けの2D RPGとMMORPGをTypeScriptで開発できます。マップ、イベント、会話、アイテム、スキル、戦闘、セーブ・ロード、GUI、マルチプレイヤー同期などを備え、単独プレイとMMORPGを同じコードで構成できます。"
     },
     {
+      "name": "Pokémon Polished Crystal",
+      "genre": "other",
+      "url": "https://github.com/Rangi42/polishedcrystal",
+      "repo": "Rangi42/polishedcrystal",
+      "license": "unknown",
+      "stars": 1714,
+      "language": "Assembly",
+      "created": "2017-05-24",
+      "updated": "2026-12-25",
+      "forks": 350,
+      "open_issues": 158,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 93100,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能は作者による説明で、独立した動作確認はしていない。ライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124374821932810603"
+      ],
+      "fetched_at": "2026-12-26T20:37:14.591407+00:00",
+      "path": "entries/other/rangi42-polishedcrystal.md",
+      "summary": "Pokémon Crystal を基にしたカスタムゲーム。READMEでは、391種のユニークなポケモン、73種の新しいわざ（faithful版では72種）、フェアリータイプ、物理・特殊分離、性格、特性、無制限のわざマシン、ランニングシューズ、連続むしよけ、ジムリーダー再戦などが紹介されている。最新公式リリースとしてv"
+    },
+    {
       "name": "ShipFree V2",
       "genre": "other",
       "url": "https://github.com/revokslab/ShipFree",
@@ -219587,6 +219954,37 @@
       "fetched_at": "2026-11-22T13:14:38.117173+00:00",
       "path": "entries/other/woniuniuniu-dsh-media-desk.md",
       "summary": "DeepSeek Harnessのサイドバーで使うコンテンツ制作ワークスペース。アイデアから口播スクリプト、タイトル、動画カバー、挿絵、6コマ分镜を作成し、会話で編集できます。コンテンツの予定管理、投稿後のデータ振り返り、スタイル設定にも対応するとREADMEは説明しています。画像生成には対応する画像APIまたはDee"
+    },
+    {
+      "name": "OpenOSC",
+      "genre": "other",
+      "url": "https://github.com/bve/OpenOSC",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中のファームウェアを自己責任で導入するよう記載。USB端子は測定入力とグラウンドを共有するため、PC接続前にUSB precautionsを読むよう案内している。機器上での独立した動作確認は未実施。",
+      "repo": "bve/OpenOSC",
+      "stars": 1630,
+      "forks": 156,
+      "open_issues": 23,
+      "size_kb": 21680,
+      "language": "C++",
+      "created": "2026-11-13",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132300233682153510"
+      ],
+      "fetched_at": "2026-12-26T20:41:55.920794+00:00",
+      "path": "entries/other/bve-openosc.md",
+      "summary": "ZT703S・ZT706S向けのオープンソースファームウェア。2チャンネルのオシロスコープ、プロトコルデコーダ、マルチメーター、信号発生器、USB経由のSCPIリモート制御などをREADMEが案内している。"
     },
     {
       "name": "openblack",
@@ -251643,6 +252041,30 @@
       "summary": "テキストと画像を入力し、テキストを出力する事前学習済みマルチモーダル基盤モデル。提供者は研究、ファインチューニング、非アシスタント型のペルソナ作成、中間学習・事後学習手法の実験、解釈可能性研究、基盤モデルの挙動探索などを用途例として挙げている。Tinker上ではLoRAファインチューニングと補完サンプリングを利用できる"
     },
     {
+      "name": "Inkling 2 Mini GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF",
+      "model": "ggml-org/Inkling-2-Mini-GGUF",
+      "license": "Apache-2.0（元モデルの公式カードに記載。GGUF配布ページに個別ライセンス表記は確認できず）",
+      "downloads": 636803,
+      "likes": 105,
+      "created": "2026-11-20",
+      "updated": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要メモリはファイルサイズだけでは確定できず、実行環境や設定に依存します。日本語を含む個別言語の対応範囲は公式モデルカードで特定されていません。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124355954854551821"
+      ],
+      "fetched_at": "2026-12-26T20:48:51Z",
+      "path": "models/other/ggml-org-inkling-2-mini-gguf.md",
+      "summary": "Inkling 2 MiniのGGUF量子化版をローカル推論環境で利用できます。元モデルはテキストと画像を入力し、テキストを生成するマルチモーダルモデルです。GGUF配布ページにはBF16、Q8_0、NVFP4、IQ4_NLのファイルとビジョンエンコーダーが掲載されています。"
+    },
+    {
       "name": "Inkling 2 Mini Uncensored",
       "genre": "other",
       "url": "https://huggingface.co/OpenUncensored/Inkling-2-Mini-Uncensored",
@@ -271917,6 +272339,37 @@
       "summary": "CPUで音声を文字起こしする小型ASRモデル。作者によると約5.9 MBで、7種類の英語テストセットの平均WER 11.34%、CER 6.30%。別配布の言語モデル付き版ではWER 10.67%、CER 6.15%と報告されている。"
     },
     {
+      "name": "on-device-voice",
+      "genre": "tts-audio",
+      "url": "https://github.com/RahulGopathi/on-device-voice",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語対応はREADMEで確認できない。投稿の「インターネットに接続せず」は実行時についての説明と読めるが、初回セットアップではモデルをダウンロードするためインターネット接続が必要。",
+      "repo": "RahulGopathi/on-device-voice",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 4983,
+      "language": "Swift",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132308344098660652"
+      ],
+      "fetched_at": "2026-12-26T20:38:50.508554+00:00",
+      "path": "entries/tts-audio/rahulgopathi-on-device-voice.md",
+      "summary": "READMEではAmphionLive-1.0 1.7Bを、話している間も聞き続け、相づちには会話を続け、割り込みがあると停止するfull-duplex音声モデルとして紹介している。iPhone Air（12 GB）で短時間の会話が動作したとの記載がある。これはREADMEの説明であり、独立した実測ではない。"
+    },
+    {
       "type": "model",
       "name": "openbmb/VoxCPM2",
       "genre": "tts-audio",
@@ -284888,6 +285341,37 @@
       "summary": "参照動画からRAFTで光学フローを推定するか、事前計算したフロー場を入力して、FlowHouseholder変換で時間的に相関した初期ノイズを生成し、LoRAを適用したCogVideoX-5B-I2Vで動きに沿う動画を生成します。READMEの出力仕様は49フレーム、480×720、8 fpsです。"
     },
     {
+      "name": "ComfyUI-PTD-Compact",
+      "genre": "video-gen",
+      "url": "https://github.com/Nynxz/ComfyUI-PTD-Compact",
+      "repo": "Nynxz/ComfyUI-PTD-Compact",
+      "license": "Apache-2.0",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-10-22",
+      "updated": "2026-10-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 109,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "INT8化による誤差・ファイルサイズ、速度向上、bit一致、プルーニング精度などの数値や性能・品質に関する記述はREADMEにある作者側の報告で、ここでは独立実測していません。SelfLiftについてREADME自身が低解像度で学習されていないモデルを使う速度実験とし、同一seedで通常PTDと比較するよう記載しています。アダプター重みとMiniMax-H3には本リポジトリとは別のライセンスがあるとREADMEにありますが、各モデルリポジトリの条件は未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/superfang119/status/2124355084280852773"
+      ],
+      "fetched_at": "2026-12-26T20:39:58.290307+00:00",
+      "path": "entries/video-gen/nynxz-comfyui-ptd-compact.md",
+      "summary": "ComfyUI用のMiniMax-H3 PTDアダプター向けLoader、Sampler、Sigmasノードを提供します。READMEに記載された対応アダプターはEPFL FL2VAの4/6ステップ、Taobao Content AI Ref2VAの4/8ステップとRefAsymOPD Ref2VAの8ステップで、BF"
+    },
+    {
       "name": "Physics Repair",
       "genre": "video-gen",
       "url": "https://github.com/gokayfem/physics-repair",
@@ -285684,6 +286168,37 @@
       "fetched_at": "2026-11-29T14:17:55.410062+00:00",
       "path": "entries/video-gen/yangjili6-video-understanding-kit.md",
       "summary": "動画を時間情報付きフレーム、ショット時間線、最大6フレームのグリッド、字幕領域の画像帯として整理し、index.jsonやpages.jsonとともに出力する。任意で内蔵ソフト字幕を抽出し、ローカル音声認識を実行できる。硬字幕はOCRせず画像帯として出力する。"
+    },
+    {
+      "name": "Video-Gen",
+      "genre": "video-gen",
+      "url": "https://github.com/AltanEsmer/Video-Gen",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAstra 6.3のバージョン表記はREADMEで確認できません。READMEは別途、最初の10秒・720p・無音のSwift fixtureと、Astra 6.3によるタイムライン作成を記述していますが、投稿のデモがそのfixtureかは特定できません。README記載の機能・実行結果は独立実測として扱っていません。",
+      "repo": "AltanEsmer/Video-Gen",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 9,
+      "size_kb": 13374,
+      "language": "Shell",
+      "created": "2026-12-11",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132286957535273202"
+      ],
+      "fetched_at": "2026-12-26T20:48:14.958188+00:00",
+      "path": "entries/video-gen/altanesmer-video-gen.md",
+      "summary": "briefをモーショングラフィックスやスタイライズされた3D映像にするmacOS向けツールです。JSONタイムラインには各ビートのタイトル、秒単位の長さ、モーションを設定でき、タイミングを編集してローカルレンダリングできます。READMEには10秒・720p・無音のSwift fixtureも案内されています。"
     },
     {
       "name": "AI Voice Comic Maker",
@@ -288250,6 +288765,30 @@
       "fetched_at": "2026-12-26T10:09:21.637699+00:00",
       "path": "models/video-gen/modelslab-minimax-h3-looped.md",
       "summary": "開発元のREADMEは、テキストから動画と32 kHzステレオ音声を生成し、任意の静止画を起点にした動画生成もできると説明しています。lock_first_frame による先頭フレーム固定オプションも記載されています。これらの機能・効果は開発元の説明です。"
+    },
+    {
+      "name": "MiniMax-H3-PTD-LoRAs",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/nynxz/MiniMax-H3-PTD-LoRAs",
+      "model": "nynxz/MiniMax-H3-PTD-LoRAs",
+      "license": "other",
+      "downloads": 0,
+      "likes": 7,
+      "created": "2026-10-20",
+      "updated": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MiniMax H3 Community License Agreementの適用地域には制限があり、配布ページではEU、英国、韓国、米国を除外している。利用前にライセンス本文と地域条件を確認すること。速度・品質に関する主張は配布者の記載で、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/superfang119/status/2124355084280852773"
+      ],
+      "fetched_at": "2026-12-26T20:39:24Z",
+      "path": "models/video-gen/nynxz-minimax-h3-ptd-loras.md",
+      "summary": "MiniMax-H3向けPTD（Per-Timestep Distillation）アダプターをComfyUIで使うための配布物。配布ページにはEPFL由来の4・6ステップ版と、Ref2VA系の4・8ステップ版などが掲載され、BF16およびINT8形式を含む。配布者はINT8版のサイズ縮小やアダプター誤差を説明している"
     },
     {
       "name": "Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
