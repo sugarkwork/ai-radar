@@ -1,5 +1,5 @@
 {
-  "count": 9391,
+  "count": 9411,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21380,6 +21380,28 @@
       "source_post": "https://x.com/tokufxug/status/2118171681437175920",
       "path": "links/3d-motion/gracia.ai-gracia-gracia-ai.md",
       "summary": "同期済みのマルチカメラ実写素材から、自由視点で見られる4D（3DGS＋時間軸）表現を作り、Web・VR・エンジン上で再生するための商用プラットフォーム。"
+    },
+    {
+      "name": "Grog3D",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/facebook/grog3d",
+      "model": "facebook/grog3d",
+      "license": "fair-noncommercial-research-license",
+      "downloads": 1467,
+      "likes": 580,
+      "created": "2026-11-26",
+      "updated": "2026-12-11",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133147624618525123"
+      ],
+      "fetched_at": "2026-12-26T03:19:49Z",
+      "path": "models/3d-motion/facebook-grog3d.md",
+      "summary": "1枚以上の未姿勢推定RGB画像、または動画フレームからシーンメッシュを生成する。出力はPLY。オプションの--textureではbase colour・metallic・roughnessを含むPBRテクスチャを生成し、GLBとして出力できる。公式モデルカードによると、VGGT-Ωが入力画像から点群とカメラを推定し、そ"
     },
     {
       "name": "HI3D 3.0 (Twinkle3D): Object-specific 3D Asset Generation with High Resolution",
@@ -44552,6 +44574,24 @@
       "path": "articles/2026-11-13-author-artex-and-beyond-ai-enabled-penetration-testing-platforms.md"
     },
     {
+      "name": "ASCS Cloud Free tier guide",
+      "genre": "article",
+      "url": "https://cloud.ascsonoway.com/docs/free-tier/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未検証。記載内容の実用性・再現性は独立確認していない。公式ドキュメントは、実際の表示と内容が異なる場合は実際の表示を優先するよう案内している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/wflbb9myy/status/2136522364674506847"
+      ],
+      "fetched_at": "2026-12-26T03:21:12.568627+00:00",
+      "path": "articles/2026-12-17-author-ascs-cloud-free-tier-guide.md"
+    },
+    {
       "name": "ASU Open Sources Open4DGS for Genlock-Free 4D Gaussian Splatting",
       "genre": "article",
       "url": "https://radiancefields.com/asu-open-sources-open4dgs-for-genlock-free-4d-gaussian-splatting",
@@ -48000,6 +48040,24 @@
       "path": "articles/2026-12-23-author-cve-2026-158145-panabit-smart-application-gateway-9769e76348.md"
     },
     {
+      "name": "CVE-2026-158540: Tenda AC8 setWizard stack-based overflow",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158540",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録の説明と評価はCNAのVulDBによる登録内容。修正版や対策方法は記録に示されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:31:14.733726+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-158540-tenda-ac8-setwizard-stack-based-overflow-139e999ae4.md"
+    },
+    {
       "name": "CVE-2026-158923: Mitel MiCollab／MiVB SVIのコマンドインジェクション",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158923",
@@ -48136,6 +48194,40 @@
       ],
       "fetched_at": "2026-12-25T09:47:30.292612+00:00",
       "path": "articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md"
+    },
+    {
+      "name": "CVE-2026-159562: Argo CDのシンボリックリンク経由のコマンド実行",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159562",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録の説明はCNAのVulnCheckによる登録内容。Argo CD公式アドバイザリは修正と影響の詳細を掲載するが、同アドバイザリの公開日表示は2026-12-15で、CVE記録の公開日とは異なる。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:30:37.498876+00:00",
+      "path": "articles/2026-12-24-author-cve-2026-159562-argo-cd-bd85b9aa6e.md"
+    },
+    {
+      "name": "CVE-2026-159564：Argo CDの引数注入脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159564",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:30:38.398191+00:00",
+      "path": "articles/2026-12-24-author-cve-2026-159564-argo-cd-fff39510f1.md"
     },
     {
       "name": "CVE-2026-159651: anacron のローカルコード実行バックドア",
@@ -49725,6 +49817,22 @@
       "path": "articles/2026-12-07-author-cohere-transcribe-2-web.md"
     },
     {
+      "name": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "genre": "article",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136466389334741243"
+      ],
+      "fetched_at": "2026-12-26T03:25:57.593462+00:00",
+      "path": "articles/2026-12-23-author-cohere-and-aleph-alpha-complete-business-combination-creating-a-global-sovereign.md"
+    },
+    {
       "name": "Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation",
       "genre": "article",
       "url": "https://hongcanguo.github.io/Cola2/",
@@ -51240,6 +51348,24 @@
       ],
       "fetched_at": "2026-12-16T00:41:50.381432+00:00",
       "path": "articles/2026-12-13-author-dust-small-open-models-that-write-3d-assets-as-code.md"
+    },
+    {
+      "name": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "genre": "article",
+      "url": "https://krro.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "裁判所の判断内容はReuters記事の報道に基づく。裁判所の一次資料は今回確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136466389334741243"
+      ],
+      "fetched_at": "2026-12-26T03:25:52.889606+00:00",
+      "path": "articles/2026-12-24-author-dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands.md"
     },
     {
       "name": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
@@ -57284,6 +57410,24 @@
       "path": "articles/2026-12-15-author-jpyc-ai-x402.md"
     },
     {
+      "name": "JVN#42431444：JPKI利用者ソフト for Androidの許可リスト設定不備",
+      "genre": "article",
+      "url": "https://jvn.jp/en/jp/JVN42431444/index.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JVNは修正済みの最新バージョンへの更新を案内していますが、このページには修正版の具体的なバージョン番号は記載されていません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:30:13.952133+00:00",
+      "path": "articles/2026-12-25-author-jvn-42431444-jpki-for-android.md"
+    },
+    {
       "name": "JVN#57662308: ASTEMPO SMART plusの認証情報保護不備",
       "genre": "article",
       "url": "https://jvn.jp/en/jp/JVN57662308/index.html",
@@ -57350,6 +57494,24 @@
       ],
       "fetched_at": "2026-11-11T22:16:31Z",
       "path": "articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md"
+    },
+    {
+      "name": "Joshin「不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）」",
+      "genre": "article",
+      "url": "https://www.release.tdnet.info/inbs/140120261224502419.pdf",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定されたTDnet PDFは取得できなかった。Joshin公式サイトで同名の確報PDFを確認し、本文と2026年12月24日の開示日を照合した。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136470249591714106"
+      ],
+      "fetched_at": "2026-12-26T03:27:12.719109+00:00",
+      "path": "articles/2026-12-24-author-joshin.md"
     },
     {
       "name": "Just-in-Time Skill Retrieval via Long-Horizon State Tracking",
@@ -61155,6 +61317,58 @@
       "path": "articles/2026-12-18-author-near-shipped-a-2026-recap.md"
     },
     {
+      "name": "NEC UNIVERGE SV9100 UC Suite 脆弱性情報（NV26-007）",
+      "genre": "article",
+      "url": "https://jpn.nec.com/security-info/secinfo/nv26-007_en.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NEC公式の個別告知ページ本文を取得できず、影響範囲・導入条件・修正版の有無などの詳細は独立に照合できていない。投稿内の詳細は投稿者による要約として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:30:11.394565+00:00",
+      "path": "articles/2026-12-25-author-nec-univerge-sv9100-uc-suite-nv26-007.md"
+    },
+    {
+      "name": "NHG Health CRMへの不正アクセスに関する発表",
+      "genre": "article",
+      "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136470249591714106"
+      ],
+      "fetched_at": "2026-12-26T03:28:54.994760+00:00",
+      "path": "articles/2026-12-24-author-nhg-health-crm.md"
+    },
+    {
+      "name": "NII・Sakana AI、LLM-jpモデルとSakana Fuguを組み合わせるAIシステム開発の協定を締結",
+      "genre": "article",
+      "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能向上、信頼性、利用コスト、安全性に関する記述はNIIの目標・期待であり、実証済みの結果ではない。試験提供は2027年予定で、具体的な性能・コスト削減値や提供条件は本発表に記載されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136466389334741243"
+      ],
+      "fetched_at": "2026-12-26T03:25:24.855131+00:00",
+      "path": "articles/2026-12-25-author-nii-sakana-ai-llm-jp-sakana-fugu-ai.md"
+    },
+    {
       "name": "NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI — Live Updates",
       "genre": "article",
       "url": "https://blogs.nvidia.com/ai-day-seoul-2026/",
@@ -64357,6 +64571,24 @@
       ],
       "fetched_at": "2026-12-14T20:44:35.476076+00:00",
       "path": "articles/2026-11-04-author-rebuilding-the-global-town-square-from-scratch.md"
+    },
+    {
+      "name": "ReconX: Redwireが公開したと主張するAster DM Healthcareの患者データ",
+      "genre": "article",
+      "url": "https://reconx.io/research/aster-dm-healthcare-data-breach-claim-redwire",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "患者記録の実データや侵入経路は独立に確認されておらず、記事もAster DM Healthcareによる公式確認がないと記載。件数・内容はRedwire側の主張として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136394071816245284"
+      ],
+      "fetched_at": "2026-12-26T03:23:15.536020+00:00",
+      "path": "articles/2026-12-23-author-reconx-redwire-aster-dm-healthcare.md"
     },
     {
       "name": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
@@ -71350,6 +71582,24 @@
       "path": "articles/2026-11-08-author-ai-1-skills-grok-bot-dots-chatgpt-claude.md"
     },
     {
+      "name": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年12月25日時点の報道。デジタル庁は原因を調査中で、人数は今後変わる可能性があるとしている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136394071816245284"
+      ],
+      "fetched_at": "2026-12-26T03:21:08.382637+00:00",
+      "path": "articles/2026-12-25-author-30.md"
+    },
+    {
       "name": "「ユーザーにとっての価値を最速で磨き上げる。」DeNAの新しいAI開発を牽引する2つの職種と、新卒が担う挑戦",
       "genre": "article",
       "url": "https://fullswing.dena.com/archives/100182/",
@@ -72499,6 +72749,24 @@
       "risk_notes": "PC等の1/2以内・上限10万円は原チェック時の公式確認。誰でも単体PCを先に買えば補助される制度ではなく、現行公募要領と対象者を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-08-17",
       "path": "articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md"
+    },
+    {
+      "name": "デジタル庁：マイナポータル関連の電子申請システム等への不正アクセスと個人情報漏えいの可能性",
+      "genre": "article",
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「マイナポータル本体への不正アクセスはない」と補足しているが、確認した発表は不正アクセスが確認されたシステムと停止中の機能を説明する一方、その表現を明示していない。デジタル庁発表では対象者への通知は「順次通知を予定」とされ、対象者の特定・通知が完了したとは確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136394071816245284"
+      ],
+      "fetched_at": "2026-12-26T03:20:52.286881+00:00",
+      "path": "articles/2026-12-25-author-1c937257.md"
     },
     {
       "name": "ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告",
@@ -73987,6 +74255,42 @@
       "path": "articles/2026-12-12-author-skill.md"
     },
     {
+      "name": "患者の反論に対するLLMの安全な医療助言の維持を評価した研究",
+      "genre": "article",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Scienceの論文本文は取得できず、公開された抄録と書誌情報を確認。詳細な評価条件や限界の全容は未確認。論文の報告結果であり、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136466389334741243"
+      ],
+      "fetched_at": "2026-12-26T03:26:10.650368+00:00",
+      "path": "articles/2026-12-24-author-llm.md"
+    },
+    {
+      "name": "患者の反論を受けたAIチャットボットの医療助言に関する研究紹介",
+      "genre": "article",
+      "url": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はHarvard Medical School提供の研究紹介。Science掲載論文の本文は今回アクセスできず、記事内の研究結果の記述を独立に照合できていない。記事は短い模擬会話を調べたもので、実際の医療相談での結果を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136390473317339246"
+      ],
+      "fetched_at": "2026-12-26T03:24:01.789166+00:00",
+      "path": "articles/2026-12-24-author-ai.md"
+    },
+    {
       "name": "情報処理の促進に関する法律施行規則の一部を改正する省令等について（意見公募結果）",
       "genre": "article",
       "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320040",
@@ -75428,6 +75732,24 @@
       "path": "articles/2026-11-08-author-3d-4-ai.md"
     },
     {
+      "name": "藤田医科大学の不正アクセスによる個人情報漏えいに関するお詫びとご報告（第1報）",
+      "genre": "article",
+      "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公表時点で原因・侵入経路および漏えい範囲の調査は継続中。対象者数は今後の調査で増加する可能性があると大学が説明している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136470249591714106"
+      ],
+      "fetched_at": "2026-12-26T03:27:31.200389+00:00",
+      "path": "articles/2026-12-24-author-1.md"
+    },
+    {
       "name": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统",
       "genre": "article",
       "url": "https://x.com/i/article/2121892496200343552",
@@ -75904,6 +76226,24 @@
       ],
       "fetched_at": "2026-12-22T20:02:25.854129+00:00",
       "path": "articles/2026-12-20-author-ncs.md"
+    },
+    {
+      "name": "音声対話モデルの選定で分/分単価だけを見ないためのTCO試算",
+      "genre": "article",
+      "url": "https://x.com/i/article/2123670635738275840",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較例はPhonicが提示した仮定と外部ベンチマークの数値に基づく試算です。記事はベンダー自身の公開物であり、各モデルの実運用成績や個別ユースケースでの費用対効果を独立に実証するものではありません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/moinnadeem/status/2123822492053582165"
+      ],
+      "fetched_at": "2026-12-26T03:33:27.238263+00:00",
+      "path": "articles/2026-11-20-author-tco.md"
     },
     {
       "name": "驯服视频 Agent：一张图捏出可量产的 AI 女主",
@@ -241256,6 +241596,37 @@
       "fetched_at": "2026-12-22T00:49:39.163452+00:00",
       "path": "entries/video-gen/skyworkai-skyreels-v2.md",
       "summary": "公式READMEによると、SkyReels V2は動画生成モデルの重みと推論コードを提供する。Diffusion Forcingモデルはテキストからの動画生成と画像からの動画生成に対応し、長尺動画生成向けの同期・非同期推論例が掲載されている。READMEの「SOTA performance」等は作者側の説明で、独立評価"
+    },
+    {
+      "name": "fframes",
+      "genre": "video-gen",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "repo": "dmtrKovalenko/fframes",
+      "license": "MIT",
+      "stars": 7814,
+      "language": "Rust",
+      "created": "2021-11-22",
+      "updated": "2026-12-26",
+      "forks": 317,
+      "open_issues": 52,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1832159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「Remotionより30倍以上高速」という記述は作者側の主張で、独立した測定としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136498233304056162"
+      ],
+      "fetched_at": "2026-12-26T03:25:52.460898+00:00",
+      "path": "entries/video-gen/dmtrkovalenko-fframes.md",
+      "summary": "Rustの関数からSVGツリーをフレームごとに返し、コードで動画を構成・レンダリングする。READMEには、矩形をタイムラインに沿って移動させ、フレーム番号と秒数を表示する例がある。ネイティブプレビューでは再生・一時停止とフレーム単位の移動ができる。"
     },
     {
       "name": "ArcReel",
