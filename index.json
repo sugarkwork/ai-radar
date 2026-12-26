@@ -1,5 +1,5 @@
 {
-  "count": 10201,
+  "count": 10223,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13961,6 +13961,37 @@
       "summary": "公式READMEによると、RIMKitはSOMAの人間動作をヒューマノイド向け全身動作へ変換します。CoRe方式で接触を考慮したリターゲティングを行い、衝突の精緻化と接地を扱うと説明されています。17種類のロボットモデルに対応し、Kimodoの.npzまたはGEM-Xの.pt形式を入力できます。ブラウザー、コマンドライ"
     },
     {
+      "name": "Reverse Animate Anything",
+      "genre": "3d-motion",
+      "url": "https://github.com/GameFXAI/reverse-animate-anything",
+      "repo": "GameFXAI/reverse-animate-anything",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・性能は作者の説明であり、独立した実機検証は未確認。READMEによると、クリップ内のランドマークは1組のワイバーン用ソースリグとAI生成ターゲットメッシュで調整されており、新しいメッシュでは転送前にランドマークとレストポーズを確認する必要がある。",
+      "stars": 114,
+      "forks": 15,
+      "open_issues": 0,
+      "size_kb": 241,
+      "language": "JavaScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132612851642827213"
+      ],
+      "fetched_at": "2026-12-26T12:41:34.162804+00:00",
+      "path": "entries/3d-motion/gamefxai-reverse-animate-anything.md",
+      "summary": "リグ付きキャラクターまたはクリーチャーのアニメーションクリップを別の3Dモデルへ転送するエンジンとCLIツール。READMEには、対応するヒューマノイドのプリセット検出、カスタムスケルトン再構築、足IK、アニメーション付きGLB出力が記載されています。動画から動きを追跡してフレームレビューを作る実験的ワークフローも案内"
+    },
+    {
       "name": "FBT Pods",
       "genre": "3d-motion",
       "url": "https://github.com/IROHAuwu/FBTPods",
@@ -16731,6 +16762,37 @@
       "fetched_at": "2026-12-25T13:07:53.483397+00:00",
       "path": "entries/3d-motion/imagine-art-imagine-blender-plugin.md",
       "summary": "READMEでは、Blender内からプロンプトや画像などを使って画像、動画、マテリアル、空、切り抜き、音声、3Dモデルを生成できると説明。生成結果はGenerationsギャラリーに保存され、メッシュへのテクスチャ適用、カメラへの参照画像設定、Shader Editor等へのドラッグ操作に対応するとしている。Stud"
+    },
+    {
+      "name": "Motion SDK",
+      "genre": "3d-motion",
+      "url": "https://github.com/brainfish-ai/motion",
+      "repo": "brainfish-ai/motion",
+      "license": "Apache-2.0",
+      "stars": 32,
+      "language": "Rust",
+      "created": "2026-11-30",
+      "updated": "2026-12-24",
+      "forks": 5,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 230202,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMotion SDKがベータ版と記載しています。リポジトリAPIのライセンス表示はApache-2.0、READMEのnpmパッケージ用バッジはMIT OR Apache-2.0です。適用範囲が異なるため、利用時は対象パッケージとリポジトリのライセンスを個別に確認してください。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132611595574432117"
+      ],
+      "fetched_at": "2026-12-26T12:49:45.897490+00:00",
+      "path": "entries/3d-motion/brainfish-ai-motion.md",
+      "summary": "RustとWebGPUを使った3Dエンジンです。TypeScriptの型付きシーン定義から、ブラウザ上のWebGPU（WebGL2フォールバック）、ネイティブ、またはヘッドレスで描画できます。READMEにはMP4・GIF・PNGへの出力、アニメーション、マテリアル、ライト、カメラ、物理演算のデモが記載されています。"
     },
     {
       "name": "Needle Image 3D",
@@ -28909,6 +28971,37 @@
       "fetched_at": "2026-12-21T12:09:30.929340+00:00",
       "path": "entries/agent-framework/openbot-hub-openbot.md",
       "summary": "Codex、Claude Code、Gemini、Grokなどを一つのデスクトップ画面から扱う。READMEによると、エージェントごとのセッションと作業領域、FIFOキュー、相互メッセージ、ファイル転送、ブラウザー操作を提供する。"
+    },
+    {
+      "name": "OpenSRE",
+      "genre": "agent-framework",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "repo": "Tracer-Cloud/opensre",
+      "license": "Apache-2.0",
+      "stars": 18458,
+      "language": "Python",
+      "created": "2026-01-13",
+      "updated": "2026-12-26",
+      "forks": 2215,
+      "open_issues": 31,
+      "commits_30d": 72,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 200526,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上でpublic alphaとされ、コアのワークフローは利用可能だが完全には安定しておらず、APIや連携機能が変わり得ると記載されています。機能・効果の説明はREADMEに記載された作者側の説明で、独立した動作検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2124120728849297568"
+      ],
+      "fetched_at": "2026-12-26T12:37:40.032810+00:00",
+      "path": "entries/agent-framework/tracer-cloud-opensre.md",
+      "summary": "READMEでは、CI/CDの失敗ログを調べて原因を追跡し、仮説を検証してレビュー用の修正を作成するCLIエージェントと説明されています。また、CI起因とコード起因の失敗の切り分け、CI信頼性の分析、各種監視・クラウド連携を使った本番インシデント調査も記載されています。これらはREADMEにある作者側の機能説明であり、"
     },
     {
       "name": "Rowboat",
@@ -49424,6 +49517,24 @@
       "path": "articles/2026-10-19-author-anthropic-project-panama.md"
     },
     {
+      "name": "Anthropicのエージェント構築記事20本を5章に整理したガイド",
+      "genre": "article",
+      "url": "https://x.com/EdgeFillAI/status/2131841774012477949/video/1",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの投稿ページを直接取得できず、投稿本文と公開日は検索結果で確認。投稿内の図版と20本すべてのリンク先は個別には確認していない。150,000から2,000トークンへの削減値はAnthropic記事中の例示であり、一般的な実測値としては確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/sumika45379/status/2132622920585466020"
+      ],
+      "fetched_at": "2026-12-26T12:42:52.207179+00:00",
+      "path": "articles/2026-12-12-author-anthropic-20-5.md"
+    },
+    {
       "name": "Anthropic研究員Tao Lin、2027年末までにAIが多くの分野でトップ専門家級になると予測",
       "genre": "article",
       "url": "https://www.ithome.com/1/030/308.htm",
@@ -52403,6 +52514,24 @@
       ],
       "fetched_at": "2026-11-16T16:25:45.203442+00:00",
       "path": "articles/2026-11-04-author-chatgpt-images-2.6-gif.md"
+    },
+    {
+      "name": "ChatGPT Sitesで作った個人用ジャーナルアプリの紹介",
+      "genre": "article",
+      "url": "https://x.com/_simonsmith/status/2132617458636767427",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能は投稿者の説明に基づくもので、アプリ本体や実装手順、インポート・エクスポートの条件、MCP接続の詳細は確認できていない。独立した動作確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_simonsmith/status/2132617458636767427"
+      ],
+      "fetched_at": "2026-12-26T12:34:43.265613+00:00",
+      "path": "articles/2026-12-14-author-chatgpt-sites.md"
     },
     {
       "name": "ChatGPT dotの専用メールを使ったAI間連携の例",
@@ -58902,6 +59031,24 @@
       "path": "articles/2026-12-19-author-google-gemini-helium-hydrogen.md"
     },
     {
+      "name": "GoogleがAIエージェント向けスキルを公式公開。Google広告APIやBigQueryの知識をClaude CodeやGemini CLIに追加できる",
+      "genre": "article",
+      "url": "https://signalz.jp/news/google-skills-agent-repository",
+      "published": "2026-06-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の公開日（2026-06-26）時点の説明には、現行READMEと異なる点があります。記事は広告関連4スキル、全55スキル、外部PR不可としていますが、確認したREADMEには広告カテゴリに複数のスキルが掲載され、外部貢献を歓迎するとあります。記事中の「最新仕様に基づくコード生成」や自動化の効果は記事の説明であり、独立した動作・効果の確認はありません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/signalz_jp/status/2132611982893445474"
+      ],
+      "fetched_at": "2026-12-26T12:44:05.955586+00:00",
+      "path": "articles/2026-06-26-author-google-ai-google-api-bigquery-claude-code-gemini-cli.md"
+    },
+    {
       "name": "Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2062344367097135528",
@@ -61432,6 +61579,24 @@
       ],
       "fetched_at": "2026-12-22T08:48:28.003798+00:00",
       "path": "articles/2026-12-21-author-introducing-gpt-6.2-cyber-and-cyber-critical-models-in-daybreak.md"
+    },
+    {
+      "name": "Introducing Gemini 4 Neon",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク順位、性能、速度、コスト比較はGoogleの記事内の説明・評価結果であり、ここでは独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2124125972563927340"
+      ],
+      "fetched_at": "2026-12-26T12:42:33.657811+00:00",
+      "path": "articles/2026-11-18-author-introducing-gemini-4-neon.md"
     },
     {
       "name": "Introducing Gemini Helium",
@@ -67861,6 +68026,24 @@
       "path": "articles/2026-12-16-jp-caparas-openai-s-jalape-o-chip-posts-its-first-agentic-benchmark.md"
     },
     {
+      "name": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はOpenAIの発表内容を報じたもので、記載された提供状況や機能を独立に実機確認したものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itmedia_news/status/2132604088227659789"
+      ],
+      "fetched_at": "2026-12-26T12:46:45.631219+00:00",
+      "path": "articles/2026-12-15-author-openai-chatgpt-chat-work.md"
+    },
+    {
       "name": "OpenAI、未公開AIモデルを一部顧客に提供するVoyager計画を報道",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
@@ -70505,6 +70688,24 @@
       ],
       "fetched_at": "2026-12-06T04:44:04.553631+00:00",
       "path": "articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md"
+    },
+    {
+      "name": "Risks on JustLend",
+      "genre": "article",
+      "url": "https://docs.justlend.org/getting_started/concepts/risks/",
+      "published": "2026-10-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページはSupply & BorrowとStaked TRXの監査資料を参照するが、各稼働コントラクトと最新監査の対応関係は示していない。監査の網羅性や緩和策の有効性を独立に検証した資料ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/MirelVegar/status/2132613855796658616"
+      ],
+      "fetched_at": "2026-12-26T12:40:42.022730+00:00",
+      "path": "articles/2026-10-21-author-risks-on-justlend.md"
     },
     {
       "name": "RoboParty RPO・RP1の歩行学習の仕組み - 強化学習でヒューマノイドはどうやって歩けるようになるのか",
@@ -76817,6 +77018,24 @@
       ],
       "fetched_at": "2026-12-23T01:28:47.519414+00:00",
       "path": "articles/2026-12-21-author-zotero-11.md"
+    },
+    {
+      "name": "Zotero MCP Serverの配布版0.18.1に関するサプライチェーン攻撃報道",
+      "genre": "article",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は、攻撃者が保守担当者の認証情報を使ったと観測されたことや、各OSでの挙動をセキュリティ研究者の報告として紹介している。最終ペイロードの機能など、記事中でも不明とされる点がある。個々の端末が影響を受けたかは、当時導入した配布版や端末側の記録から別途確認が必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/connect24h/status/2132610325044498579"
+      ],
+      "fetched_at": "2026-12-26T12:44:34.267632+00:00",
+      "path": "articles/2026-12-14-author-zotero-mcp-server-0.18.1.md"
     },
     {
       "name": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
@@ -115193,6 +115412,37 @@
       "summary": "公式モデルカードでは、コーディング、汎用エージェントタスク、ビジュアルコーディング、サイバーセキュリティを扱う9Bモデルと説明されている。これは配布者による説明。カード掲載の評価値も配布者が技術報告書に基づいて示したもので、独立実測として確認したものではない。"
     },
     {
+      "name": "agents configs",
+      "genre": "coding-agent",
+      "url": "https://github.com/adrian-2414745/agents",
+      "repo": "adrian-2414745/agents",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Shell",
+      "created": "2026-09-09",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 82,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/userdris/status/2132615528346730666"
+      ],
+      "fetched_at": "2026-12-26T12:43:34.186411+00:00",
+      "path": "entries/coding-agent/adrian-2414745-agents.md",
+      "summary": "agents、skills、CLAUDE.md、statusline-command.shをClaude Code設定先へシンボリックリンクで配置し、リポジトリのgit pull後に内容を更新できます。settings.json全体はリンクせず、statusLineキーをリンク済みスクリプトの実行に設定します。stat"
+    },
+    {
       "name": "demo-video-skills",
       "genre": "coding-agent",
       "url": "https://github.com/amahpour/demo-video-skills",
@@ -115619,6 +115869,24 @@
       ],
       "fetched_at": "2026-12-26T03:05:46.382540+00:00",
       "path": "articles/2026-12-25-author-zcode-glm-5.4-1-token.md"
+    },
+    {
+      "name": "生成AIの「スキル」のすすめ — Claude Codeでいろんな作り方を試してみた",
+      "genre": "coding-agent",
+      "url": "https://developer.mamezou-tech.com/blogs/2026/12/15/why-and-how-to-build-agent-skills/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude Desktopの「Record a skill」について、記事は公式ヘルプの対象をMac版CoworkのPro／Max／Teamプランと記載する一方、著者はWindows版でも利用できたと報告しています。Windowsでの利用条件や再現性は未確認です。記事中の手順・機能説明は記事の記載に基づくもので、独立した実機検証を示すものではありません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/MamezouDev/status/2132617824677814340"
+      ],
+      "fetched_at": "2026-12-26T12:41:47.220571+00:00",
+      "path": "articles/2026-12-15-author-ai-claude-code.md"
     },
     {
       "name": "Langfuse",
@@ -119587,6 +119855,30 @@
       ],
       "fetched_at": "2026-12-22T14:03:50.005115+00:00",
       "path": "articles/2025-05-20-author-elephant-measuring-and-understanding-social-sycophancy-in-llms.md"
+    },
+    {
+      "name": "Escalate-4B",
+      "genre": "eval",
+      "url": "https://huggingface.co/AceVikings/Escalate-4B",
+      "model": "AceVikings/Escalate-4B",
+      "license": "apache-2.0",
+      "downloads": 72,
+      "likes": 0,
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価はheld-outの検証可能な数学・コード・論理タスクに限られ、自由形式チャットでのルーティングは未測定。confidenceはこのタスク分布に基づき、誤答リスクを減らすが除去しない。ルーティング表の強いモデルにはQwen3-32Bの保存済み回答を使用した例示評価であり、一般の実運用での費用削減を示すものではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132617129342189814"
+      ],
+      "fetched_at": "2026-12-26T12:35:26+00:00",
+      "path": "models/eval/acevikings-escalate-4b.md",
+      "summary": "短い推論の後にanswer、confidence、decision（answerまたはescalate）をJSON形式で返す。escalateは、より強いモデルへ引き継ぐ判断を表す。引き継ぎ先のモデルは利用側で選ぶ。"
     },
     {
       "name": "FM-Pochi-32B-IMO26",
@@ -134060,6 +134352,37 @@
       "summary": "Anima向けのComfyUI操作画面。プロンプト管理、LoRA比較、部分修正、アップスケール、キャラクターカード、TIPO・Qwen3-VL・Gemma 4によるプロンプト拡張を提供する。Sceneでは3D人形の関節・視線・肩幅、カメラ位置、人物別テキストを調整し、ポーズを保存できる。"
     },
     {
+      "name": "UILayerEdit — Game UI Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/leoloveaili/UILayerEdit",
+      "repo": "leoloveaili/UILayerEdit",
+      "license": "Apache-2.0",
+      "stars": 40,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-02",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 10002,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際のモデル利用時は、視覚モデル・参考画像からの画像生成モデル・LLMの設定と呼び出し枠が必要。READMEには具体的なモデル名、料金、利用上限の詳細がない。Unityインポーターや生成物の実機での再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132626693433208928"
+      ],
+      "fetched_at": "2026-12-26T12:42:12.247061+00:00",
+      "path": "entries/image-gen/leoloveaili-uilayeredit.md",
+      "summary": "READMEによると、画像を解析して分割候補・レイヤー位置・分割ヒントを提示し、選択した範囲の素材を分割できる。素材の再生成や置換、再構成プレビューを経て、透明PNG・Manifest・Unity ZIPをバージョン単位でダウンロードし、同梱インポーターで編集可能なUGUI Prefabを生成する。外部Agent向けH"
+    },
+    {
       "name": "PixelDoll",
       "genre": "image-gen",
       "url": "https://github.com/Shilo/PixelDoll",
@@ -138208,6 +138531,30 @@
       ],
       "fetched_at": "2026-12-25T08:15:53.428611+00:00",
       "path": "articles/2026-12-11-author-qwen-image-2.1-a-general-fast-and-strong-open-image-generation-foundation-model.md"
+    },
+    {
+      "name": "RMBG-3.0-Comfy",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/briaai/RMBG-3.0-Comfy",
+      "model": "briaai/RMBG-3.0-Comfy",
+      "license": "cc-by-nc-4.0",
+      "downloads": 188813,
+      "likes": 49,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布リポジトリのREADMEにはComfyUIの版、必要ノード、具体的な実行手順、VRAM要件の記載がありません。元モデル公式カードにある32 GB以上というGPU要件は、ComfyUI用再梱包版の実行条件として確認できていません。配布リポジトリのライセンス表示はCC BY-NC 4.0です。元モデル公式カードは非商用利用向けと記載しています。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2124132252858916876"
+      ],
+      "fetched_at": "2026-12-26T12:46:46Z",
+      "path": "models/image-gen/briaai-rmbg-3.0-comfy.md",
+      "summary": "背景除去向けRMBG 3.0のComfyUI用モデルファイルを配布します。元モデルの公式カードは、画像から被写体のアルファマットを生成するモデルと説明しています。"
     },
     {
       "type": "link",
@@ -156871,6 +157218,22 @@
       "fetched_at": "2026-12-22T00:00:00Z",
       "path": "links/mcp-server/code.claude.com-claude-code-mcp.md",
       "summary": "Claude CodeをModel Context Protocol（MCP）経由で外部ツール、データソース、データベース、APIへ接続するための公式リファレンス。"
+    },
+    {
+      "name": "Cloudflare MCP server portals support Skills over MCP",
+      "genre": "mcp-server",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KennyJohnsonATX/status/2132620748174893083"
+      ],
+      "fetched_at": "2026-12-26T12:37:52.263122+00:00",
+      "path": "articles/2026-12-14-author-cloudflare-mcp-server-portals-support-skills-over-mcp.md"
     },
     {
       "name": "Code execution with MCP: Building more efficient agents",
@@ -185865,6 +186228,37 @@
       "summary": "自動運転システムの開発・学習・検証向けシミュレーション基盤です。センサー構成や環境条件を指定でき、都市レイアウト、建物、車両のデジタルアセットを提供するとREADMEに記載されています。"
     },
     {
+      "name": "MonoGame",
+      "genre": "other",
+      "url": "https://github.com/MonoGame/MonoGame",
+      "repo": "MonoGame/MonoGame",
+      "license": "unknown",
+      "stars": 14751,
+      "language": "C#",
+      "created": "2011-04-07",
+      "updated": "2026-12-24",
+      "forks": 3129,
+      "open_issues": 779,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 55,
+      "size_kb": 121191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではMicrosoft Public Licenseとされていますが、一部コードは例外とあり、個別の対象範囲はREADMEだけでは確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124133227078283266"
+      ],
+      "fetched_at": "2026-12-26T12:45:01.112635+00:00",
+      "path": "entries/other/monogame-monogame.md",
+      "summary": "C#を使って、デスクトップPC、モバイル端末、ゲーム機向けのゲームを作る.NETフレームワーク。READMEではコンテンツパイプライン、エフェクトコンパイラー、コンテンツ処理用GUIエディターも案内されています。"
+    },
+    {
       "name": "Google OR-Tools",
       "genre": "other",
       "url": "https://github.com/google/or-tools",
@@ -213984,6 +214378,37 @@
       "summary": "公式READMEは、写真・スクリーンショット・テキストからのAI識題と答案・解説生成、錯因分析、知識点タグ付け、段階的なSVGアニメーション解説を機能として紹介しています。また、変式問題の自動判定、作答履歴に基づく掌握度追跡、間隔を空けた復習、錯題からの組卷・印刷と作答結果の回填を説明しています。これらはREADMEに"
     },
     {
+      "name": "The Engineering Handbook",
+      "genre": "other",
+      "url": "https://github.com/handbook-academy/engineering-handbook",
+      "repo": "handbook-academy/engineering-handbook",
+      "license": "CC-BY-SA-4.0",
+      "stars": 1006,
+      "language": "JavaScript",
+      "created": "2026-05-11",
+      "updated": "2026-12-25",
+      "forks": 111,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 13539,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの内容紹介・対象者・学習効果はリポジトリ作者の説明。教材の正確性や学習効果は独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2124134736318571002"
+      ],
+      "fetched_at": "2026-12-26T12:49:04.888522+00:00",
+      "path": "entries/other/handbook-academy-engineering-handbook.md",
+      "summary": "READMEによると、HLD（大規模システム設計）、DSA（データ構造とアルゴリズム）、AI Engineering（モデルAPIを使ったAI機能の構築・運用）を扱う3冊の教材を提供。章はMarkdownでリポジトリに置かれ、Webでも読める。READMEは各章に図、例、選択肢の比較や本番運用上の注意が含まれると説明し"
+    },
+    {
       "name": "apksim",
       "genre": "other",
       "url": "https://github.com/aglose/apksim",
@@ -229808,6 +230233,37 @@
       "fetched_at": "2026-12-26T09:14:43.605827+00:00",
       "path": "entries/other/apiverve-fortuneteller-api.md",
       "summary": "READMEによると、love、career、health、wealth、travelなどのカテゴリで占い結果を生成するAPIです。GETエンドポイントを呼び出し、fortune、insight、timeframe、categoryなどを含むレスポンスを受け取る例が掲載されています。"
+    },
+    {
+      "name": "OCP.wasm",
+      "genre": "other",
+      "url": "https://github.com/yeicor/OCP.wasm",
+      "repo": "yeicor/OCP.wasm",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Python",
+      "created": "2025-05-31",
+      "updated": "2026-12-12",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 349353,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはブラウザーによって性能・サポートが異なると説明。全ブラウザーでの動作や実用性能は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132618544135450826"
+      ],
+      "fetched_at": "2026-12-26T12:42:03.394107+00:00",
+      "path": "entries/other/yeicor-ocp.wasm.md",
+      "summary": "build123dに必要な低レベル依存関係をブラウザーで使えるように移植し、Pyodide上でbuild123dのPythonスクリプトを実行できるようにする。READMEにはstable版とdevブランチの両方に対応するとあり、devではnanocctのWebAssemblyビルドを使う。"
     },
     {
       "name": "SoccerMap",
@@ -270134,6 +270590,37 @@
       "summary": "2DキャラクターをBlender製の3Dセットに配置し、連続したカメラ移動、ナレーション、単語単位の字幕、効果音を組み合わせた縦型動画を制作する構成。READMEではEEVEEによるGPUレンダリングとffmpegによる仕上げを説明している。"
     },
     {
+      "name": "ZLD Nodes for ComfyUI",
+      "genre": "video-gen",
+      "url": "https://github.com/Z-L-D/comfyui-zld",
+      "repo": "Z-L-D/comfyui-zld",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能や期待される効果は配布者の説明であり、独立した動作確認や効果測定は未確認。実用性・再現性は未確認。",
+      "stars": 35,
+      "forks": 5,
+      "open_issues": 2,
+      "size_kb": 4278,
+      "language": "Python",
+      "created": "2026-02-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 24,
+      "commits_90d": 30,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/toyxyz3/status/2132605486948311454"
+      ],
+      "fetched_at": "2026-12-26T12:46:46.061365+00:00",
+      "path": "entries/video-gen/z-l-d-comfyui-zld.md",
+      "summary": "ComfyUI向けに、LTX-2／MiniMax H3の動画生成用ガイダー・サンプラー、MOSS-ImageとFLUX.2 Kleinを使う画像ディテーラー、各種推論時手法のノードを提供するとREADMEに記載。例示ワークフローはリポジトリ内のexample_workflows/にあり、インストール後はComfyUIの"
+    },
+    {
       "name": "Universal Video Skills",
       "genre": "video-gen",
       "url": "https://github.com/svenkatreddy/universal-video-skills",
@@ -274339,6 +274826,24 @@
       "path": "articles/2026-09-08-author-minimax-h3-t2v-i2v-ref2v.md"
     },
     {
+      "name": "MiniMax H3で日本語台詞の表記を変えて生成した事例",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/21/genai-lab-114-minimax-h3-security-guard-dialogue-notation-only-change-kanji-sokuon-small-kana-trailing-space-00102-to-00112-adopted-no-audio-reference-10s-243-frames-894s-16gb/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果と音声の評価、プロンプト差分の確認、実行条件は記事著者の報告。表記要素ごとの効果を切り分けた比較ではなく、独立した再現確認もない。著者自身も声の抑揚が指定どおり出たとは断定していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124128242731020768"
+      ],
+      "fetched_at": "2026-12-26T12:43:07.540136+00:00",
+      "path": "articles/2026-11-21-author-minimax-h3.md"
+    },
+    {
       "name": "MiniMax H3とComfyUI Video BuilderによるMV制作手順",
       "genre": "video-gen",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/",
@@ -274391,6 +274896,24 @@
       ],
       "fetched_at": "2026-12-22T00:08:26.911854+00:00",
       "path": "articles/2026-11-16-author-minimax-h3-comfyui-h3-08-1080p-10.md"
+    },
+    {
+      "name": "MiniMax H3の参照画像を看板の修正に絞り、夜景シーンを生成した記録",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/21/genai-lab-115-minimax-h3-tokyo-station-marunouchi-north-entrance-night-real-photo-sign-brought-daylight-into-night-scene-00113-to-00118-keep-night-sheet-fix-sign-only-adopted-5s-124-frames-639s-16gb/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果、比較、採用評価は記事著者の報告。各試行で参照画像とプロンプトを同時に変更しており、原因の切り分けはされていない。記事に記載された手順の独立再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124128755874689338"
+      ],
+      "fetched_at": "2026-12-26T12:45:13.396084+00:00",
+      "path": "articles/2026-11-21-author-minimax-h3-e93924df55c5b41e.md"
     },
     {
       "name": "MiniMax H3の生成時間を縮める3方式の比較とComfyUI設定",
