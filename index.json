@@ -1,5 +1,5 @@
 {
-  "count": 10109,
+  "count": 10122,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13531,6 +13531,37 @@
       "summary": "架空の27関節骨格の歩き・小走り・歩きと小走りの切り替えをBVHとして生成し、接地や膝角度などのCSVも出力します。READMEの例ではBlenderにBVHを読み込み、骨格の動きをプレビューできます。作者は医療用の歩行解析には使えないと明記しています。足裏の圧力、靴の変形、水平滑り、筋力などは計算対象外です。"
     },
     {
+      "name": "Unsplat",
+      "genre": "3d-motion",
+      "url": "https://github.com/bhqanhuit/unsplat",
+      "repo": "bhqanhuit/unsplat",
+      "license": "MIT",
+      "stars": 134,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 247286,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・デモ・効果は作者の説明で、独立した実機検証は未確認。再構築品質、ロボット学習への有効性、実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132671738618224984"
+      ],
+      "fetched_at": "2026-12-26T11:32:31.979468+00:00",
+      "path": "entries/3d-motion/bhqanhuit-unsplat.md",
+      "summary": "READMEによると、3D Gaussian Splatting captureをBlender内でオブジェクトごとに再構築し、各オブジェクトに個別の見た目、物理形状、編集可能なmaterialを設定して、Isaac Sim用のUSD sceneとして出力する。物理materialのfriction、bouncines"
+    },
+    {
       "name": "open-annie",
       "genre": "3d-motion",
       "url": "https://github.com/rehan-remade/open-annie",
@@ -18561,6 +18592,37 @@
       "fetched_at": "2026-12-20T07:24:17.147901+00:00",
       "path": "entries/3d-motion/thecosmiccrafter-comfyui-poser3d.md",
       "summary": "ComfyUI内の3Dエディターで複数キャラクターの配置・ポーズ・向きを設定し、OpenPose、depth、normal、shaded mesh、color ID、mask、keypoint、metadataを出力する。READMEによると、組み込みマネキンは0〜4体で、GLB/GLTF/FBX/OBJモデルも読み込"
+    },
+    {
+      "name": "EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation",
+      "genre": "3d-motion",
+      "url": "https://github.com/swang3081/EPIC",
+      "repo": "swang3081/EPIC",
+      "license": "MIT",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-15",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 24088,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132687090047386053"
+      ],
+      "fetched_at": "2026-12-26T11:31:36.529099+00:00",
+      "path": "entries/3d-motion/swang3081-epic.md",
+      "summary": "ニューラル布シミュレーションの学習に、交差した三角形ペアの侵入深さを罰するMinkowski separation penalty（E_M）と、交差発生直前からロールアウトして損失を逆伝播するiBPTTを加える実装です。推論では1フレームにつきネットワーク予測1回で布をシミュレーションします。推論結果はOBJおよびPC"
     },
     {
       "name": "Fieldwork",
@@ -49155,6 +49217,24 @@
       "path": "articles/2026-10-19-author-anthropic-project-panama.md"
     },
     {
+      "name": "Anthropic研究員Tao Lin、2027年末までにAIが多くの分野でトップ専門家級になると予測",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/030/308.htm",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "能力到達時期と将来の失業に関する記述はTao Lin個人の予測であり、実証された結果やAnthropicの公式見解ではない。記事も、能力が実現してから実際の雇用置換までには時間差があり得ると伝えている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2124101431573807335"
+      ],
+      "fetched_at": "2026-12-26T11:32:51.050327+00:00",
+      "path": "articles/2026-11-21-author-anthropic-tao-lin-2027-ai.md"
+    },
+    {
       "name": "Antigravityの場面別スラッシュコマンドまとめ",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119007018048704541",
@@ -50735,6 +50815,24 @@
       ],
       "fetched_at": "2026-12-23T09:09:23.940845+00:00",
       "path": "articles/2026-12-22-author-build-highly-detailed-worlds-with-comfy-tatami-and-comfy-for-unreal-engine-5.md"
+    },
+    {
+      "name": "Build iterative repair loops with Codex",
+      "genre": "article",
+      "url": "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex",
+      "published": "2026-05-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はローカル検査の手順を説明し、外部のベクトルデータベースやホスト型モデル等が要求を受け付けることまでは確認していないと明記している。Codexの一般的な修復能力を示す評価でもない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2132827538057466151"
+      ],
+      "fetched_at": "2026-12-26T11:21:38.442145+00:00",
+      "path": "articles/2026-05-11-author-build-iterative-repair-loops-with-codex.md"
     },
     {
       "name": "Build once, run on any agent: A practical guide to agent skills",
@@ -74184,6 +74282,24 @@
       "path": "articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md"
     },
     {
+      "name": "Using Goals in Codex",
+      "genre": "article",
+      "url": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
+      "published": "2026-05-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の演習は固定の合成データで行う。実際の性能改善を示すものではなく、実負荷での比較は別途必要。CLIのモデル指定や利用条件はアカウント・モデルの提供状況に依存する。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2132827538057466151"
+      ],
+      "fetched_at": "2026-12-26T11:21:23.675123+00:00",
+      "path": "articles/2026-05-09-author-using-goals-in-codex.md"
+    },
+    {
       "name": "Using decision models with A2UI",
       "genre": "article",
       "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
@@ -88826,6 +88942,37 @@
       "fetched_at": "2026-12-22T06:32:37.590432+00:00",
       "path": "entries/coding-agent/generalaction-emdash.md",
       "summary": "Claude Code、Codex、OpenCodeなどのコーディングエージェントを並行実行し、それぞれを独立したGit worktreeとブランチで管理できます。差分の確認、Pull Requestの作成、CIチェックの確認、マージをアプリ内で行えるとREADMEに記載されています。Linear、GitHub、Jir"
+    },
+    {
+      "name": "Vibe Vibe：零基础 AI 辅助编程教程",
+      "genre": "coding-agent",
+      "url": "https://github.com/datawhalechina/vibe-vibe",
+      "repo": "datawhalechina/vibe-vibe",
+      "license": "unknown",
+      "stars": 6345,
+      "language": "Dockerfile",
+      "created": "2025-11-28",
+      "updated": "2026-04-30",
+      "forks": 509,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 415206,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の学習成果や「国内初」などの評価はプロジェクト側の説明で、独立した効果検証は確認していません。README記載のライセンスはCC BY-NC-SA 4.0です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136591819035340956"
+      ],
+      "fetched_at": "2026-12-26T11:23:57.628000+00:00",
+      "path": "entries/coding-agent/datawhalechina-vibe-vibe.md",
+      "summary": "READMEでは、自然言語でAIに指示して個人ツールやプロジェクトを作るための学習ガイドとして説明されています。基礎篇はAIプログラミング入門、考え方、最初のプロジェクトを扱い、進阶篇は企画からデプロイまでの工程、实践篇は対象者別のプロジェクト実習を扱います。"
     },
     {
       "name": "Phone Harness",
@@ -106863,6 +107010,37 @@
       "fetched_at": "2026-12-26T05:35:03.883075+00:00",
       "path": "entries/coding-agent/mistral-yu-llm-assisted-3d-reconstruction-in-blender.md",
       "summary": "複数角度の写真やスキャン、利用可能な3D情報を手がかりに、Blenderで編集可能な形状とマテリアルを作るためのエージェント向けSkillです。対応する写真とレンダーを複数視点で比較し、形状のシルエットなどを確認する手順も案内します。これはREADMEに記載された機能説明で、個別の成果物の精度を独立に確認したものではあ"
+    },
+    {
+      "name": "jev-enforce",
+      "genre": "coding-agent",
+      "url": "https://github.com/erkamyaman/jev-enforce",
+      "repo": "erkamyaman/jev-enforce",
+      "license": "MIT",
+      "stars": 30,
+      "language": "TypeScript",
+      "created": "2026-09-21",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 923,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、返信・編集・ルールの内容はTypeSafe APIへ送信される。ベンチマークは59例・19ルールに基づく作者報告であり、実運用での性能は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132685095354134677"
+      ],
+      "fetched_at": "2026-12-26T11:25:28.337446+00:00",
+      "path": "entries/coding-agent/erkamyaman-jev-enforce.md",
+      "summary": "Claude Codeの最終返信とEdit、Write、MultiEditによるファイル編集を、プロジェクトのCLAUDE.mdまたはAGENTS.mdなどのルールに照らしてチェックする。違反を検出すると該当ルールを引用してClaudeに修正を促す。CLIで返信やコードをチェックでき、変更ファイルのルール確認をCIに組"
     },
     {
       "name": "Blockout 2 Real",
@@ -127281,6 +127459,24 @@
       ],
       "fetched_at": "2026-12-25T04:57:40.940837+00:00",
       "path": "articles/2026-12-17-3ca7f824-ai-18.md"
+    },
+    {
+      "name": "BingX Account TP/SLの仕組みと先物取引での設定方法",
+      "genre": "finance-quant",
+      "url": "https://bingx.com/en/learn/article/what-is-bingx-account-tp-sl-how-to-use-it-for-futures-trading",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事によると機能は段階的に提供中で、全アカウントで利用可能とは限らず、地域・アカウント・契約によって利用条件が異なる。記事記載の機能や設定手順について、独立した実機確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/joejossy_12/status/2124098519828967539"
+      ],
+      "fetched_at": "2026-12-26T11:32:04.942967+00:00",
+      "path": "articles/2026-11-20-author-bingx-account-tp-sl.md"
     },
     {
       "name": "BingX CFD Trading Risk Control",
@@ -151530,6 +151726,35 @@
       "fetched_at": "2026-12-21T03:29:51.083929+00:00",
       "path": "entries/mcp-server/gyoonus-deoptfuscator.md",
       "summary": "公式READMEによると、AndroidアプリのAPKに含まれる、静的カウンターフィールド由来の不透明述語による制御フロー難読化を除去できます。MCPサーバーを介してエージェントがAPKを処理し、コードを読んで推定した名称を記録する用途も説明されています。APKはインストール・実行せず静的に処理するとしています。"
+    },
+    {
+      "name": "Godot-MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/IvanMurzak/Godot-MCP",
+      "repo": "IvanMurzak/Godot-MCP",
+      "stars": 466,
+      "forks": 42,
+      "open_issues": 8,
+      "size_kb": 26507,
+      "language": "C#",
+      "created": "2026-06-04",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2124095487112278202"
+      ],
+      "fetched_at": "2026-12-26T11:28:23.167900+00:00",
+      "path": "entries/mcp-server/ivanmurzak-godot-mcp.md",
+      "summary": "MCPクライアントからGodotエディターに接続し、シーン、ノード、リソース、スクリプトの読み書きができます。C#のビルドとコンパイラーエラーの取得、GDScriptの解析・コンパイル診断、ビューポート・カメラ・単独ノードのスクリーンショット取得に対応。クエリによる編集は一括適用され、1回のCtrl+Zで取り消せるとR"
     },
     {
       "name": "3D New Era AI",
@@ -185298,6 +185523,37 @@
       "summary": "ドローンや無人車両向けの自動操縦スタック。マルチコプター、固定翼、VTOL、ローバーなどをサポートし、MAVLinkおよびDDS / ROS 2連携、SITLシミュレーション、ハードウェア・イン・ザ・ループ試験、飛行ログ解析のツールを備えるとREADMEに記載されています。"
     },
     {
+      "name": "0voice/expert_readed_books",
+      "genre": "other",
+      "url": "https://github.com/0voice/expert_readed_books",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは正版の購入を勧め、侵害申告があれば削除すると記載しています。掲載資料の権利者の許諾や個別の利用条件は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "0voice/expert_readed_books",
+      "stars": 13049,
+      "forks": 3680,
+      "open_issues": 14,
+      "size_kb": 6606084,
+      "language": "unknown",
+      "created": "2019-08-16",
+      "updated": "2025-06-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136745330351988851"
+      ],
+      "fetched_at": "2026-12-26T11:27:02.581427+00:00",
+      "path": "entries/other/0voice-expert_readed_books.md",
+      "summary": "READMEに分野別の書籍一覧があり、書名からリポジトリ内のPDFやMarkdown資料へ移動できます。計算機科学、ソフトウェア技術、ソフトウェア工学、数学、哲学、歴史などを扱っています。"
+    },
+    {
       "name": "LLM",
       "genre": "other",
       "url": "https://github.com/simonw/llm",
@@ -203649,6 +203905,37 @@
       "fetched_at": "2026-12-07T19:39:13.415369+00:00",
       "path": "entries/other/tedit-terraria-map-editor.md",
       "summary": "Terrariaのマップを編集する単体型のオープンソースエディターです。公式READMEは、ペイントに近い操作感でマップを編集できると説明しています。"
+    },
+    {
+      "name": "vedo",
+      "genre": "other",
+      "url": "https://github.com/marcomusy/vedo",
+      "repo": "marcomusy/vedo",
+      "license": "MIT",
+      "stars": 2286,
+      "language": "Python",
+      "created": "2017-11-10",
+      "updated": "2026-12-23",
+      "forks": 290,
+      "open_issues": 178,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 96022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132676028384604568"
+      ],
+      "fetched_at": "2026-12-26T11:30:51.022587+00:00",
+      "path": "entries/other/marcomusy-vedo.md",
+      "summary": "READMEには、STL・OBJ・PLYなどのメッシュや点群、ボリュームデータの読み込み、メッシュの切断・スライス・平滑化、面積・体積・重心・法線・曲率の計算、点群解析、可視化、インタラクティブな3D表示などが記載されています。機能一覧はプロジェクトREADMEの説明です。"
     },
     {
       "name": "Magenta RealTime",
@@ -224553,6 +224840,37 @@
       "fetched_at": "2026-12-01T04:37:22.998344+00:00",
       "path": "entries/other/roboflow-re-id.md",
       "summary": "人物 crop を外観埋め込みベクトルに変換し、同一人物の crop 同士が近く、異なる人物の crop 同士が離れるように扱う。検出器由来の supervision.Detections または画像ファイルの crop を入力できる。Market-1501・MSMT17での検索評価や、MOT形式動画から切り出した c"
+    },
+    {
+      "name": "WatuDisk（挖兔硬盘精灵）",
+      "genre": "other",
+      "url": "https://github.com/fan138/WatuDisk",
+      "repo": "fan138/WatuDisk",
+      "license": "GPL-3.0",
+      "stars": 146,
+      "language": "Python",
+      "created": "2026-09-24",
+      "updated": "2026-11-11",
+      "forks": 12,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 3262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136606667101880373"
+      ],
+      "fetched_at": "2026-12-26T11:24:17.889194+00:00",
+      "path": "entries/other/fan138-watudisk.md",
+      "summary": "READMEによると、SATA SMART属性やNVMe健康ログの確認、通電時間・累計書き込み量・残寿命・温度などの表示、読み取り専用の盤面スキャン、健康状態の色分け警告、ローカルHTMLレポート出力に対応します。README記載の機能であり、ここでは独立した動作確認を行っていません。"
     },
     {
       "name": "ZeroKit",
@@ -272079,6 +272397,24 @@
       ],
       "fetched_at": "2026-12-25T00:05:01.265914+00:00",
       "path": "articles/2026-11-16-author-minimax-h3-comfyui-pika-remix.md"
+    },
+    {
+      "name": "MiniMax H3でIC改札の参照画像を整理し、画像番号のずれを履歴で確認した制作記録",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/21/genai-lab-113-minimax-h3-tokyo-station-real-photo-reference-ic-ticket-gate-open-lane-5-refs-to-3-refs-00111-adopted-reference-numbering-mismatch-found-in-history-22clips-162s-16gb/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果、所要時間、作者の評価は記事内の制作報告であり、独立した再現確認はない。画像枚数とプロンプトの両方が変わった試行間の比較のため、どちらが結果に影響したかは切り分けられていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124092519155970365"
+      ],
+      "fetched_at": "2026-12-26T11:29:10.875362+00:00",
+      "path": "articles/2026-11-21-author-minimax-h3-ic.md"
     },
     {
       "name": "MiniMax H3で動画を作る：T2V・I2V・Ref2Vを方式別に解説",
