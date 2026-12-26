@@ -1,5 +1,5 @@
 {
-  "count": 9435,
+  "count": 9450,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -66265,6 +66265,24 @@
       "path": "articles/2026-11-13-author-sierra-releases-poppy-1.0-with-shopify-and-meta-muse-support.md"
     },
     {
+      "name": "Silo 2027.0のJavaScriptスクリプト機能とMCP連携",
+      "genre": "article",
+      "url": "https://nevercenter.com/index.php/Silo/about?cat_id=&p=&pid=158&search=Silo",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・連携方法はメーカーの告知内容に基づく。独立した実機検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123846839308894304"
+      ],
+      "fetched_at": "2026-12-26T03:57:57.301273+00:00",
+      "path": "articles/2026-11-10-author-silo-2027.0-javascript-mcp-2d9d4c392a.md"
+    },
+    {
       "name": "SingProbe Technical Report",
       "genre": "article",
       "url": "https://arxiv.org/abs/2608.30703",
@@ -68613,6 +68631,24 @@
       "path": "articles/2026-12-17-author-triad-a-tri-mode-autoregressive-diffusion-language-model.md"
     },
     {
+      "name": "TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2605.17170",
+      "published": "2026-05-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の性能値は著者らの実験報告であり、独立した再現確認は未実施。実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123851314006196368"
+      ],
+      "fetched_at": "2026-12-26T04:04:03.618368+00:00",
+      "path": "articles/2026-05-16-author-triaxialkv-toward-extreme-low-precision-kv-cache-quantization-for-agentic-infere.md"
+    },
+    {
       "name": "Tripoで踏み出した3D MMORPG開発",
       "genre": "article",
       "url": "https://speakerdeck.com/kokushin/projecteden-tripo-meetup-20261217",
@@ -70051,6 +70087,24 @@
       ],
       "fetched_at": "2026-12-24T20:26:44.418502+00:00",
       "path": "articles/2022-10-26-author-what-is-a-good-median-play-time-for-a-demo-benchmark.md"
+    },
+    {
+      "name": "What's New in CityEngine 2026.1",
+      "genre": "article",
+      "url": "https://www.esri.com/arcgis-blog/products/city-engine/3d-gis/whats-new-in-arcgis-cityengine-2026-1",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の機能説明と例の案内に基づく登録。実用性・再現性は独立確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123838789382799656"
+      ],
+      "fetched_at": "2026-12-26T03:51:31.562508+00:00",
+      "path": "articles/2026-11-11-author-what-s-new-in-cityengine-2026.1.md"
     },
     {
       "name": "What's new in Azure Container Apps at Ignite'26",
@@ -74165,6 +74219,24 @@
       "path": "articles/2026-11-05-author-c33c3fe8.md"
     },
     {
+      "name": "字节视频模型只占token的1.4%，但是占了算力的1/5，说话的艺术",
+      "genre": "article",
+      "url": "https://x.com/wquguru/status/2133120746650263765",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「算力の1/5」は確認した一次報道では裏付けられず、投稿の冗談めいた表現として扱う。1.4%は梁汝波氏が述べた推論token比率であり、独立計測値や計算量・費用の比率を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/wquguru/status/2133120746650263765"
+      ],
+      "fetched_at": "2026-12-26T03:53:19.739199+00:00",
+      "path": "articles/2026-12-16-author-token-1.4-1-5.md"
+    },
+    {
       "name": "宝玉：主会话与多个 Session 的任务管理方式",
       "genre": "article",
       "url": "https://x.com/dotey/status/2121434782433190063",
@@ -75477,6 +75549,24 @@
       "path": "articles/2026-11-17-author-d1.2-d1.2-ultra.md"
     },
     {
+      "name": "画面を隠したスマホPIN入力動画でのAI推測テスト",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2133109950696374543",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の報告ではGPT-6.3 Astraは5本中4本、Gemini 4 Neonは1本で正解PINが候補に含まれた。独立検証済みの結果ではなく、投稿だけでは手順・入力動画・プロンプトを確認できない。別途報じられた実験者への聞き取りでは動画に音声が含まれ、無音条件は試されていないとのこと。手の動きだけでPINを特定できることや、実際に端末を解除できることを示す結果とは区別が必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/masahirochaen/status/2133109950696374543"
+      ],
+      "fetched_at": "2026-12-26T03:58:06.062822+00:00",
+      "path": "articles/2026-12-16-author-pin-ai.md"
+    },
+    {
       "name": "百度Q3财报：营收308亿元，AI云基础设施收入增长94%",
       "genre": "article",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxpwx1129259.shtml",
@@ -75869,6 +75959,24 @@
       ],
       "fetched_at": "2026-12-10T01:24:59.328126+00:00",
       "path": "articles/2026-12-03-author-2-kurage-order-desk-ai.md"
+    },
+    {
+      "name": "视频生成成本核算：芯片之外的成本项",
+      "genre": "article",
+      "url": "https://x.com/dingyi/status/2133110337583100102",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際の動画1本あたりの費用、各項目の金額や算定方法は示されておらず、この投稿の費用説明は独立した実測・検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/wquguru/status/2133120746650263765"
+      ],
+      "fetched_at": "2026-12-26T03:53:12.750556+00:00",
+      "path": "articles/2026-12-17-author-f60afce4.md"
     },
     {
       "name": "言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました",
@@ -97812,6 +97920,37 @@
       "summary": "公式READMEによると、複数のブラウザーまたはCLIノードでGPUメモリーを共有し、WebGPUとWebRTCを使ってモデル推論を分散できます。ブラウザーでチャットでき、CLIからはローカルのAnthropic Messages互換およびOpenAI Chat Completions互換APIを公開してコーディングエ"
     },
     {
+      "name": "栗子老师的材质 Skill (lizi-pbr-skill)",
+      "genre": "coding-agent",
+      "url": "https://github.com/Dalizi2026/lizi-pbr-skill",
+      "repo": "Dalizi2026/lizi-pbr-skill",
+      "license": "unknown",
+      "stars": 68,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-23",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 70772,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "材質生成や写真分析などの効果はREADMEに記載された作者の説明。独立した実機検証は未確認。READMEはBlender 5.2.1での検証を記載し、他バージョンでは互換性確認を求めている。リポジトリの計測ライセンス欄はunknown。READMEではコード・ワークフロー・文書をCC BY-NC-SA 4.0、上流CC0素材は元のライセンスと説明している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133109891229425996"
+      ],
+      "fetched_at": "2026-12-26T03:58:34.858745+00:00",
+      "path": "entries/coding-agent/dalizi2026-lizi-pbr-skill.md",
+      "summary": "READMEによると、Blenderで白模からの材質設定、参考画像に基づく材質調整、指定範囲の局所精修を行うAgent Skill。Cyclesの材質ノード、貼图、ライティングをBlender内で編集できる形で扱うとしている。内蔵リソースとして4枚の2K HDRIと25枚の表面ディテール貼图を記載。"
+    },
+    {
       "name": "SL UI Library",
       "genre": "coding-agent",
       "url": "https://github.com/SLtowl/sl-ui-library",
@@ -110970,6 +111109,37 @@
       ],
       "fetched_at": "2026-12-24T18:48:08.313106+00:00",
       "path": "articles/2026-10-05-author-what-pass-k-cannot-measure-evaluating-diversity-and-capability-retention-after-p.md"
+    },
+    {
+      "name": "ai-experiment-lab",
+      "genre": "eval",
+      "url": "https://github.com/arimoto1-beep/ai-experiment-lab",
+      "repo": "arimoto1-beep/ai-experiment-lab",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-10",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文はClaude Haiku 5.5 / highを使った「第46回実験」と説明しているが、添付READMEで確認できる記事一覧の先頭は第32回で、この投稿の実験記録や手順はREADME内で確認できない。投稿に記載された実験内容は投稿者の説明として扱い、リポジトリ上の独立した裏付けとは区別する。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/arisan2026/status/2136622768426996013"
+      ],
+      "fetched_at": "2026-12-26T03:57:38.006621+00:00",
+      "path": "entries/eval/arimoto1-beep-ai-experiment-lab.md",
+      "summary": "AIの能力・判断・協調・自律性を実験で検証するプロジェクト。READMEには、モデルや推論設定を変えた比較、回答の正誤・形式・実行時間・API換算費用の記録、コードレビュー実験、実験記録の公開例が記載されている。"
     },
     {
       "name": "edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
@@ -146222,6 +146392,37 @@
       "summary": "READMEによると、文章などを選択肢に分類し、回答、確率、予測集合、保留フラグ、振り分け先を返す。画像・音声・動画も扱うと説明されている。"
     },
     {
+      "name": "Antigravity Tools",
+      "genre": "model-serving",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "repo": "lbjlaq/Antigravity-Manager",
+      "license": "unknown",
+      "stars": 35889,
+      "language": "Rust",
+      "created": "2025-11-26",
+      "updated": "2026-12-26",
+      "forks": 3721,
+      "open_issues": 1472,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 134433,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できるのはAntigravity/Gemini形式への変換と対応ルートの説明まで。投稿にあるClaude CodeからGoogle Geminiモデルを呼び出す具体的な互換性や、配額・アカウント切替等の詳細は、提示されたREADME本文の範囲では確認できない。動作を独立検証したものではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2133108114010599708"
+      ],
+      "fetched_at": "2026-12-26T03:59:17.109637+00:00",
+      "path": "entries/model-serving/lbjlaq-antigravity-manager.md",
+      "summary": "Antigravityアカウントを管理し、対応するAIクライアント向けにローカルゲートウェイを提供する。READMEにはOpenAI Chat Completions、OpenAI Responses、Anthropic Messages、Gemini互換APIルート、モデル名の対応付け、アカウント選択や優先度設定、リ"
+    },
+    {
       "name": "Unlimited OCR 2",
       "genre": "model-serving",
       "url": "https://github.com/baidu/Unlimited-OCR",
@@ -156284,6 +156485,24 @@
       "fetched_at": "2026-12-15T07:09:31.292563+00:00",
       "path": "models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md",
       "summary": "Gemma 4 E4B-ITを基にしたGGUF形式のモデルとして配布され、複数の量子化ファイルが掲載されている。配布者は拒否応答を抑えた「Aggressive」版と説明し、「0/465 Refusals」と記載しているが、これは配布者の報告であり、独立した性能確認ではない。"
+    },
+    {
+      "name": "How to Design an AI Gateway for 10B+ Requests a Month",
+      "genre": "model-serving",
+      "url": "https://x.com/i/article/2132841526585589760",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月100億件超の処理規模や記載された可用性・効果は著者の説明であり、独立した実測として確認していない。記事はTrueFoundryとの共同制作と記載されているため、製品機能の説明も記事内の記述として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kewangx/status/2133111794071986514"
+      ],
+      "fetched_at": "2026-12-26T03:56:57.025156+00:00",
+      "path": "articles/2026-12-15-author-how-to-design-an-ai-gateway-for-10b-requests-a-month.md"
     },
     {
       "name": "Hugging Face Spaces ZeroGPU 公式ドキュメント",
@@ -180162,6 +180381,37 @@
       "summary": "2D CAD図面の作成と編集。DXF・DWGからPDF、PNG、SVGへの変換やDXF・DWG間の変換をCLIで実行できる。ESRI Shapefileは読み込み専用。DWG入出力には対応ビルドが必要。"
     },
     {
+      "name": "OpenDroneMap (ODM)",
+      "genre": "other",
+      "url": "https://github.com/OpenDroneMap/ODM",
+      "repo": "OpenDroneMap/ODM",
+      "license": "AGPL-3.0",
+      "stars": 6732,
+      "language": "Python",
+      "created": "2014-09-25",
+      "updated": "2026-12-16",
+      "forks": 1349,
+      "open_issues": 124,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 13650,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123846336219169151"
+      ],
+      "fetched_at": "2026-12-26T03:57:56.367004+00:00",
+      "path": "entries/other/opendronemap-odm.md",
+      "summary": "JPEG・TIFF・DNGの空撮画像を処理して、分類点群、テクスチャ付き3Dモデル、地理参照付き正射画像、標高モデルを生成できます。対応OSはWindows、Mac、LinuxとREADMEに記載されています。動画からの画像自動抽出はバージョン3.0.4以降に対応し、GPS情報を含むSRT字幕ファイルも利用できます。"
+    },
+    {
       "name": "Anything → NotebookLM",
       "genre": "other",
       "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
@@ -189410,6 +189660,37 @@
       "fetched_at": "2026-11-14T07:16:28.594729+00:00",
       "path": "entries/other/thednp-kute.js.md",
       "summary": "Web向けのJavaScriptアニメーションエンジン。READMEでは、CSSプロパティ、HTML属性、SVGのtransform・stroke描画・path morphing、テキストや数値のアニメーションなどのコンポーネントを説明している。全18コンポーネントのうち、すべてが標準配布パッケージに含まれるわけではな"
+    },
+    {
+      "name": "shot-scraper",
+      "genre": "other",
+      "url": "https://github.com/simonw/shot-scraper",
+      "repo": "simonw/shot-scraper",
+      "license": "Apache-2.0",
+      "stars": 2649,
+      "language": "Python",
+      "created": "2022-03-08",
+      "updated": "2026-12-07",
+      "forks": 141,
+      "open_issues": 67,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2123845329036722446"
+      ],
+      "fetched_at": "2026-12-26T03:57:22.979631+00:00",
+      "path": "entries/other/simonw-shot-scraper.md",
+      "summary": "公式READMEによると、Webサイトのスクリーンショット取得、動画デモの記録、JavaScriptを使ったサイトのスクレイピングができるCLIツール。READMEにはGitHub Actionsでスクリーンショットを取得するテンプレートや、定期更新するスクリーンショットの利用例も案内されている。"
     },
     {
       "name": "译幕 Zimoo",
@@ -200715,6 +200996,37 @@
       "fetched_at": "2026-11-14T17:05:32.238723+00:00",
       "path": "entries/other/trentorch-trentorch.md",
       "summary": "NumPyを基礎に機械学習フレームワークの仕組みを学ぶCLIカリキュラムと、ブラウザーで取り組めるコーディング問題を提供します。READMEにはWeb版の問題数を1,647、CLI版を20モジュールと記載。問題には課題文、理論、スターターファイル、テスト、参照解答が含まれます。"
+    },
+    {
+      "name": "CleanJepa",
+      "genre": "other",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "repo": "HappyFox001/CleanJepa",
+      "license": "MIT",
+      "stars": 840,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-25",
+      "forks": 80,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5206,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応範囲はプロジェクトの説明に基づき、独立した実機検証は行っていません。Quick startのMicroduck手順はuvとCUDA GPU 1台を必要とすると記載されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133111402650873958"
+      ],
+      "fetched_at": "2026-12-26T03:59:59.363447+00:00",
+      "path": "entries/other/happyfox001-cleanjepa.md",
+      "summary": "READMEによると、画像・動画・マルチモーダルのJEPAと行動条件付き潜在世界モデルを組み立てられるPyTorchフレームワークです。エンコーダー、マスキング、予測器、目的関数、プランナーなどをレジストリ経由で組み合わせ、学習レシピや評価用プローブ、検索、計画の機能を提供すると説明されています。公式重みの読み込みや分"
     },
     {
       "name": "Terra",
@@ -229021,6 +229333,25 @@
       "summary": "写真の主題を、同じ紙面上の子どものクレヨン画と大人の鉛筆注釈で表現する画像生成。"
     },
     {
+      "name": "毎朝noteからポジティブな記事を3件紹介する定期タスク用プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/tetumemo/status/2133098513160601633",
+      "prompt_sha1": "e64655ea9886cf25270bd24b7c56343af1df74cc",
+      "target": "Muse",
+      "transcribed_from": "image",
+      "flags": [],
+      "type": "prompt",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133098513160601633"
+      ],
+      "fetched_at": "2026-12-26T04:02:55.651914+00:00",
+      "path": "prompts/prompt-design/note-3-e64655ea98.md",
+      "summary": "毎朝noteを巡回し、人生に役立つポジティブな記事を1日に3つ紹介させる。"
+    },
+    {
       "type": "article",
       "name": "落合陽一の公開制作をもとにした二次AIデザイン指針",
       "genre": "prompt-design",
@@ -232241,6 +232572,37 @@
       "fetched_at": "2026-12-25T06:41:58.192928+00:00",
       "path": "entries/rag/peaskeeper-pi-searxng.md",
       "summary": "Pi の現行モデルを使う web_research が、SearXNG 検索と HTML ページの読取を独立した一時コンテキストで行い、出典リンク付きの回答を主セッションに返す。/research で手動実行でき、steps は 1～10、既定値は 6。"
+    },
+    {
+      "name": "Commonplace",
+      "genre": "rag",
+      "url": "https://github.com/Matieusz0/Commonplace",
+      "repo": "Matieusz0/Commonplace",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Rust",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 41999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのAPK配布リンクは別オーナーの https://github.com/0xPD33/commonplace/releases/latest を指している。対象リポジトリとの関係や配布物の同一性は、添付READMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133106390755643468"
+      ],
+      "fetched_at": "2026-12-26T04:00:39.695866+00:00",
+      "path": "entries/rag/matieusz0-commonplace.md",
+      "summary": "Android端末内に保存したWikipediaなどの参照テキストを検索し、小型AIモデルで回答を作成して出典を示すオフライン研究アシスタント。READMEでは、比較、Wikidataの事実を使った計算、会話のフォローアップ、回答の出典照合も説明されている。これらの機能・性能説明はREADME上の作者の記述であり、独立"
     },
     {
       "name": "Second Brain Template",
