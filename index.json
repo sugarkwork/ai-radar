@@ -1,5 +1,5 @@
 {
-  "count": 10680,
+  "count": 10695,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -56231,6 +56231,22 @@
       "path": "articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md"
     },
     {
+      "name": "CloudBase「小程序成长计划」AI资源包调用来源治理公告",
+      "genre": "article",
+      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan-usage-governance",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2132423878085574932"
+      ],
+      "fetched_at": "2026-12-26T19:10:53.926432+00:00",
+      "path": "articles/2026-12-24-author-cloudbase-ai.md"
+    },
+    {
       "name": "Cloudflare Agents SDKのAgent Skillsをファイルから読み込む機能",
       "genre": "article",
       "url": "https://developers.cloudflare.com/changelog/post/2026-10-29-agent-skills-from-files/",
@@ -104600,6 +104616,35 @@
       "summary": "Google、Bing、AI Search向けのSEO Agent Skill。READMEでは、技術SEO監査、自然検索の診断、キーワードとページの対応付け、サイト移行計画、明示的な許可を得たコード修正などを用途として挙げている。結論は直接観察・推論・証拠不足を区別し、ランキングや掲載を保証しない。出典: https"
     },
     {
+      "name": "Reference to Game",
+      "genre": "coding-agent",
+      "url": "https://github.com/gokayfem/reference-to-game",
+      "repo": "gokayfem/reference-to-game",
+      "license": "MIT",
+      "stars": 475,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-22",
+      "forks": 59,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 115617,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/songsong/status/2124337874317582556"
+      ],
+      "fetched_at": "2026-12-26T19:11:58.941519+00:00",
+      "path": "entries/coding-agent/gokayfem-reference-to-game.md",
+      "summary": "画像、動画、シート、スケッチ、モデル、音声、URL、文章のアイデアを入力し、コーディングエージェントが参照の見た目の方向性を保ちながらゲームを実装するためのワークフローを提供する。READMEでは Three.js + TypeScript + Vite を標準実装プロファイルとして挙げ、2D、2.5D、3Dを扱う。画"
+    },
+    {
       "name": "animation-styles",
       "genre": "coding-agent",
       "url": "https://github.com/deenukhan/animation-styles",
@@ -112308,6 +112353,37 @@
       "summary": "Claude Code自身がhooks経由で報告する情報を記録し、ツール呼び出しのコールツリー、所要時間、トークン量をテキストまたはHTMLで表示する。セッション単位に加え、ブランチに記録されたセッションの集計も表示できる。READMEはCodexを未対応としている。"
     },
     {
+      "name": "sabotage-finder",
+      "genre": "coding-agent",
+      "url": "https://github.com/shade-familiar/sabotage-finder",
+      "repo": "shade-familiar/sabotage-finder",
+      "license": "MIT",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スキャンや監査の検出精度・実用性は独立確認されていない。READMEの機能説明は作者による記述。フル監査には作業を書いていない別モデルを使う手順が案内されている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136855990595449092"
+      ],
+      "fetched_at": "2026-12-26T19:18:40.376585+00:00",
+      "path": "entries/coding-agent/shade-familiar-sabotage-finder.md",
+      "summary": "READMEによると、リポジトリをスキャンしてエージェントが加えた変更の手掛かり、削除された作業、コミット上のモデル帰属などを調べられる。scan.pyにはgit情報、merge-baseとの差分、JSON/Markdown出力などの例がある。removed.pyは削除されたルール・テスト・コードを確認し、claims"
+    },
+    {
       "name": "Real",
       "genre": "coding-agent",
       "url": "https://github.com/RazinAleksandr/real-app",
@@ -112366,6 +112442,37 @@
       "fetched_at": "2026-12-22T12:26:56.685944+00:00",
       "path": "entries/coding-agent/samfoy-pi-lsp-extension.md",
       "summary": "Pi に LSP サーバーを接続し、診断、シンボル情報、定義・参照検索、リネームのプレビュー、コードアクション、補完などを利用できる。READMEによると、LSPが起動していない場合に一部ツールはtree-sitterへフォールバックし、LSPが稼働中ならwrite/edit後に変更ファイルのエラーを結果へ自動追加する"
+    },
+    {
+      "name": "uw-mode",
+      "genre": "coding-agent",
+      "url": "https://github.com/longhaiqwe/uw-mode",
+      "repo": "longhaiqwe/uw-mode",
+      "license": "MIT",
+      "stars": 43,
+      "language": "unknown",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 7,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は常駐ルールを7条としているが、対象リポジトリのREADMEは6条としている。 投稿文は常駐ルールを「7条」としていますが、READMEでは「6条」と記載されています。投稿文にある「本機能」は、READMEの記述に合わせて6条として扱っています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RohoQinAI/status/2124349078305939702"
+      ],
+      "fetched_at": "2026-12-26T19:12:42.897196+00:00",
+      "path": "entries/coding-agent/longhaiqwe-uw-mode.md",
+      "summary": "READMEによると、複雑・曖昧、または手戻りのコストが高い作業で使う、AIエージェント向けの知識作業ルールを提供します。着手前の条件整理、案の比較、境界の確認、振り返りなどを4段階で扱います。"
     },
     {
       "name": "grokbot-skills",
@@ -113135,6 +113242,37 @@
       "fetched_at": "2026-12-26T02:17:30.516445+00:00",
       "path": "entries/coding-agent/isaacgemal-family-history-starter.md",
       "summary": "家族史調査で確認した主張と根拠を整理し、ブラウザーで開く家系図、年表・場所、出典、未確定の手掛かり、調査記録をまとめるためのキット。READMEでは、人物を選んで祖先や親族、根拠を確認できると説明している。"
+    },
+    {
+      "name": "lease-please",
+      "genre": "coding-agent",
+      "url": "https://github.com/andykog/lease-please",
+      "repo": "andykog/lease-please",
+      "license": "MIT",
+      "stars": 33,
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 445,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136855990595449092"
+      ],
+      "fetched_at": "2026-12-26T19:18:36.468148+00:00",
+      "path": "entries/coding-agent/andykog-lease-please.md",
+      "summary": "エージェントがポート、デスクトップアプリ、サインイン済みブラウザプロファイル、画面などの共有資源を使う前にリースを取得し、他のセッションが解放を待てる。リースはエージェント停止時に終了する。READMEは、これは合意による調整であり、リースを使わない人やエージェントの利用をブロックするロックではないと説明している。"
     },
     {
       "name": "Diorama",
@@ -120280,6 +120418,30 @@
       "fetched_at": "2026-12-19T16:18:02Z",
       "path": "models/coding-agent/nvidia-nemotron-labs-cascade-3-30b-a3b.md",
       "summary": "NVIDIAのモデルカードは、Cascade-3をエージェント型コーディング向けの30B MoEモデル（約3B活性化パラメータ）として説明しています。カード掲載のベンチマークでは複数のコーディング・エージェント評価結果を示しています。これらはカード記載の評価結果であり、独立実測ではありません。"
+    },
+    {
+      "name": "Nail-Qwen4-35B-A3B-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF",
+      "model": "peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は配布者が記載したベンチマーク結果で、独立検証ではない。記載された比較はUD-Q4_K_Mのみで、他の量子化版の性能測定は確認できない。",
+      "downloads": 97079,
+      "likes": 55,
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132386404365652412"
+      ],
+      "fetched_at": "2026-12-26T19:14:01Z",
+      "path": "models/coding-agent/peculiar-ragdoll-nail-qwen4-35b-a3b-gguf.md",
+      "summary": "Qwen4-35B-A3BのGGUF量子化版を配布するモデル。配布ページによると、各量子化版にSharp Qwen4テンプレート v1.0.0 が埋め込まれ、llama.cppで自動適用される。作者はUD-Q4_K_MでSWE-bench-Live、Claw-Eval、MMLU-Proの比較結果を掲載している。"
     },
     {
       "name": "Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
@@ -133664,6 +133826,37 @@
       "summary": "エージェントベースモデルやシミュレーションのパラメータ較正に使うPythonツールボックスです。サンプラーが候補パラメータを提案し、モデルを実行し、損失関数でシミュレーション結果と実データの適合度を評価する処理を繰り返します。READMEでは経済、疫学、生物学、物流などのモデルを扱えると説明されています。"
     },
     {
+      "name": "hedge-funds-trading-algorithms",
+      "genre": "finance-quant",
+      "url": "https://github.com/51bodila/hedge-funds-trading-algorithms",
+      "repo": "51bodila/hedge-funds-trading-algorithms",
+      "license": "unknown",
+      "stars": 60,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 38,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4083,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは暗号資産60銘柄（2023年1月〜2026年11月、取引ごと0.10%）と米国株505銘柄（2014年3月〜2018年2月、取引ごと0.05%）の検証を記載し、123アルゴリズム中10件が手数料後に利益、両市場で利益となったものが2件と報告している。これは作者による報告で、独立実測ではない。README抜粋では残りの検証条件や結果の限界を確認できないため、成績の一般化は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136855990595449092"
+      ],
+      "fetched_at": "2026-12-26T19:18:33.988828+00:00",
+      "path": "entries/finance-quant/51bodila-hedge-funds-trading-algorithms.md",
+      "summary": "READMEによると、101件の数式、151件の戦略カード、計252件を収録し、うち181件にコードがある。内訳は数式101件、オプション戦略58件、価格ルール22件。暗号資産・米国株の価格を取得して123件をテストし、選択期間と評価期間を分け、手数料を差し引く機能を説明している。"
+    },
+    {
       "name": "StateSpaceEcon.jl",
       "genre": "finance-quant",
       "url": "https://github.com/bankofcanada/StateSpaceEcon.jl",
@@ -139010,6 +139203,37 @@
       "fetched_at": "2026-12-20T08:25:48.719972+00:00",
       "path": "entries/image-gen/jianzongwu-diffsensei.md",
       "summary": "公式READMEは、DiffSenseiについて、キャラクター画像を使ったカスタマイズや外観の変更に対応する、可変解像度（辺の長さ64〜2048）の白黒漫画パネル生成を説明している。これはREADMEに記載された機能説明であり、独立した品質評価ではない。"
+    },
+    {
+      "name": "Fizgig",
+      "genre": "image-gen",
+      "url": "https://github.com/shootthesound/Fizgig",
+      "repo": "shootthesound/Fizgig",
+      "license": "Apache-2.0",
+      "stars": 916,
+      "language": "Python",
+      "created": "2026-04-20",
+      "updated": "2026-12-26",
+      "forks": 102,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73687,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はGPU 16GB以上・RAM 48GB以上を動作要件としているが、READMEはファインチューニングを8GB GPUから可能と説明している。元投稿のモデル融合機能に限定した条件かどうかはREADMEから確認できず、条件の範囲を確定できない。 元投稿にある「Fizgig 9.8.3」のブロック融合・強度調整・新しいベースモデルとしての保存機能、およびGPU 16GB以上・RAM 48GB以上（16GB GPUでは64GB）という条件は、添付READMEから確認できません。READMEはファインチューニングを8GB GPUから可能と記載していますが、対象機能や条件の範囲が異なる可能性があり、元投稿の条件との関係は確定できません。機能の実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124343415144116729"
+      ],
+      "fetched_at": "2026-12-26T19:13:26.674603+00:00",
+      "path": "entries/image-gen/shootthesound-fizgig.md",
+      "summary": "READMEでは、複数の画像モデルを対象にLoRA学習、ファインチューニング、LoRA修復、学習結果の確認を行うワークベンチとして説明されています。対象モデルの一覧にはKlein 9B、Flux 3 Image Klein、Fibo 2.0、Krea 2、MiniMax H3、Qwen Image 2.1、SDXLなど"
     },
     {
       "name": "ComfyUI-Krea2Edit",
@@ -154883,6 +155107,25 @@
       "summary": "AIエージェントからデスクトップアプリを操作するためのツール。公式ドキュメントでは、macOS、Windows、Linuxに対応すると説明されている。"
     },
     {
+      "name": "DEATHLOOP（Epic Games Store）",
+      "genre": "link-service",
+      "url": "https://store.epicgames.com/p/deathloop",
+      "pricing": "free",
+      "pricing_detail": "確認時点で基本版は無料（通常価格 $59.99 と表示）。無料提供は2026-12-26 16:00 UTC終了と公式ページに表示。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2136855990595449092"
+      ],
+      "fetched_at": "2026-12-26T19:18:32Z",
+      "path": "links/link-service/store.epicgames.com-deathloop-epic-games-store.md",
+      "summary": "Epic Games Storeで基本版DEATHLOOPを期間限定で無料入手する。"
+    },
+    {
       "name": "ElevenLabs ElevenCreative 料金ページ",
       "genre": "link-service",
       "url": "https://elevenlabs.io/pricing",
@@ -156564,6 +156807,27 @@
       "fetched_at": "2026-12-26T15:25:02Z",
       "path": "links/link-service/drive.tencent.com-tencent-drive.md",
       "summary": "複数のAIアプリが扱うデータをまとめて保存し、共有コンテキストとして利用するクラウドストレージ。"
+    },
+    {
+      "name": "衣姿 PoseWear",
+      "genre": "link-service",
+      "url": "https://posewear.pages.dev/",
+      "pricing": "free",
+      "pricing_detail": "公式READMEはサイトを無料・無登録・有料プランなしと説明。クラウド画像生成には利用者自身のAPIキーを設定する方式で、API料金は各プロバイダー側の条件による。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画像素材の利用条件は素材ごとに異なり、公式READMEは一部の上流素材について商用利用・再配布に制限があると説明している。利用前に各素材の原作者へ条件を確認すること。投稿にある「原作者は日本人」という主張は、今回確認した公式サイト・READMEでは確認できなかった。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2132377551997960604"
+      ],
+      "fetched_at": "2026-12-26T19:11:37Z",
+      "path": "links/link-service/posewear.pages.dev-posewear.md",
+      "summary": "絵画・写真・AI画像制作で使う姿勢、人物、服装、背景などの視覚参考を探し、ブラウザー上で整理・比較・利用するためのサービス。"
     },
     {
       "name": "阅读指南 Readzn",
@@ -164455,6 +164719,37 @@
       "summary": "MCPサーバーが送るイベントを受けてPiセッションを起動する拡張。READMEによると、イベントデータはモデルに未信頼入力として渡され、ユーザー指示として扱わないよう明示される。イベント配信はexactly-onceではなく、クラッシュ時に重複再生される場合がある。"
     },
     {
+      "name": "ACP to MCP Gateway",
+      "genre": "mcp-server",
+      "url": "https://github.com/Ouyangchunchen/ACP_TO_MCP",
+      "repo": "Ouyangchunchen/ACP_TO_MCP",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、Doubao CLI 2.41.1が ask_risky でゲートウェイの承認・ファイルインターフェースを呼ばずにファイル操作やコマンド実行を行ったと報告している。plan と allowed_directories では内部ツールを隔離できないとの記載がある。これはREADME記載の実測報告であり、独立検証ではない。初回は独立した作業ディレクトリを使い、強い隔離には低権限アカウントまたはシステムサンドボックスが必要とされる。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yttySs/status/2136855990595449092"
+      ],
+      "fetched_at": "2026-12-26T19:18:44.171357+00:00",
+      "path": "entries/mcp-server/ouyangchunchen-acp_to_mcp.md",
+      "summary": "MCPクライアントからACP v1対応のCLIを呼び出し、タスクの開始・状態確認・結果取得・追問・キャンセルを行える。SQLiteを使ってセッションとタスクを管理し、クライアント切断後も独立したworkerがタスクを処理する構成。Doubao CLI用アダプターを同梱し、他のACP v1対応CLIも接続できるとREAD"
+    },
+    {
       "name": "Blender AI Bridge",
       "genre": "mcp-server",
       "url": "https://github.com/WeLizard/Blender-AI-Bridge",
@@ -166397,6 +166692,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/deepseek-ai-deepinfer.md",
       "summary": "DeepSeek-V4.1-Flashをオフラインで推論し、構造化出力などを扱う。"
+    },
+    {
+      "name": "FlashAttention",
+      "genre": "model-serving",
+      "url": "https://github.com/Dao-AILab/flash-attention",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「同じ計算で待ち時間が大幅に減る」という説明や、他方式との速度・費用比較は、提示されたREADMEだけでは確認できない。",
+      "repo": "Dao-AILab/flash-attention",
+      "stars": 25479,
+      "forks": 3340,
+      "open_issues": 1525,
+      "size_kb": 24967,
+      "language": "Python",
+      "created": "2022-05-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 38,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2136856962134331833"
+      ],
+      "fetched_at": "2026-12-26T19:14:54.466736+00:00",
+      "path": "entries/model-serving/dao-ailab-flash-attention.md",
+      "summary": "FlashAttentionおよびFlashAttention-2の公式実装を提供する。READMEにはFlashAttention-3のベータ版とFlashAttention-4についても記載がある。"
     },
     {
       "name": "DwarfStar (ds4)",
@@ -226793,6 +227119,37 @@
       "summary": "READMEによると、Forgeはrustc向けのコード生成バックエンドで、独自のバックエンドを使ってLLVMの代わりにコードをコンパイルする。CargoをラップするCLIも提供し、Cargoのマニフェスト、ロックファイル、ワークスペースをそのまま使い、コンパイル済みクレートをコンテンツアドレス方式のストアで共有すると"
     },
     {
+      "name": "FreeTouchDeck",
+      "genre": "other",
+      "url": "https://github.com/DustinWatts/FreeTouchDeck",
+      "repo": "DustinWatts/FreeTouchDeck",
+      "license": "MIT",
+      "stars": 725,
+      "language": "C",
+      "created": "2020-08-27",
+      "updated": "2024-05-22",
+      "forks": 150,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5497,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはArduino ESP32 core 3.xへの移行でコンパイルできない場合があると説明しています。記載された対応ハードウェア以外は動作しない可能性があり、カスタム構成は公式サポート対象外です。実機での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132434174992699444"
+      ],
+      "fetched_at": "2026-12-26T19:05:04.718276+00:00",
+      "path": "entries/other/dustinwatts-freetouchdeck.md",
+      "summary": "ESP32、タッチスクリーン、BLEを使ってWindows/macOS/Linuxを操作するタッチ式マクロキーパッドを構成できます。READMEでは、アプリ起動やスクリプト実行、アプリのフォーカスに応じたページ切り替えを行う別のヘルパーアプリも案内しています。"
+    },
+    {
       "name": "Oracle Cloud Infrastructure CLI",
       "genre": "other",
       "url": "https://github.com/oracle/oci-cli",
@@ -250093,6 +250450,31 @@
       "fetched_at": "2026-12-24T14:14:32.236832+00:00",
       "path": "models/other/huihui-ai-huihui-qwen4-35b-a3b-zhstyle-mlfix-merged-abliterated-gguf.md",
       "summary": "配布者は、ベースとなるhuihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Mergedにabliterationを施し、モデルの拒否応答を取り除くことを目的としたGGUF版と説明しています。これは配布者の説明であり、拒否応答の変化や生成品質を独立に確認した結果ではありません。"
+    },
+    {
+      "name": "Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated",
+      "model": "huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated",
+      "license": "apache-2.0",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "作者自身がREADMEで「crude, proof-of-concept implementation」と説明している。 モデルカードによると、安全性の最適化は十分に行われておらず、標準的な安全保証はない。生成内容の安全性や実用性は独立検証していない。",
+      "downloads": 621,
+      "likes": 25,
+      "created": "2026-06-08",
+      "updated": "2026-06-09",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132401188536455260"
+      ],
+      "fetched_at": "2026-12-26T19:13:29Z",
+      "path": "models/other/huihui-ai-huihui-gemma-4-12b-it-qat-q4_0-unquantized-abliterated.md",
+      "summary": "Gemma 4 12B instruct系モデルをベースに、拒否応答を減らすabliterationを施したモデル。作者はthinking modeとnon-thinking modeの両方に処理を適用し、対象レイヤーは23〜36と説明しています。"
     },
     {
       "name": "Hy-MT3-30B-A3B GGUF",
@@ -288410,6 +288792,25 @@
       "fetched_at": "2026-12-25T00:00:00+09:00",
       "path": "models/video-gen/lakonik-pi-h3.md",
       "summary": "MiniMax H3用の2ステップまたは4ステップの動画生成アダプター。作者の説明では、DWD版は最終ステップで動画フレームを直接予測し、動画VAEデコーダーを省略する。テキスト、先頭フレーム、末尾フレームで条件付けできる。"
+    },
+    {
+      "name": "pi-H3 Demo（Lakonik）",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "pricing": "freemium",
+      "pricing_detail": "SpaceはZeroGPU上で稼働。Hugging Face公式資料では既存ZeroGPU Spaceは無料利用可能だが、日次GPU枠はアカウント種別により異なる。未認証は共有枠2分、無料アカウントは5分、PROは40分。PRO等は枠超過後にプリペイドクレジットを使える。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/HanshengCh/status/2124361156966130031"
+      ],
+      "fetched_at": "2026-12-26T19:12:53Z",
+      "path": "links/video-gen/huggingface.co-pi-h3-demo-lakonik.md",
+      "summary": "Lakonikのpi-H3動画生成デモ。Spaceページ上で実行中と表示され、ZeroGPUで稼働している。"
     },
     {
       "name": "pi-video — NoTensorStrata fork",
