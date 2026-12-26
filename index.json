@@ -1,5 +1,5 @@
 {
-  "count": 9306,
+  "count": 9307,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -68614,6 +68614,24 @@
       ],
       "fetched_at": "2026-12-08T04:41:44.014356+00:00",
       "path": "articles/2026-11-05-author-vercel-schedules-is-now-in-public-beta.md"
+    },
+    {
+      "name": "Vercel Token Pass：料金・モデル別利用枠・5時間上限と支出制御",
+      "genre": "article",
+      "url": "https://vercel.com/docs/ai-gateway/token-pass",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文では「scoped key」とあるが、公式ドキュメントではToken Pass-scoped keyの利用には作成時の設定が必要で、標準キーは上限後にAI Gatewayクレジットへフォールバックすると説明されている。投稿者が実際にどの設定を使ったかは未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/limkneo/status/2136444982387261521"
+      ],
+      "fetched_at": "2026-12-26T02:03:24.164799+00:00",
+      "path": "articles/2026-12-17-author-vercel-token-pass-5.md"
     },
     {
       "name": "Vercel：skills.sh掲載の悪意あるエージェントスキルに関するセキュリティ情報",
