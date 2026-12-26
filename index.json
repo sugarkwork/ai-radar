@@ -1,5 +1,5 @@
 {
-  "count": 10240,
+  "count": 10252,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47885,6 +47885,24 @@
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md"
     },
     {
+      "name": "AI動画のショット間の連続性を保つための確認・プロンプト手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ygjoqo/this_higgsfield_film_looks_amazing_shot_by_shot/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "映画の不整合や作者が述べる原因・編集回数は投稿者の観察・説明であり、独立確認はしていない。手順の実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:12:10.042910+00:00",
+      "path": "articles/2026-12-09-author-ai.md"
+    },
+    {
       "name": "AI動画の今週(5)：11月第3週に伸びた型",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/21/ai-video-weekly-05/",
@@ -55518,6 +55536,22 @@
       "path": "articles/2026-11-13-author-deepseek-v4.1-flash.md"
     },
     {
+      "name": "Denis Villeneuve, Timothée Chalamet, Austin Butler and Zendaya on the making of Dune: Part Two",
+      "genre": "article",
+      "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-part-two-making-of-interview-feature/",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:12:23.649668+00:00",
+      "path": "articles/2026-12-12-author-denis-villeneuve-timoth-e-chalamet-austin-butler-and-zendaya-on-the-making-of-du.md"
+    },
+    {
       "name": "Dense Weak Hiding: Closing Complexity Gaps in Nonconvex and PL Finite-Sum Optimization under Individual Smoothness",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.00045",
@@ -56903,6 +56937,24 @@
       "path": "articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md"
     },
     {
+      "name": "First Date 制作記録：MAGI-2動画の音声をつなぐ編集手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ygfga5/first_date_a_twistending_ai_short_film_did_you/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と制作結果は投稿者の報告で、独立した再現・実機検証は未確認。リンクされたHiggsfieldプロジェクトの内容は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:12:10.258535+00:00",
+      "path": "articles/2026-12-09-author-first-date-magi-2.md"
+    },
+    {
       "name": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
       "genre": "article",
       "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
@@ -57715,6 +57767,24 @@
       ],
       "fetched_at": "2026-12-23T08:39:44.399235+00:00",
       "path": "articles/2026-11-17-author-gpt-6.2-astra-sol.md"
+    },
+    {
+      "name": "GPT-6.2 SolとGPT-6.3 Astraの推論設定別コスト・知能指数比較",
+      "genre": "article",
+      "url": "https://x.com/AdamHoltererer/status/2132559164258091224",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "同一課題・同一条件での比較ではなく、投稿文では各設定のターンが利用者の実際の仕事から得られたと説明されている。比較の元データや計算過程は今回確認できず、結果の再現性は未確認。公式の利用案内も、利用可能な作業量はモデル・タスク・設定により変わり、固定のタスク数ではないとしている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132607823582568918"
+      ],
+      "fetched_at": "2026-12-26T13:10:08.144126+00:00",
+      "path": "articles/2026-12-14-author-gpt-6.2-sol-gpt-6.3-astra.md"
     },
     {
       "name": "GPT-6.2 System Card",
@@ -59270,6 +59340,24 @@
       ],
       "fetched_at": "2026-12-21T14:03:01.862176+00:00",
       "path": "articles/2026-12-17-author-granite-switch-4.1.2-augmenting-frontier-models-with-granite-switch.md"
+    },
+    {
+      "name": "Green Behind Glass: my AI short film with every prompt",
+      "genre": "article",
+      "url": "https://it-klett.de/en/green-behind-glass-ai-short-film-prompts/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ツールの使用状況、クレジット数、完成映像の仕様などは著者の制作記録に基づく記述で、独立した検証は確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:11:51.389642+00:00",
+      "path": "articles/2026-12-09-author-green-behind-glass-my-ai-short-film-with-every-prompt.md"
     },
     {
       "name": "Griffith | 日本のアニメ制作向けWeb絵コンテツールが無料オープンベータ公開",
@@ -71624,6 +71712,22 @@
       "path": "articles/2026-12-22-author-scoop-inside-anthropic-s-meaningless-pause.md"
     },
     {
+      "name": "Scriptnotes 269 transcript: Mystery Vs. Confusion",
+      "genre": "article",
+      "url": "https://johnaugust.com/2016/scriptnotes-ep-269-mystery-vs-confusion-transcript",
+      "published": "2016-10-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:12:19.624779+00:00",
+      "path": "articles/2016-10-11-author-scriptnotes-269-transcript-mystery-vs.-confusion.md"
+    },
+    {
       "name": "Scriptnotes Ep. 239: What is good writing? — Transcript",
       "genre": "article",
       "url": "https://johnaugust.com/2016/scriptnotes-ep-239-what-is-good-writing-transcript",
@@ -71674,6 +71778,22 @@
       ],
       "fetched_at": "2026-12-22T19:48:46.972276+00:00",
       "path": "articles/2019-06-21-author-scriptnotes-405-live-at-the-ace.md"
+    },
+    {
+      "name": "Scriptnotes 第655回「Conflict and Stakes Compendium」トランスクリプト",
+      "genre": "article",
+      "url": "https://johnaugust.com/2024/scriptnotes-episode-655-conflict-and-stakes-compendium-transcript",
+      "published": "2024-10-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:12:24.401434+00:00",
+      "path": "articles/2024-10-21-author-scriptnotes-655-conflict-and-stakes-compendium.md"
     },
     {
       "name": "Scriptnotes, Ep 370: Two Things at the Same Time — Transcript",
@@ -92852,6 +92972,37 @@
       "summary": "CodexとClaude Code向けの共有スキル群を使い、Three.jsのブラウザーゲーム制作を支援する。ディレクタースキルがゲームプレイ、グラフィックス、UI、アセット生成、音声、デバッグ、リリース検証を適宜振り分ける。ゲーム用の雛形、決定論的テストフック、seed付き乱数、Playwrightのテストテンプレー"
     },
     {
+      "name": "Claude Agent SDK Demos",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/claude-agent-sdk-demos",
+      "repo": "anthropics/claude-agent-sdk-demos",
+      "license": "unknown",
+      "stars": 2853,
+      "language": "TypeScript",
+      "created": "2025-09-17",
+      "updated": "2026-08-27",
+      "forks": 460,
+      "open_issues": 46,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4995,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はClaude Codeのドキュメント集を紹介しているが、このリポジトリはClaude Agent SDKのデモ集で、投稿に挙げられた20資料との対応はREADMEから確認できない。READMEはデモをローカル開発向けとし、本番環境へのデプロイや大規模利用を推奨していない。個別デモの詳細手順は各ディレクトリのREADMEを参照する必要がある。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132701160502899067"
+      ],
+      "fetched_at": "2026-12-26T13:14:56.794836+00:00",
+      "path": "entries/coding-agent/anthropics-claude-agent-sdk-demos.md",
+      "summary": "Claude Agent SDKを使うデモ集。READMEには、複数の研究エージェントを並列起動して調査結果をまとめるResearch Agent、メール検索を行う開発中のEmail Agent、Excelデモ、V2 Session APIの例、WebSocket経由のストリーミング応答を示すチャットUIなどが掲載され"
+    },
+    {
       "name": "TeaQL Agent Kit",
       "genre": "coding-agent",
       "url": "https://github.com/teaql/teaql-agent-kit",
@@ -93038,6 +93189,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/underleveledbuilder-awesome-short-drama-skills.md",
       "summary": "短劇・漫劇向けのエージェントスキルを、種類や創作段階、対応動画モデルから探せる。READMEでは小説改編、脚本、分鏡、動画プロンプトなどを扱うスキルを紹介している。"
+    },
+    {
+      "name": "claude-desktop-buddy",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/claude-desktop-buddy",
+      "repo": "anthropics/claude-desktop-buddy",
+      "license": "unknown",
+      "stars": 2770,
+      "language": "C++",
+      "created": "2026-04-09",
+      "updated": "2026-04-16",
+      "forks": 481,
+      "open_issues": 32,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1759,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はClaude Codeの一般的な機能や文書20件を紹介しているが、確認済みREADMEはClaude DesktopのHardware Buddy向けESP32ファームウェア。両者の関係はREADMEから確認できないため、元投稿の紹介内容とこのリポジトリを同一視しない。READMEではClaude for macOS and Windowsと記載されているが、対応するアプリの版・OS別条件、ライセンスの詳細は確認できない。README記載の機能・仕様は独立実測していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132701160502899067"
+      ],
+      "fetched_at": "2026-12-26T13:15:11.824742+00:00",
+      "path": "entries/coding-agent/anthropics-claude-desktop-buddy.md",
+      "summary": "READMEによると、Claude for macOS and WindowsのClaude CoworkおよびClaude CodeをBLE経由でMakerデバイスに接続し、権限確認や最近のメッセージなどを表示できる。サンプルはESP32向けのデスクトップペットで、デバイス上から権限要求を承認・拒否できる。GIFキャ"
     },
     {
       "name": "pi-skills",
@@ -193615,6 +193797,37 @@
       "summary": "公式READMEは、Rust製のタスクバー、ファイル検索、Explorer、Task Managerなどを掲げ、設定、メモ帳、電卓、ディスク分析、画像ビューア等もインストーラーの選択肢として説明している。README記載の機能・性能の主張であり、ここでは独立検証していない。"
     },
     {
+      "name": "Streambert",
+      "genre": "other",
+      "url": "https://github.com/truelockmc/streambert",
+      "repo": "truelockmc/streambert",
+      "license": "GPL-3.0",
+      "stars": 7673,
+      "language": "JavaScript",
+      "created": "2026-02-17",
+      "updated": "2026-12-13",
+      "forks": 769,
+      "open_issues": 47,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 102612,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは作者による機能説明であり、独立した動作検証は未実施。配信元や第三者サイトの安全性・合法性は確認していない。READMEは教育・個人利用向けとし、利用者がアクセス権と適用法令を確認するよう記載している。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124123465590747380"
+      ],
+      "fetched_at": "2026-12-26T13:09:35.089763+00:00",
+      "path": "entries/other/truelockmc-streambert.md",
+      "summary": "映画、TVシリーズ、アニメの検索・ストリーミング、字幕の取得と管理、動画のダウンロード、視聴履歴やライブラリの管理を備えるとREADMEは説明しています。配信は外部ホスト／アグリゲーターのストリームを利用し、映画・TVの画像や情報、検索、ホーム画面の情報にはTMDBを使うとの記載があります。アニメのメタデータはAniL"
+    },
+    {
       "name": "LastWave",
       "genre": "other",
       "url": "https://github.com/Clash-Projects/LastWave-Native",
@@ -206776,6 +206989,37 @@
       "fetched_at": "2026-12-19T02:20:30.979696+00:00",
       "path": "entries/other/milkytracker-milkytracker.md",
       "summary": "公式READMEは、.MODおよび.XM形式のモジュールファイルを作成するマルチプラットフォーム音楽アプリケーションと説明している。Fasttracker IIのモジュール再生とユーザー体験の再現を目指し、Amiga ProTracker 2/3との互換性を高める特別な再生モードもあると記載している。投稿者はAIエージ"
+    },
+    {
+      "name": "Anthropic OSS Scanner",
+      "genre": "other",
+      "url": "https://github.com/anthropics/oss-scanner",
+      "repo": "anthropics/oss-scanner",
+      "license": "Apache-2.0",
+      "stars": 2157,
+      "language": "Dockerfile",
+      "created": "2026-10-08",
+      "updated": "2026-12-26",
+      "forks": 1445,
+      "open_issues": 201,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5203,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿はClaude Codeの機能・資料を紹介していますが、このリポジトリのREADMEが説明するのはOSS脆弱性スキャナーです。投稿との関係は確認できません。スキャン結果はモデル生成で人手レビューされないとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132701160502899067"
+      ],
+      "fetched_at": "2026-12-26T13:15:25.162709+00:00",
+      "path": "entries/other/anthropics-oss-scanner.md",
+      "summary": "READMEによると、登録されたOSSプロジェクトをビルドして脆弱性をスキャンし、検出内容を再現手順と、用意できる場合は修正案とともにメールで報告する。GitHubの非公開脆弱性報告も設定できる。報告はモデル生成で、人手レビューは行われない。"
     },
     {
       "name": "Intel Open Image Denoise",
@@ -273748,6 +273992,24 @@
       ],
       "fetched_at": "2026-12-21T09:19:36.097885+00:00",
       "path": "articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md"
+    },
+    {
+      "name": "After The Cut：表情演技と動画生成の継続手法",
+      "genre": "video-gen",
+      "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1yjp59t/after_the_cut_pushing_the_limits_of_natural/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法の有効性や再現性は独立に検証されていない。記載された効果は作者の制作上の報告。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697915613159453"
+      ],
+      "fetched_at": "2026-12-26T13:07:59.443456+00:00",
+      "path": "articles/2026-12-13-author-after-the-cut.md"
     },
     {
       "type": "model",
