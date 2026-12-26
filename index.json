@@ -1,5 +1,5 @@
 {
-  "count": 10493,
+  "count": 10511,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23843,6 +23843,30 @@
       "summary": "1枚以上の未姿勢推定RGB画像、または動画フレームからシーンメッシュを生成する。出力はPLY。オプションの--textureではbase colour・metallic・roughnessを含むPBRテクスチャを生成し、GLBとして出力できる。公式モデルカードによると、VGGT-Ωが入力画像から点群とカメラを推定し、そ"
     },
     {
+      "name": "H3 Image to Full-Sphere 3D Gaussian Splat v2 (ComfyUI)",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/tazmannner/H3-Image-to-Splat",
+      "model": "tazmannner/H3-Image-to-Splat",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はRTX 4090で初回パスに31.7分かかったと報告している。READMEの時間目安はRTX 5090での記載であり、4090での所要時間や投稿者の実行結果は独立検証されていない。",
+      "downloads": 0,
+      "likes": 139,
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2132454482625925506"
+      ],
+      "fetched_at": "2026-12-26T17:00:19Z",
+      "path": "models/3d-motion/tazmannner-h3-image-to-splat.md",
+      "summary": "README記載のComfyUIワークフローは、1枚の画像から全周方向の3D Gaussian splatを作成し、ComfyUI内のビューアで確認する構成。Stage 1でベースを生成し、Stage 2で追加のガイド画像を使った精細化を行うAIOワークフローも用意されている。"
+    },
+    {
       "name": "HI3D 3.0 (Twinkle3D): Object-specific 3D Asset Generation with High Resolution",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2610.11685",
@@ -45306,6 +45330,37 @@
       "summary": "作者のREADMEによると、Agent Commandはブラウザー上で遊ぶ、4層のリアルタイムストラテジーゲームです。組み込みボットや独自のAIエージェントを指揮役として接続でき、READMEでは決定論的な20 Hzシミュレーションと対称な陣営ローテーションをエージェントのベンチマーク用途として紹介しています。これらは"
     },
     {
+      "name": "ForeSeek",
+      "genre": "agent-framework",
+      "url": "https://github.com/harry0021/ForeSeek",
+      "repo": "harry0021/ForeSeek",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 3216,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行・再現性は未確認。README記載の評価には動画データとローカルvLLMサーバーまたはOpenAI互換エンドポイントが必要。学習起動はRayクラスタ向けで、フレーム抽出にはffmpegが必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124276679925481513"
+      ],
+      "fetched_at": "2026-12-26T16:51:09.046474+00:00",
+      "path": "entries/agent-framework/harry0021-foreseek.md",
+      "summary": "長尺動画から質問に関係しそうな区間を探す。動画全体を短く疎に走査して初期の区間評価と予測を作り、候補区間のフレームを追加で確認する。予測を確認できれば回答し、部分的に確認できれば範囲を狭め、見つからなければその区間の優先度を下げて別の区間へ進む。"
+    },
+    {
       "name": "Hermes Grid",
       "genre": "agent-framework",
       "url": "https://github.com/bluetwin/hermes-grid",
@@ -53355,6 +53410,22 @@
       "path": "articles/2026-12-23-author-cve-2026-144980-movable-type-observable-discrepancy-c235c1ebc0.md"
     },
     {
+      "name": "CVE-2026-146900: Solace Event BrokerのWeb Transportヒープバッファオーバーフロー",
+      "genre": "article",
+      "url": "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136771486673424434"
+      ],
+      "fetched_at": "2026-12-26T16:58:42.490848+00:00",
+      "path": "articles/2026-12-14-author-cve-2026-146900-solace-event-broker-web-transport.md"
+    },
+    {
       "name": "CVE-2026-150062：Haivision Streamhubの認証バイパス",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-150062",
@@ -58749,6 +58820,24 @@
       ],
       "fetched_at": "2026-12-24T02:41:06.529393+00:00",
       "path": "articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md"
+    },
+    {
+      "name": "ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26024",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。精度と観察フレーム数の比較（5ベンチマーク、最強の検索型エージェント比で2.5〜4.4倍少ないフレーム）は著者らの報告であり、独立実測ではない。実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124276679925481513"
+      ],
+      "fetched_at": "2026-12-26T16:50:43.836981+00:00",
+      "path": "articles/2026-11-19-author-foreseek-foresight-driven-reasoning-for-long-form-video-understanding.md"
     },
     {
       "name": "FortranからJAXへのGEOSルーチン変換におけるATOM-Translateの評価",
@@ -69402,6 +69491,24 @@
       ],
       "fetched_at": "2026-12-04T15:19:56.880236+00:00",
       "path": "articles/2026-11-11-author-nvidia-s-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md"
+    },
+    {
+      "name": "OCO-Serverのデプロイルール権限チェック不備（GHSA-x23j-pmvw-x9gj）",
+      "genre": "article",
+      "url": "https://github.com/schorschii/OCO-Server/security/advisories/GHSA-x23j-pmvw-x9gj",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文は公開日を12月26日としているが、アドバイザリ上の公開日は2026-12-16。日付に食い違いがある。再現結果や影響の記述はアドバイザリ著者の報告であり、ここでは独立に実機検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136771486673424434"
+      ],
+      "fetched_at": "2026-12-26T17:01:02.483216+00:00",
+      "path": "articles/2026-12-16-author-oco-server-ghsa-x23j-pmvw-x9gj.md"
     },
     {
       "name": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
@@ -81354,6 +81461,24 @@
       "path": "articles/2026-11-28-author-ai.md"
     },
     {
+      "name": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ",
+      "genre": "article",
+      "url": "https://www.neweconomy.jp/posts/637129",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "最大220億円は経済産業相の会見内容として記事が報じた支援上限で、確定した支給額や契約額はこの記事から確認できない。研究開発成果や2027年の試験提供は記事中の発表・予定であり、実現状況は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828835803148567"
+      ],
+      "fetched_at": "2026-12-26T16:52:18.527357+00:00",
+      "path": "articles/2026-12-25-author-ai-nedo-220.md"
+    },
+    {
       "name": "サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-16-supply-chain-kogeki-joho-roei-genin.html",
@@ -81555,6 +81680,24 @@
       "risk_notes": "PC等の1/2以内・上限10万円は原チェック時の公式確認。誰でも単体PCを先に買えば補助される制度ではなく、現行公募要領と対象者を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-08-17",
       "path": "articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md"
+    },
+    {
+      "name": "デジタル庁、暗号安全性向上へ「PQC」移行推進　次世代マイナカードは計画通りに",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2031年に向けた体制整備や2027年1月中の棚卸し予定は、記事が大臣の説明として報じた内容。今回確認したデジタル庁の公式発表本文にはこれらの詳細な日程は記載されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828835803148567"
+      ],
+      "fetched_at": "2026-12-26T16:53:05.653651+00:00",
+      "path": "articles/2026-12-26-author-pqc.md"
     },
     {
       "name": "デジタル庁：マイナポータル関連の電子申請システム等への不正アクセスと個人情報漏えいの可能性",
@@ -83697,6 +83840,24 @@
       ],
       "fetched_at": "2026-12-21T18:40:39.100492+00:00",
       "path": "articles/2026-12-17-author-d3dbac18.md"
+    },
+    {
+      "name": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました",
+      "genre": "article",
+      "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある2031年の目安、チェックシート作成、2027年1月の棚卸し、次期マイナンバーカードの2029年度計画は、この公式発表本文では確認できないため、本記事の内容としては扱わない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136662555867439388"
+      ],
+      "fetched_at": "2026-12-26T17:03:11.197352+00:00",
+      "path": "articles/2026-12-25-author-pqc-pqc-tf.md"
     },
     {
       "name": "暗号研究者がAnthropicとOpenAIに暗号解析制限の見直しを求める",
@@ -111766,6 +111927,37 @@
       "summary": "READMEでは、ソフトウェア開発、AIエージェントとMCP、セキュリティとDevOps、リサーチ、データ、教育、ビジネス、動画編集、モーショングラフィックス、デザインとWebなどの領域にわたる43個のClaude Skillsを案内している。各Skillは独立したフォルダで、タスクに応じて読み込む、または複数を組み合"
     },
     {
+      "name": "jev-lint",
+      "genre": "coding-agent",
+      "url": "https://github.com/ckorhonen/jev-lint",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の違反数、精度、速度、費用などは作者側の実験・説明に基づく。独立した再現確認はしていない。",
+      "repo": "ckorhonen/jev-lint",
+      "stars": 21,
+      "forks": 4,
+      "open_issues": 4,
+      "size_kb": 13979,
+      "language": "HTML",
+      "created": "2026-09-26",
+      "updated": "2026-12-10",
+      "archived": false,
+      "commits_30d": 62,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132468391872958507"
+      ],
+      "fetched_at": "2026-12-26T17:02:42.661572+00:00",
+      "path": "entries/coding-agent/ckorhonen-jev-lint.md",
+      "summary": "Claude CodeまたはCodexがファイルを編集した後に、設定したチーム規則への違反を判定してエージェントへ伝える。READMEではTypeScript/React、Swift/SwiftUI、Kotlin、Rust、Python、Ruby、Bazelなどのルールパックや、独自ルールの追加・範囲設定を案内している"
+    },
+    {
       "name": "Aletheia",
       "genre": "coding-agent",
       "url": "https://github.com/firatmio/aletheia",
@@ -112232,6 +112424,35 @@
       "fetched_at": "2026-12-05T22:23:51.882203+00:00",
       "path": "entries/coding-agent/latent-spaces-codesk.md",
       "summary": "READMEによると、CodeskはClaude Code、Codexなどのコーディングエージェントをブラウザー上で使うローカルインターフェース。Agent Client Protocol（ACP）対応エージェントを追加でき、チャットの複数タブ、ウィンドウやスキンのカスタマイズ、ローカルコマンドを実行するウィンドウを利"
+    },
+    {
+      "name": "Deterministic Pixel Art",
+      "genre": "coding-agent",
+      "url": "https://github.com/Chenamel/deterministic-pixel-art",
+      "repo": "Chenamel/deterministic-pixel-art",
+      "license": "MIT",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5210,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132453055886995549"
+      ],
+      "fetched_at": "2026-12-26T16:51:04.631660+00:00",
+      "path": "entries/coding-agent/chenamel-deterministic-pixel-art.md",
+      "summary": "READMEによると、AIエージェントからMCPツールまたはSkill/CLIを使い、ピクセルアートの生成、指定領域の編集、inspect、Aseprite形式への書き出しができる。MCPのクイックスタートではrender_pixel_art、patch_pixel_art、export_aseprite、inspec"
     },
     {
       "name": "animation-skills",
@@ -114149,6 +114370,37 @@
       "fetched_at": "2026-12-21T20:40:48.075700+00:00",
       "path": "entries/coding-agent/brstic-orchestrator.md",
       "summary": "READMEの説明では、Claude Codeの実セッションを3Dオフィス内の従業員として表示し、ユーザーが歩いて話しかけたり、タスクを割り当てたり、端末を確認・操作したりできます。エージェントが判断や権限を求めると、ユーザーの返答を元のClaude Codeセッションに戻す仕組みも説明されています。READMEは、テ"
+    },
+    {
+      "name": "Phaser Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/phaserjs/skills",
+      "repo": "phaserjs/skills",
+      "license": "MIT",
+      "stars": 7,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-10",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 190,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではSkillsがPhaser 4.3.0のAPIに照合済みと説明されている。個々のSkillsの実用性や、投稿にある「手戻りを減らす」効果は独立検証されていない。投稿本文の「33項目」とREADMEの一覧数には一致しない点があるため、掲載上はREADMEの一覧を根拠とする。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132453120592789766"
+      ],
+      "fetched_at": "2026-12-26T16:59:59.615768+00:00",
+      "path": "entries/coding-agent/phaserjs-skills.md",
+      "summary": "Phaser 4のAPIに沿ったエージェント向けSkillsを提供。Scene、アセット読み込み、Game Object、アニメーション、入力、物理、タイルマップ、レンダリング、World3Dなどの個別ガイドがある。READMEでは各SkillがPhaser 4.3.0に照合され、Phaser 3で使われていたAPIの"
     },
     {
       "name": "Ruskin",
@@ -118504,6 +118756,30 @@
       "summary": "Qwen4-35B-A3Bを基にした推論効率化モデル。作者のモデルカードでは、Terminal-Bench 2.1、DeepSWE v1.1、LiveCodeBench、AIME 2026などの評価結果と、評価時の思考トークン数を掲載しています。これらは作者による評価値で、独立実測を示すものではありません。"
     },
     {
+      "name": "Swift Qwen4-35B-A3B GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "model": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1832107,
+      "likes": 400,
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は配布者が公開した評価結果で、独立した再測定ではない。Terminal-Bench 2.1とDeepSWE v1.1では、配布者はローカル利用を想定したトークン上限で比較したと説明している。実際の性能は量子化、実行環境、設定に依存する。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mingzi206/status/2132458366547145066"
+      ],
+      "fetched_at": "2026-12-26T16:50:17Z",
+      "path": "models/coding-agent/ukisai-swift-qwen4-35b-a3b-gguf.md",
+      "summary": "Qwen4-35B-A3B派生モデルのGGUF量子化版をローカル推論に利用できる。配布者は、Terminal-Bench 2.1で思考トークン中央値54.2%減、LiveCodeBenchで平均トークン数40.5%減とスコア上昇を報告している。"
+    },
+    {
       "name": "Swift-Qwen4-35B-A3B-MLX-Imprint",
       "genre": "coding-agent",
       "url": "https://huggingface.co/imprintlabs/Swift-Qwen4-35B-A3B-MLX-Imprint",
@@ -121888,6 +122164,37 @@
       "fetched_at": "2026-12-23T03:21:02.425869+00:00",
       "path": "entries/eval/einsia-programbench-pro.md",
       "summary": "37個のアプリ再構築タスクを使い、コーディングエージェントのGUIアプリ再構築能力を評価する。エージェントは実行中の参照アプリを調べ、ソースコードや機能一覧を見ずに実装する。評価は画面上の動作に加えて、API、CLI、ファイル、永続状態などを含む利用シナリオで行う。"
+    },
+    {
+      "name": "GameVerse",
+      "genre": "eval",
+      "url": "https://github.com/kangverse/GameVerse",
+      "repo": "kangverse/GameVerse",
+      "license": "unknown",
+      "stars": 19,
+      "language": "JavaScript",
+      "created": "2026-05-07",
+      "updated": "2026-11-05",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 36,
+      "size_kb": 295367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一部の2分クリップではキャプションが全区間を覆わず、作者が再注釈・検証中と記載。最終版の選定ではポーズファイルが5件欠落したとの監査報告があり、利用時に個別確認が必要。出典: README。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132468153175146603"
+      ],
+      "fetched_at": "2026-12-26T17:02:28.489186+00:00",
+      "path": "entries/eval/kangverse-gameverse.md",
+      "summary": "連続ゲームプレイ映像、カメラ軌跡、シーン内容・活動の構造化記述を含むデータセット。最終選定版は69,678クリップ、1,655.05時間、349,628,223フレーム。40,752本が約2分で、合計1,358.43時間（全体の82.1%）。Hugging Face配布には各クリップのCSV、カメラ姿勢・キャプションの"
     },
     {
       "name": "WebArena-Pro",
@@ -150610,6 +150917,37 @@
       "summary": "公式READMEによると、先史時代の動物展示を英語または簡体字中国語で閲覧でき、モデルをドラッグして回転、ピンチまたはスクロールで拡大縮小できます。短いナレーションは英語・中国語で、手動再生です。保護者向けガイドには生息年代、化石の発見地域、大きさ、食性、分類、出典が含まれます。画面サイズに応じた表示、キーボード操作、"
     },
     {
+      "name": "GetFoss",
+      "genre": "link-service",
+      "url": "https://github.com/nitheeshdr/getfoss",
+      "repo": "nitheeshdr/getfoss",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAndroidアプリからのダウンロード・更新機能は、READMEで具体的に確認できない。READMEではモバイルアプリの起動方法は案内されているが、その機能は未確認。",
+      "stars": 1206,
+      "forks": 69,
+      "open_issues": 20,
+      "size_kb": 3701,
+      "language": "TypeScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132454567405322505"
+      ],
+      "fetched_at": "2026-12-26T16:50:57.040950+00:00",
+      "path": "entries/link-service/nitheeshdr-getfoss.md",
+      "summary": "READMEによると、Android、iOS、Windows、macOS、Linux、Web向けのオープンソースアプリを検索・閲覧できる。各アプリのページから、開発者がGitHub Releasesで公開したファイルへ直接移動する。READMEやリポジトリからアイコン・スクリーンショットを表示し、対応するパッケージのイ"
+    },
+    {
       "name": "BiliSail（哔帆）",
       "genre": "link-service",
       "url": "https://github.com/CKopoer/BiliSail",
@@ -174168,6 +174506,28 @@
       "fetched_at": "2026-12-26T04:40:28.831042+00:00",
       "path": "models/model-serving/unsloth-inkling-2-mini-gguf.md",
       "summary": "テキストと画像を入力し、テキストを出力するマルチモーダルモデルのGGUF量子化ファイルを配布。モデル提供元は、汎用対話、指示追従、コーディング支援、エージェントやツール利用、検索拡張生成などを用途として挙げています。"
+    },
+    {
+      "name": "Inkling 2 Mini for Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/jesdga/Inkling-2-Mini-Basalt",
+      "model": "jesdga/Inkling-2-Mini-Basalt",
+      "license": "apache-2.0",
+      "downloads": 257989,
+      "likes": 113,
+      "created": "2026-11-21",
+      "updated": "2026-12-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124270198870204429"
+      ],
+      "fetched_at": "2026-12-26T17:01:55Z",
+      "path": "models/model-serving/jesdga-inkling-2-mini-basalt.md",
+      "summary": "Thinking Machines LabのInkling 2 MiniをBasaltで動かすための自己完結型パック。重み、画像エンコーダー、トークナイザー、チャットテンプレート、DSpark drafterを含み、画像入力、ツール呼び出し、reasoning effortに対応すると配布者が説明。最大1,048,57"
     },
     {
       "name": "Inkling-2-Mini GSQ-RCO GGUF",
@@ -199865,6 +200225,37 @@
       "fetched_at": "2026-12-26T10:12:40.556196+00:00",
       "path": "entries/other/boringdesigners-boring-avatars.md",
       "summary": "ユーザー名、メールアドレス、または任意の文字列からSVG形式のプロフィールアバターを生成するReactライブラリ。READMEには6種類のvariant、サイズ、色、正方形表示の設定例がある。"
+    },
+    {
+      "name": "pywinauto",
+      "genre": "other",
+      "url": "https://github.com/pywinauto/pywinauto",
+      "repo": "pywinauto/pywinauto",
+      "license": "BSD-3-Clause",
+      "stars": 6522,
+      "language": "Python",
+      "created": "2015-05-25",
+      "updated": "2026-11-08",
+      "forks": 813,
+      "open_issues": 527,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 146035,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2124307374273864003"
+      ],
+      "fetched_at": "2026-12-26T16:58:49.074218+00:00",
+      "path": "entries/other/pywinauto-pywinauto.md",
+      "summary": "Microsoft WindowsのGUIをPythonから自動化するライブラリ。マウス・キーボード操作に加え、コントロールからテキストデータを取得できる。Win32 API（既定のbackend=\"win32\"）とMicrosoft UI Automation（backend=\"uia\"）に対応する。READMEには"
     },
     {
       "name": "melonJS 2",
@@ -226617,6 +227008,37 @@
       "summary": "Canvasの2D/WebGL/WebGPU領域を、ブラウザー内またはファイルシステムへ記録できます。READMEにはMP4、WebM、MKV、MOV、GIF、PNG/JPGシーケンスへの出力が記載されています。WebCodecs、Wasm、MediaStreamなどを利用する複数のエンコーダーが案内されています。"
     },
     {
+      "name": "NewsNook（有所闻）",
+      "genre": "other",
+      "url": "https://github.com/frankt-dev/newsnook",
+      "repo": "frankt-dev/newsnook",
+      "license": "AGPL-3.0",
+      "stars": 433,
+      "language": "TypeScript",
+      "created": "2026-08-02",
+      "updated": "2026-12-24",
+      "forks": 37,
+      "open_issues": 9,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51225,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果はREADMEに記載された作者の説明。独立した動作検証は未実施。提供されたREADME本文にはインストール手順の具体的な記載が含まれていないため、最短手順は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132454359212736725"
+      ],
+      "fetched_at": "2026-12-26T17:01:35.640178+00:00",
+      "path": "entries/other/frankt-dev-newsnook.md",
+      "summary": "READMEでは、RSS 2.0・Atom・RDF・JSON Feedの購読、Webサイトの情報流化と記事本文表示、Android内蔵ブラウザー、油猴スクリプト対応、AIによるWeb操作、翻訳、オフライン閲覧、電子ペーパーモードを機能として説明している。Web動画の検出とアプリ内再生機能も掲げている。これらはREADM"
+    },
+    {
       "name": "kgcheckin",
       "genre": "other",
       "url": "https://github.com/develop202/kgcheckin",
@@ -232417,6 +232839,35 @@
       "fetched_at": "2026-11-19T21:10:40.323521+00:00",
       "path": "entries/other/techenthusiast167-deepsearch.md",
       "summary": "READMEによると、25以上のGoogle検索演算子を使って、入力したユーザー名に関する検索URLを生成します。演算子を選択でき、生成したURLをテキストファイルに保存したり、任意でブラウザーのタブに開いたりできます。実際の検索結果や情報収集の網羅性は確認していません。"
+    },
+    {
+      "name": "HK Traffic Intelligence",
+      "genre": "other",
+      "url": "https://github.com/keithligh/hk-traffic-intelligence",
+      "repo": "keithligh/hk-traffic-intelligence",
+      "license": "MIT",
+      "stars": 154,
+      "language": "TypeScript",
+      "created": "2026-09-29",
+      "updated": "2026-11-20",
+      "forks": 34,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 3891,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132447772108362105"
+      ],
+      "fetched_at": "2026-12-26T16:56:41.366196+00:00",
+      "path": "entries/other/keithligh-hk-traffic-intelligence.md",
+      "summary": "READMEによると、香港の交通情報を地図上にまとめ、港湾トンネルの所要時間、主要道路の評価・速度、道路工事・交通規制、境界管理所の待ち時間、天文台の警報・気温・降雨、MTR・Light Rail・バス・フェリーの情報を表示する。READMEは、経路計画は行わず、各機関が公開する数値を並べて確認できるようにするサイトと"
     },
     {
       "name": "Claude Link",
