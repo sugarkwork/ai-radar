@@ -1,5 +1,5 @@
 {
-  "count": 12508,
+  "count": 12523,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18704,6 +18704,41 @@
       ]
     },
     {
+      "name": "Estilo Zelva — animacao-cel-3d",
+      "genre": "3d-motion",
+      "url": "https://github.com/99phx/estilo-zelva",
+      "repo": "99phx/estilo-zelva",
+      "license": "unknown",
+      "stars": 77,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-13",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 36880,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス案内はLICENSE参照だが、ライセンス本文は確認できていない。A/B比較やレビュー結果はREADMEに記載された作者側の報告で、独立検証済みの結果ではない。制作方法の実用性・再現性も独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131303383629713610"
+      ],
+      "fetched_at": "2026-12-27T18:49:10.070676+00:00",
+      "path": "entries/3d-motion/99phx-estilo-zelva.md",
+      "summary": "BlenderとPythonで、編集可能な3Dアニメーションシーンを生成する制作キットと手順を提供する。READMEは、キャラクターの動き、足跡、2Dレイヤーの顔、カメラ、照明、シーン、編集などのPythonモジュールを挙げている。方法には、最初の10〜15秒をパイロットとして制作し、複数のレビュー工程を通してから続き",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Kimodo Qwen3-0.6B Text Encoder",
       "genre": "3d-motion",
       "url": "https://github.com/ubaada/kimodo-qwen-adapter",
@@ -24845,6 +24880,41 @@
       ]
     },
     {
+      "name": "wam3dgen",
+      "genre": "3d-motion",
+      "url": "https://github.com/dioame/wam3dgen",
+      "repo": "dioame/wam3dgen",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-14",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 1677,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは4 GB GPUでの動作や約2分の生成を述べているが、ここでは独立検証していない。READMEではTripoSRの重み（約1.7 GB）を初回取得し、初回リグでMediaPipeを取得すると説明しているため、完全オフラインで導入・初回実行できるとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131305491372589295"
+      ],
+      "fetched_at": "2026-12-27T18:48:39.695191+00:00",
+      "path": "entries/3d-motion/dioame-wam3dgen.md",
+      "summary": "単一の2D画像からUnity向けの3Dメッシュを生成し、20,000面に削減、2048 pxのアルベドとベイク済み法線マップを出力するとREADMEは説明する。FBXとGLBに対応。キャラクターには自動関節検出とスキンウェイトを適用し、Run / Sprint / Walk / Idle / Attackのアニメーショ",
+      "purposes": [
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
       "name": "Anime Face SDF Baker",
       "genre": "3d-motion",
       "url": "https://github.com/Timeless0720/Anime-Face-SDF-Baker",
@@ -24979,6 +25049,40 @@
       "fetched_at": "2026-12-25T04:49:56.872160+00:00",
       "path": "entries/3d-motion/hirohana77-live2d-character-studio.md",
       "summary": "作者によると、単一のキャラクター原画とGoogle Flowによる分割素材を使い、27レイヤー・12グループのPSDとWebGL2 Studioを提供する。Studioでは頭部の2.5D視差、視線追従、瞬き、髪や編み髪のばね物理、表情プリセット、マイク入力による口形状の同期を扱う。PSDにはLive2D Cubism ",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "MotionBrain — Real-Time Neural Character",
+      "genre": "3d-motion",
+      "url": "https://github.com/ASHR12/motionbricks-showcase",
+      "repo": "ASHR12/motionbricks-showcase",
+      "license": "MIT",
+      "stars": 17,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 11929,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131313048757440718"
+      ],
+      "fetched_at": "2026-12-27T18:48:15.678485+00:00",
+      "path": "entries/3d-motion/ashr12-motionbricks-showcase.md",
+      "summary": "NVIDIA MotionBricks（SOMA）の動作モデルを使う3Dキャラクターのブラウザデモ。READMEによると、操作入力と障害物に応じた移動やアクションを表示し、事前生成モーションとローカルONNX推論のモードを備える。操作や効果の詳細はREADME記載の作者説明で、独立した動作検証ではない。",
       "purposes": [
         "3d-motion"
       ]
@@ -67033,6 +67137,28 @@
       ]
     },
     {
+      "name": "AWS Security Blog: Introducing Security Architect Agent for AWS (SA3)",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事中の負荷試験結果や機能・効果はAWS著者の報告であり、独立実測ではない。記事はAI生成の設計・計画・推奨が不完全または不正確な場合があるとし、準拠性の認証・証明にはならないと説明している。ライセンス名は記事中でプレースホルダー表記のため確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maneeshsit/status/2131315621594071326"
+      ],
+      "fetched_at": "2026-12-27T18:42:30.024600+00:00",
+      "path": "articles/2026-12-10-author-aws-security-blog-introducing-security-architect-agent-for-aws-sa3.md",
+      "purposes": [
+        "security",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AWSとOpenAI、企業向けAIのセキュリティ・導入支援で提携を拡大",
       "genre": "article",
       "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
@@ -73281,6 +73407,28 @@
       ]
     },
     {
+      "name": "ChatGPT・CodexのWeb／デスクトップ画面整理に関するEd Bayesの投稿",
+      "genre": "article",
+      "url": "https://x.com/edbayes/status/2131080065643667891",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メモリや性能の改善、操作が軽快になったという点は投稿者の説明で、独立した確認はできていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131310957150482688"
+      ],
+      "fetched_at": "2026-12-27T18:45:01.122067+00:00",
+      "path": "articles/2026-12-10-author-chatgpt-codex-web-ed-bayes.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
+      ]
+    },
+    {
       "name": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
       "genre": "article",
       "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
@@ -74553,6 +74701,27 @@
       "path": "articles/2026-12-14-author-claude-chatgpt-gemini-1-oss-t3-code-ai.md",
       "purposes": [
         "assistant",
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude・Codex・DeepSeekを使ったブログ編集の手順とGoogle TV向けJRiver操作アプリの開発事例",
+      "genre": "article",
+      "url": "https://chinadap.jp/2026/12/generative-ai-editorial-2026.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の運用手順・利用感・アプリ機能は著者の報告。独立した再現・実機検証はしていない。Codexで使ったDeepSeekのモデル名や料金など、変動するサービス条件は記事の記載時点の説明であり、現在の条件としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/alfredplpl/status/2131312972920414690"
+      ],
+      "fetched_at": "2026-12-27T18:45:23.290255+00:00",
+      "path": "articles/2026-12-11-author-claude-codex-deepseek-google-tv-jriver.md",
+      "purposes": [
         "coding-agent"
       ]
     },
@@ -78884,6 +79053,25 @@
       ]
     },
     {
+      "name": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/itm_aiplus/status/2131304279780851716"
+      ],
+      "fetched_at": "2026-12-27T18:49:04.478922+00:00",
+      "path": "articles/2026-12-11-author-fanza-ai.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "FAX・電話注文をWeb受注に移す際、商社と決めた5つの設計事項",
       "genre": "article",
       "url": "https://note.com/tokoname/n/n1c7a8d2656ba",
@@ -82967,6 +83155,27 @@
       "path": "articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Googleのインテリジェントアイウェアで試せる10の機能",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の補足にある対応端末（Pixel 7以降、iPhone 13以降、Galaxy S/Zシリーズ）とIPX4防水は、確認したGoogle記事では裏付けられない。記事で確認できる提供地域は米国・韓国で、18歳以上の対応Googleアカウントが必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/masahirochaen/status/2131317883053781233"
+      ],
+      "fetched_at": "2026-12-27T18:40:37.709213+00:00",
+      "path": "articles/2026-12-10-author-google-10.md",
+      "purposes": [
+        "translation"
       ]
     },
     {
@@ -152780,6 +152989,40 @@
       ]
     },
     {
+      "name": "OpenVorld",
+      "genre": "coding-agent",
+      "url": "https://github.com/DigitalDreams-Lab/OpenVorld",
+      "repo": "DigitalDreams-Lab/OpenVorld",
+      "license": "MIT",
+      "stars": 41,
+      "language": "JavaScript",
+      "created": "2026-11-15",
+      "updated": "2026-12-11",
+      "forks": 6,
+      "open_issues": 4,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 89768,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131313037319524552"
+      ],
+      "fetched_at": "2026-12-27T18:43:24.089268+00:00",
+      "path": "entries/coding-agent/digitaldreams-lab-openvorld.md",
+      "summary": "プロジェクトごとにエージェントの名前・役割・作業場所を設定し、個別またはパーティーで会話できます。パーティーではメンバー間の@メンションによる引き継ぎとファイル共有に対応。作業状況をタスク表示やツール活動で確認でき、エージェントがフォルダー・コマンド・サイトへのアクセスを必要とすると承認を求めます。READMEでは、C",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Save My Astra",
       "genre": "coding-agent",
       "url": "https://github.com/fengxiaohu/save-my-astra",
@@ -163687,6 +163930,35 @@
       "purposes": [
         "coding-agent",
         "model-serving"
+      ]
+    },
+    {
+      "name": "LeanQwen-35B-A3B-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/headroomlabs/LeanQwen-35B-A3B-GGUF",
+      "model": "headroomlabs/LeanQwen-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 27729,
+      "likes": 20,
+      "created": "2026-12-09",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価は作者側による80件の保留バグ修正タスク・各1回の試行で、解決率差は信頼区間上ノイズの範囲と記載。タスクは単一コードベース由来で、GGUF量子化版はベンチマーク再評価されておらず、Q4_K_Mのスモークテストのみ。一般タスクでの挙動は測定されていない。カードは評価費用にQwen4ホステッド価格を使っており、記載の削減率をローカル実行時の費用効果として一般化できない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131314080250052888"
+      ],
+      "fetched_at": "2026-12-27T18:43:23Z",
+      "path": "models/coding-agent/headroomlabs-leanqwen-35b-a3b-gguf.md",
+      "summary": "Headroom LabsはQwen4-35B-A3Bをcoding-agentタスク向けに微調整し、少ないターンと思考量で解くことを目的にしたと説明している。このリポジトリのGGUFはテキスト専用で、画像・動画入力には対応しない。",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -240673,6 +240945,31 @@
       ]
     },
     {
+      "name": "Inkling-2-Mini-Heretic-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/JoaoZaokk/Inkling-2-Mini-Heretic-GGUF",
+      "model": "JoaoZaokk/Inkling-2-Mini-Heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 40950,
+      "likes": 16,
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125009025180090389"
+      ],
+      "fetched_at": "2026-12-27T18:39:43Z",
+      "path": "models/model-serving/joaozaokk-inkling-2-mini-heretic-gguf.md",
+      "summary": "配布ページではGGUF量子化モデルとして案内され、llama.cpp、vLLM、Ollamaなどからの起動例を掲載。作者は画像入力を含むvLLMのAPI例も記載している。対応ソフトや機能の実動作はこの確認では検証していない。",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Inkling-2-Mini-Humanlike-Chat-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
@@ -300817,6 +301114,41 @@
       ]
     },
     {
+      "name": "RoboSimStudio",
+      "genre": "other",
+      "url": "https://github.com/robosimstudio/robosimstudio",
+      "repo": "robosimstudio/robosimstudio",
+      "license": "Apache-2.0",
+      "stars": 787,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-12-08",
+      "forks": 57,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 96888,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画からの再構築精度や実ロボットでの効果は独立に確認していない。READMEの説明と投稿者の主張として扱う。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131308878025650504"
+      ],
+      "fetched_at": "2026-12-27T18:47:51.275071+00:00",
+      "path": "entries/other/robosimstudio-robosimstudio.md",
+      "summary": "スマートフォン動画などから、人やロボットの操作タスクを人またはコーディングエージェントが調整可能なマルチフィジックス・シミュレーションとして再構築する。MuJoCo、VBD、MPM、SuperDex、Genesis、cage cutter、独自ソルバーを同一インターフェースで扱い、制御ステップごとに姿勢・接触力・形状を",
+      "purposes": [
+        "coding-agent",
+        "robotics"
+      ]
+    },
+    {
       "name": "DOOM Retro",
       "genre": "other",
       "url": "https://github.com/bradharding/doomretro",
@@ -326372,6 +326704,40 @@
       ]
     },
     {
+      "name": "ComfyUI_MiniMaxH3_TotalMerger",
+      "genre": "other",
+      "url": "https://github.com/tritant/ComfyUI_MiniMaxH3_TotalMerger",
+      "repo": "tritant/ComfyUI_MiniMaxH3_TotalMerger",
+      "license": "Apache-2.0",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 30,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはインストール手順、依存関係、実行条件の記載がありません。機能はREADME上の説明で、実用性や再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125007847645987311"
+      ],
+      "fetched_at": "2026-12-27T18:35:21.615298+00:00",
+      "path": "entries/other/tritant-comfyui_minimaxh3_totalmerger.md",
+      "summary": "READMEによると、ComfyUIノードでMiniMax H3モデルをブロックグループ単位でマージし、LoRAをベイクし、またはモデルをbf16、INT8、W6A8、W4A8（HQ variantsを含む）に変換して保存できます。保存前のライブプレビューも説明されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Fisheye Room Generator for Aseprite",
       "genre": "other",
       "url": "https://github.com/kuginail/aseprite-fisheye-room",
@@ -338310,6 +338676,41 @@
       "summary": "Notionの読み取り結果から重複したラッパーを除き、指定列をTSV・Markdown・JSONLに変換するCLI。notion-cliの出力、rows／SQL結果、fetch形式、REST APIのページオブジェクトに対応する。ページ本文の取得、自動ページ送り、RESTの25件超の省略通知には対応しない。",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "termchess",
+      "genre": "other",
+      "url": "https://github.com/SachinyadavAug20/term-chess-rust",
+      "repo": "SachinyadavAug20/term-chess-rust",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Rust",
+      "created": "2026-11-30",
+      "updated": "2026-12-11",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは冒頭でv0.1.0の告知と異なるv0.1.1を案内しています。機能・対応端末・実行条件はREADMEの記載に基づき、実機での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/samtagon38824/status/2131341145519382604"
+      ],
+      "fetched_at": "2026-12-27T18:35:16.669344+00:00",
+      "path": "entries/other/sachinyadavaug20-term-chess-rust.md",
+      "summary": "READMEによると、キーボード中心のターミナル chess クライアントで、FIDEルール、ローカル2人対戦、内蔵Negamax/Alpha-Beta/Quiescenceエンジン、任意の外部UCIエンジンに対応します。16×16ピクセルアート表示のほかUnicode・ASCII表示へ切替でき、SAN直接入力とプレビ",
+      "purposes": [
+        "graphics",
+        "system"
       ]
     },
     {
@@ -358776,6 +359177,33 @@
       ],
       "fetched_at": "2026-12-21T07:32:04.076776+00:00",
       "path": "articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Microsoft VibeVoice-1.5B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/microsoft/VibeVoice-1.5B",
+      "model": "microsoft/VibeVoice-1.5B",
+      "license": "mit",
+      "downloads": 46737,
+      "likes": 2525,
+      "created": "2025-08-25",
+      "updated": "2026-01-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Microsoft公式READMEは2025-09-05にVibeVoice-TTSのコードをリポジトリから削除したと記載し、現行のTTS文書も利用手順を無効化と案内。Hugging Faceモデルカードでは対象モデルがInference Providerに未デプロイと表示されており、「Hugging Faceでワンクリック利用」は確認できない。モデルカードは研究目的に限定し、商用・実運用を推奨しないとしている。投稿の「無料」は料金条件の一次資料で確認できず、料金体系は不明。長尺・4話者などはMicrosoftの説明であり、独立実測ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131325448672227636"
+      ],
+      "fetched_at": "2026-12-27T18:36:55Z",
+      "path": "models/tts-audio/microsoft-vibevoice-1.5b.md",
+      "summary": "テキストから長尺の会話音声を合成するTTSモデル。Microsoftのモデルカードは最大約90分、最大4話者に対応すると説明している。英語・中国語以外は未対応言語として扱われ、非音声の音楽や効果音の生成用途ではない。",
       "purposes": [
         "tts-audio"
       ]
