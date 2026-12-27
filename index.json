@@ -1,5 +1,5 @@
 {
-  "count": 11619,
+  "count": 11634,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -55514,6 +55514,41 @@
       "summary": "エージェントがMarkdownの知識ページを作成・更新する際に、初期構成、索引、リンク、検索、構造チェックを管理する。ソースの取り込み、ページ間の関係探索、更新期限の確認もCLIから行える。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Eclipse",
+      "genre": "agent-framework",
+      "url": "https://github.com/mmhorda/eclipse",
+      "repo": "mmhorda/eclipse",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31577,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLinux x86_64をビルド・テスト対象として明記し、Windows/ConPTY経路がないとしている。README記載の機能・制約は作者による説明であり、独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131872734116261944"
+      ],
+      "fetched_at": "2026-12-27T07:33:58.977037+00:00",
+      "path": "entries/agent-framework/mmhorda-eclipse.md",
+      "summary": "READMEによると、Eclipseはローカルで動作する個人用AIエージェントで、REPL、フルスクリーンTUI、ループバック限定ダッシュボード、ゲートウェイを提供する。OpenAI互換エンドポイントに接続し、セッション、メモリ、スキル、作業ファイルを単一ディレクトリに保存する。ツール承認、シェル隔離設定、SQLite",
+      "purposes": [
+        "agent-framework",
+        "data"
       ]
     },
     {
@@ -129501,6 +129536,40 @@
       ]
     },
     {
+      "name": "Claude Brain",
+      "genre": "coding-agent",
+      "url": "https://github.com/memvid/claude-brain",
+      "repo": "memvid/claude-brain",
+      "license": "MIT",
+      "stars": 588,
+      "language": "TypeScript",
+      "created": "2025-12-18",
+      "updated": "2026-01-19",
+      "forks": 59,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 48218,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の「100% local」「10K件以上を1ms未満で検索」などの説明は独立検証されていない。READMEでは依存関係や対応OSの詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124702729012654290"
+      ],
+      "fetched_at": "2026-12-27T07:30:02.326277+00:00",
+      "path": "entries/coding-agent/memvid-claude-brain.md",
+      "summary": "Claude Codeのセッション情報、決定事項、バグ、解決策を.claude/mind.mv2に保存し、次回セッション開始時に自動挿入するとREADMEは説明している。/mind search、/mind ask、/mind stats、/mind recentで検索や参照ができる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "SaturnCAD-Skill",
       "genre": "coding-agent",
       "url": "https://github.com/Haruhi764/SaturnCAD-Skill",
@@ -141407,6 +141476,43 @@
         "coding-agent",
         "tts-audio",
         "media",
+        "graphics"
+      ]
+    },
+    {
+      "name": "Blender Low Poly Modelling Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/ozanzeng/blender-LPM-skill",
+      "repo": "ozanzeng/blender-LPM-skill",
+      "license": "MIT",
+      "stars": 39,
+      "language": "Python",
+      "created": "2026-08-28",
+      "updated": "2026-08-29",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10591,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された作例のポリゴン数、検査結果、IoUなどは作者による報告で、独立した実測結果としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131856622637265190"
+      ],
+      "fetched_at": "2026-12-27T07:33:06.776365+00:00",
+      "path": "entries/coding-agent/ozanzeng-blender-lpm-skill.md",
+      "summary": "短い依頼からローポリ素材を作るClaude Code向けスキル。寸法、三角形数の上限、配色、対象エンジンを指定し、パーツ分解、Pythonレシピによる組み立て、UV・マテリアル設定、検査用ビューのレンダー、検査、書き出しを行う構成がREADMEに記載されている。.blend、.fbx、テクスチャ、レンダーなどを出力例と",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets",
         "graphics"
       ]
     },
@@ -195338,6 +195444,30 @@
       ]
     },
     {
+      "name": "Smallpdf",
+      "genre": "link-service",
+      "url": "https://smallpdf.com/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは文書管理ツールを利用できるがダウンロード等に制限あり。Proは有料で全ツールへの無制限アクセス等を提供。具体的な料金額は確認できず。",
+      "signup_required": "基本機能の利用に登録不要。Pro機能や一部機能にはアカウント登録が必要。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料利用には回数・ダウンロード等の制限があり、機能ごとの条件はプランやツールにより異なる。公式の現行価格表示は取得結果で金額が伏せられていたため、具体的な料金額は未確認。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/abir35627/status/2124645248274202717"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-service/smallpdf.com-smallpdf.md",
+      "summary": "PDFや関連文書のオンライン処理を行うサービス。",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "SpriteCook",
       "genre": "link-service",
       "url": "https://www.spritecook.ai/",
@@ -204395,6 +204525,41 @@
         "game",
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "gw",
+      "genre": "mcp-server",
+      "url": "https://github.com/aymendn/gw",
+      "repo": "aymendn/gw",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Rust",
+      "created": "2026-12-10",
+      "updated": "2026-12-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 13299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン削減・実行時間短縮は作者がREADMEで報告した測定値で、独立検証ではありません。README本文からは日本語対応の明記を確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131872724092080400"
+      ],
+      "fetched_at": "2026-12-27T07:29:56.007789+00:00",
+      "path": "entries/mcp-server/aymendn-gw.md",
+      "summary": "READMEによると、gwはローカルで動作するRust製MCPゲートウェイで、複数のAIエージェントとアプリを接続します。アプリ接続と認証情報をエージェント間で共有し、複数アカウント、カスタムMCPサーバー、アプリごとのSkill、エージェント別・入力値別の権限ルールを扱います。既定では読み取り専用で、書き込み操作の前",
+      "purposes": [
+        "mcp-server",
+        "agent"
       ]
     },
     {
@@ -219062,6 +219227,41 @@
       "summary": "DeepSeek-V4.1-Flashエンジンを含むStrata v0.2.12ベースの非公式フォーク。READMEは、単一の12 GB GPUと64 GB RAM向けに調整したと説明している。バイナリやインストーラーは含まず、ソースからエンジンをビルドし、このチェックアウトのserve/server.pyをモデル設定",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "GLM-5.3 M5 Ultra inference optimizations and benchmarks",
+      "genre": "model-serving",
+      "url": "https://github.com/LazyLocalLLM/glm53-m5-ultra",
+      "repo": "LazyLocalLLM/glm53-m5-ultra",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "HTML",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 73396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値、品質比較、1Mコンテキストの結果はREADME記載の作者測定で、独立実測ではありません。強制最大ファンなど記載された条件に依存し、READMEは一部の高コンテキスト実行でも温度制限が起きたとしています。提供されたREADME本文は末尾が途中で切れているため、手順の全容や依存関係・実行条件の記載は確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131889596518502515"
+      ],
+      "fetched_at": "2026-12-27T07:28:30.084976+00:00",
+      "path": "entries/model-serving/lazylocalllm-glm53-m5-ultra.md",
+      "summary": "作者は、mlx-community/GLM-5.3-4bitを512 GB M5 Ultra Mac Studioで動かすための推論最適化と、コンテキスト長別のprefill/decodeベンチマークを掲載しています。READMEでは、スパースインデクサーキーだけを量子化する設定（GLM_AX_K8=idx）とスクラッ",
+      "purposes": [
+        "model-serving",
+        "eval"
       ]
     },
     {
@@ -240760,6 +240960,40 @@
       ]
     },
     {
+      "name": "Zephyr Project",
+      "genre": "other",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "repo": "zephyrproject-rtos/zephyr",
+      "license": "Apache-2.0",
+      "stars": 17431,
+      "language": "C",
+      "created": "2016-05-26",
+      "updated": "2026-12-26",
+      "forks": 10826,
+      "open_issues": 5427,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1015489,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:23:47.298980+00:00",
+      "path": "entries/other/zephyrproject-rtos-zephyr.md",
+      "summary": "複数のハードウェアアーキテクチャと多数のボードをサポートする、リソース制約のあるデバイス向けリアルタイムOS。公式READMEでは、環境センサーやウェアラブル機器からスマートウォッチ、IoTゲートウェイまでの用途を挙げている。投稿者はセンサー、コントローラー、接続機器向けの組み込みシステム構築に使えると紹介している。",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "PlayCanvas Engine",
       "genre": "other",
       "url": "https://github.com/playcanvas/engine",
@@ -245728,6 +245962,42 @@
       ]
     },
     {
+      "name": "Point Cloud Library (PCL)",
+      "genre": "other",
+      "url": "https://github.com/PointCloudLibrary/pcl",
+      "repo": "PointCloudLibrary/pcl",
+      "license": "unknown",
+      "stars": 11257,
+      "language": "C++",
+      "created": "2013-02-12",
+      "updated": "2026-12-25",
+      "forks": 4715,
+      "open_issues": 606,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 47,
+      "size_kb": 240181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPCLを点群・画像処理ライブラリと説明しています。投稿の「ロボットが環境を認識し理解する」等の用途効果は、このREADMEでは確認できません。ライセンスはREADMEがBSDと説明していますが、測定データではunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:24:55.820714+00:00",
+      "path": "entries/other/pointcloudlibrary-pcl.md",
+      "summary": "PCLは2D/3D画像および点群の処理を行うライブラリです。READMEはLinux、macOS、Windows向けのコンパイル案内とチュートリアル・APIドキュメントへのリンクを掲載しています。",
+      "purposes": [
+        "3d-motion",
+        "development",
+        "learning"
+      ]
+    },
+    {
       "name": "M3E Canvas",
       "genre": "other",
       "url": "https://github.com/lnkiai/m3e-canvas",
@@ -247821,6 +248091,41 @@
       "summary": "HTTPクライアントまたはヘッドレスブラウザーを使ったクロール、ページからのデータ抽出、リンクのキュー投入、データ保存を行う。READMEにはBeautifulSoupCrawlerとPlaywrightCrawlerの例がある。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PlatformIO Core",
+      "genre": "other",
+      "url": "https://github.com/platformio/platformio-core",
+      "repo": "platformio/platformio-core",
+      "license": "Apache-2.0",
+      "stars": 9733,
+      "language": "Python",
+      "created": "2014-05-09",
+      "updated": "2026-12-24",
+      "forks": 935,
+      "open_issues": 315,
+      "commits_30d": 49,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 39679,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:24:18.540703+00:00",
+      "path": "entries/other/platformio-platformio-core.md",
+      "summary": "組み込みソフトウェア開発向けのツール群。READMEでは、マルチプラットフォーム・マルチアーキテクチャのビルドシステム、クロスプラットフォームIDE、統合デバッガー、静的コード解析、ユニットテスト、ファームウェアファイルの閲覧とメモリ検査を挙げている。出典: https://github.com/platformio/",
+      "purposes": [
+        "development",
+        "hardware"
       ]
     },
     {
@@ -256853,6 +257158,40 @@
       ]
     },
     {
+      "name": "NVIDIA Isaac Sim",
+      "genre": "other",
+      "url": "https://github.com/isaac-sim/IsaacSim",
+      "repo": "isaac-sim/IsaacSim",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはApache-2.0のバッジがありますが、提示資料にはLICENSE本文がなく、ソースコードや各コンポーネントの利用条件を確定できません。ビルド時にはNVIDIAの複数の規約とIsaac Sim Asset Licenseへの同意が必要とREADMEに記載されています。 GitHub APIでライセンスを確認できていません。",
+      "stars": 4693,
+      "forks": 619,
+      "open_issues": 94,
+      "size_kb": 73412,
+      "language": "Python",
+      "created": "2025-05-28",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:25:14.546778+00:00",
+      "path": "entries/other/isaac-sim-isaacsim.md",
+      "summary": "ロボットや環境のシミュレーション、ロボットのインポート・エクスポート、センサーのシミュレーション、合成データ生成、ROS連携などに使うシミュレーション基盤。READMEはURDF、MJCF、CAD形式からのロボットシステムのインポートにも言及しています。",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "terminal-browser",
       "genre": "other",
       "url": "https://github.com/zenbu-labs/terminal-browser",
@@ -261292,6 +261631,40 @@
         "ops",
         "data",
         "media"
+      ]
+    },
+    {
+      "name": "KiCad",
+      "genre": "other",
+      "url": "https://github.com/KiCad/kicad-source-mirror",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "stars": 3363,
+      "language": "C++",
+      "created": "2013-12-02",
+      "updated": "2026-12-27",
+      "forks": 840,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4671925,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "候補投稿の配布URLは未解決の短縮URLです。READMEにはエンドユーザー向けの機能説明、対応OS、依存関係の詳細はありません。投稿の説明はREADMEで確認できた範囲を超えるため、個別の機能・実行条件は要確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:23:33.287241+00:00",
+      "path": "entries/other/kicad-kicad-source-mirror.md",
+      "summary": "回路図エディター、基板エディター、プロジェクト管理ツールなどを含むKiCadのソースコードを提供するリポジトリです。投稿者はKiCadを回路基板・回路図・電子ハードウェア設計用として紹介しています。",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -275592,6 +275965,38 @@
       ]
     },
     {
+      "name": "CinoLib",
+      "genre": "other",
+      "url": "https://github.com/mlivesu/cinolib",
+      "repo": "mlivesu/cinolib",
+      "stars": 1122,
+      "forks": 118,
+      "open_issues": 1,
+      "size_kb": 41062,
+      "language": "C++",
+      "created": "2017-08-16",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2131877370693058864"
+      ],
+      "fetched_at": "2026-12-27T07:32:24.310244+00:00",
+      "path": "entries/other/mlivesu-cinolib.md",
+      "summary": "三角形・四角形・一般ポリゴンの表面メッシュと、四面体・六面体・一般多面体のボリュームメッシュを扱う。共通基底クラスを使い、複数のメッシュ型に対して共通のアルゴリズムを実装できるとREADMEに記載。OpenGLによる表示やImGuiのGUI例も掲載されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Editkin",
       "genre": "other",
       "url": "https://github.com/Hao0321/Editkin",
@@ -283385,6 +283790,40 @@
       "summary": "YouTube・TikTok・Redditの投稿、対標チャネル、コメントを収集し、作者の説明では根拠付きの企画案を10件生成する。Web版とAgent skill版があり、X・小紅書・抖音は有料の追加調査に対応する。",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "micro_ros_setup",
+      "genre": "other",
+      "url": "https://github.com/micro-ROS/micro_ros_setup",
+      "repo": "micro-ROS/micro_ros_setup",
+      "license": "Apache-2.0",
+      "stars": 535,
+      "language": "Shell",
+      "created": "2019-04-17",
+      "updated": "2026-12-15",
+      "forks": 189,
+      "open_issues": 66,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 1006,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋は依存関係とクイックスタート以降の全内容を含まないため、詳細な依存バージョンや手順全体はここでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-27T07:23:49.288716+00:00",
+      "path": "entries/other/micro-ros-micro_ros_setup.md",
+      "summary": "ROS 2の一般的なツールを使い、組み込みプラットフォーム向けにmicro-ROSをクロスコンパイルするためのツールを提供する。READMEではFreeRTOSやZephyrの対応ボード、Linuxホストなどを掲載している。基本的なサポートを提供し、より深い・柔軟な統合には各プラットフォーム向けコンポーネントを案内して",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -303947,6 +304386,40 @@
       ]
     },
     {
+      "name": "Cimulity",
+      "genre": "other",
+      "url": "https://github.com/zeikar/cimulity",
+      "repo": "zeikar/cimulity",
+      "license": "MIT",
+      "stars": 6,
+      "language": "TypeScript",
+      "created": "2026-01-07",
+      "updated": "2026-12-27",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36767,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131856618757521414"
+      ],
+      "fetched_at": "2026-12-27T07:32:57.413606+00:00",
+      "path": "entries/other/zeikar-cimulity.md",
+      "summary": "ブラウザー上で遊ぶ都市建設シミュレーション。道路を敷き、住宅・商業・工業を区画して建物を成長させる。電力、水道、警察、消防、病院、学校が地区の成長範囲に関わり、住民の通勤は道路の混雑を生む。中央駅や鉄道で道路から通勤者を移せる。税率と維持費を調整し、丘・海岸・湖などの地形を上げ下げ・平坦化できる。季節と昼夜が変化し、通",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Everroot",
       "genre": "other",
       "url": "https://github.com/aurex-ai-os/everroot",
@@ -323667,6 +324140,42 @@
         "rag",
         "tts-audio",
         "agent",
+        "language"
+      ]
+    },
+    {
+      "name": "RAG from Scratch",
+      "genre": "rag",
+      "url": "https://github.com/pguso/rag-from-scratch",
+      "repo": "pguso/rag-from-scratch",
+      "license": "MIT",
+      "stars": 1678,
+      "language": "JavaScript",
+      "created": "2025-10-27",
+      "updated": "2026-03-11",
+      "forks": 200,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1329,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲では、各例の実行条件や依存関係、動作確認状況を確認できない。投稿者はローカルモデルを使いクラウドAPIに依存しないと説明しているが、READMEにはモデルや実行環境の詳細がない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124694172523434486"
+      ],
+      "fetched_at": "2026-12-27T07:22:08.683719+00:00",
+      "path": "entries/rag/pguso-rag-from-scratch.md",
+      "summary": "公式READMEでは、文書の読み込み・分割、埋め込み生成、ベクトルストア、検索、再ランキング、クエリ前処理、ハイブリッド検索、複数クエリ検索、クエリ書き換えを、例とコード解説を通じて順に扱うと説明している。ローカルLLMを使う生成例も掲載対象としている。",
+      "purposes": [
+        "rag",
+        "model-serving",
         "language"
       ]
     },
