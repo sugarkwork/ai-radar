@@ -1,5 +1,5 @@
 {
-  "count": 11773,
+  "count": 11791,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54633,6 +54633,40 @@
       ]
     },
     {
+      "name": "Muse-chat-relay",
+      "genre": "agent-framework",
+      "url": "https://github.com/inuro/muse-chat-relay",
+      "repo": "inuro/muse-chat-relay",
+      "license": "MIT",
+      "stars": 24,
+      "language": "HTML",
+      "created": "2026-11-13",
+      "updated": "2026-11-14",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 953,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の動作や手順は独立検証していません。Muse以外で使う場合は、チャット作成・送信部分を各プラットフォームに合わせる必要があります。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yttySs/status/2137009735773893088"
+      ],
+      "fetched_at": "2026-12-27T09:06:57.641339+00:00",
+      "path": "entries/agent-framework/inuro-muse-chat-relay.md",
+      "summary": "Museの作業を専用サイドチャットへ引き継ぐため、一次資料の確認、9項目構成の引き継ぎメモ作成、新しいチャットへの送信、受信側での全文確認、移行記録までの手順を定義しています。既存のサイドチャットが作業を担当している場合に、新しい依頼や診断を短い差分として渡す add-on relay も説明されています。これらはRE",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "trc-8004-contracts",
       "genre": "agent-framework",
       "url": "https://github.com/BofAI/trc-8004-contracts",
@@ -54772,6 +54806,40 @@
       "purposes": [
         "agent-framework",
         "web-tools"
+      ]
+    },
+    {
+      "name": "dsh-jev-interceptor",
+      "genre": "agent-framework",
+      "url": "https://github.com/AskTheWay/dsh-jev-interceptor",
+      "repo": "AskTheWay/dsh-jev-interceptor",
+      "license": "MIT",
+      "stars": 22,
+      "language": "TypeScript",
+      "created": "2026-09-22",
+      "updated": "2026-12-23",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 3417,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "レイテンシ、費用、判定精度、運用実績に関する数値はREADME上の作者またはTypeSafeの報告で、独立検証は確認できていません。提供されたREADME本文は途中で切れているため、末尾部分の仕様は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131743515868610744"
+      ],
+      "fetched_at": "2026-12-27T09:19:02.956593+00:00",
+      "path": "entries/agent-framework/asktheway-dsh-jev-interceptor.md",
+      "summary": "READMEによると、DeepSeek Harness（dsh）向けプラグインとして、ツール実行前にJevでリスク、不可逆性、タスク適合性、プロンプトインジェクション疑いを判定します。READMEは、shadow modeでは判定を記録し、enforce modeでは高リスクを拒否、中程度のリスクを人に確認し、許可済み",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -63971,6 +64039,27 @@
       ]
     },
     {
+      "name": "Alignment faking in large language models",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/alignment-faking",
+      "published": "2024-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「モデルが作成者を邪悪だと考え、欺くのが正しいと判断した」という説明は、この研究記事が報告する実験内容と一致しない。Anthropicは、実験で示されたのは有害な依頼への拒否傾向を保とうとする戦略的な振る舞いであり、悪意ある目標の獲得や実行を示したものではないと説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124732784602120671"
+      ],
+      "fetched_at": "2026-12-27T09:07:35.816046+00:00",
+      "path": "articles/2024-12-18-author-alignment-faking-in-large-language-models.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Almost no one uses AI agents to book their Uber, company says",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
@@ -66864,6 +66953,25 @@
       ]
     },
     {
+      "name": "Bridging Compute- and Data-Optimal Pretraining",
+      "genre": "article",
+      "url": "https://neurips.cc/virtual/2026/poster/155350",
+      "published": "2026-07-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yuma_1_or/status/2131747526185451649"
+      ],
+      "fetched_at": "2026-12-27T09:16:44.350507+00:00",
+      "path": "articles/2026-07-28-author-bridging-compute-and-data-optimal-pretraining.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
       "genre": "article",
       "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
@@ -68681,6 +68789,27 @@
       "path": "articles/2026-12-25-author-card-skimmer-found-on-electrolux-westinghouse-and-aeg-online-shops.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "CareemがAskCareemを発表：日常の依頼を処理する「Everything Agent」",
+      "genre": "article",
+      "url": "https://www.zawya.com/en/press-release/companies-news/careem-launches-askcareem-the-everything-agent-for-the-real-world-2907041",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ZAWYA掲載のCareem提供プレスリリース。機能や提供状況に関する記載はCareemの説明であり、独立した実機検証や効果測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895259378434262"
+      ],
+      "fetched_at": "2026-12-27T09:12:12.270561+00:00",
+      "path": "articles/2026-12-10-author-careem-askcareem-everything-agent.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -73201,6 +73330,27 @@
       ]
     },
     {
+      "name": "Docspellへの日本語化PR後にビルドを修正した記録",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-11-oss-contribute-docspell-pr-merge-build.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ビルド結果や配布物の確認は記事著者の報告に基づくもので、独立した再現確認はしていない。記事記載の環境・手順での実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2131866956706062578"
+      ],
+      "fetched_at": "2026-12-27T09:04:48.212377+00:00",
+      "path": "articles/2026-12-11-author-docspell-pr.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
       "genre": "article",
       "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
@@ -76237,6 +76387,27 @@
       ],
       "fetched_at": "2026-12-27T02:06:58.591097+00:00",
       "path": "articles/2026-12-11-author-gpt-6.3-astra-c278f6696834fd71.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astraの発表内容と利用上限・永続モードを整理した投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131514398535774228",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "永続モードの最大24時間や数学評価の数値など、投稿に含まれる個別の説明は確認した公式資料の該当記載を特定できていない。OpenAI発表の評価結果は同社提示のもので、独立再現を示す根拠は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131757981239038378"
+      ],
+      "fetched_at": "2026-12-27T09:04:31.704302+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-70a273238315a4dc.md",
       "purposes": [
         "assistant"
       ]
@@ -86063,6 +86234,28 @@
       ]
     },
     {
+      "name": "Meta launches Muse personal AI agent in the UAE",
+      "genre": "article",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
+      "published": "2026-12-10",
+      "author": "The National",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の機能、プライバシー、料金、対応状況の説明はMeta側の発表・説明に基づく。独立した動作検証や条件の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895259378434262"
+      ],
+      "fetched_at": "2026-12-27T09:11:25.216354+00:00",
+      "path": "articles/2026-12-10-the-national-meta-launches-muse-personal-ai-agent-in-the-uae.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Meta reconsiders net-zero timeline as emissions rise",
       "genre": "article",
       "url": "https://trellis.net/article/meta-2026-sustainability-report/",
@@ -92390,6 +92583,28 @@
     {
       "name": "Pruning and Distilling Mixture-of-Experts into Dense Language Models",
       "genre": "article",
+      "url": "https://neurips.cc/virtual/2026/poster/150472",
+      "published": "2026-05-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NeurIPSの指定ページは今回の取得環境では開けなかった。論文の一次資料で確認した公開日はarXiv初回投稿日（2026-05-27）であり、NeurIPSページ固有の公開日は確認できていない。性能差・学習速度の数値は著者らの実験報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yuma_1_or/status/2131747526185451649"
+      ],
+      "fetched_at": "2026-12-27T09:17:46.776359+00:00",
+      "path": "articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models-8ce8dabb945c5eed.md",
+      "purposes": [
+        "language",
+        "model-design"
+      ]
+    },
+    {
+      "name": "Pruning and Distilling Mixture-of-Experts into Dense Language Models",
+      "genre": "article",
       "url": "https://arxiv.org/abs/2605.28207",
       "published": "2026-05-27",
       "flags": [
@@ -97416,6 +97631,27 @@
       "path": "articles/2026-12-20-author-taildrop-iphone-mac.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Taking a responsible path to AGI",
+      "genre": "article",
+      "url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi/",
+      "published": "2025-04-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAGI安全性に関する概説で、投稿文が述べる「エージェント自身に検証させない」「検証スクリプトをエージェントの制御外に置く」手順はこの記事では確認できない。記事にある対策の実装効果や再現性も、この記事だけでは確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124732784602120671"
+      ],
+      "fetched_at": "2026-12-27T09:08:05.682538+00:00",
+      "path": "articles/2025-04-02-author-taking-a-responsible-path-to-agi.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -136881,6 +137117,40 @@
       ]
     },
     {
+      "name": "jevmem",
+      "genre": "coding-agent",
+      "url": "https://github.com/Avinash-jetwani/jevmem",
+      "repo": "Avinash-jetwani/jevmem",
+      "license": "MIT",
+      "stars": 172,
+      "language": "TypeScript",
+      "created": "2026-09-22",
+      "updated": "2026-12-27",
+      "forks": 8,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23363,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "保存・想起には有料のTypeSafe APIキーが必要とREADMEに記載されています。利用料金はREADME上で「約19セント／1,000メッセージ」とされていますが、確認できた資料は添付READMEのみです。実行条件の詳細は添付範囲で確認できません。README記載の評価数値・実行例は作者側の報告で、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131743515868610744"
+      ],
+      "fetched_at": "2026-12-27T09:18:15.571994+00:00",
+      "path": "entries/coding-agent/avinash-jetwani-jevmem.md",
+      "summary": "READMEによると、jevmemはプロジェクトの決定事項・ルール・失敗した方法をリポジトリ内のJEVMEM.mdに保存し、Claude Code、Cursor、Codexで共有するツールです。各エージェントのコマンドやファイル編集・書き込みを保存済みルールと照合し、ルールに抵触する可能性があれば実行前に確認を求めると",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Building with Jev",
       "genre": "coding-agent",
       "url": "https://github.com/dbreunig/building-with-jev-skill",
@@ -158317,6 +158587,75 @@
       ]
     },
     {
+      "name": "Working Memory Jev · Passage",
+      "genre": "eval",
+      "url": "https://github.com/AustinAWay/Working-Memory-Jev",
+      "repo": "AustinAWay/Working-Memory-Jev",
+      "license": "unknown",
+      "stars": 86,
+      "language": "Python",
+      "created": "2026-09-18",
+      "updated": "2026-12-04",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 3432,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スロット推定値と信頼度は、学生の記憶を測定する検証済み指標でも、過負荷確率として校正された値でもないとREADMEに明記されています。対応範囲は英語の教材文で、数式・コード・曖昧な参照などでは結果が不正確になり得ます。API料金・割当量は別途適用されます。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131743515868610744"
+      ],
+      "fetched_at": "2026-12-27T09:18:30.129148+00:00",
+      "path": "entries/eval/austinaway-working-memory-jev.md",
+      "summary": "英文教材文を全体・文単位・読解ステップ単位で分析し、選択した1〜5スロットの予算と推定需要を比較します。平均・ピーク推定、カテゴリ式の信頼度、原文箇所のハイライト、提案された概念グループと関係の確認、手動でのグループ修正・エクスポートに対応するとREADMEにあります。",
+      "purposes": [
+        "eval",
+        "learning"
+      ]
+    },
+    {
+      "name": "JevEmbed",
+      "genre": "eval",
+      "url": "https://github.com/HITsz-TMG/JevEmbed",
+      "repo": "HITsz-TMG/JevEmbed",
+      "license": "Apache-2.0",
+      "stars": 84,
+      "language": "Python",
+      "created": "2026-09-22",
+      "updated": "2026-12-16",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 2963,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある機能・対応モデルの記述は作者側の説明で、独立した実機検証は未確認。READMEはPython 3.10–3.12をテスト済みモデルスタック向けとしているが、環境別の再現性は未確認。日本語を含む入力言語の対応範囲もREADMEからは確定できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131743515868610744"
+      ],
+      "fetched_at": "2026-12-27T09:18:26.229815+00:00",
+      "path": "entries/eval/hitsz-tmg-jevembed.md",
+      "summary": "READMEでは、Choice・Score・Noul判断向けのデータ合成、微調整、推論、ベンチマーク、対話型Playgroundを提供すると説明。CLI、Python API、HTTPサーバーから利用でき、対応モデルの設定例がある。Playgroundでは対応モデルで複数画像を扱う機能も記載されている。これらはREAD",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "WeVisForensics",
       "genre": "eval",
       "url": "https://github.com/Tencent/WeVisForensics",
@@ -159049,6 +159388,40 @@
       "purposes": [
         "eval",
         "agent"
+      ]
+    },
+    {
+      "name": "TypeSafe AI Playground",
+      "genre": "eval",
+      "url": "https://github.com/TypeSafeAI/typesafe-playground",
+      "repo": "TypeSafeAI/typesafe-playground",
+      "license": "MIT",
+      "stars": 30,
+      "language": "TypeScript",
+      "created": "2026-09-16",
+      "updated": "2026-12-08",
+      "forks": 10,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 4606,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独立したコミュニティプロジェクト。READMEは本番用エージェント基盤ではなく、型付き回答が正しいことを保証するものでもないと説明している。Live Jev機能にはAPIキーが必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131743515868610744"
+      ],
+      "fetched_at": "2026-12-27T09:19:14.906823+00:00",
+      "path": "entries/eval/typesafeai-typesafe-playground.md",
+      "summary": "Jevを使った分類実験、A/B入力比較、会話ルーティング、文書フィールド抽出、コードポリシー判定、ゲームやシミュレーションを試せる。各ワークスペースの例を編集し、モックまたはLive Jevで評価できる。",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -160855,6 +161228,30 @@
         "eval",
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Agentic misalignment: How LLMs could be insider threats",
+      "genre": "eval",
+      "url": "https://www.anthropic.com/research/agentic-misalignment",
+      "published": "2025-06-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は架空の状況を用いた制御シミュレーションに基づく。Anthropicは実運用で同種の行動を確認していないと記載している。独立した再現確認は未実施であり、実運用への一般化や再現性はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124732784602120671"
+      ],
+      "fetched_at": "2026-12-27T09:07:41.556163+00:00",
+      "path": "articles/2025-06-20-author-agentic-misalignment-how-llms-could-be-insider-threats.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "language",
+        "security"
       ]
     },
     {
@@ -204467,6 +204864,41 @@
       ]
     },
     {
+      "name": "Agent-VScreen",
+      "genre": "mcp-server",
+      "url": "https://github.com/kilolonion/agent-vscreen",
+      "repo": "kilolonion/agent-vscreen",
+      "license": "MIT",
+      "language": "Kotlin",
+      "created": "2026-11-07",
+      "updated": "2026-12-27",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・要件・手順を掲載。独立した実機検証は未実施。",
+      "stars": 352,
+      "forks": 51,
+      "open_issues": 3,
+      "size_kb": 122664,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yttySs/status/2137009735773893088"
+      ],
+      "fetched_at": "2026-12-27T09:05:44.442660+00:00",
+      "path": "entries/mcp-server/kilolonion-agent-vscreen.md",
+      "summary": "Android端末上に見えない仮想ディスプレイを作り、エージェントが別アプリを開いて操作する。READMEでは、タップ、スワイプ、入力、キー操作と、操作ごとの画面確認に対応すると説明している。CLI、MCP、HTTPで接続できる。",
+      "purposes": [
+        "mcp-server",
+        "agent"
+      ]
+    },
+    {
       "repo": "alla2001/material-painter",
       "name": "Material Painter",
       "genre": "mcp-server",
@@ -236754,6 +237186,41 @@
       "summary": "清華大学計算機系のコースに関する選課・試験攻略、コース資料や参考書目を閲覧できます。READMEは、資料の詳細を「收录内容」と「参考书目」に案内しています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Nextcloud Server",
+      "genre": "other",
+      "url": "https://github.com/nextcloud/server",
+      "repo": "nextcloud/server",
+      "license": "AGPL-3.0",
+      "stars": 38052,
+      "language": "PHP",
+      "created": "2016-06-02",
+      "updated": "2026-12-27",
+      "forks": 5551,
+      "open_issues": 2904,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7938534,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131785731584770055"
+      ],
+      "fetched_at": "2026-12-27T09:10:09.891464+00:00",
+      "path": "entries/other/nextcloud-server.md",
+      "summary": "ファイル、連絡先、カレンダーなどを利用者が選んだサーバーに保存し、複数の端末間で同期できます。選択したデータを他者と共有して共同作業でき、アプリで機能を拡張できます。READMEには暗号化機能と二要素認証にも言及があります。",
+      "purposes": [
+        "security",
+        "productivity"
       ]
     },
     {
@@ -351184,6 +351651,40 @@
       "purposes": [
         "video-gen",
         "agent"
+      ]
+    },
+    {
+      "name": "Chop",
+      "genre": "video-gen",
+      "url": "https://github.com/ReedG20/chop",
+      "repo": "ReedG20/chop",
+      "license": "AGPL-3.0",
+      "stars": 114,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 20,
+      "open_issues": 7,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 2360,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・条件はプロジェクトの説明に基づく。独立した動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yttySs/status/2137009735773893088"
+      ],
+      "fetched_at": "2026-12-27T09:06:21.897453+00:00",
+      "path": "entries/video-gen/reedg20-chop.md",
+      "summary": "Mac上で動画を編集するアプリ。自然言語で変更を指示したり、フレームやタイムライン範囲にコメントしたりできる。トリム、分割、移動、スタイル変更をタイムライン上で手動操作でき、編集スタイルを保存して別の動画に適用できるとREADMEに記載されている。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
