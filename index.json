@@ -1,5 +1,5 @@
 {
-  "count": 12688,
+  "count": 12708,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26004,6 +26004,41 @@
       ]
     },
     {
+      "name": "Asset Kicking Skills",
+      "genre": "3d-motion",
+      "url": "https://github.com/barretV/asset-kicking-skills",
+      "repo": "barretV/asset-kicking-skills",
+      "license": "MIT",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-11",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 2829,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある所要時間・品質スコア・VRAM条件は作者の説明で、独立した実測ではない。詳しい再現手順はREADMEからリンクされた個別スキル文書にあり、この候補入力では確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131207350572720444"
+      ],
+      "fetched_at": "2026-12-27T21:27:54.373448+00:00",
+      "path": "entries/3d-motion/barretv-asset-kicking-skills.md",
+      "summary": "READMEでは、Blenderのブロックアウト画像などをもとにしたコンセプトアート制作、画像から3Dスカルプトへの変換、スカルプトの整理、SkinTokensによるリギング、Blenderでのアニメーション制作を紹介している。README上の説明では、生成した形状をそのまま使う経路と、形状を測定の参照にして手作業モデ",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Blender Code Dioramas",
       "genre": "3d-motion",
       "url": "https://github.com/JiaYang-BUAA/blender-code-dioramas",
@@ -26307,6 +26342,41 @@
       "summary": "Depth Pro 2を使うComfyUIノードを提供する。READMEはDepth Pro 2を、シャープで時間方向に一貫したメートル単位の単眼深度推定として説明している。モデルサイズH+は872M、Lは334Mパラメータと記載。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Diorama Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/filipesp/diorama-studio",
+      "repo": "filipesp/diorama-studio",
+      "license": "GPL-3.0",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 28350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能の記述はREADMEにある作者の説明です。実機での動作、レンダー時間、GPU破損フレームの判定・再レンダー、キャンセル後の再開は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131199792353329429"
+      ],
+      "fetched_at": "2026-12-27T21:30:11.735926+00:00",
+      "path": "entries/3d-motion/filipesp-diorama-studio.md",
+      "summary": "Blenderで、砂漠・森林・雪・火山を巡るループ地形、戦闘機、天候、昼夜変化、合成音楽・効果音を含むアイソメトリックなジオラマを生成するアドオンです。Low poly、Pixel art、Neonのスタイルを選べます。READMEによるとPixel artとNeonはコンポジターで処理され、ビューポートではなくレンダ",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -34691,6 +34761,42 @@
       ]
     },
     {
+      "name": "奶蛙 · 秦宫摇摇车",
+      "genre": "3d-motion",
+      "url": "https://github.com/xjsbx8/naigua-rocking-ride",
+      "repo": "xjsbx8/naigua-rocking-ride",
+      "license": "unknown",
+      "stars": 0,
+      "language": "HTML",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 708,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README称代码采用MIT许可，同时说明「奶蛙」及相关美术形象权利归原权利人，商用需先获授权；仓库API未识别到许可证文件，代码许可状态及素材权利边界需读者进一步核实。README中的功能与效果描述来自作者，未独立验证。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131222187210080278"
+      ],
+      "fetched_at": "2026-12-27T21:21:05.429688+00:00",
+      "path": "entries/3d-motion/xjsbx8-naigua-rocking-ride.md",
+      "summary": "秦風の宮殿に奶蛙と摇摇车を配置したThree.jsのシーン。READMEによると、SDFとプログラム生成テクスチャでモデル・模様を生成し、摇摇车の揺れと奶蛙の慣性追従、拍に合わせた照明・音響を実装。Web Audioで五音音階の旋律と効果音を合成し、three-gpu-pathtracerによる累積型パストレーシング表",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "assets"
+      ]
+    },
+    {
       "name": "歸藏による人形モデルの作成・リギング工程メモ",
       "genre": "3d-motion",
       "url": "https://x.com/op7418/status/2136314128528740462",
@@ -41745,6 +41851,43 @@
       "summary": "公式READMEでは、AI生成コードを実行するPythonサンドボックスとして紹介されている。ファイルシステム、環境変数、ネットワークにはサンドボックス内から直接アクセスできず、渡した関数やマウントを通じてホストに接続する。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "UI SDK",
+      "genre": "agent-framework",
+      "url": "https://github.com/vercel-labs/ui",
+      "repo": "vercel-labs/ui",
+      "license": "Apache-2.0",
+      "stars": 9299,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-12-27",
+      "forks": 361,
+      "open_issues": 210,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはベータ版と明記し、API・ドキュメント・動作が一般提供前に変わる可能性を記載。機能の記述はリポジトリの説明に基づき、独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125088269322825943"
+      ],
+      "fetched_at": "2026-12-27T21:23:49.954583+00:00",
+      "path": "entries/agent-framework/vercel-labs-ui.md",
+      "summary": "キーボード操作、フォーカス、選択、dismissal、ポップアップ、ドラッグ＆ドロップと、それらに必要なARIAを共通の振る舞いとして扱う。React、Vue、Svelte、Solid、Web Components、Angular用アダプターをREADMEに記載。",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "development",
+        "system"
       ]
     },
     {
@@ -50884,6 +51027,41 @@
       ]
     },
     {
+      "name": "Mechanical Engineering Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "repo": "BaratiLab/mechanical-engineering-skills",
+      "license": "MIT",
+      "stars": 534,
+      "language": "Python",
+      "created": "2026-10-31",
+      "updated": "2026-11-03",
+      "forks": 63,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 33,
+      "size_kb": 62832,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131220902860009650"
+      ],
+      "fetched_at": "2026-12-27T21:32:19.122612+00:00",
+      "path": "entries/agent-framework/baratilab-mechanical-engineering-skills.md",
+      "summary": "READMEでは、軸の寸法設計、CFDケースの設定、目標剛性に合わせた格子設計、材料に応じたレーザー設定、3Dプリントの層ごとの監視など、機械設計・解析・製造の作業を支援する33個のスキルを案内しています。例として、静的・モーダルFEAと手計算チェック、最悪値・RSS・モンテカルロ公差積上げ、OpenFOAMケースの作",
+      "purposes": [
+        "agent-framework",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "CorpDock",
       "genre": "agent-framework",
       "url": "https://github.com/corpdock-ai/corpdock",
@@ -56828,6 +57006,40 @@
       ]
     },
     {
+      "name": "Housemate",
+      "genre": "agent-framework",
+      "url": "https://github.com/RaYYeR220/housemate",
+      "repo": "RaYYeR220/housemate",
+      "license": "MIT",
+      "stars": 63,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 68,
+      "size_kb": 2920,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README添付が途中で切れており、後半の仕様は確認できていない。Hermes 0.23.0以上、STT有効化、TTS音声、プラグイン有効化などの条件が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125076982295650787"
+      ],
+      "fetched_at": "2026-12-27T21:30:05.681281+00:00",
+      "path": "entries/agent-framework/rayyer220-housemate.md",
+      "summary": "Hermesを使う部屋ごとの音声端末を、現行ブラウザーのあるスマートフォン、タブレット、PCで構成する。READMEには、ウェイクワード検出後に質問した部屋へ音声で返答する仕組み、複数端末の応答選択、部屋間のインターコムとアナウンス、タイマーとアラーム、画面カード、危険なコマンドの音声承認、Hermes Desktop",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "unstoppable-grokbot",
       "genre": "agent-framework",
       "url": "https://github.com/chuplung/unstoppable-grokbot",
@@ -58720,6 +58932,41 @@
       ]
     },
     {
+      "name": "Eye Of Hermes",
+      "genre": "agent-framework",
+      "url": "https://github.com/mojomast/EOH",
+      "repo": "mojomast/EOH",
+      "license": "MIT",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-11-10",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 12292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果はリポジトリREADMEの説明に基づくもので、独立した動作確認はしていません。公開SDRレイヤーとウォーターフォール表示には、mojomast/gods-eye-view の main が b361a25 以降であることが必要とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125076982295650787"
+      ],
+      "fetched_at": "2026-12-27T21:30:35.308759+00:00",
+      "path": "entries/agent-framework/mojomast-eoh.md",
+      "summary": "READMEによると、Eye Of HermesはHermesのDesktopまたはWebappのペインにライブ3D地球儀を表示し、Hermesに地球儀を操作するツールを登録するプラグインです。カメラ移動、場所のピン留め、監視の継続、地図状態の照会などを説明しています。READMEは、航空機・船舶・衛星・地震・火災・天",
+      "purposes": [
+        "agent-framework",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Harness203",
       "genre": "agent-framework",
       "url": "https://github.com/mathaix/harness203",
@@ -59520,6 +59767,41 @@
       "purposes": [
         "agent-framework",
         "language"
+      ]
+    },
+    {
+      "name": "HermesTube",
+      "genre": "agent-framework",
+      "url": "https://github.com/pedroberaldo87/Hermes-Tube",
+      "repo": "pedroberaldo87/Hermes-Tube",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではCleanup、Telegram、routines、チャットの動画カード、youtube.comバーの一部について、実アカウント1件でエンドツーエンド実行したと説明されています。広い環境での再現性は確認できていません。また、公式YouTube APIを使わず、YouTube利用規約に抵触する可能性があるとREADMEが注意しています。",
+      "stars": 14,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 17546,
+      "language": "TypeScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125076982295650787"
+      ],
+      "fetched_at": "2026-12-27T21:30:41.178294+00:00",
+      "path": "entries/agent-framework/pedroberaldo87-hermes-tube.md",
+      "summary": "Hermes Desktopに登録チャンネルのページを追加し、フォルダー・タブ・プレイリストの管理、動画の閲覧、トピック別タブの作成、整理候補の提案などを行う。Chrome拡張でブラウザーにもフォルダーを表示でき、Hermesのツール、/tubeコマンド、任意のroutinesを提供するとREADMEに記載。",
+      "purposes": [
+        "agent-framework",
+        "web-tools"
       ]
     },
     {
@@ -64477,6 +64759,28 @@
       "path": "articles/2026-12-18-author-a-frontier-de-sitter-model-in-m-theory.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "A Megakernel per Model",
+      "genre": "article",
+      "url": "https://dangxingyu.github.io/megakernel/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と監査結果は著者の報告で、この記事について独立した再現確認はできていない。実用・再現性は未確認。一次記事は今回の取得環境で直接開けず、公開日は著者リポジトリのREADMEにある記事への言及と、記事のミラー表示を照合した。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125075877201633701"
+      ],
+      "fetched_at": "2026-12-27T21:23:31.128003+00:00",
+      "path": "articles/2026-11-18-author-a-megakernel-per-model.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -98527,6 +98831,28 @@
       ]
     },
     {
+      "name": "PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27525",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・メモリ・品質の数値は論文著者によるベンチマーク報告であり、独立実測ではない。論文ページにはコード公開先を確認できず、再現性や実用条件は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125088520830394687"
+      ],
+      "fetched_at": "2026-12-27T21:24:13.199242+00:00",
+      "path": "articles/2026-11-20-author-pennygs-full-resolution-3dgs-training-in-minutes-on-consumer-gpus.md",
+      "purposes": [
+        "training",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Perceiving without looking: Designing HUDs for peripheral vision",
       "genre": "article",
       "url": "https://www.gamedeveloper.com/design/perceiving-without-looking-designing-huds-for-peripheral-vision",
@@ -108428,6 +108754,27 @@
       ],
       "fetched_at": "2026-12-26T17:38:54.692753+00:00",
       "path": "articles/2026-12-10-author-unreal-engine-5.9-is-now-available-c22a1a8700.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
+      "name": "Unreal Engine 5.9：新機能とEULA変更の解説",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/unreal-engine-5-9/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Gaussian Splatsを含む複数の機能は実験的機能。利用条件はEULAの対象範囲や条件に従う。記事の要約だけで個別案件へのライセンス適用可否は判断できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ymt3d/status/2131219196772331644"
+      ],
+      "fetched_at": "2026-12-27T21:22:11.131338+00:00",
+      "path": "articles/2026-12-11-author-unreal-engine-5.9-eula.md",
       "purposes": [
         "game"
       ]
@@ -157903,6 +158250,40 @@
       ]
     },
     {
+      "name": "Hermes Canvas",
+      "genre": "coding-agent",
+      "url": "https://github.com/0xbyt4/hermes-canvas",
+      "repo": "0xbyt4/hermes-canvas",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-11-08",
+      "forks": 2,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 36,
+      "size_kb": 12609,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125076982295650787"
+      ],
+      "fetched_at": "2026-12-27T21:30:15.949356+00:00",
+      "path": "entries/coding-agent/0xbyt4-hermes-canvas.md",
+      "summary": "Hermes Agentの作業計画をチャット横のキャンバスに手描き風のボックスで表示し、各ボックスに対象ファイルとチェックコマンドを紐付ける。READMEによると、ファイルへの書き込みやチェックコマンドの終了コードをフックで追跡して状態を更新し、サブエージェントの担当状況、計画の編集、依存関係、差分確認、履歴再生、Me",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Slide Skill",
       "genre": "coding-agent",
       "url": "https://github.com/icgma/slide-skill",
@@ -159219,6 +159600,40 @@
       "fetched_at": "2026-12-26T14:00:05.522769+00:00",
       "path": "entries/coding-agent/xuhuawork-hermes-composer-predictions.md",
       "summary": "Hermes DesktopのPortal Composerに、会話の次に使える入力候補カードを表示するプラグイン。候補をクリックまたはEnterで編集可能な草稿に反映し、自動送信はしないとREADMEに記載。候補数、表示レイアウト、表示行数、起動方法、草稿への反映方法、言語設定などを変更できる。これらはREADMEの",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Mandate",
+      "genre": "coding-agent",
+      "url": "https://github.com/JoeProAI/mandate",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文はResults節の途中で切れているため、完全な導入手順や依存関係の詳細は確認できていません。README記載のベンチマーク・効果は作者の報告で、独立実測ではありません。",
+      "repo": "JoeProAI/mandate",
+      "stars": 12,
+      "forks": 1,
+      "open_issues": 3,
+      "size_kb": 3938,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125076982295650787"
+      ],
+      "fetched_at": "2026-12-27T21:30:46.746140+00:00",
+      "path": "entries/coding-agent/joeproai-mandate.md",
+      "summary": "Hermesのcronジョブごとに実行内容からポリシーを作成し、人が承認した後、ポリシー外の呼び出しをツール実行前にブロックする。逸脱した呼び出しは確認・ポリシー拡張のためのdrift inboxに記録される。",
       "purposes": [
         "coding-agent"
       ]
@@ -204594,6 +205009,41 @@
       ]
     },
     {
+      "name": "Water World (three.js)",
+      "genre": "link-asset",
+      "url": "https://github.com/iamtechartist/water-world",
+      "repo": "iamtechartist/water-world",
+      "license": "MIT",
+      "stars": 70,
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 6484,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "再構築・ベイク手順はREADMEの記載に基づく。独立した実行確認はしていないため、実用性・再現性は未確認。READMEはApple M4で約2分と述べているが、別環境での所要時間は不明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131214892891840744"
+      ],
+      "fetched_at": "2026-12-27T21:24:05.097177+00:00",
+      "path": "entries/link-asset/iamtechartist-water-world.md",
+      "summary": "石造りの建物、橋、岩場、滝などを配置したラグーンの3Dシーンをブラウザで見学できる。自動ツアーと手動カメラ操作に対応し、音声のオン・オフも可能。READMEでは、水面の波による屈折、砂底の模様やコースティクス、滝や環境音の生成について説明している。",
+      "purposes": [
+        "assets",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Pixel Atlas",
       "genre": "link-asset",
       "url": "https://github.com/polang233/pixel-atlas",
@@ -236317,6 +236767,42 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "megakernel-zoo",
+      "genre": "model-serving",
+      "url": "https://github.com/dangxingyu/megakernel-zoo",
+      "repo": "dangxingyu/megakernel-zoo",
+      "license": "Apache-2.0",
+      "stars": 74,
+      "language": "Cuda",
+      "created": "2026-11-16",
+      "updated": "2026-12-18",
+      "forks": 7,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 20,
+      "size_kb": 64028,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・評価結果はリポジトリ作者の報告であり、独立した実測として確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125075877201633701"
+      ],
+      "fetched_at": "2026-12-27T21:23:40.688547+00:00",
+      "path": "entries/model-serving/dangxingyu-megakernel-zoo.md",
+      "summary": "READMEによると、チェックポイントとGPUアーキテクチャごとに最適化されたLLMデコード推論エンジンを提供する。OpenAI互換の completions/chat-completions API、ストリーミング、サンプリングに対応するサーバー mkserve、評価・ベンチマーク一式、別モデルやGPU向けに最適化を",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "language"
       ]
     },
     {
@@ -293423,6 +293909,41 @@
       ]
     },
     {
+      "name": "Godot Game Template",
+      "genre": "other",
+      "url": "https://github.com/Maaack/Godot-Game-Template",
+      "repo": "Maaack/Godot-Game-Template",
+      "license": "MIT",
+      "stars": 1797,
+      "language": "GDScript",
+      "created": "2022-09-05",
+      "updated": "2026-12-10",
+      "forks": 120,
+      "open_issues": 15,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 96,
+      "size_kb": 23316,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125084497108676677"
+      ],
+      "fetched_at": "2026-12-27T21:22:27.599345+00:00",
+      "path": "entries/other/maaack-godot-game-template.md",
+      "summary": "メインメニュー、オプションメニュー、ポーズメニュー、クレジット、シーンローダー、追加ツール、ゲームシーン例を含む。新規プロジェクトの開始用または既存プロジェクトへの追加用として利用でき、2D・3Dのゲームに対応するとREADMEに記載。",
+      "purposes": [
+        "game",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "VRM Add-on for Blender",
       "genre": "other",
       "url": "https://github.com/saturday06/VRM-Addon-for-Blender",
@@ -314325,6 +314846,40 @@
       ]
     },
     {
+      "name": "Zipzi 2D",
+      "genre": "other",
+      "url": "https://github.com/getzipzi/zipzi-2d",
+      "repo": "getzipzi/zipzi-2d",
+      "license": "GPL-3.0",
+      "stars": 302,
+      "language": "Rust",
+      "created": "2026-10-24",
+      "updated": "2026-12-25",
+      "forks": 31,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 65212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Alpha版。READMEはEditorコンポーネントをGPL-3.0-only、SDKコンポーネントをMITと区別しているため、用途に応じたライセンス範囲の確認が必要。Live2D関連の第三者素材・ソフトウェアには別途規約が適用される。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131207343207842090"
+      ],
+      "fetched_at": "2026-12-27T21:28:32.912169+00:00",
+      "path": "entries/other/getzipzi-zipzi-2d.md",
+      "summary": "macOS・Windows向けの2Dモデリング・アニメーション用デスクトップエディター。メッシュ、パラメーター、デフォーマー、BlendShape、スケルトンリグを編集でき、エディター内で動き・表情・ポーズ・物理をプレビューできる。PSDのインポート、Live2D Cubismランタイムパッケージのインポート・エクスポ",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "one-exit",
       "genre": "other",
       "url": "https://github.com/wquguru/one-exit",
@@ -325470,6 +326025,40 @@
       ]
     },
     {
+      "name": "mediasite",
+      "genre": "other",
+      "url": "https://github.com/wxwxOk/mediasite",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・再生・構成に関する説明は作者による記載で、独立した動作検証はしていない。磁力リンクやDHTの利用に関する法的条件は地域によって異なるとREADMEに記載されている。",
+      "repo": "wxwxOk/mediasite",
+      "stars": 49,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 823,
+      "language": "JavaScript",
+      "created": "2026-09-24",
+      "updated": "2026-10-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125092547567521927"
+      ],
+      "fetched_at": "2026-12-27T21:29:20.467008+00:00",
+      "path": "entries/other/wxwxok-mediasite.md",
+      "summary": "TMDBの映画・ドラマのランキングを種類・年・ジャンルなどで絞り込み、TMDB・豆瓣・Rotten Tomatoesの評価を参照できる。作品ごとにDHT索引を検索し、シード数・解像度・字幕・シーズンや話数で整理する。READMEは磁力リンクからBTストリーミング再生し、対応形式は直接再生、HEVC・10bit・AC3/",
+      "purposes": [
+        "media"
+      ]
+    },
+    {
       "name": "Postory",
       "genre": "other",
       "url": "https://github.com/postory-io/postory",
@@ -326403,6 +326992,43 @@
       "summary": "8×8・16×16・32×32のキャンバスでピクセルアートを作成できます。描画、消去、塗りつぶし、移動、16段階のUndo/Redo、作品の保存・複製・プレビュー、PNG出力に対応します。4〜16色のLospec .hex パレットを取り込めます。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "StreamLingo",
+      "genre": "other",
+      "url": "https://github.com/michael-chow-arch/StreamLingo",
+      "repo": "michael-chow-arch/StreamLingo",
+      "license": "MIT",
+      "stars": 38,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-10-13",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1352,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windows previewとして案内され、READMEではWindowsがテスト済み、LinuxとmacOSのインストールおよびライブキャプチャは未検証とされている。動作・翻訳精度は独立確認していない。自動言語判定はモデルと音声に依存し、短い音声、ノイズ、アクセント、混在言語で誤る場合がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2131213882626613520"
+      ],
+      "fetched_at": "2026-12-27T21:24:17.125700+00:00",
+      "path": "entries/other/michael-chow-arch-streamlingo.md",
+      "summary": "YouTubeのライブ音声をブラウザータブから取得し、音声認識とOllamaによる翻訳を行って、プレイヤー内に字幕を表示する。配信者側の字幕は不要。READMEには英語→中国語、中国語→英語、自動判定→中国語、自動判定→英語の各モードが記載されている。",
+      "purposes": [
+        "tts-audio",
+        "model-serving",
+        "translation",
+        "media"
       ]
     },
     {
@@ -380356,6 +380982,40 @@
         "video-gen",
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Reality Restyling",
+      "genre": "video-gen",
+      "url": "https://github.com/marxusss/reality-restyler",
+      "repo": "marxusss/reality-restyler",
+      "license": "MPL-2.0",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 84,
+      "size_kb": 44914,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは開発版のデモ環境としてRTX 5090を記載しているが、他GPUの動作・性能条件や必要な依存関係は明記されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125084038641893817"
+      ],
+      "fetched_at": "2026-12-27T21:29:29.333719+00:00",
+      "path": "entries/video-gen/marxusss-reality-restyler.md",
+      "summary": "カメラ映像へのライブスタイル変換、独自スタイルとサムネイルの保存、最大5種類のスタイル合成、変換後の写真・動画の保存に対応するとREADMEに記載。Tailscale経由でスマホカメラを接続できる。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
