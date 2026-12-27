@@ -1,5 +1,5 @@
 {
-  "count": 12389,
+  "count": 12410,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19607,6 +19607,38 @@
       ]
     },
     {
+      "name": "Motion Mamba 2.0",
+      "genre": "3d-motion",
+      "url": "https://github.com/AIGeeksGroup/MotionMamba2.0",
+      "repo": "AIGeeksGroup/MotionMamba2.0",
+      "license": "Apache-2.0",
+      "stars": 62,
+      "language": "Python",
+      "created": "2026-08-03",
+      "updated": "2026-11-30",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 564704,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131411183798485333"
+      ],
+      "fetched_at": "2026-12-27T17:01:59.996048+00:00",
+      "path": "entries/3d-motion/aigeeksgroup-motionmamba2.0.md",
+      "summary": "テキスト、動作履歴、空間制約を条件として、ヒューマノイド動作を52フレーム単位・25 FPSで逐次生成する。READMEでは、ルート動作と関節を含む身体動作の2段階生成、直近の特徴を保持するKVキャッシュ、圧縮した履歴を保持するMamba状態、Persistent Content Memory（PCM）の利用を説明して",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "OxyBrush",
       "genre": "3d-motion",
       "url": "https://github.com/crisprintsstuff/OxyBrush",
@@ -21391,6 +21423,40 @@
       "fetched_at": "2026-12-27T11:01:03.886469+00:00",
       "path": "entries/3d-motion/kth-rpl-vg3r.md",
       "summary": "入力動画から深度、各フレームのカメラ姿勢・内部パラメータを推定し、点群やカメラ情報を出力する。推論は反復的なdenoisingを行わないfeed-forward方式とREADMEは説明している。37フレームを一度に処理し、長い動画は重複する窓に分割して処理する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "splat-people",
+      "genre": "3d-motion",
+      "url": "https://github.com/Vochsel/splat-people",
+      "repo": "Vochsel/splat-people",
+      "license": "MIT",
+      "stars": 35,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-13",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 24,
+      "size_kb": 645,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、所要時間、費用、品質に関する記述はREADMEの説明に基づく。独立した実機検証や再現性確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131384252642333011"
+      ],
+      "fetched_at": "2026-12-27T16:50:12.718999+00:00",
+      "path": "entries/3d-motion/vochsel-splat-people.md",
+      "summary": "人物画像または自分で用意した全身写真から、人物を周回する動画とカメラ情報を生成し、3D Gaussian Splat（PLY）を作成・表示する手順がREADMEに記載されている。全身用と顔のクローズアップ用の結果を統合する方法、完成したsplatへの20ボーンのリグ付与、ターンテーブル動画の出力手順も紹介されている。",
       "purposes": [
         "3d-motion"
       ]
@@ -90734,6 +90800,25 @@
       ]
     },
     {
+      "name": "MeshSync execハンドラーでnilのLogを安全に扱う修正案",
+      "genre": "article",
+      "url": "https://github.com/meshery/meshsync/issues/711",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2131383626927575229"
+      ],
+      "fetched_at": "2026-12-27T16:51:01.870510+00:00",
+      "path": "articles/2026-12-11-author-meshsync-exec-nil-log.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MeshSync の K8SService における nil チェックと panic 防止",
       "genre": "article",
       "url": "https://github.com/meshery/meshsync/issues/825",
@@ -92995,6 +93080,27 @@
       ]
     },
     {
+      "name": "MuseとRenoise MCPで45秒アニメを制作・検品した手順と失敗例",
+      "genre": "article",
+      "url": "https://note.com/tetumemo/n/n465e52048533",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "HappyWanで45秒を1回生成したこと、生成時間、クレジット数、テイク3の品質評価などは著者の報告で、独立検証は未確認。記事記載の料金・生成条件が現在も同じかは不明。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131367068612382966"
+      ],
+      "fetched_at": "2026-12-27T16:59:30.663559+00:00",
+      "path": "articles/2026-12-11-author-muse-renoise-mcp-45-0c2a6a3319a8b293.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MuseとRenoise MCPで45秒動画を制作・検品した手順",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2131393832160047439",
@@ -95142,6 +95248,27 @@
       "path": "articles/2026-12-18-author-open-weights-are-under-threat-the-proposed-trace-act-would-restrict-access-to-op.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Open-Source Layered Image Gen Is Here: Ming Image in Lattice",
+      "genre": "article",
+      "url": "https://youtu.be/U-qhZyE8v2k",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画本編の内容・手順の細部と実用上の再現性は未確認。制作内容については作者の告知に基づく。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131370917066404220"
+      ],
+      "fetched_at": "2026-12-27T16:57:37.970224+00:00",
+      "path": "articles/2026-12-11-author-open-source-layered-image-gen-is-here-ming-image-in-lattice.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -131686,6 +131813,40 @@
       ]
     },
     {
+      "name": "CC Safety Net",
+      "genre": "coding-agent",
+      "url": "https://github.com/kenryu42/cc-safety-net",
+      "repo": "kenryu42/cc-safety-net",
+      "stars": 2302,
+      "forks": 108,
+      "open_issues": 7,
+      "size_kb": 71280,
+      "language": "TypeScript",
+      "created": "2025-12-25",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137081187612954764"
+      ],
+      "fetched_at": "2026-12-27T17:04:17.864623+00:00",
+      "path": "entries/coding-agent/kenryu42-cc-safety-net.md",
+      "summary": "公式READMEによると、コマンドの実行前に破壊的な操作やSSH鍵・.envなどの秘密情報へのアクセスを検査して遮断します。コマンドの実際の動作を解析するため、コマンドをラップしたりフラグの順序を変えたりしても隠せないと説明されています。設定ファイルが壊れている場合は、安全な既定値にフォールバックするとしています。RE",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "boss-agent-cli",
       "genre": "coding-agent",
       "url": "https://github.com/can4hou6joeng4/boss-agent-cli",
@@ -138553,6 +138714,40 @@
       ]
     },
     {
+      "name": "ogulcancelik/pi-extensions",
+      "genre": "coding-agent",
+      "url": "https://github.com/ogulcancelik/pi-extensions",
+      "repo": "ogulcancelik/pi-extensions",
+      "license": "MIT",
+      "stars": 587,
+      "language": "TypeScript",
+      "created": "2026-03-17",
+      "updated": "2026-12-12",
+      "forks": 60,
+      "open_issues": 8,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 3294,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個別拡張の詳細な設定・実行条件は各パッケージのREADMEを参照。本文に記載された機能はリポジトリ作者の説明であり、独立した動作検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137081187612954764"
+      ],
+      "fetched_at": "2026-12-27T17:04:21.027319+00:00",
+      "path": "entries/coding-agent/ogulcancelik-pi-extensions.md",
+      "summary": "Pi向け拡張をまとめて提供するリポジトリ。READMEには、コンテキスト表示とサブスクリプション使用量バー付きのフッター、過去セッションの検索、Bash権限管理、Codex形式のサブエージェント、モデル別設定、SSHツール切替などが掲載されています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "SaturnCAD-Skill",
       "genre": "coding-agent",
       "url": "https://github.com/Haruhi764/SaturnCAD-Skill",
@@ -144221,6 +144416,40 @@
       ]
     },
     {
+      "name": "Modulator",
+      "genre": "coding-agent",
+      "url": "https://github.com/PathGuided/modulator",
+      "repo": "PathGuided/modulator",
+      "stars": 193,
+      "forks": 14,
+      "open_issues": 2,
+      "size_kb": 17768,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137081187612954764"
+      ],
+      "fetched_at": "2026-12-27T17:04:58.270034+00:00",
+      "path": "entries/coding-agent/pathguided-modulator.md",
+      "summary": "コーディングエージェントの実行中イベントに応じてルールを適用し、編集対象の不一致からの復帰、大きなコンソール出力の退避、TypeScriptまたはElixir変更後のチェック完了ゲート、作業完了後の新しいコンテキストでのレビューなどを行う。別モデルによる追加レビューや失敗再現チェックはREADMEでオフが既定とされてい",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "kicad-pcb-workflow",
       "genre": "coding-agent",
       "url": "https://github.com/hminhphi/kicad-pcb-workflow",
@@ -146616,6 +146845,40 @@
         "coding-agent",
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "winnow",
+      "genre": "coding-agent",
+      "url": "https://github.com/GhalebDweikat/winnow",
+      "repo": "GhalebDweikat/winnow",
+      "license": "MIT",
+      "stars": 117,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-10-06",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1225,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではJevはearly accessで、利用にはTypeSafeのAPIキーとwaitlist参加が必要と説明されています。adapter利用時はAnthropicの認証情報が必要で、判定対象のツール出力などがTypeSafeまたはAnthropicへ送信されます。判定精度や実用性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137179295038513288"
+      ],
+      "fetched_at": "2026-12-27T17:01:34.570388+00:00",
+      "path": "entries/coding-agent/ghalebdweikat-winnow.md",
+      "summary": "Claude CodeのRead、Bash、Grepなどの大きな出力をブロックに分け、各ブロックが現在のタスクに必要かを判定します。必要または判定が不確かなブロックはそのまま残し、不要と判定したブロックは全文をキャッシュしたうえで、要約と復元用キーを含む短いスタブに置き換えます。READMEによると、出力にエラーがある",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -182946,6 +183209,27 @@
       ],
       "fetched_at": "2026-12-27T10:45:01.241362+00:00",
       "path": "articles/2026-07-06-author-announcement-on-the-launch-of-btt-buyback-and-burn.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "Anthropic共同創業者7人のIPO売却株数と保有額の分析",
+      "genre": "finance-quant",
+      "url": "https://fourweekmba.com/ai-anthropics-7-co-founders-sell-1-96b-at-83-keep-139b/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "金額・比率は記事執筆者の計算。記事はS-1/A時点の保有数が2026-09-30時点で、新株数の前提が最終条件と異なること、Googleの保有数も最終値と異なる可能性を明記している。数値は記事記載の前提に基づく分析として読むこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2124977001610273109"
+      ],
+      "fetched_at": "2026-12-27T16:57:32.112088+00:00",
+      "path": "articles/2026-11-19-author-anthropic-7-ipo.md",
       "purposes": [
         "finance-quant"
       ]
@@ -227178,6 +227462,41 @@
       ]
     },
     {
+      "name": "Valen-Decision",
+      "genre": "model-serving",
+      "url": "https://github.com/Valen-Team/Valen",
+      "repo": "Valen-Team/Valen",
+      "license": "Apache-2.0",
+      "stars": 965,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-12-24",
+      "forks": 89,
+      "open_issues": 1,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 112631,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料APIの利用上限、アカウント・APIキー・カードの要否は、確認したREADMEの記載だけでは不明。モデル配布物ごとのライセンス条件も未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137179295038513288"
+      ],
+      "fetched_at": "2026-12-27T17:01:01.158177+00:00",
+      "path": "entries/model-serving/valen-team-valen.md",
+      "summary": "READMEによると、Valen-Decisionはテキスト・画像・動画をタスク指示に照らして評価し、与えられた候補に対する確率を返すモデル。リポジトリにはモデル実装、データ処理、SFTと実験的RLCDの学習、推論・評価用コマンドが含まれ、自分のデータでの学習にも対応すると説明されている。これらは作者の説明であり、独立",
+      "purposes": [
+        "model-serving",
+        "data"
+      ]
+    },
+    {
       "name": "vLLM Jev",
       "genre": "model-serving",
       "url": "https://github.com/mode-io/vllm-jev",
@@ -227917,6 +228236,41 @@
         "tts-audio",
         "vision",
         "development"
+      ]
+    },
+    {
+      "name": "Jeeves",
+      "genre": "model-serving",
+      "url": "https://github.com/PostHog/jeeves",
+      "repo": "PostHog/jeeves",
+      "license": "MIT",
+      "stars": 480,
+      "language": "Python",
+      "created": "2026-09-29",
+      "updated": "2026-12-02",
+      "forks": 26,
+      "open_issues": 5,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 83,
+      "size_kb": 8116,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値、速度、精度に関する記述はREADMEでの作者報告で、独立検証は未確認。記載された結果はREADME記載の評価条件と対象データに限られる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137179295038513288"
+      ],
+      "fetched_at": "2026-12-27T17:01:33.225468+00:00",
+      "path": "entries/model-serving/posthog-jeeves.md",
+      "summary": "READMEによると、Jev互換APIで yes/no（noul）、選択式（choice）、評価（score）の質問を扱い、確信度が低い場合に推論してから回答する分類モデル。推論サーバーを起動する手順も掲載されている。",
+      "purposes": [
+        "model-serving",
+        "integration"
       ]
     },
     {
@@ -288470,6 +288824,41 @@
       ]
     },
     {
+      "name": "iReloc",
+      "genre": "other",
+      "url": "https://github.com/copymuse/iReloc",
+      "repo": "copymuse/iReloc",
+      "license": "AGPL-3.0",
+      "stars": 1607,
+      "language": "Swift",
+      "created": "2026-12-02",
+      "updated": "2026-12-10",
+      "forks": 307,
+      "open_issues": 13,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3620,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作、効果、互換性はREADMEにある作者の説明で、独立検証は未確認です。READMEは開発・デバッグ・技術研究用途に限定すると記載しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131380488405213523"
+      ],
+      "fetched_at": "2026-12-27T16:50:45.499254+00:00",
+      "path": "entries/other/copymuse-ireloc.md",
+      "summary": "READMEでは、iPhone・iPad向けの本機仮想外設による位置シミュレーションとして、地図上の地点指定、座標入力、ルート作成・手描き・GPX入出力、速度設定付きの移動、360度仮想ジョイスティック、ショートカット自動化を説明しています。",
+      "purposes": [
+        "automation",
+        "productivity"
+      ]
+    },
+    {
       "name": "Shadowrocket Config（小火箭分流规则配置）",
       "genre": "other",
       "url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
@@ -305027,6 +305416,41 @@
       ]
     },
     {
+      "name": "Soundcore Manager（安克录音豆）",
+      "genre": "other",
+      "url": "https://github.com/tacshi/Soundcore",
+      "repo": "tacshi/Soundcore",
+      "license": "MIT",
+      "stars": 385,
+      "language": "Dart",
+      "created": "2026-07-12",
+      "updated": "2026-12-24",
+      "forks": 106,
+      "open_issues": 4,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 2269,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、新ファームウェア03.56/03.66以降のBLE認証変更について、単体テスト済みだが実機でのエンドツーエンド確認は未実施と明記。Apple端末処理はiOS 26以降で、端末と言語に依存する。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2124944320444911810"
+      ],
+      "fetched_at": "2026-12-27T16:59:03.533421+00:00",
+      "path": "entries/other/tacshi-soundcore.md",
+      "summary": "soundcore Work（安克 AI 录音豆 / D3200）向けのローカル管理アプリ。READMEによると、BLEでのペアリング・接続、録音の閲覧と制御、Apple端末処理またはSonioxによるリアルタイム／保存後の文字起こし、翻訳、Wi‑Fi SoftAP経由の録音一括エクスポートに対応する。Apple端末処",
+      "purposes": [
+        "tts-audio",
+        "translation"
+      ]
+    },
+    {
       "name": "Infinite",
       "genre": "other",
       "url": "https://github.com/n1m21n/Infinite",
@@ -305436,6 +305860,40 @@
       "summary": "Slop SansはOpenTypeのcontextual alternatesを使い、英語のAI定型句に下線を表示するフォント。READMEでは「Let that sink in」を入力すると下線が付き、「to the sand」を続けて「into」にすると下線が消える例を示す。エディターはブラウザー内に下書きを保存",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "AstraGram Desktop",
+      "genre": "other",
+      "url": "https://github.com/Kindness-Net/AstraGram-Desktop",
+      "repo": "Kindness-Net/AstraGram-Desktop",
+      "license": "unknown",
+      "stars": 363,
+      "language": "C++",
+      "created": "2026-09-12",
+      "updated": "2026-12-25",
+      "forks": 10,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 61074,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明はリポジトリ作者のREADMEに基づく。独立した動作確認は行っていない。ライセンスAPI値はunknownだがREADMEのバッジはGPL-3.0 or laterを示しており、LICENSE本文との照合は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131374960589541500"
+      ],
+      "fetched_at": "2026-12-27T16:54:35.128405+00:00",
+      "path": "entries/other/kindness-net-astragram-desktop.md",
+      "summary": "Telegram DesktopとAyuGramを基にした非公式のクロスプラットフォームデスクトップクライアント。READMEには、アバターやメッセージ吹き出しの角丸・尾・影、秒表示、メッセージIDなどの表示、右クリックメニュー、設定のJSON書き出し・読み込みが記載されている。作者の機能説明であり、独立した動作確認は",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -306262,6 +306720,41 @@
         "web-ui",
         "graphics",
         "network"
+      ]
+    },
+    {
+      "name": "ClaudeWilson",
+      "genre": "other",
+      "url": "https://github.com/dontflashatnight/ClaudeWilson",
+      "repo": "dontflashatnight/ClaudeWilson",
+      "license": "unknown",
+      "stars": 323,
+      "language": "Java",
+      "created": "2026-11-12",
+      "updated": "2026-12-27",
+      "forks": 154,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 70,
+      "size_kb": 30581,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "環境対齐、検知、遮断、復元などの効果はREADMEにある作者の説明で、独立した実機検証は未確認。リポジトリのライセンスは取得済み情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131375494650376605"
+      ],
+      "fetched_at": "2026-12-27T16:53:45.035276+00:00",
+      "path": "entries/other/dontflashatnight-claudewilson.md",
+      "summary": "作者は、Claude（Duetを含む）とChatGPT向けに、Android端末の環境情報を観測し、地域設定をまとめて切り替えて元に戻すツールと説明している。READMEでは時区、言語、SIM情報、端末属性、位置情報、VPN・DNS・IPv6などの表示や設定を挙げている。またrootまたはShizukuを使う操作、ro",
+      "purposes": [
+        "network",
+        "assistant"
       ]
     },
     {
@@ -307985,6 +308478,40 @@
       "summary": "Minecraft Java内で実世界の3D景観を飛行・探索し、地名または座標へ移動できます。Street Viewでは矢印に沿った移動、ブロック設置、Mob召喚が可能です。新しいワールドは100か所の地点から開始できます。月・火星の飛行は実験的で、歩ける地表はありません。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "StrokeMouse",
+      "genre": "other",
+      "url": "https://github.com/Licoy/StrokeMouse",
+      "repo": "Licoy/StrokeMouse",
+      "license": "AGPL-3.0",
+      "stars": 266,
+      "language": "Swift",
+      "created": "2026-07-16",
+      "updated": "2026-12-26",
+      "forks": 20,
+      "open_issues": 2,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 83,
+      "size_kb": 25899,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131375963326026175"
+      ],
+      "fetched_at": "2026-12-27T16:53:27.928248+00:00",
+      "path": "entries/other/licoy-strokemouse.md",
+      "summary": "マウスボタンを押しながら描くジェスチャー、修飾キーを1つ押して描くトラックパッド操作、実験的なマルチフィンガー操作を設定し、ショートカット、アプリ起動、ウィンドウ操作、メディアキー、Shell、AppleScriptなどを割り当てられる。ジェスチャーは全体またはアプリ別に設定可能。サイドボタン割り当て、スクロール調整、",
+      "purposes": [
+        "productivity"
       ]
     },
     {
@@ -340294,6 +340821,43 @@
       ]
     },
     {
+      "name": "Build your own World",
+      "genre": "prompt-design",
+      "url": "https://github.com/bjorkgard/world",
+      "repo": "bjorkgard/world",
+      "license": "unknown",
+      "stars": 3,
+      "language": "HTML",
+      "created": "2026-10-13",
+      "updated": "2026-11-12",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内の機能・効果はプロンプトで指定された内容であり、生成物の実装や動作を独立に確認したものではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131373447020413171"
+      ],
+      "fetched_at": "2026-12-27T16:55:09.449378+00:00",
+      "path": "entries/prompt-design/bjorkgard-world.md",
+      "summary": "Three.jsをCDNから読み込む単一ファイルのインタラクティブな3Dダッシュボードを作るためのテンプレートと作例プロンプトを参照できます。Railgrid例では、列車・駅・信号の選択、カメラ移動、運行表示、天候や昼夜の切り替えなどを指定しています。これらはプロンプト上の指定で、生成物の動作確認を示すものではありませ",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "3d-motion",
+        "data"
+      ]
+    },
+    {
       "name": "ComfyUI-PLaMo-Prompt-Translator",
       "genre": "prompt-design",
       "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-PLaMo-Prompt-Translator",
@@ -345336,6 +345900,42 @@
       ]
     },
     {
+      "name": "WePocketModel (WePM)",
+      "genre": "rag",
+      "url": "https://github.com/Tencent/WePocketModel",
+      "repo": "Tencent/WePocketModel",
+      "license": "unknown",
+      "stars": 1308,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-25",
+      "forks": 30,
+      "open_issues": 8,
+      "commits_30d": 84,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 211251,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク順位・性能・メモリ比較は著者の報告で、独立検証は未確認。記載された約8 GBはBF16の重みメモリであり、KV cache、activation、framework overhead等を含む実行時メモリではない。入力の投稿抜粋にある埋め込み次元の選択肢やCPU条件は、提供されたREADME抜粋では確認できない。READMEにQuick Startへの案内はあるが、具体的な実行手順は提供された抜粋に含まれない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124941049206354104"
+      ],
+      "fetched_at": "2026-12-27T16:57:07.049627+00:00",
+      "path": "entries/rag/tencent-wepocketmodel.md",
+      "summary": "READMEは2B・4Bのマルチモーダルモデル系列として説明。機能は、画像・テキスト検索や候補順位付け向けのL2正規化埋め込み、OCR・画像キャプション・視覚質問応答・要約・応答生成、選択肢選択・順序尺度評価・二値判定。検索、生成、判断は共有バックボーンを用いる別機能として記載されている。",
+      "purposes": [
+        "rag",
+        "vision",
+        "documents"
+      ]
+    },
+    {
       "name": "Mirabase",
       "genre": "rag",
       "url": "https://github.com/mirabase/mirabase",
@@ -347298,6 +347898,65 @@
       "purposes": [
         "rag",
         "model-serving"
+      ]
+    },
+    {
+      "name": "WePocketModel 1.0 4B",
+      "genre": "rag",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B",
+      "model": "tencent/WePocketModel1.0-4B",
+      "license": "apache-2.0",
+      "downloads": 4534,
+      "likes": 17,
+      "created": "2026-11-17",
+      "updated": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるQ4_K_Mの容量は別のWePocketModel1.0-4B-GGUF配布ページの情報。この登録対象は4B Safetensors版で、公式資料ではCPU実行時にFP32、重み約17 GiB、システムメモリ24 GiB以上を推奨。投稿中の2B GGUF容量はこの対象ページでは確認していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124941049206354104"
+      ],
+      "fetched_at": "2026-12-27T16:56:48Z",
+      "path": "models/rag/tencent-wepocketmodel1.0-4b.md",
+      "summary": "公式モデルカードでは、テキスト・画像・両者を交互に含む入力からの文章生成（OCR、画像キャプション、視覚質問応答など）、画像とテキストのL2正規化埋め込みによる検索・候補順位付け、選択肢・順序スコア・二値判断を挙げている。4B版の埋め込み次元は2048で、64、128、256、512、1024、2048次元を選択できる",
+      "purposes": [
+        "rag",
+        "documents",
+        "writing"
+      ]
+    },
+    {
+      "name": "WePocketModel 1.0 4B GGUF",
+      "genre": "rag",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-GGUF",
+      "model": "tencent/WePocketModel1.0-4B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク順位や比較効果はTencentの公式報告であり、独立評価ではない。公式READMEは重みメモリー比較にKVキャッシュ、活性値、フレームワーク overhead 等を含めないと明記している。",
+      "downloads": 18271,
+      "likes": 10,
+      "created": "2026-11-17",
+      "updated": "2026-11-23",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124941049206354104"
+      ],
+      "fetched_at": "2026-12-27T16:57:46Z",
+      "path": "models/rag/tencent-wepocketmodel1.0-4b-gguf.md",
+      "summary": "テキスト・画像からのテキスト生成、画像・テキストのL2正規化埋め込み、構造化された選択・スコア・二択判定に対応。公式READMEはOCR、画像キャプション、画像質問応答などを生成用途として挙げている。",
+      "purposes": [
+        "rag",
+        "model-serving",
+        "language",
+        "documents"
       ]
     },
     {
