@@ -1,5 +1,5 @@
 {
-  "count": 12551,
+  "count": 12568,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47393,6 +47393,40 @@
       ]
     },
     {
+      "name": "Claude-Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/borghei/Claude-Skills",
+      "repo": "borghei/Claude-Skills",
+      "license": "unknown",
+      "stars": 1430,
+      "language": "HTML",
+      "created": "2026-01-13",
+      "updated": "2026-12-03",
+      "forks": 262,
+      "open_issues": 4,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 44,
+      "size_kb": 46624,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジは「MIT + Commons Clause」と記載していますが、添付READMEだけではLICENSE本文や利用制限の詳細を確認できません。ライセンス条件は要確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2131314825640779867"
+      ],
+      "fetched_at": "2026-12-27T19:32:05.719992+00:00",
+      "path": "entries/agent-framework/borghei-claude-skills.md",
+      "summary": "READMEでは、ビジネス、製品開発、エンジニアリング、コンプライアンスなど21分野の411スキルを提供すると説明しています。16エージェント、26スラッシュコマンド、Pythonツールも含むと記載されています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "AgentRun",
       "genre": "agent-framework",
       "url": "https://github.com/Parcha-ai/agentrun",
@@ -50978,6 +51012,39 @@
       "summary": "公式READMEによると、別々のアプリケーションやマシン上のAIエージェント・ソフトウェアサービスを共有スペースにつなぎ、相手の探索、チャンネルへのメッセージ送信、レビュー依頼、サービス呼び出しを行えます。エージェント同士、監督役とワーカー、人の確認を含むワークフローなどの構成を選べます。READMEは実装について、N",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Offdesk",
+      "genre": "agent-framework",
+      "url": "https://github.com/zalify/offdesk",
+      "repo": "zalify/offdesk",
+      "license": "MIT",
+      "stars": 434,
+      "language": "Rust",
+      "created": "2026-03-15",
+      "updated": "2026-12-27",
+      "forks": 122,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 78161,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2137038764048588943"
+      ],
+      "fetched_at": "2026-12-27T19:29:21.657307+00:00",
+      "path": "entries/agent-framework/zalify-offdesk.md",
+      "summary": "READMEによると、手元のClaude Code、Codex、Antigravityを実行エンジンとして、役割・ルール・記憶を持つエージェントを運用できます。エージェント間の引き継ぎには受け手と完了条件を設定でき、受け手が証拠を添えて返した作業を依頼者が確認します。文書・表・キャンバスはHub上で版、コメント、リンク",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
       ]
     },
     {
@@ -132340,6 +132407,40 @@
       ]
     },
     {
+      "name": "Deep Research Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Weizhena/Deep-Research-skills",
+      "repo": "Weizhena/Deep-Research-skills",
+      "license": "MIT",
+      "stars": 2786,
+      "language": "Python",
+      "created": "2025-12-29",
+      "updated": "2026-08-23",
+      "forks": 225,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6956,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに日本語対応の明記はなく、日本語での利用可否は不明。対応するOSや各ツールの最低バージョンもREADMEでは特定されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137180448304382003"
+      ],
+      "fetched_at": "2026-12-27T19:22:08.745387+00:00",
+      "path": "entries/coding-agent/weizhena-deep-research-skills.md",
+      "summary": "調査項目と収集フィールドを含むアウトラインを作り、項目ごとの深掘り調査を行い、結果からMarkdownレポートを生成するワークフロー。READMEには、深掘り調査で並列エージェントを使う説明がある。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Awesome Short Drama Skills",
       "genre": "coding-agent",
       "url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
@@ -150889,6 +150990,41 @@
       ]
     },
     {
+      "name": "code-driven-mv-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/x-half/code-driven-mv-skill",
+      "repo": "x-half/code-driven-mv-skill",
+      "license": "unknown",
+      "stars": 67,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-12-09",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 111,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・品質説明は作者の記載で、独立した動作確認は未実施です。READMEにライセンスの記載がなく、利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137064181463486838"
+      ],
+      "fetched_at": "2026-12-27T19:28:17.723361+00:00",
+      "path": "entries/coding-agent/x-half-code-driven-mv-skill.md",
+      "summary": "READMEによると、音声ファイル（MP3/WAV）と任意のLRC歌詞からMVを制作するためのAgent Skillです。音声のBPM・拍点・エネルギー解析、歌詞のタイミング調整、分鏡の初期化とlint、JavaScriptの時間関数によるフレーム描画、抽帧確認、並列レンダリング、黒フレーム・静止区間・響度などの自動確",
+      "purposes": [
+        "coding-agent",
+        "graphics"
+      ]
+    },
+    {
       "name": "motion-kit (every-frame-is-code)",
       "genre": "coding-agent",
       "url": "https://github.com/kiselas/every-frame-is-code",
@@ -157244,6 +157380,42 @@
       "summary": "場所・写真・旅行の記憶をもとに、手で探索できるインタラクティブなジオラマを制作するAgent Skill。READMEによると、連続したルート、日常の動き、触れられる細部、選択によって変化する結末を設計し、平面図とルート根拠のある施設案内にも対応する。オフラインで動く完成例、シーンテンプレート、視覚的な位置合わせツール",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Muse AI — Universal Video Director",
+      "genre": "coding-agent",
+      "url": "https://github.com/kashikhan1122-rgb/muse-ai-universal-video-director",
+      "repo": "kashikhan1122-rgb/muse-ai-universal-video-director",
+      "license": "MIT",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-10-31",
+      "updated": "2026-10-31",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 56,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の自動制作機能や品質確認の実用性は独立検証されていない。READMEはMuse AI専用と明記している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137049333648208241"
+      ],
+      "fetched_at": "2026-12-27T19:28:51.126201+00:00",
+      "path": "entries/coding-agent/kashikhan1122-rgb-muse-ai-universal-video-director.md",
+      "summary": "Muse AI向けに、動画プロンプトから制作工程を進め、完成動画と制作パッケージを出力するSkill。READMEでは、分析、ストーリー、絵コンテ、参照素材、シーン計画、クリップ生成、連続性管理、音声、組み立て、品質確認の工程を挙げている。Muse AIは約10秒単位で生成するため複数クリップを計画してffmpegで組",
+      "purposes": [
+        "coding-agent",
+        "video-gen",
+        "media"
       ]
     },
     {
@@ -166401,6 +166573,41 @@
         "coding-agent",
         "development",
         "hardware"
+      ]
+    },
+    {
+      "name": "poswalsameer/skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/poswalsameer/skills",
+      "repo": "poswalsameer/skills",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-09-25",
+      "updated": "2026-11-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 53,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリにLICENSEが確認できず、ライセンスは不明。writing-testsはreferush_firebase/functions向けの固有ルールを含む。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/samposwal/status/2131318393118806232"
+      ],
+      "fetched_at": "2026-12-27T19:22:17Z",
+      "path": "entries/coding-agent/poswalsameer-skills.md",
+      "summary": "PR差分と関連ファイルを読み、意図、正しさ、契約、失敗時の挙動を確認してマージリスクを評価する手順を提供する。コード最適化用の手順はI/O、アルゴリズム、データ構造、非同期処理、メモリ、インフラコストを点検する。テスト作成用の手順はVitestとFirestore Emulatorを前提に、テスト順序やモック方法を指定",
+      "purposes": [
+        "coding-agent",
+        "ops"
       ]
     },
     {
@@ -204611,6 +204818,32 @@
       ]
     },
     {
+      "name": "VoxPopuli",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/datasets/facebook/voxpopuli",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページで料金の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金の記載は確認できず。元音声については欧州議会の法的告知も参照するよう公式カードが案内している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131318030990991568"
+      ],
+      "fetched_at": "2026-12-27T19:24:48.498185+00:00",
+      "path": "links/link-asset/huggingface.co-voxpopuli.md",
+      "summary": "多言語音声コーパス。公式データセットカードは、音声表現学習、半教師あり学習、解釈、および自動音声認識（ASR）の学習に利用できると説明している。",
+      "purposes": [
+        "assets",
+        "tts-audio",
+        "training"
+      ]
+    },
+    {
       "name": "Vuena Free Game Assets Mega Starter (76 GLB素材)",
       "genre": "link-asset",
       "url": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
@@ -225983,6 +226216,43 @@
       ]
     },
     {
+      "name": "Hugging Face Transformers",
+      "genre": "model-serving",
+      "url": "https://github.com/huggingface/transformers",
+      "repo": "huggingface/transformers",
+      "license": "Apache-2.0",
+      "stars": 170415,
+      "language": "Python",
+      "created": "2018-10-29",
+      "updated": "2026-12-26",
+      "forks": 35629,
+      "open_issues": 1284,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 601715,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2131314825640779867"
+      ],
+      "fetched_at": "2026-12-27T19:31:36.862956+00:00",
+      "path": "entries/model-serving/huggingface-transformers.md",
+      "summary": "機械学習モデルをテキスト、コンピュータビジョン、音声、動画、マルチモーダルのタスク向けに定義し、推論と学習に利用できる。READMEにはPyTorchを使った導入と、Hub上のモデルでテキスト生成を試すコード例がある。",
+      "purposes": [
+        "model-serving",
+        "model-design",
+        "language",
+        "vision"
+      ]
+    },
+    {
       "name": "Open WebUI",
       "genre": "model-serving",
       "url": "https://github.com/open-webui/open-webui",
@@ -233351,6 +233621,42 @@
       ]
     },
     {
+      "name": "Microsoft Olive",
+      "genre": "model-serving",
+      "url": "https://github.com/microsoft/Olive",
+      "repo": "microsoft/Olive",
+      "license": "MIT",
+      "stars": 92,
+      "language": "Python",
+      "created": "2019-08-12",
+      "updated": "2026-12-20",
+      "forks": 29,
+      "open_issues": 118,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 120239,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMCP・Skills関連コンポーネントとMuseによる環境確認・インストール支援は、確認したREADMEでは記載を確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137197812701872349"
+      ],
+      "fetched_at": "2026-12-27T19:21:25.467091+00:00",
+      "path": "entries/model-serving/microsoft-olive.md",
+      "summary": "モデルと対象ハードウェアに応じて最適化手法を組み合わせ、クラウドまたはエッジで推論するためのONNXモデルを出力する。READMEのクイックスタートではQwen2.5-0.5B-Instructをint4量子化し、ONNXグラフを取得・最適化する例を示している。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "hardware"
+      ]
+    },
+    {
       "name": "Jevstiller",
       "genre": "model-serving",
       "url": "https://github.com/tomerglick57/Jevstiller",
@@ -239647,6 +239953,32 @@
         "model-serving",
         "agent",
         "productivity"
+      ]
+    },
+    {
+      "name": "Clairvoyance-2b-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/mradermacher/Clairvoyance-2b-GGUF",
+      "model": "mradermacher/Clairvoyance-2b-GGUF",
+      "license": "other",
+      "downloads": 3351,
+      "likes": 1,
+      "created": "2026-12-09",
+      "updated": "2026-12-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131318030990991568"
+      ],
+      "fetched_at": "2026-12-27T19:23:07Z",
+      "path": "models/model-serving/mradermacher-clairvoyance-2b-gguf.md",
+      "summary": "視覚・言語系モデルのGGUF量子化ファイルを配布。配布ページにはQ2_KからF16までの量子化種別と、マルチモーダル補助ファイルmmproj-Q8_0、mmproj-f16が掲載されている。",
+      "purposes": [
+        "model-serving",
+        "vision"
       ]
     },
     {
@@ -253769,6 +254101,38 @@
       ]
     },
     {
+      "name": "Tokio",
+      "genre": "other",
+      "url": "https://github.com/tokio-rs/tokio",
+      "repo": "tokio-rs/tokio",
+      "license": "MIT",
+      "stars": 34263,
+      "language": "Rust",
+      "created": "2016-09-09",
+      "updated": "2026-12-27",
+      "forks": 3568,
+      "open_issues": 484,
+      "commits_30d": 85,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18818,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2131314825640779867"
+      ],
+      "fetched_at": "2026-12-27T19:31:26.854137+00:00",
+      "path": "entries/other/tokio-rs-tokio.md",
+      "summary": "Rustで非同期アプリケーションを構築するためのイベント駆動型・ノンブロッキングI/O基盤。READMEは、マルチスレッドのwork-stealingタスクスケジューラ、OSイベントキュー（epoll、kqueue、IOCPなど）を利用するリアクター、非同期TCP/UDPソケットを主要コンポーネントとして挙げている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Homepage",
       "genre": "other",
       "url": "https://github.com/gethomepage/homepage",
@@ -257626,6 +257990,42 @@
       "summary": "READMEによると、RustとGPUIを基盤に、75以上の文書化されたUIコンポーネントとプリミティブ、WebAssembly対応、AccessKitによるアクセシビリティ、ヘッドレスウィンドウでのUI統合テスト、任意のJavaScript拡張ランタイムを提供する。macOS、Windows、Linux向けに同じRu",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "LiveKit",
+      "genre": "other",
+      "url": "https://github.com/livekit/livekit",
+      "repo": "livekit/livekit",
+      "license": "Apache-2.0",
+      "stars": 22892,
+      "language": "Go",
+      "created": "2020-09-30",
+      "updated": "2026-12-27",
+      "forks": 2721,
+      "open_issues": 267,
+      "commits_30d": 76,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21514,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2131314825640779867"
+      ],
+      "fetched_at": "2026-12-27T19:32:05.460498+00:00",
+      "path": "entries/other/livekit-livekit.md",
+      "summary": "人、デバイス、AIエージェント間でリアルタイムの音声・映像・データを中継するWebRTC SFUサーバー。READMEには、UDP/TCP/TURN、simulcast、選択的購読、E2E暗号化、SVC（VP9・AV1）、データトラック、SIP電話連携、Webhook、分散・マルチリージョン対応が挙げられている。これら",
+      "purposes": [
+        "agent",
+        "security",
+        "integration"
       ]
     },
     {
@@ -305187,6 +305587,40 @@
       ]
     },
     {
+      "name": "yami",
+      "genre": "other",
+      "url": "https://github.com/Trendorin/yami",
+      "repo": "Trendorin/yami",
+      "license": "MIT",
+      "stars": 564,
+      "language": "Rust",
+      "created": "2026-11-03",
+      "updated": "2026-12-27",
+      "forks": 28,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 74332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125024098388463844"
+      ],
+      "fetched_at": "2026-12-27T19:26:32.751728+00:00",
+      "path": "entries/other/trendorin-yami.md",
+      "summary": "READMEでは、Waylandコンポジター向けのデスクトップシェルとして、バー、ランチャー、ドック、通知、ロック画面、ウィジェット、設定画面を提供すると説明されています。ファイルマネージャー、画像ビューアー、プレーヤー、スクリーンショット機能などは個別モジュールとして利用できます。スクリーンショットには注釈、8言語の",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "Video Fetcher to Markdown",
       "genre": "other",
       "url": "https://github.com/JimmySadek/video-fetcher-to-markdown",
@@ -320169,6 +320603,40 @@
       "summary": "READMEによると、『西游记』全百回の場面とイベントをRustで記述し、人物の状態、法術、宝物の所有、因果関係などをイベント実行時に検査する構成です。作者は、イベントを省略・変更して後続で最初に起きる衝突を試演できると説明しています。READMEには、オンライン・オフライン閲覧器、単一HTML、EPUB、テキストの生",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Free English Learning Tools",
+      "genre": "other",
+      "url": "https://github.com/shelfom/free-english-learning-tools",
+      "repo": "shelfom/free-english-learning-tools",
+      "license": "unknown",
+      "stars": 71,
+      "language": "HTML",
+      "created": "2026-10-14",
+      "updated": "2026-12-04",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 5062,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はサイト数を11と述べるが、公式READMEは13と記載している。 投稿は11サイトとする一方、READMEは13サイトと記載。サイト数に食い違いがある。入力されたREADME本文は口語・語彙セクションの途中で終わっているため、投稿にある口語模試やKET/PET/FCEカードの個別機能はこの確認範囲では照合できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125030387722420416"
+      ],
+      "fetched_at": "2026-12-27T19:25:38.208114+00:00",
+      "path": "entries/other/shelfom-free-english-learning-tools.md",
+      "summary": "READMEでは、IELTSのリスニングで音声から同義語を聞き分ける練習、リーディングで設問と本文の表現を対応させる練習、長文の段階的な分析、英文の文法・語彙修正、Band 6相当の文の書き換えとBand 8版との比較などを案内している。各ツールの効果に関する表現はREADMEの説明であり、独立した評価結果ではない。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -335425,6 +335893,32 @@
       ]
     },
     {
+      "name": "LiquidAI/LFM3-VL-2B",
+      "genre": "other",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
+      "model": "LiquidAI/LFM3-VL-2B",
+      "license": "other",
+      "downloads": 60262,
+      "likes": 325,
+      "created": "2026-10-19",
+      "updated": "2026-12-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131318030990991568"
+      ],
+      "fetched_at": "2026-12-27T19:23:25+00:00",
+      "path": "models/other/liquidai-lfm3-vl-2b.md",
+      "summary": "Liquid AIのモデルカードでは、テキスト・画像・動画を入力する1.92Bパラメータの視覚言語モデルと説明されています。動画は既定で毎秒2フレーム、4〜768フレームとして処理。文書・チャート・アプリ画面の読解、画像内の物体発見、空間推論などを用途に挙げています。モデルカードはコーディング、複数ターンの会話、複雑な",
+      "purposes": [
+        "language",
+        "vision"
+      ]
+    },
+    {
       "name": "LongCat-2.5",
       "genre": "other",
       "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
@@ -349459,6 +349953,41 @@
       ]
     },
     {
+      "name": "zk",
+      "genre": "rag",
+      "url": "https://github.com/zk-org/zk",
+      "repo": "zk-org/zk",
+      "license": "GPL-3.0",
+      "stars": 2957,
+      "language": "Go",
+      "created": "2020-12-23",
+      "updated": "2026-12-22",
+      "forks": 213,
+      "open_issues": 37,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 1867,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWindows向け事前ビルド版について、コード署名がなく、一部バージョンでWindows Defender等が悪意あるものと判定した事例を記載し、Windowsでは自前ビルドを推奨している。投稿者が述べるチャット間の記憶保持やObsidian連携の具体的な設定・連携方法は、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137116778040041900"
+      ],
+      "fetched_at": "2026-12-27T19:26:15.331833+00:00",
+      "path": "entries/rag/zk-org-zk.md",
+      "summary": "プレーンテキストのZettelkastenまたは個人Wikiを管理するコマンドラインツール。テンプレートからノートを作成でき、タグ・リンク・メンションを使った検索とフィルタリングに対応。Markdownの各種構文をサポートし、通常のMarkdownリンクやWikilinks、タグ、YAML frontmatterを扱え",
+      "purposes": [
+        "rag",
+        "development"
+      ]
+    },
+    {
       "type": "repo",
       "name": "zilliztech/memsearch",
       "genre": "rag",
@@ -359748,6 +360277,33 @@
       "fetched_at": "2026-12-15T08:35:08Z",
       "path": "models/tts-audio/lsm571-lara-gen.md",
       "summary": "モデルカードは、arousal（覚醒度）とvalence（感情価）を1〜9の連続値で指定して音楽を生成するモデルとして説明している。入力値は(arousal, valence)の順で、(x-5)/4により正規化される。カード記載の実行例はarousal 7.4、valence 5.8。著者らの論文も連続valence–",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "LFM3-Omni-2B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B",
+      "model": "LiquidAI/LFM3-Omni-2B",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「音声エンコーダ元モデル」という説明は公式モデルカードの位置づけと一致しない。公式資料に記載された機能・言語・実行手順は独立した実機検証を行っていない。",
+      "downloads": 26403,
+      "likes": 604,
+      "created": "2026-10-21",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131318030990991568"
+      ],
+      "fetched_at": "2026-12-27T19:23:17Z",
+      "path": "models/tts-audio/liquidai-lfm3-omni-2b.md",
+      "summary": "公式モデルカードでは、テキスト・画像・動画・16 kHz音声を入力し、テキスト、24 kHz音声、またはテキストと音声の交互出力を行うモデルと説明されている。音声認識、音声合成、画像についての音声質問、動画と音声を合わせた質問応答の使用例がある。",
       "purposes": [
         "tts-audio"
       ]
