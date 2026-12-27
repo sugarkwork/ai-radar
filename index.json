@@ -1,5 +1,5 @@
 {
-  "count": 12794,
+  "count": 12816,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5981,6 +5981,41 @@
       ]
     },
     {
+      "name": "OpenSeeFace",
+      "genre": "3d-motion",
+      "url": "https://github.com/emilianavt/OpenSeeFace",
+      "repo": "emilianavt/OpenSeeFace",
+      "license": "BSD-2-Clause",
+      "stars": 2138,
+      "language": "C#",
+      "created": "2020-01-01",
+      "updated": "2026-09-18",
+      "forks": 213,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 222308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの追跡品質に関する比較・評価は作者の記述で、独立検証ではありません。Linuxでのonnxruntime修正例もユーザー報告として掲載されています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137294449017286801"
+      ],
+      "fetched_at": "2026-12-27T23:44:09.457083+00:00",
+      "path": "entries/3d-motion/emilianavt-openseeface.md",
+      "summary": "MobileNetV3ベースの顔ランドマーク検出を行い、ウェブカメラまたは動画ファイルを追跡してデータをUDP送信する。UnityのOpenSeeコンポーネントで受信でき、OpenSeeShowPointsでランドマークを可視化できる。表情検出用のOpenSeeExpressionは利用者ごとの校正に対応する。",
+      "purposes": [
+        "3d-motion",
+        "data"
+      ]
+    },
+    {
       "name": "LGM (Large Multi-View Gaussian Model)",
       "genre": "3d-motion",
       "url": "https://github.com/3DTopia/LGM",
@@ -10591,6 +10626,42 @@
       "purposes": [
         "3d-motion",
         "robotics"
+      ]
+    },
+    {
+      "name": "NVIDIA Audio2Face-3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVIDIA/Audio2Face-3D",
+      "repo": "NVIDIA/Audio2Face-3D",
+      "license": "unknown",
+      "stars": 667,
+      "language": "unknown",
+      "created": "2025-09-16",
+      "updated": "2025-09-24",
+      "forks": 82,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 631,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは各コンポーネントの性能や効果を説明しているが、独立した実測結果は提示されていない。記載された効果はNVIDIAの説明として扱う。リポジトリ全体のライセンスはAPI計測値で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137294449017286801"
+      ],
+      "fetched_at": "2026-12-27T23:44:14.086410+00:00",
+      "path": "entries/3d-motion/nvidia-audio2face-3d.md",
+      "summary": "NVIDIAのREADMEによると、Audio2Face-3Dは録音済み音声とリアルタイムストリームから3D顔アニメーションを生成し、音声に基づくリップシンクと、話し方の調子から推定する感情表現を出力する。顔の動きはメッシュ変形、ジョイント変換、またはブレンドシェイプ重みで駆動できる。これらはREADMEに記載された機",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "animation"
       ]
     },
     {
@@ -23239,6 +23310,41 @@
       "summary": "リグにスキニングされた衣服を対象に、制御点を用いて布の動きを計算し、身体や手との接触を扱うとREADMEは説明しています。衣服の全三角形を直接シミュレーションせず、最大640個のハンドルで動かす設計です。README記載の制約として、静的メッシュは対象外、衣服同士のゆるい部分や衣服自身との衝突には対応せず、衣服のモーフ",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Product Launch Film",
+      "genre": "3d-motion",
+      "url": "https://github.com/flowith-ai/product-launch-film",
+      "repo": "flowith-ai/product-launch-film",
+      "stars": 25,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 18176,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131094096907264348"
+      ],
+      "fetched_at": "2026-12-27T23:41:35.541451+00:00",
+      "path": "entries/3d-motion/flowith-ai-product-launch-film.md",
+      "summary": "アプリやオンラインサービスの実際の画面をガラスパネル上に再構成し、そのサービスを表す3D空間に配置したローンチ映像をコードで制作するテンプレートです。READMEによると、Blender Pythonが3Dプレートを作り、HTML/JavaScriptとthree.jsが画面・文字を描画し、ffmpegが映像を組み立て",
+      "purposes": [
+        "3d-motion",
+        "web-ui",
+        "media",
+        "graphics"
       ]
     },
     {
@@ -40870,6 +40976,41 @@
       ]
     },
     {
+      "name": "Open Deep Research",
+      "genre": "agent-framework",
+      "url": "https://github.com/langchain-ai/open_deep_research",
+      "repo": "langchain-ai/open_deep_research",
+      "license": "MIT",
+      "stars": 12667,
+      "language": "Python",
+      "created": "2024-11-20",
+      "updated": "2026-08-10",
+      "forks": 1885,
+      "open_issues": 69,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6750,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能説明とベンチマーク結果は作者側の記載で、独立した実機検証ではない。READMEの更新欄は2025年8月までの情報で、現在の仕様との一致は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137307542644789394"
+      ],
+      "fetched_at": "2026-12-27T23:38:27.178401+00:00",
+      "path": "entries/agent-framework/langchain-ai-open_deep_research.md",
+      "summary": "検索ツールやMCPサーバー、モデルプロバイダーを設定して調査エージェントを構成できる。READMEでは、検索結果の要約、調査、調査結果の圧縮、最終レポート作成にモデルを使う構成を説明している。",
+      "purposes": [
+        "agent-framework",
+        "mcp-server"
+      ]
+    },
+    {
       "repo": "jakubkrehel/skills",
       "name": "jakubkrehel/skills（UI デザインスキル集）",
       "genre": "agent-framework",
@@ -41916,6 +42057,40 @@
         "image-gen",
         "writing",
         "development"
+      ]
+    },
+    {
+      "name": "Microsandbox",
+      "genre": "agent-framework",
+      "url": "https://github.com/superradcompany/microsandbox",
+      "repo": "superradcompany/microsandbox",
+      "license": "Apache-2.0",
+      "stars": 9619,
+      "language": "Rust",
+      "created": "2024-10-03",
+      "updated": "2026-12-24",
+      "forks": 600,
+      "open_issues": 268,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1642361,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ版とされ、破壊的変更・未実装機能・不安定な箇所があり得る。分離性能や起動時間などの効果はREADME上の説明で、独立した実測ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137306709899272701"
+      ],
+      "fetched_at": "2026-12-27T23:41:32.896399+00:00",
+      "path": "entries/agent-framework/superradcompany-microsandbox.md",
+      "summary": "未信頼ワークロード（AIエージェント、ユーザーコード、プラグイン、CIジョブ等）をローカルmicroVM内で実行する。CLIでコマンド実行、名前付きサンドボックスの作成・操作、実行中サンドボックスのfork、スナップショットの保存・復元、OCIイメージやボリュームの管理を行える。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -51893,6 +52068,41 @@
       "summary": "Hermesエージェントに定期的な起動、フォローアップ、ファイル・プロセス・URL・読み取り専用コマンド・Hermesイベントの監視、継続的な役割を設定できる。READMEによると、監視条件が満たされるまでwatcherはモデル呼び出しを行わず、起動は所属する会話とそのモデルで実行される。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Factory",
+      "genre": "agent-framework",
+      "url": "https://github.com/AirsupHQ/factory-skill",
+      "repo": "AirsupHQ/factory-skill",
+      "license": "unknown",
+      "stars": 419,
+      "language": "JavaScript",
+      "created": "2026-10-12",
+      "updated": "2026-10-12",
+      "forks": 65,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 7525,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131116491399377128"
+      ],
+      "fetched_at": "2026-12-27T23:45:42.816019+00:00",
+      "path": "entries/agent-framework/airsuphq-factory-skill.md",
+      "summary": "READMEによると、入力した生産ラインの説明から工程（ステーション、サイクル時間、バッチ、故障率、歩留まり）を作り、需要に合わせて設備数を算定し、離散事象シミュレーションで検査したうえで、稼働する機械や製品の流れを表示する単一HTMLを生成します。画面には日次スループット、タクト、WIP、リードタイム、各ステーション",
+      "purposes": [
+        "agent-framework",
+        "web-ui"
       ]
     },
     {
@@ -77679,6 +77889,27 @@
       ]
     },
     {
+      "name": "Copilot Studioの新機能：MCPアプリ、msagent CLI、エージェント機能",
+      "genre": "article",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能の説明と効果はMicrosoftの製品担当者による記述。独立した動作検証や再現性は確認していない。記事で明記されたプレビュー機能は提供条件が適用される。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/jeffteper/status/2131103618350960676"
+      ],
+      "fetched_at": "2026-12-27T23:38:50.275281+00:00",
+      "path": "articles/2026-12-09-author-copilot-studio-mcp-msagent-cli.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Copilot と Claude Code の違い｜Office の中で手伝う AI と、ファイルをまたいで作業を進める AI",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-claude-code-chigai.html",
@@ -86790,6 +87021,27 @@
       ]
     },
     {
+      "name": "How to Build a Second Brain That Viktor Maintains for You (Setup and Prompts)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2130964332259213312",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はViktorとの有料パートナーシップ表示がある。処理件数や結果は著者の報告で、独立実測ではなく、同じ結果の再現性も確認されていない。Viktorの現行機能・利用条件はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rvaniaaaa/status/2131079785296130338"
+      ],
+      "fetched_at": "2026-12-27T23:48:55.366835+00:00",
+      "path": "articles/2026-12-10-author-how-to-build-a-second-brain-that-viktor-maintains-for-you-setup-and-prompts.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "How to Build an Automated Motion Design System that Generates $$$",
       "genre": "article",
       "url": "https://x.com/i/article/2109996653650354178",
@@ -94026,6 +94278,28 @@
       "path": "articles/2026-12-09-author-meta-muse-4.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MetaとNVIDIA、TorchTitanでVera Rubin NVL72上のMuse Spark Open事前学習ワークロードを4倍高速化",
+      "genre": "article",
+      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4倍という性能値は記事の著者らによる、早期アクセス環境での短時間ベンチマーク報告であり、独立実測ではない。測定条件には、最適化後のforce-balanced expert routingと初期ベースラインのlearned routingの違いが含まれる。記事記載のレシピはTorchTitanのドラフトPRに追加されたものとして説明されており、実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NVIDIAAIInfra/status/2131075612865671273"
+      ],
+      "fetched_at": "2026-12-27T23:49:11.334290+00:00",
+      "path": "articles/2026-12-10-author-meta-nvidia-torchtitan-vera-rubin-nvl72-muse-spark-open-4.md",
+      "purposes": [
+        "training",
+        "eval"
       ]
     },
     {
@@ -114626,6 +114900,27 @@
       ]
     },
     {
+      "name": "〖保存版〗AI×動画編集「9つの鉄則」｜10時間を30分にした5か月の失敗全記録",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125039511969427456",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「約10時間から約30分」などの所要時間や品質に関する数値は記事中の著者・登壇者の報告であり、独立した測定による裏付けは確認していない。記事が言及するAnthropicのブログ記事は、この記事の技術的主張を独立に検証する資料としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AiAircle34052/status/2125128573602402767"
+      ],
+      "fetched_at": "2026-12-27T23:44:20.630397+00:00",
+      "path": "articles/2026-11-24-author-ai-9-10-30-5.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "〖無料・ソースコード公開〗Story Maker｜小説・脚本・漫画シナリオを作るAI物語メーカー v5.6.9",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/nd3d972922868",
@@ -131362,6 +131657,42 @@
         "web-ui",
         "animation",
         "web-tools"
+      ]
+    },
+    {
+      "name": "DesignCraft",
+      "genre": "coding-agent",
+      "url": "https://github.com/storytold/designcraft",
+      "repo": "storytold/designcraft",
+      "license": "Apache-2.0",
+      "stars": 5677,
+      "language": "Rust",
+      "created": "2026-10-01",
+      "updated": "2026-12-27",
+      "forks": 3771,
+      "open_issues": 1706,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73792,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHubメタデータのライセンス値Apache-2.0と、READMEのライセンスバッジにあるMIT OR Apache-2.0が一致しません。 READMEのバッジはMIT OR Apache-2.0と記載していますが、取得済みGitHubメタデータのライセンス値はApache-2.0です。適用条件はREADMEだけでは確定できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131096639909564569"
+      ],
+      "fetched_at": "2026-12-27T23:44:33.955473+00:00",
+      "path": "entries/coding-agent/storytold-designcraft.md",
+      "summary": "デスクトップ出版とページレイアウトを行うRust製アプリ。READMEには、見開き・親ページ、テキストフレーム、段落・文字スタイル、表、テキスト回り込みなどの機能、IDMLの読み込み・書き出し、INDDの読み込み、PPTX・PNG・PDF・EPUBへの書き出しが記載されています。JSON制御チャンネルとMCPサーバーを",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "documents"
       ]
     },
     {
@@ -158715,6 +159046,42 @@
       ]
     },
     {
+      "name": "pxl",
+      "genre": "coding-agent",
+      "url": "https://github.com/dunkbing/pxl",
+      "repo": "dunkbing/pxl",
+      "license": "unknown",
+      "stars": 23,
+      "language": "Odin",
+      "created": "2026-12-03",
+      "updated": "2026-12-04",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 239,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・互換性・品質チェック効果は作者による説明で、独立検証は確認していない。ライセンスはGitHubの取得済みメタデータでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131109196611437011"
+      ],
+      "fetched_at": "2026-12-27T23:46:00.530825+00:00",
+      "path": "entries/coding-agent/dunkbing-pxl.md",
+      "summary": "描画スクリプトを実行してスプライトを編集可能な.asepriteファイルとして保存する。結果はテキストグリッド、PNG、または全フレーム表示で確認できる。CLIとMCPサーバーを単一バイナリで提供し、GIFやPNGへの書き出しにも対応するとREADMEに記載。",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "graphics"
+      ]
+    },
+    {
       "name": "Fynvra",
       "genre": "coding-agent",
       "url": "https://github.com/LAIJiangFeng/fynvra",
@@ -166588,6 +166955,28 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "genre": "coding-agent",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された手順・機能は公式資料上の情報で、独立した実機検証は未実施。実用性・再現性も未確認。認証条件は操作ごとに確認が必要で、公式記事は全API操作のログイン・認証要件を明記していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Feljoy_ix/status/2131114168296309114"
+      ],
+      "fetched_at": "2026-12-27T23:34:46.902164+00:00",
+      "path": "articles/2026-12-08-author-cloudflare-cli-cf-1.0-is-now-generally-available.md",
+      "purposes": [
+        "coding-agent",
+        "ops"
       ]
     },
     {
@@ -176310,6 +176699,35 @@
         "language",
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Clairvoyance-2b",
+      "genre": "eval",
+      "url": "https://huggingface.co/sumergoconicio/Clairvoyance-2b",
+      "model": "sumergoconicio/Clairvoyance-2b",
+      "license": "other",
+      "downloads": 5681,
+      "likes": 3,
+      "created": "2026-12-08",
+      "updated": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WERおよび既存出力の一致性は配布者が掲載した評価結果で、独立検証は未確認。音声の学習・評価は英語音声に基づく。日本語音声への対応は確認できない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131106927589703782"
+      ],
+      "fetched_at": "2026-12-27T23:36:27Z",
+      "path": "models/eval/sumergoconicio-clairvoyance-2b.md",
+      "summary": "配布元の説明では、テキスト・画像・動画・16 kHz音声を入力し、テキストを出力する2.04Bのマルチモーダルモデル。音声入力による文字起こしに対応し、音声波形の生成には対応しないと記載されている。",
+      "purposes": [
+        "eval",
+        "tts-audio",
+        "vision"
       ]
     },
     {
@@ -249599,6 +250017,34 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B AX8860 llama.cpp版",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AXERA-TECH/Qwen4-35B-A3B-AX8860-llama.cpp",
+      "model": "AXERA-TECH/Qwen4-35B-A3B-AX8860-llama.cpp",
+      "license": "不明（モデルページで確認できず）",
+      "downloads": 15747,
+      "likes": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の数値（数学209.5、コード168、中文Q&A101.8 tok/s、最大3.43倍）は、確認時点のREADMEにある数値（数学219.3、コード168.3、中文Q&A94.4 tok/s、最大3.32倍）と一致しない。READMEは48 GiB CMM・LPDDR5X-7500のAX8860Pでの測定を主表に記載し、64 GiB A256S Kitの値は別に記載している。投稿の各値をA256S Kitで測定したという主張は投稿者の記述として扱う。ライセンス条件は確認できず不明。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137072652124635544"
+      ],
+      "fetched_at": "2026-12-27T23:38:58Z",
+      "path": "models/model-serving/axera-tech-qwen4-35b-a3b-ax8860-llama.cpp.md",
+      "summary": "配布者のREADMEによると、Qwen4-35B-A3BをAX8860/AX8860P上でllama.cppとNPU向けDFlash2投機的デコードを使って実行でき、テキストと画像入力、最大256Kコンテキスト、OpenAI互換サーバーに対応します。これらの機能・性能は配布者の説明および測定報告です。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -334779,6 +335225,41 @@
       ]
     },
     {
+      "name": "VoxNexus MT for Android",
+      "genre": "other",
+      "url": "https://github.com/VoxNexusAI/voxnexus-mt-android",
+      "repo": "VoxNexusAI/voxnexus-mt-android",
+      "license": "MIT",
+      "stars": 8,
+      "language": "Kotlin",
+      "created": "2026-11-25",
+      "updated": "2026-12-14",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 1866,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではアプリをVersion 0.1.0のdemoと説明。翻訳モデルはAPKに含まれず、Hugging Faceでサインインしてライセンスに同意した上で別途取得する必要がある。READMEは投稿記載のTECNO POP 7での10.97 tokens/secおよび単一CPUスレッドの測定値を裏付けていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137058589378301969"
+      ],
+      "fetched_at": "2026-12-27T23:40:02.510082+00:00",
+      "path": "entries/other/voxnexusai-voxnexus-mt-android.md",
+      "summary": "READMEによると、テキスト入力・貼り付けによるオフライン翻訳と、中国語または英語の音声入力に対応するAndroidアプリ。モデルの33言語・文字体系の任意の組み合わせ間を直接翻訳できると説明されている。入力したテキストや音声は端末外へ送信されないとREADMEに記載。",
+      "purposes": [
+        "tts-audio",
+        "translation"
+      ]
+    },
+    {
       "name": "pymecari",
       "genre": "other",
       "url": "https://github.com/ayutaz/pymecari",
@@ -345833,6 +346314,34 @@
       ]
     },
     {
+      "name": "VoxNexus-MT-0.6B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF",
+      "model": "voxnexusai/VoxNexus-MT-0.6B-GGUF",
+      "license": "other",
+      "downloads": 1043,
+      "likes": 45,
+      "created": "2026-11-25",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Face上の重み取得にはアカウント情報の共有とライセンスへの同意が必要。作者は評価・研究・非商用利用は登録不要、年商100万米ドル以下の商用利用は登録後無料、それを超える組織はEnterprise Licenseが必要と記載。Gemma Terms of Useも適用される。記載された性能・品質値は作者の測定報告で、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137058589378301969"
+      ],
+      "fetched_at": "2026-12-27T23:39:14Z",
+      "path": "models/other/voxnexusai-voxnexus-mt-0.6b-gguf.md",
+      "summary": "33言語・文字体系間の機械翻訳を行う631Mパラメータのモデル。Q4_0 GGUF版は量子化対応学習（QAT）を用いた配布形態で、モデルカードでは本体とトークナイザーを含むサイズを346.04 MiBと説明している。作者の報告では、TECNO POP 7（RAM 2 GB、32-bit Android）上で単一CPUス",
+      "purposes": [
+        "model-serving",
+        "translation"
+      ]
+    },
+    {
       "name": "Weekly CEO Letter by Avid",
       "genre": "other",
       "url": "https://x.ai/bot/Y973DvqudqHrT9ZNEFyTy",
@@ -345949,6 +346458,33 @@
       "summary": "モデルカードによると、文字領域のRGB画像を入力し、6,150種のフォント分類、文字方向（左から右／上から下）、文字色・サイズ・縁取り幅・行間・角度などを出力します。入力画像はアスペクト比を保たず512×512に変形する仕様です。",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "autodecoder-1.5b",
+      "genre": "other",
+      "url": "https://huggingface.co/diqueran/autodecoder-1.5b",
+      "model": "diqueran/autodecoder-1.5b",
+      "license": "apache-2.0",
+      "downloads": 885,
+      "likes": 2,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "解決率とUbuntu VMでの結果はモデルカード作者による報告で、独立した再現確認は未実施。Q4_K_M版は評価対象外。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131077987088929246"
+      ],
+      "fetched_at": "2026-12-27T23:46:49Z",
+      "path": "models/other/diqueran-autodecoder-1.5b.md",
+      "summary": "Wazuh 4.xが標準ではデコードしないkey=value形式（syslogヘッダー付き・なし）のログ向けに、デコーダーXMLを生成するファインチューニングモデル。モデルカード記載のautodecoderツールは生成結果をwazuh-logtestで検査し、問題があれば最大3回修正する。自由文形式はツール側で非対応と",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -360746,6 +361282,40 @@
       ]
     },
     {
+      "name": "Piper",
+      "genre": "tts-audio",
+      "url": "https://github.com/rhasspy/piper",
+      "repo": "rhasspy/piper",
+      "license": "MIT",
+      "stars": 11358,
+      "language": "C++",
+      "created": "2023-01-10",
+      "updated": "2025-08-26",
+      "forks": 1145,
+      "open_issues": 418,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 218456,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このrhasspy/piperリポジトリは2025-10-06にアーカイブ済みで、開発先はOHF-Voice/piper1-gplと案内されている。ここでは対象リポジトリの記載のみを扱い、後継リポジトリの仕様は転用していない。音声モデルごとの利用条件は各モデルの情報を確認する必要がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137188501187690951"
+      ],
+      "fetched_at": "2026-12-27T23:36:07+00:00",
+      "path": "entries/tts-audio/rhasspy-piper.md",
+      "summary": "ローカルでテキストから音声を合成するTTSシステム。投稿では音声認識も含む音声AIプロジェクト群の一つとして紹介されているが、Piperの公式リポジトリが説明する機能はTTS。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Spark-TTS",
       "genre": "tts-audio",
       "url": "https://github.com/SparkAudio/Spark-TTS",
@@ -362162,6 +362732,40 @@
       "fetched_at": "2026-12-21T14:48:54.285273+00:00",
       "path": "entries/tts-audio/n4ze3m-tiny-voca.md",
       "summary": "英語テキストから24 kHzの音声を生成する。固定音声F2・M2を選択でき、速度、ピッチ、ピッチ変動幅を調整できる。PyTorch、ONNX Runtime、ONNX Runtime Webに対応すると作者は説明している。音声クローンとストリーミングには非対応。固有名詞や特殊な綴りの読み間違いがある。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "VoiceBag",
+      "genre": "tts-audio",
+      "url": "https://github.com/Renakoni/VoiceBag",
+      "repo": "Renakoni/VoiceBag",
+      "license": "AGPL-3.0",
+      "stars": 1019,
+      "language": "Kotlin",
+      "created": "2026-11-14",
+      "updated": "2026-12-23",
+      "forks": 63,
+      "open_issues": 3,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 85,
+      "size_kb": 19536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の現行版1.2.0という記載はREADMEの1.3.1案内と異なる。更新条件も、投稿の「1.2.0は旧版に上書き不可」に対して、READMEは1.2.0未満からの更新時にアンインストールが必要とし、1.2.0〜1.2.5からは上書き可能としている。 元投稿は現行版を1.2.0としていますが、確認したREADMEは1.3.1を案内しています。また、元投稿の「1.2.0は旧版に上書きできない」という説明に対し、READMEでは1.2.0未満からの更新時にアンインストールが必要としています。確認したREADME上の条件は、1.2.0〜1.2.5からは最新APKを既存アプリに上書きしてローカルモデルと音声を保持できる、です。投稿記載のベンチマーク値はこのREADME抜粋では確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/alfred_chaos/status/2125120622808207742"
+      ],
+      "fetched_at": "2026-12-27T23:40:32.936192+00:00",
+      "path": "entries/tts-audio/renakoni-voicebag.md",
+      "summary": "Android端末上で複数の音声合成モデルを使い、音声生成や短い録音からの音声クローンを行うアプリ。モデルごとのランタイムとリソースをアプリ内で個別に導入でき、ストリーミング再生、音声書き出し、ローカルHTTP APIも利用できるとREADMEに記載されています。対応モデルとしてGPT-SoVITS、Ming-TTS ",
       "purposes": [
         "tts-audio"
       ]
@@ -367625,6 +368229,33 @@
       "purposes": [
         "tts-audio",
         "assistant"
+      ]
+    },
+    {
+      "name": "Outloud Reader",
+      "genre": "tts-audio",
+      "url": "https://outloudreader.app/",
+      "pricing": "freemium",
+      "pricing_detail": "初回2ページ無料。ページパックは10ページ $2.99、25ページ $1.99（公式掲載価格、買い切り）。週・月額Premiumあり。国別価格はアプリ内表示。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金は公式サイト掲載の米ドル価格で、実際の価格はApple AccountまたはGoogle Accountの国・ストアにより異なる。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125134574405771454"
+      ],
+      "fetched_at": "2026-12-27T23:48:41Z",
+      "path": "links/tts-audio/outloudreader.app-outloud-reader.md",
+      "summary": "写真やPDF、貼り付けた文章を音声で聞き、読み上げ箇所を目で追うためのアプリ。語学学習用に、文章を選択した言語へ翻訳してから読み上げる用途も案内されている。",
+      "purposes": [
+        "tts-audio",
+        "translation",
+        "documents",
+        "learning"
       ]
     },
     {
@@ -378770,6 +379401,42 @@
         "coding-agent",
         "prompting",
         "web-ui"
+      ]
+    },
+    {
+      "name": "AInVFX Paint a plate",
+      "genre": "video-gen",
+      "url": "https://github.com/AInVFX/ainvfx-paintaplate",
+      "repo": "AInVFX/ainvfx-paintaplate",
+      "license": "Apache-2.0",
+      "stars": 308,
+      "language": "Python",
+      "created": "2026-10-25",
+      "updated": "2026-12-03",
+      "forks": 47,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 15845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果や必要環境は作者による説明で、独立した実機検証は未実施。README本文の取得範囲にはライセンス詳細の引用がなく、利用条件の詳細はここでは確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125129793834205577"
+      ],
+      "fetched_at": "2026-12-27T23:42:43.429018+00:00",
+      "path": "entries/video-gen/ainvfx-ainvfx-paintaplate.md",
+      "summary": "READMEの説明では、ComfyUI上で動画ショットの一部を消去（Clean）、描画した内容の追加（Paint）、リライト（Light）を行い、編集をショット全体へ広げる。空のプレートにキーフレームを描いて煙・火・水などの流体ショットを生成する機能や、レビュー、アップスケール、SDRからHDRへの変換、各段階の書き出",
+      "purposes": [
+        "video-gen",
+        "animation",
+        "graphics"
       ]
     },
     {
