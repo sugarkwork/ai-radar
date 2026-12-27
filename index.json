@@ -1,5 +1,5 @@
 {
-  "count": 12307,
+  "count": 12326,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17926,6 +17926,40 @@
       ]
     },
     {
+      "name": "Any3R: 異なるカメラ形式に対応するフィードフォワード3D再構成",
+      "genre": "3d-motion",
+      "url": "https://github.com/Jingong-Chen/Any3R",
+      "repo": "Jingong-Chen/Any3R",
+      "license": "MIT",
+      "stars": 89,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-11-27",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 134785,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文・READMEの説明に基づく登録。実用上の再現性や効果は独立に確認していない。配布重みはREADME記載でFAIR Noncommercial。コードのMITライセンスとは別条件のため、重みの利用条件を確認すること。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131509340767162715"
+      ],
+      "fetched_at": "2026-12-27T15:43:36.575717+00:00",
+      "path": "entries/3d-motion/jingong-chen-any3r.md",
+      "summary": "READMEによると、Any3Rは複数画像から深度、カメラ姿勢、融合点群を一度の推論で推定する。ピンホール、歪みレンズ、魚眼、360°パノラマなどの中心カメラを混在させられ、カメラ種別ではなく各画素の3D視線方向を表すray fieldを入力に使う。PLY点群、GLBシーン、姿勢JSON、深度マップの出力手順が記載され",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Conceptual Smooth Rigging",
       "genre": "3d-motion",
       "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
@@ -19429,6 +19463,39 @@
       "summary": "ゲームエフェクトを、操作できるシーンで分解して確認できます。READMEには「Realistic water」ラボが掲載され、平らな青い水面を森の池のような見た目にするデモとソースが案内されています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "world-kit",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamnbutler/world-kit",
+      "repo": "iamnbutler/world-kit",
+      "stars": 60,
+      "forks": 6,
+      "open_issues": 2,
+      "size_kb": 57179,
+      "language": "Python",
+      "created": "2026-11-28",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 39,
+      "commits_90d": 39,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131418742961700873"
+      ],
+      "fetched_at": "2026-12-27T15:47:36.566623+00:00",
+      "path": "entries/3d-motion/iamnbutler-world-kit.md",
+      "summary": "トップダウンのピクセルアートゲーム向けに、家、塀、地面、プロップ、建物への取り付け物、ランドマーク、植物、クリーチャーなど1,143点を収録。各ピースはBlenderで実行するPythonビルドスクリプトからGLBとメタデータを生成します。メタデータには接続点の位置・向き、レイヤー、遮蔽、フェード領域などが含まれます。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -64653,6 +64720,27 @@
       ]
     },
     {
+      "name": "AIサブスクリプション各プランのAPI換算額を比較したチャート",
+      "genre": "article",
+      "url": "https://x.com/AdamHoltererer/status/2124931049327083971",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「補助額」は作者の比較指標に基づく表現で、事業者の実コストや採算を示すものではない。投稿への返信ではAPI価格を基準にする手法への異論と、Xの一部プラン情報が古いとの指摘があり、作者は修正すると返信している。チャートの個別数値と修正版の状態は今回確認できていないため、現在のプラン選択や価格判断には再確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AdamHoltererer/status/2124931049327083971"
+      ],
+      "fetched_at": "2026-12-27T15:39:29.309217+00:00",
+      "path": "articles/2026-11-23-author-ai-api.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIシステム基盤の作り方",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/ai-kiban",
@@ -68518,6 +68606,27 @@
       ],
       "fetched_at": "2026-12-27T11:28:31.862610+00:00",
       "path": "articles/2022-08-29-author-bttc-validator-staking.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTTC委任者向けBTTステーキング・投票移転・解除手順",
+      "genre": "article",
+      "url": "https://doc.bt.io/docs/delegator/how-to-delegate",
+      "published": "2022-08-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "80 checkpoints（約40時間）や解除時の報酬自動発行は公式記事の記載。今回、実際の画面・チェーン上での動作や所要時間は独立検証していない。公式記事は解除待機の設計理由を説明していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131476575572951537"
+      ],
+      "fetched_at": "2026-12-27T15:37:46.092409+00:00",
+      "path": "articles/2022-08-29-author-bttc-btt.md",
       "purposes": [
         "unclassified"
       ]
@@ -79718,6 +79827,25 @@
       ],
       "fetched_at": "2026-12-27T13:49:29.109422+00:00",
       "path": "articles/2026-12-26-author-gpt-6.3-astra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GPT‑6.3 Astra 发布：工程、音视频理解与持续模式",
+      "genre": "article",
+      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131465722471804935"
+      ],
+      "fetched_at": "2026-12-27T15:38:18.126793+00:00",
+      "path": "articles/2026-12-27-author-gpt-6.3-astra.md",
       "purposes": [
         "unclassified"
       ]
@@ -97619,6 +97747,27 @@
       ]
     },
     {
+      "name": "Qwen-SVG：コードで視覚・言語・音声を統一して生成する",
+      "genre": "article",
+      "url": "https://qwen.ai/blog?id=qwen-svg",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの重み、モデル規模、利用ライセンス、生成処理を実行する手順は、確認した記事と公式リポジトリのREADMEから確認できない。記事中の例は著者による提示で、実用性や再現性を独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/masahirochaen/status/2131509853684478298"
+      ],
+      "fetched_at": "2026-12-27T15:38:41.234043+00:00",
+      "path": "articles/2026-12-09-author-qwen-svg-2a83a6a026.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価",
       "genre": "article",
       "url": "https://unsloth.ai/docs/models/qwen3.8-next",
@@ -106845,6 +106994,27 @@
       "path": "articles/2026-12-18-author-what-agentic-ai-actually-means-for-creatives.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "What are BTT and BTTOLD",
+      "genre": "article",
+      "url": "https://blog.bittorrent.com/faqs/what-are-btt-and-bttold/",
+      "published": "2021-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事の説明や数値を独立検証したものではなく、記載された市場価値維持や投稿中のチェーン・トークン情報の現状は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131472962251260153"
+      ],
+      "fetched_at": "2026-12-27T15:37:56.822337+00:00",
+      "path": "articles/2021-12-27-author-what-are-btt-and-bttold.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -163072,6 +163242,35 @@
       ]
     },
     {
+      "name": "rapid-mlx/Hy4-flash-MLX-4bit",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/rapid-mlx/Hy4-flash-MLX-4bit",
+      "model": "rapid-mlx/Hy4-flash-MLX-4bit",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク、メモリ使用量、速度は配布者が記載した測定結果であり、独立検証は未確認。ライセンスはTencent Hy License Version 1.0で、Model-as-a-Service事業にはTencentとの別途書面ライセンスが必要と記載されている。",
+      "downloads": 213,
+      "likes": 0,
+      "created": "2026-11-22",
+      "updated": "2026-11-28",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rapidmlx/status/2124916429409636685"
+      ],
+      "fetched_at": "2026-12-27T15:36:03Z",
+      "path": "models/coding-agent/rapid-mlx-hy4-flash-mlx-4bit.md",
+      "summary": "Hy4 flashをMLX形式に量子化したテキスト生成モデル。カード記載の評価ではGPQA Diamond 80.8、MMLU-Pro 83.3、MBPP+ pass@1 93.1。これらは配布者による評価結果。",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "rex-agent-resume",
       "genre": "coding-agent",
       "url": "https://github.com/wuyuxiangX/rex-agent-resume",
@@ -169372,6 +169571,26 @@
         "eval",
         "rag",
         "model-design"
+      ]
+    },
+    {
+      "name": "Does what works on cloud GPUs work on my MacBook? (Part 2)",
+      "genre": "eval",
+      "url": "https://x.com/say_lee_x/status/2131431275789787277",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/say_lee_x/status/2131431275789787277"
+      ],
+      "fetched_at": "2026-12-27T15:41:39.672683+00:00",
+      "path": "articles/2026-12-16-author-does-what-works-on-cloud-gpus-work-on-my-macbook-part-2.md",
+      "purposes": [
+        "eval",
+        "model-serving"
       ]
     },
     {
@@ -182005,6 +182224,27 @@
       ]
     },
     {
+      "name": "Launch of BTTC Mainnet and BTT Redenomination Plan",
+      "genre": "finance-quant",
+      "url": "https://bttc.zendesk.com/hc/en-us/articles/4409343014937-Launch-of-BTTC-Mainnet-and-BTT-Redenomination-Plan",
+      "published": "2025-01-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "これはredenomination計画を説明する記事で、現在の交換手段やBTTC Bridgeの稼働状況を示す資料ではない。投稿者の「Bridge service has been discontinued」という記述はこの記事では確認できていない。記事中の交換手順が現在も利用可能かは未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131472962251260153"
+      ],
+      "fetched_at": "2026-12-27T15:37:53.939263+00:00",
+      "path": "articles/2025-01-02-author-launch-of-bttc-mainnet-and-btt-redenomination-plan.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Masroufi",
       "genre": "finance-quant",
       "url": "https://github.com/wafaa-alhayek/masroufi",
@@ -190490,6 +190730,40 @@
       "fetched_at": "2026-12-25T04:43:45.267491+00:00",
       "path": "entries/image-gen/alaradirik-prism-flux.md",
       "summary": "テキストからRGB画像と6種の固有マップを生成する。RGB画像をアルベド、法線、深度、放射照度、粗さ、金属度に分解し、固有マップの一部からRGBをレンダリングする。READMEでは再照明とマスク領域の編集にも対応すると説明している。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "STDev / Steppe generative latent upscaler development codebase",
+      "genre": "image-gen",
+      "url": "https://github.com/tensorforger/STDev",
+      "repo": "tensorforger/STDev",
+      "license": "Unlicense",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 97,
+      "size_kb": 12274,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が説明するComfyUIノードと配布モデルは、このリポジトリとは別の本番配布先としてREADMEに記載されている。本リポジトリ自体は開発・研究用コードベース。READMEの手順や性能の独立した再現確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124910861286326780"
+      ],
+      "fetched_at": "2026-12-27T15:47:16.152324+00:00",
+      "path": "entries/image-gen/tensorforger-stdev.md",
+      "summary": "VAE潜在表現を拡大する生成モデル「Steppe」の研究・学習コードを提供する。READMEでは、生成型アップスケーラーと決定論的な潜在アップスケーラーの中間的な方式として説明されている。VAE間の潜在表現変換にも同じ方式を使うと記載されている。",
       "purposes": [
         "image-gen"
       ]
@@ -213568,6 +213842,43 @@
         "mcp-server",
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "Paperbat",
+      "genre": "mcp-server",
+      "url": "https://github.com/TargetZero1/paperbat",
+      "repo": "TargetZero1/paperbat",
+      "license": "MIT",
+      "stars": 968,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "updated": "2026-12-27",
+      "forks": 73,
+      "open_issues": 7,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 58,
+      "size_kb": 9211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はMCPが22ツールと述べる一方、READMEは23-tool MCP serverと記載。READMEのスクリーンショット説明には38-tool directoryともあり、数の対象範囲は不明。 投稿はMCPを22ツールと記載していますが、READMEは23-tool MCP serverと記載しています。README内にも38-tool directoryという記載があり、対象範囲の違いは確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131418171831652858"
+      ],
+      "fetched_at": "2026-12-27T15:49:23.819977+00:00",
+      "path": "entries/mcp-server/targetzero1-paperbat.md",
+      "summary": "READMEによると、MCPサーバーを含むPaperbatはPDFの編集、OCR、署名、フォーム入力、暗号化、メタデータ除去、墨消し、Word・Markdown・HTML・PNG/JPEGへのエクスポートなどを提供します。作者はこれらをローカルで実行でき、クラウドへのアップロードやアカウントが不要と説明しています。MC",
+      "purposes": [
+        "mcp-server",
+        "documents",
+        "web-ui",
+        "security"
       ]
     },
     {
@@ -283467,6 +283778,42 @@
       ]
     },
     {
+      "name": "Maker.js",
+      "genre": "other",
+      "url": "https://github.com/microsoft/maker.js",
+      "repo": "microsoft/maker.js",
+      "license": "Apache-2.0",
+      "stars": 2088,
+      "language": "TypeScript",
+      "created": "2015-05-08",
+      "updated": "2026-12-20",
+      "forks": 310,
+      "open_issues": 75,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 16103,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131431999181291634"
+      ],
+      "fetched_at": "2026-12-27T15:43:21.549341+00:00",
+      "path": "entries/other/microsoft-maker.js.md",
+      "summary": "線・円弧・円を使った2D図面の作成、モデルの合成・変形・測定、パスの交差判定、フィレット、ブーリアン演算、パスの拡張、モデルの行・列・グリッド等への配置に対応。READMEには2D形式としてDXF、SVG、PDF、3D形式としてJscad Script、Jscad CSG object、STLの出力が記載されています。",
+      "purposes": [
+        "3d-motion",
+        "documents",
+        "graphics"
+      ]
+    },
+    {
       "name": "Triangle",
       "genre": "other",
       "url": "https://github.com/esimov/triangle",
@@ -287433,6 +287780,40 @@
         "data",
         "graphics",
         "web-tools"
+      ]
+    },
+    {
+      "name": "ZIZIYI Office",
+      "genre": "other",
+      "url": "https://github.com/baotlake/office-website",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはGoogle Drive、Dropbox、OneDrive上のファイルを直接開く機能を記載していない。投稿のこの主張は確認できず、READMEの「文書は端末内で開かれ、編集・保存される」という説明との関係も不明。",
+      "repo": "baotlake/office-website",
+      "stars": 1533,
+      "forks": 204,
+      "open_issues": 23,
+      "size_kb": 122942,
+      "language": "TypeScript",
+      "created": "2026-01-11",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 17,
+      "commits_90d": 23,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124923936529846507"
+      ],
+      "fetched_at": "2026-12-27T15:35:09.156753+00:00",
+      "path": "entries/other/baotlake-office-website.md",
+      "summary": "ブラウザー上で.docx・.xlsx・.pptx、旧形式の.doc・.xls・.ppt、PDFを開いて編集できる。文書の作成、印刷、別形式へのダウンロード、ページ画像への書き出しにも対応するとREADMEに記載。",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -308056,6 +308437,40 @@
       ]
     },
     {
+      "name": "Keshin2D Unlimited",
+      "genre": "other",
+      "url": "https://github.com/sa2kiryo/Keshin2D-Unlimited",
+      "repo": "sa2kiryo/Keshin2D-Unlimited",
+      "stars": 213,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 152335,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 52,
+      "commits_90d": 82,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131448939551629442"
+      ],
+      "fetched_at": "2026-12-27T15:36:59.129463+00:00",
+      "path": "entries/other/sa2kiryo-keshin2d-unlimited.md",
+      "summary": "公式READMEによると、パーツに分けた絵をWebGL2でメッシュ変形し、顔の向き・視線・まばたき・表情・口・髪や飾りの揺れを描画する2Dブラウザアバターです。マウス、Webカメラ、おまかせの3種類で動かせ、マイク音声の母音に合わせた口パクにも対応すると説明されています。カメラ映像とマイク音声はブラウザ内で処理するとR",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "Matsynth",
       "genre": "other",
       "url": "https://github.com/xirtus/Matsynth",
@@ -312585,6 +313000,40 @@
       "fetched_at": "2026-11-28T01:13:09.527811+00:00",
       "path": "entries/other/kevinraymond-fosfora.md",
       "summary": "再生中の音楽に同期するビジュアルを作成し、ライブ演奏に利用できる。READMEによると、エフェクト、最大8レイヤーの合成、MIDI・OSC・スマートフォンのブラウザーからの操作、ウェブカメラ入力、NDI・Spout・Syphon・仮想カメラへの出力、録画機能がある。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "The Last Lantern",
+      "genre": "other",
+      "url": "https://github.com/kevintngo/last-lantern",
+      "repo": "kevintngo/last-lantern",
+      "stars": 90,
+      "forks": 17,
+      "open_issues": 0,
+      "size_kb": 210214,
+      "language": "TypeScript",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131433833178468406"
+      ],
+      "fetched_at": "2026-12-27T15:41:37.592145+00:00",
+      "path": "entries/other/kevintngo-last-lantern.md",
+      "summary": "手描き風のタワーディフェンスゲーム。道沿いに塔を建てて強化し、モンスターのウェーブからランタンを守る。8つの土地、Story・Normal・Veteranの難易度、土地ごとの特殊能力と固有塔がある。マウス、タッチ、キーボード、ゲームパッドで操作できる。ブラウザーでスマートフォンとデスクトップに対応するとREADMEに記",
       "purposes": [
         "unclassified"
       ]
@@ -321002,6 +321451,40 @@
       ]
     },
     {
+      "name": "unsubscribe",
+      "genre": "other",
+      "url": "https://github.com/flxrnc/unsubscribe",
+      "repo": "flxrnc/unsubscribe",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 3329,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の料金・必要VRAM・代替度・年額節約額は作者の一覧上の主張で、各項目の最新性や実用上の代替可能性は未確認。添付READMEは「Install」以降が途中で切れているため、具体的な導入手順や依存関係・実行条件の全体は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/flxrnc/status/2131494279197446221"
+      ],
+      "fetched_at": "2026-12-27T15:44:48.829695+00:00",
+      "path": "entries/other/flxrnc-unsubscribe.md",
+      "summary": "READMEは、AI有料サービス18件について、無料のオープンソース代替候補をカテゴリ別に列挙し、配布先、作者記載の必要GPUメモリ目安、代替度評価、ライセンスを比較表にまとめている。各候補のREADMEまたはドキュメントへの導入リンクも案内している。",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "Brutal Ducks",
       "genre": "other",
       "url": "https://github.com/ManzDev/brutal-ducks",
@@ -325870,6 +326353,31 @@
       "purposes": [
         "model-serving",
         "translation"
+      ]
+    },
+    {
+      "name": "Any3R",
+      "genre": "other",
+      "url": "https://huggingface.co/Jingong/Any3R",
+      "model": "Jingong/Any3R",
+      "license": "other",
+      "downloads": 662,
+      "likes": 2,
+      "created": "2026-10-31",
+      "updated": "2026-11-02",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131509340767162715"
+      ],
+      "fetched_at": "2026-12-27T15:43:22Z",
+      "path": "models/other/jingong-any3r.md",
+      "summary": "複数画像から、各画像の深度、カメラ姿勢、統合点群を推定するフィードフォワード型3D再構成モデル。ピンホール、魚眼、360°パノラマなど中央カメラの画像を同じシーンに混在させられると作者は説明しています。点群PLY、カメラを含むGLB、姿勢JSON、深度データを出力できます。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -372588,6 +373096,33 @@
         "3d-motion",
         "coding-agent",
         "media"
+      ]
+    },
+    {
+      "name": "CleanTie v2Sing hybrid",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/sandpies/cleantie-v2Sing-hybrid",
+      "model": "sandpies/cleantie-v2Sing-hybrid",
+      "license": "other",
+      "downloads": 99125,
+      "likes": 58,
+      "created": "2026-11-22",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "量子化精度や映像・音声の品質に関する数値は配布者のモデルカード記載で、独立した実測としては確認していない。配布者記載のライセンスはMiniMax H3 Community License Agreement。利用条件の詳細は当該ライセンス本文で確認が必要。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/toyxyz3/status/2124930830770504017"
+      ],
+      "fetched_at": "2026-12-27T15:41:45Z",
+      "path": "models/video-gen/sandpies-cleantie-v2sing-hybrid.md",
+      "summary": "配布者は、MiniMax-H3 Ref2VA系の音声付き動画生成向けチェックポイントとして説明している。モデルカードには8ステップ設定やComfyUIでの利用方法が記載されている。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
