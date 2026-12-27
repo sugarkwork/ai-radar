@@ -1,5 +1,5 @@
 {
-  "count": 12471,
+  "count": 12488,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15531,6 +15531,42 @@
         "animation",
         "game",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "CodingDINO",
+      "genre": "3d-motion",
+      "url": "https://github.com/Skywalker-yqz/CodingDINO",
+      "repo": "Skywalker-yqz/CodingDINO",
+      "license": "Apache-2.0",
+      "stars": 180,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-05",
+      "forks": 8,
+      "open_issues": 4,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 73041,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。再構成品質や記載されたベンチマーク性能は独立検証していない。Blender実行にはREADME記載のBlender 5.0.1 jailが必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131350789016760597"
+      ],
+      "fetched_at": "2026-12-27T18:15:06.518664+00:00",
+      "path": "entries/3d-motion/skywalker-yqz-codingdino.md",
+      "summary": "画像・動画の内容を、SVG・HTML・Three.js・Blenderなどの実行可能なプログラムとして表現するVision-to-Codeフレームワーク。READMEによると、ハーネスを使う構成では生成したコードのレンダリングを確認して修正でき、単一パスでコードを生成するCodingDINO-Singleも提供される。",
+      "purposes": [
+        "3d-motion",
+        "web-ui",
+        "graphics"
       ]
     },
     {
@@ -52435,6 +52471,43 @@
         "agent-framework",
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Experience Engine",
+      "genre": "agent-framework",
+      "url": "https://github.com/Justin-sky/experience-engine-skill",
+      "repo": "Justin-sky/experience-engine-skill",
+      "license": "MIT",
+      "stars": 251,
+      "language": "PowerShell",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「AI製ゲームの95%」などの一般化や、設計手法の効果を示す主張は、提示された資料内では独立した調査・実測で確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131350926535348542"
+      ],
+      "fetched_at": "2026-12-27T18:15:48.671398+00:00",
+      "path": "entries/agent-framework/justin-sky-experience-engine-skill.md",
+      "summary": "ゲームの企画、メカニクス、スコープ、PvPバランス、ナラティブ、プレイヤーの動機、プレイテスト計画などを、ゲームデザインの原則に沿ってAIコーディングエージェントに検討させる技能集です。READMEには、設計上の判断をプレイヤー体験や感情に結び付け、トレードオフを明示し、仮説をグレイボックスやプレイテストで確かめる方針",
+      "purposes": [
+        "agent-framework",
+        "game",
+        "coding-agent",
+        "finance-quant"
       ]
     },
     {
@@ -100483,6 +100556,27 @@
       ]
     },
     {
+      "name": "Rivian Autonomy & AI Day 2026：車載アシスタントのClaude連携など",
+      "genre": "article",
+      "url": "https://rivian.com/stories/rivian",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Claudeがメッセージ送信やネット注文を行う」「GPT-Liveが会話を担当」「自動で修理予約」といった内容は、記事では発表・計画または例として説明されている。提供開始済みの機能や実機で確認された動作としては扱わない。投稿にある車種・提供時期などの詳細も、この記事だけでは確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131380732509729159"
+      ],
+      "fetched_at": "2026-12-27T18:10:49.380930+00:00",
+      "path": "articles/2026-12-09-author-rivian-autonomy-ai-day-2026-claude.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "RoboParty RPO・RP1の歩行学習の仕組み - 強化学習でヒューマノイドはどうやって歩けるようになるのか",
       "genre": "article",
       "url": "https://note.com/npaka/n/n3484f35a594a",
@@ -132290,6 +132384,43 @@
       ]
     },
     {
+      "name": "Stringers",
+      "genre": "coding-agent",
+      "url": "https://github.com/komako-workshop/stringers",
+      "repo": "komako-workshop/stringers",
+      "license": "MIT",
+      "stars": 2403,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-27",
+      "forks": 196,
+      "open_issues": 4,
+      "commits_30d": 56,
+      "commit_cadence": "daily",
+      "commits_90d": 78,
+      "size_kb": 4835,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "マーケット情報APIの無料利用条件、利用上限、アカウントやAPIキーの詳細条件はREADMEの記載だけでは確認できない。各トラックの収録数や効果に関する記述は作者による説明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131350926535348542"
+      ],
+      "fetched_at": "2026-12-27T18:15:17.167608+00:00",
+      "path": "entries/coding-agent/komako-workshop-stringers.md",
+      "summary": "READMEでは、モバイルアプリの市場調査、UIデザイン、SwiftUI・Expoのモーション、オンボーディングとペイウォール、ストア掲載・ASO、App Store提出前チェック、広告資料、デザインスキル集、プレイブックを提供すると説明している。マーケット情報APIを使うトラックも案内されている。収録数や実績に関する",
+      "purposes": [
+        "coding-agent",
+        "agent-framework",
+        "web-ui",
+        "business"
+      ]
+    },
+    {
       "name": "reanimate",
       "genre": "coding-agent",
       "url": "https://github.com/NiazMorshed2007/reanimate",
@@ -139683,6 +139814,40 @@
       ]
     },
     {
+      "name": "Go Anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/boracomet/go-anything",
+      "repo": "boracomet/go-anything",
+      "license": "MIT",
+      "stars": 570,
+      "language": "Go",
+      "created": "2026-12-02",
+      "updated": "2026-12-22",
+      "forks": 46,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17007,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中と明記し、利用可能なコマンドはdocs/STATUS.mdを参照するよう案内していますが、その内容は今回の添付資料に含まれていません。記載された全機能の現行利用可否は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131350926535348542"
+      ],
+      "fetched_at": "2026-12-27T18:16:04.130662+00:00",
+      "path": "entries/coding-agent/boracomet-go-anything.md",
+      "summary": "アプリの処理を記録し、Go移植版と元アプリの結果を照合するツールです。READMEでは、単体処理のrecord/diff/gateに加えて、CLIやHTTPサーバーの記録、段階的な移行、差分検出などを説明しています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "歸藏 Game Skill",
       "genre": "coding-agent",
       "url": "https://github.com/op7418/guizang-game-skill",
@@ -144332,6 +144497,42 @@
       "summary": "GeekMagic SmallTVにClaude CodeやCodexなどのエージェント活動を示す画面を表示する。READMEでは、Claude Codeが注意を求める際のClawdの反応や、Codexの活動に応じて庭が育つArcadeモードを紹介している。時計なし・ログインなしでライブデモを試せる。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Penny Royal",
+      "genre": "coding-agent",
+      "url": "https://github.com/jpezzulli/pennyroyal",
+      "repo": "jpezzulli/pennyroyal",
+      "license": "Apache-2.0",
+      "stars": 240,
+      "language": "Python",
+      "created": "2026-08-25",
+      "updated": "2026-12-27",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 165527,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137041538085421115"
+      ],
+      "fetched_at": "2026-12-27T18:05:51.069126+00:00",
+      "path": "entries/coding-agent/jpezzulli-pennyroyal.md",
+      "summary": "公式READMEによると、Penny Royalは長い会話、コーディングエージェント、ツール利用向けのSGLang派生推論エンジン。NVIDIA RTX PRO 6000 Blackwell GPU 1〜2基で、Qwen3.8 Flash-NextまたはMistral 5 Nano（LeChonk）を起動できる。REA",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -162373,6 +162574,36 @@
       ]
     },
     {
+      "name": "CodingDINO",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Skywalker0410/CodingDINO",
+      "model": "Skywalker0410/CodingDINO",
+      "license": "apache-2.0",
+      "downloads": 914,
+      "likes": 5,
+      "created": "2026-11-30",
+      "updated": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要なGPUメモリ量と自然言語の対応範囲は一次資料で確認できませんでした。READMEはApache-2.0を案内していますが、同梱サードパーティ部品には個別の著作権・ライセンスが適用されるため、利用前に確認してください。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131350789016760597"
+      ],
+      "fetched_at": "2026-12-27T18:15:39Z",
+      "path": "models/coding-agent/skywalker0410-codingdino.md",
+      "summary": "画像や動画を入力し、SVG、HTML、Three.js、Blenderプログラムなどの実行可能な視覚コードを生成するモデルと推論ハーネスです。公式READMEによると、ハーネス利用時はレンダリング結果や実行診断を参照してコードを修正でき、CodingDINO-Singleは同じ重みで一度に生成します。出力形式にはSVG",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "genre": "coding-agent",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -167786,6 +168017,40 @@
       ]
     },
     {
+      "name": "JevBench",
+      "genre": "eval",
+      "url": "https://github.com/fstandhartinger/jevbench",
+      "repo": "fstandhartinger/jevbench",
+      "license": "MIT",
+      "stars": 371,
+      "forks": 33,
+      "open_issues": 108,
+      "size_kb": 93626,
+      "language": "Python",
+      "created": "2026-09-19",
+      "updated": "2026-10-15",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131381185901203889"
+      ],
+      "fetched_at": "2026-12-27T18:05:05.608049+00:00",
+      "path": "entries/eval/fstandhartinger-jevbench.md",
+      "summary": "AI意思決定モデルを、型付き意思決定の正確さ、確率の校正、応答速度、コストで評価するベンチマーク。READMEには公開ボード、方法論、データカードへの案内がある。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "gBench",
       "genre": "eval",
       "url": "https://github.com/google-deepmind/gbench",
@@ -167927,6 +168192,40 @@
         "3d-motion",
         "coding-agent",
         "training"
+      ]
+    },
+    {
+      "name": "NoPeWorld",
+      "genre": "eval",
+      "url": "https://github.com/yuhangdai427/NoPeWorld",
+      "repo": "yuhangdai427/NoPeWorld",
+      "license": "Apache-2.0",
+      "stars": 216,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-23",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4049,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "74%から16%はREADMEが報告するTask 2の集計値です。独立した再測定はしていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2124989619150200942"
+      ],
+      "fetched_at": "2026-12-27T18:10:58.664904+00:00",
+      "path": "entries/eval/yuhangdai427-nopeworld.md",
+      "summary": "凍結した動画ワールドモデルの内部状態を小規模なheadで読み取り、障害物に衝突する動きを安全な動きに置き換える仕組みです。collision modeは現在チャンクの最初のdenoising stepを参照し、prediction modeは前チャンクを参照します。",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -168671,6 +168970,41 @@
       "summary": "画像・動画内の文字を検出し、設定した基準に照らして文字サイズと背景との輝度コントラストを検査する。結果はコンソールとログに出力でき、検出した文字領域を合否色で重ねたサイズ用・コントラスト用の画像も出力できる。画像分析では色覚特性のシミュレーションフィルターも利用できる。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "AnyDecisionModel",
+      "genre": "eval",
+      "url": "https://github.com/mattt/AnyDecisionModel",
+      "repo": "mattt/AnyDecisionModel",
+      "license": "Apache-2.0",
+      "stars": 68,
+      "language": "Swift",
+      "created": "2026-09-21",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 64,
+      "size_kb": 1741,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131381185901203889"
+      ],
+      "fetched_at": "2026-12-27T18:04:31.516757+00:00",
+      "path": "entries/eval/mattt-anydecisionmodel.md",
+      "summary": "テキスト、JSON、添付ファイルを含む状態について、二択の確率、選択肢、順序尺度のスコアを問い合わせるSwift APIを提供する。System One、Gemini Decisions、OpenAI Decisionsの各形式と、MLX、Core AI、llama.cpp等のローカル方式に対応。添付の対応範囲はバック",
+      "purposes": [
+        "eval",
+        "model-serving"
       ]
     },
     {
@@ -192720,6 +193054,40 @@
       "fetched_at": "2026-12-02T15:42:21.377197+00:00",
       "path": "entries/image-gen/yebisu0529-ship-it-comfyui-ben3.md",
       "summary": "BEN3チェックポイントを読み込み、画像バッチや動画フレーム列の背景除去を行うComfyUIカスタムノードです。出力は透過RGBA、または黒・白・緑・指定色を合成したRGBから選べ、MASKも出力します。精度はauto/fp16/bf16/fp32、推論解像度は256〜2048、バッチサイズは1〜64に設定できます。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "ComfyUI-QwenImage21-PixelHead",
+      "genre": "image-gen",
+      "url": "https://github.com/Wither033/ComfyUI-QwenImage21-PixelHead",
+      "repo": "Wither033/ComfyUI-QwenImage21-PixelHead",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 27467,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質・VRAMの数値はREADMEに記載された作者測定で、独立実測は未確認。投稿のA100測定値とREADMEの測定条件（NVIDIA L4等）は異なるため、投稿値を本リポジトリのREADMEで裏付けたものとして扱わない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124981145653903847"
+      ],
+      "fetched_at": "2026-12-27T18:07:12.262326+00:00",
+      "path": "entries/image-gen/wither033-comfyui-qwenimage21-pixelhead.md",
+      "summary": "Qwen-Image 2.1向けComfyUIカスタムノード。READMEによると、PixelHeadチェックポイントを使ってサンプリング後の画像デコードを行い、4チャンネルRGBA出力やタイル処理に対応する。v0.1、v0.2、v0.3のチェックポイントを単一ローダーで判別すると説明されている。",
       "purposes": [
         "image-gen"
       ]
@@ -229742,6 +230110,42 @@
       ]
     },
     {
+      "name": "QEngine",
+      "genre": "model-serving",
+      "url": "https://github.com/bpx03/QEngine",
+      "repo": "bpx03/QEngine",
+      "license": "MIT",
+      "stars": 403,
+      "language": "C++",
+      "created": "2026-10-22",
+      "updated": "2026-12-26",
+      "forks": 56,
+      "open_issues": 11,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18841,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・対応構成はREADMEに記載された作者側の説明・測定値で、独立した再現確認はしていない。READMEでは「Built and tested on one home machine」と記載されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137034241112199631"
+      ],
+      "fetched_at": "2026-12-27T18:06:44.491367+00:00",
+      "path": "entries/model-serving/bpx03-qengine.md",
+      "summary": "READMEによると、NVIDIA RTX 3000・4000・5000シリーズのGPUを使い、LinuxまたはWindows上で大規模言語モデルを実行できる。OpenAI・Anthropic互換API、ストリーミング、ツール呼び出しなどを説明している。3枚の24 GB GPUを使うモデル例も掲載されている。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "integration"
+      ]
+    },
+    {
       "name": "TensorFold for iPhone",
       "genre": "model-serving",
       "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
@@ -232064,6 +232468,40 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "nari-llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/nari-labs/nari-llama.cpp",
+      "repo": "nari-labs/nari-llama.cpp",
+      "stars": 74,
+      "forks": 13,
+      "open_issues": 10,
+      "size_kb": 464111,
+      "language": "C++",
+      "created": "2026-11-16",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124981239493054477"
+      ],
+      "fetched_at": "2026-12-27T18:08:19.167432+00:00",
+      "path": "entries/model-serving/nari-labs-nari-llama.cpp.md",
+      "summary": "Nari Labsのllama.cpp fork。NariQモデルと既存の標準GGUFモデルをローカルで推論できる。READMEにはQwen4-35B-A3B、Qwen3.8-27Bの起動方法に加え、画像入力、OpenAI互換クライアント、Linux・Windows・Apple Silicon・Dockerの案内がある",
+      "purposes": [
+        "model-serving",
+        "language",
+        "ops"
       ]
     },
     {
@@ -234639,6 +235077,43 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "Radiance (opengfx1030/radiance)",
+      "genre": "model-serving",
+      "url": "https://github.com/opengfx1030/radiance",
+      "repo": "opengfx1030/radiance",
+      "license": "Apache-2.0",
+      "stars": 21,
+      "language": "C++",
+      "created": "2026-12-09",
+      "updated": "2026-12-27",
+      "forks": 10,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 150530,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が言及する量子化の詳細、KL評価、Stock版との差分は、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137051856857678142"
+      ],
+      "fetched_at": "2026-12-27T18:05:11.227815+00:00",
+      "path": "entries/model-serving/opengfx1030-radiance.md",
+      "summary": "AMD GPU向けの推論サーバー。言語・視覚言語モデル、埋め込み、再ランキング、音声認識、音声合成、音楽・画像・動画・3D生成を単一プロセス・単一ポートで提供するとREADMEに記載されています。HTTP/WebSocket APIはOpenAI、Anthropic、vLLM、llama-server形式を扱うとされて",
+      "purposes": [
+        "model-serving",
+        "tts-audio",
+        "3d-motion",
+        "language"
       ]
     },
     {
@@ -242501,6 +242976,34 @@
       ]
     },
     {
+      "name": "PG-OCR shared runtime v1",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/loay/pg-ocr-shared-v1",
+      "model": "loay/pg-ocr-shared-v1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード本文を直接取得できず、正確な収録ファイル一覧、実行手順、依存関係、対象ベンチマークの条件は未確認。OCRの品質・性能に関する数値や比較主張は独立検証されていない。",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137060415393747146"
+      ],
+      "fetched_at": "2026-12-27T18:06:55Z",
+      "path": "models/model-serving/loay-pg-ocr-shared-v1.md",
+      "summary": "PG-OCRの共有ランタイムとして、ページ単位のレイアウト処理や読み順復元、表・数式の出力部品を提供すると案内されている。個々の認識モデルと組み合わせて使う構成。機能の範囲や出力品質は独立確認していない。",
+      "purposes": [
+        "model-serving",
+        "documents"
+      ]
+    },
+    {
       "name": "Pack of Pups",
       "genre": "model-serving",
       "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
@@ -244318,6 +244821,35 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B Radiance IQ4R-V4 + DFlash2",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/davetha/Swift-Qwen4-35B-A3B-Radiance-IQ4R-V4-DFlash2",
+      "model": "davetha/Swift-Qwen4-35B-A3B-Radiance-IQ4R-V4-DFlash2",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 15,
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質評価と速度はモデルカード作者による単一環境での報告で、独立実測ではない。手元の環境での再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137051856857678142"
+      ],
+      "fetched_at": "2026-12-27T18:04:48Z",
+      "path": "models/model-serving/davetha-swift-qwen4-35b-a3b-radiance-iq4r-v4-dflash2.md",
+      "summary": "Qwen4-35B-A3Bを基にしたRadiance用のIQ4R-V4量子化コンテナで、DFlash2 drafterを統合したモデル。カードにはStock版との差分、bf16を基準にしたKL評価、実行設定ファイルとDocker起動例が掲載されています。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "ops"
       ]
     },
     {
@@ -304311,6 +304843,40 @@
       "summary": "READMEによると、職場の採用、契約、賃金、休暇、社会保険、労災、退職、解雇などについて、576件の提案を検索・閲覧できます。オンライン検索ページにはキーワード、章、証拠レベル、コストによる絞り込みがあり、オフライン版も案内されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "step.parts",
+      "genre": "other",
+      "url": "https://github.com/earthtojake/step.parts",
+      "repo": "earthtojake/step.parts",
+      "license": "MIT",
+      "stars": 491,
+      "language": "TypeScript",
+      "created": "2026-05-08",
+      "updated": "2026-12-11",
+      "forks": 65,
+      "open_issues": 2,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 8068,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "部品ファイルは第三者由来・改変・生成物を含み、リポジトリのMITライセンスがそれらの部品ファイルを再許諾するものではない。個々の部品のライセンス・帰属条件はTHIRD_PARTY_NOTICES.mdで確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131350962627649618"
+      ],
+      "fetched_at": "2026-12-27T18:13:21.774877+00:00",
+      "path": "entries/other/earthtojake-step.parts.md",
+      "summary": "CADアセンブリ、ロボット製作、電子機器レイアウト、機械試作向けのSTEP部品を検索できる。ねじ・ナット等の締結部品、押出材・ブラケット、ベアリング・歯車、開発ボード・コネクタ、サーボ・モーター等を収録。各カタログ項目はSTEPファイル、人手で作成されたメタデータ、生成プレビューを組み合わせる。公開APIで検索・絞り込",
+      "purposes": [
+        "robotics"
       ]
     },
     {
