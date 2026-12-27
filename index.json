@@ -1,5 +1,5 @@
 {
-  "count": 11440,
+  "count": 11459,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42486,6 +42486,42 @@
       ]
     },
     {
+      "name": "OpenAI ChatKit JS",
+      "genre": "agent-framework",
+      "url": "https://github.com/openai/chatkit-js",
+      "repo": "openai/chatkit-js",
+      "license": "Apache-2.0",
+      "stars": 1972,
+      "language": "TypeScript",
+      "created": "2025-10-04",
+      "updated": "2026-07-31",
+      "forks": 196,
+      "open_issues": 70,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 219,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132018144369615334"
+      ],
+      "fetched_at": "2026-12-27T05:10:55.944825+00:00",
+      "path": "entries/agent-framework/openai-chatkit-js.md",
+      "summary": "READMEでは、チャットUIのカスタマイズ、応答ストリーミング、ツールやワークフローの統合、インタラクティブなウィジェット、ファイル・画像添付、スレッドとメッセージの管理、ソース注釈とエンティティタグ付けを機能として紹介している。これらはREADMEの説明であり、ここでは独立した動作確認はしていない。",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "assistant"
+      ]
+    },
+    {
       "name": "Computer Use Sample Apps",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-cua-sample-app",
@@ -46370,6 +46406,40 @@
       ]
     },
     {
+      "name": "pi-durable-bot (Pots)",
+      "genre": "agent-framework",
+      "url": "https://github.com/Crokily/pi-durable-bot",
+      "repo": "Crokily/pi-durable-bot",
+      "license": "MIT",
+      "stars": 490,
+      "language": "TypeScript",
+      "created": "2026-10-28",
+      "updated": "2026-12-27",
+      "forks": 62,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45932,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果の記述はリポジトリ作者のREADMEに基づく。実機での動作や再現性は独立に確認していない。README抜粋には最短手順の詳細が含まれていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132007735478632486"
+      ],
+      "fetched_at": "2026-12-27T05:08:12.757712+00:00",
+      "path": "entries/agent-framework/crokily-pi-durable-bot.md",
+      "summary": "READMEでは、Slack、Discord、Telegram、Feishu/Lark、WeChatなどのチャットサービスから利用する個人向けエージェントとして紹介されています。TeamsとWhatsAppはプレビューと記載されています。AIはサブスクリプションでのサインイン、APIキー、ローカルモデルから選べると作者",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "JevRouter",
       "genre": "agent-framework",
       "url": "https://github.com/BillionsBobby/JevRouter",
@@ -46817,6 +46887,42 @@
       "summary": "LangChainのcreate_agentを使ったエージェントの作成、DuckDuckGo検索ツールと自作関数の追加、会話の記憶などを段階的に扱う。READMEには、モデルがツールを選んで呼び出し、結果を見て次の処理を決める流れの説明とコード例がある。READMEの説明に基づく内容で、実際の動作は独立検証していない。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "OpenAI ChatKit Python SDK",
+      "genre": "agent-framework",
+      "url": "https://github.com/openai/chatkit-python",
+      "repo": "openai/chatkit-python",
+      "license": "Apache-2.0",
+      "stars": 399,
+      "language": "Python",
+      "created": "2025-10-04",
+      "updated": "2026-12-02",
+      "forks": 144,
+      "open_issues": 42,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのREADME.mdは2行・77 Bytesで、説明や手順の実質的な根拠にはならない。機能・手順の記載は公式ドキュメントで確認。Quick startのインメモリStore例はプロセス終了後の永続化と添付ファイルを扱わず、公式資料は本番用途でDB-backed Storeへの置き換えを案内している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132018144369615334"
+      ],
+      "fetched_at": "2026-12-27T05:10:28.641617+00:00",
+      "path": "entries/agent-framework/openai-chatkit-python.md",
+      "summary": "ChatKitのPythonサーバー側SDK。ChatKitServerでリクエストを処理し、Storeでスレッドやメッセージを読み書きする構成を実装できる。公式Quick startにはReactのChatKit UIと接続する例、およびAgents SDKを使ってモデル応答をストリーミングする例がある。",
+      "purposes": [
+        "agent-framework",
+        "development",
+        "web-ui"
       ]
     },
     {
@@ -49637,6 +49743,41 @@
       "summary": "READMEによると、Swift 6でApple Foundation ModelsのLanguageModel、LanguageModelExecutor、@GenerableとSystem One decision modelsをつなぐブリッジです。READMEはオンデバイスCore ML、セルフホストHTTP、C",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Muse Skill Collection",
+      "genre": "agent-framework",
+      "url": "https://github.com/muse-skill-collection/muse-skills-collection",
+      "repo": "muse-skill-collection/muse-skills-collection",
+      "license": "unknown",
+      "stars": 131,
+      "language": "unknown",
+      "created": "2026-11-23",
+      "updated": "2026-11-27",
+      "forks": 24,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 8,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、各スキルのライセンスはパック内のattributionファイルに記載され、51件は出典リポジトリにライセンス表示がなかったとのことです。リポジトリ全体のライセンスは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/syexiansheng/status/2132003082838188475"
+      ],
+      "fetched_at": "2026-12-27T05:17:04.152643+00:00",
+      "path": "entries/agent-framework/muse-skill-collection-muse-skills-collection.md",
+      "summary": "READMEでは、Muse向けに293個のスキルを10のテーマ別パックにまとめたコレクションと説明されています。デザイン、マーケティング、コーディング、アート・画像・動画・音声などの用途が挙げられています。個々のスキルの機能は各フォルダーのSKILL.mdで確認する形式です。",
+      "purposes": [
+        "agent-framework",
+        "business"
       ]
     },
     {
@@ -75213,6 +75354,28 @@
       ]
     },
     {
+      "name": "Google Intelligent Eyewear review: I'm using my iPhone less",
+      "genre": "article",
+      "url": "https://www.tomsguide.com/computing/smart-glasses/google-intelligent-eyewear-review",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応条件の一部はGoogleの説明として記事に記載。使用感や録画表示の確認は著者による一日の試用報告で、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132015820163207341"
+      ],
+      "fetched_at": "2026-12-27T05:05:43.070015+00:00",
+      "path": "articles/2026-12-10-author-google-intelligent-eyewear-review-i-m-using-my-iphone-less.md",
+      "purposes": [
+        "translation",
+        "security"
+      ]
+    },
+    {
       "name": "Google Pro / Ultra 零额外付费跑 3 大开源视频模型：Colab L4 实测 LTX-2.3、MiniMax-H3 与 Wan 2.2",
       "genre": "article",
       "url": "https://x.com/i/article/2133209893603864576",
@@ -76437,6 +76600,27 @@
       "purposes": [
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "Harness, Loop and Graph: How to Build AI Agents That Actually Finish the Job",
+      "genre": "article",
+      "url": "https://x.com/i/article/2131656733340688384",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: 記事中の設計例・効果について独立した実装検証や実測は確認していない。成功例は説明用の仮想例を含み、記事の有用性や一般的な効果を実証するものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2132038061626392931"
+      ],
+      "fetched_at": "2026-12-27T05:18:08.183757+00:00",
+      "path": "articles/2026-12-12-author-harness-loop-and-graph-how-to-build-ai-agents-that-actually-finish-the-job.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -78554,6 +78738,27 @@
       "path": "articles/2026-11-05-author-independent-assessment-of-ai-r-d-acceleration-at-anthropic-in-october-2026.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "India Mutual Fund and SIF Data: API, MCP and Three Download Sites",
+      "genre": "article",
+      "url": "https://www.tigzig.com/post/india-mutual-fund-sif-data-api-mcp-download-sites-dec2026",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はデータ更新を1日3〜4回と記載する一方、API公式資料は3回と記載しており頻度が一致しない。記事の裁定取引ファンドのTER/BER比率とRegular/Directの費用差は作者による分析値で、独立再計算は未確認。TERとBERの差を取引コストに結びつける説明も記事の解釈として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/amarHarolikar/status/2131988645532065884"
+      ],
+      "fetched_at": "2026-12-27T05:11:45.642617+00:00",
+      "path": "articles/2026-12-13-author-india-mutual-fund-and-sif-data-api-mcp-and-three-download-sites.md",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -98709,6 +98914,27 @@
       "purposes": [
         "coding-agent",
         "security"
+      ]
+    },
+    {
+      "name": "What a Regular Plan Costs Extra, by Category",
+      "genre": "article",
+      "url": "https://www.tigzig.com/post/mf-regular-vs-direct-expense-gap-by-category-bigger-funds-smaller-gap-dec2026",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者による公開情報の分析結果で、独立した再計算・実測は未確認。カテゴリ区分は著者独自のまとめで、加重平均には2026年9月四半期のRegular plan平均資産を使用。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/amarHarolikar/status/2131988645532065884"
+      ],
+      "fetched_at": "2026-12-27T05:11:59.811696+00:00",
+      "path": "articles/2026-12-06-author-what-a-regular-plan-costs-extra-by-category.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -129183,6 +129409,40 @@
       ]
     },
     {
+      "name": "Howaboua Agent Stuff",
+      "genre": "coding-agent",
+      "url": "https://github.com/IgorWarzocha/howaboua-agent-stuff",
+      "repo": "IgorWarzocha/howaboua-agent-stuff",
+      "license": "MIT",
+      "stars": 454,
+      "language": "TypeScript",
+      "created": "2026-05-28",
+      "updated": "2026-12-27",
+      "forks": 53,
+      "open_issues": 18,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 527537,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPiパッケージがローカルの権限で動くため、導入前にソースを読むよう案内している。各パッケージの個別要件・利用条件はディレクトリごとの資料で確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132007735478632486"
+      ],
+      "fetched_at": "2026-12-27T05:08:17.347274+00:00",
+      "path": "entries/coding-agent/igorwarzocha-howaboua-agent-stuff.md",
+      "summary": "Pi向けに、Codex/OpenAIモデル連携、ブラウザー操作、エージェント協調、音声通話・ディクテーション、MCP、サンドボックスなどを追加する拡張・スキルを提供する。READMEにはHerdrアプリ、MCPツール、Discord・WhatsApp連携アプリ、Cursorプラグインも掲載されている。機能の説明はREA",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "gbro-series-vocab",
       "genre": "coding-agent",
       "url": "https://github.com/pyang5166/gbro-series-vocab",
@@ -130800,6 +131060,40 @@
       "purposes": [
         "coding-agent",
         "language"
+      ]
+    },
+    {
+      "name": "pi-guardrails",
+      "genre": "coding-agent",
+      "url": "https://github.com/aliou/pi-guardrails",
+      "repo": "aliou/pi-guardrails",
+      "license": "unknown",
+      "stars": 327,
+      "language": "TypeScript",
+      "created": "2026-02-18",
+      "updated": "2026-12-16",
+      "forks": 45,
+      "open_issues": 12,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 62,
+      "size_kb": 608,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はGuardrailsがサンドボックスではなく、安全性を保証しないと明記しています。ルールの追加・保守が必要です。READMEの機能説明に対する独立した動作検証は行っていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132007735478632486"
+      ],
+      "fetched_at": "2026-12-27T05:08:39.627042+00:00",
+      "path": "entries/coding-agent/aliou-pi-guardrails.md",
+      "summary": "READMEによると、Pi拡張4種を収録。guardrailsは保護対象ファイルのポリシーや設定、path-accessはワークスペース外のパスへの読み書き、permission-gateは危険なBashコマンドの検出と許可・拒否を扱います。herdrはHerdrのPi連携が有効な場合に承認待ちを通知します。コマンド置",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -135668,6 +135962,40 @@
       ]
     },
     {
+      "name": "Landstrip",
+      "genre": "coding-agent",
+      "url": "https://github.com/landstrip/landstrip",
+      "repo": "landstrip/landstrip",
+      "license": "unknown",
+      "stars": 107,
+      "language": "Rust",
+      "created": "2026-06-01",
+      "updated": "2026-12-26",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22029,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLandstripをexperimentalと明記し、信頼できないコードには追加の隔離境界を推奨しています。シールドを指定しないrunはアクセス規則を強制しません。ライセンス欄の計測値はunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132007735478632486"
+      ],
+      "fetched_at": "2026-12-27T05:08:44.207997+00:00",
+      "path": "entries/coding-agent/landstrip-landstrip.md",
+      "summary": "コマンドのファイル・ネットワークアクセスをポリシーで設定し、Linuxのcontainer/machine、macOSのseatbelt、Windowsのappcontainer/restricted-userシールドで適用する。CLIのほかNode.js API、Varlink、PiおよびOpenCode向け拡張がR",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "design-anti-slop",
       "genre": "coding-agent",
       "url": "https://github.com/prathameshagrawal/design-anti-slop",
@@ -136486,6 +136814,41 @@
       ]
     },
     {
+      "name": "Ling-Harness",
+      "genre": "coding-agent",
+      "url": "https://github.com/inclusionAI/Ling-Harness",
+      "repo": "inclusionAI/Ling-Harness",
+      "license": "MIT",
+      "stars": 83,
+      "language": "TypeScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 12,
+      "open_issues": 2,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 4581,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136858659955380391"
+      ],
+      "fetched_at": "2026-12-27T05:04:51.775075+00:00",
+      "path": "entries/coding-agent/inclusionai-ling-harness.md",
+      "summary": "ターミナル上で対話しながら、モデルにファイルの読み書き・編集・コマンド実行を行わせるコーディングエージェント。長時間の作業向けに、出力の異常検知と復旧、作業手順のガイド、コンテキスト圧縮、コマンド実行時のタイムアウトや作業ディレクトリの扱いなどを組み込むとREADMEは説明しています。これらの機能の実用性や効果は独立に",
+      "purposes": [
+        "coding-agent",
+        "system"
+      ]
+    },
+    {
       "name": "Pi Coding Agent Action",
       "genre": "coding-agent",
       "url": "https://github.com/shaftoe/pi-coding-agent-action",
@@ -136803,6 +137166,41 @@
         "development",
         "ops",
         "security"
+      ]
+    },
+    {
+      "name": "pi-cowboy",
+      "genre": "coding-agent",
+      "url": "https://github.com/electric-dragon-80000v/pi-cowboy",
+      "repo": "electric-dragon-80000v/pi-cowboy",
+      "license": "MIT",
+      "stars": 75,
+      "language": "TypeScript",
+      "created": "2026-10-06",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 27961,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132007735478632486"
+      ],
+      "fetched_at": "2026-12-27T05:09:15.550559+00:00",
+      "path": "entries/coding-agent/electric-dragon-80000v-pi-cowboy.md",
+      "summary": "Piから大きな作業を複数の小さなタスクに分け、バックグラウンドエージェントへ並列に委任できます。各エージェントは個別のターミナルペインと copy-on-write Git worktree で動作し、作業状況の確認や介入、完了後の報告確認、ブランチのマージ、後片付けができます。READMEではPi、Claude Co",
+      "purposes": [
+        "coding-agent",
+        "system"
       ]
     },
     {
@@ -147583,6 +147981,28 @@
         "language",
         "development",
         "model-design"
+      ]
+    },
+    {
+      "name": "Anatomy",
+      "genre": "coding-agent",
+      "url": "https://skills.wheresryan.sh/anatomy",
+      "pricing": "free",
+      "pricing_detail": "公式ページとREADMEに購入条件や料金の記載なし。GitHub上で公開され、MITライセンスと記載。実行に使うエージェント等の料金はこの配布物の料金情報として確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Stanllll6o/status/2124569938451112074"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/coding-agent/skills.wheresryan.sh-anatomy.md",
+      "summary": "技術的な考え方を、仕組み自体が概念を表すインタラクティブなアイソメ図として説明するためのエージェントスキル。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -168036,6 +168456,28 @@
       ]
     },
     {
+      "name": "How to Turn GPT-6.3 Astra Into a 24/7 Autonomous Trader",
+      "genre": "finance-quant",
+      "url": "https://x.com/i/article/2131676933641347072",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「自律型トレーダー」「ヘッジファンド級」などの成果表現は著者の主張で、記事内に独立検証された取引実績は確認できない。バックテストや検証基準を記載していることは、将来の利益や実運用での有効性を保証しない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131955175426548146"
+      ],
+      "fetched_at": "2026-12-27T05:04:33.167423+00:00",
+      "path": "articles/2026-12-12-author-how-to-turn-gpt-6.3-astra-into-a-24-7-autonomous-trader.md",
+      "purposes": [
+        "finance-quant",
+        "assistant"
+      ]
+    },
+    {
       "name": "Jev Ledger",
       "genre": "finance-quant",
       "url": "https://github.com/kayyoo-naru/jev-ledger",
@@ -168482,6 +168924,27 @@
       ],
       "fetched_at": "2026-12-24T07:13:25.732020+00:00",
       "path": "articles/2026-11-18-author-were-these-uk-value-stocks-a-good-place-to-shelter-from-the-ai-meltdown-checking-b0f408f6b9.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "Why Arbitrage Funds Have the Highest Total Expense Ratio",
+      "genre": "finance-quant",
+      "url": "https://www.tigzig.com/post/mf-arbitrage-funds-highest-total-expense-ratio-trading-churn-dec2026",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TERがBERの5.5倍（裁定取引ファンド）・他ファンドでは1.4倍という比率や、取引コストとの関連づけは記事著者の分析として掲載されている。今回、集計値を独立に再計算したり、リンク先の方法論・検証資料を照合したりしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/amarHarolikar/status/2131988645532065884"
+      ],
+      "fetched_at": "2026-12-27T05:11:58.682736+00:00",
+      "path": "articles/2026-12-12-author-why-arbitrage-funds-have-the-highest-total-expense-ratio.md",
       "purposes": [
         "finance-quant"
       ]
@@ -171946,6 +172409,40 @@
       "fetched_at": "2026-12-22T07:47:44.826295+00:00",
       "path": "entries/image-gen/kwaimmu-kwaimind.md",
       "summary": "READMEによると、背景置換、バーチャル試着、商品画像への訴求点表示、商品画像のテキスト編集などの画像編集を対象とする推論コードを提供する。E-com Benchでは11種類・1,100件の画像編集タスクを扱うと説明されている。性能結果はREADME記載の評価条件に基づく著者側の報告であり、ここでは独立に検証していな",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Nano Banana - Gemini CLI Extension",
+      "genre": "image-gen",
+      "url": "https://github.com/gemini-cli-extensions/nanobanana",
+      "repo": "gemini-cli-extensions/nanobanana",
+      "license": "Apache-2.0",
+      "stars": 1156,
+      "language": "TypeScript",
+      "created": "2025-09-19",
+      "updated": "2026-06-25",
+      "forks": 140,
+      "open_issues": 52,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 124,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は「Gemini 4」「Nano Banana 3」と紹介していますが、対象リポジトリのREADMEはNano Banana 2を既定とし、gemini-3.1-flash-image-preview、gemini-3-pro-image-preview、gemini-2.5-flash-imageを対応モデルとして記載しています。 投稿文は「Gemini 4」「Nano Banana 3」と紹介していますが、READMEではNano Banana 2（gemini-3.1-flash-image-preview）がv1.0.11以降の既定モデルとされ、対応モデルはgemini-3.1-flash-image-preview、gemini-3-pro-image-preview、gemini-2.5-flash-imageです。投稿のモデル名とREADMEの対応状況は一致しません。API利用料金や利用枠は添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mr_mofun/status/2132000187380109607"
+      ],
+      "fetched_at": "2026-12-27T05:08:01.186658+00:00",
+      "path": "entries/image-gen/gemini-cli-extensions-nanobanana.md",
+      "summary": "Gemini CLIから画像生成、既存画像の編集、写真の復元を行う拡張です。READMEには、アイコン、シームレスパターン、画像ストーリー、図表の生成コマンドも掲載されています。",
       "purposes": [
         "image-gen"
       ]
@@ -251662,6 +252159,42 @@
       ]
     },
     {
+      "name": "Edit Banana",
+      "genre": "other",
+      "url": "https://github.com/BIT-DataLab/Edit-Banana",
+      "repo": "BIT-DataLab/Edit-Banana",
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "created": "2026-01-16",
+      "updated": "2026-11-20",
+      "forks": 355,
+      "open_issues": 38,
+      "commit_cadence": "monthly",
+      "size_kb": 88099,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはGitHub版がWebサービスより遅れていると明記している。README内の効果説明・デモは作者側の説明で、独立した実機検証ではない。",
+      "stars": 5520,
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2132038061626392931"
+      ],
+      "fetched_at": "2026-12-27T05:16:13.196266+00:00",
+      "path": "entries/other/bit-datalab-edit-banana.md",
+      "summary": "画像（PNG/JPG/BMP/TIFF/WebP）から、個別に編集できるDrawIO XMLを生成するツール。READMEではSAM 3による図表要素のセグメンテーション、マルチモーダルLLMによる抽出、OCRと数式認識を組み合わせる構成を説明している。",
+      "purposes": [
+        "language",
+        "vision",
+        "documents"
+      ]
+    },
+    {
       "name": "Observable Plot",
       "genre": "other",
       "url": "https://github.com/observablehq/plot",
@@ -311360,6 +311893,43 @@
         "prompting",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "Awesome Image & Video Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/ai-boost/awesome-image-video-prompts",
+      "repo": "ai-boost/awesome-image-video-prompts",
+      "license": "GPL-3.0",
+      "stars": 3763,
+      "language": "Python",
+      "created": "2023-11-09",
+      "updated": "2026-12-25",
+      "forks": 274,
+      "open_issues": 8,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 87,
+      "size_kb": 247902,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文の提示範囲で確認。依存関係と実行条件はREADMEに記載がなく不明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2132038061626392931"
+      ],
+      "fetched_at": "2026-12-27T05:17:07.721920+00:00",
+      "path": "entries/prompt-design/ai-boost-awesome-image-video-prompts.md",
+      "summary": "READMEによると、主要なAI画像・動画モデル向けのコピー可能なプロンプトを、生成結果と出典リンク付きで掲載。動画編集用のエージェントレシピも案内している。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "agent"
       ]
     },
     {
