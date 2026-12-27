@@ -1,5 +1,5 @@
 {
-  "count": 11329,
+  "count": 11351,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33209,6 +33209,42 @@
       ]
     },
     {
+      "name": "ChatDev 2.0 (DevAll)",
+      "genre": "agent-framework",
+      "url": "https://github.com/OpenBMB/ChatDev",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文は実行手順の途中で終わっているため、ChatDev 2.0の起動方法は確認できていない。",
+      "repo": "OpenBMB/ChatDev",
+      "stars": 35013,
+      "forks": 4378,
+      "open_issues": 139,
+      "size_kb": 391601,
+      "language": "Python",
+      "created": "2023-08-28",
+      "updated": "2026-11-06",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136937849090200040"
+      ],
+      "fetched_at": "2026-12-27T03:32:13.175466+00:00",
+      "path": "entries/agent-framework/openbmb-chatdev.md",
+      "summary": "READMEによると、ChatDev 2.0 (DevAll) は、設定を通じてカスタムのマルチエージェントシステムを構築・実行するゼロコードのオーケストレーションプラットフォーム。データ可視化、3D生成、深層調査などのシナリオを例に挙げている。これらはREADMEに記載された用途であり、個別の出力品質や実用性は確認し",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "data"
+      ]
+    },
+    {
       "name": "AionUi",
       "genre": "agent-framework",
       "url": "https://github.com/iOfficeAI/AionUi",
@@ -33980,6 +34016,43 @@
         "business",
         "productivity",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Microsoft Semantic Kernel",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはSemantic KernelをMicrosoft Agent Frameworkの後継元として案内しています。READMEの記載ではAgent Framework 1.0が提供済みですが、Semantic Kernelの今後の保守・サポート状況はこの資料だけでは確定できません。",
+      "repo": "microsoft/semantic-kernel",
+      "stars": 28918,
+      "forks": 4940,
+      "open_issues": 492,
+      "size_kb": 108416,
+      "language": "C#",
+      "created": "2023-02-27",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 51,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136937849090200040"
+      ],
+      "fetched_at": "2026-12-27T03:32:26.242801+00:00",
+      "path": "entries/agent-framework/microsoft-semantic-kernel.md",
+      "summary": "公式READMEによると、モデル非依存のSDKとしてAIエージェントやマルチエージェントシステムの構築・調整・デプロイに使えます。プラグイン、メモリ、計画機能、複数エージェントの協調、ベクトルDB連携、テキスト・画像・音声入力などが機能として紹介されています。これらはREADMEの説明であり、個別環境での動作や効果は確",
+      "purposes": [
+        "agent-framework",
+        "tts-audio",
+        "development",
+        "ops"
       ]
     },
     {
@@ -52813,6 +52886,40 @@
       ]
     },
     {
+      "name": "Muse-app",
+      "genre": "agent-framework",
+      "url": "https://github.com/DaBinBinah/Muse-app",
+      "repo": "DaBinBinah/Muse-app",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "復旧時間、ログイン手順、微信クライアントの機能、定時タスクの挙動はREADME中の作者の説明で、独立した動作確認は未実施。詳細手順と依存パッケージはREADME本文では確認できず、記載されているSKILL.md等の内容も未確認。微信およびMuseの利用条件への適合性は不明。",
+      "stars": 18,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 37,
+      "language": "Shell",
+      "created": "2026-09-27",
+      "updated": "2026-09-28",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2136831141978226964"
+      ],
+      "fetched_at": "2026-12-27T03:27:39.702582+00:00",
+      "path": "entries/agent-framework/dabinbinah-muse-app.md",
+      "summary": "作者は、MuseのLinuxサンドボックスで微信を常時稼働させ、再構築後にキャッシュ済みのインストーラーと依存パッケージから復旧する仕組みを説明している。READMEでは、プロセス監視と外部の定時確認を組み合わせ、微信のログイン状態データには触れない設計としている。作者の報告では、プロセス停止時は約1分、サンドボックス",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Paper Demo Agent",
       "genre": "agent-framework",
       "url": "https://github.com/wshuai190/PaperDemoAgent",
@@ -55205,6 +55312,40 @@
       ]
     },
     {
+      "name": "Switchboard",
+      "genre": "agent-framework",
+      "url": "https://github.com/gauravlahoti/Switchboard",
+      "repo": "gauravlahoti/Switchboard",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 16558,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能やコスト上の説明は作者による説明で、独立した実機検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124495691871379821"
+      ],
+      "fetched_at": "2026-12-27T03:33:20.872534+00:00",
+      "path": "entries/agent-framework/gauravlahoti-switchboard.md",
+      "summary": "JevでIT依頼の判定、権限・範囲の確認、ルーティングを行い、推論が必要と判断された場合にGeminiへ処理を渡す構成。書き込み系ツールの実行前には追加のJev判定を行い、高リスク操作は承認待ちにする。これらはREADMEの説明であり、独立検証済みの結果ではない。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Vers Burst SDKs",
       "genre": "agent-framework",
       "url": "https://github.com/hdresearch/vers-burst-sdk",
@@ -56176,6 +56317,42 @@
       "purposes": [
         "agent-framework",
         "data"
+      ]
+    },
+    {
+      "name": "Sift",
+      "genre": "agent-framework",
+      "url": "https://github.com/nihirdhamecha/sift",
+      "repo": "nihirdhamecha/sift",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 1366,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124495691871379821"
+      ],
+      "fetched_at": "2026-12-27T03:34:02.480487+00:00",
+      "path": "entries/agent-framework/nihirdhamecha-sift.md",
+      "summary": "履歴書PDFと求人要件を入力し、Jevで候補者ごとの適合スコア、判定、必須要件のチェックを生成する。ブラウザー上では候補者名を伏せたIDで結果を表示し、確認操作後に名前を表示できる。READMEにはWeb UIとコマンドラインの両方が説明されている。",
+      "purposes": [
+        "agent-framework",
+        "documents",
+        "web-ui"
       ]
     },
     {
@@ -59878,6 +60055,28 @@
       "path": "articles/2026-12-21-author-ai-windows-os-kora.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI時代の最低限セキュリティ",
+      "genre": "article",
+      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AWS Systems Managerのjust-in-time node accessは、公式資料上では有効化後30日間の無料期間を経て課金される。料金額や記事記載のVPS比「数倍」はこの記事・確認資料から独立には確定できない。記事はTailscaleやAWSの設定例・実行結果を示さず、著者もセキュリティ専門家ではないと明記しているため、個別環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yomi_se_teiten/status/2132001424246796667"
+      ],
+      "fetched_at": "2026-12-27T03:30:58.923557+00:00",
+      "path": "articles/2026-12-11-author-ai-574e333f57d8a3cd.md",
+      "purposes": [
+        "security",
+        "agent"
       ]
     },
     {
@@ -89277,6 +89476,28 @@
       ]
     },
     {
+      "name": "Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2132006399488253965",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実測は著者の環境（Windows、RTX 5060 Ti 16GB×2、Ollama 0.40.22）で各プロンプト1回の簡易測定。独立した再現確認はない。SSD初期化は選択したディスクのデータを消去し得るため、記事もディスク番号と容量の確認を案内している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132006399488253965"
+      ],
+      "fetched_at": "2026-12-27T03:29:31.037391+00:00",
+      "path": "articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "Qwen4-Max now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
@@ -89923,6 +90144,29 @@
       "path": "articles/2026-12-19-author-reduce-your-ai-spend-and-accelerate-coding-agent-development-with-spanner-graph.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "ReflectScene：MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.23845v1",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と評価値は論文著者の報告であり、独立した再現・実用検証は未確認。論文記載の実装条件は2×RTX 5090 GPUなどで、一般的なゲーム制作環境への適用性やBlenderでの利用手順は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124525813441736761"
+      ],
+      "fetched_at": "2026-12-27T03:27:33.355387+00:00",
+      "path": "articles/2026-11-18-author-reflectscene-mllm-guided-closed-loop-diffusion-for-3d-indoor-scene-generation.md",
+      "purposes": [
+        "3d-motion",
+        "model-design",
+        "assets"
       ]
     },
     {
@@ -90975,6 +91219,26 @@
       "path": "articles/2026-12-15-author-sakana-ai-sakana-code-fugu-max-v2.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Sakana AIシンポジウム開催レポート：世界モデル・LLM・AIサイエンティスト・Physical AI",
+      "genre": "article",
+      "url": "https://sakana.ai/symposium-2026/",
+      "published": "2026-11-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2124525565000716327"
+      ],
+      "fetched_at": "2026-12-27T03:33:02.561825+00:00",
+      "path": "articles/2026-11-02-author-sakana-ai-llm-ai-physical-ai.md",
+      "purposes": [
+        "language",
+        "media"
       ]
     },
     {
@@ -137656,6 +137920,38 @@
       ]
     },
     {
+      "name": "Git Ontology Agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/gogoymh/git-ontology-agent",
+      "repo": "gogoymh/git-ontology-agent",
+      "license": "MIT",
+      "stars": 41,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-12-27",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23598,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124495691871379821"
+      ],
+      "fetched_at": "2026-12-27T03:33:48.022592+00:00",
+      "path": "entries/coding-agent/gogoymh-git-ontology-agent.md",
+      "summary": "READMEでは、依頼ごとにGitブランチを作り、作業中の依頼への補足や訂正なら依存する主張・作業を再処理し、独立した依頼は別ブランチで扱う設計を説明している。途中経過の回答、完了後にmainへマージした最終回答、各結果の依頼元の追跡も説明されている。これらはREADMEに記載された機能説明で、独立した実機検証を示すも",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Save My Astra",
       "genre": "coding-agent",
       "url": "https://github.com/fengxiaohu/save-my-astra",
@@ -149179,6 +149475,40 @@
       ]
     },
     {
+      "name": "jev-gate",
+      "genre": "coding-agent",
+      "url": "https://github.com/Akkshar/jev-gate",
+      "repo": "Akkshar/jev-gate",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 52,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能・挙動はREADMEにある作者の説明で、独立した実機検証はしていません。提供されたREADMEは末尾が途中で切れているため、セットアップ手順や全依存条件は確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124495691871379821"
+      ],
+      "fetched_at": "2026-12-27T03:33:29.108068+00:00",
+      "path": "entries/coding-agent/akkshar-jev-gate.md",
+      "summary": "Claude CodeのPreToolUseフックとしてBashとPowerShellのコマンドをリスク判定し、条件に応じてaskまたはdenyに振り分ける。READMEでは、正規表現による安全コマンド判定・危険コマンド拒否、モデルによる判定、unrunを使ったスナップショット、承認履歴の学習、ローカル分類器の学習と推",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "jev-router",
       "genre": "coding-agent",
       "url": "https://github.com/phoem/jev-router",
@@ -154584,6 +154914,41 @@
       "summary": "Grok Botのルーチンを、実際の過去事例、PASS/FAIL形式の採点基準、保留ケースを使って評価する方法とサンプルを提供する。変更を一度に一つにして、変更前後のケース・保留ケースの得点を比較する構成。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "pdf-math-formula-ocr",
+      "genre": "eval",
+      "url": "https://github.com/wqx11235/pdf-math-formula-ocr",
+      "repo": "wqx11235/pdf-math-formula-ocr",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 1090,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された精度・速度・ハードウェア別の数値は作者による本機実測または推定で、独立検証は未確認です。閾値の大規模な人工真値データによる校正も未実施とREADMEに記載されています。再現性や利用環境での実用性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124495691871379821"
+      ],
+      "fetched_at": "2026-12-27T03:34:12.163983+00:00",
+      "path": "entries/eval/wqx11235-pdf-math-formula-ocr.md",
+      "summary": "スキャンPDFをページ画像にし、MiniCPM-OCRで本文・表・数式を解析してMarkdownとLaTeXを生成します。数式ブロックはxelatexで再レンダリングし、Jevで採点して、低スコアなどの確認対象を振り分けます。READMEは、復核が数式を自動修正するのではなく、確認用の信号を出すものと説明しています。",
+      "purposes": [
+        "eval",
+        "documents"
       ]
     },
     {
@@ -231018,6 +231383,40 @@
       ]
     },
     {
+      "name": "Biome",
+      "genre": "other",
+      "url": "https://github.com/biomejs/biome",
+      "repo": "biomejs/biome",
+      "license": "Apache-2.0",
+      "stars": 26570,
+      "language": "Rust",
+      "created": "2023-07-27",
+      "updated": "2026-12-26",
+      "forks": 1438,
+      "open_issues": 580,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 315348,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136895822306394406"
+      ],
+      "fetched_at": "2026-12-27T03:31:17.179063+00:00",
+      "path": "entries/other/biomejs-biome.md",
+      "summary": "JavaScript、TypeScript、JSX、JSON、CSS、GraphQL、HTML、Markdown、YAML、SCSSを整形・lintできる。READMEでは750超のルール、詳細な診断、エディタ内での利用を説明している。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "GrapesJS",
       "genre": "other",
       "url": "https://github.com/GrapesJS/grapesjs",
@@ -253323,6 +253722,40 @@
       ]
     },
     {
+      "name": "OpenRewrite",
+      "genre": "other",
+      "url": "https://github.com/openrewrite/rewrite",
+      "repo": "openrewrite/rewrite",
+      "license": "Apache-2.0",
+      "stars": 4053,
+      "language": "Java",
+      "created": "2020-05-12",
+      "updated": "2026-12-27",
+      "forks": 632,
+      "open_issues": 329,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 199022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、フレームワーク、パーサー、レシピは階層型ライセンスモデルで提供される。追加言語向けのパーサーと基本レシピにはModerne Source Available License、独自レシピには商用ライセンスが必要な場合がある。個別コンポーネントの利用条件はライセンス資料で確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136895822306394406"
+      ],
+      "fetched_at": "2026-12-27T03:31:19.758746+00:00",
+      "path": "entries/other/openrewrite-rewrite.md",
+      "summary": "ソースコード向けの自動リファクタリングエコシステム。一般的なフレームワーク移行、セキュリティ修正、スタイル統一などのレシピを実行でき、レシピのカスタマイズや独自作成も可能。READMEはJava、Kotlin、Groovy、JavaScript/TypeScript、Python、C#向けのパーサーと基本レシピに言及し",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "GNM",
       "genre": "other",
       "url": "https://github.com/google/GNM",
@@ -259773,6 +260206,41 @@
         "automation",
         "data",
         "system"
+      ]
+    },
+    {
+      "name": "Excalibur",
+      "genre": "other",
+      "url": "https://github.com/excaliburjs/Excalibur",
+      "repo": "excaliburjs/Excalibur",
+      "license": "BSD-2-Clause",
+      "language": "TypeScript",
+      "created": "2013-01-05",
+      "updated": "2026-12-26",
+      "forks": 248,
+      "open_issues": 68,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 653085,
+      "archived": false,
+      "stars": 2402,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124518012053037557"
+      ],
+      "fetched_at": "2026-12-27T03:25:00.573084+00:00",
+      "path": "entries/other/excaliburjs-excalibur.md",
+      "summary": "公式READMEによると、ExcaliburはHTML5 Canvasで2Dゲームを作るためのTypeScript製ゲームエンジンです。エンジンの定型コードやクロスプラットフォーム向けの対応を担い、必要な範囲で利用できます。",
+      "purposes": [
+        "game",
+        "web-ui"
       ]
     },
     {
@@ -294313,6 +294781,40 @@
       ]
     },
     {
+      "name": "PanGaussian",
+      "genre": "other",
+      "url": "https://github.com/alibaba-damo-academy/PanGaussian",
+      "repo": "alibaba-damo-academy/PanGaussian",
+      "license": "unknown",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 60,
+      "size_kb": 121894,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス情報はunknown。素材・コードの利用条件は確認できていない。READMEに記載された手順の実機での再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2132007617233129475"
+      ],
+      "fetched_at": "2026-12-27T03:28:51.572100+00:00",
+      "path": "entries/other/alibaba-damo-academy-pangaussian.md",
+      "summary": "公式READMEによると、登録済みカメラビュー間で2Dマスクを関連付け、凍結したGaussian point cloud上でオブジェクトとパーツの階層を学習する。デスクトップエディタでは、ビュー間で同じ3D点を選択し、画像平面上で移動、全ビューから削除、編集後のシーン全体または選択オブジェクトをPLYとして保存できる。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ProMatte",
       "genre": "other",
       "url": "https://github.com/scornik/ProMatte",
@@ -303060,6 +303562,35 @@
       ]
     },
     {
+      "name": "LingSante-3.1-flash",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "model": "inclusionAI/LingSante-3.1-flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や他モデルとの比較は配布者が報告したもので、独立実測として確認していない。モデルカードは研究・評価用途に限定し、医療機器ではなく、診断・処方・治療の独立した根拠にしないよう明記。長文脈対応も関連情報の完全な取得を保証しない。",
+      "downloads": 4912,
+      "likes": 236,
+      "created": "2026-11-19",
+      "updated": "2026-12-11",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124525702943027347"
+      ],
+      "fetched_at": "2026-12-27T03:27:01Z",
+      "path": "models/other/inclusionai-lingsante-3.1-flash.md",
+      "summary": "公式モデルカードでは、複雑な医療推論、医療文献の分析・エビデンス統合、医療文書の分析、構造化情報抽出、検索拡張医療アプリケーション、ツール利用エージェントの研究・評価を用途として挙げている。モデルカード記載の性能・能力は配布者の説明であり、臨床上の有効性を示すものではない。",
+      "purposes": [
+        "agent",
+        "rag",
+        "science"
+      ]
+    },
+    {
       "name": "LongCat-2.5",
       "genre": "other",
       "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
@@ -305939,6 +306470,33 @@
       "summary": "観測データ解析用のPythonコードを生成する天文学特化モデル。配布者は外部実行環境と組み合わせたコード実行・修正を説明している。Astro2Method-50では43/50、86.0%、36.7秒と報告。Sentinel-2 EO OSCDでは基盤モデル94.4%に対し37.5%と報告され、他分野への適用には注意が必",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "model": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "license": "apache-2.0",
+      "downloads": 439,
+      "likes": 51,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は配布元の自己申告。評価手順や独立検証はこのページから確認できず、実用時の性能は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/27_bishal/status/2137020663366029380"
+      ],
+      "fetched_at": "2026-12-27T03:28:58.560189+00:00",
+      "path": "models/other/inclusionai-uni-merge-qwen3.5-0.8b-domainmix-16in1.md",
+      "summary": "配布元は、Qwen3.5-0.8Bを基盤に、LLMと画像対応モデルを含む16個の専門モデルを統合したチェックポイントとして公開しています。配布元記載の評価では、MMLUは3.86から52.84、GSM8Kは0から48.98。これらは配布者の報告値で、独立実測ではありません。",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -314724,6 +315282,41 @@
       ]
     },
     {
+      "name": "LanceDB",
+      "genre": "rag",
+      "url": "https://github.com/lancedb/lancedb",
+      "repo": "lancedb/lancedb",
+      "license": "Apache-2.0",
+      "stars": 12151,
+      "language": "Rust",
+      "created": "2023-02-28",
+      "updated": "2026-12-27",
+      "forks": 1321,
+      "open_issues": 753,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 91252,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136840207328506265"
+      ],
+      "fetched_at": "2026-12-27T03:25:51.422443+00:00",
+      "path": "entries/rag/lancedb-lancedb.md",
+      "summary": "画像・動画・音声・テキスト・埋め込みとメタデータをバージョン管理されたテーブルに格納し、ベクトル検索、全文検索、ハイブリッド検索をSQLフィルターと組み合わせられるとREADMEに記載されています。",
+      "purposes": [
+        "rag",
+        "data"
+      ]
+    },
+    {
       "name": "Production Agentic RAG Course",
       "genre": "rag",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
@@ -315083,6 +315676,40 @@
       "purposes": [
         "rag",
         "data"
+      ]
+    },
+    {
+      "name": "Vespa",
+      "genre": "rag",
+      "url": "https://github.com/vespa-engine/vespa",
+      "repo": "vespa-engine/vespa",
+      "license": "Apache-2.0",
+      "stars": 7227,
+      "language": "Java",
+      "created": "2016-06-03",
+      "updated": "2026-12-27",
+      "forks": 756,
+      "open_issues": 291,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 510090,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136840207328506265"
+      ],
+      "fetched_at": "2026-12-27T03:24:43.871623+00:00",
+      "path": "entries/rag/vespa-engine-vespa.md",
+      "summary": "公式READMEでは、検索・推薦・パーソナライズの用途で、ベクトル、テンソル、テキスト、構造化データを扱い、機械学習モデルの評価、データの整理・集約、結果の返却を行うプラットフォームと説明されています。",
+      "purposes": [
+        "rag"
       ]
     },
     {
@@ -320432,6 +321059,41 @@
       "summary": "音声と話し方を選び、台本から音声を生成・再生・WAV形式で保存できる。Python、TypeScript、C#、Java、Go、Ruby、cURLのコード例も表示できる。",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Mimvox",
+      "genre": "tts-audio",
+      "url": "https://github.com/tarpetos/mimvox",
+      "repo": "tarpetos/mimvox",
+      "license": "unknown",
+      "stars": 2780,
+      "language": "Rust",
+      "created": "2026-11-12",
+      "updated": "2026-12-26",
+      "forks": 299,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 726934,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるPDF/EPUBの取り込み、MCP連携、動画翻訳と音声差し替えについては、確認できたREADME本文に具体的な説明がありません。対応は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131998552679178649"
+      ],
+      "fetched_at": "2026-12-27T03:32:21.565408+00:00",
+      "path": "entries/tts-audio/tarpetos-mimvox.md",
+      "summary": "録音済み音声を読み込むか、短い案内文をマイクで読むことで声のモデルを作り、テキストを入力してその声で読み上げるデスクトップアプリ。READMEは70言語のテキスト入力に対応すると説明しています。音声作成や翻訳・吹き替え機能についての説明もありますが、性能や効果は作者の説明であり、独立した実測結果ではありません。",
+      "purposes": [
+        "tts-audio",
+        "translation"
       ]
     },
     {
@@ -339975,6 +340637,41 @@
       "purposes": [
         "video-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "muse-digital-human",
+      "genre": "video-gen",
+      "url": "https://github.com/towardsyoung/muse-digital-human",
+      "repo": "towardsyoung/muse-digital-human",
+      "license": "unknown",
+      "stars": 45,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの効果比較と実測結果は作者の記載であり、独立検証は未確認。READMEにはライセンス情報がなく、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2136796753034883459"
+      ],
+      "fetched_at": "2026-12-27T03:28:14.667791+00:00",
+      "path": "entries/video-gen/towardsyoung-muse-digital-human.md",
+      "summary": "READMEによると、Meta Muse内で単独人物の複数区間の口播動画を制作するSkill。人物画像と台詞を入力し、分鏡案、動画生成、区間ごとの検査、接合チェック、色調整と連結を行う手順が示されている。READMEは、同一画像による区間アンカー、音声条件の固定、台詞の逐字検証、抽帧・接合確認、Lab 3D LUTによ",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
