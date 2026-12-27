@@ -1,5 +1,5 @@
 {
-  "count": 12374,
+  "count": 12389,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14584,6 +14584,42 @@
       ]
     },
     {
+      "name": "DreamPhysics",
+      "genre": "3d-motion",
+      "url": "https://github.com/tyhuang0428/DreamPhysics",
+      "repo": "tyhuang0428/DreamPhysics",
+      "license": "unknown",
+      "stars": 235,
+      "language": "Python",
+      "created": "2024-04-26",
+      "updated": "2024-06-07",
+      "forks": 10,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8996,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応範囲を柔軟体の衝突・回転とヤング率の最適化に限定し、物理特性の変化に伴うシミュレーションの不安定さを挙げています。ライセンスはリポジトリのREADMEで確認できず、measuredでもunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137126347562455145"
+      ],
+      "fetched_at": "2026-12-27T16:37:56.435128+00:00",
+      "path": "entries/3d-motion/tyhuang0428-dreamphysics.md",
+      "summary": "既存の3D Gaussianモデルの物理パラメータを、動画拡散モデルの事前分布を使って最適化するデモです。READMEはテキストから動画を生成するModelScopeと、画像から動画を生成するStable Video Diffusionを使う実行方法を示しています。最適化対象はヤング率（E）です。",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "model-design"
+      ]
+    },
+    {
       "name": "banana3-3d-poster",
       "genre": "3d-motion",
       "url": "https://github.com/maobao-ai/banana3-3d-poster",
@@ -20936,6 +20972,42 @@
         "3d-motion",
         "development",
         "animation"
+      ]
+    },
+    {
+      "name": "WonderPlay",
+      "genre": "3d-motion",
+      "url": "https://github.com/kyleleey/WonderPlay",
+      "repo": "kyleleey/WonderPlay",
+      "license": "unknown",
+      "stars": 40,
+      "language": "Python",
+      "created": "2026-03-03",
+      "updated": "2026-03-03",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 165907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動作要件と対応例はREADME記載の範囲。READMEではCUDA対応GPUと80GBのGPUメモリを要求し、実行例はveniceの1件のみとしている。紹介されている他の素材・動作への適用や実用性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137118796179775673"
+      ],
+      "fetched_at": "2026-12-27T16:38:04.683429+00:00",
+      "path": "entries/3d-motion/kyleleey-wonderplay.md",
+      "summary": "単一画像からシーンを再構成し、物理シミュレーションで粗い3Dダイナミクスを計算した後、その結果を条件として動画生成モデルで動きの見た目を細かくし、動的3Dシーンを生成する構成。READMEは布、砂、雪、液体、煙、弾性体、剛体などを対象例として挙げている。これらの機能・対象はREADMEに記載された著者側の説明で、独立し",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "science"
       ]
     },
     {
@@ -83715,6 +83787,29 @@
       ]
     },
     {
+      "name": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "genre": "article",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事はOpenAIによる自社システムの説明であり、記載された性能や精度は独立検証されていない。記事の手順を他環境で再現できるかも未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xClaudAI/status/2124939605090680892"
+      ],
+      "fetched_at": "2026-12-27T16:42:05.344224+00:00",
+      "path": "articles/2026-11-19-author-how-openai-s-performance-factory-keeps-chatgpt-fast.md",
+      "purposes": [
+        "assistant",
+        "coding-agent",
+        "ops"
+      ]
+    },
+    {
       "name": "How Security Teams Are Getting Hours Back With the GitGuardian MCP Server",
       "genre": "article",
       "url": "https://dev.to/gitguardian/how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server-13pc",
@@ -102033,6 +102128,27 @@
       ]
     },
     {
+      "name": "Some weird things about chips: part 1",
+      "genre": "article",
+      "url": "https://promontorylabs.com/blog/chips-1/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が引用するプロファイル、リポジトリ内文書、スナップショットの全てを独立に検証したものではない。特にホスト名からの所在地推定と、他社を含む「十数社」への一般化は記事著者の推論・主張として扱う。輸出規制違反や意図的な偽装を独立に確認したものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131386837428244513"
+      ],
+      "fetched_at": "2026-12-27T16:47:33.747112+00:00",
+      "path": "articles/2026-12-09-author-some-weird-things-about-chips-part-1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Sound System Card",
       "genre": "article",
       "url": "https://deploymentsafety.openai.com/sound",
@@ -106342,6 +106458,28 @@
         "training",
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Unsloth公式ガイド：GGUFのLoRA学習とRAM・SSDオフロード",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "8GB VRAMでのQwen4-35B-A3B UD-Q4_K_XLについて、ガイドはシステムRAM 32GB以上を条件として挙げている。記載された性能・互換性はUnslothの説明および測定結果であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ItsmeAjayKV/status/2131412291983970447"
+      ],
+      "fetched_at": "2026-12-27T16:36:20.034683+00:00",
+      "path": "articles/2026-12-10-author-unsloth-gguf-lora-ram-ssd.md",
+      "purposes": [
+        "model-serving",
+        "training"
       ]
     },
     {
@@ -128160,6 +128298,41 @@
       ]
     },
     {
+      "name": "Expo Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/expo/skills",
+      "repo": "expo/skills",
+      "license": "MIT",
+      "stars": 4472,
+      "language": "Python",
+      "created": "2025-11-30",
+      "updated": "2026-12-18",
+      "forks": 306,
+      "open_issues": 105,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 49,
+      "size_kb": 4742,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2124963950039093260"
+      ],
+      "fetched_at": "2026-12-27T16:36:51.053058+00:00",
+      "path": "entries/coding-agent/expo-skills.md",
+      "summary": "Expo SDK・React Nativeの開発、デプロイ、アップグレード、デバッグについて、AIエージェントがタスクに応じたスキルを選び、Expo APIやワークフロー、iOS・Android上の制約を参照できます。READMEによると、Expo MCP Serverは最新ドキュメントの参照、互換性のある依存関係のイ",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "development",
+        "ops"
+      ]
+    },
+    {
       "name": "赛博算命 Skill",
       "genre": "coding-agent",
       "url": "https://github.com/jinchenma94/bazi-skill",
@@ -142643,6 +142816,40 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Ant Design CLI",
+      "genre": "coding-agent",
+      "url": "https://github.com/ant-design/ant-design-cli",
+      "repo": "ant-design/ant-design-cli",
+      "license": "MIT",
+      "stars": 279,
+      "language": "TypeScript",
+      "created": "2026-03-16",
+      "updated": "2026-12-25",
+      "forks": 21,
+      "open_issues": 2,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 33737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載された10万超のStar、6.0時点の貢献者数・PR数・npm公開数はAnt Design本体の情報で、対象リポジトリの実績ではない。CLIのREADMEは対応言語を英語・中国語と記載しているが、日本語対応の記載は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131385898789113867"
+      ],
+      "fetched_at": "2026-12-27T16:43:37.895739+00:00",
+      "path": "entries/coding-agent/ant-design-ant-design-cli.md",
+      "summary": "公式READMEによると、antd v3/v4/v5/v6のコンポーネント情報をローカルデータから照会できる。コマンドにはコンポーネント一覧・props・ドキュメント・デモ・Design Token・バージョン間API差分がある。プロジェクト解析、非推奨APIやアクセシビリティ等のlint、バージョン移行チェックリスト",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -161478,6 +161685,34 @@
       ]
     },
     {
+      "name": "Granite 4.1 3B weight-edited GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/mradermacher/granite-4.1-3b-weight-edited-GGUF",
+      "model": "mradermacher/granite-4.1-3b-weight-edited-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1746,
+      "likes": 0,
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MBPP+の改善値などはモデル作者の記載した評価結果で、独立した再測定ではない。作者の記載では対象はPythonの特定プロンプト形式で、プログラムのロジック改善は対象外。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131396587045654994"
+      ],
+      "fetched_at": "2026-12-27T16:44:46Z",
+      "path": "models/coding-agent/mradermacher-granite-4.1-3b-weight-edited-gguf.md",
+      "summary": "IBM Granite 4.1 3Bをベースに、テストコード中の呼び出し名に合わせてPython関数名を出力しやすくする重み編集版。配布対象はmradermacherによるGGUF量子化モデル。元モデルカードの評価では、MBPP+のpass@1が60.6%から68.0%、HumanEval+は75.6%のまま、別由来の",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
+      ]
+    },
+    {
       "name": "Grok Bot for Engineering",
       "genre": "coding-agent",
       "url": "https://x.com/lingxi/status/2094493172516966781",
@@ -163798,6 +164033,34 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "granite-4.1-3b-weight-edited",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/zzzmahesh/granite-4.1-3b-weight-edited",
+      "model": "zzzmahesh/granite-4.1-3b-weight-edited",
+      "license": "apache-2.0",
+      "downloads": 96,
+      "likes": 0,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MBPP+とHumanEval+は失敗類型の選定時に複数回参照されており、400問の結果は配布者自身が単独では確立した結果でないと説明している。効果の対象はテスト呼び出しがあり関数シグネチャがないPythonプロンプト形式に限られ、他言語と推論形式は未評価。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131396587045654994"
+      ],
+      "fetched_at": "2026-12-27T16:45:24Z",
+      "path": "models/coding-agent/zzzmahesh-granite-4.1-3b-weight-edited.md",
+      "summary": "Pythonコード生成で、テスト呼び出しが指定する関数名と生成コードの関数名が食い違う失敗を減らすことを狙った重み編集済みモデル。配布者の評価ではMBPP+のpass@1は60.6%から68.0%に上昇し、HumanEval+は75.6%で変化なし。評価条件はbfloat16・CPU・greedy decoding・最",
+      "purposes": [
+        "coding-agent",
+        "model-design"
       ]
     },
     {
@@ -166435,6 +166698,43 @@
       "summary": "READMEによると、Git差分から認証情報の混入、危険なワークフロー設定、未固定のAction、テスト削除などを検出する。Markdown、JSON、SARIFを出力できる。終了コードは閾値未満で0、入力・解析エラーで1、閾値以上の検出で2。検出結果は候補としてレビューが必要。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "gBench",
+      "genre": "eval",
+      "url": "https://github.com/google-deepmind/gbench",
+      "repo": "google-deepmind/gbench",
+      "license": "Apache-2.0",
+      "stars": 361,
+      "language": "Python",
+      "created": "2026-10-30",
+      "updated": "2026-12-27",
+      "forks": 67,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14906,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はGolden Setを16件と説明しているが、公式READMEでは合計49件で、16件はAPI契約トラック、33件は能力トラックとされる。 投稿の「86套学术基准」という固定件数は確認できたREADME本文では裏付けられない。投稿の「Golden Set 16項」は全体件数ではなく、README上のAPI契約トラック16件を指す。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124952632980840798"
+      ],
+      "fetched_at": "2026-12-27T16:46:09.256325+00:00",
+      "path": "entries/eval/google-deepmind-gbench.md",
+      "summary": "LLM/VLMのサービング性能とモデル能力を評価する。READMEでは能力評価を学術・領域別評価、Golden Setスモークテスト、エージェント品質評価の3層として説明している。Golden Setは合計49件で、能力トラック33件とAPI契約トラック16件。OpenAI互換の/v1サーバーをリモート指定でき、REA",
+      "purposes": [
+        "eval",
+        "agent",
+        "language",
+        "vision"
       ]
     },
     {
@@ -199532,6 +199832,41 @@
       ]
     },
     {
+      "name": "plinkfx",
+      "genre": "link-asset",
+      "url": "https://github.com/maximilianfeix/plinkfx",
+      "repo": "maximilianfeix/plinkfx",
+      "license": "unknown",
+      "stars": 181,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-10",
+      "forks": 21,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 41913,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは効果音についてCC0と記載していますが、リポジトリ自体のソフトウェアライセンスは取得情報上unknownです。READMEの記述に基づく登録で、実機での動作は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2131454058032718057"
+      ],
+      "fetched_at": "2026-12-27T16:36:06.817318+00:00",
+      "path": "entries/link-asset/maximilianfeix-plinkfx.md",
+      "summary": "READMEによると、ゲーム向け効果音303種をコードから再生でき、音量・速度・パン・遅延・バリエーションを指定できます。ループ再生、同時発音数や連続再生の制御、自作音のパラメーター指定にも対応すると説明されています。WAV/OGGへの書き出しと、Godot・Unity・Phaserなどで音声ファイルを使う手順も掲載さ",
+      "purposes": [
+        "assets",
+        "game"
+      ]
+    },
+    {
       "name": "Awesome Grok Bot",
       "genre": "link-asset",
       "url": "https://github.com/ZeroPointRepo/awesome-grok-bot",
@@ -214779,6 +215114,41 @@
         "mcp-server",
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "Aura Autopilot",
+      "genre": "mcp-server",
+      "url": "https://github.com/ramenvr/autopilot",
+      "repo": "ramenvr/autopilot",
+      "license": "Apache-2.0",
+      "stars": 974,
+      "language": "Python",
+      "created": "2026-10-30",
+      "updated": "2026-12-22",
+      "forks": 91,
+      "open_issues": 12,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 7744,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2131454058032718057"
+      ],
+      "fetched_at": "2026-12-27T16:35:16.070226+00:00",
+      "path": "entries/mcp-server/ramenvr-autopilot.md",
+      "summary": "ゲームのレベル探索、テスト、動作検証、目標達成を、プロンプトに基づいて実行しレポートを生成する仕組みです。READMEでは、実行時にゲームのソースを読み、PIEウィンドウを起動してプレイすると説明しています。Claude CodeまたはCodexからMCPサーバー経由でも利用できます。これらの機能説明は公式README",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
       ]
     },
     {
@@ -292170,6 +292540,40 @@
       ]
     },
     {
+      "name": "Klippain",
+      "genre": "other",
+      "url": "https://github.com/Frix-x/klippain",
+      "repo": "Frix-x/klippain",
+      "license": "GPL-3.0",
+      "stars": 1213,
+      "language": "Shell",
+      "created": "2021-04-14",
+      "updated": "2026-12-27",
+      "forks": 278,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 17498,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応機種についてREADMEは動作報告として記載しており、独立した実機検証は確認していない。詳細な機能説明・設定手順はREADMEからリンクされた別資料にあるが、今回は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131398371755864536"
+      ],
+      "fetched_at": "2026-12-27T16:37:20.723829+00:00",
+      "path": "entries/other/frix-x-klippain.md",
+      "summary": "READMEは、適応型ベッドメッシュ、プリンター用キャリブレーション、自動Input Shaperワークフロー、振動測定用マクロとスクリプトを機能として挙げている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Support Fins",
       "genre": "other",
       "url": "https://github.com/gittrahan/support-fins",
@@ -302800,6 +303204,42 @@
       ]
     },
     {
+      "name": "TRELLIS Studio",
+      "genre": "other",
+      "url": "https://github.com/yoslo59/TRELLIS-Studio",
+      "repo": "yoslo59/TRELLIS-Studio",
+      "license": "MIT",
+      "stars": 466,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-18",
+      "forks": 50,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 83144,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿抜粋にはTRELLIS Studioの名称や対応するリンクがなく、投稿内の20件のどの項目を指すかは確認できない。README記載の機能・デモは作者側の説明で、独立した動作確認ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2131454058032718057"
+      ],
+      "fetched_at": "2026-12-27T16:35:17.021353+00:00",
+      "path": "entries/other/yoslo59-trellis-studio.md",
+      "summary": "READMEによると、参照画像からテクスチャ付きのキャラクター、プロップ、建築物などの3D素材を生成し、形状やマテリアルを調整して、ヒューマノイドやクリーチャーにリグを設定できる。Blender、Unity、Unreal Engineへの書き出しを案内している。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
+      ]
+    },
+    {
       "name": "Zigzag",
       "genre": "other",
       "url": "https://github.com/ZigaoWang/zigzag",
@@ -311093,6 +311533,41 @@
       "summary": "文字列内のアクセント付き文字を、対応するアクセントなしASCII文字に変換します。アクセント付き文字の有無を判定するhasメソッドと、変換関数の別名であるremoveメソッドもREADMEに記載されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Hullyeah",
+      "genre": "other",
+      "url": "https://github.com/wrong-nebula/hullyeah",
+      "repo": "wrong-nebula/hullyeah",
+      "license": "unknown",
+      "stars": 169,
+      "language": "Rust",
+      "created": "2026-12-03",
+      "updated": "2026-12-21",
+      "forks": 22,
+      "open_issues": 8,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 6488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能や性能値は作者側の説明で、独立検証は確認できていません。ライセンスはリポジトリ情報でunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131388543713017940"
+      ],
+      "fetched_at": "2026-12-27T16:38:42.582761+00:00",
+      "path": "entries/other/wrong-nebula-hullyeah.md",
+      "summary": "READMEは、GLB・OBJ・STLなどのメッシュを処理し、watertight化、ポリゴン削減、UV展開、PBRテクスチャのベイク、衝突形状生成、慣性計算、MuJoCo MJCF・URDF・OpenUSD Physics形式への出力を挙げています。CLI、MCPサーバー、npm/WASMの提供も記載されています。こ",
+      "purposes": [
+        "assets",
+        "mcp-server"
       ]
     },
     {
