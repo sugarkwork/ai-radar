@@ -1,5 +1,5 @@
 {
-  "count": 11698,
+  "count": 11726,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22410,6 +22410,40 @@
       ]
     },
     {
+      "name": "VITRO",
+      "genre": "3d-motion",
+      "url": "https://github.com/Sytwu/VITRO",
+      "repo": "Sytwu/VITRO",
+      "license": "Apache-2.0",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-11",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 168240,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・品質改善は著者の報告で、独立検証されていない。実用上の再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131797981061943494"
+      ],
+      "fetched_at": "2026-12-27T08:25:01.189670+00:00",
+      "path": "entries/3d-motion/sytwu-vitro.md",
+      "summary": "写真から、ガラス容器や樹脂に封入された物体を屈折込みで再構成し、容器と媒体を分けた物体単体の3D Gaussiansを生成する。READMEは394 FPS、実写7対象で最良ベースライン比のChamfer距離半減、実写でRVHとRef-IDUにより霞みを約3分の2低減したと報告している。これらは著者の説明で、独立測定で",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Video-to-3D-Mocap Studio",
       "genre": "3d-motion",
       "url": "https://github.com/cg960/video-to-3d-mocap",
@@ -22614,6 +22648,42 @@
       "summary": "公式READMEによると、Blueprintの型付きノードとFeatherScriptを切り替えてゲーム処理を記述できる。Play中に実行経路、変数、物理状態を確認できる。編集可能なPlatformerテンプレートには移動する雲やチェックポイントが含まれる。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Frozen Battle",
+      "genre": "3d-motion",
+      "url": "https://github.com/millZach/frozen-battle",
+      "repo": "millZach/frozen-battle",
+      "license": "unknown",
+      "stars": 20,
+      "language": "JavaScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 3536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のライブ再生速度やレンダー所要時間は作者の報告であり、独立した実測ではありません。音声素材・完成映像はMITライセンスの対象外です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131781124040864167"
+      ],
+      "fetched_at": "2026-12-27T08:27:40.282008+00:00",
+      "path": "entries/3d-motion/millzach-frozen-battle.md",
+      "summary": "Three.jsで45秒のSF映像をコードから構築・再生・レンダーする。READMEによると、艦船、惑星、リング、炎、破片、照明は読み込み時にコードで生成され、3Dモデルやテクスチャは使わない。映像は時刻の関数として構成され、任意のフレームを単独・任意順で描画できる。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "graphics"
       ]
     },
     {
@@ -30069,6 +30139,28 @@
       "summary": "Microsoftのモデルカードと公式リポジトリは、単一画像からメトリック深度マップ、3Dポイントマップ、法線マップ、カメラ視野角を推定すると説明している。公式リポジトリでは出力にカメラ内部パラメータと有効画素マスクも含まれる。これらは公式資料の機能説明であり、本登録で実機検証した結果ではない。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.10066",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された手法・評価結果であり、利用者による実用性や再現性の独立確認は未確認（unverified）。評価値は著者らの実験条件に基づく報告。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131781123709505887"
+      ],
+      "fetched_at": "2026-12-27T08:34:28.927117+00:00",
+      "path": "articles/2026-12-06-author-motif-motion-trajectory-and-identity-factorization-for-multi-subject-video-gener.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -42584,6 +42676,42 @@
       "summary": "READMEによると、DGMは自身のコードを反復的に変更し、各変更をコーディングベンチマークで評価するシステムです。READMEにはSWE-benchとPolyglotの評価環境に関する準備手順もあります。",
       "purposes": [
         "agent-framework",
+        "eval"
+      ]
+    },
+    {
+      "name": "Awesome Autoresearch",
+      "genre": "agent-framework",
+      "url": "https://github.com/webfuse-com/awesome-autoresearch",
+      "repo": "webfuse-com/awesome-autoresearch",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各項目の説明は一覧の記載であり、個別プロジェクトの現状や説明内容は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2629,
+      "forks": 210,
+      "open_issues": 14,
+      "size_kb": 89,
+      "language": "unknown",
+      "created": "2026-03-20",
+      "updated": "2026-09-21",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131774829657301083"
+      ],
+      "fetched_at": "2026-12-27T08:28:29.060331+00:00",
+      "path": "entries/agent-framework/webfuse-com-awesome-autoresearch.md",
+      "summary": "autoresearchに触発された汎用派生プロジェクト、研究エージェント、プラットフォーム移植、分野別の適用例、評価・ベンチマークを一覧できる。READMEにはClaude Code、Codex、Gemini CLI向けなどの項目も掲載されている。個々の項目の機能説明は一覧の記載で、独立確認はしていない。",
+      "purposes": [
+        "agent-framework",
+        "coding-agent",
         "eval"
       ]
     },
@@ -66797,6 +66925,27 @@
       ]
     },
     {
+      "name": "Business Today: Careem launches AskCareem AI agent",
+      "genre": "article",
+      "url": "https://www.businesstoday.in/amp/technology/story/careem-launches-askcareem-ai-agent-shifts-from-everything-app-to-everything-agent-572244-2026-12-09",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ提供地域、対応言語、機能、利用条件は記事の記述に基づく。Careemの一次資料による独立確認は未実施。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:28.173421+00:00",
+      "path": "articles/2026-12-09-author-business-today-careem-launches-askcareem-ai-agent.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "ByteDanceらのAxion 1.0、エージェント学習を3段階に簡素化する研究",
       "genre": "article",
       "url": "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/",
@@ -68057,6 +68206,27 @@
       "purposes": [
         "3d-motion",
         "video-gen"
+      ]
+    },
+    {
+      "name": "Canal-AR: Rappi lanza LINA, un agente de IA gratuito para que los restaurantes gestionen menús y campañas",
+      "genre": "article",
+      "url": "https://www.canal-ar.com.ar/34722-Rappi-lanza-LINA-un-agente-de-IA-gratuito-para-que-los-restaurantes-gestionen-menus-y-campanas.html",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メニュー更新が約15分で完了すること、75%の自動解決率、満足度4.3/5はRappiが示す数値で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:20:58.575362+00:00",
+      "path": "articles/2026-12-09-author-canal-ar-rappi-lanza-lina-un-agente-de-ia-gratuito-para-que-los-restaurantes-ges.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -72474,6 +72644,48 @@
       ]
     },
     {
+      "name": "Digital Dubai’s 'AI Connect' initiative establishes institutional model for empowering work teams to lead AI-driven transformation",
+      "genre": "article",
+      "url": "https://www.wam.ae/en/article/c3p58pr-digital-dubai%E2%80%99s-ai-connect-initiative-establishes",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はDigital Dubaiの発表内容を伝えるもので、記載された導入実績・効果は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:46.059699+00:00",
+      "path": "articles/2026-12-11-author-digital-dubai-s-ai-connect-initiative-establishes-institutional-model-for-empowe.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
+      "name": "Digital Dubai’s “AI Connect” Initiative Establishes an Institutional Model for Empowering Work Teams to Lead AI-Driven Transformation",
+      "genre": "article",
+      "url": "https://www.digitaldubai.ae/newsroom/news/digital-dubai-s-ai-connect-initiative-establishes-an-institutional-model-for-empowering-work-teams-to-lead-ai-driven-transformation",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、導入済みソリューション数、効果の数値はDigital Dubaiによる説明。独立した検証や実用性の評価は確認していない。記事は具体的な実装手順や各段階の技術仕様までは示していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:48.627636+00:00",
+      "path": "articles/2026-12-11-author-digital-dubai-s-ai-connect-initiative-establishes-an-institutional-model-for-emp.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Ding Dong Merrily AI: Six Questions to Ask Before Signing Off a Christmas Ad",
       "genre": "article",
       "url": "https://videoweek.com/2026/12/17/ding-dong-merrily-ai-six-questions-to-ask-before-signing-off-a-christmas-ad/",
@@ -72908,6 +73120,27 @@
       "purposes": [
         "hardware",
         "model-design"
+      ]
+    },
+    {
+      "name": "EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction",
+      "genre": "article",
+      "url": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "地域での提供状況や40超の対応言語、承認・データ保護の説明は記事内の記載またはMeta幹部の説明に基づく。今回確認したMeta公式資料はMuseの機能や安全策の一部を説明しているが、湾岸地域の提供条件を同じ範囲で独立に照合できていない。記事中の安全性・プライバシーに関する説明は実効性の独立検証を示すものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:16.172760+00:00",
+      "path": "articles/2026-12-10-author-exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -77452,6 +77685,27 @@
       ]
     },
     {
+      "name": "Grafana LabsのO11y-1 FlashとGavel-1発表",
+      "genre": "article",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・費用・速度の数値はGrafana Labsの発表に記載された評価結果。O11y-1 Flashの比較は同社が示す公開ベンチマーク上の結果、Gavel-1の比較は同社内テストであり、独立した再現確認はしていない。実用環境での効果や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:22:11.928314+00:00",
+      "path": "articles/2026-12-10-author-grafana-labs-o11y-1-flash-gavel-1.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Grand Theft Auto 6 - Xbox Series X|S Versions Finally Revealed - DF Tech Review",
       "genre": "article",
       "url": "https://www.youtube.com/watch?v=F3lxGD8HX2k",
@@ -80929,6 +81183,26 @@
       ]
     },
     {
+      "name": "Introducing Grafana O11y-1 Flash, an open-weight model for observability",
+      "genre": "article",
+      "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:22:05.748685+00:00",
+      "path": "articles/2026-12-10-author-introducing-grafana-o11y-1-flash-an-open-weight-model-for-observability.md",
+      "purposes": [
+        "ops",
+        "agent"
+      ]
+    },
+    {
       "name": "Introducing Grok Bot 1.0",
       "genre": "article",
       "url": "https://x.ai/news/grok-bot-1-0",
@@ -82672,6 +82946,28 @@
       "path": "articles/2026-11-19-author-lift-lifting-language-controlled-image-fusion-to-free-viewpoint-3d-scenes.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "LINAによるRappi加盟店のメニュー変更・運営業務の自動化",
+      "genre": "article",
+      "url": "https://t21.pe/lina-automatiza-cambios-menu-tareas-operativas-rappi",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自動解決率75%、顧客満足度4.3/5、メニュー更新が約15分で完了するという数値は記事中のRappi側の説明で、独立検証は確認できていない。対象地域、利用条件、各操作の詳細手順も記事には記載されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:00.524141+00:00",
+      "path": "articles/2026-12-10-author-lina-rappi.md",
+      "purposes": [
+        "automation",
+        "agent"
       ]
     },
     {
@@ -95217,6 +95513,27 @@
       ]
     },
     {
+      "name": "Sharjah launches seven digital projects, including AI plant diagnosis and lost-property matching",
+      "genre": "article",
+      "url": "https://cm.sharjah24.ae/en/Articles/2026/12/09/AL011",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各サービスの精度、利用条件、効果は記事中で独立検証されていない。記事が説明する機能・運用として記載し、実測結果とは扱わない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:54.678480+00:00",
+      "path": "articles/2026-12-09-author-sharjah-launches-seven-digital-projects-including-ai-plant-diagnosis-and-lost-pr.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Shifter Quantization: Compact Representations for Native Integer Computation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.33080",
@@ -105161,6 +105478,27 @@
       ]
     },
     {
+      "name": "シャルジャ、GITEXでAI関連を含む7つのデジタルサービスを発表",
+      "genre": "article",
+      "url": "https://www.wam.ae/en/article/c3nydug-sharjah-launches-gitex-solutions-including-robotic",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各サービスの機能・導入状況はWAMの記事による報道内容であり、独立した性能評価や実運用の検証結果は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:54.912389+00:00",
+      "path": "articles/2026-12-09-author-gitex-ai-7.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較",
       "genre": "article",
       "url": "https://prod.transcripts.cnn.com/show/fzgps/date/2025-07-13/segment/01",
@@ -105925,6 +106263,27 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "メリーランド州知事室：AI関連サイバーインシデントを受けた非常事態宣言",
+      "genre": "article",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIツールを使った脅威アクターがシステムの弱点を発見・悪用しているという説明は州知事室の発表内容であり、この資料単独では攻撃手法やAIの関与を独立に検証できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:20:35.472304+00:00",
+      "path": "articles/2026-12-11-author-ai-09b4228bbe0231ff.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -107559,6 +107918,27 @@
       "path": "articles/2026-12-15-author-ai-engine.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "复旦大学中国研究院发布《AI与公共交通：平台技术赋能行业转型》调研报告",
+      "genre": "article",
+      "url": "https://cifu.fudan.edu.cn/4d/af/c412a806319/page.htm",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は調査報告の概要と研究院による紹介。記載された運行実績・効果は報告内の主張として扱い、独立した実測結果とは区別する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:13.257712+00:00",
+      "path": "articles/2026-12-10-author-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -123319,6 +123699,42 @@
       "summary": "READMEでは、Agentが参照資料とスクリプトを使い、ネットワーク出口やDNS、IPv4/IPv6、ファイアウォールを含む利用環境の確認・準備を支援すると説明している。Mac、Windows、VM、VPSの経路案内、403/429/529エラーや資格情報の診断、SSH転送やBBRの調整手順も案内する。これらはREA",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "SkillUI",
+      "genre": "coding-agent",
+      "url": "https://github.com/amaancoderx/npxskillui",
+      "repo": "amaancoderx/npxskillui",
+      "license": "unknown",
+      "stars": 2560,
+      "language": "TypeScript",
+      "created": "2026-04-14",
+      "updated": "2026-12-01",
+      "forks": 266,
+      "open_issues": 8,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 302,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内でバージョン情報に不整合があります。Package Infoでは最新1.3.4の最終更新を2026年4月10日とする一方、Version Historyでは1.3.4を5月8日公開と記載しています。機能や抽出結果の精度はREADME記載に基づき、独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124734186418295254"
+      ],
+      "fetched_at": "2026-12-27T08:28:14.637453+00:00",
+      "path": "entries/coding-agent/amaancoderx-npxskillui.md",
+      "summary": "READMEによると、URL、公開Gitリポジトリ、ローカルコードベースを解析して、色・タイポグラフィ・余白・コンポーネント等のデザイン情報を抽出し、Claude Codeが読み込むCLAUDE.md、SKILL.mdなどを生成するCLI。通常モードは静的解析、ultraモードはPlaywrightを使ったスクリーンシ",
+      "purposes": [
+        "coding-agent",
+        "agent-framework",
+        "development"
       ]
     },
     {
@@ -160425,6 +160841,35 @@
       ]
     },
     {
+      "name": "Gavel-1 Nano",
+      "genre": "eval",
+      "url": "https://huggingface.co/grafanalabs/gavel-1-nano",
+      "model": "grafanalabs/gavel-1-nano",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Grafana JudgeBenchは非公開の合成セッションによるGrafana Labs内の評価で、公式記載では不良セッション354件中161件（45%）をpass判定した。実利用データでの性能は未確認で、合否ゲートではなく確認対象の仕分けに使うよう案内されている。",
+      "downloads": 317,
+      "likes": 10,
+      "created": "2026-11-25",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:23:12Z",
+      "path": "models/eval/grafanalabs-gavel-1-nano.md",
+      "summary": "記録済みのエージェントセッション（ユーザー依頼、エージェントの発言、ツール呼び出しと結果）を読み、依頼どおりに作業したかをfail・partial・passそれぞれの確率で採点する。文章生成やツール実行、セッション外の事実確認は行わず、記録された証拠を判定する。",
+      "purposes": [
+        "eval",
+        "agent",
+        "writing"
+      ]
+    },
+    {
       "name": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.29253",
@@ -160441,6 +160886,34 @@
       "path": "articles/2026-12-17-author-generative-verification-of-evolving-code-states-for-early-feedback-and-rl-reward.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Grafana Gavel-1 Flash",
+      "genre": "eval",
+      "url": "https://huggingface.co/grafanalabs/gavel-1-flash",
+      "model": "grafanalabs/gavel-1-flash",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードによると、学習・ベンチマークはほぼ英語のテキストセッションで行われている。日本語を含む他言語での性能は確認できない。確率は利用者のトラフィック向けに校正されておらず、失敗の見逃しや正常セッションの誤判定も報告されているため、単独の合否ゲートとして使わないよう案内されている。",
+      "downloads": 443,
+      "likes": 15,
+      "created": "2026-11-25",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:22:15.989740+00:00",
+      "path": "models/eval/grafanalabs-gavel-1-flash.md",
+      "summary": "AIエージェントの会話・ツール呼び出し・結果を含むセッションを入力し、エージェントがユーザーの依頼を達成したかをfail／partial／passの各確率で採点する。文章を生成せず、セッション内に記録された証拠だけを判定する。",
+      "purposes": [
+        "eval",
+        "agent"
       ]
     },
     {
@@ -161424,6 +161897,35 @@
       ]
     },
     {
+      "name": "Valo-1-Kajo",
+      "genre": "eval",
+      "url": "https://huggingface.co/Kipina/Valo-1-Kajo",
+      "model": "Kipina/Valo-1-Kajo",
+      "license": "apache-2.0",
+      "downloads": 289,
+      "likes": 2,
+      "created": "2026-12-11",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは英語のみ対応と記載し、出力は短く一貫しないことが多く、事実として扱わないよう注意している。投稿の「5億トークンを8分で学習」「RTX 5060 Ti 1枚」はモデルカード上の作者の報告であり、独立実測ではない。投稿の「1日に何十回も実験できる」は一般化できる実測根拠を確認できないため、掲載情報としては扱わない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131775583788896571"
+      ],
+      "fetched_at": "2026-12-27T08:28:18.155095+00:00",
+      "path": "models/eval/kipina-valo-1-kajo.md",
+      "summary": "Transformersで読み込み、テキスト生成に利用できる。モデルカードの例では入力「Plants need water and」に対し、最大3トークンを決定的に生成する。モデルカード記載のゼロショット評価値はHellaSwag 27.91、ARC-Easy 30.51、ARC-Challenge 22.87、PIQ",
+      "purposes": [
+        "eval",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Vercel AI Gatewayでraven-1を期間限定無料提供",
       "genre": "eval",
       "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
@@ -161769,6 +162271,31 @@
         "eval",
         "language",
         "writing"
+      ]
+    },
+    {
+      "name": "pplx-decider-flash-v1.2 for AMD Ryzen AI NPU",
+      "genre": "eval",
+      "url": "https://huggingface.co/Tomoali/pplx-decider-flash-v1.2-ryzen-ai-npu",
+      "model": "Tomoali/pplx-decider-flash-v1.2-ryzen-ai-npu",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-12",
+      "updated": "2026-12-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131760232783024516"
+      ],
+      "fetched_at": "2026-12-27T08:33:15.016275+00:00",
+      "path": "models/eval/tomoali-pplx-decider-flash-v1.2-ryzen-ai-npu.md",
+      "summary": "モデルカードの説明では、画像やテキストに関する選択式、Yes/No、スコア形式の質問に回答するPerplexityの4B decision modelを、AMD Ryzen AI NPU（XDNA 2）で実行できる。これは非公式変換版。",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -197508,6 +198035,30 @@
       ]
     },
     {
+      "name": "华润赢 · 翻墙应用商店",
+      "genre": "link-service",
+      "url": "https://huarun.win/",
+      "pricing": "unknown",
+      "pricing_detail": "サイト自体の料金は確認できず。掲載アプリには無料・有料の両方がある。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は「ネット上のVPNをほぼ網羅」「歴史や動作原理を詳述」と述べているが、網羅性と解説内容は確認できていない。掲載内容は各アプリの公式ページ等を参照したディレクトリであり、個別の公式配布元で安全性・最新版を確認するようサイトも案内している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131799491045179651"
+      ],
+      "fetched_at": "2026-12-27T08:23:56Z",
+      "path": "links/link-service/huarun.win.md",
+      "summary": "VPN・プロキシ関連アプリや設定資料を探し、種類、対応プラットフォーム、コード状態、価格などで絞り込むためのディレクトリ。",
+      "purposes": [
+        "network"
+      ]
+    },
+    {
       "name": "教辅百宝箱｜在线练习纸与课堂工具",
       "genre": "link-service",
       "url": "https://edu.zmpai.com/all-tools",
@@ -218011,6 +218562,41 @@
       ]
     },
     {
+      "name": "Awesome Free AI APIs 中文版",
+      "genre": "model-serving",
+      "url": "https://github.com/GreatSawyer/awesome-free-ai-apis-zh",
+      "repo": "GreatSawyer/awesome-free-ai-apis-zh",
+      "license": "unknown",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 583,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "89社・458モデル・無料枠、利用上限、登録条件、フェイルオーバー機能などはREADMEの記載。今回確認できた資料は添付READMEのみで、各提供者の公式条件やルーターの動作は未確認。READMEは別リポジトリの非公式翻訳と説明しており、この候補リポジトリ固有のライセンスは取得済み情報では不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131779937694888292"
+      ],
+      "fetched_at": "2026-12-27T08:27:57.669910+00:00",
+      "path": "entries/model-serving/greatsawyer-awesome-free-ai-apis-zh.md",
+      "summary": "READMEは、無料AI APIの提供者とモデルの一覧、各提供者の無料枠・限度・登録条件・base URL・モデルID・curl/Python/Claude Codeの設定例を掲載すると説明している。また、429エラー時に提供者を切り替えるルーターを案内している。これらの掲載内容や機能はREADMEの説明であり、個別の",
+      "purposes": [
+        "model-serving",
+        "coding-agent"
+      ]
+    },
+    {
       "type": "repo",
       "name": "Tokenomos",
       "genre": "model-serving",
@@ -226357,6 +226943,36 @@
       "summary": "Arete-27BのGGUF量子化ファイルを配布するリポジトリ。READMEにはllama.cppやOllamaなどを使う例がある。モデルの用途と評価はNous Researchの元モデルカードに記載されている作者側の説明・報告。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "O11y-1 Flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/grafanalabs/o11y-1-flash",
+      "model": "grafanalabs/o11y-1-flash",
+      "license": "apache-2.0",
+      "downloads": 887,
+      "likes": 47,
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価スコアは配布者が記載した3試行の結果で、比較対象と推論プロバイダー・サービング設定が異なる比較を含む。一般的な優位性や再現性を示す独立検証ではない。必要なVRAM量や推論コストはモデルカードに明記されていない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131895387321725357"
+      ],
+      "fetched_at": "2026-12-27T08:21:59.528925+00:00",
+      "path": "models/model-serving/grafanalabs-o11y-1-flash.md",
+      "summary": "Grafanaのダッシュボード作成・変更、クエリ作成、メトリクス・ログ・トレースを横断したインシデント調査など、観測性エージェントでの利用を想定した27Bの視覚言語モデル。Grafana MCP Serverなどのツールをエージェント環境から利用する設計。モデル自身の出力には誤ったクエリや根拠のない推論があり得るため、",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "mcp-server",
+        "language"
       ]
     },
     {
@@ -269012,6 +269628,40 @@
       ]
     },
     {
+      "name": "Luciole",
+      "genre": "other",
+      "url": "https://github.com/noctalia-dev/luciole",
+      "repo": "noctalia-dev/luciole",
+      "license": "MIT",
+      "stars": 2223,
+      "language": "C++",
+      "created": "2026-10-29",
+      "updated": "2026-12-27",
+      "forks": 106,
+      "open_issues": 165,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17660,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131776093136855100"
+      ],
+      "fetched_at": "2026-12-27T08:32:31.763793+00:00",
+      "path": "entries/other/noctalia-dev-luciole.md",
+      "summary": "Wayland向けのファイルマネージャー。グリッド・リスト・Miller列表示、タブ、複数ウィンドウ、分割表示、検索、画像・動画・テキスト・PDFページのプレビュー、コピーや移動などのファイル操作、アーカイブの閲覧・作成・展開、SFTP・SMB・WebDAVに対応するとREADMEに記載。ほかのアプリケーション向けにO",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "name": "nv-uefi-unlocker",
       "genre": "other",
@@ -306061,6 +306711,41 @@
       ]
     },
     {
+      "name": "Project CID — Case 01: Carriage No. 4 (The Monsoon Express)",
+      "genre": "other",
+      "url": "https://github.com/nihannihu/project-cid",
+      "repo": "nihannihu/project-cid",
+      "license": "unknown",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-26",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 9865,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能・構成・実行手順を説明する一次資料として確認した。ゲームの実際の動作や記載された機能の有効性は独立検証していない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131765769214230661"
+      ],
+      "fetched_at": "2026-12-27T08:32:55.000054+00:00",
+      "path": "entries/other/nihannihu-project-cid.md",
+      "summary": "READMEでは、3Dの調査机で事件ファイル、日誌、証拠コルクボード、端末、暗号化電話を操作し、9枚の証拠写真を調べるゲームと説明されている。2〜4人の協力プレイでは、手掛かり、ボード上のカードや線、容疑者の状態などを共有するとうたっている。証拠を使った尋問や、サーバー上の事件の真相データに照合する起訴状作成・模擬裁判",
+      "purposes": [
+        "3d-motion",
+        "security"
+      ]
+    },
+    {
       "name": "ScriptFlow",
       "genre": "other",
       "url": "https://github.com/taruma/ScriptFlow",
@@ -321997,6 +322682,29 @@
       ],
       "fetched_at": "2026-12-17T06:16:59.249996+00:00",
       "path": "articles/2026-12-12-author-gpt-6.3-astra-how-to-get-101-of-the-best-openai-model-full-prompting-course.md",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "assistant"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra Unlocked: How to Get Expert-Level Output on Every Single Prompt (Full Course)",
+      "genre": "prompt-design",
+      "url": "https://x.com/i/article/2131763390485819392",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の有効性や再現性は独立確認されていない。モデルの機能・性能に関する記述には著者の説明や他者の報告が含まれ、独立実測とは区別が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xRicker/status/2131775609281949913"
+      ],
+      "fetched_at": "2026-12-27T08:33:37.172768+00:00",
+      "path": "articles/2026-12-12-author-gpt-6.3-astra-unlocked-how-to-get-expert-level-output-on-every-single-prompt-ful.md",
       "purposes": [
         "prompting",
         "web-ui",
@@ -359615,6 +360323,27 @@
       "purposes": [
         "video-gen",
         "training"
+      ]
+    },
+    {
+      "name": "生成AI研究室(120)：動画生成で動作を一つに絞り、参照図を整理した制作記録",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-120-minimax-h3-skirt-drop-ankle-insert-5s-one-action-only-references-cut-from-5-to-3-skirt-reference-sheet-v6-to-v9-worn-open-white-shirt-hem-00147-adopted-framing-and-fall-speed-differ-from/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は著者の制作記録で、独立した再現確認はない。参照枚数を減らした効果は動作・構図の変更と同時に行われており、単独の因果効果としては確認されていない。記事もモデル一般の性質とは断定していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124730255332254037"
+      ],
+      "fetched_at": "2026-12-27T08:31:40.709739+00:00",
+      "path": "articles/2026-11-23-author-ai-120.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
