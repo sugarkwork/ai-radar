@@ -1,5 +1,5 @@
 {
-  "count": 11566,
+  "count": 11596,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20044,6 +20044,40 @@
       ]
     },
     {
+      "name": "OpenShanshui",
+      "genre": "3d-motion",
+      "url": "https://github.com/flowith-ai/OpenShanshui",
+      "repo": "flowith-ai/OpenShanshui",
+      "license": "MIT",
+      "stars": 38,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 166147,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131898159689507043"
+      ],
+      "fetched_at": "2026-12-27T06:42:55.837399+00:00",
+      "path": "entries/3d-motion/flowith-ai-openshanshui.md",
+      "summary": "山水画風の映像・シーンをコードで制作できます。READMEの構成では、Blender Pythonが570枚の絵画カードを3D空間に配置し、カメラ経路と4種類の画風の広がりを設定してCyclesでレンダリングします。付属のthree.js例ではブラウザー上で飛行経路を再生し、W/A/S/Dで自由飛行できます。JSON形",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "3d-artist-skill",
       "genre": "3d-motion",
       "url": "https://github.com/studioigor/3d-artist-skill",
@@ -28576,6 +28610,27 @@
         "3d-motion",
         "model-design",
         "training"
+      ]
+    },
+    {
+      "name": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.40556",
+      "published": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法・実験結果は論文著者の報告であり、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131932123019763957"
+      ],
+      "fetched_at": "2026-12-27T06:43:45.308571+00:00",
+      "path": "articles/2026-11-30-author-driverender-geometry-grounded-autoregressive-generative-rendering-for-driving-sc.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -45834,6 +45889,42 @@
         "web-ui",
         "development",
         "graphics"
+      ]
+    },
+    {
+      "name": "Anton",
+      "genre": "agent-framework",
+      "url": "https://github.com/mindsdb/anton",
+      "repo": "mindsdb/anton",
+      "license": "MIT",
+      "stars": 756,
+      "language": "Python",
+      "created": "2026-02-19",
+      "updated": "2026-12-26",
+      "forks": 126,
+      "open_issues": 60,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 34021,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メール整理などの機能・利用例と自己改善の効果はREADME上の説明であり、独立した実機検証はない。README添付本文はWindows scratchpad firewall節の途中で終わっているため、後続の実行条件や依存関係は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124678569825570987"
+      ],
+      "fetched_at": "2026-12-27T06:42:21.321741+00:00",
+      "path": "entries/agent-framework/mindsdb-anton.md",
+      "summary": "READMEでは、メール送信・整理、カレンダー管理、レポート作成、ワークフロー自動化、調査、データパイプライン試作などを自然言語の依頼から行うエージェントとして説明されている。Credential vault、隔離されたコード実行、複数層のメモリと継続学習、Web検索・取得ツールも主な機能として挙げている。これらはRE",
+      "purposes": [
+        "agent-framework",
+        "automation",
+        "productivity"
       ]
     },
     {
@@ -70760,6 +70851,29 @@
       ]
     },
     {
+      "name": "DFloat11: Dynamic-Length FloatによるLLM・拡散モデルのロスレス圧縮論文",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2504.11651",
+      "published": "2025-04-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用上の再現性・環境依存性は独立に確認していない。圧縮率や推論性能の数値は論文著者らの実験報告であり、利用環境での結果を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131966089664016497"
+      ],
+      "fetched_at": "2026-12-27T06:43:42.678301+00:00",
+      "path": "articles/2025-04-15-author-dfloat11-dynamic-length-float-llm.md",
+      "purposes": [
+        "language",
+        "model-design",
+        "media"
+      ]
+    },
+    {
       "name": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.34776",
@@ -73853,6 +73967,27 @@
       ]
     },
     {
+      "name": "From 5 cities to 15: How Waymo scaled in 2026",
+      "genre": "article",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "運行都市数、運行エリア、車両数などはWaymo自身の発表であり、独立検証された実績としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/lunkertw/status/2137005249324069059"
+      ],
+      "fetched_at": "2026-12-27T06:47:01.988733+00:00",
+      "path": "articles/2026-12-22-author-from-5-cities-to-15-how-waymo-scaled-in-2026.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "From Disney To TikTok—Director Paul Becker Uses AI To Plan His First Vertical Drama",
       "genre": "article",
       "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
@@ -74537,6 +74672,28 @@
       "path": "articles/2026-11-17-author-gpt-6.2-system-card.md",
       "purposes": [
         "assistant"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra for Professional Musicians",
+      "genre": "article",
+      "url": "https://x.com/i/article/2131455583412965376",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で述べられた分析精度や実用効果は独立に確認されていない。Blenderの演奏表現について著者は運指と動きを推定と明記している。利用条件や再現性の詳細は記事中で確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131894378402877622"
+      ],
+      "fetched_at": "2026-12-27T06:46:17.148793+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-for-professional-musicians.md",
+      "purposes": [
+        "assistant",
+        "3d-motion"
       ]
     },
     {
@@ -77196,6 +77353,27 @@
       "path": "articles/2026-12-25-author-hackers-stole-payment-data-in-cyber-incident-at-italy-s-nexi-company-blog-says.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "HairGPT: Strand-as-Language Autoregressive Modeling for Realistic 3D Hairstyle Synthesis",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2605.08824",
+      "published": "2026-05-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された手法・効果の紹介であり、実用時の再現性や実機での動作は独立確認していない。arXivページ上でコード・データの直接配布先は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131947227946086598"
+      ],
+      "fetched_at": "2026-12-27T06:40:06.263102+00:00",
+      "path": "articles/2026-05-09-author-hairgpt-strand-as-language-autoregressive-modeling-for-realistic-3d-hairstyle-sy.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -90528,6 +90706,27 @@
       ]
     },
     {
+      "name": "Pretraining Beam 2.0",
+      "genre": "article",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値・性能向上・因果関係の評価はReflectionによる報告で、独立検証ではない。記事は評価上の限界として、検証データの表現選択で絶対値や順位が変化すること、異なるラボ間のperplexity対応付けは近似であることを説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131965843374235913"
+      ],
+      "fetched_at": "2026-12-27T06:45:09.164276+00:00",
+      "path": "articles/2026-12-08-author-pretraining-beam-2.0.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.33947",
@@ -93858,6 +94057,28 @@
       "purposes": [
         "3d-motion",
         "model-design"
+      ]
+    },
+    {
+      "name": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.02036",
+      "published": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・精度の数値は論文著者らが記載した評価結果であり、独立に再測定していない。投稿文にある「Princeton and Amazon Annapurna Labs」の所属説明は、確認したarXivページの著者欄では裏付けられない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131895229020258446"
+      ],
+      "fetched_at": "2026-12-27T06:46:25.561819+00:00",
+      "path": "articles/2026-12-01-author-sealkv-accurate-low-bit-kv-compression-for-faster-llm-inference.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -100847,6 +101068,27 @@
       ],
       "fetched_at": "2026-12-26T21:28:25.562481+00:00",
       "path": "articles/2026-12-13-author-xreal-aura-android-xr-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "XREAL AURAのAndroid XRでAnchorSpaceを使い3Dコンテンツを永続化する方法",
+      "genre": "article",
+      "url": "https://1planet.co.jp/tech-blog/xreal-aura-android-xr-oneplanet-2612-13",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の紹介文と記事タイトルはAnchorSpaceによる永続化を示唆するが、確認した記事本文はAnchorSpaceを使わない手動追従方式を説明し、サンプルのアンカーは永続化していないと明記している。記事中には実機での確認手順と確認したとの記述があるが、これは著者の報告であり独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131935060647649419"
+      ],
+      "fetched_at": "2026-12-27T06:35:54.937505+00:00",
+      "path": "articles/2026-12-13-author-xreal-aura-android-xr-anchorspace-3d.md",
       "purposes": [
         "3d-motion"
       ]
@@ -141267,6 +141509,43 @@
       ]
     },
     {
+      "name": "PixelForge — 2D Pixel Art & Game Asset Agent Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/ervareza/agent-skill-pixel-art",
+      "repo": "ervareza/agent-skill-pixel-art",
+      "license": "MIT",
+      "stars": 34,
+      "language": "Python",
+      "created": "2026-07-21",
+      "updated": "2026-11-26",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 2190,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131901916175290858"
+      ],
+      "fetched_at": "2026-12-27T06:43:21.857563+00:00",
+      "path": "entries/coding-agent/ervareza-agent-skill-pixel-art.md",
+      "summary": "READMEでは、Python製の2Dピクセルアート／ゲーム素材エンジンとして、レイヤー付き多方向キャラクター、Wang／Blobオートタイル、ピクセルVFX、RPGアイテム、9-slice UI、疑似3Dスプライト積層の生成を説明している。Aseprite（.aseprite）、Godot 4（.tres）、Unit",
+      "purposes": [
+        "coding-agent",
+        "graphics",
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
       "name": "Supertutor",
       "genre": "coding-agent",
       "url": "https://github.com/cskwork/supertutor-skill",
@@ -142311,6 +142590,43 @@
         "animation",
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "DSH × Blockbench Agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/yan-mc/blockbench-ysm-agent",
+      "repo": "yan-mc/blockbench-ysm-agent",
+      "license": "unknown",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-10-18",
+      "updated": "2026-12-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 93,
+      "size_kb": 36018,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはMITですが、GitHub APIのライセンス情報はunknownです。LICENSE本文を確認できていないため、ライセンス条件は未確定です。README記載の機能・テスト結果・ケーススタディは作者の説明であり、独立した実機検証ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131917027929641129"
+      ],
+      "fetched_at": "2026-12-27T06:44:32.330554+00:00",
+      "path": "entries/coding-agent/yan-mc-blockbench-ysm-agent.md",
+      "summary": "READMEによると、DSH内のエージェントからBlockbenchを操作し、YSM向けの骨格・キューブ・ピボット・UV、ピクセルテクスチャとレイヤー、アニメーションのキーフレームやコントローラーを編集できます。PNGのオフスクリーン描画、複数視点・回転表示・アニメーションの時間軸サンプルを返し、保存、YSM検証、エク",
+      "purposes": [
+        "coding-agent",
+        "assets",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -147675,6 +147991,40 @@
       ]
     },
     {
+      "name": "PR Visual Review",
+      "genre": "coding-agent",
+      "url": "https://github.com/vexus2/pr-visual-review",
+      "repo": "vexus2/pr-visual-review",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-10-06",
+      "updated": "2026-10-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 2063,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2124683915323650538"
+      ],
+      "fetched_at": "2026-12-27T06:45:43.890635+00:00",
+      "path": "entries/coding-agent/vexus2-pr-visual-review.md",
+      "summary": "CodexまたはClaude CodeにPRのレビューを依頼し、変更前後の画面を同じビューポートと状態で確認するためのプラグイン。エージェントが差分から確認画面を選び、両リビジョンを起動してスクリーンショットを取得し、指摘と未確認項目を含むレポートを生成する。出力はスクリーンショット、report.json、repor",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Slow",
       "genre": "coding-agent",
       "url": "https://github.com/sprice/slow",
@@ -149985,6 +150335,42 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Free Game 3D Assets — Agent Skill & CLI",
+      "genre": "coding-agent",
+      "url": "https://github.com/Yu-Rin-Chi2/free-game-3dassets-plugin",
+      "repo": "Yu-Rin-Chi2/free-game-3dassets-plugin",
+      "license": "CC0-1.0",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-11-23",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 46,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "素材がすべてCC0 1.0であることや生成AI利用素材の存在はREADMEの記載に基づく。個々の配布素材ページや規約は確認していないため、素材ごとの権利条件はREADME記載以上に確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131906194164121780"
+      ],
+      "fetched_at": "2026-12-27T06:36:32.208983+00:00",
+      "path": "entries/coding-agent/yu-rin-chi2-free-game-3dassets-plugin.md",
+      "summary": "エージェント向けSkillとCLIでFree Game 3D Assetsを検索し、3Dモデル、PBRマテリアル、デカール、MatCap、スカイボックスをプロジェクトへ保存する。READMEには、検索語や素材種別、出力形式を指定する例がある。Claude Code、Codex、Cursor、Gemini CLIなどでの",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -187029,6 +187415,33 @@
       ]
     },
     {
+      "name": "Qwen4-35B-A3B Engram GGUF配布",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/engram",
+      "pricing": "free",
+      "pricing_detail": "Hugging Face上でファイルを公開。料金の記載は確認できず。利用許諾条件は不明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独立した実機検証は未確認。配布素材の利用許諾条件はこの配布ページとREADMEから確認できなかったため不明。投稿者が報告したSSD読み込み速度や環境での動作は独立実測ではない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131958766660624862"
+      ],
+      "fetched_at": "2026-12-27T06:38:00.843028+00:00",
+      "path": "links/link-asset/huggingface.co-qwen4-35b-a3b-engram-gguf.md",
+      "summary": "Qwen4-35B-A3Bのper-layer n-gram embedding table（Engram）を、BF16、Q8_0、Q5_1、IQ4_NLの精度で配布する。",
+      "purposes": [
+        "assets",
+        "model-serving",
+        "language",
+        "rag"
+      ]
+    },
+    {
       "name": "Remotion Agent Skills",
       "genre": "link-asset",
       "url": "https://www.remotion.dev/docs/ai/skills",
@@ -190092,6 +190505,31 @@
       "purposes": [
         "inspiration",
         "web-ui"
+      ]
+    },
+    {
+      "name": "DriveRender — Geometry-Grounded Few-Step Generative Rendering for Driving Scenes",
+      "genre": "link-inspiration",
+      "url": "https://xujiayi777.github.io/DriveRender/",
+      "pricing": "unknown",
+      "pricing_detail": "ページ上に料金情報の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質・速度や長時間の一貫性に関する説明は著者らの資料およびデモに基づく報告で、独立実測ではない。RealityViewは大規模データで未学習の初期プレビューと明記されている。READMEによると実行にはBF16対応NVIDIA GPUが必要。コードはApache-2.0だが、モデル重み・データセットは各々の条件に従うため、コードのライセンスをそれらへ適用できない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131932123019763957"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-inspiration/xujiayi777.github.io-driverender-geometry-grounded-few-step-generative-rendering.md",
+      "summary": "記録済みの走行映像から、指定した別のカメラ軌道に沿う新しい視点の走行映像を生成する研究プロジェクト。自動運転シミュレーション向けの新規視点合成を扱う。",
+      "purposes": [
+        "inspiration",
+        "robotics"
       ]
     },
     {
@@ -197250,6 +197688,43 @@
         "mcp-server",
         "documents",
         "assistant"
+      ]
+    },
+    {
+      "name": "wigolo",
+      "genre": "mcp-server",
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "repo": "KnockOutEZ/wigolo",
+      "license": "unknown",
+      "stars": 5750,
+      "language": "TypeScript",
+      "created": "2026-04-12",
+      "updated": "2026-12-26",
+      "forks": 497,
+      "open_issues": 69,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49359,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・ローカル保存・APIキー不要という説明は作者側の記述で、独立した動作確認は未実施。research、agent、search format=answerで完成した要約回答を生成するにはLLMプロバイダー設定が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131893145801736491"
+      ],
+      "fetched_at": "2026-12-27T06:46:10.529197+00:00",
+      "path": "entries/mcp-server/knockoutez-wigolo.md",
+      "summary": "READMEでは、AIエージェント向けにWeb検索、URL取得、クロール、情報抽出、キャッシュ、類似ページ検索、調査を提供すると説明している。MCPサーバー、REST/MCPエンドポイント、SDK組み込みとして利用できる。search・fetch・crawl・extract・cache・find-similarはAPI",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "development",
+        "hardware"
       ]
     },
     {
@@ -214931,6 +215406,41 @@
       ]
     },
     {
+      "name": "SealKV",
+      "genre": "model-serving",
+      "url": "https://github.com/Dao-AILab/sealkv-kv-quant-inference",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された精度・スループット結果はリポジトリ作者による報告で、独立実測ではありません。受領したREADME本文はベンチマーク条件の説明途中で途切れており、記載された数値の再現条件は確認できません。ライセンスも取得済み情報から確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Dao-AILab/sealkv-kv-quant-inference",
+      "stars": 39,
+      "forks": 4,
+      "open_issues": 1,
+      "size_kb": 22339,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 16,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131895229020258446"
+      ],
+      "fetched_at": "2026-12-27T06:46:56.144417+00:00",
+      "path": "entries/model-serving/dao-ailab-sealkv-kv-quant-inference.md",
+      "summary": "KVキャッシュを2〜4ビットで圧縮し、vLLMで推論を提供する実装。READMEでは、圧縮コードをattention計算中にGPUレジスタ内で復元し、展開済みキャッシュをHBMへ書き戻さない方式を説明しています。",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "strata-5090-4070",
       "genre": "model-serving",
       "url": "https://github.com/ExTV/strata-5090-4070",
@@ -216823,6 +217333,41 @@
         "tts-audio",
         "vision",
         "translation"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B Metal 4 Inference Engine",
+      "genre": "model-serving",
+      "url": "https://github.com/filliptm/qwen4-35b-a3b-metal-inference",
+      "repo": "filliptm/qwen4-35b-a3b-metal-inference",
+      "license": "unknown",
+      "stars": 13,
+      "language": "Objective-C++",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 3353,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の速度・品質評価は作者側の報告で、独立検証は未確認。READMEにはMITバッジがある一方、取得済みリポジトリ情報のライセンス値はunknown。ライセンス本文は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131896882926612553"
+      ],
+      "fetched_at": "2026-12-27T06:48:25.387165+00:00",
+      "path": "entries/model-serving/filliptm-qwen4-35b-a3b-metal-inference.md",
+      "summary": "READMEでは、Apple Silicon上でQwen4-35B-A3Bを推論するC++20／Objective-C++／Metal 4.0 NAXエンジンを説明している。M1〜M4ではMetal 3.0へ自動フォールバックすると記載。MLXおよびllama.cppバックエンドも任意で利用できるとしている。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -221293,6 +221838,33 @@
       ]
     },
     {
+      "name": "Kintsugi-27B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/CaryPalmer/Kintsugi-27B",
+      "model": "CaryPalmer/Kintsugi-27B",
+      "license": "apache-2.0",
+      "downloads": 17909,
+      "likes": 103,
+      "created": "2026-11-20",
+      "updated": "2026-12-10",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2124671659110203747"
+      ],
+      "fetched_at": "2026-12-27T06:34:37Z",
+      "path": "models/model-serving/carypalmer-kintsugi-27b.md",
+      "summary": "Qwen3.8-27Bを基にしたGGUFモデル。モデルカードは、長いコンテキストを使う対話やエージェント、ツール利用、コーディング用途を案内している。作成者掲載の評価にはAppWorld、BFCL、HumanEval、長文リコールなどがあるが、ページは評価セットごとの開発利用状況も明記し、「結果が新しいタスクにも当ては",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "Kvark-Sparkle-2.1-35B-A3B-FP8",
       "genre": "model-serving",
       "url": "https://huggingface.co/Egzakta/Kvark-Sparkle-2.1-35B-A3B-FP8",
@@ -224583,6 +225155,35 @@
         "model-serving",
         "language",
         "hardware"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B lossless tables",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Dyluhn/Qwen4-35B-A3B-Lossless-Tables",
+      "model": "Dyluhn/Qwen4-35B-A3B-Lossless-Tables",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のモデルカードに記載された容量削減・互換性・一致検証の報告であり、独立検証ではない。直接推論には対応readerが必要で、対応ランタイムとハードウェアは限定される。モデル本体は別途必要。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131966089664016497"
+      ],
+      "fetched_at": "2026-12-27T06:43:09.708773+00:00",
+      "path": "models/model-serving/dyluhn-qwen4-35b-a3b-lossless-tables.md",
+      "summary": "Qwen4-35B-A3BのBF16 n-gram embedding（PLE/engram）とinput token embeddingをブロック形式に可逆圧縮し、互換readerで要求行を元のビット列に復元するためのファイルとツールを提供する。モデルカード記載の容量は2表合計で39.10 GiBから26.32 Gi",
+      "purposes": [
+        "model-serving",
+        "language",
+        "rag"
       ]
     },
     {
@@ -253578,6 +254179,40 @@
       ]
     },
     {
+      "name": "Sill",
+      "genre": "other",
+      "url": "https://github.com/Saffsanity/sill",
+      "repo": "Saffsanity/sill",
+      "license": "Apache-2.0",
+      "stars": 5665,
+      "language": "Swift",
+      "created": "2026-09-22",
+      "updated": "2026-12-27",
+      "forks": 381,
+      "open_issues": 279,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40864,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるiPad縦持ち時の上下分割レイアウトや、MacアプリのメニューをiPadのメニューバーに表示する詳細は、確認できたREADME本文では確認できない。READMEの記述を独立した実機検証として扱っていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124676304754630867"
+      ],
+      "fetched_at": "2026-12-27T06:42:30.799955+00:00",
+      "path": "entries/other/saffsanity-sill.md",
+      "summary": "Macの任意のウィンドウまたはデスクトップ全体をiPhone・iPadに表示し、タッチ、トラックパッド、キーボード、Apple Pencilで操作する。READMEによると、画面映像はHEVCで送信され、タップ・クリック・スクロール・キー入力はMacへ戻される。接続は同一ネットワーク、USB、Direct Wirele",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenCat",
       "genre": "other",
       "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
@@ -262331,6 +262966,43 @@
       "purposes": [
         "network",
         "integration"
+      ]
+    },
+    {
+      "name": "Translate Books with LLMs (TBL)",
+      "genre": "other",
+      "url": "https://github.com/hydropix/TranslateBooksWithLLMs",
+      "repo": "hydropix/TranslateBooksWithLLMs",
+      "license": "AGPL-3.0",
+      "stars": 2806,
+      "language": "Python",
+      "created": "2025-05-22",
+      "updated": "2026-12-24",
+      "forks": 380,
+      "open_issues": 10,
+      "commits_30d": 49,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 199163,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「サイズ制限なし」「完全な保持」などは作者の説明で、独立した性能・品質検証は確認していない。PDFは元ページレイアウトを保持せず、スキャンPDFは非対応。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2131891094753628209"
+      ],
+      "fetched_at": "2026-12-27T06:49:06.556005+00:00",
+      "path": "entries/other/hydropix-translatebookswithllms.md",
+      "summary": "書籍、字幕、文書をAIで翻訳するデスクトップアプリ。README記載の形式はEPUB、SRT、DOCX、PDF、TXT、Markdown、PGN、FB2。Ollamaなどのローカル実行先と複数のクラウドプロバイダーに対応すると説明されている。",
+      "purposes": [
+        "language",
+        "model-serving",
+        "translation",
+        "documents"
       ]
     },
     {
@@ -274183,6 +274855,39 @@
       "purposes": [
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "Updo",
+      "genre": "other",
+      "url": "https://github.com/Owloops/updo",
+      "repo": "Owloops/updo",
+      "license": "MIT",
+      "stars": 1153,
+      "language": "Go",
+      "created": "2023-12-26",
+      "updated": "2026-12-24",
+      "forks": 66,
+      "open_issues": 1,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 24749,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124686371189047638"
+      ],
+      "fetched_at": "2026-12-27T06:49:33.313184+00:00",
+      "path": "entries/other/owloops-updo.md",
+      "summary": "公式READMEでは、複数URLの稼働率・応答時間・SSL証明書の有効期限を監視できると説明されています。Webhook通知に対応し、SlackとDiscordは自動判別・整形されます。Prometheus形式で出力し、Grafanaのダッシュボードや長期保存に利用できます。AWS Lambdaを使った13リージョンか",
+      "purposes": [
+        "data",
+        "integration"
       ]
     },
     {
@@ -294273,6 +294978,41 @@
       ]
     },
     {
+      "name": "WordTap",
+      "genre": "other",
+      "url": "https://github.com/hawkhai/wordtap.cn",
+      "repo": "hawkhai/wordtap.cn",
+      "license": "Apache-2.0",
+      "stars": 79,
+      "language": "JavaScript",
+      "created": "2026-09-02",
+      "updated": "2026-12-13",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 67,
+      "size_kb": 265039,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習データの一部は第三者由来で、各データに個別の権利条件が適用される。READMEはオンライン利用に登録不要と記載する一方、ブラウザー音声の利用可否は端末・ブラウザーに依存し、オンラインサービス利用時に単語や文章がサービス提供者へ送られる場合がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136824362384961971"
+      ],
+      "fetched_at": "2026-12-27T06:42:09.444063+00:00",
+      "path": "entries/other/hawkhai-wordtap.cn.md",
+      "summary": "英文中の単語をクリックして中国語の意味・発音記号を確認し、発音を聞ける。単語、文、全文の読み上げ、語彙の記録、文章や選択範囲のタイピング練習に対応。内蔵教材・単語帳のほか、自分の英文を入力または貼り付けて使える。学習記録は同じブラウザー内に保存される。",
+      "purposes": [
+        "tts-audio",
+        "learning"
+      ]
+    },
+    {
       "name": "cadcore",
       "genre": "other",
       "url": "https://github.com/YATSKOVSKYI/cadcore",
@@ -306330,6 +307070,33 @@
       ]
     },
     {
+      "name": "AtomicChat MiniCPM5-15B-A2.5B Uncensored GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF",
+      "model": "AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 81712,
+      "likes": 38,
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者のページで確認できる評価では、許可された456件に対しAD-Q5_K_Mで22件、AD-Q4_K_M imatrixで24件の拒否が報告されている。「100回のテストで硬拒否ゼロ」は配布ページの記載と一致しない。評価値は配布者の報告で、独立実測ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/HeLi8866/status/2131902870333395167"
+      ],
+      "fetched_at": "2026-12-27T06:38:41Z",
+      "path": "models/other/atomicchat-minicpm5-15b-a2.5b-uncensored-gguf.md",
+      "summary": "MiniCPM5を改変してGGUFに変換したモデルをローカル推論に利用できる。配布ページにはllama.cpp、Ollamaなどでの起動例が掲載されている。",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Aurora2-400M-A20M",
       "genre": "other",
       "url": "https://huggingface.co/AuroraAI-Research/Aurora2-400M-A20M",
@@ -307406,6 +308173,33 @@
       "summary": "RGB画像から256×256の密な特徴マップを生成するDINOv3 ViT-S/16-plus用アダプター。公式READMEの出力例は形状 (1, 384, 256, 256)。特徴マップはセグメンテーションや深度推定などの後段処理に利用できる。配布物自体がクラスラベルや深度画像を直接出力するとは記載されていない。[モ",
       "purposes": [
         "vision"
+      ]
+    },
+    {
+      "name": "Engram BF16テーブルの可逆圧縮スクリプトと圧縮ファイル",
+      "genre": "other",
+      "url": "https://huggingface.co/gwejgteheg/engram-compression-research",
+      "model": "gwejgteheg/engram-compression-research",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率・速度・ラウンドトリップ結果は配布ページ作者の報告で、独立した再測定や別環境での再現性は未確認。記載された復号手順は約41 GBの空きディスクを要求する。",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131966089664016497"
+      ],
+      "fetched_at": "2026-12-27T06:42:55.192412+00:00",
+      "path": "models/other/gwejgteheg-engram-compression-research.md",
+      "summary": "配布ページには、Qwen4-35B-A3BのEngram BF16テーブル圧縮ファイルと、C製のrANS圧縮・復号コードが掲載されている。作者は元ファイル約40.96 GBを約26.81 GBに可逆圧縮したと報告している。",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -345031,6 +345825,42 @@
       ]
     },
     {
+      "name": "DriveRender",
+      "genre": "video-gen",
+      "url": "https://github.com/XUjiayi777/DriveRender",
+      "repo": "XUjiayi777/DriveRender",
+      "license": "Apache-2.0",
+      "stars": 118,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-12-24",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 1655138,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはRealityViewでの結果と公開重みをearly previewと明記している。README記載の実験結果や性能は独立実測として確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131932123019763957"
+      ],
+      "fetched_at": "2026-12-27T06:44:14.313184+00:00",
+      "path": "entries/video-gen/xujiayi777-driverender.md",
+      "summary": "記録済みの運転シーンを、別のカメラ軌道に沿った動画として生成するリポジトリ。READMEでは、各ターゲット視点への3D点群投影で動画拡散モデルに幾何情報を与え、1〜4 denoising stepsで生成すると説明している。",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "model-design"
+      ]
+    },
+    {
       "name": "万物入画 · Ink in Motion",
       "genre": "video-gen",
       "url": "https://github.com/andyhuo520/ink-in-motion",
@@ -347350,6 +348180,42 @@
       "summary": "テキスト、画像、複数の参照素材から動画を生成できる。READMEでは首尾フレーム指定と動画延長の既定モデルはV6。DSH、CLI、MCPから利用する手順がある。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Worlds at Anchor",
+      "genre": "video-gen",
+      "url": "https://github.com/kowoonho/Worlds-at-Anchor",
+      "repo": "kowoonho/Worlds-at-Anchor",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 248748,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能・効果は独立した実機検証をしていない。実行に必要なGPUなどのハードウェア条件はREADMEに明記されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131918776895471839"
+      ],
+      "fetched_at": "2026-12-27T06:39:32.439005+00:00",
+      "path": "entries/video-gen/kowoonho-worlds-at-anchor.md",
+      "summary": "複数エージェントの初期フレーム、カメラ軌跡、キャプションを使い、チャンク単位で動画を生成・評価する。READMEでは、共有3Dアンカーで同じシーン位置を各エージェントの動画トークン間で結び、初期フレームに映らない領域も含めて生成動画の一貫性を保つと説明している。",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -353198,6 +354064,31 @@
       "purposes": [
         "video-gen",
         "training"
+      ]
+    },
+    {
+      "name": "MiniMax-H3-Tiny-ComfyUI",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+      "model": "H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+      "license": "other",
+      "downloads": 100229,
+      "likes": 46,
+      "created": "2026-11-21",
+      "updated": "2026-11-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2124671544895078583"
+      ],
+      "fetched_at": "2026-12-27T06:34:37Z",
+      "path": "models/video-gen/h3-tiny-minimax-h3-tiny-comfyui.md",
+      "summary": "MiniMax H3を構造化プルーニングしたモデルのComfyUI用チェックポイント。参照画像からの動画生成（Ref2VA）、先頭・末尾フレーム指定またはテキストからの動画生成（FL2VA/T2VA）に対応するチェックポイントを収録。モデルカードは動画と音声の同時生成を説明しています。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
