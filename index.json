@@ -1,5 +1,5 @@
 {
-  "count": 11221,
+  "count": 11232,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -83914,6 +83914,24 @@
       "path": "articles/2026-12-21-author-where-low-bit-vla-policies-fail-layer-isolation-and-conditional-recovery-on-libe.md"
     },
     {
+      "name": "Which $200 AI subscription is the best?",
+      "genre": "article",
+      "url": "https://x.com/arena/status/2128882879937835156/video/1",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月間タスク数はArenaが示した推計値。投稿内に計算の詳細や利用条件の内訳はなく、数値の再現性・適用範囲は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132041616206819494"
+      ],
+      "fetched_at": "2026-12-27T01:43:30.483354+00:00",
+      "path": "articles/2026-12-04-author-which-200-ai-subscription-is-the-best-ff450f0476ace707.md"
+    },
+    {
       "name": "Which AI Image Generator Gets Text in Images Right? 6 Models Tested",
       "genre": "article",
       "url": "https://ideogram.ai/blog/best-ai-image-generators-for-text-in-images/",
@@ -117519,6 +117537,37 @@
       "summary": "Claude CodeがUIを作る際、プロジェクトですでに使われているライブラリを確認し、必要に応じてコンポーネントレジストリ、AI向けコンポーネント、企業のデザインシステムを調べてから、適切な既存コンポーネントを使うためのSkill。READMEはshadcn/ui、Chakra UI、Mantine、MUIなどのラ"
     },
     {
+      "name": "ForgeSkills",
+      "genre": "coding-agent",
+      "url": "https://github.com/sekaikx/ForgeSkills",
+      "repo": "sekaikx/ForgeSkills",
+      "license": "Apache-2.0",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-10-29",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 725,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録です。紹介された手順の実用性や再現性は独立に確認していません。READMEはキャラクター制作例が0.85の合格基準に達しなかったと明記しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132045361799987518"
+      ],
+      "fetched_at": "2026-12-27T01:39:15.842667+00:00",
+      "path": "entries/coding-agent/sekaikx-forgeskills.md",
+      "summary": "READMEによると、コード作成、Blender操作、ゲームアセット制作を行うエージェント向けに28件の手順を収録。参照画像に合わせる制作では、一定のカメラからレンダーし、目標画像と比較して、差分の原因を一つずつ修正し、再比較する流れを案内しています。READMEはシルエット、パレット、フレーム時間などを測定例として挙"
+    },
+    {
       "name": "Awesome Tested Design Skills",
       "genre": "coding-agent",
       "url": "https://github.com/komako-workshop/awesome-tested-design-skills",
@@ -118840,6 +118889,37 @@
       "fetched_at": "2026-12-20T19:15:31.047831+00:00",
       "path": "entries/coding-agent/bruceleroyjr-hermes-watch.md",
       "summary": "READMEの説明では、Amazfit Active 2などのZepp OSウォッチから音声を録音し、PC側のWhisperで文字起こししてHermes Agentに質問する。回答は腕時計にテキストで表示され、音声読み上げを有効にすると音声でも再生される。Hermesの実行中に承認要求が発生した場合は、腕時計にAppr"
+    },
+    {
+      "name": "ChatGPT Multi-Account Desktop Launcher",
+      "genre": "coding-agent",
+      "url": "https://github.com/ccheney/chatgpt-multi-account",
+      "repo": "ccheney/chatgpt-multi-account",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Shell",
+      "created": "2026-06-26",
+      "updated": "2026-10-26",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 40,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本ツールを「unsupported local workaround」と説明している。投稿は「各アカウントのログイン情報とローカル履歴は既定で独立」と述べており、READMEも既定では分離と説明するが、履歴共有を有効にすると一部のプロジェクト・チャット履歴を共有する。実機での動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2132150189301563495"
+      ],
+      "fetched_at": "2026-12-27T01:42:12.533426+00:00",
+      "path": "entries/coding-agent/ccheney-chatgpt-multi-account.md",
+      "summary": "macOSでChatGPTデスクトップアプリと旧Codexデスクトップアプリの追加ウィンドウを起動し、別のOAuthアカウントを使えるようにする。複数アカウントの起動、名前付きアカウント、任意のアプリ配置先の指定に対応するとREADMEに記載。追加アカウントは既定で別のCodexホームとChromiumプロファイルを使"
     },
     {
       "name": "Foreman",
@@ -122674,6 +122754,37 @@
       "fetched_at": "2026-12-26T21:19:21.932460+00:00",
       "path": "entries/coding-agent/omgits0mar-awesome-claude-code-extensions.md",
       "summary": "Claude CodeとCodex向けの拡張を、プラグイン、Agent Skills、agents、commands、hooks、workflows、MCP servers、interfaces、supporting toolsなどの種類で探せる索引。README記載では2,465件を収録し、Webカタログでは対応クラ"
+    },
+    {
+      "name": "Codex Account Switcher",
+      "genre": "coding-agent",
+      "url": "https://github.com/edihasaj/codex-account-switcher",
+      "repo": "edihasaj/codex-account-switcher",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Swift",
+      "created": "2026-08-04",
+      "updated": "2026-10-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 22,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは複数インスタンスの動作を上流が保証していないと明記しています。アプリ更新で調整が必要になる場合があります。独立した実機検証は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2132150189301563495"
+      ],
+      "fetched_at": "2026-12-27T01:42:17.454255+00:00",
+      "path": "entries/coding-agent/edihasaj-codex-account-switcher.md",
+      "summary": "READMEによると、メニューバー、Option-Command-1/2、またはFinder/SpotlightランチャーからPrimary/Secondaryを起動・フォーカスできます。両方をバックグラウンドで動かせます。Secondaryは独立したCodexホームとElectronデータディレクトリを使い、初回起動"
     },
     {
       "name": "Hermes House Rules",
@@ -134132,6 +134243,24 @@
       ],
       "fetched_at": "2026-12-24T18:48:08.313106+00:00",
       "path": "articles/2026-10-05-author-what-pass-k-cannot-measure-evaluating-diversity-and-capability-retention-after-p.md"
+    },
+    {
+      "name": "Which $200 AI subscription is the best?",
+      "genre": "eval",
+      "url": "https://x.com/arena/status/2128882879937835156",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月間タスク数や順位はArenaの投稿者による推計・評価で、個々の利用者が実際に処理できる件数を保証するものではありません。投稿本文では推計の詳細な計算条件までは確認できません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132041616206819494"
+      ],
+      "fetched_at": "2026-12-27T01:43:23.946357+00:00",
+      "path": "articles/2026-12-04-author-which-200-ai-subscription-is-the-best.md"
     },
     {
       "name": "ai-experiment-lab",
@@ -163953,6 +164082,27 @@
       "summary": "ブラウザーでピクセルアートや詳細な2Dゲーム素材を作成するサービス。公式ページはスプライト、アニメーション、タイルセット、UI素材の生成を案内している。"
     },
     {
+      "name": "Squoosh",
+      "genre": "link-service",
+      "url": "https://squoosh.app/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金の記載を確認できず。投稿者は「free」と紹介。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は無料と紹介しているが、公式ページに料金条件の記載は確認できなかった。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/abir35627/status/2124460797166223599"
+      ],
+      "fetched_at": "2026-12-27T01:46:52Z",
+      "path": "links/link-service/squoosh.app-squoosh.md",
+      "summary": "画像のファイルサイズを小さくし、Webページなどで扱いやすくする。"
+    },
+    {
       "name": "StepThesis 阶跃科研助力计划",
       "genre": "link-service",
       "url": "https://platform.stepfun.com/stepthesis",
@@ -164094,6 +164244,25 @@
       "fetched_at": "2026-12-26T20:34:11Z",
       "path": "links/link-service/tenstorrent.com-tenstorrent-tt-quietbox-2-blackhole.md",
       "summary": "TenstorrentのTT-QuietBox 2は、自宅・オフィス・研究室でAIモデルをローカル実行し、AIアプリケーションやエージェントを開発するための液冷デスクトップワークステーション。"
+    },
+    {
+      "name": "TinyWow",
+      "genre": "link-service",
+      "url": "https://tinywow.com/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは150以上のツール、日次・月次の利用上限なし、OCRを含む。有料のSupporterは月額$5.99または年額$49.99で、広告・CAPTCHAの削除や高速処理など。公式ページ記載、2026-12-27確認。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/abir35627/status/2124460797166223599"
+      ],
+      "fetched_at": "2026-12-27T01:45:28Z",
+      "path": "links/link-service/tinywow.com-tinywow.md",
+      "summary": "PDF、画像、動画、文章などをブラウザー上で処理するオンラインツールを提供する。"
     },
     {
       "name": "ToffeeShare",
@@ -256796,6 +256965,37 @@
       "summary": "READMEでは、Phaser 4とJavaScript (ESM)で作られた、Wormsに着想を得たターン制の砲撃ゲームと説明されている。破壊可能な地形、チームバンダナを着けたドット絵のアヒル、ゾンビとしての復活、武器やパワーアップが紹介されている。各ターンは最大50秒で、残り10秒にカウントダウンが表示され、時間切"
     },
     {
+      "name": "ComfyUI Bus",
+      "genre": "other",
+      "url": "https://github.com/javierportillo/comfyui-bus",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のREADMEに記載された機能・制限を掲載。独立した動作確認はしていない。Vue nodes modeではテストされていない。",
+      "repo": "javierportillo/comfyui-bus",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 237,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/wildmindai/status/2124473971944919177"
+      ],
+      "fetched_at": "2026-12-27T01:43:44.568154+00:00",
+      "path": "entries/other/javierportillo-comfyui-bus.md",
+      "summary": "Busノードに出力を接続してメンバーを作成し、Busのidを設定すると、別のBusからsourceとして参照できる。参照先では継承した値を下流向けに上書きでき、メンバーの追加、名前変更、並べ替えもできる。READMEは、プロンプトをバックエンドへ送る際に通常のリンクへ解決するフロントエンド専用ノードと説明している。"
+    },
+    {
       "name": "Fisheye Room Generator for Aseprite",
       "genre": "other",
       "url": "https://github.com/kuginail/aseprite-fisheye-room",
@@ -279105,6 +279305,37 @@
       "summary": "Manim動画にPythonからナレーションを加え、動画編集ソフトを使わずに音声とアニメーションをまとめられます。レンダリング中のマイク録音、Gemini Text to Speech・Azure Text to Speech・gTTS・pyttsx3による音声合成に対応するとREADMEは説明しています。音声の単語単"
     },
     {
+      "name": "voice-clone-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/x-half/voice-clone-tts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・無料公開デモの説明は作者による記述で、独立した動作確認は未実施。公開デモの稼働状況は変動し得る。リポジトリのライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "x-half/voice-clone-tts",
+      "stars": 278,
+      "forks": 35,
+      "open_issues": 0,
+      "size_kb": 12,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/YanzhuT95936/status/2132030256697774423"
+      ],
+      "fetched_at": "2026-12-27T01:44:54.551928+00:00",
+      "path": "entries/tts-audio/x-half-voice-clone-tts.md",
+      "summary": "READMEによると、短い参照音声とその逐語的なテキストを指定し、VoxCPM2を使って音声を生成する。約120文字を超える文章は文の区切りで分割して生成し、短い間を挟んで結合すると説明されている。複数の音声を使う場合は、利用者が参照音声とテキストの組を用意して音声名を指定する。"
+    },
+    {
       "name": "StreamCore",
       "genre": "tts-audio",
       "url": "https://github.com/streamcoreai/streamcore-server",
@@ -294970,6 +295201,37 @@
       "summary": "READMEによると、動画生成前に台本、各ビートの時間、各ショットのカメラ移動を提示して承認を求めます。参照画像がない場合は先に確認し、正面・側面・背面のキャラクターシートと声・衣装・キャラクター情報を作成すると説明しています。10秒を超える動画は約10秒のパートに分け、直前パートの最終フレームとテキストプロンプトを使"
     },
     {
+      "name": "MPEG Diffusion: Mixed-Resolution Video Generation",
+      "genre": "video-gen",
+      "url": "https://github.com/Roblox/MPEG-Diffusion",
+      "repo": "Roblox/MPEG-Diffusion",
+      "license": "Apache-2.0",
+      "stars": 45,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-03",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 151,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の生成時間・GPU要件は作者の記載で、独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132038728281362492"
+      ],
+      "fetched_at": "2026-12-27T01:37:32.885009+00:00",
+      "path": "entries/video-gen/roblox-mpeg-diffusion.md",
+      "summary": "Wan2.1-T2V-14Bを704×1280（低解像度側352×640）、Wan2.1-T2V-1.3Bを480×832（低解像度側240×416）で扱う混合解像度の動画生成を実装。推論は学習済みDiT、head、mixerチェックポイントを使い、単一GPUで動画を生成する手順がREADMEにあります。"
+    },
+    {
       "name": "Claude Video",
       "genre": "video-gen",
       "url": "https://github.com/AgriciDaniel/claude-video",
@@ -300618,6 +300880,24 @@
       "fetched_at": "2026-12-20T09:22:57+00:00",
       "path": "models/video-gen/nvidia-nvidia-nemotronlabs-ai-for-media-sports-tennis.md",
       "summary": "NVIDIAは、テニスのポイント映像を中心としたマルチモーダル入力に対し、ショットやコート上の位置、選手の動き、試合情報、ルール、音声の手掛かりについて、選択式または自由回答の質問応答を行うモデルと説明している。動画はMP4で最長2分、音声はWAV/MP3、画像はJPEG/PNG、テキストにも対応すると記載。モデルカー"
+    },
+    {
+      "name": "NotebookLMで作った縦漫画をGemini Taskでナレーション付き動画にする投稿",
+      "genre": "video-gen",
+      "url": "https://x.com/tetumemo/status/2132040622748074098",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による制作報告で、独立した動作検証は未確認。投稿内のリンク先資料は確認できなかったため、詳しい手順や動画の内容は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132040908174766350"
+      ],
+      "fetched_at": "2026-12-27T01:43:53.219667+00:00",
+      "path": "articles/2026-12-13-author-notebooklm-gemini-task.md"
     },
     {
       "name": "One reference sheet. A whole animated story.",
