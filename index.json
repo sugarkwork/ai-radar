@@ -1,5 +1,5 @@
 {
-  "count": 12111,
+  "count": 12128,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18043,6 +18043,42 @@
       ]
     },
     {
+      "name": "skill-endless-scene",
+      "genre": "3d-motion",
+      "url": "https://github.com/josazar/skill-endless-scene",
+      "repo": "josazar/skill-endless-scene",
+      "license": "MIT",
+      "stars": 80,
+      "language": "JavaScript",
+      "created": "2026-11-30",
+      "updated": "2026-12-15",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 7869,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力に含まれたREADME本文は途中で終わっており、インストール方法、詳細な実行条件、依存関係、各手順の続きは確認できない。READMEにある「verified in Play」等は作者側の報告であり、独立した動作確認ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131577277829795920"
+      ],
+      "fetched_at": "2026-12-27T12:49:22.593327+00:00",
+      "path": "entries/3d-motion/josazar-skill-endless-scene.md",
+      "summary": "カメラと主役を固定し、近景・中景・地平線を動かして連続走行のように見せる3Dシーンを、コードと画像スプライトで構成するスキル。READMEには、編集可能な3Dファイルとして手作業で調整し、3Dウェブサイトとして公開できるとある。サブスキルとして道路、車両、四足動物のGLBリグ、地平線カード、2.5Dスプライト、速度演出",
+      "purposes": [
+        "3d-motion",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "CoLa3D: Composable Latent 3D Decomposition",
       "genre": "3d-motion",
       "url": "https://github.com/Master-cai/CoLa3D",
@@ -28660,6 +28696,29 @@
       ]
     },
     {
+      "name": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.29558",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文はメッシュ向けの出力を参照メッシュの変形として説明し、面構成とUV・テクスチャ属性を保つとしているが、Blenderへの直接取り込み方法は確認できない。コード・学習済みモデルの公開状況や利用条件も、この論文ページだけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FumiShingai/status/2137038069643591887"
+      ],
+      "fetched_at": "2026-12-27T13:01:40.549734+00:00",
+      "path": "articles/2026-12-17-author-actionmeshv2-self-supervised-3d-shape-factorization-for-long-4d-generation.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "name": "AdaPixFlow: Learning Continuous-Time 3D Dynamics Across Scenes from Sparse Multi-view Observations",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2611.26433",
@@ -30887,6 +30946,27 @@
       ]
     },
     {
+      "name": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
+      "genre": "3d-motion",
+      "url": "https://robfiras.github.io/kinodynamic-motion-diffusion/",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2131567553155911932"
+      ],
+      "fetched_at": "2026-12-27T12:59:28.669411+00:00",
+      "path": "articles/2026-12-07-author-kinodynamic-motion-diffusion-via-temporal-difference-learning.md",
+      "purposes": [
+        "3d-motion",
+        "model-design",
+        "robotics"
+      ]
+    },
+    {
       "name": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
       "genre": "3d-motion",
       "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
@@ -32457,6 +32537,48 @@
         "3d-motion",
         "model-design",
         "animation"
+      ]
+    },
+    {
+      "name": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.11084",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文では4技能の定量評価はシミュレーション上の結果で、実機の8技能は定性的な実演に限られ、実機の定量評価は今後の課題とされている。投稿文の79 cmから4.29 m、10.56秒という数値は確認した論文本文に見当たらず、ここでは採用していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137142940334178593"
+      ],
+      "fetched_at": "2026-12-27T12:58:28.746748+00:00",
+      "path": "articles/2026-12-07-author-the-blind-skateboarder-unlocking-dexterous-robotic-skateboarding-via-interactive-636a51e91ca8fc28.md",
+      "purposes": [
+        "3d-motion",
+        "robotics"
+      ]
+    },
+    {
+      "name": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+      "genre": "3d-motion",
+      "url": "https://aditya.bhatts.org/TheBlindSkateboarder/",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137142940334178593"
+      ],
+      "fetched_at": "2026-12-27T12:58:22.108693+00:00",
+      "path": "articles/2026-12-07-author-the-blind-skateboarder-unlocking-dexterous-robotic-skateboarding-via-interactive.md",
+      "purposes": [
+        "3d-motion",
+        "robotics"
       ]
     },
     {
@@ -69388,6 +69510,25 @@
       ]
     },
     {
+      "name": "CROSSBOW: 凍結済み重みを用いた高解像度4D再構成のための交差ゲート表現改善",
+      "genre": "article",
+      "url": "https://crossbow-paper.github.io/",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2131574253925593118"
+      ],
+      "fetched_at": "2026-12-27T12:51:20.141182+00:00",
+      "path": "articles/2026-12-09-author-crossbow-4d.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.36307",
@@ -75422,6 +75563,27 @@
       ]
     },
     {
+      "name": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+      "genre": "article",
+      "url": "https://mattiadurso.com/epo_revisited/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページ本体は今回取得できず、論文の公開日と手法の説明はarXivの一次資料で確認した。論文中の精度・速度比較は著者らの報告であり、独立実測ではない。GitHub READMEには論文後の改善が含まれるとの記載があるため、現在のコードの結果と論文掲載結果は同一条件とは限らない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131572981856080280"
+      ],
+      "fetched_at": "2026-12-27T12:53:33.850048+00:00",
+      "path": "articles/2026-12-11-author-edge-based-pose-optimization-for-3d-foundation-models-revisited.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Edit Descript projects inside ChatGPT",
       "genre": "article",
       "url": "https://descript.canny.io/announcements/edit-descript-projects-inside-chatgpt",
@@ -75610,6 +75772,27 @@
       "path": "articles/2026-12-15-author-eleven-dubbing-v2.5.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ElevenAI: Building for the hybrid workforce",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/elevenai",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と性能値はElevenLabsによる説明であり、独立した実機検証ではない。早期アクセスの提供条件や利用可能地域など、記事・確認した資料に記載のない条件は不明。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131637678063903119"
+      ],
+      "fetched_at": "2026-12-27T12:49:43.900471+00:00",
+      "path": "articles/2026-12-09-author-elevenai-building-for-the-hybrid-workforce.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -80678,6 +80861,27 @@
       ]
     },
     {
+      "name": "H3MD 0.6の複数人物入れ替え向けキーフレーム改善",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1y38u12/h3md_06_upgraded_keyframes_let_a_free_opensource/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "複雑な場面で人物の取り違えを防げることや、5人・38秒の例でキーフレーム数が19枚から10枚になったことは投稿者の説明で、独立した動作検証は確認していない。コメント欄のOllama用スクリプトや処理時間の記述も投稿者・コメント投稿者の報告であり、公開されたスクリプトや再現結果は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2124861059207139485"
+      ],
+      "fetched_at": "2026-12-27T12:59:51.667731+00:00",
+      "path": "articles/2026-11-23-author-h3md-0.6.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "HAモニタオプション（管理サーバーレス）の脆弱性（CVE-2026-84726）に関する日立のセキュリティ情報",
       "genre": "article",
       "url": "https://www.hitachi.co.jp/products/it/server/security/info/vulnerable/hitachi_sec_2026_213_en.html",
@@ -83442,6 +83646,28 @@
       "path": "articles/2026-11-18-author-inside-the-codex-sandbox.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Instagram Trial ReelsとClaude Codeで短尺動画を量産・予約投稿する手順",
+      "genre": "article",
+      "url": "https://x.com/i/article/2124825141632757760",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月間投稿数・再生数・ARRなどの実績は記事および記事内で紹介されたチームの報告で、独立した検証は確認できていない。Trial Reelsの重複判定に関する記述も著者側の経験で、Instagramが確認した仕様ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2124856643925971419"
+      ],
+      "fetched_at": "2026-12-27T12:50:39.046454+00:00",
+      "path": "articles/2026-11-23-author-instagram-trial-reels-claude-code.md",
+      "purposes": [
+        "coding-agent",
+        "media"
       ]
     },
     {
@@ -90471,6 +90697,25 @@
       ]
     },
     {
+      "name": "MuseにObsidian公式スキルを導入し、共有ノートへ保存する手順",
+      "genre": "article",
+      "url": "https://x.com/sora_biz/status/2131151728385126643",
+      "published": "2026-11-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2131569745875107940"
+      ],
+      "fetched_at": "2026-12-27T12:59:27.299351+00:00",
+      "path": "articles/2026-11-26-author-muse-obsidian.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Museにホーム画面を作らせた制作例とコツ",
       "genre": "article",
       "url": "https://x.com/wims_Tea/status/2135206460003147882",
@@ -91345,6 +91590,29 @@
       "purposes": [
         "image-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Nano Banana 3の一枚絵から欄間メッシュを作り、UE 5.9で透かしの影を出す手順",
+      "genre": "article",
+      "url": "https://x.com/KanaWorks_AI/status/2131571665981378568",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "0.27pxの位置ずれ、ポリゴン数、画質や再現性などの制作結果は投稿者の報告であり、独立検証されていない。公式資料はVSMがNaniteの詳細形状から影を生成できることを説明する一方、ライトごとのCPU・GPU・メモリ負荷やエリアライト影の近似も記載している。投稿のシーンでの効果・性能は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KanaWorks_AI/status/2131571665981378568"
+      ],
+      "fetched_at": "2026-12-27T12:52:56.272397+00:00",
+      "path": "articles/2026-12-12-author-nano-banana-3-ue-5.9.md",
+      "purposes": [
+        "image-gen",
+        "game",
+        "writing"
       ]
     },
     {
@@ -106875,6 +107143,29 @@
       "path": "articles/2026-12-20-author-iphone-mac-taildrop.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "koguによるUV展開済みテクスチャの画像AI編集テスト",
+      "genre": "article",
+      "url": "https://x.com/koguGameDev/status/2131315359429136642",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の試行報告であり、独立した再現確認はない。親投稿の「GPT Image 2.6」と本人投稿内の「GPT Images 2.5」は表記が一致しないため、比較結果のモデル版は確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131575787736436738"
+      ],
+      "fetched_at": "2026-12-27T12:49:53.288741+00:00",
+      "path": "articles/2026-12-11-author-kogu-uv-ai.md",
+      "purposes": [
+        "assets",
+        "image-gen",
+        "3d-motion"
       ]
     },
     {
@@ -147770,6 +148061,41 @@
       "summary": "READMEによると、Claude Code、Codex、Gemini CLI、OpenCodeなどのセッション履歴と各エージェントのメモリファイルを共有インデックス化し、過去の作業を検索できる。検索結果にはファイルと行の出典情報が付く。Cursorもメモリファイルの共有対象として記載されている。これらはREADMEに",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Blender Film Making with Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/manfye/blender-film-making",
+      "repo": "manfye/blender-film-making",
+      "license": "MIT",
+      "stars": 38,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 57854,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131569727596003644"
+      ],
+      "fetched_at": "2026-12-27T12:55:33.809751+00:00",
+      "path": "entries/coding-agent/manfye-blender-film-making.md",
+      "summary": "READMEによると、Claude Codeのskillsを使い、Pythonでモデル、マテリアル、照明、カメラ動作、音楽、効果音を生成して、BlenderのCyclesで短編アニメーションをレンダリングし、ffmpegでMP4にする構成。開始時に物語について質問に答え、/start-blender-filmを実行する",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets",
+        "media"
       ]
     },
     {
@@ -208278,6 +208604,41 @@
       "summary": "x64dbg のネイティブプラグインを HTTP 経由で MCP クライアントに接続する。READMEによると、逆アセンブル、ステップ実行、ブレークポイント設定、レジスタ・メモリの読み取り、モジュールやスレッドの調査などに対応する。Streamable HTTP と SSE を提供する。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "12306-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/Joooook/12306-mcp",
+      "repo": "Joooook/12306-mcp",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2025-04-14",
+      "updated": "2026-12-25",
+      "forks": 357,
+      "open_issues": 6,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 679,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「学習用」としています。検索結果の正確性や実際の利用可能性は独立検証していません。投稿にある、AIに旅行計画・抢票・ホテル予約まで任せられるという見通しはREADMEで確認できず、登録内容には含めていません。",
+      "stars": 2581,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2131575515249361394"
+      ],
+      "fetched_at": "2026-12-27T12:50:27.859898+00:00",
+      "path": "entries/mcp-server/joooook-12306-mcp.md",
+      "summary": "12306の乗車券情報検索、列車情報のフィルター、過站検索、中継検索を提供するとREADMEに記載されています。中継検索には中継駅の指定や検索ページ数の上限があり、出発時刻や返却件数などの条件も設定できます。",
+      "purposes": [
+        "mcp-server",
+        "rag"
       ]
     },
     {
@@ -301286,6 +301647,40 @@
       ]
     },
     {
+      "name": "CSGRS",
+      "genre": "other",
+      "url": "https://github.com/timschmidt/csgrs",
+      "repo": "timschmidt/csgrs",
+      "stars": 275,
+      "forks": 36,
+      "open_issues": 6,
+      "size_kb": 243885,
+      "language": "Rust",
+      "created": "2025-01-05",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124858003685773791"
+      ],
+      "fetched_at": "2026-12-27T12:52:12.371781+00:00",
+      "path": "entries/other/timschmidt-csgrs.md",
+      "summary": "OpenSCAD風の語彙でプリミティブ、ブーリアン演算、変換、押し出し、回転体、スイープ、ロフトを使ったモデリングを行えます。曲線とソリッドの表現を扱い、CAD形式との交換にも対応します。STEP交換はREADMEが宣言するマッピング範囲内でexactと説明されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GlassForSlabs（直板也要玻璃）",
       "genre": "other",
       "url": "https://github.com/VincentGan260/GlassForSlabs",
@@ -337714,6 +338109,43 @@
         "coding-agent",
         "documents",
         "learning"
+      ]
+    },
+    {
+      "name": "IWE",
+      "genre": "rag",
+      "url": "https://github.com/iwe-org/iwe",
+      "repo": "iwe-org/iwe",
+      "license": "Apache-2.0",
+      "stars": 1902,
+      "language": "Rust",
+      "created": "2024-09-20",
+      "updated": "2026-12-26",
+      "forks": 100,
+      "open_issues": 0,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 98,
+      "size_kb": 11102,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2万ノートを1秒未満で処理するという性能はREADME内のベンチマーク記述に基づく作者側の報告で、独立検証は未確認。投稿はデータが完全にローカル保存されると述べるが、READMEではブラウザ版のサインイン時にクラウド保存・同期・公開が利用可能とされているため、全利用形態でローカルのみとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124860518985093225"
+      ],
+      "fetched_at": "2026-12-27T12:55:26.351348+00:00",
+      "path": "entries/rag/iwe-org-iwe.md",
+      "summary": "Markdownファイルをリンクに基づく知識グラフとして扱い、CLIで検索・関連文書の取得・階層表示・検証付き編集などを行える。MCPサーバー経由でClaude Code、Codex、Gemini、Cursorなどのエージェントと接続できる。READMEによるとRust製で、データベースなしでローカル実行する。",
+      "purposes": [
+        "rag",
+        "coding-agent",
+        "mcp-server",
+        "model-serving"
       ]
     },
     {
