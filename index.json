@@ -1,5 +1,5 @@
 {
-  "count": 11943,
+  "count": 11972,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20500,6 +20500,75 @@
       ]
     },
     {
+      "name": "Bottle Sea",
+      "genre": "3d-motion",
+      "url": "https://github.com/StarKnightt/bottle-sea",
+      "repo": "StarKnightt/bottle-sea",
+      "license": "MIT",
+      "stars": 36,
+      "language": "HTML",
+      "created": "2026-12-10",
+      "updated": "2026-12-22",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 370725,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131667873999585696"
+      ],
+      "fetched_at": "2026-12-27T10:57:27.036814+00:00",
+      "path": "entries/3d-motion/starknightt-bottle-sea.md",
+      "summary": "three.jsとWebGPUで構築された、ブラウザー上で操作できる海と島の飛行シーン。約83秒の映像を再生し、終了後にドローンを操作して瓶の中の海から室内へ引き戻る体験ができるとREADMEは説明しています。水、岩、森林、村、船、鳥、雲、ガラス、室内、音をコードで生成すると記載されています。",
+      "purposes": [
+        "3d-motion",
+        "robotics"
+      ]
+    },
+    {
+      "name": "VG3R",
+      "genre": "3d-motion",
+      "url": "https://github.com/KTH-RPL/VG3R",
+      "repo": "KTH-RPL/VG3R",
+      "license": "MIT",
+      "stars": 35,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-24",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 118678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推定精度や実用上の再現性は独立に確認していない。READMEの性能値は論文記載値として紹介されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131682979994845343"
+      ],
+      "fetched_at": "2026-12-27T11:01:03.886469+00:00",
+      "path": "entries/3d-motion/kth-rpl-vg3r.md",
+      "summary": "入力動画から深度、各フレームのカメラ姿勢・内部パラメータを推定し、点群やカメラ情報を出力する。推論は反復的なdenoisingを行わないfeed-forward方式とREADMEは説明している。37フレームを一度に処理し、長い動画は重複する窓に分割して処理する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "FireyJS",
       "genre": "3d-motion",
       "url": "https://github.com/maxliebscher/FireyJS",
@@ -22547,6 +22616,40 @@
       "fetched_at": "2026-12-26T16:01:31.652785+00:00",
       "path": "entries/3d-motion/s0ck3t-videointoblendermodel.md",
       "summary": "公式READMEは、単眼動画から全身の人間の動きを抽出し、スキニング済みの3D人型キャラクターへ転送して、Blenderなどで利用できるGLBとして出力する機能を説明している。Blender 4.2以降および5.2 LTS向け拡張も案内されている。これらはREADME上の機能説明で、独立した動作確認ではない。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "aimocap：视频から双人動作を解算し、MetaHuman向けシーケンスを生成するUE5ツール",
+      "genre": "3d-motion",
+      "url": "https://github.com/darcyjia/ue5-ai-mocap",
+      "repo": "darcyjia/ue5-ai-mocap",
+      "license": "MIT",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-10-15",
+      "updated": "2026-10-25",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 46,
+      "size_kb": 358,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による動作確認環境はWindows 11、RTX 3090、UE 5.8のみ。READMEは作者自身のPCでのテストと記載しており、独立した動作検証はない（unverified）。READMEではSMPL/SMPL-Xを非商用研究ライセンス・個人利用のみとしている。第三者依存物の個別条件は各ライセンスの確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131667875345657888"
+      ],
+      "fetched_at": "2026-12-27T10:58:39.109290+00:00",
+      "path": "entries/3d-motion/darcyjia-ue5-ai-mocap.md",
+      "summary": "既存動画、またはSeedanceで生成した動画から複数人の動作を解算し、共有座標系への整列、重力・足元補正を行う。手型や受撃反応は時間範囲・時刻を指定して編集でき、BlenderでFBXを書き出してMetaHumanへリターゲットし、専用レベルとLevel Sequenceを作成する。README記載の段階構成はgen",
       "purposes": [
         "3d-motion"
       ]
@@ -32027,6 +32130,34 @@
       "summary": "[UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "VG3R",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Jingong/VG3R",
+      "model": "Jingong/VG3R",
+      "license": "cc-by-nc-4.0",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みはCC BY-NC 4.0で非商用の研究用途に限定。公式READMEはbfloat16対応GPUを要求し、論文の計測環境はNVIDIA GH200。長尺動画は37フレーム窓をstride 24で連結するため、READMEも窓間の誤差が長い動画で累積し得ると説明している。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131682979994845343"
+      ],
+      "fetched_at": "2026-12-27T11:00:36Z",
+      "path": "models/3d-motion/jingong-vg3r.md",
+      "summary": "入力動画から各フレームの深度、カメラ姿勢、視野角を推定し、それらからシーンの点群を生成する。公式資料によると、Wan2.1の動画生成モデルを基盤にした前向き推定で、反復的なデノイズを使わない。",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -64688,6 +64819,25 @@
       ]
     },
     {
+      "name": "Amazon Fire TV デザインとユーザーエクスペリエンス（UX）に関するガイドライン",
+      "genre": "article",
+      "url": "https://developer.amazon.com/ja/docs/fire-tv/design-and-user-experience-guidelines.html",
+      "published": "2020-10-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:03:16.785478+00:00",
+      "path": "articles/2020-10-29-author-amazon-fire-tv-ux.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Amazon In Talks To Add OpenAI and Meta AI Shopping Assistants Despite Ad Revenue Threat",
       "genre": "article",
       "url": "https://oodaloop.com/briefs/technology/amazon-in-talks-to-add-openai-and-meta-ai-shopping-assistants-despite-ad-revenue-threat/",
@@ -65713,6 +65863,27 @@
       "path": "articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Apple Human Interface Guidelines：ゲーム向けのデザイン",
+      "genre": "article",
+      "url": "https://developer.apple.com/jp/design/human-interface-guidelines/designing-for-games",
+      "published": "2024-06-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿内のGodotゲーム比較は投稿者による単一作例の報告で、依頼文以外の条件も異なるため、改善の原因や一般的な効果は確認できない。Appleの指針とこの作例の結果は別の根拠として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:02:49.471922+00:00",
+      "path": "articles/2024-06-10-author-apple-human-interface-guidelines.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -68219,6 +68390,27 @@
       "purposes": [
         "model-design",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "CEDEC2017「ゼルダの伝説 ブレス オブ ザ ワイルド」のシンプルなUI設計と制作技術",
+      "genre": "article",
+      "url": "https://game.watch.impress.co.jp/docs/news/1078846.html",
+      "published": "2017-09-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はCEDEC2017の講演内容を報じたもので、記載された手順の現行環境での再現性や他の作品への適用効果は確認されていない。講演内容として紹介された事例と、記事筆者の所感を区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:00:26.497790+00:00",
+      "path": "articles/2017-09-02-author-cedec2017-ui.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -77043,6 +77235,29 @@
       ]
     },
     {
+      "name": "GPT-6.3 AstraとNano Banana 3を使った日本の街並み制作についての投稿",
+      "genre": "article",
+      "url": "https://x.com/KanaWorks_AI/status/2131668956003856814",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作の所要時間、工程の詳細、生成物の品質や「技術的なハードルはない」という評価は投稿者の主張で、独立確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KanaWorks_AI/status/2131668956003856814"
+      ],
+      "fetched_at": "2026-12-27T10:53:20.817385+00:00",
+      "path": "articles/2026-12-12-author-gpt-6.3-astra-nano-banana-3.md",
+      "purposes": [
+        "image-gen",
+        "assistant",
+        "assets"
+      ]
+    },
+    {
       "name": "GPT-6.3 Astraによる細断書類の再構成デモ",
       "genre": "article",
       "url": "https://x.com/thijs/status/2132926162313920640",
@@ -77403,6 +77618,29 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "Game UI Discoveries: What Players Want",
+      "genre": "article",
+      "url": "https://www.gamedeveloper.com/design/game-ui-discoveries-what-players-want",
+      "published": "2010-02-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者によるゲーム事例の分析と設計上の主張であり、独立したユーザー調査や比較実験による有効性の検証は記事内で示されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:01:45.871215+00:00",
+      "path": "articles/2010-02-23-author-game-ui-discoveries-what-players-want.md",
+      "purposes": [
+        "web-ui",
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -92617,6 +92855,27 @@
       ]
     },
     {
+      "name": "Perceiving without looking: Designing HUDs for peripheral vision",
+      "genre": "article",
+      "url": "https://www.gamedeveloper.com/design/perceiving-without-looking-designing-huds-for-peripheral-vision",
+      "published": "2016-03-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の設計提案や期待される効果は著者の説明に基づく。対象ゲームでの実用性・再現性や、記事の提案の独立した検証は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:01:31.439439+00:00",
+      "path": "articles/2016-03-29-author-perceiving-without-looking-designing-huds-for-peripheral-vision.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Perch AI：DeepSeek V4.1 Flash 1214 的限时免费无限使用公告",
       "genre": "article",
       "url": "https://www.perchai.app/announcements",
@@ -99604,6 +99863,27 @@
       ]
     },
     {
+      "name": "The Long DarkのHUD・UI設計分析",
+      "genre": "article",
+      "url": "https://www.gamedeveloper.com/design/long-dark-survival-game-hud-ui",
+      "published": "2021-01-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2021年時点の著者による分析・提案で、現在のゲーム仕様や提案の有効性を独立検証したものではありません。記事中の改善案は著者の意見として扱ってください。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:01:15.271499+00:00",
+      "path": "articles/2021-01-12-author-the-long-dark-hud-ui.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "The MisAnthropic Statement",
       "genre": "article",
       "url": "https://misanthropicstatement.com/",
@@ -106175,6 +106455,27 @@
       ]
     },
     {
+      "name": "『星のカービィ』シリーズでゲームとプレイヤーを繋ぐ “おもてなしの心”のUIの作り方【CEDEC 2020】",
+      "genre": "article",
+      "url": "https://www.gamebusiness.jp/article/2020/09/06/17578.html",
+      "published": "2020-09-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はCEDEC 2020セッションの報告で、実装や効果は登壇者の説明として紹介されています。独立した再現・検証は確認していません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:00:17.909620+00:00",
+      "path": "articles/2020-09-06-author-ui-cedec-2020.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "『社長失格』のハイパーネットでは何があったのか｜板倉雄一郎氏の1996年と1997年を、当時の記事で読み直した",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-22-itakura-yuichiro-shacho-shikkaku-hypernet-nani-ga-atta.html",
@@ -107215,6 +107516,27 @@
       ]
     },
     {
+      "name": "ゲーム UI と Web UI 両方の開発経験を通じて感じた設計思想・要件の本質的な違い",
+      "genre": "article",
+      "url": "https://dev.classmethod.jp/articles/game-ui-vs-web-ui/",
+      "published": "2025-06-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "設計上の一般化や効果は著者の説明に基づく。記事の推奨内容の実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:02:09.520740+00:00",
+      "path": "articles/2025-06-06-author-ui-web-ui.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト",
       "genre": "article",
       "url": "https://x.com/WojakTheDev/status/2119183805969994164",
@@ -107231,6 +107553,27 @@
       "path": "articles/2026-11-07-author-npc-8.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ゲームフォントの世界",
+      "genre": "article",
+      "url": "https://speakerdeck.com/ibushimaru/gemuhuontonoshi-jie",
+      "published": "2025-06-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スライド内の実装例や効果は著者の説明として掲載。個別のゲーム環境での再現性・実用性は独立確認していない。ライセンスはフォントごとの配布元条件を別途確認する必要がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:04:24.433544+00:00",
+      "path": "articles/2025-06-06-author-4883fbd6.md",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -107489,6 +107832,25 @@
       "purposes": [
         "language",
         "documents"
+      ]
+    },
+    {
+      "name": "タイポグラフィ（概要）｜デジタル庁デザインシステムβ版",
+      "genre": "article",
+      "url": "https://design.digital.go.jp/dads/foundations/typography/",
+      "published": "2024-05-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:04:11.128343+00:00",
+      "path": "articles/2024-05-30-author-bceea5da.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -107919,6 +108281,27 @@
       ]
     },
     {
+      "name": "ビデオゲームのUXとUIの基礎：ゲームがプレイヤーとどのように対話するか",
+      "genre": "article",
+      "url": "https://unity.com/ja/blog/video-game-ui-ux-basics",
+      "published": "2026-10-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語ページは機械翻訳で、Unityは翻訳内容の正確性・信頼性を保証しないと明記している。記事中の設計指針は著者による説明であり、この記事の手順を用いた独立した再現・効果検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T10:59:37.956057+00:00",
+      "path": "articles/2026-10-23-author-ux-ui.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ファンケルECサイトの会員情報不正閲覧に関する朝日新聞記事",
       "genre": "article",
       "url": "https://news.yahoo.co.jp/articles/f9df055ab057a11d4b7e8631521395a9dc2349b5",
@@ -108023,6 +108406,27 @@
       "path": "articles/2026-11-19-author-14d98ddb.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "プリンセスコネクト！Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！～",
+      "genre": "article",
+      "url": "https://speakerdeck.com/cygames/purinsesukonekuto-re-dive-zhi-zuo-shi-li-uiwogao-su-katugao-pin-zhi-nizuo-rutamefalsepurototaipukai-fa-falsesusume",
+      "published": "2018-08-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された効果や制作結果は著者らによる事例報告で、独立した再現・実用検証は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:00:44.893694+00:00",
+      "path": "articles/2018-08-24-author-re-dive-ui.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -110881,6 +111285,27 @@
       "path": "articles/2026-12-25-author-13756521.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "日本語組版処理の要件（JLReq）",
+      "genre": "article",
+      "url": "https://w3c.github.io/jlreq/",
+      "published": "2020-08-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文は組版上の要件を説明するもので、実装方法や特定ソフトでの動作を保証するものではない。投稿にあるAIへのプロンプト適用、テスト結果、ゲームUI改善の経緯は投稿者の報告であり、独立確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011745407533193"
+      ],
+      "fetched_at": "2026-12-27T10:58:35.186537+00:00",
+      "path": "articles/2020-08-11-author-jlreq.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -144659,6 +145084,41 @@
       ]
     },
     {
+      "name": "Kiki Pixel GIF",
+      "genre": "coding-agent",
+      "url": "https://github.com/Mayzmei/kiki-pixel-gif",
+      "repo": "Mayzmei/kiki-pixel-gif",
+      "license": "MIT",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-11-06",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 41396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131675440330748119"
+      ],
+      "fetched_at": "2026-12-27T10:51:34.107184+00:00",
+      "path": "entries/coding-agent/mayzmei-kiki-pixel-gif.md",
+      "summary": "READMEによると、GPT Image 2.6でキャラクター等の画像から4×4・16フレームのスプライトシートを生成し、scripts/sprite2gif.pyでGIF等に変換する。スクリプトはグリッド分割、背景処理、フレーム位置合わせ、ループ境界の比較、フレームごとの表示時間設定に対応すると説明されている。白背景",
+      "purposes": [
+        "coding-agent",
+        "graphics"
+      ]
+    },
+    {
       "name": "LearnMuse",
       "genre": "coding-agent",
       "url": "https://github.com/reblox01/LearnMuse",
@@ -170297,6 +170757,41 @@
       ]
     },
     {
+      "name": "TernFS",
+      "genre": "finance-quant",
+      "url": "https://github.com/XTXMarkets/ternfs",
+      "repo": "XTXMarkets/ternfs",
+      "license": "unknown",
+      "stars": 1390,
+      "language": "Go",
+      "created": "2025-09-02",
+      "updated": "2026-12-24",
+      "forks": 107,
+      "open_issues": 33,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく概要であり、実環境での性能・可用性・耐障害性は独立に確認していない。ライセンスは取得済みメタデータで不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-27T10:54:50.460709+00:00",
+      "path": "entries/finance-quant/xtxmarkets-ternfs.md",
+      "summary": "大容量の不変ファイルの読み書きを想定した分散ファイルシステム。READMEには、メタデータ管理、ブロック保存、クライアント、GC・スクラバー・マイグレーターなどの構成と、Goクライアントライブラリが記載されている。",
+      "purposes": [
+        "finance-quant",
+        "development"
+      ]
+    },
+    {
       "name": "pykalman",
       "genre": "finance-quant",
       "url": "https://github.com/pykalman/pykalman",
@@ -171442,6 +171937,41 @@
       "purposes": [
         "finance-quant",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "CSP (Point72)",
+      "genre": "finance-quant",
+      "url": "https://github.com/Point72/csp",
+      "repo": "Point72/csp",
+      "license": "Apache-2.0",
+      "stars": 524,
+      "language": "Python",
+      "created": "2024-01-22",
+      "updated": "2026-12-27",
+      "forks": 108,
+      "open_issues": 76,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 5873,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引成績や投資上の有効性はREADMEで示されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-27T10:53:43.421064+00:00",
+      "path": "entries/finance-quant/point72-csp.md",
+      "summary": "C++の複合イベントグラフ処理エンジンとPythonバインディングを持つ、高性能なリアクティブ・ストリーム処理ライブラリ。シミュレーションとリアルタイム処理のタイムステップを切り替えられ、静的・ストリーミングデータの入力／出力アダプターや、計算用C++ノードを拡張できる。READMEの例ではPythonでbidとask",
+      "purposes": [
+        "finance-quant",
+        "development"
       ]
     },
     {
@@ -222177,6 +222707,41 @@
       ]
     },
     {
+      "name": "Inkling-2-Mini-Unbound",
+      "genre": "model-serving",
+      "url": "https://github.com/nokeepai/inkling-2-mini-unbound",
+      "repo": "nokeepai/inkling-2-mini-unbound",
+      "license": "unknown",
+      "stars": 42,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-29",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 34590,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、Unboundは有害・危険・違法な依頼にも詳細に応じると作者が説明しています。利用時は独自の安全対策が必要です。リポジトリのライセンスは確認できていません。評価値はREADMEに掲載された作者側の報告で、独立検証ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124790690844430462"
+      ],
+      "fetched_at": "2026-12-27T10:55:37.027727+00:00",
+      "path": "entries/model-serving/nokeepai-inkling-2-mini-unbound.md",
+      "summary": "READMEによると、Inkling-2-Mini-UnboundはInkling 2 Miniをベースに拒否動作を取り除いたモデルです。READMEはTransformers、SGLang、vLLMでの利用を挙げ、同リポジトリには学習・評価コード、設問ごとの結果、図表、モデルカード本文があると説明しています。モデル重",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "LLM-jp-4 Series Cookbook",
       "genre": "model-serving",
       "url": "https://github.com/llm-jp/llm-jp-4-cookbook",
@@ -248842,6 +249407,40 @@
       ]
     },
     {
+      "name": "Memray",
+      "genre": "other",
+      "url": "https://github.com/bloomberg/memray",
+      "repo": "bloomberg/memray",
+      "stars": 15488,
+      "forks": 511,
+      "open_issues": 58,
+      "size_kb": 34085,
+      "language": "Python",
+      "created": "2022-04-08",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 29,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-27T10:55:06.095028+00:00",
+      "path": "entries/other/bloomberg-memray.md",
+      "summary": "Pythonコード、ネイティブ拡張、Pythonインタプリタ内のメモリ割り当てを追跡し、収集したデータからフレームグラフなどのレポートを生成する。READMEはメモリ使用量の原因調査、メモリリークや割り当ての多い箇所の発見に利用できると説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Peach",
       "genre": "other",
       "url": "https://github.com/peach-mitao/peach",
@@ -251757,6 +252356,40 @@
       "summary": "CD、DVD、単層ブルーレイの盤面に、画像やSVGをもとに肉眼で見える図案を刻むツール。画像の配置や縮放・回転、抖动、ガンマ、明るさ、グレースケールを調整できる。盤面写真から内外半径とトラックピッチを推定して補正する機能があり、ISO・RAW・WAV+CUEへの出力、または生成しながらの直接書き込みに対応するとREAD",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "Perspective",
+      "genre": "other",
+      "url": "https://github.com/perspective-dev/perspective",
+      "repo": "perspective-dev/perspective",
+      "license": "Apache-2.0",
+      "stars": 12174,
+      "language": "Rust",
+      "created": "2017-11-02",
+      "updated": "2026-12-26",
+      "forks": 1411,
+      "open_issues": 29,
+      "commits_30d": 74,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 339029,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-27T10:54:28.613069+00:00",
+      "path": "entries/other/perspective-dev-perspective.md",
+      "summary": "ブラウザー上のWebAssembly、Python、Node.js、Rustのサーバー側、または既存データベースを使って動作するデータグリッド、ピボットテーブル、チャート機能を提供します。READMEには、編集可能な仮想スクロール対応グリッド、15種類以上のチャート、地図、リアクティブな結合、Apache Arrow・",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -259824,6 +260457,40 @@
       "purposes": [
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "magic-trace",
+      "genre": "other",
+      "url": "https://github.com/janestreet/magic-trace",
+      "repo": "janestreet/magic-trace",
+      "license": "MIT",
+      "stars": 6576,
+      "language": "OCaml",
+      "created": "2022-01-26",
+      "updated": "2026-10-19",
+      "forks": 261,
+      "open_issues": 79,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 37042,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinux限定、Intel Skylake以降が一般的な条件として挙げられ、仮想マシンの多くは未対応とされている。README記載のオーバーヘッドや解像度は作者側の説明で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-27T10:55:30.322215+00:00",
+      "path": "entries/other/janestreet-magic-trace.md",
+      "summary": "プロセスの制御フローを記録し、関数呼び出しの履歴をインタラクティブなタイムラインで確認できる。実行中のプロセスにアタッチしてCtrl+Cで記録を取得する方法と、関数呼び出しをトリガーにスナップショットを取る方法がREADMEに記載されている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -285970,6 +286637,42 @@
       ]
     },
     {
+      "name": "ZapFlow OS",
+      "genre": "other",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "repo": "matheusmongarde/zapflow",
+      "license": "MIT",
+      "stars": 907,
+      "language": "JavaScript",
+      "created": "2026-12-02",
+      "updated": "2026-12-17",
+      "forks": 265,
+      "open_issues": 4,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 7858,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEは導入前の「Pedágio」として、WhatsAppグループ参加、Xアカウントのフォロー、別プロジェクトへのスター付与などを列挙している。 一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2131672644047315325"
+      ],
+      "fetched_at": "2026-12-27T10:50:55.406197+00:00",
+      "path": "entries/other/matheusmongarde-zapflow.md",
+      "summary": "READMEでは、WhatsAppの問い合わせ対応、販売ファネル、Pix決済、予定管理、AIエージェントをまとめたCRMとして説明されている。複数の事業・拠点、チーム内の役割や権限、複数のWhatsApp番号にも対応すると記載。これらはREADME上の機能説明であり、独立した動作確認はしていない。",
+      "purposes": [
+        "agent",
+        "productivity"
+      ]
+    },
+    {
       "name": "OSM2World",
       "genre": "other",
       "url": "https://github.com/tordanik/OSM2World",
@@ -306294,6 +306997,40 @@
       ]
     },
     {
+      "name": "Vault Pet",
+      "genre": "other",
+      "url": "https://github.com/elliott-json-park/obsidian-vault-pet",
+      "repo": "elliott-json-park/obsidian-vault-pet",
+      "license": "MIT",
+      "stars": 47,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-22",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 41,
+      "size_kb": 13943,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「345 costumes」はREADMEの「354 costumes」と一致しないため、README記載の354に合わせた。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124812709308801368"
+      ],
+      "fetched_at": "2026-12-27T10:50:04.872458+00:00",
+      "path": "entries/other/elliott-json-park-obsidian-vault-pet.md",
+      "summary": "Obsidianのノート画面下部にピクセル猫を表示し、執筆量やタスク完了などに応じてXP・コインを獲得する仕組みを提供する。Homeには日次目標、集中タイマー、To-do、日替わりクエスト、現在のノート周辺のノートマップを配置できる。猫の衣装やおもちゃ、バッジなどの収集要素もある。READMEには衣装354種、動作60",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BrickBuilder AI",
       "genre": "other",
       "url": "https://github.com/for-real-labs/brickbuilder-ai",
@@ -308428,6 +309165,40 @@
       "purposes": [
         "game",
         "graphics"
+      ]
+    },
+    {
+      "name": "BTIPs — BitTorrent File System Improvement Proposals",
+      "genre": "other",
+      "url": "https://github.com/bittorrent/BTIPs",
+      "repo": "bittorrent/BTIPs",
+      "license": "unknown",
+      "stars": 27,
+      "language": "unknown",
+      "created": "2022-09-27",
+      "updated": "2025-09-24",
+      "forks": 12,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるBTIP-104の更新仕様、コマンド、vault残高不足時の挙動は、添付READMEでは確認できていない。投稿者の説明として扱い、提案本文や実装での動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131668614285500754"
+      ],
+      "fetched_at": "2026-12-27T10:58:22.188333+00:00",
+      "path": "entries/other/bittorrent-btips.md",
+      "summary": "BTFSプラットフォーム向けの改善提案を参照できる。READMEでは、提案がコアプロトコル仕様やクライアントAPIを扱うと説明されている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -318698,6 +319469,35 @@
       "summary": "Inkling 2 Mini BaseのGGUF量子化モデルによるテキスト補完。モデルカードには任意のF16 vision projectorを併用する画像入力例も掲載されている。会話用に調整されたchat版ではなく、raw text completionと研究向けのBaseチェックポイント。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Inkling-2-Mini-Unbound",
+      "genre": "other",
+      "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound",
+      "model": "nokeepai/Inkling-2-Mini-Unbound",
+      "license": "apache-2.0",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードが有害・危険・違法な依頼への応答を明記し、安全性学習がないと説明している。 モデルカードは、このモデルが有害・危険・違法な依頼にも詳細に応じ、安全性学習を戻していないと明記している。独自の安全対策なしにエンドユーザー向けに展開しないよう注意を促している。反復率や有用回答率などの評価値は配布者の報告であり、独立実測ではない。",
+      "downloads": 5939,
+      "likes": 257,
+      "created": "2026-11-21",
+      "updated": "2026-12-26",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124790690844430462"
+      ],
+      "fetched_at": "2026-12-27T10:55:57Z",
+      "path": "models/other/nokeepai-inkling-2-mini-unbound.md",
+      "summary": "Thinking Machines LabのInkling 2 Miniをベースに、拒否動作を除き、v3.1では反復を減らすためのPrime add-onを加えた画像・テキスト対応モデル。モデルカードはTransformers、SGLang、vLLMでの利用を案内している。機能や評価結果は配布者の説明として扱う。",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
