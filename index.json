@@ -1,5 +1,5 @@
 {
-  "count": 12544,
+  "count": 12551,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31589,6 +31589,28 @@
       "path": "articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.15683",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文が報告する全データセットの規模は43.6時間・5,325エピソードだが、確認した公開プレビューは開発中で、投稿文では4,135エピソード・約29.1時間とされている。公開プレビューの範囲と論文記載の全体規模を区別すること。精度や下流タスクの改善は論文著者の報告であり、独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131320589986230488"
+      ],
+      "fetched_at": "2026-12-27T19:14:20.623176+00:00",
+      "path": "articles/2026-12-09-author-form-hoi-a-large-scale-4d-dataset-and-markerless-pipeline-for-human-object-inter.md",
+      "purposes": [
+        "3d-motion",
+        "training"
       ]
     },
     {
@@ -66149,6 +66171,27 @@
       "path": "articles/2026-11-09-https-x.com-knyan151-status-2119039308242063379.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AIマニアックス：OpenAI・Microsoft・NVIDIA・Notionの「Interoperable Context」公開書簡を解説",
+      "genre": "article",
+      "url": "https://www.aimaniax.com/news/interoperable-context-openai-microsoft-nvidia-notion-open-letter-agent-skills-mcp/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の報道・第三者発言や、Agent Pluginsの由来などはこの記事内でも一次資料未確認とされている。記事の解説と公式書簡の表明を区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/asakura_shumi/status/2131317817110827011"
+      ],
+      "fetched_at": "2026-12-27T19:14:42.301244+00:00",
+      "path": "articles/2026-12-09-author-ai-openai-microsoft-nvidia-notion-interoperable-context.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -104181,6 +104224,26 @@
       ]
     },
     {
+      "name": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.09244",
+      "published": "2026-12-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131336735380603266"
+      ],
+      "fetched_at": "2026-12-27T19:09:10.467598+00:00",
+      "path": "articles/2026-12-05-author-system-one-decision-models-match-or-outperform-large-language-model-judges-in-ph.md",
+      "purposes": [
+        "language",
+        "eval"
+      ]
+    },
+    {
       "name": "TAMMのGovIQと政府サービスへのAI導入",
       "genre": "article",
       "url": "https://dge.gov.ae/en/news/govq-12-dec-2026/",
@@ -126171,6 +126234,40 @@
       ]
     },
     {
+      "name": "Hugging Face Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/huggingface/skills",
+      "repo": "huggingface/skills",
+      "license": "Apache-2.0",
+      "stars": 11574,
+      "language": "Python",
+      "created": "2025-11-24",
+      "updated": "2026-12-17",
+      "forks": 841,
+      "open_issues": 52,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 2194,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Williambtux/status/2131323068643455422"
+      ],
+      "fetched_at": "2026-12-27T19:14:17.421616+00:00",
+      "path": "entries/coding-agent/huggingface-skills.md",
+      "summary": "AIエージェント向けに、Hugging Face Hub CLIの利用、AWS/SageMakerの作業、データセット操作、Gradioアプリ構築、モデル学習・評価などのスキルを提供する。各スキルは指示、スクリプト、リソースをまとめたフォルダーで、エージェントが利用するガイダンスをSKILL.mdに記載する。",
+      "purposes": [
+        "coding-agent",
+        "agent-framework",
+        "training"
+      ]
+    },
+    {
       "name": "Cindy",
       "genre": "coding-agent",
       "url": "https://github.com/makecindy/cindy",
@@ -129315,6 +129412,40 @@
       "purposes": [
         "coding-agent",
         "documents"
+      ]
+    },
+    {
+      "name": "Claude Plugins — Community",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/claude-plugins-community",
+      "repo": "anthropics/claude-plugins-community",
+      "license": "Apache-2.0",
+      "stars": 5029,
+      "language": "JavaScript",
+      "created": "2026-03-20",
+      "updated": "2026-12-16",
+      "forks": 382,
+      "open_issues": 794,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 72644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのリポジトリをdeprecatedとし、アーカイブ後に削除予定と記載。導入済みプラグインが読み込めなくなる可能性があり、claude.ai/pluginsから再インストールするよう案内している。投稿文の「Anthropic審査を通過」はREADME上の説明として確認できるが、個々のプラグインの審査内容や品質は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/lucas_flatwhite/status/2125009602706334097"
+      ],
+      "fetched_at": "2026-12-27T19:17:08.860654+00:00",
+      "path": "entries/coding-agent/anthropics-claude-plugins-community.md",
+      "summary": "Claude CoworkとClaude Code向けのコミュニティプラグインを一覧するマーケットプレイスの読み取り専用ミラー。.claude-plugin/marketplace.jsonにインストール可能なコミュニティプラグイン一覧がある。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -219144,6 +219275,43 @@
       ]
     },
     {
+      "name": "Open Computer Use",
+      "genre": "mcp-server",
+      "url": "https://github.com/QwenLM/open-computer-use",
+      "repo": "QwenLM/open-computer-use",
+      "license": "Apache-2.0",
+      "stars": 392,
+      "language": "Rust",
+      "created": "2026-06-01",
+      "updated": "2026-12-27",
+      "forks": 49,
+      "open_issues": 5,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 9191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "0.28開発スナップショットで、安定版リリースではない。READMEにはmacOSネイティブクラッシュの調査が未解決とあり、修正済みとは確認できない。公開npmパッケージとネイティブ0.28リリース資産は未公開で、リリース用インストール手順はまだ利用できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131329903941300448"
+      ],
+      "fetched_at": "2026-12-27T19:06:20.972406+00:00",
+      "path": "entries/mcp-server/qwenlm-open-computer-use.md",
+      "summary": "AIエージェント向けのComputer Use／Browser Useランタイム。ネイティブデスクトップドライバー、TypeScript・Python SDK、永続JavaScript MCPサーバー、Chrome拡張を含む。コンポーネントはQwen Codeから独立して実行できるとREADMEに記載。",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "development",
+        "web-tools"
+      ]
+    },
+    {
       "name": "ClickHouse Loom",
       "genre": "mcp-server",
       "url": "https://github.com/ClickHouse/loom",
@@ -225032,6 +225200,29 @@
       "purposes": [
         "mcp-server",
         "agent"
+      ]
+    },
+    {
+      "name": "Kaiva Bridge",
+      "genre": "mcp-server",
+      "url": "https://kaiv.ai/bridge",
+      "pricing": "freemium",
+      "pricing_detail": "無料枠は月20万ツール呼び出し、MCPサーバー10個、チームメンバー3人。カード不要・期限なしと公式ページに記載。Proは月額19ドルで、無料枠を超える利用には従量料金がある。",
+      "signup_required": "一部不要。公式ページの公開APIデモはアカウント・キー不要で試せる。自分のソースからサーバーを作成・管理する利用ではKaivaアカウントへのサインインが案内されている。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_kaiva/status/2125007858081370277"
+      ],
+      "fetched_at": "2026-12-27T19:07:27Z",
+      "path": "links/mcp-server/kaiv.ai-kaiva-bridge.md",
+      "summary": "APIやデータベースなどをAIクライアントから利用できる管理型MCPサーバーにするサービス。",
+      "purposes": [
+        "mcp-server",
+        "data"
       ]
     },
     {
