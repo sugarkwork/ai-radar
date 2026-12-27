@@ -1,5 +1,5 @@
 {
-  "count": 11351,
+  "count": 11370,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6546,6 +6546,42 @@
       "purposes": [
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "TalkingHead (3D)",
+      "genre": "3d-motion",
+      "url": "https://github.com/met4citizen/TalkingHead",
+      "repo": "met4citizen/TalkingHead",
+      "license": "MIT",
+      "stars": 1769,
+      "language": "JavaScript",
+      "created": "2023-08-14",
+      "updated": "2026-12-20",
+      "forks": 388,
+      "open_issues": 10,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 94211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・対応言語は作者による説明です。独立した実機検証は行っていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136930551508480178"
+      ],
+      "fetched_at": "2026-12-27T03:42:48.773760+00:00",
+      "path": "entries/3d-motion/met4citizen-talkinghead.md",
+      "summary": "ブラウザーで3Dアバターを表示し、音声合成とリアルタイムのリップシンクを行うJavaScriptクラスです。GLB形式の全身アバターとMixamoアニメーション（FBX）に対応するとREADMEにあります。アバターにはMixamo互換リグとARKit・Oculusのviseme用blend shapeが必要です。Thr",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "animation"
       ]
     },
     {
@@ -20353,6 +20389,41 @@
       ]
     },
     {
+      "name": "three-avatar",
+      "genre": "3d-motion",
+      "url": "https://github.com/VerseEngine/three-avatar",
+      "repo": "VerseEngine/three-avatar",
+      "license": "MIT",
+      "stars": 31,
+      "language": "TypeScript",
+      "created": "2023-02-23",
+      "updated": "2023-07-11",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12204,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能の実用性や再現性は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136930551508480178"
+      ],
+      "fetched_at": "2026-12-27T03:43:42.752526+00:00",
+      "path": "entries/3d-motion/verseengine-three-avatar.md",
+      "summary": "three.js向けのアバターシステムです。READMEではVRM/VRoidおよびReady Player Meの読み込み、Mixamoアニメーションの再生、VR向け頭部同期、差し替え可能な衝突判定・リップシンク・IK、手元ミラー表示が挙げられています。",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "GraG — Grasp in Gaussians",
       "genre": "3d-motion",
       "url": "https://github.com/aidilayce/GraG",
@@ -22058,6 +22129,40 @@
       ]
     },
     {
+      "name": "vid2anim",
+      "genre": "3d-motion",
+      "url": "https://github.com/mehulcode12/vid2anim",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは作者による機能・性能の説明で、独立した動作確認ではありません。投稿にある11秒のダンス動画、YBotの52ボーン、Eveの65ボーンという具体的なテスト条件は、確認したREADME本文では照合できません。",
+      "repo": "mehulcode12/vid2anim",
+      "stars": 21,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 76006,
+      "language": "Python",
+      "created": "2026-10-13",
+      "updated": "2026-10-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 66,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132000065086435621"
+      ],
+      "fetched_at": "2026-12-27T03:47:52.748186+00:00",
+      "path": "entries/3d-motion/mehulcode12-vid2anim.md",
+      "summary": "動画または写真から人物の動きを追跡し、3Dキャラクターにリターゲットするプロジェクト。READMEにはMediaPipe、DWPose、GVHMRの3エンジン、Blenderアドオン、Web Studio、GLB・BVH出力が記載されています。READMEは複数キャラクターのアーマチュアを同じ参照動画で動かすデモも案内",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "DeepSeek-chan 3D Motion Playground",
       "genre": "3d-motion",
       "url": "https://github.com/banipest/deepseek-chan-3d",
@@ -23734,6 +23839,41 @@
       "summary": "公式READMEによると、STL・OBJ・STEP・3MFモデルの表示、G-code・BGCodeのレイヤーごとの確認（多色プリントを含む）、フィラメント色や仕上がり・照明の調整、PNG保存、ターンテーブル動画とレイヤー timelapse の記録に対応する。PNGは最大3840×2160で、透過背景を選べる。書き出し",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Code-Built Character Skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/luccacerfz/code-built-character-skill",
+      "repo": "luccacerfz/code-built-character-skill",
+      "stars": 11,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 7512,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131984964430561639"
+      ],
+      "fetched_at": "2026-12-27T03:46:24.072763+00:00",
+      "path": "entries/3d-motion/luccacerfz-code-built-character-skill.md",
+      "summary": "READMEによると、Warcraft Rumbleの Witch Doctor に着想を得たミニチュアを、コードでモデル化・テクスチャ作成・アニメーション化する。Blender用の .blend、three.js studio用の .glb、Unity向けの .fbx をビルド出力として挙げている。杖の追従、耳・ひげ",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game",
+        "animation"
       ]
     },
     {
@@ -29512,6 +29652,25 @@
         "https://arxiv.org/abs/2611.05279"
       ],
       "path": "articles/3d-motion/2026-11-03-mobius-motion-language.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "OffBeat: Multicoset Sampling for 4D Capture Beyond the Camera Frame Rate",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.26347",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124510717202100502"
+      ],
+      "fetched_at": "2026-12-27T03:42:45.925646+00:00",
+      "path": "articles/2026-11-19-author-offbeat-multicoset-sampling-for-4d-capture-beyond-the-camera-frame-rate.md",
       "purposes": [
         "3d-motion"
       ]
@@ -55830,6 +55989,28 @@
       ]
     },
     {
+      "name": "GPT Gets Work From Gemini as Team Lead in AI Division of Labor",
+      "genre": "agent-framework",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/13/DDHIX5TPVJFDHCKYXBJTVSVGSA/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "順位と所要時間は記事が紹介する開発者の報告で、独立検証済みの成績ではない。記事には再現に必要な詳細設定や完全な実装手順は示されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131984505204539679"
+      ],
+      "fetched_at": "2026-12-27T03:46:14.724185+00:00",
+      "path": "articles/2026-12-13-author-gpt-gets-work-from-gemini-as-team-lead-in-ai-division-of-labor.md",
+      "purposes": [
+        "agent-framework",
+        "assistant"
+      ]
+    },
+    {
       "name": "Grok Bot Inc: build your agent harness in 10 steps",
       "genre": "agent-framework",
       "url": "https://x.com/0xMorlex/status/2122703423854281141",
@@ -65011,6 +65192,27 @@
       "path": "articles/2026-12-21-author-cls-rsi-complementary-learning-systems-for-recursive-self-improving-agents.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "CMC Labs Incubatee Teneo Protocol Sets Public Sale on Kraken Launch",
+      "genre": "article",
+      "url": "https://coinmarketcap.com/academy/article/teneo-protocol-kraken-launch-public-sale",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は(CMC Labs: Partnership)と表示されるパートナーシップ記事。ネットワーク利用数、日次デバイス数、B2B顧客およびMCP Registry掲載の独立検証はこの記事では確認していない。トークン販売条件は記事掲載時の説明であり、参加条件・適格性はKrakenの公式情報で確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xUpkibaVn/status/2132004351774486826"
+      ],
+      "fetched_at": "2026-12-27T03:37:46.669712+00:00",
+      "path": "articles/2026-12-10-author-cmc-labs-incubatee-teneo-protocol-sets-public-sale-on-kraken-launch.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -76222,6 +76424,29 @@
       "purposes": [
         "agent",
         "development"
+      ]
+    },
+    {
+      "name": "How Security Teams Are Getting Hours Back With the GitGuardian MCP Server",
+      "genre": "article",
+      "url": "https://dev.to/gitguardian/how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server-13pc",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "顧客事例や作業時間の削減効果はGitGuardian側の記事による報告で、独立検証は未確認。記事の手順も個別環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/vokie123/status/2131998200282357885"
+      ],
+      "fetched_at": "2026-12-27T03:38:54.181129+00:00",
+      "path": "articles/2026-12-11-author-how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server.md",
+      "purposes": [
+        "mcp-server",
+        "security",
+        "assistant"
       ]
     },
     {
@@ -88500,6 +88725,27 @@
       ]
     },
     {
+      "name": "PostHog got attacked. Here's what we're doing about it",
+      "genre": "article",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃経緯・影響・対策はPostHog Security Teamによる自己報告で、独立した第三者検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rnrudnev/status/2131999192046297283"
+      ],
+      "fetched_at": "2026-12-27T03:37:56.863916+00:00",
+      "path": "articles/2026-12-11-author-posthog-got-attacked.-here-s-what-we-re-doing-about-it.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "PostHog’s Breach: Public Code",
       "genre": "article",
       "url": "https://sesamedisk.com/posthogs-breach-public-code/",
@@ -89473,6 +89719,28 @@
         "language",
         "hardware",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-192-qwen4-35b-a3b-on-rtx-5060-ti-16gb-x2-ollama-0-40-22-all-layers-on-gpu-22gb-51-84-tok-s-8k-32k-same-speed-plus-2tb-nvme-raw-init-and-moving-ollama-models-off-hdd-dec-2026/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Qwen4の速度・VRAM等の数値は著者による各プロンプト1回の簡易測定で、独立した再現確認はない。記事も思考モード有効時、64K以上の文脈、1 GPU指定での比較や品質評価は未実施としている。記事の手順・測定結果はunverified。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132006205552046206"
+      ],
+      "fetched_at": "2026-12-27T03:36:46.674662+00:00",
+      "path": "articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -95993,6 +96261,27 @@
       ],
       "fetched_at": "2026-12-22T22:22:15.002492+00:00",
       "path": "articles/2026-12-18-author-turbocharge-creation-on-comfy-cloud-with-concurrent-runs.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.14490",
+      "published": "2026-08-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "93.3点などのベンチマーク値は論文著者の報告。論文の要旨では、初見プレイヤーの人間との比較で完了率と行動効率を評価したと説明されている。独立した再現確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131998882120798502"
+      ],
+      "fetched_at": "2026-12-27T03:47:48.688708+00:00",
+      "path": "articles/2026-08-14-author-twin-playing-an-unknown-game-with-a-test-time-digital-twin.md",
       "purposes": [
         "unclassified"
       ]
@@ -105411,6 +105700,27 @@
       ],
       "fetched_at": "2026-12-26T09:09:26.524585+00:00",
       "path": "articles/2026-12-15-author-furu-voice-lens.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "本番アプリ障害の初動対応と監視の手順",
+      "genre": "article",
+      "url": "https://x.com/i/article/2124861993274482688",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料プランの監視数・保存期間などの記事中の比較表は2026年11月時点の記述で、今回各サービスの最新条件までは確認していない。利用前に各公式ページで確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/koriigami/status/2131991966934298786"
+      ],
+      "fetched_at": "2026-12-27T03:48:08.755511+00:00",
+      "path": "articles/2026-12-13-author-2eb1ef3f.md",
       "purposes": [
         "unclassified"
       ]
@@ -149214,6 +149524,34 @@
       ]
     },
     {
+      "name": "Voltron-1 Mini",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Akahsizrr/voltron-1-mini",
+      "model": "Akahsizrr/voltron-1-mini",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は配布者が単一のH100級GPUと記載プロトコルで測定したもの。独立検証ではなく、LiveCodeBenchの差には配布者自身が標準誤差を記載している。対応言語の具体的な一覧と日本語対応は明記されていない。ライセンス表示はページ上部が「other」、モデルカード本文が「LFM Open License」と異なるため、利用条件はライセンス原文で要確認。",
+      "downloads": 565,
+      "likes": 36,
+      "created": "2026-11-13",
+      "updated": "2026-11-14",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124552237678469142"
+      ],
+      "fetched_at": "2026-12-27T03:41:23.335006+00:00",
+      "path": "models/coding-agent/akahsizrr-voltron-1-mini.md",
+      "summary": "配布元は、チャット、コード生成、競技プログラミング形式の問題、数学・複数段階の推論、制約付き指示への追従を用途として挙げている。",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Voltron-1.1 Mini",
       "genre": "coding-agent",
       "url": "https://huggingface.co/Akahsizrr/voltron-1.1-mini",
@@ -154040,6 +154378,40 @@
         "eval",
         "model-serving",
         "training"
+      ]
+    },
+    {
+      "name": "TWIN: Playing an Unknown Game with a Test-Time Digital Twin",
+      "genre": "eval",
+      "url": "https://github.com/Alexyskoutnev/TWIN-ARC-AGI-3",
+      "repo": "Alexyskoutnev/TWIN-ARC-AGI-3",
+      "license": "MIT",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-07-31",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 13398,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のスコア・比較結果は作者側の報告で、独立した再実行による確認はしていない。READMEで確認できた範囲に実行手順、依存関係、対応OSの詳細はない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131998882120798502"
+      ],
+      "fetched_at": "2026-12-27T03:48:08.708055+00:00",
+      "path": "entries/eval/alexyskoutnev-twin-arc-agi-3.md",
+      "summary": "未知のARC-AGI-3ゲームを観察し、状態遷移 step(grid, action) -> grid とゴール判定 goal_reached(grid) -> bool をPythonコードのワールドモデルとして記述する。過去の操作をモデル上で再生して整合性を確認し、モデル内で解を探索してから実ゲームで操作する。予測",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -163749,6 +164121,40 @@
       ]
     },
     {
+      "name": "KLinePlayground",
+      "genre": "finance-quant",
+      "url": "https://github.com/fat7/KLinePlayground",
+      "repo": "fat7/KLinePlayground",
+      "license": "MIT",
+      "stars": 147,
+      "language": "Python",
+      "created": "2025-08-31",
+      "updated": "2026-10-12",
+      "forks": 34,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 2496,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はTradingView向けのVWAP・Pine Script日中戦略と公開ソースを主張しているが、対象リポジトリのREADMEはPyWebViewベースのA股K線復盤・模擬取引アプリを説明しており、投稿で述べられたVWAP/Pine Script資料との一致を示していない。 投稿文はTradingView用のVWAP・Pine Script戦略を紹介しているが、対象リポジトリのREADMEはPyWebViewベースのA股K線復盤・模拟交易アプリを説明しており、投稿の戦略やインジケーターとの一致は確認できない。READMEの記載を超える効果や動作は未確認。READMEは商用利用について作者への連絡を案内しているが、具体的な条件は不明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_zheergen/status/2131991557729652827"
+      ],
+      "fetched_at": "2026-12-27T03:48:56.558465+00:00",
+      "path": "entries/finance-quant/fat7-klineplayground.md",
+      "summary": "READMEによると、A股のK線復盤と模擬取引の訓練に使うデスクトップアプリ。過去の行情データを使った指定・ランダム選択の訓練、指標表示、売買コストやT+1ルールのシミュレーション、訓練後のレポートに対応すると説明されている。AIによる戦略実行や復盤点评もREADMEに記載がある。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "pypbo",
       "genre": "finance-quant",
       "url": "https://github.com/esvhd/pypbo",
@@ -166607,6 +167013,27 @@
       ],
       "fetched_at": "2026-12-24T15:17:43.217558+00:00",
       "path": "articles/2026-10-17-author-bittorrent-btt.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "EA開発再開と、AI注文生成トレードの現在地",
+      "genre": "finance-quant",
+      "url": "https://note.com/mabo_fx_ai/n/n19b1d1950675",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックテストの設定・データ条件や取引コストの詳細、報告された成績の独立検証は確認できない。実運用の有効性を示す独立した証拠ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mabo_fx_ai/status/2124537828805865476"
+      ],
+      "fetched_at": "2026-12-27T03:42:50.473348+00:00",
+      "path": "articles/2026-11-23-author-ea-ai.md",
       "purposes": [
         "finance-quant"
       ]
@@ -199260,6 +199687,41 @@
       "summary": "stdio MCPプロキシとして tools/list のスキーマを簡略化し、過大な tools/call 応答を制限する。READMEによると、エラー応答、画像、リソースはそのまま通過する。audit でサーバー別の初期トークン量を測定できる。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "xhs-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/Algovate/xhs-mcp",
+      "repo": "Algovate/xhs-mcp",
+      "license": "MIT",
+      "stars": 60,
+      "language": "TypeScript",
+      "created": "2025-09-25",
+      "updated": "2026-12-10",
+      "forks": 13,
+      "open_issues": 5,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 2260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/lovelyy2j1x/status/2131999025876627883"
+      ],
+      "fetched_at": "2026-12-27T03:38:55.295330+00:00",
+      "path": "entries/mcp-server/algovate-xhs-mcp.md",
+      "summary": "公式READMEでは、小紅書（Xiaohongshu）向けCLIおよびMCPサーバーとして、アカウントログイン、検索・閲覧、コメント、画像・動画投稿、クリエイターセンターでのノート管理に対応すると説明されています。READMEは0.8.16以降について、既存Cookieを読み込み、セッションに応じて更新を保存すると記載",
+      "purposes": [
+        "mcp-server",
+        "productivity"
       ]
     },
     {
@@ -275822,6 +276284,40 @@
       ]
     },
     {
+      "name": "正贤学习平台",
+      "genre": "other",
+      "url": "https://github.com/132465798a/zx-study",
+      "repo": "132465798a/zx-study",
+      "license": "MIT",
+      "stars": 680,
+      "language": "TypeScript",
+      "created": "2026-10-20",
+      "updated": "2026-10-23",
+      "forks": 147,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 35502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、題庫の内容は公開データセットと内蔵生成器に由来し、関連コンテンツの著作権は原作者にあるとしている。題庫コンテンツの個別利用条件はREADMEだけでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2131991254745427997"
+      ],
+      "fetched_at": "2026-12-27T03:41:09.059910+00:00",
+      "path": "entries/other/132465798a-zx-study.md",
+      "summary": "小学1〜6年生向けの中国語・数学・英語の学習アプリ。学年や知識点などで問題を選ぶ練習、時間制限付きの模擬試験と自動採点、間違えた問題の記録・再練習、印刷用の問題用紙や解答用紙の作成に対応するとREADMEに記載。漢字の筆順アニメーション、英語のリスニングやディクテーション、複数利用者ごとの学習記録、制限時間チャレンジや",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "EdgeSSH",
       "genre": "other",
       "url": "https://github.com/aozorae/EdgeSSH",
@@ -284283,6 +284779,40 @@
       "fetched_at": "2026-12-26T17:07:05.070689+00:00",
       "path": "entries/other/xy-tuoren-agy-family.md",
       "summary": "READMEによると、Antigravityの家庭グループでメンバー別の用量を集計して看板に表示し、超過時の通知や自動ロックを設定できます。READMEは、クライアントが時間・モデル・Token・参考金額の統計を送信し、チャット内容・コード・認証情報は送信しないと説明しています。これらはリポジトリ作者の説明で、独立した",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Nostos",
+      "genre": "other",
+      "url": "https://github.com/BinCVER/nostos",
+      "repo": "BinCVER/nostos",
+      "license": "unknown",
+      "stars": 230,
+      "language": "unknown",
+      "created": "2026-12-04",
+      "updated": "2026-12-26",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 332505,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The repository does not provide the code yet. The README says the Windows app and browser demo are quantized versions with lower picture quality and place memory than the paper version; the reported results were not measured with those versions. The project’s software license is not specified in the supplied README. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2132004473014976743"
+      ],
+      "fetched_at": "2026-12-27T03:38:05.757981+00:00",
+      "path": "entries/other/bincver-nostos.md",
+      "summary": "READMEによると、テキストプロンプトまたは参照画像から世界を生成し、W/A/S/Dで移動、矢印キーで旋回して探索できます。カメラが離れた場所へ戻った際の見た目を保つ仕組みとして、過去の視点のうち現在のカメラと重なるものを選び、単眼深度で現在視点へ再投影してから、学習済みreaderをDiTへ渡すと説明されています。",
       "purposes": [
         "unclassified"
       ]
