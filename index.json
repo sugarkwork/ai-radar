@@ -1,5 +1,5 @@
 {
-  "count": 11885,
+  "count": 11896,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72561,6 +72561,27 @@
       ]
     },
     {
+      "name": "DEWAのAI活用と水分野の人材育成：UN Water Conferenceでの発言",
+      "genre": "article",
+      "url": "https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/12/at-un-water-conference-he-saeed-mohammed-al-tayer",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIの効果や導入実績はDEWA記事に記載された組織側の説明であり、独立した実測・検証はこの記事では示されていない。記事冒頭にはAI生成ポッドキャストの内容が原文と若干異なる可能性があるとの注記があるが、確認した本文は記事テキスト。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131775121375334720"
+      ],
+      "fetched_at": "2026-12-27T10:24:29.268722+00:00",
+      "path": "articles/2026-12-10-author-dewa-ai-un-water-conference.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DFSAの規制・監督業務におけるAIエージェント導入",
       "genre": "article",
       "url": "https://www.dfsa.ae/news/dfsa-advances-ai-enabled-regulation-deployment-agentic-ai-across-regulatory-functions",
@@ -77054,6 +77075,27 @@
       ]
     },
     {
+      "name": "GTA 6 Marbelle Hotel：金庫コードとホテル内イベントの手順",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2131694298978484328",
+      "published": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・報酬はGTA BOOM著者のプレイ報告に基づき、独立した実機検証は未確認。投稿の「$240,000相当の時計」は記事の記載（時計名のみ）からは確認できず、同記事では現金を合計$386と報告している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131694298978484328"
+      ],
+      "fetched_at": "2026-12-27T10:32:22.987026+00:00",
+      "path": "articles/2026-11-30-author-gta-6-marbelle-hotel.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GTA 6: ゲーム内で説明されない8つのヒント",
       "genre": "article",
       "url": "https://www.thebiglead.com/gta-6-tips-the-game-doesnt-tell-you/",
@@ -77136,6 +77178,28 @@
         "eval",
         "agent",
         "vision"
+      ]
+    },
+    {
+      "name": "GameScrub: 実ゲーム映像からHUDを除去する手法",
+      "genre": "article",
+      "url": "https://areeb2735.github.io/gamescrub/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定されたプロジェクトページは今回取得できず、本文との直接照合はできていない。評価値・効果は著者らの論文に記載された報告であり、独立実測ではない。実用時の画質や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124792067842838756"
+      ],
+      "fetched_at": "2026-12-27T10:28:21.286458+00:00",
+      "path": "articles/2026-11-20-author-gamescrub-hud.md",
+      "purposes": [
+        "video-gen",
+        "learning"
       ]
     },
     {
@@ -132101,6 +132165,43 @@
       ]
     },
     {
+      "name": "video-director",
+      "genre": "coding-agent",
+      "url": "https://github.com/win4r/video-director",
+      "repo": "win4r/video-director",
+      "license": "MIT",
+      "stars": 628,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-12-01",
+      "forks": 70,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 34327,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の評価は各構成につき各ブリーフ1回の結果で、README自身が方向性の参考として扱うよう記載している。キャラクター・イラスト動画、修正、ライブページ向けの指針は評価されておらず、他モデルとの統制比較も示されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2124792822322823539"
+      ],
+      "fetched_at": "2026-12-27T10:29:39.678468+00:00",
+      "path": "entries/coding-agent/win4r-video-director.md",
+      "summary": "Claude Codeで短い動画をコードとして制作するための指示・QAスキル。HTML、Canvas、SVG、Three.js、GSAP、Remotion等でアニメーションを作り、フレーム単位でMP4へレンダリングするワークフローを案内する。タイムライン検証スクリプトと動画QAスクリプトを収録し、文字サイズ・コントラス",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "Robotics for Google Antigravity",
       "genre": "coding-agent",
       "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
@@ -179376,6 +179477,40 @@
       ]
     },
     {
+      "name": "SnapRef",
+      "genre": "image-gen",
+      "url": "https://github.com/ArcAnima/SnapRef",
+      "repo": "ArcAnima/SnapRef",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-25",
+      "stars": 377,
+      "forks": 15,
+      "open_issues": 4,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 72,
+      "size_kb": 43300,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のSnapRef v3に関する再学習枚数、性能、ファイル容量、ワークフロー数、速度低下は、READMEが説明するMoss v4とは別版の主張であり、このREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131719957121749034"
+      ],
+      "fetched_at": "2026-12-27T10:20:52.164684+00:00",
+      "path": "entries/image-gen/arcanima-snapref.md",
+      "summary": "公式READMEによると、SnapRef Moss v4はComfyUI上で人物参照と画風参照を使う画像生成用ノード／アダプター。Character、Character & Style、Style、Mixの各モードがあり、人物1人の複数ビューや、2〜4人の別キャラクター参照を扱う設定が説明されている。READMEには参",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Jeveration",
       "genre": "image-gen",
       "url": "https://github.com/Carol-lyh/Jeveration",
@@ -199547,6 +199682,31 @@
       ]
     },
     {
+      "name": "Proton VPN",
+      "genre": "link-service",
+      "url": "https://protonvpn.com",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランあり。公式料金ページはProton Freeを$0.00/月と表示。VPN Plusなどの有料プランもある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "中国大陸からの接続可否、速度、安定性は未確認。投稿者による利用報告であり、利用環境や時期によって異なる可能性がある。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131712920702665170"
+      ],
+      "fetched_at": "2026-12-27T10:28:41Z",
+      "path": "links/link-service/protonvpn.com-proton-vpn.md",
+      "summary": "インターネット接続のプライバシー保護をうたうVPNサービス。",
+      "purposes": [
+        "network",
+        "security"
+      ]
+    },
+    {
       "name": "PyTorch CPU wheel index",
       "genre": "link-service",
       "url": "https://download.pytorch.org/whl/cpu",
@@ -200303,6 +200463,30 @@
       "summary": "AIを使ってWebサイトやアプリのUIモックアップ、ワイヤーフレーム、プロトタイプを作成するサービス。",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "VPN cat（快喵VPN）",
+      "genre": "link-service",
+      "url": "https://vpncat.net/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは広告付き。Premiumは月額US$4.99、年額US$29.99（ページ表示は米国App Store価格）。7日間無料トライアルの案内あり。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による中国大陆での利用可否、速度、安定性は未確認。公式ページの無料サーバーは12か国と記載されているが、中国大陆からの接続可否は明記されていない。公式ページの表示価格は米国App Store向けで、他地域の価格はアプリ内表示による。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131712920702665170"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-service/vpncat.net-vpn-cat-vpn.md",
+      "summary": "iPhone/iPadで利用するVPNサービス。公式ページは、国を選んで接続する使い方を案内している。",
+      "purposes": [
+        "network"
       ]
     },
     {
@@ -287127,6 +287311,42 @@
       ]
     },
     {
+      "name": "Tomoru",
+      "genre": "other",
+      "url": "https://github.com/ACAne0320/Tomoru",
+      "repo": "ACAne0320/Tomoru",
+      "license": "GPL-3.0",
+      "stars": 724,
+      "language": "Go",
+      "created": "2026-10-31",
+      "updated": "2026-12-26",
+      "forks": 42,
+      "open_issues": 13,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48619,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は翻訳モデルをHy-MT2と記載しているが、対象リポジトリの公式READMEはHy-MT3と記載している。 投稿では翻訳モデルをHy-MT2としていますが、公式READMEはHy-MT3と記載しています。READMEの記載を採用しました。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2124803295722299521"
+      ],
+      "fetched_at": "2026-12-27T10:34:35.229220+00:00",
+      "path": "entries/other/acane0320-tomoru.md",
+      "summary": "PCで再生中の音声を認識し、画面上に二言語字幕を表示する。音声認識と翻訳はローカルまたは選択したクラウドサービスで実行できる。アプリ単位またはシステム全体の音声を字幕化でき、画面範囲を選択して無音のゲーム台詞や画面内テキストを翻訳する機能もREADMEに記載されている。",
+      "purposes": [
+        "tts-audio",
+        "translation",
+        "media"
+      ]
+    },
+    {
       "name": "Orfeo",
       "genre": "other",
       "url": "https://github.com/Squarebow/Orfeo",
@@ -294144,6 +294364,40 @@
       "summary": "ピクセルグラフィックのローグライクゲームとして紹介されており、READMEは広範なMOD機能を特徴に挙げています。Google PlayとSnap Storeの配布先、および翻訳プロジェクトへのリンクがあります。",
       "purposes": [
         "translation"
+      ]
+    },
+    {
+      "name": "go-btfs",
+      "genre": "other",
+      "url": "https://github.com/bittorrent/go-btfs",
+      "repo": "bittorrent/go-btfs",
+      "license": "unknown",
+      "stars": 305,
+      "language": "HTML",
+      "created": "2021-12-14",
+      "updated": "2025-10-09",
+      "forks": 99,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 265166,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順と機能説明は掲載資料に記載された内容であり、実機での動作や効果は独立確認していない。添付READMEはBTFS 4.0を説明している。ライセンス条件は添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131698836183613618"
+      ],
+      "fetched_at": "2026-12-27T10:27:20.251377+00:00",
+      "path": "entries/other/bittorrent-go-btfs.md",
+      "summary": "READMEはBTFSをブロックチェーン技術とP2P転送を使う分散ファイルストレージシステムと説明し、複数のノードにファイルを保存できるとしている。READMEに記載された機能説明であり、実際の性能・安全性は独立確認していない。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -307592,6 +307846,42 @@
       "summary": "DeFi・Web3向けAIエージェントの開発募集を閲覧できる。新規AMMペア監視、裁定機会の検出、清算リスク監視などの募集例が掲載されている。",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Hexprite",
+      "genre": "other",
+      "url": "https://github.com/showmik/hexprite",
+      "repo": "showmik/hexprite",
+      "license": "unknown",
+      "stars": 20,
+      "language": "C#",
+      "created": "2026-08-19",
+      "updated": "2026-10-17",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 41,
+      "size_kb": 54639,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能の記述は公式READMEにある作者側の説明で、独立した動作確認を示すものではありません。READMEのライセンスバッジはGPL-3.0を示していますが、提供されたGitHub API情報ではライセンスがunknownです。適用条件はLICENSE本文で確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124797607343960370"
+      ],
+      "fetched_at": "2026-12-27T10:31:40.686126+00:00",
+      "path": "entries/other/showmik-hexprite.md",
+      "summary": "公式READMEでは、1-bitモノクロ画像とビットマップフォントの編集、C・H・Pythonファイル内のスプライト配列抽出、ソースファイルとの双方向同期、タイムラインとオニオンスキンによるアニメーション編集を紹介しています。Adafruit GFX、u8g2（BDF）、LVGL v8/v9向けフォント書き出しや、C配",
+      "purposes": [
+        "assets",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -349280,6 +349570,42 @@
         "video-gen",
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "OpenDirector",
+      "genre": "video-gen",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector",
+      "repo": "ThinkFlowLab/OpenDirector",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「v0.1.0」は2026-11-06のリリースとしてREADMEに記載されています。投稿の説明にある「多トラック」や、16G VRAMでの完全オフライン動作について、提示されたREADMEの範囲では確認できません。READMEにあるローカル生成の記述は、実機での動作を独立確認したものではありません。",
+      "stars": 1292,
+      "forks": 108,
+      "open_issues": 382,
+      "size_kb": 261392,
+      "language": "Python",
+      "created": "2026-10-26",
+      "updated": "2026-12-27",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AyccAI/status/2131707150280118385"
+      ],
+      "fetched_at": "2026-12-27T10:21:20.394516+00:00",
+      "path": "entries/video-gen/thinkflowlab-opendirector.md",
+      "summary": "AIエージェントと同じ編集可能なプロジェクトを共有し、ChatまたはCanvasで動画制作を進められる。既存映像の編集、映像・画像・音声の生成、ショットのタイムライン編集、MP4出力に対応するとREADMEに記載されている。ローカルモデルはComfyUIまたはvLLM-Omniで利用できる。",
+      "purposes": [
+        "video-gen",
+        "agent",
+        "model-serving"
       ]
     },
     {
