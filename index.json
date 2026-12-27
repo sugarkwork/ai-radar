@@ -1,5 +1,5 @@
 {
-  "count": 12740,
+  "count": 12748,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17335,6 +17335,41 @@
       ]
     },
     {
+      "name": "PinchDrop",
+      "genre": "3d-motion",
+      "url": "https://github.com/xibihe/PinchDrop",
+      "repo": "xibihe/PinchDrop",
+      "license": "unknown",
+      "stars": 125,
+      "language": "Swift",
+      "created": "2026-11-20",
+      "updated": "2026-11-21",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 63643,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立した実機検証をしていません。コードと文書はPolyForm Noncommercial 1.0.0。写真作品と対応素材はPinchDropでの非商用利用条件で同梱され、商用利用または作品単体の再利用は作者への問い合わせが必要です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131192252307214657"
+      ],
+      "fetched_at": "2026-12-27T22:21:52.867074+00:00",
+      "path": "entries/3d-motion/xibihe-pinchdrop.md",
+      "summary": "iPhoneなどに表示した写真をVision Proで認識し、対応するGaussianシーンをローカル描画します。右手のピンチと手を開く操作でシーンを表示します。プロジェクトには写真と準備済みシーンの組が4つ含まれます。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "PhysicsVAE",
       "genre": "3d-motion",
       "url": "https://github.com/facebookresearch/PhysicsVAE",
@@ -27739,6 +27774,40 @@
       "fetched_at": "2026-12-25T06:10:18.313903+00:00",
       "path": "entries/3d-motion/tombelieber-sd-gundam-studio.md",
       "summary": "READMEでは、カメラ切替とクリップ再生を備えた3Dビューアー、部品の分解・個別表示、翼の低速再生と1/60秒単位のコマ送りを紹介している。独立したFold Studyでは視点回転、時刻指定、コマ送り、Boost時のパネル傾斜を操作できる。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Transit Simulator",
+      "genre": "3d-motion",
+      "url": "https://github.com/ownerofglory/transport-simulator",
+      "repo": "ownerofglory/transport-simulator",
+      "license": "MIT",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-06-19",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 83,
+      "commit_cadence": "daily",
+      "commits_90d": 88,
+      "size_kb": 3260207,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と手順を掲載。実機での動作や投稿者が述べるライブ交通データの実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131165816187957593"
+      ],
+      "fetched_at": "2026-12-27T22:23:05.544634+00:00",
+      "path": "entries/3d-motion/ownerofglory-transport-simulator.md",
+      "summary": "READMEによると、ブラウザーで公共交通をシミュレーションするプロトタイプ。11都市のモジュールを収録し、都市ごとに地下鉄・バス・路面電車・鉄道などの交通モードを設定できる。StuttgartにはVVSリアルタイム交通を使うライブモードがある。",
       "purposes": [
         "3d-motion"
       ]
@@ -39497,6 +39566,41 @@
       "purposes": [
         "agent-framework",
         "training"
+      ]
+    },
+    {
+      "name": "LearnHarness",
+      "genre": "agent-framework",
+      "url": "https://github.com/amosblomqvist/learnharness",
+      "repo": "amosblomqvist/learnharness",
+      "license": "AGPL-3.0",
+      "stars": 19482,
+      "language": "TypeScript",
+      "created": "2026-10-16",
+      "updated": "2026-12-27",
+      "forks": 2267,
+      "open_issues": 1103,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18595,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125103368716824837"
+      ],
+      "fetched_at": "2026-12-27T22:21:15.673547+00:00",
+      "path": "entries/agent-framework/amosblomqvist-learnharness.md",
+      "summary": "現在の理解度を測り、目標までの依存関係を計画して、回答や考え方に応じたレッスンと練習を行う学習用エージェントハーネス。知識を命題と推論のつながりとして保存し、後のセッションで参照できる。ファイル添付、バックグラウンド調査、図解やインタラクティブな説明の作成にも対応するとREADMEに記載されている。",
+      "purposes": [
+        "agent-framework",
+        "learning"
       ]
     },
     {
@@ -80734,6 +80838,27 @@
       ]
     },
     {
+      "name": "FactoryでVercel AI Gatewayのクレジットを使う",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金について、記事は推論トークンにマークアップやプラットフォーム手数料がないと説明する一方、AI Gatewayの料金資料では無料枠は対象モデルとモデル別レート制限があり、全モデル利用にはクレジット購入が必要とされる。利用可能モデルと総費用は選択モデル・チームの課金条件による。記事記載の手順・機能は独立に実機検証していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2131169152727683177"
+      ],
+      "fetched_at": "2026-12-27T22:20:59.664660+00:00",
+      "path": "articles/2026-12-09-author-factory-vercel-ai-gateway.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Fake WinRust site winrust.com drops XMRig miner and keylogger",
       "genre": "article",
       "url": "https://hol.org/blog/winrust-fake-site-malware",
@@ -83678,6 +83803,29 @@
       "path": "articles/2026-11-17-author-getting-ai-out-of-the-demo-and-into-businesses-globally.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Getty Images対Stability AI控訴審判決と英国著作権法上のAIモデルの扱い",
+      "genre": "article",
+      "url": "https://xenospectrum.com/getty-stability-appeal-model-weights/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "判決の射程は英国法と本件の請求・事実関係に限られる。判決文は、モデルがGetty作品の全部または実質的部分を含むことや記憶していることが主張されていないと明記しており、学習の適法性一般や記憶・再現がある場合の結論を示していない。記事にある日本法との比較や政策上の説明は英国控訴院の判断そのものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/XenoSpectrumJP/status/2131172850803548568"
+      ],
+      "fetched_at": "2026-12-27T22:19:32.952158+00:00",
+      "path": "articles/2026-12-11-author-getty-images-stability-ai-ai.md",
+      "purposes": [
+        "policy",
+        "image-gen",
+        "model-design"
       ]
     },
     {
@@ -141492,6 +141640,42 @@
       "summary": "Google AntigravityおよびGemini CLI向けのサンプルスキルを提供します。Antigravity向けには、自然言語の依頼を専門的な指示・ツール・コンテキストへ振り分ける「Agentic Command」パターンを、基本ルーティング、静的リソース利用、Few-Shot学習、ツール利用と検証の4段階で",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "SOMA",
+      "genre": "coding-agent",
+      "url": "https://github.com/Kai-Jungsthoefel/SOMA",
+      "repo": "Kai-Jungsthoefel/SOMA",
+      "license": "GPL-3.0",
+      "stars": 651,
+      "language": "TypeScript",
+      "created": "2026-10-10",
+      "updated": "2026-12-18",
+      "forks": 90,
+      "open_issues": 6,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20574,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はWindows中心に開発・テストし、LinuxとmacOSでの利用実績は少ないと記載。作者が述べる「very good results」などの評価は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131183101367996654"
+      ],
+      "fetched_at": "2026-12-27T22:27:22.566871+00:00",
+      "path": "entries/coding-agent/kai-jungsthoefel-soma.md",
+      "summary": "READMEによると、SOMAはAIエージェントがCadQueryのPythonコードを書き、変更ごとにパラメトリック3Dモデルを再構築してビューアに表示するデスクトップCADアプリ。モデルの確認、計測、ビュー上への描画とエージェントへの修正依頼ができ、STL・3MFなどへエクスポートできる。READMEには断面表示、",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -262244,6 +262428,40 @@
       ]
     },
     {
+      "name": "GhostTrack",
+      "genre": "other",
+      "url": "https://github.com/HunxByts/GhostTrack",
+      "repo": "HunxByts/GhostTrack",
+      "license": "unknown",
+      "stars": 21244,
+      "language": "Python",
+      "created": "2023-04-15",
+      "updated": "2024-01-11",
+      "forks": 2895,
+      "open_issues": 150,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 295,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある電話番号・ユーザー名の検索範囲、IPの地理的位置や通信事業者情報について、READMEでは具体的な取得内容や精度を確認できない。README記載の機能・手順は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131183180220596706"
+      ],
+      "fetched_at": "2026-12-27T22:26:40.375491+00:00",
+      "path": "entries/other/hunxbyts-ghosttrack.md",
+      "summary": "READMEでは、IP Tracker、Phone Tracker、Username Trackerの各メニューを案内し、IP、電話番号、ソーシャルメディア上のユーザー名に関する情報を検索できると説明している。具体的な検索対象や結果の精度はREADMEに記載されていない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "visx",
       "genre": "other",
       "url": "https://github.com/airbnb/visx",
@@ -316522,6 +316740,41 @@
       "summary": "画像と自然言語指示などの入力から、指定された物体の3Dバウンディングボックスを出力する。入力にはカテゴリラベル、2D点、矩形のプロンプトも使えるとREADMEに記載。深度入力は任意。出力は対象ごとのJSON配列で、カメラ座標系の中心位置と寸法はメートル単位、角度はπで正規化される。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "OpenVision",
+      "genre": "other",
+      "url": "https://github.com/rayl15/OpenVision",
+      "repo": "rayl15/OpenVision",
+      "license": "MIT",
+      "stars": 277,
+      "language": "Swift",
+      "created": "2026-02-09",
+      "updated": "2026-12-27",
+      "forks": 93,
+      "open_issues": 7,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 79270,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは「Meeting Notes」の説明途中で終わっているため、ビルド・導入手順など後続の記載は確認できていない。端末内処理の説明はREADMEの記載であり、独立した実機検証ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125107148011327638"
+      ],
+      "fetched_at": "2026-12-27T22:30:30.700248+00:00",
+      "path": "entries/other/rayl15-openvision.md",
+      "summary": "Meta Ray-BanスマートグラスをAIアシスタントに接続するiOSアプリ。READMEは、SmolVLM2選択時の端末内写真QAとオフラインのライブ映像モードを説明している。ライブモードではグラスのカメラ映像を使って質問でき、音声認識、回答生成、読み上げを端末内で行うとしている。会議メモについても、音声と文字起こ",
+      "purposes": [
+        "tts-audio",
+        "assistant"
       ]
     },
     {
