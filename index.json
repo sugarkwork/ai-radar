@@ -1,5 +1,5 @@
 {
-  "count": 11807,
+  "count": 11829,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17371,6 +17371,41 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "PartFit",
+      "genre": "3d-motion",
+      "url": "https://github.com/weilueluo/partfit",
+      "repo": "weilueluo/partfit",
+      "license": "Apache-2.0",
+      "stars": 97,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-14",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8066,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの品質・速度・比較値は作者が示した評価で、独立検証は未確認。README添付本文が末尾で途切れているため、ライセンス節の残りの条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131720728617631941"
+      ],
+      "fetched_at": "2026-12-27T09:41:22.060216+00:00",
+      "path": "entries/3d-motion/weilueluo-partfit.md",
+      "summary": "複数方向の正投影画像、ベースの3Dモデル、未配置のパーツメッシュから、各パーツの姿勢や位置を推定して組み立て、単一GLBまたはパーツ別GLBとassembly.jsonを出力する。READMEはキャラクター、クリーチャー、乗り物、プロップを対象例として挙げ、ベースのリグとアニメーションを保持すると説明している。",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -60658,6 +60693,27 @@
       ]
     },
     {
+      "name": "ACE Music v1 FlashをComfyUIで使う手順と機能紹介",
+      "genre": "article",
+      "url": "https://comfyui-wiki.com/en/news/2026-12-11-ace-music-v1-flash",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は「非公式のコミュニティ運営Wiki」と明記されている。8GB VRAM、生成時間、ベンチマーク等の性能記述は記事内の説明・プロジェクト側の比較として掲載され、独立実測ではない。実用性と再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/LucasCorleones/status/2131741374412394931"
+      ],
+      "fetched_at": "2026-12-27T09:42:44.176971+00:00",
+      "path": "articles/2026-12-11-author-ace-music-v1-flash-comfyui-857f09b9c1480c97.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ACE Music v1 Flash：在 ComfyUI 中开源生成歌曲",
       "genre": "article",
       "url": "https://comfyui-wiki.com/zh/news/2026-12-11-ace-music-v1-flash",
@@ -64050,6 +64106,26 @@
       "path": "articles/2018-11-20-author-alexa-will-soon-be-able-to-read-the-news-just-like-a-professional.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Alias 2027.1: API、Autodesk Assistant、Blenderファイルのネイティブ読み込み",
+      "genre": "article",
+      "url": "https://blogs.autodesk.com/design-studio/2026/11/19/alias-2027-1-api-autodesk-assistant-and-more/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124776464956772684"
+      ],
+      "fetched_at": "2026-12-27T09:47:37.896120+00:00",
+      "path": "articles/2026-11-19-author-alias-2027.1-api-autodesk-assistant-blender.md",
+      "purposes": [
+        "3d-motion",
+        "mcp-server"
       ]
     },
     {
@@ -81005,6 +81081,25 @@
       ],
       "fetched_at": "2026-12-26T08:24:54.420261+00:00",
       "path": "articles/2026-12-15-author-ideogram-4.6-h3-image-qwen-image-2.1.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Ideogram 4.6・MOSS Image・Krea 2 Turboの画像生成比較",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yiy4cw/ideogram_46_vs_moss_image_vs_krea_2_turbo/",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131720613916193094"
+      ],
+      "fetched_at": "2026-12-27T09:48:17.235163+00:00",
+      "path": "articles/2026-12-12-author-ideogram-4.6-moss-image-krea-2-turbo.md",
       "purposes": [
         "image-gen"
       ]
@@ -99496,6 +99591,28 @@
       "path": "articles/2026-12-10-author-thinking-with-spatial-evidence-evidencethinker.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "ThinkingCap: Qwen4-35B-A3B — 出力トークンを最大47%、平均29%削減したという評価",
+      "genre": "article",
+      "url": "https://bottlecapai.com/post/thinkingcap-qwen4-35b-a3b/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン削減と精度の数値はBottleCap AIによる自社評価の報告で、独立検証ではない。記事では単一ターン評価とエージェント評価で実行ハードウェアが異なること、これらの結果はレイテンシやスループットの測定ではないことも説明されている。DeepSWEでは精度差が−6.86ポイント。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131737066719310058"
+      ],
+      "fetched_at": "2026-12-27T09:38:53.378740+00:00",
+      "path": "articles/2026-12-09-author-thinkingcap-qwen4-35b-a3b-47-29.md",
+      "purposes": [
+        "language",
+        "eval"
       ]
     },
     {
@@ -145755,6 +145872,43 @@
       ]
     },
     {
+      "name": "LlamaC",
+      "genre": "coding-agent",
+      "url": "https://github.com/merlinwarage/LlamaC",
+      "repo": "merlinwarage/LlamaC",
+      "license": "MIT",
+      "stars": 21,
+      "language": "C",
+      "created": "2026-10-29",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 86,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7219,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認に使えるREADME本文はQuick startの途中までです。Ollama以降の説明や、利用制限を含むライセンス本文は今回確認できていません。README記載の機能・手順は独立検証済みではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131737173225299977"
+      ],
+      "fetched_at": "2026-12-27T09:37:42.150588+00:00",
+      "path": "entries/coding-agent/merlinwarage-llamac.md",
+      "summary": "READMEでは、ローカルモデルやOpenAI互換API等と接続するWindows向けチャットアプリとして紹介されています。モデルによるファイルの読み書き・作成やコマンド実行、MCPサーバーとAgent Skillsの利用などが記載されています。これらはREADMEの説明であり、独立した動作確認はしていません。",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "assistant",
+        "integration"
+      ]
+    },
+    {
       "name": "Next-Gen Claude Skills",
       "genre": "coding-agent",
       "url": "https://github.com/suhanr/next-gen-claude-skills",
@@ -155175,6 +155329,35 @@
       "purposes": [
         "coding-agent",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Tess-4.5-Qwen4-35B-A3B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/migtissera/Tess-4.5-Qwen4-35B-A3B",
+      "model": "migtissera/Tess-4.5-Qwen4-35B-A3B",
+      "license": "apache-2.0",
+      "downloads": 17,
+      "likes": 9,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BenchLocalの比較、M4 Maxでの速度、モデルの挙動は配布者が記載した測定結果で、独立した再現確認は未実施。BenchLocalでは温度1.0時の単回実行にパックあたり約1〜2シナリオのばらつきがあると注記されている。作者は英語でのソフトウェア開発・エージェント作業向けと説明している。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137069717974376632"
+      ],
+      "fetched_at": "2026-12-27T09:34:57.181019+00:00",
+      "path": "models/coding-agent/migtissera-tess-4.5-qwen4-35b-a3b.md",
+      "summary": "配布者は、実際のツール定義と作業ディレクトリを与えて使うソフトウェア開発・エージェント向けモデルとして説明している。モデルカード記載のBenchLocal 150課題では、ベースモデルの123/150に対してPass@1が128/150。再試行込みの生成トークン数は262.1Kから182.7K、所要時間は57分35秒か",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "development"
       ]
     },
     {
@@ -248619,6 +248802,42 @@
       ]
     },
     {
+      "name": "Crucix",
+      "genre": "other",
+      "url": "https://github.com/calesthio/Crucix",
+      "repo": "calesthio/Crucix",
+      "license": "AGPL-3.0",
+      "stars": 12315,
+      "language": "JavaScript",
+      "created": "2026-03-14",
+      "updated": "2026-05-20",
+      "forks": 1856,
+      "open_issues": 87,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3D地球儀や通知・LLM機能の実用性、データの正確性は独立検証していない。READMEで英語投稿を扱うと記載されているが、機能の日本語対応は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131713424782446959"
+      ],
+      "fetched_at": "2026-12-27T09:44:58.832827+00:00",
+      "path": "entries/other/calesthio-crucix.md",
+      "summary": "READMEによると、27のOSINTデータソースを15分ごとに並列取得し、ダッシュボードに集約する。表示機能として3D WebGL地球儀、火災・航空機・放射線などのマーカー、ニュースや市場データ、データの差分表示が挙げられている。LLMを設定した場合のアイデア生成や、Telegram/Discordへのアラート送信も",
+      "purposes": [
+        "3d-motion",
+        "language",
+        "data"
+      ]
+    },
+    {
       "name": "Crawlab",
       "genre": "other",
       "url": "https://github.com/crawlab-team/crawlab",
@@ -255203,6 +255422,40 @@
       ]
     },
     {
+      "name": "SparkyFitness",
+      "genre": "other",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "repo": "CodeWithCJ/SparkyFitness",
+      "license": "unknown",
+      "stars": 7616,
+      "language": "TypeScript",
+      "created": "2025-06-21",
+      "updated": "2026-12-27",
+      "forks": 565,
+      "open_issues": 149,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 310890,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは非商用で、商用利用には許可が必要とREADMEに記載。投稿文の「強制サブスクリプションなし」や各機能の実用性は、READMEの記述を独立に確認したものではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131724455177261074"
+      ],
+      "fetched_at": "2026-12-27T09:35:14.031084+00:00",
+      "path": "entries/other/codewithcj-sparkyfitness.md",
+      "summary": "栄養、運動、水分、睡眠、断食、気分、身体測定の記録と、目標設定、日々のチェックイン、グラフ・レポート、複数プロフィールを備えるとREADMEに記載。Apple Health、Google Health Connect、Garmin Connect、Fitbitなどの連携も列挙されている。一部の連携はREADME上で未テ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "全网 VIP 视频免费解析脚本",
       "genre": "other",
       "url": "https://github.com/88lin/video_vip",
@@ -258941,6 +259194,42 @@
       ]
     },
     {
+      "name": "Motty",
+      "genre": "other",
+      "url": "https://github.com/t8y2/motty",
+      "repo": "t8y2/motty",
+      "license": "Apache-2.0",
+      "stars": 5693,
+      "language": "Go",
+      "created": "2026-10-22",
+      "updated": "2026-12-27",
+      "forks": 539,
+      "open_issues": 750,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 63790,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べるAI AgentのMCP連携、端末コンテキストの読み取り、許可後のコマンド実行は、提供されたREADME本文では確認できない。AI機能の詳細、実用性、再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131723822625898545"
+      ],
+      "fetched_at": "2026-12-27T09:34:45.117296+00:00",
+      "path": "entries/other/t8y2-motty.md",
+      "summary": "公式READMEは、SSH端末、SFTPパネル、ポート転送、VNC/RDPリモートデスクトップ、AIアシスタントを一つのウィンドウにまとめるデスクトップSSHクライアントと説明している。Dockerで動くブラウザ版も記載されている。READMEの説明に基づく機能紹介で、個別の動作を独立検証したものではない。",
+      "purposes": [
+        "ops",
+        "assistant",
+        "system"
+      ]
+    },
+    {
       "name": "Sill",
       "genre": "other",
       "url": "https://github.com/Saffsanity/sill",
@@ -262435,6 +262724,38 @@
       ]
     },
     {
+      "name": "atopile",
+      "genre": "other",
+      "url": "https://github.com/atopile/atopile",
+      "repo": "atopile/atopile",
+      "license": "MIT",
+      "stars": 4304,
+      "language": "Python",
+      "created": "2023-12-19",
+      "updated": "2026-10-14",
+      "forks": 284,
+      "open_issues": 34,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 163211,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2131733909457276936"
+      ],
+      "fetched_at": "2026-12-27T09:39:46.642420+00:00",
+      "path": "entries/other/atopile-atopile.md",
+      "summary": ".atoファイルで電子回路のモジュールやインターフェースを宣言的に記述する。コンパイラーが制約を解き、部品を選び、チェックを実行してKiCadレイアウトを更新する。BOM、製造・組立データ、レポートもビルド出力として挙げられている。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "LetRecovery",
       "genre": "other",
       "url": "https://github.com/NORMAL-EX/LetRecovery",
@@ -264285,6 +264606,42 @@
       "purposes": [
         "web-ui",
         "data"
+      ]
+    },
+    {
+      "name": "CyIME",
+      "genre": "other",
+      "url": "https://github.com/Cyletix/CyIME",
+      "repo": "Cyletix/CyIME",
+      "license": "GPL-3.0",
+      "stars": 3668,
+      "language": "Kotlin",
+      "created": "2026-09-22",
+      "updated": "2026-12-27",
+      "forks": 204,
+      "open_issues": 539,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 203342,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が挙げる双拼の隣接キー誤り訂正の5段階、SenseVoiceでの整句確定、X-ASRへの切替、空格長押し等の個別挙動は、確認できたREADME本文では裏付けられない。READMEに記載された機能・性能の効果は作者の説明で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TH_Ae86/status/2124769921657913426"
+      ],
+      "fetched_at": "2026-12-27T09:39:02.992528+00:00",
+      "path": "entries/other/cyletix-cyime.md",
+      "summary": "CyIMEはRimeエンジンを基盤にしたAndroid入力アプリ。READMEでは中国語入力方式のほか、英語・日本語などのキーボード、手書き、オフライン音声認識、画像からの文字認識、リアルタイム字幕、外観やジェスチャーの設定を案内している。軽量版はモデルを含まず、完全版にはSenseVoice音声モデルなどを内蔵すると",
+      "purposes": [
+        "tts-audio",
+        "documents",
+        "media"
       ]
     },
     {
@@ -274512,6 +274869,40 @@
       ]
     },
     {
+      "name": "户晨风直播文字稿全记录（2023–2025）",
+      "genre": "other",
+      "url": "https://github.com/Olcmyk/HuChenFeng",
+      "repo": "Olcmyk/HuChenFeng",
+      "license": "MIT",
+      "stars": 1700,
+      "language": "unknown",
+      "created": "2025-10-06",
+      "updated": "2026-02-17",
+      "forks": 186,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 30280,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "収録範囲や文字起こしの正確性はREADMEの作者説明に基づき、独立確認していない。READMEはMITと記載するが、文字起こし本文の利用条件は別途確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131714934052737375"
+      ],
+      "fetched_at": "2026-12-27T09:44:12.778083+00:00",
+      "path": "entries/other/olcmyk-huchenfeng.md",
+      "summary": "READMEの説明では、2023年初めから2025年末までの户晨风のライブ配信の文字稿を年・月別に整理し、GitHubまたはGitBookで閲覧・検索できる。リポジトリをクローンしてローカルで調査する方法も記載されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Decker",
       "genre": "other",
       "url": "https://github.com/JohnEarnest/Decker",
@@ -277420,6 +277811,42 @@
       "path": "entries/other/drawpile-drawpile.md",
       "summary": "同じキャンバス上で他の人と一緒に描画、ペイント、アニメーション制作ができる。",
       "purposes": [
+        "graphics",
+        "animation"
+      ]
+    },
+    {
+      "name": "react-native-gifted-charts",
+      "genre": "other",
+      "url": "https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts",
+      "repo": "Abhinandan-Kushwaha/react-native-gifted-charts",
+      "license": "MIT",
+      "stars": 1377,
+      "language": "TypeScript",
+      "created": "2021-07-30",
+      "updated": "2026-12-02",
+      "forks": 209,
+      "open_issues": 93,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 19209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124774965299839462"
+      ],
+      "fetched_at": "2026-12-27T09:45:14.276303+00:00",
+      "path": "entries/other/abhinandan-kushwaha-react-native-gifted-charts.md",
+      "summary": "棒、横棒、積み上げ棒、折れ線、面、円、ドーナツ、人口ピラミッド、レーダー、バブル、散布図、ローソク足チャートをReact Nativeで描画する。READMEは、データ変更時や読み込み時のアニメーション、クリック・スクロール、棒と折れ線の複合表示を機能として挙げている。ReactJS用の対応ライブラリでは、React ",
+      "purposes": [
+        "development",
         "graphics",
         "animation"
       ]
@@ -285843,6 +286270,40 @@
       ]
     },
     {
+      "name": "Release Downloader",
+      "genre": "other",
+      "url": "https://github.com/ziyuanhuishequ/release-downloader",
+      "repo": "ziyuanhuishequ/release-downloader",
+      "license": "Apache-2.0",
+      "stars": 704,
+      "language": "JavaScript",
+      "created": "2026-11-04",
+      "updated": "2026-12-02",
+      "forks": 49,
+      "open_issues": 10,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 37803,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある国内からのGitHub閲覧、回線数、速度向上、再開・自動切替等の効果は作者の説明であり、独立した実測や再現性は確認していない。README内で速度実測値が30 KB/sから200–300 KB/s、別箇所では50 MB/s超と異なる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131725888450658632"
+      ],
+      "fetched_at": "2026-12-27T09:48:25.257108+00:00",
+      "path": "entries/other/ziyuanhuishequ-release-downloader.md",
+      "summary": "GitHub Releaseのファイルを複数リポジトリからまとめてスキャン・選択・ダウンロードし、リポジトリ、OS、ファイル種別ごとに整理するデスクトップアプリ。Chrome系ブラウザーとFirefox向け拡張も案内され、Releaseページからのダウンロードに対応するとREADMEに記載。READMEは国内からのGi",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AniCraft",
       "genre": "other",
       "url": "https://github.com/storytold/anicraft",
@@ -293131,6 +293592,40 @@
       "fetched_at": "2026-12-25T04:51:27.892766+00:00",
       "path": "entries/other/rockorager-comview.md",
       "summary": "標準入力の unified diff を端末で表示する。左右分割表示、ファイル内検索、変更箇所の移動、エディターでの位置を開く操作、コメントの追加・編集に対応するとREADMEに記載されている。コメントは .comview/comments.json に保存される。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Laravel for COBOL",
+      "genre": "other",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは風刺プロジェクトと明記しています。掲載されたコード例や機能説明が実際に動作するか、READMEの取得範囲では確認できていません。",
+      "repo": "pihedy/laravel-cobol",
+      "stars": 278,
+      "forks": 11,
+      "open_issues": 1,
+      "size_kb": 629,
+      "language": "COBOL",
+      "created": "2026-12-02",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 41,
+      "commits_90d": 41,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131722994883948601"
+      ],
+      "fetched_at": "2026-12-27T09:45:47.614276+00:00",
+      "path": "entries/other/pihedy-laravel-cobol.md",
+      "summary": "READMEにはCOBOLによるルート定義、モデルのデータ構造、コントローラーのコード例が掲載されています。README自身が非公式の風刺プロジェクトと説明しているため、実装済み機能としては確認できていません。",
       "purposes": [
         "unclassified"
       ]
@@ -314170,6 +314665,34 @@
       ]
     },
     {
+      "name": "HYMTPruned-KOENJA-16B",
+      "genre": "other",
+      "url": "https://huggingface.co/schift-io/HYMTPruned-KOENJA-16B",
+      "model": "schift-io/HYMTPruned-KOENJA-16B",
+      "license": "apache-2.0",
+      "downloads": 72,
+      "likes": 0,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "chrF評価と容量・実行条件はモデルカードに記載された作者情報で、独立検証ではない。Quick Startはtrust_remote_code=Trueを指定しているため、利用前に取得コードを確認すること。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131714174329721274"
+      ],
+      "fetched_at": "2026-12-27T09:45:02Z",
+      "path": "models/other/schift-io-hymtpruned-koenja-16b.md",
+      "summary": "韓国語・英語・日本語間の6方向（ko↔en、ko↔ja、en↔ja）の翻訳用MoEモデル。モデルカード掲載の作者評価では、Google FLEURSの40件ずつ、計240訳をgreedy decodingで評価し、chrF値を比較している。",
+      "purposes": [
+        "translation",
+        "model-design"
+      ]
+    },
+    {
       "name": "Haas-ja-v1.5",
       "genre": "other",
       "url": "https://huggingface.co/third-intelligence/Haas-ja-v1.5",
@@ -316700,6 +317223,40 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Pelican Post | 新宿スカイ便",
+      "genre": "other",
+      "url": "https://github.com/kuurenu/pelican-bike-astra63",
+      "repo": "kuurenu/pelican-bike-astra63",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 3815,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の説明は502 mの沿岸コース「Coral Key」ですが、READMEは新宿周辺での自由移動版を説明しています。元投稿が指す版は確認できません。 元投稿は502 mの沿岸コースと12通の手紙を説明していますが、READMEは新宿周辺の自由移動と街10通・空2通の計12通を説明しています。READMEには過去版への言及がありますが、元投稿の説明がどの版を指すかは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131713174508281930"
+      ],
+      "fetched_at": "2026-12-27T09:45:37.220797+00:00",
+      "path": "entries/other/kuurenu-pelican-bike-astra63.md",
+      "summary": "READMEによると、新宿駅周辺をペリカンで自転車・徒歩・飛行して探索できます。街に10通、空に2通の手紙があり、回収数の制限時間はありません。地図から24か所へ移動でき、キーボード・マウス・タッチ操作に対応します。建物・道路・鉄道などを含む新宿の街並みを表示します。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -323088,6 +323645,43 @@
         "web-ui",
         "agent",
         "development"
+      ]
+    },
+    {
+      "name": "可灵 4.5 Preview 动漫导演",
+      "genre": "prompt-design",
+      "url": "https://github.com/nuyoah-ai-works/kling45-anime-director",
+      "repo": "nuyoah-ai-works/kling45-anime-director",
+      "license": "unknown",
+      "stars": 134,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 27,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 476,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは個人学習・非商用利用に限定し、商用利用や再配布などには作者の事前書面許可が必要と説明している。APIのlicense値はunknownで、添付資料にLICENSE本文はないため、ライセンスの詳細条件は未確認。対応言語は中文プロンプト出力の記載のみ確認でき、日本語対応は不明。実用性や生成結果は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2137049333522428196"
+      ],
+      "fetched_at": "2026-12-27T09:38:25.125176+00:00",
+      "path": "entries/prompt-design/nuyoah-ai-works-kling45-anime-director.md",
+      "summary": "可灵 4.5 Preview向けに、短いアイデア、分鏡の概要、先頭・末尾フレーム素材から中文のアニメ動画プロンプトを組み立てるAgent Skill。READMEでは3～45秒の二维・2.5Dアニメを対象とし、複数の分鏡・脚本形式を選べるとしている。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "agent"
       ]
     },
     {
@@ -337169,6 +337763,40 @@
       "purposes": [
         "tts-audio",
         "model-serving"
+      ]
+    },
+    {
+      "name": "ACE Music V1 Flash V100 Fork",
+      "genre": "tts-audio",
+      "url": "https://github.com/kuraneko1/ACE-Music-V1-Flash-v100",
+      "repo": "kuraneko1/ACE-Music-V1-Flash-v100",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 5372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・VRAM・音質比較はリポジトリ作者による報告で、独立実測は確認していない。README内の一部比較は特定の旧V100ビルドを基準としており、公式版との比較では音楽出力がフレーム22から異なるとの記載がある。配布GGUFモデルのライセンス・利用条件はこのREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_ryu15_/status/2131721113134882955"
+      ],
+      "fetched_at": "2026-12-27T09:39:09.512253+00:00",
+      "path": "entries/tts-audio/kuraneko1-ace-music-v1-flash-v100.md",
+      "summary": "READMEでは、NVIDIA Tesla V100（Volta、sm_70）向けにACE Music V1 Flashを動作させるフォークとして紹介されている。CUDA/C++エンジンのsm_70向け修正、LMとAudioDecoderの最適化、WebUI PWAの追加を記載。README作者は30秒曲や長尺曲の生成",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -359370,6 +359998,27 @@
       ]
     },
     {
+      "name": "MOSS画像とH3動画による郷愁表現の作例・設定メモ",
+      "genre": "video-gen",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yidrra/rural_youth_nostalgia_moss_images_h3_video_open/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の説明に基づく情報で、独立した動作確認ではない。使用モデルの詳細版、プロンプト、環境、デフォルトワークフローの具体的な内容は投稿内で確認できず、同じ結果を再現できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131720209769902502"
+      ],
+      "fetched_at": "2026-12-27T09:48:28.411356+00:00",
+      "path": "articles/2026-12-11-author-moss-h3.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MPEG-Diffusion: Mixed-Resolution Video Generation",
       "genre": "video-gen",
       "url": "https://dennismenn.github.io/mpeg-diffusion/",
@@ -362507,6 +363156,27 @@
         "tts-audio",
         "3d-motion",
         "media"
+      ]
+    },
+    {
+      "name": "前カットの終端静止画を連続性の参照に使い、文章で横顔アップへ構図を変える手順",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-123-minimax-h3-watching-track-and-field-news-side-profile-close-up-5s-previous-shot-end-frame-as-continuity-reference-camera-changed-by-text-3-refs-tv-off-screen-audio-only-00151-adopted-639/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の生成結果、所要時間、メモリ値および採用判断は著者の報告で、独立した実機検証は未確認。著者自身もニュース発話と口元の同期、テレビ音の定位を未確認としている。モデル一般に通用する効果は確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124762895175307700"
+      ],
+      "fetched_at": "2026-12-27T09:39:48.888956+00:00",
+      "path": "articles/2026-11-23-author-0fa1be50.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
