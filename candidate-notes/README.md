@@ -41,6 +41,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: victormustar の投稿](https://x.com/victormustar/status/2131454001220669891)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: usamaatalks の投稿](https://x.com/usamaatalks/status/2124981478257733691)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2137095031588782527)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2137095017416331304)
@@ -51,6 +53,8 @@
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2131468199472377868)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2131363558038368473)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2124949094812803429)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131528212501147757)
@@ -92,6 +96,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131384793149636694)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2125409156668813515>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131384768361316676)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131383625023393928)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131381489015419086)
@@ -99,11 +105,32 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131381486008066360)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131381075926802444)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/seiiiiiiiiiiru/status/2113374844221817108>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/seiiiiiiiiiiru/status/2113374844221817108>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131381064031760443)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131381039612453093)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/bruceradley/status/2114390295542636987>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131371042585374914)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131371030770061580)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2131367055417073676)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2131356936293724165)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/keitowebai/status/2131340632035909692>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2124986620017627218)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2124983499677700153)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2124982579103449262)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2124979163409138049)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2124896132090515671)
@@ -116,6 +143,9 @@
   - 公開に必須の根拠がそろっていません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2124892031143317671)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2131358353045832143)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2137201751845675253)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-v2-speech-cpp-gguf>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Aratako/Drama-3-Japanese-v2>。
@@ -149,18 +179,26 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: skunzu の投稿](https://x.com/skunzu/status/2124923432009642483)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2124975274609566148)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2124933247456960527)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sheloverue の投稿](https://x.com/sheloverue/status/2124956368226431346)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/heygen-com/hyperframes>。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2124981607471964198)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2131458900042142093)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2131458685172093325)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2131383433779990825)
+  - 提案された種別と配布先を確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2124910351355699470)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -229,6 +267,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mingzi206-gh/AetherHub>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2137205823369822320)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF>。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2137074011918209367)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2131426041390637382)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -253,11 +293,28 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: marvinmary99 の投稿](https://x.com/marvinmary99/status/2124918054299800001)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137154909497876821)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/subash/H3-Vanish-Anything>。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137154877650567411)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137119190108786827)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137100929463996773)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137061132888322111)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2137013407220166703)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2136995628765135169)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2136995540428832864)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2136974031807193112)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2136955497941172619)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2136955443570438413)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2131552340847333627)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -267,12 +324,21 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2131370833411182992)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2124981216118243829)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2124981123776405731)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2124981016045707527)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2124980285003702412)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: maestrooth の投稿](https://x.com/maestrooth/status/2124970094963093582)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: leopardracer の投稿](https://x.com/leopardracer/status/2131355303870439576)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: kazuwai1 の投稿](https://x.com/kazuwai1/status/2131366051522990116)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: jpAIlab の投稿](https://x.com/jpAIlab/status/2124971390067441711)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2131503735595544864)
@@ -332,6 +398,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: general_compute の投稿](https://x.com/general_compute/status/2131437732064825700)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2131358516338409529)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: fumokmm の投稿](https://x.com/fumokmm/status/2131406215699906744)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2131376859195883678)
@@ -341,8 +409,12 @@
 - [X: eva_morgan_ai の投稿](https://x.com/eva_morgan_ai/status/2124919921423610066)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: emptyeyesooo の投稿](https://x.com/emptyeyesooo/status/2131357072071778812)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: eluchocha の投稿](https://x.com/eluchocha/status/2124914838979682338)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: eduard_designs の投稿](https://x.com/eduard_designs/status/2124986147042369607)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2131380984880693587)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2124933501522735546)
@@ -409,6 +481,10 @@
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2131396084962361473)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/THUSI-Lab/GameDojo-4B>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2131388554517549543)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2131381855618232569)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2124955897105445197)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2124925956720840758)
@@ -435,6 +511,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2131409668329365835)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2131361612451954970)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: aura_uniiiii の投稿](https://x.com/aura_uniiiii/status/2131398957209407698)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2124897472937910675)
@@ -444,8 +522,22 @@
   - 公開に必須の根拠がそろっていません。
 - [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2131370133360931231)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2131366277755330780)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: airoa_org の投稿](https://x.com/airoa_org/status/2131418744710980052)
   - 公開に必須の根拠がそろっていません。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131358463158821376)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131358435178664355)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131357862828052944)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB>。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131357844977090985)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131357704346390854)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2131357685434003469)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137188334950654275)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137177684794908830)
@@ -464,26 +556,54 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/verycoololiver/Muse-Glimmer-1.5-30B-8GB-GGUF>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137158314727252122)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137158050599334157)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137158049060065467)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137152283926306924)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137142958541492467)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-urdu-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137142957241208921)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137135654693687746)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137135653783535637)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137132141834080732)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137128361247866980)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-thai-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137128359771426923)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137121570275369156)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-cjk-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137121568903802952)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137113016999071964)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-cyrillic-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137113015619145786)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137104204137161133)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-tamil-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137104202727821429)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137086333361238208)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/loay/pg-ocr-hebrew-v1>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137086331809395006)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137070224616669413)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137051855565852989)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137041536709693482)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137034239681966328)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137028958323409182)
+  - 提案された種別と配布先を確認できませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131527466376183893)
   - 提案された種別と配布先を確認できませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131527201262645556)
@@ -501,6 +621,22 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131375142685081724)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131360187113967656)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131360186195497175)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131360184421306873)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131360140418797638)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2131360138929786976)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2124987365877854428)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2124987113871495596)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2124987112399192517)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2124972535250845983)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -529,6 +665,8 @@
   - 元リンクと提案された掲載種別が一致しません。
 - [X: ZenithcoreAi の投稿](https://x.com/ZenithcoreAi/status/2124932751992488360)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: YoussefHosni95 の投稿](https://x.com/YoussefHosni95/status/2124983880516006027)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Yokohara_h の投稿](https://x.com/Yokohara_h/status/2131450321335701828)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2131394987828863451)
@@ -559,6 +697,9 @@
 - [X: UnslothAI の投稿](https://x.com/UnslothAI/status/2124898356770263382)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2131359601165803520)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2131429945612378408)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2131419208315453742)
@@ -578,8 +719,14 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2131370155871715756)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2131365904898244640)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2131355268848238774)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TALKTOAICODE の投稿](https://x.com/TALKTOAICODE/status/2131441481994908061)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Sunshin404 の投稿](https://x.com/Sunshin404/status/2131352738667929925)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ScarabOfficial の投稿](https://x.com/ScarabOfficial/status/2124954086948970649)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: SandrineZambou の投稿](https://x.com/SandrineZambou/status/2124978997620555875)
@@ -592,6 +739,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2131390802953728401)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2131360606577995861)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2131452707206738348)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/magnitudedev/magnitude>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2131445156423348280)
@@ -610,6 +759,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2131379039827001755)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2131354559565934608)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2124975022972518518)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2124959923293536650)
@@ -648,7 +799,33 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/line/lighthouse>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ollama/ollama>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2137028704912228796)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2137028448183013539)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136965181909692725)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136965053631136064)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964936295383150)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964816791351560)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964603586445677)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964530681086086)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964453229117463)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136964300917137438)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2136960325266334119)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2124979781477486679)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2124979513574764802)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2124976792712921289)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -717,6 +894,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2131382419009806486)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2124973926807957727)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/KanekoaTheGreat/status/2105339407301759366>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2124971127374291125)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2124967858275078367)
@@ -757,6 +936,8 @@
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2131397341630300383)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2131364374120222731)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: LubovisionAI の投稿](https://x.com/LubovisionAI/status/2131445634695680072)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Comfy-Org/ComfyUI>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2131423555049169073)
@@ -777,6 +958,8 @@
 - [X: ItsmeAjayKV の投稿](https://x.com/ItsmeAjayKV/status/2131412291983970447)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: HuggingPapers の投稿](https://x.com/HuggingPapers/status/2131361903624831252)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Hey_GraceWilson の投稿](https://x.com/Hey_GraceWilson/status/2124940317111791969)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HAYXtqsWTN58832 の投稿](https://x.com/HAYXtqsWTN58832/status/2131374894239961220)
@@ -798,6 +981,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/dotey/status/2136658233972457855>。
 - [X: GitTrend0x の投稿](https://x.com/GitTrend0x/status/2136982936012333195)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/anthropics/claude-code-action>。
+- [X: Feljoy_ix の投稿](https://x.com/Feljoy_ix/status/2131356572593102947)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: FaridaNever の投稿](https://x.com/FaridaNever/status/2124909023082213390)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/heygen-com/hyperframes>。
@@ -819,10 +1004,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2131416718861898170)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2131364625790931234)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sdpong/feedsieve>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sdpong/feedsieve>。
 - [X: ChatGPT の投稿](https://x.com/ChatGPT/status/2131482018211140040)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: CY160909 の投稿](https://x.com/CY160909/status/2131476776287166532)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: CY160909 の投稿](https://x.com/CY160909/status/2131365657212317696)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2131475264974524416)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2131386876141383972)
@@ -831,6 +1021,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2131379566300340644)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2124973703125782988)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2124970511549747237)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2124961301223158020)
@@ -870,6 +1063,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: 0xGky の投稿](https://x.com/0xGky/status/2131485421859156074)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: 0xGky の投稿](https://x.com/0xGky/status/2131384003286741494)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: 0xGky の投稿](https://x.com/0xGky/status/2124939790823108944)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
