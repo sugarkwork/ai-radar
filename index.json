@@ -1,5 +1,5 @@
 {
-  "count": 11518,
+  "count": 11535,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18076,6 +18076,42 @@
       ]
     },
     {
+      "name": "Opus 5.6 Blender Motion Graphics Skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+      "repo": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+      "license": "MIT",
+      "stars": 70,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 74905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された制作機能、8 GBメモリでの動作、作品例は作者の説明であり、独立した動作確認はしていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2136910669618315464"
+      ],
+      "fetched_at": "2026-12-27T06:05:19.511659+00:00",
+      "path": "entries/3d-motion/hash-7777-opus-5.6_blender_motion_graphics_skill.md",
+      "summary": "READMEでは、Blenderでコードから3Dモーショングラフィックス動画を作り、ナレーション、音楽、タイトル、キャプションまで制作するスキルと説明されています。制作工程として、アイデア生成と選別、静止画案の提示、音声・スコア制作、短い試作、批評を受けた修正、完成動画の制作が記載されています。これらはREADME上の",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "animation"
+      ]
+    },
+    {
       "name": "Aertak Reality Studio",
       "genre": "3d-motion",
       "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio",
@@ -22724,6 +22760,40 @@
       "purposes": [
         "3d-motion",
         "image-gen"
+      ]
+    },
+    {
+      "name": "Planopolis",
+      "genre": "3d-motion",
+      "url": "https://github.com/cvlab-kaist/Planopolis",
+      "repo": "cvlab-kaist/Planopolis",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-15",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 278601,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者側の説明で、独立した実機検証は未確認。コードはMITだが、モデル重みはCC BY-NC 4.0。動画用重みにはNVIDIA Open Model Licenseの条件も適用される。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131956525673619473"
+      ],
+      "fetched_at": "2026-12-27T06:08:21.209568+00:00",
+      "path": "entries/3d-motion/cvlab-kaist-planopolis.md",
+      "summary": "semantic mapとabsolute height mapから、各面に意味ラベルが付いた詳細な3D都市メッシュを生成する。生成メッシュから深度・意味情報をレンダリングし、カメラ軌道とテキストプロンプトを条件に都市の外観を動画化する。READMEでは生成動画を1クリップあたり5秒・16 fpsとしている。これらはR",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -38208,6 +38278,39 @@
       ]
     },
     {
+      "name": "Agent Development Kit (ADK) for Go",
+      "genre": "agent-framework",
+      "url": "https://github.com/google/adk-go",
+      "repo": "google/adk-go",
+      "license": "Apache-2.0",
+      "stars": 9134,
+      "language": "Go",
+      "created": "2025-05-05",
+      "updated": "2026-12-26",
+      "forks": 1001,
+      "open_issues": 333,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 46076,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:15:46.627683+00:00",
+      "path": "entries/agent-framework/google-adk-go.md",
+      "summary": "GoでAIエージェントのロジックやツール、オーケストレーションをコードとして定義し、単体または複数エージェントのアプリケーションを構築するためのフレームワーク。READMEは評価、デプロイ、既存ツールやカスタム関数の統合、コンテナ化にも対応すると説明している。",
+      "purposes": [
+        "agent-framework",
+        "ops"
+      ]
+    },
+    {
       "name": "firstmate",
       "genre": "agent-framework",
       "url": "https://github.com/kunchenguid/firstmate",
@@ -42150,6 +42253,42 @@
       ]
     },
     {
+      "name": "Live API - Web Console",
+      "genre": "agent-framework",
+      "url": "https://github.com/google-gemini/live-api-web-console",
+      "repo": "google-gemini/live-api-web-console",
+      "license": "Apache-2.0",
+      "stars": 2587,
+      "language": "TypeScript",
+      "created": "2024-12-09",
+      "updated": "2026-06-21",
+      "forks": 732,
+      "open_issues": 77,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7672,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:16:00.064910+00:00",
+      "path": "entries/agent-framework/google-gemini-live-api-web-console.md",
+      "summary": "Gemini Live APIをWebSocket経由で利用するReactスターターです。音声再生、マイク・Webカメラ・画面からのメディア取得、開発用の統合ログ表示を含みます。READMEにはGoogle Search groundingとグラフ描画を組み合わせるTypeScript例もあります。",
+      "purposes": [
+        "agent-framework",
+        "data",
+        "graphics"
+      ]
+    },
+    {
       "name": "ZDTaichu5.1-4B",
       "genre": "agent-framework",
       "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
@@ -42326,6 +42465,40 @@
       "purposes": [
         "agent-framework",
         "language"
+      ]
+    },
+    {
+      "name": "GenAI Processors Library",
+      "genre": "agent-framework",
+      "url": "https://github.com/google-gemini/genai-processors",
+      "repo": "google-gemini/genai-processors",
+      "license": "Apache-2.0",
+      "stars": 2145,
+      "language": "Python",
+      "created": "2025-04-29",
+      "updated": "2026-12-07",
+      "forks": 236,
+      "open_issues": 27,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2869,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:15:51.882458+00:00",
+      "path": "entries/agent-framework/google-gemini-genai-processors.md",
+      "summary": "Pythonでテキスト、画像、音声、JSONなどを扱うProcessorを組み合わせ、生成AI向けの非同期・並列処理やストリーミングを構成できる。READMEにはGeminiのターン単位API呼び出し向けGenaiModel、リアルタイム対話向けLiveProcessor、独自Processorの作成例がある。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -42900,6 +43073,42 @@
         "agent-framework",
         "media",
         "graphics"
+      ]
+    },
+    {
+      "name": "Agent Development Kit (ADK) for Java",
+      "genre": "agent-framework",
+      "url": "https://github.com/google/adk-java",
+      "repo": "google/adk-java",
+      "license": "Apache-2.0",
+      "stars": 1838,
+      "language": "Java",
+      "created": "2025-05-05",
+      "updated": "2026-12-26",
+      "forks": 481,
+      "open_issues": 130,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 26506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:16:00.589246+00:00",
+      "path": "entries/agent-framework/google-adk-java.md",
+      "summary": "Javaでエージェントの動作、ツール利用、オーケストレーションをコードとして定義できる。事前構築済みツール、独自関数、OpenAPI仕様を利用でき、複数の専門エージェントを階層的に組み合わせられる。READMEにはGoogle検索ツールを使うエージェントのJavaコード例と、テスト・評価・デバッグ・デモ用の開発UIが記",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "development"
       ]
     },
     {
@@ -48953,6 +49162,42 @@
       "summary": "READMEによると、Hermes Agentのstate.dbからセッションログを読み、ツールエラー、リトライの繰り返し、利用者の訂正や明示的な不満を分析して、スキルごとの成功率と弱点を整理します。弱点に応じたスキルの修正・新規作成や、弱いスキルへのGEPAによる自己進化を行い、CLIまたはTelegram向けのレポ",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "ADK Python Community Contributions",
+      "genre": "agent-framework",
+      "url": "https://github.com/google/adk-python-community",
+      "repo": "google/adk-python-community",
+      "license": "Apache-2.0",
+      "stars": 192,
+      "language": "Python",
+      "created": "2025-08-14",
+      "updated": "2026-11-23",
+      "forks": 87,
+      "open_issues": 89,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1443,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコミュニティ提供物を含むと説明しています。各モジュールの品質や個別の動作条件はREADMEから確認できません。投稿の「Gemini向け11リポジトリ」という説明と、このリポジトリの個別モジュールとの対応も確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:15:55.845401+00:00",
+      "path": "entries/agent-framework/google-adk-python-community.md",
+      "summary": "ADK向けの再利用可能なプラグイン、データベース・ベクトルストア・APIなどの外部サービス連携、エージェント用ツール、デプロイ用スクリプトや設定を探せます。READMEでは、コアADKの外側にある拡張を共有するリポジトリと説明しています。",
+      "purposes": [
+        "agent-framework",
+        "ops",
+        "data"
       ]
     },
     {
@@ -64412,6 +64657,27 @@
       ]
     },
     {
+      "name": "Best AI Affiliate Programs in 2026: Earn Recurring Commissions with RunningHub",
+      "genre": "article",
+      "url": "https://pre.runninghub.ai/blog/product-updates/best-ai-affiliate-programs",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "報酬率・対象取引・372日間の権利期間・出金条件はRunningHub側の記事の説明であり、独立した実績検証ではない。記事は372日を紹介cookie期間とは区別し、対象取引や個別条件に依存すると説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zmtlpg/status/2136514880756965424"
+      ],
+      "fetched_at": "2026-12-27T06:17:33.297353+00:00",
+      "path": "articles/2026-12-11-author-best-ai-affiliate-programs-in-2026-earn-recurring-commissions-with-runninghub.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Best Free LLM API With No Credit Card (December 2026): 5 Providers Ranked by Real Limits",
       "genre": "article",
       "url": "https://medium.com/@tonybobyone/best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-limits-1d655cc342a4",
@@ -67466,6 +67732,27 @@
       "path": "articles/2026-12-21-author-chatgpt-skydive-windows.md",
       "purposes": [
         "assistant"
+      ]
+    },
+    {
+      "name": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+      "genre": "article",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術的な結果とハードウェア推定は著者の報告で、独立実測・再現は未確認。著者自身も、GPU台数・地域・費用の推定には仮定があり国全体の集計や確定した下限ではないと説明している。検証手順の一部は外部依存物を取得するため、この記事の記述だけでは安全性や再現性を確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131962574979863017"
+      ],
+      "fetched_at": "2026-12-27T06:10:17.855787+00:00",
+      "path": "articles/2026-12-12-author-checkpoint-forensics-2-mainland-blackwell-clusters-disguised-b300s-and-six-chine.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -103894,6 +104181,27 @@
       ]
     },
     {
+      "name": "デジタル民主主義とAI政治のシステム｜国会トラッカー・広聴AI・合意形成AIを名古屋で作る（南京と名古屋のご縁から）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-13-digital-democracy-ai-seiji-system.html",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "システムの機能、稼働状況、利用実績や効果は著者・運営会社による説明であり、この記事では独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2131994276062257378"
+      ],
+      "fetched_at": "2026-12-27T06:07:10.490503+00:00",
+      "path": "articles/2026-12-13-author-ai-ai-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "トゥーン調キャラクターの雨天表現",
       "genre": "article",
       "url": "https://tech.sumzap.co.jp/entry/toon-character-rainy-look",
@@ -126841,6 +127149,40 @@
       "last_release_at": "",
       "path": "entries/coding-agent/nicholasspisak-second-brain.md",
       "summary": "raw/フォルダの素材をエージェントが構造化Wikiページにまとめ、相互参照とインデックスを維持する。Obsidianで閲覧し、クエリやWikiの健全性確認を行うための4つのスキルを提供する。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "old-coder",
+      "genre": "coding-agent",
+      "url": "https://github.com/AmazingAng/old-coder",
+      "repo": "AmazingAng/old-coder",
+      "license": "MIT",
+      "stars": 779,
+      "language": "Python",
+      "created": "2026-07-27",
+      "updated": "2026-11-23",
+      "forks": 63,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 8723,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、この仕組みが仕様に書かれた制約を実行可能な証拠にする一方、仕様の完全性や検査器・対応付けの真正性は証明しないと説明している。リポジトリのデモ報告では、過去の成功状態の再検証で欠陥と不健全なミューテーション実行器が見つかったと記載されている。README記載の機能・報告内容は独立に実機検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124655165999391180"
+      ],
+      "fetched_at": "2026-12-27T06:18:37.992377+00:00",
+      "path": "entries/coding-agent/amazingang-old-coder.md",
+      "summary": "コーディングエージェントに、実装前のテスト計画（SPEC）と実装後の検査結果レポート（EVIDENCE）を作成させるワークフローを提供する。READMEは、テスト一式、型・lint・複雑度、変更行カバレッジ、ミューテーションテスト、プロパティベーステスト、実行確認、依存関係・秘密情報の検査などをチェック項目として挙げ、",
       "purposes": [
         "coding-agent"
       ]
@@ -167723,6 +168065,41 @@
       ]
     },
     {
+      "name": "Chanlun Engine",
+      "genre": "finance-quant",
+      "url": "https://github.com/noahnan-max/Chanlun-Engine",
+      "repo": "noahnan-max/Chanlun-Engine",
+      "license": "Apache-2.0",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-10-20",
+      "updated": "2026-12-27",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 12360,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投資助言・売買指示・収益保証を行わず、注文執行も許可しないとREADMEに記載。内蔵データは合成データのみ。実際の市場データでの結果や有効性は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_zheergen/status/2136991035284938840"
+      ],
+      "fetched_at": "2026-12-27T06:19:06.976125+00:00",
+      "path": "entries/finance-quant/noahnan-max-chanlun-engine.md",
+      "summary": "缠論の包含関係、分型、筆、線段、中枢、6種類の買い・売り候補を段階別に表示し、形成時刻や条件を調べられる。過去の観測時点まで戻すリプレイ、30分・60分・日足・週足の観察、区間套の掘り下げ、MACD面積とDIF極値の比較補助を備える。学習センターには108課のガイド、用語集、入門ガイド、インタラクティブな合成データ事例",
+      "purposes": [
+        "finance-quant",
+        "learning"
+      ]
+    },
+    {
       "name": "FTS free TradingView indicators (ICT)",
       "genre": "finance-quant",
       "url": "https://github.com/lchabrand/fts-ict-tradingview-indicators",
@@ -180897,6 +181274,34 @@
         "model-design",
         "video-gen",
         "prompting"
+      ]
+    },
+    {
+      "name": "Steppe-AyVAE-2D",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/TensorForger/Steppe-AyVAE-2D",
+      "model": "TensorForger/Steppe-AyVAE-2D",
+      "license": "mit",
+      "downloads": 1626,
+      "likes": 5,
+      "created": "2026-12-21",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード本文はこの確認環境で直接取得できず、パラメータ数やモデル固有の実行条件は確認できていない。投稿にある「最大約1GB」の根拠も確認できず。透明画像・ComfyUI対応・反復拡大の手順は公式のComfyUI-Steppe READMEに記載があるが、対象モデルの実機動作は独立検証していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137024671279169860"
+      ],
+      "fetched_at": "2026-12-27T06:18:41Z",
+      "path": "models/image-gen/tensorforger-steppe-ayvae-2d.md",
+      "summary": "画像をVAE潜在表現上で拡大するSteppeのAyVAE-2D向けモデル。公式READMEでは、画像ファイルをAyVAEでエンコードしてSteppe Upscale Latentに通し、AyVAEでデコードする手順を案内している。RGBAではエンコードとデコードのalpha設定を有効にし、入力のMASKを接続する。",
+      "purposes": [
+        "image-gen",
+        "media"
       ]
     },
     {
@@ -256408,6 +256813,40 @@
       ]
     },
     {
+      "name": "Gemma Cookbook",
+      "genre": "other",
+      "url": "https://github.com/google-gemma/cookbook",
+      "repo": "google-gemma/cookbook",
+      "license": "Apache-2.0",
+      "stars": 4219,
+      "language": "Jupyter Notebook",
+      "created": "2024-05-27",
+      "updated": "2026-12-23",
+      "forks": 707,
+      "open_issues": 29,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 181308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の「Gemini向け11リポジトリ」やエージェント向け機能の説明は、このリポジトリのREADMEでは確認できない。READMEが説明する対象はGoogle Gemmaのガイドとサンプル。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:16:04.731155+00:00",
+      "path": "entries/other/google-gemma-cookbook.md",
+      "summary": "Google Gemma向けのガイドやサンプルを参照できる。READMEでは、チュートリアル、アプリ、研究向け実験、責任あるAI開発のノートブック、技術資料、過去の例を収録すると説明している。",
+      "purposes": [
+        "learning"
+      ]
+    },
+    {
       "name": "React Loading Skeleton",
       "genre": "other",
       "url": "https://github.com/dvtng/react-loading-skeleton",
@@ -277738,6 +278177,41 @@
       ]
     },
     {
+      "name": "Starwind UI",
+      "genre": "other",
+      "url": "https://github.com/starwind-ui/starwind-ui",
+      "repo": "starwind-ui/starwind-ui",
+      "license": "MIT",
+      "stars": 782,
+      "language": "TypeScript",
+      "created": "2025-02-21",
+      "updated": "2026-11-29",
+      "forks": 43,
+      "open_issues": 8,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 27603,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではVueとSvelteのアダプターをpublic betaと説明していますが、添付READMEでは公開ベータかどうかを確認できません。READMEは両アダプターを利用可能として説明しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124654411045605821"
+      ],
+      "fetched_at": "2026-12-27T06:18:32.777198+00:00",
+      "path": "entries/other/starwind-ui-starwind-ui.md",
+      "summary": "READMEでは、Tailwind CSSを使った55個のStyledコンポーネントをプロジェクトに追加してカスタマイズできると説明されています。Astro、React、Vue 3.5、Svelte 5向けのアダプターと、共有ランタイムが記載されています。キーボード操作とスクリーンリーダーへの配慮、Tailwind C",
+      "purposes": [
+        "web-ui",
+        "system"
+      ]
+    },
+    {
       "name": "Skyward",
       "genre": "other",
       "url": "https://github.com/kirklin/skyward",
@@ -287623,6 +288097,41 @@
       "summary": "READMEによると、階層ファイルを構造化されたゲームデータとして扱い、エンジンで読み込める。README掲載時点の説明では、ブラウザーで遊べる40階層（3D WebGL/WebGPU 39、2D 1）、全塔共通の開発者入口／試験場6件、テキスト潜行エンジン1件を用意。各デモの記載はプロジェクト側の説明であり、個別の動",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Gemini Meetup Workshops",
+      "genre": "other",
+      "url": "https://github.com/google-gemini/workshops",
+      "repo": "google-gemini/workshops",
+      "license": "Apache-2.0",
+      "stars": 237,
+      "language": "Jupyter Notebook",
+      "created": "2024-04-09",
+      "updated": "2026-11-06",
+      "forks": 65,
+      "open_issues": 406,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 171057,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとリポジトリはアーカイブ済みで、サンプルと依存関係は非推奨。現在の保守状況や各ワークショップの再現性は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131981111077019740"
+      ],
+      "fetched_at": "2026-12-27T06:16:05.420824+00:00",
+      "path": "entries/other/google-gemini-workshops.md",
+      "summary": "READMEでは、Geminiと関連するAI技術を使ったワークショップやデモを紹介している。例として、音声操作付きのゲーム分析、AIによる動画生成、マルチエージェントゲーム、デスクトップ操作などが挙げられている。",
+      "purposes": [
+        "video-gen",
+        "agent"
       ]
     },
     {
@@ -348344,6 +348853,41 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "ComfyUI-H3-Hourglass",
+      "genre": "video-gen",
+      "url": "https://github.com/alisson-anjos/ComfyUI-H3-Hourglass",
+      "repo": "alisson-anjos/ComfyUI-H3-Hourglass",
+      "license": "GPL-3.0",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 9407,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度値はREADME掲載のRTX 5090での各1回の測定で、サンプリング時間のみ。テキストエンコード、モデル読み込み、VAEデコードは含まれない。READMEは細部がネイティブH3より柔らかく、約30pxの顔・速い動き・小さい文字で品質が低下すると説明している。効果の独立再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137009578122563636"
+      ],
+      "fetched_at": "2026-12-27T06:19:11.965686+00:00",
+      "path": "entries/video-gen/alisson-anjos-comfyui-h3-hourglass.md",
+      "summary": "MiniMax-H3の中間Transformerブロックで2×2のトークン群を統合し、終盤で分割してネイティブ解像度に戻すComfyUIノード。READMEでは顔の位置を推定し、顔がありそうな領域の一部をネイティブトークンのまま処理すると説明している。作者のREADME掲載測定では、RTX 5090・2048×1152",
+      "purposes": [
+        "video-gen",
+        "model-design"
       ]
     },
     {
