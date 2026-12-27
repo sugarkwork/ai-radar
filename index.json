@@ -1,5 +1,5 @@
 {
-  "count": 12748,
+  "count": 12756,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -70655,6 +70655,27 @@
       ]
     },
     {
+      "name": "Are you a robot? Introducing “No CAPTCHA reCAPTCHA”",
+      "genre": "article",
+      "url": "https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html",
+      "published": "2014-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2014年当時のNo CAPTCHA reCAPTCHAについて説明しており、現在の提供状況や仕様を示す資料ではない。利用実績・効果の数値はGoogleの投稿者による報告で、独立検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2125097167308136711"
+      ],
+      "fetched_at": "2026-12-27T22:36:41.245591+00:00",
+      "path": "articles/2014-12-03-author-are-you-a-robot-introducing-no-captcha-recaptcha.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.39477",
@@ -81042,6 +81063,27 @@
       ],
       "fetched_at": "2026-12-23T08:58:33.636377+00:00",
       "path": "articles/2013-04-05-author-filmmakers-reflecting-on-filmmaking.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Find and build on artifacts your coworkers share",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Klaviyoの7,000超という件数と利用例は記事中のAnthropicおよびKlaviyo関係者による説明で、独立確認された実績としては扱わない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131154518427734441"
+      ],
+      "fetched_at": "2026-12-27T22:44:51.471782+00:00",
+      "path": "articles/2026-12-09-author-find-and-build-on-artifacts-your-coworkers-share.md",
       "purposes": [
         "unclassified"
       ]
@@ -105962,6 +106004,27 @@
       "path": "articles/2026-12-19-author-tasaki.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "TBPN『Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News』のメモ",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2128738588930318616",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NSAと8社の共同声明、RSA・楕円曲線暗号のリスク、ビットコインの下落率、Zscalerの棚卸し機能、NuvaCoreの期間・人員削減など、投稿内の記述は独立に確認できていないものがある。投稿者の要約・評価と、番組出演者の発言として記された内容を、独立した実測や確認済み事実と混同しないこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131168189426090277"
+      ],
+      "fetched_at": "2026-12-27T22:46:41.839074+00:00",
+      "path": "articles/2026-12-04-author-tbpn-post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -158936,6 +158999,38 @@
       ]
     },
     {
+      "name": "qiaomu-macos-dev",
+      "genre": "coding-agent",
+      "url": "https://github.com/joeseesun/qiaomu-macos-dev",
+      "repo": "joeseesun/qiaomu-macos-dev",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Swift",
+      "created": "2026-11-04",
+      "updated": "2026-11-17",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 6877,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125108402078835080"
+      ],
+      "fetched_at": "2026-12-27T22:37:54.857153+00:00",
+      "path": "entries/coding-agent/joeseesun-qiaomu-macos-dev.md",
+      "summary": "macOS向けのメニューバーアプリまたはウィンドウアプリを作るAgent Skill。SwiftPMのひな形、Lucideを使ったアイコン作成、設定・About画面、Sparkleによる自動更新、GitHub Releaseを使った配布、署名・公証・DMG作成、Tauriアプリ向けの手順やトラブル事例をREADMEが紹",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "t3-muse",
       "genre": "coding-agent",
       "url": "https://github.com/mzkmnk-labs/t3-muse",
@@ -171178,6 +171273,41 @@
         "eval",
         "agent-framework",
         "language"
+      ]
+    },
+    {
+      "name": "Reticle",
+      "genre": "eval",
+      "url": "https://github.com/reticlehq/reticle",
+      "repo": "reticlehq/reticle",
+      "license": "Apache-2.0",
+      "stars": 1376,
+      "language": "TypeScript",
+      "created": "2026-06-11",
+      "updated": "2026-12-27",
+      "forks": 316,
+      "open_issues": 217,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 169618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張に基づく紹介であり、記載された効果や動作は独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131166998994502059"
+      ],
+      "fetched_at": "2026-12-27T22:47:46.088948+00:00",
+      "path": "entries/eval/reticlehq-reticle.md",
+      "summary": "READMEでは、ReticleはMCP対応エージェントが変更したアプリをブラウザーまたはデスクトップ上で操作し、結果を pass / fail / cannot tell と証拠付きで返すツールと説明されている。ブラウザー検証ではリクエストと応答、アプリ状態、コンソール、要素のソース行を扱い、デスクトップ検証ではアク",
+      "purposes": [
+        "eval",
+        "agent"
       ]
     },
     {
@@ -322179,6 +322309,40 @@
       ]
     },
     {
+      "name": "Nous Research — Math and Science",
+      "genre": "other",
+      "url": "https://github.com/NousResearch/math-and-science",
+      "repo": "NousResearch/math-and-science",
+      "license": "MIT",
+      "stars": 136,
+      "language": "Lean",
+      "created": "2026-12-01",
+      "updated": "2026-12-17",
+      "forks": 14,
+      "open_issues": 134,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 28122,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは個々の成果物について再現手順を各サブディレクトリのREADMEに委ねている。各成果の動作条件や投稿文にある主張の独立検証は、この資料だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131158308765794459"
+      ],
+      "fetched_at": "2026-12-27T22:37:44.593689+00:00",
+      "path": "entries/other/nousresearch-math-and-science.md",
+      "summary": "数学、計算機科学、科学分野の研究論文と、成果ごとに用意された形式証明・検証資料・コード・データを参照できる。READMEにはLean 4形式化、再現用マニフェストや検証ログ、Gaia DR4の生データと解析パイプラインなどが掲載されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Particles4All",
       "genre": "other",
       "url": "https://github.com/matsuoka-601/Particles4All",
@@ -332889,6 +333053,41 @@
       "summary": "作者によると、ソロ・ネットワーク協力プレイ、タワーディフェンス、レベル編集に対応。エディターには179個の配置済みパーツ、移動・回転・拡縮、Undo、Playボタンがある。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Ming Layer Studio",
+      "genre": "other",
+      "url": "https://github.com/vcruz305/ming-layer-studio",
+      "repo": "vcruz305/ming-layer-studio",
+      "license": "MIT",
+      "stars": 10,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 20359,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Generate/Decomposeには利用者が設定する推論エンドポイントが必要。README自身が、Pagesサイトからローカルサーバーへ直接接続する経路をリリーステスト待ちの未確認事項としている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131154494448865538"
+      ],
+      "fetched_at": "2026-12-27T22:45:14.515022+00:00",
+      "path": "entries/other/vcruz305-ming-layer-studio.md",
+      "summary": "ブラウザー上で画像をレイヤー編集し、移動・回転・拡大縮小・並べ替え・不透明度・表示切替・色調整を行える。レイヤーを3D状に展開して重なりを確認できる。VTracerを使ったレイヤーのSVGパス化、レイヤー付きSVG、PNG、ZIP、OpenRaster（ORA）、プロジェクト形式（.mlsproj）の書き出しに対応する",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -384114,6 +384313,40 @@
       "fetched_at": "2026-12-23T11:02:45.857506+00:00",
       "path": "entries/video-gen/guangzhaoli-dragav.md",
       "summary": "作者の説明では、画像とキャプションを起点に点の軌跡で物体やカメラの動きを制御し、映像とステレオ音声を生成する。参照音声は不要。同じ軌跡を別の画像とプロンプトに再利用できる。出力仕様は124フレーム、704×384、24 fps、32 kHzステレオ音声のMP4。実用性・再現性は未確認。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "Refrain",
+      "genre": "video-gen",
+      "url": "https://github.com/Tencent-Hunyuan/Refrain",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはインストール・実行手順の途中より前で途切れているため、実行条件、依存関係、チェックポイント準備、Quickstart、ライセンス条件は確認できない。README記載の性能・効果は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Tencent-Hunyuan/Refrain",
+      "stars": 7,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 61869,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125103620643226041"
+      ],
+      "fetched_at": "2026-12-27T22:44:09.050865+00:00",
+      "path": "entries/video-gen/tencent-hunyuan-refrain.md",
+      "summary": "READMEによると、Refrainはテキスト・画像・動画の参照を共有タイムライン上のショットに割り当て、単一の拡散パスで複数ショット動画を生成するモデル。ショットごとの参照尺が生成尺と異なる場合も扱い、共有スタイル指示とショット別の説明を組み合わせる設計とされる。",
       "purposes": [
         "video-gen"
       ]
