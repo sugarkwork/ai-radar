@@ -1,5 +1,5 @@
 {
-  "count": 12426,
+  "count": 12433,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14268,6 +14268,41 @@
       "summary": "左右それぞれに適用できる64種類の手のモーションを60 fpsで収録。ブラウザデモで操作を確認し、Full interactionから参照用の両手を含むGLBを書き出せる。指のトラックと任意の手首レイヤーを既存キャラクターに利用できるとREADMEは説明している。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "ViDiHand",
+      "genre": "3d-motion",
+      "url": "https://github.com/NTUYWANG103/ViDiHand",
+      "repo": "NTUYWANG103/ViDiHand",
+      "license": "unknown",
+      "stars": 251,
+      "language": "Jupyter Notebook",
+      "created": "2026-06-17",
+      "updated": "2026-11-24",
+      "forks": 15,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 22084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できず、利用条件は不明。投稿にあるViDiHand2の平均誤差3.0 mmと比較手法の21.5 mmは、READMEでは裏付けを確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131388554517549543"
+      ],
+      "fetched_at": "2026-12-27T17:28:50.143053+00:00",
+      "path": "entries/3d-motion/ntuywang103-vidihand.md",
+      "summary": "動画から手の動きを再構成するViDiHandとViDiHand2を提供。READMEには、モデルを読み込み、動画とカメラ情報を入力してMANO表現を推論し、結果を動画として描画・保存する例がある。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -61782,6 +61817,29 @@
       ]
     },
     {
+      "name": "Training Language Models to Orchestrate Their Own Exploration",
+      "genre": "agent-framework",
+      "url": "https://arxiv.org/abs/2612.13552",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能やスケーリングに関する記述は論文著者の報告であり、この確認では独立検証していない。arXivのプレプリント v1。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131364374602486121"
+      ],
+      "fetched_at": "2026-12-27T17:34:07.331470+00:00",
+      "path": "articles/2026-12-08-author-training-language-models-to-orchestrate-their-own-exploration.md",
+      "purposes": [
+        "agent-framework",
+        "training",
+        "language"
+      ]
+    },
+    {
       "type": "link",
       "name": "WhatsApper",
       "genre": "agent-framework",
@@ -67390,6 +67448,27 @@
       "path": "articles/2026-11-04-author-almost-no-one-uses-ai-agents-to-book-their-uber-company-says.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "genre": "article",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された性能比較・予測精度・実験結果はGoogle DeepMindによる報告。独立した再現確認はこの確認では行っていない。予測データの利用は非商用研究向けと記載されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:19:51.672544+00:00",
+      "path": "articles/2026-12-10-author-alphafold-kinome-mapping-the-internal-wiring-of-the-cell.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -99124,6 +99203,27 @@
       "path": "articles/2026-12-26-author-rsa-authentication-manager-ct-kip-cve-2026-103052.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "RSC・ソフトバンクロボティクス「SBX AI警備」導入発表",
+      "genre": "article",
+      "url": "https://www.trsc.co.jp/wrscp/wp-content/uploads/2026/12/20261210RSC.pdf",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "巡回業務時間・工数を概ね30%削減する目標や検知内容は発表元の説明であり、独立した実測・検証結果は確認していない。発表自身もAI検知は異常や事故の確定ではなく、警備員が状況を確認して対応を判断すると説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:19:32.742709+00:00",
+      "path": "articles/2026-12-10-author-rsc-sbx-ai.md",
+      "purposes": [
+        "robotics"
       ]
     },
     {
@@ -238244,6 +238344,28 @@
       ]
     },
     {
+      "name": "H3-Turbo-Runtime：8GB GPUで動かすMiniMax H3の低VRAM推論ランタイム解説",
+      "genre": "model-serving",
+      "url": "https://make-profit.net/2026/11/24/genai-lab-124-h3-turbo-runtime-minimax-h3-on-8gb-laptop-gpu-rtx-4060-5s-4-step-159s-peak-5-86gib-15s-single-pass-6-83gib-w4a8-base-lightx2v-turbo-lora-qwen3-vl-4b-int8-832x480-fl2va-fast-mode-ada-sm89/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 4060 Laptopなどの速度・VRAM値は作者の公開値で、記事著者による再実行や独立計測ではない。記事著者は未検証と明記している。記事中のWindows環境での依存関係停止報告は、記載されたTriton 3.9.0のwheel事情に基づくもので、他環境での対応可否は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124979513574764802"
+      ],
+      "fetched_at": "2026-12-27T17:29:19.327254+00:00",
+      "path": "articles/2026-11-24-author-h3-turbo-runtime-8gb-gpu-minimax-h3-vram.md",
+      "purposes": [
+        "model-serving",
+        "eval"
+      ]
+    },
+    {
       "name": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
       "genre": "model-serving",
       "url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -312277,6 +312399,41 @@
       ]
     },
     {
+      "name": "WareTwin",
+      "genre": "other",
+      "url": "https://github.com/WayneChou-bot/WareTwin",
+      "repo": "WayneChou-bot/WareTwin",
+      "license": "MIT",
+      "stars": 177,
+      "language": "TypeScript",
+      "created": "2026-08-22",
+      "updated": "2026-09-11",
+      "forks": 73,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 11523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131365884887261688"
+      ],
+      "fetched_at": "2026-12-27T17:30:52.117949+00:00",
+      "path": "entries/other/waynechou-bot-waretwin.md",
+      "summary": "倉庫の3Dデジタルツインで、20台の自律搬送ロボット、コンベヤー、梱包ステーション、充電器を含むシミュレーションを実行する。ロボットの搬送、低バッテリー時の引き継ぎ、障害物回避、タスク割り当てを扱う。ロボット故障やコンベヤー停止などのシナリオ注入、基準状態と比較するwhat-ifシミュレーション、AI Operatio",
+      "purposes": [
+        "3d-motion",
+        "robotics"
+      ]
+    },
+    {
       "name": "人情世故指南",
       "genre": "other",
       "url": "https://github.com/changxueyi/renqing-shigu",
@@ -331784,6 +331941,33 @@
         "language",
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "LOrE-RL-9B",
+      "genre": "other",
+      "url": "https://huggingface.co/HerrHruby/LOrE-RL-9B",
+      "model": "HerrHruby/LOrE-RL-9B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードのハーネス例は指揮役・実行役にGPUを4枚ずつ割り当てる構成で、GPU 1枚での逐次実行条件は確認できない。ベンチマークや100万超トークンでの性能向上は著者側の評価報告で、独立実測ではない。",
+      "downloads": 138,
+      "likes": 1,
+      "created": "2026-09-25",
+      "updated": "2026-12-10",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131364374346715636"
+      ],
+      "fetched_at": "2026-12-27T17:32:29Z",
+      "path": "models/other/herrhruby-lore-rl-9b.md",
+      "summary": "LOrEハーネス内で、問題に対する探索方向を提案する指揮役として動作し、実行役が各方向を調べて返す要約をもとに最終回答を生成する。モデルカードでは、実行役に凍結されたLOrE-MidT-9Bを使う構成を案内している。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {

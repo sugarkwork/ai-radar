@@ -124,38 +124,38 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 12426 件** — リポジトリ 7885, プロンプト 22, リンク集 357, モデル 849, 記事 3313
+**収録 12433 件** — リポジトリ 7887, プロンプト 22, リンク集 357, モデル 850, 記事 3317
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 7885 |
+| リポジトリ | 7887 |
 | プロンプト | 22 |
 | リンク集 | 357 |
-| モデル | 849 |
-| 記事 | 3313 |
+| モデル | 850 |
+| 記事 | 3317 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
 | コーディングエージェント | 1935 | `coding-agent` |
-| 3D・モーション | 1831 | `3d-motion` |
-| 用途未判定 | 1535 | `unclassified` |
+| 3D・モーション | 1833 | `3d-motion` |
+| 用途未判定 | 1536 | `unclassified` |
 | Web・UIデザイン | 1172 | `web-ui` |
-| モデル推論・配信 | 1104 | `model-serving` |
-| 言語モデル・自然言語処理 | 1068 | `language` |
+| モデル推論・配信 | 1105 | `model-serving` |
+| 言語モデル・自然言語処理 | 1069 | `language` |
 | 動画生成・編集 | 972 | `video-gen` |
 | AIエージェント | 878 | `agent` |
-| エージェント基盤・スキル開発 | 860 | `agent-framework` |
-| 作画・グラフィックデザイン | 713 | `graphics` |
+| エージェント基盤・スキル開発 | 861 | `agent-framework` |
+| 作画・グラフィックデザイン | 714 | `graphics` |
 | 音声認識・合成・音響 | 713 | `tts-audio` |
 | ソフトウェア開発・テスト | 710 | `development` |
 | アニメーション・映像合成 | 625 | `animation` |
 | 画像生成・編集 | 621 | `image-gen` |
 | 制作素材・アセット | 579 | `assets` |
 | MCPサーバー | 537 | `mcp-server` |
-| 評価・ベンチマーク | 509 | `eval` |
-| モデル学習・調整 | 466 | `training` |
+| 評価・ベンチマーク | 510 | `eval` |
+| モデル学習・調整 | 467 | `training` |
 | モデル設計・研究 | 455 | `model-design` |
 | データ分析・可視化 | 425 | `data` |
 | 金融・クオンツ | 417 | `finance-quant` |
@@ -171,7 +171,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 画像認識・マルチモーダル | 219 | `vision` |
 | 文章制作・編集 | 172 | `writing` |
 | 端末操作・システム管理 | 169 | `system` |
-| ロボティクス・自動運転 | 155 | `robotics` |
+| ロボティクス・自動運転 | 157 | `robotics` |
 | 学習・教育 | 153 | `learning` |
 | 業務自動化 | 147 | `automation` |
 | 翻訳・多言語化 | 142 | `translation` |
@@ -180,7 +180,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 作業効率化 | 116 | `productivity` |
 | ブラウザ・Web活用 | 106 | `web-tools` |
 | ネットワーク・通信 | 86 | `network` |
-| 科学・医療研究 | 83 | `science` |
+| 科学・医療研究 | 84 | `science` |
 | 事業・マーケティング | 64 | `business` |
 | 法務・制度・ガバナンス | 35 | `policy` |
 
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 10725 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 10732 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
