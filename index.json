@@ -1,5 +1,5 @@
 {
-  "count": 11972,
+  "count": 12003,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16165,6 +16165,42 @@
       ]
     },
     {
+      "name": "CXP Character Forge",
+      "genre": "3d-motion",
+      "url": "https://github.com/CXP-2024/cxp-character-forge",
+      "repo": "CXP-2024/cxp-character-forge",
+      "license": "unknown",
+      "stars": 137,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-11-06",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 538,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tripo互換プロキシ、Blender 5.2、Houdini等の実行条件が記載されている。プロキシは公式Tripo /v3へ直接接続できず、任意の互換プロキシとの動作も保証されない。作者は手順が実プロジェクト由来と説明しているが、ここでは手順・成果を独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:17:24.644423+00:00",
+      "path": "entries/3d-motion/cxp-2024-cxp-character-forge.md",
+      "summary": "READMEによると、Claude Code / Codex向けに、キャラクター設定画からTripoでのモデル生成、モデル分割、リギングと骨格検査、コンポーネント別の再テクスチャ、表情、衣服・髪の物理、MMD動作適用、レンダリングまでの手順をまとめている。各段階に方法、受け入れ基準、制作時の問題と対処がある。作者は一連",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "LiDAR to CAD",
       "genre": "3d-motion",
       "url": "https://github.com/Bochyn/LiDAR-to-CAD",
@@ -27724,6 +27760,43 @@
       ]
     },
     {
+      "name": "Terracotta for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/ShamanAndrey/blender-terracotta",
+      "repo": "ShamanAndrey/blender-terracotta",
+      "license": "GPL-3.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-08-02",
+      "updated": "2026-08-03",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3248,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能、費用、テスト数は作者の記載に基づき、独立実測ではない。TripoおよびGoogleの最新料金・クレジット条件はこのREADMEだけでは確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:18:01.210227+00:00",
+      "path": "entries/3d-motion/shamanandrey-blender-terracotta.md",
+      "summary": "Blender内のノードグラフから、テキストや参照画像によるコンセプト画像生成、複数視点画像生成、Tripoによるテクスチャ付き3Dメッシュ生成、リトポロジー、テクスチャリング、セグメンテーション、リグ、プリセットアニメーション、glTF/FBX/OBJ/USDZ/STL/3MFへの書き出しを行うアドオン。README",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
+        "assets",
+        "vision"
+      ]
+    },
+    {
       "name": "VideoNeuMat",
       "genre": "3d-motion",
       "url": "https://github.com/bowenxueai/videoneumatcode",
@@ -28034,6 +28107,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "tripo-ar-figure",
+      "genre": "3d-motion",
+      "url": "https://github.com/nanocle/tripo-ar-figure",
+      "repo": "nanocle/tripo-ar-figure",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 16,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:17:29.148898+00:00",
+      "path": "entries/3d-motion/nanocle-tripo-ar-figure.md",
+      "summary": "VRMアバターとVRMAポーズから、台座付きフィギュアを作成してTripo Studioへアップロードするエージェント用Skill。READMEでは、メッシュ・マテリアル・テクスチャを各1つにしたGLBを作り、Tripo AppのARで配置できると説明している。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "agent"
       ]
     },
     {
@@ -39557,6 +39664,40 @@
       "purposes": [
         "agent-framework",
         "integration"
+      ]
+    },
+    {
+      "name": "Product Manager Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills",
+      "repo": "deanpeters/Product-Manager-Skills",
+      "license": "unknown",
+      "stars": 8478,
+      "language": "HTML",
+      "created": "2026-02-05",
+      "updated": "2026-12-11",
+      "forks": 1012,
+      "open_issues": 5,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 36,
+      "size_kb": 11254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのバナーは CC BY-NC-SA 4.0 と記載する一方、GitHub APIのライセンス情報は unknown。適用範囲や各スキルの利用条件は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131713262043435097"
+      ],
+      "fetched_at": "2026-12-27T11:10:52.380594+00:00",
+      "path": "entries/agent-framework/deanpeters-product-manager-skills.md",
+      "summary": "READMEでは97個のPM向けスキルと6つのコマンドワークフローを案内。例としてPRD作成、ステークホルダーマッピング、競合調査、優先順位付けなどを挙げている。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -57299,6 +57440,43 @@
       "summary": "ソーシャル投稿の公開・予約、アカウント一覧や予約投稿の管理、限定範囲の投稿検索・取得、クリエイター検索関連の手順をまとめています。対応先としてYouTube、TikTok、Instagram、Facebook、LinkedIn、X、Threads、Pinterestなどが記載されています。READMEは、ソーシャルリス",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "DBV Unreal AI",
+      "genre": "agent-framework",
+      "url": "https://github.com/davidbuenov/dbv-unreal-ai",
+      "repo": "davidbuenov/dbv-unreal-ai",
+      "license": "MIT",
+      "stars": 4,
+      "language": "JavaScript",
+      "created": "2026-10-24",
+      "updated": "2026-12-17",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 80591,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はTripo APIの18機能統合と、Tripo生成衣装をMetaHumanに着せる機能を主張していますが、提供されたREADME部分ではこれらを確認できません。READMEの該当記述が提示されていないため、明示的な矛盾とは判定できません。 元投稿にある「Tripo APIの18機能統合」「Tripo生成衣装をMetaHumanに着せる」機能は、提供されたREADME部分では確認できません。READMEの該当箇所が提示されていないため、これらの機能は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:18:00.963752+00:00",
+      "path": "entries/agent-framework/davidbuenov-dbv-unreal-ai.md",
+      "summary": "READMEでは、開いているUnreal EngineプロジェクトにAIを接続し、必要に応じてプロジェクトを準備して、Tripoで3Dモデル、World Labs Marbleで3Dの世界を生成し、ローカルライブラリに保存してエディタへ取り込めると説明されています。",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "game",
+        "development"
       ]
     },
     {
@@ -78557,6 +78735,26 @@
       ]
     },
     {
+      "name": "Google Calendar MCP サーバーの設定ガイド",
+      "genre": "article",
+      "url": "https://developers.google.com/workspace/calendar/api/guides/configure-mcp-server",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131741629706891556"
+      ],
+      "fetched_at": "2026-12-27T11:14:15.126618+00:00",
+      "path": "articles/2026-12-18-author-google-calendar-mcp.md",
+      "purposes": [
+        "mcp-server",
+        "productivity"
+      ]
+    },
+    {
       "name": "Google Cloud Gemini platform in express mode 概览",
       "genre": "article",
       "url": "https://docs.cloud.google.cn/gemini/platform/models/start/express-mode",
@@ -87896,6 +88094,27 @@
       "path": "articles/2026-11-17-author-microsoft-ignite-2026-7-mai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Microsoft Learn「Pseudolocalization」",
+      "genre": "article",
+      "url": "https://learn.microsoft.com/ja-jp/globalization/methodology/pseudolocalization",
+      "published": "2022-08-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に記載された手順の実用性・再現性は独立確認していない。擬似翻訳は実際の翻訳アプリの検証を完全には代替しないと記事に記載されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:08:42.160240+00:00",
+      "path": "articles/2022-08-12-author-microsoft-learn-pseudolocalization.md",
+      "purposes": [
+        "translation"
       ]
     },
     {
@@ -97658,6 +97877,25 @@
       ]
     },
     {
+      "name": "Shop MCPでエージェントに商品検索・カート・チェックアウトを追加する",
+      "genre": "article",
+      "url": "https://shopify.dev/docs/agents/shop-mcp",
+      "published": "2026-10-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131741629706891556"
+      ],
+      "fetched_at": "2026-12-27T11:14:40.232942+00:00",
+      "path": "articles/2026-10-13-author-shop-mcp.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Shotcut「Subtitles > Speech To Text」",
       "genre": "article",
       "url": "https://forum.shotcut.org/pub/speech-to-text-subtitles",
@@ -98786,6 +99024,27 @@
       "purposes": [
         "training",
         "model-design"
+      ]
+    },
+    {
+      "name": "Supabase AI & Vectors 公式ガイド",
+      "genre": "article",
+      "url": "https://supabase.com/docs/guides/ai",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この記事は機能・関連資料の概要ページで、個別の実装手順をまとめたチュートリアルではない。掲載内容はSupabase公式ドキュメント上の説明であり、独立した実機検証はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131741629706891556"
+      ],
+      "fetched_at": "2026-12-27T11:07:04.926214+00:00",
+      "path": "articles/2026-11-17-author-supabase-ai-vectors.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -101431,6 +101690,27 @@
       ]
     },
     {
+      "name": "Tripo DCC Bridge for Blender: Installation & Quick Start",
+      "genre": "article",
+      "url": "https://www.tripo3d.ai/blog/tripo-dcc-bridge-for-blender",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文にはStudioプラン条件の記載がありません。公式Blender連携ページでは、送信にはPro、Max、Teamのいずれかのプランが必要と案内されています。手順の実機での動作は独立確認していません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:18:09.947810+00:00",
+      "path": "articles/2026-12-23-author-tripo-dcc-bridge-for-blender-installation-quick-start.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Tripoで踏み出した3D MMORPG開発",
       "genre": "article",
       "url": "https://speakerdeck.com/kokushin/projecteden-tripo-meetup-20261217",
@@ -101961,6 +102241,25 @@
       "path": "articles/2025-12-10-author-unity-openxr-plugin-application-spacewarp.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Unity UI Toolkitのフォーカス順序",
+      "genre": "article",
+      "url": "https://docs.unity3d.com/Manual/UIE-focus-order.html",
+      "published": "2026-10-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:07:47.385049+00:00",
+      "path": "articles/2026-10-27-author-unity-ui-toolkit.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -102908,6 +103207,27 @@
       ],
       "fetched_at": "2026-12-27T10:08:44.670696+00:00",
       "path": "articles/2026-12-09-author-wam-mansour-bin-zayed-launches-enhanced-nafis-platform.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "WCAG 2.2 解説書：達成基準 1.4.3 コントラスト（最低限）",
+      "genre": "article",
+      "url": "https://waic.jp/translations/WCAG22/Understanding/contrast-minimum.html",
+      "published": "2024-02-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WAICはこの翻訳文書を参考情報としており、翻訳上の誤りが含まれる可能性を明記している。原文はW3Cの英語版。WCAGの基準がゲーム固有のUIにそのまま適用されるかは、この解説書だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:06:54.970349+00:00",
+      "path": "articles/2024-02-14-author-wcag-2.2-1.4.3.md",
       "purposes": [
         "unclassified"
       ]
@@ -121688,6 +122008,40 @@
       ]
     },
     {
+      "name": "asd-ste100-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/danyuchn/asd-ste100-skill",
+      "repo": "danyuchn/asd-ste100-skill",
+      "license": "MIT",
+      "stars": 7699,
+      "language": "Python",
+      "created": "2026-07-20",
+      "updated": "2026-12-20",
+      "forks": 448,
+      "open_issues": 2,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 84,
+      "size_kb": 172,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはClaude Code向けと説明しており、投稿文のCodex対応は添付READMEでは確認できない。README自身が、リンターは書き換えとの意味比較や要件強度の保持を検証せず、意味保持を証明しないと明記している。ASD公式の承認語彙約900語は再配布せず、認証済みSTE準拠を保証するものではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131713262043435097"
+      ],
+      "fetched_at": "2026-12-27T11:11:04.187999+00:00",
+      "path": "entries/coding-agent/danyuchn-asd-ste100-skill.md",
+      "summary": "READMEによると、英語文をStrictまたはSTE-flavoredモードで検査し、該当する文を事実・条件・適用範囲を保つ方針で書き換える。違反理由を知りたい場合は差分を求め、前後比較とルール名を出力させる。付属の決定的リンターは、セミコロン、指定リスト内の句動詞、名詞化、宣伝的形容詞、受動態、現在完了形、長文、類",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Forge",
       "genre": "coding-agent",
       "url": "https://github.com/tailcallhq/forgecode",
@@ -126189,6 +126543,41 @@
         "coding-agent",
         "agent-framework",
         "development"
+      ]
+    },
+    {
+      "name": "Apify Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/apify/agent-skills",
+      "repo": "apify/agent-skills",
+      "license": "unknown",
+      "stars": 2557,
+      "forks": 296,
+      "open_issues": 59,
+      "size_kb": 776,
+      "language": "JavaScript",
+      "created": "2026-01-07",
+      "updated": "2026-12-10",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 24,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_made_by_joy/status/2131743126834307248"
+      ],
+      "fetched_at": "2026-12-27T11:14:00.795812+00:00",
+      "path": "entries/coding-agent/apify-agent-skills.md",
+      "summary": "公式READMEでは、AIコーディングエージェントにApify関連の7種のスキルを追加できるとしている。内容は、Actor選択を伴うWebスクレイピング、JavaScript・TypeScript・PythonでのActor開発、既存コードのActor化、Apify連携開発、HTTP APIのServer Actor化",
+      "purposes": [
+        "coding-agent",
+        "automation"
       ]
     },
     {
@@ -140247,6 +140636,41 @@
       ]
     },
     {
+      "name": "Social Media Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+      "repo": "ScrapeAtlas/social-media-agent-skills",
+      "license": "MIT",
+      "stars": 141,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-05",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは新規アカウントに無料クレジットがあると説明されているが、付与量・利用上限・継続条件は記載されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_made_by_joy/status/2131743126834307248"
+      ],
+      "fetched_at": "2026-12-27T11:13:17.228474+00:00",
+      "path": "entries/coding-agent/scrapeatlas-social-media-agent-skills.md",
+      "summary": "投稿の伸び方の調査、コメント分析、動画文字起こしの分析、フック収集、競合投稿・広告の調査、トレンド調査、インフルエンサー候補探し、商品需要調査などのSNSリサーチ用スキルがREADMEに列挙されている。各スキルは調査の流れと、根拠リンク付きのレポート作成を案内するものと説明されている。",
+      "purposes": [
+        "coding-agent",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Pixelbolt",
       "genre": "coding-agent",
       "url": "https://github.com/skulitom/Pixelbolt",
@@ -151494,6 +151918,41 @@
       ]
     },
     {
+      "name": "VRM Avatar Factory",
+      "genre": "coding-agent",
+      "url": "https://github.com/baitouwuya/vrm-avatar-factory-skill",
+      "repo": "baitouwuya/vrm-avatar-factory-skill",
+      "license": "unknown",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-12-02",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 19627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内の実機成果・品質効果の主張は独立検証していない。Stage 4のWarudo録画はWindowsのみ。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:17:51.271313+00:00",
+      "path": "entries/coding-agent/baitouwuya-vrm-avatar-factory-skill.md",
+      "summary": "READMEによると、既存VRMの衣装変更や2Dキャラクター立ち絵からのVRM 1.0制作を、AIコーディングエージェント向けの段階的な手順・スクリプトで支援する。記載された工程には、Tripoによるモジュール生成、Blenderでのフィット・ウェイト調整、SpringBone物理、MToonルック開発、Fresh-I",
+      "purposes": [
+        "coding-agent",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "claude-html-animation-skill",
       "genre": "coding-agent",
       "url": "https://github.com/drewharvey/claude-html-animation-skill",
@@ -158073,6 +158532,43 @@
       ]
     },
     {
+      "name": "tripo-blender-godot",
+      "genre": "coding-agent",
+      "url": "https://github.com/Bandukids/tripo-blender-godot",
+      "repo": "Bandukids/tripo-blender-godot",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 7,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できない。記載内容は作者の手順であり、実用性・再現性は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:18:17Z",
+      "path": "entries/coding-agent/bandukids-tripo-blender-godot.md",
+      "summary": "リポジトリの説明とSKILL.mdには、キャラクター原画やTripoの出力をもとに、部品の選択、Blenderでの組立・リギング、UV・色・材質の調整、Godot向けGLB出力とプレビューを進める手順が記載されています。工程の一部だけを扱う場合も想定されています。",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "game",
+        "agent-framework"
+      ]
+    },
+    {
       "name": "vibe-hardware-skills",
       "genre": "coding-agent",
       "url": "https://github.com/aalobai1/vibe-hardware-skills",
@@ -161058,6 +161554,40 @@
       "fetched_at": "2026-12-26T11:39:24.574394+00:00",
       "path": "entries/eval/tencent-wevisforensics.md",
       "summary": "AI生成動画の検出を、investigatorが概要を見て検査対象の種類と時間区間を選び、inspectorsの報告を読んで次の検査または判定へ進む手順として構成する。READMEではinspectorsが映像の外観、物理的一貫性、常識、画面内文字、音声を扱うと説明されている。最大5ステップで判定すると記載。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
+      "name": "Fonttik",
+      "genre": "eval",
+      "url": "https://github.com/electronicarts/fonttik",
+      "repo": "electronicarts/fonttik",
+      "license": "BSD-3-Clause",
+      "stars": 70,
+      "language": "C++",
+      "created": "2022-07-04",
+      "updated": "2025-12-03",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 294228,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEに記載された機能説明で、独立した実機検証は未実施。法令・規制等への適合を保証または認証するツールではないとREADMEに明記されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:12:14.226444+00:00",
+      "path": "entries/eval/electronicarts-fonttik.md",
+      "summary": "画像・動画内の文字を検出し、設定した基準に照らして文字サイズと背景との輝度コントラストを検査する。結果はコンソールとログに出力でき、検出した文字領域を合否色で重ねたサイズ用・コントラスト用の画像も出力できる。画像分析では色覚特性のシミュレーションフィルターも利用できる。",
       "purposes": [
         "eval"
       ]
@@ -169605,6 +170135,42 @@
       "summary": "Kuru の MON-USDC 板を読み、売買方向の推論に応じて post-only 指値注文を差し替える。スナップショット、履歴、SSE で判断や約定イベントを取得できる。",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "EdgarTools",
+      "genre": "finance-quant",
+      "url": "https://github.com/dgunning/edgartools",
+      "repo": "dgunning/edgartools",
+      "license": "MIT",
+      "stars": 3090,
+      "language": "Python",
+      "created": "2022-12-24",
+      "updated": "2026-12-26",
+      "forks": 590,
+      "open_issues": 43,
+      "commits_30d": 93,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 899820,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「増資・資金調達の追跡」および2つの財報を比較してリスク警告の増加を探す機能は、確認したREADMEでは裏付けられない。APIキーは不要と記載されているが、SECへの各リクエストには連絡先メールアドレスの設定が必要。SECの公正利用上限は毎秒10リクエスト。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/oragnes/status/2136996608437027160"
+      ],
+      "fetched_at": "2026-12-27T11:12:47.813667+00:00",
+      "path": "entries/finance-quant/dgunning-edgartools.md",
+      "summary": "SEC提出書類の全文検索、財務諸表の取得、13Fの機関投資家保有情報、Form 4のインサイダー取引、N-PORTのファンド保有情報などをPythonから扱える。書類本文をMarkdownで取得でき、READMEにはMCPサーバーのセットアップ資料への案内もある。",
+      "purposes": [
+        "finance-quant",
+        "mcp-server",
+        "rag"
       ]
     },
     {
@@ -185626,6 +186192,34 @@
       ]
     },
     {
+      "name": "AlphaAnything",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/WLuLi/AlphaAnything",
+      "model": "WLuLi/AlphaAnything",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FLUX系アダプターは非商用ライセンス、Qwen系はApache-2.0。別途読み込むベースモデルにも各モデルの利用条件が適用される。READMEでは4-step版の推論は通常うまく動く一方、Base版より不安定な場合があると説明されている。実用性・再現性は独立確認していない。",
+      "downloads": 401,
+      "likes": 31,
+      "created": "2026-11-21",
+      "updated": "2026-11-24",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_akhaliq/status/2124797213272690972"
+      ],
+      "fetched_at": "2026-12-27T11:06:03Z",
+      "path": "models/image-gen/wluli-alphaanything.md",
+      "summary": "配布ページには、FLUX.2 Klein 9B用のテキストからRGBA生成・画像からRGBA抽出アダプターと、Qwen-Image-2512用のテキスト生成・Qwen-Image-Edit-2511用の画像抽出アダプターが掲載されている。画像抽出では前景または背景レイヤーを指定できるとREADMEに記載。",
+      "purposes": [
+        "image-gen",
+        "language"
+      ]
+    },
+    {
       "name": "AmaFloat版 FLUX.2-klein-4B",
       "genre": "image-gen",
       "url": "https://huggingface.co/AmaLS367/FLUX.2-klein-4B-AmaFloat",
@@ -193896,6 +194490,29 @@
       ]
     },
     {
+      "name": "M+ FONTS",
+      "genre": "link-asset",
+      "url": "https://mplusfonts.github.io/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは SIL Open Font License で公開と記載。ライセンスを保持する条件で使用・改変・再配布・文書への埋め込み・販売パッケージへの収録が可能と説明。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:06:32.228581+00:00",
+      "path": "links/link-asset/mplusfonts.github.io-m-fonts.md",
+      "summary": "日本語と GF Latin Plus の文字セットに対応するサンセリフ書体およびプログラミング向け等幅フォントを配布する公式案内。フォントファイルは Google Fonts または GitHub から取得できると記載されている。",
+      "purposes": [
+        "assets",
+        "development"
+      ]
+    },
+    {
       "type": "link",
       "name": "Melies 撮影技法ライブラリ（424種）",
       "genre": "link-asset",
@@ -199910,6 +200527,28 @@
       ]
     },
     {
+      "name": "Accessibility Insights for Windows",
+      "genre": "link-service",
+      "url": "https://accessibilityinsights.io/docs/windows/overview/",
+      "pricing": "free",
+      "pricing_detail": "公式ダウンロードページはAccessibility Insightsを「Free and open source」と案内し、Windows版をWindows向けデスクトップアプリと説明している。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:12:30Z",
+      "path": "links/link-service/accessibilityinsights.io-accessibility-insights-for-windows.md",
+      "summary": "Windowsアプリのアクセシビリティ上の問題を見つけて修正するための開発者向けツール。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Activepieces",
       "genre": "link-service",
       "url": "https://www.activepieces.com/pricing",
@@ -200873,6 +201512,30 @@
       "summary": "Grokを使って開発する開発者およびオープンソースメンテナー向けのプログラム。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "GroqCloud",
+      "genre": "link-service",
+      "url": "https://console.groq.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式資料にFree Plan Limitsがあり、モデルごとの無料利用枠を掲載。Developer planは有料の従量課金。無料枠の正確な上限はアカウントごとのLimits画面を参照。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「毎日1,000件無料」という投稿の一律な件数は公式資料で確認できず、公式の無料枠はモデルごとの制限。正確な利用上限は組織アカウントのLimits画面で確認するよう公式資料が案内している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/devameer0/status/2124797473377968421"
+      ],
+      "fetched_at": "2026-12-27T11:13:43Z",
+      "path": "links/link-service/console.groq.com-groqcloud.md",
+      "summary": "GroqCloudはGroq APIを通じて、ホストされたAIモデルの推論を利用する開発者向けサービス。",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -212413,6 +213076,42 @@
       ]
     },
     {
+      "name": "trident-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/mordor-forge/trident-mcp",
+      "repo": "mordor-forge/trident-mcp",
+      "license": "Apache-2.0",
+      "stars": 6,
+      "language": "Go",
+      "created": "2026-04-14",
+      "updated": "2026-12-26",
+      "forks": 1,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 3877,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成モデルの所有権は利用するTripoプランに依存するとREADMEに記載。API利用料金や各プランの条件はこのREADMEでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:18:37.321468+00:00",
+      "path": "entries/mcp-server/mordor-forge-trident-mcp.md",
+      "summary": "READMEによると、テキスト・単一画像・複数視点画像からのメッシュ生成、参照画像やマルチビュー画像セットの作成、メッシュのテクスチャ付与、リトポロジー、UV展開、セグメント分割、リギング、アニメーション、変換、Gaussian splatの生成に対応。28個のツールの引数と動作はリポジトリ内のdocs/MCP_TOO",
+      "purposes": [
+        "mcp-server",
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "repo": "SachinyadavAug20/kosh",
       "name": "Kosh",
       "genre": "mcp-server",
@@ -214488,6 +215187,42 @@
       "purposes": [
         "mcp-server",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "ue-mcp-tripo",
+      "genre": "mcp-server",
+      "url": "https://github.com/db-lyon/ue-mcp-tripo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの末尾はfitToの説明途中で切れており、その機能の手順・条件は確認できない。生成品質や記載されたクレジット見積もりの実案件での正確さも独立確認していない。",
+      "repo": "db-lyon/ue-mcp-tripo",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 427,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:17:48.216750+00:00",
+      "path": "entries/mcp-server/db-lyon-ue-mcp-tripo.md",
+      "summary": "READMEによると、TripoのCLIをue-mcpプラグインから呼び出し、テキストまたは画像からリグ付き・テクスチャ付きのスケルタルメッシュを生成してUnreal Engineへ取り込める。CLIの他のコマンドもパススルーで利用できると説明されている。生成品質や動作結果は独立確認していない。",
+      "purposes": [
+        "mcp-server",
+        "assets",
+        "game"
       ]
     },
     {
@@ -285019,6 +285754,40 @@
       ]
     },
     {
+      "name": "ThreeRT",
+      "genre": "other",
+      "url": "https://github.com/meshy-dev/ThreeRT",
+      "repo": "meshy-dev/ThreeRT",
+      "license": "MIT",
+      "stars": 1028,
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-12-27",
+      "forks": 81,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 168170,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136995897674527093"
+      ],
+      "fetched_at": "2026-12-27T11:08:10.302302+00:00",
+      "path": "entries/other/meshy-dev-threert.md",
+      "summary": "READMEによると、ThreeRTはThree.jsのシーンをネイティブランタイムで描画するプロジェクトです。READMEは、レイトレーシング対応ハードウェア向けのpath renderer、ネイティブWebGPU上で動くWebGPU renderer、PS3・PS Vita・Nintendo 3DS向けのconso",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "hardware"
+      ]
+    },
+    {
       "name": "butler",
       "genre": "other",
       "url": "https://github.com/itchio/butler",
@@ -291984,6 +292753,38 @@
       ]
     },
     {
+      "name": "Colour Contrast Analyser (CCA)",
+      "genre": "other",
+      "url": "https://github.com/ThePacielloGroup/CCAe",
+      "repo": "ThePacielloGroup/CCAe",
+      "stars": 542,
+      "forks": 118,
+      "open_issues": 77,
+      "size_kb": 11863,
+      "language": "JavaScript",
+      "created": "2018-05-03",
+      "updated": "2025-09-10",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:11:44.126979+00:00",
+      "path": "entries/other/thepaciellogroup-ccae.md",
+      "summary": "文字の読みやすさや、グラフィカルなコントロールなどの視覚要素のコントラストを確認するツールです。READMEにはWCAG 2.1適合指標、CSS形式の色入力、RGBスライダー、Windows・macOSでのカラーピッカー、前景色のアルファ透明度、色覚シミュレーターが記載されています。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Wrappli",
       "genre": "other",
       "url": "https://github.com/arikw/wrappli",
@@ -292741,6 +293542,40 @@
       "fetched_at": "2026-11-18T14:08:46.124089+00:00",
       "path": "entries/other/d3-d3-interpolate.md",
       "summary": "2つの値の間を補間する。READMEには、数値、色、文字列、配列、入れ子状のオブジェクトが扱えるとある。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Prune",
+      "genre": "other",
+      "url": "https://github.com/cyb3rl00m/prune-debloater",
+      "repo": "cyb3rl00m/prune-debloater",
+      "license": "GPL-3.0",
+      "stars": 498,
+      "language": "Kotlin",
+      "created": "2026-11-19",
+      "updated": "2026-11-30",
+      "forks": 16,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 19,
+      "size_kb": 16459,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機ではなくAndroidエミュレーターで自動テスト済みとREADMEに記載。Samsung GalaxyとPixelは部分テスト、ほかの多くのメーカーは実験的または汎用サポートで、実機での互換性は端末ごとに未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124816478251741517"
+      ],
+      "fetched_at": "2026-12-27T11:17:00.872774+00:00",
+      "path": "entries/other/cyb3rl00m-prune-debloater.md",
+      "summary": "端末内のパッケージを一覧し、説明・削除リスク・推奨操作などを確認できます。4段階のデブロート計画、変更前後の記録、個別または一括の取り消しに対応するとREADMEに記載されています。機能の利用状況を事前に指定でき、関連パッケージを選択対象から外す仕組みも説明されています。",
       "purposes": [
         "unclassified"
       ]
@@ -298433,6 +299268,40 @@
       "purposes": [
         "agent",
         "media"
+      ]
+    },
+    {
+      "name": "IRIS",
+      "genre": "other",
+      "url": "https://github.com/electronicarts/IRIS",
+      "repo": "electronicarts/IRIS",
+      "license": "BSD-3-Clause",
+      "stars": 251,
+      "language": "C++",
+      "created": "2023-11-16",
+      "updated": "2026-12-02",
+      "forks": 18,
+      "open_issues": 8,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 138112,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはIRISの結果が動画の光過敏性適合を保証しないと明記している。設定値の変更は検出結果に影響する可能性がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137011743260053815"
+      ],
+      "fetched_at": "2026-12-27T11:12:16.955551+00:00",
+      "path": "entries/other/electronicarts-iris.md",
+      "summary": "動画を解析し、光過敏性てんかんのリスクとなり得る輝度フラッシュ、赤色飽和フラッシュ、明瞭なコントラストと規則性を持つ空間パターンを検出する。結果はCSVに出力でき、サンプルアプリでは-jオプションでJSON出力も指定できる。README記載の基準では、輝度・赤色の毎秒3回超のフラッシュを失敗、連続5秒の各秒で毎秒2〜3",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -323080,6 +323949,42 @@
       ]
     },
     {
+      "name": "Tripo to UE Toolkit",
+      "genre": "other",
+      "url": "https://github.com/Cirqle-sudo/tripo2ue-toolkit",
+      "repo": "Cirqle-sudo/tripo2ue-toolkit",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 383,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能とベンチマークは作者による説明で、独立した動作確認や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xueyu1125/status/2131732407040823400"
+      ],
+      "fetched_at": "2026-12-27T11:17:36.796699+00:00",
+      "path": "entries/other/cirqle-sudo-tripo2ue-toolkit.md",
+      "summary": "Blender上で3DアセットをUnreal Engine 5向けに整えるアドオン。READMEでは、命名・回転・スケール・原点の正規化、元メッシュを保持したローポリ生成、Smart UV展開、CyclesによるNormal・BaseColor・Metallic・Roughnessマップのベイク、UCX衝突形状生成、F",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
+      ]
+    },
+    {
       "name": "Tyche-1",
       "genre": "other",
       "url": "https://huggingface.co/tyche-space/tyche-1",
@@ -325075,6 +325980,42 @@
       "purposes": [
         "prompting",
         "web-ui"
+      ]
+    },
+    {
+      "name": "avoid-ai-writing",
+      "genre": "prompt-design",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "license": "MIT",
+      "stars": 7073,
+      "language": "JavaScript",
+      "created": "2026-03-06",
+      "updated": "2026-12-25",
+      "forks": 607,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7296,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはルールと同梱検出器が英語向けと説明している。他言語版は独立して保守されるコミュニティ版として案内されており、このリポジトリ自体の日本語対応は確認できない。検出結果は証明ではなくシグナルであり、READMEは人物に関する判断の唯一の根拠にしないよう注意している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131713262043435097"
+      ],
+      "fetched_at": "2026-12-27T11:10:34.443562+00:00",
+      "path": "entries/prompt-design/conorbronsdon-avoid-ai-writing.md",
+      "summary": "READMEによると、AIらしい文章パターンの監査と書き換えを行うAgent Skills。Rewrite（既定）、Detect、Edit、Structureの4モードを説明している。検出器は英語向けに調整されている。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
       ]
     },
     {
