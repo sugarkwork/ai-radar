@@ -1,5 +1,5 @@
 {
-  "count": 11459,
+  "count": 11478,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -61602,6 +61602,27 @@
       ]
     },
     {
+      "name": "Abu Dhabi advances Machine-Readable Government initiative, launches new smart platforms",
+      "genre": "article",
+      "url": "https://www.wam.ae/en/article/3d0zgl4s-abu-dhabi-advances-machine-readable-government",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「複数の政府機関で導入」「調査作業の90%をAIエージェントが実施」は記事中でDGE関係者が述べた内容で、独立した実測や検証条件は記事に示されていない。記事は具体的な実装手順、システム構成、対象機関名を記載していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:26:20.444589+00:00",
+      "path": "articles/2026-12-11-author-abu-dhabi-advances-machine-readable-government-initiative-launches-new-smart-pla.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
       "name": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.20882",
@@ -71332,6 +71353,25 @@
       ]
     },
     {
+      "name": "Dubai commuters can now plan public transport trips, check bus arrival times on ChatGPT",
+      "genre": "article",
+      "url": "https://www.khaleejtimes.com/uae/transport/dubai-chatgpt-rta-app-plan-public-transport",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:25:37.254250+00:00",
+      "path": "articles/2026-12-08-author-dubai-commuters-can-now-plan-public-transport-trips-check-bus-arrival-times-on-c.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "Dune: Part Three’s Beauty Team Spills Their Trailer Secrets",
       "genre": "article",
       "url": "https://www.whowhatwear.com/beauty/dune-part-three-beauty-interview",
@@ -75123,6 +75163,29 @@
       ]
     },
     {
+      "name": "Google AI ProのColab GPU枠をMuse・Antigravityから使う3D・動画制作記録",
+      "genre": "article",
+      "url": "https://x.com/i/article/2129107460640096256",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Muse経由での一連の操作や記事中のGPU使用・消費量は著者の報告で、独立した動作確認はない。Museの構成により追加設定が必要な場合がある。Google公式資料ではGoogle AI Proに月200 CCUが付く一方、GPUの種類・割当は利用可能状況に左右され、特定GPUは保証されない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131967354158604475"
+      ],
+      "fetched_at": "2026-12-27T05:27:04.680201+00:00",
+      "path": "articles/2026-12-03-author-google-ai-pro-colab-gpu-muse-antigravity-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "Google AdMobのAIツール：Ask AdMobとエージェントスキル",
       "genre": "article",
       "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
@@ -75811,6 +75874,27 @@
       "purposes": [
         "model-serving",
         "security"
+      ]
+    },
+    {
+      "name": "GoogleのGemini搭載インテリジェントアイウェアを紹介",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はGoogleによる製品説明。利用には米国または韓国のGoogleアカウントと対応端末などの条件がある。Guided Visionは誤り得るとGoogleが明記し、安全上重要な用途には適さないとしている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:24:35.540741+00:00",
+      "path": "articles/2026-11-12-author-google-gemini.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -87732,6 +87816,27 @@
       ]
     },
     {
+      "name": "OpenAI deal to cut Abu Dhabi government processing times from days to minutes",
+      "genre": "article",
+      "url": "https://www.thenationalnews.com/future/technology/2026/11/06/openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes/",
+      "published": "2026-11-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理時間短縮、コード生成量、UAE域内でのデータ処理などの効果・条件は記事中の当局者の説明であり、独立実測や技術仕様で確認したものではない。記事はOpenAIとの政府向け導入事例を報じるもので、一般利用可能な製品や再現手順は示していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:26:40.005087+00:00",
+      "path": "articles/2026-11-06-author-openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
       "genre": "article",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
@@ -92483,6 +92588,25 @@
       ]
     },
     {
+      "name": "Samsung Intelligent Eyewearの米国発売と機能・仕様",
+      "genre": "article",
+      "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:23:44.742353+00:00",
+      "path": "articles/2026-12-10-author-samsung-intelligent-eyewear.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Saranagati teaser: ISKCON founder’s life to be presented on screen in a hybrid AI format",
       "genre": "article",
       "url": "https://indianexpress.com/article/entertainment/saranagati-teaser-film-on-iskcon-founder-swami-prabhupada-life-hybrid-ai-format-10957673/",
@@ -93258,6 +93382,27 @@
         "model-serving",
         "vision",
         "model-design"
+      ]
+    },
+    {
+      "name": "SenseNova Realitaのオープンソース公開とリアルタイム動画対話API",
+      "genre": "article",
+      "url": "https://www.sensetime.com/cn/news/sensenova-realita-open-source-api-20261211-1238",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成速度、24時間連続生成、画質・動作の安定性などの数値や効果はSenseTime公式記事の報告であり、独立した実測結果ではない。APIは企業向け定向試用として案内されており、一般利用条件や料金は記事に記載されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132015820163207341"
+      ],
+      "fetched_at": "2026-12-27T05:31:18.085083+00:00",
+      "path": "articles/2026-12-11-author-sensenova-realita-api.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -103676,6 +103821,29 @@
       ]
     },
     {
+      "name": "フランス政府のAI導入計画「Notre IA」6か月後の進捗と新施策",
+      "genre": "article",
+      "url": "https://presse.economie.gouv.fr/plan-notre-ia-six-mois-apres-letat-tient-le-cap-et-accelere/",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された処理時間の削減などは省庁の発表値であり、独立検証は確認できていない。記事は具体的な操作手順や再現方法を示す技術ガイドではなく、政策・導入状況の報告。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:27:11.152298+00:00",
+      "path": "articles/2026-12-04-author-ai-notre-ia-6.md",
+      "purposes": [
+        "tts-audio",
+        "mcp-server",
+        "assistant"
+      ]
+    },
+    {
       "name": "フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう",
       "genre": "article",
       "url": "https://developers.cyberagent.co.jp/blog/archives/68429/",
@@ -104139,6 +104307,27 @@
       "path": "articles/2026-11-05-author-komaorbit-comfyui.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "专访苹果企业市场负责人：AI是整个PC行业强大的推动力",
+      "genre": "article",
+      "url": "https://www.jiemian.com/article/15427211.html",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の説明するAIニュースまとめ（眼鏡、交通、政策調査、Realita、缶認識など）と、指定URLの記事内容は一致しない。指定URLはAppleの企業市場責任者へのインタビューで、記事中の導入事例や効果は取材先・関係者の説明として掲載されており、独立検証された結果ではない。YOLOからCore MLへの変換手順、モデル設定、必要な依存関係は記事に記載がなく、再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:29:22.796331+00:00",
+      "path": "articles/2026-12-09-author-ai-pc.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -105514,6 +105703,28 @@
       "path": "articles/2026-11-04-author-32-app.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "genre": "article",
+      "url": "https://sspai.com/post/120244",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事例の処理時間、精度、コスト削減率、導入効果は記事内で紹介された企業側の説明・推定であり、独立した検証結果は確認できていない。記事には再現に必要なモデル名、学習設定、コード、システム構成の詳細が揃っていないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:29:45.145473+00:00",
+      "path": "articles/2026-12-09-author-mac-apple-at-work.md",
+      "purposes": [
+        "vision",
+        "translation"
       ]
     },
     {
@@ -108530,6 +108741,27 @@
       "path": "articles/2026-12-24-author-ai-29750073d8983a0b.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度、処理時間、コスト削減などの数値は記事がイベントでの発表として伝えている内容で、独立した測定や再現性は確認していない。モデル、ツール、設定の詳細も記事では一部不明。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2132016042981355681"
+      ],
+      "fetched_at": "2026-12-27T05:29:52.251382+00:00",
+      "path": "articles/2026-12-11-author-apple-at-work-mac-ipad-ai.md",
+      "purposes": [
+        "vision"
       ]
     },
     {
@@ -304164,6 +304396,33 @@
       ]
     },
     {
+      "name": "BiRefNet",
+      "genre": "other",
+      "url": "https://huggingface.co/ZhengPeng7/BiRefNet",
+      "model": "ZhengPeng7/BiRefNet",
+      "license": "mit",
+      "downloads": 743822,
+      "likes": 701,
+      "created": "2024-07-12",
+      "updated": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「16GBメモリのMac／8GB VRAMのPCで動作」という目安は、モデルカードで確認できず未検証。モデルカードは Transformers と trust_remote_code=True を使う手順を掲載しているため、コードの信頼性や実行環境も利用者側で確認が必要。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:32:26.603607+00:00",
+      "path": "models/other/zhengpeng7-birefnet.md",
+      "summary": "画像セグメンテーション用のモデル。モデルカードは、二値的な前景・背景の分割（DIS）、顕著物体検出（HRSOD）、カモフラージュ物体検出（COD）向けの重みとして説明している。背景除去やマスク生成に利用できる。",
+      "purposes": [
+        "vision"
+      ]
+    },
+    {
       "name": "Bienenelfe-Mini",
       "genre": "other",
       "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
@@ -308097,6 +308356,33 @@
       ]
     },
     {
+      "name": "Qwen3-ASR-0.6B",
+      "genre": "other",
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B",
+      "model": "Qwen/Qwen3-ASR-0.6B",
+      "license": "apache-2.0",
+      "downloads": 237704,
+      "likes": 410,
+      "created": "2026-01-28",
+      "updated": "2026-01-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「16GBメモリのMac / 8GB VRAMのPC」という推奨構成について、このモデルカードでは当該構成での動作保証を確認できない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:31:50.665499+00:00",
+      "path": "models/other/qwen-qwen3-asr-0.6b.md",
+      "summary": "音声からの文字起こしと音声言語の識別に対応。公式モデルカードはQwen3-ASR-0.6Bについて、オフライン／ストリーミング推論と長時間音声の処理を説明している。日本語を含む30言語と22種類の中国語方言を対応対象として掲載。精度や速度に関する評価値は公式資料による報告であり、利用環境での独立検証ではない。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Qwen3-VL-8B-Instruct-abliterated-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF",
@@ -308213,6 +308499,35 @@
       ]
     },
     {
+      "name": "Qwen3.5-9B-MLX-4bit",
+      "genre": "other",
+      "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit",
+      "model": "mlx-community/Qwen3.5-9B-MLX-4bit",
+      "license": "apache-2.0",
+      "downloads": 40077,
+      "likes": 210,
+      "created": "2026-03-02",
+      "updated": "2026-03-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は16GBメモリのMacを推奨しているが、対象READMEは必要メモリや当該構成での動作を明記していない。READMEはより最適化された変換が存在する可能性にも言及している。実用性能・投稿用途での再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:31:50.628085+00:00",
+      "path": "models/other/mlx-community-qwen3.5-9b-mlx-4bit.md",
+      "summary": "Qwen3.5-9Bを4bit量子化したApple Silicon向けMLX配布モデル。READMEに画像を入力して説明を生成するPython例とCLI例が掲載されている。投稿者は日常会話・文章作成向けとして紹介しているが、この用途と16GB Macでの適合は配布READMEでは確認できない。",
+      "purposes": [
+        "language",
+        "model-serving",
+        "writing"
+      ]
+    },
+    {
       "name": "Qwen3.8-27B Hessian-refined Unsloth Q4_K_XL GGUF",
       "genre": "other",
       "url": "https://huggingface.co/christophedevriese/Qwen3.8-27B-Hessian-Refined-GGUF",
@@ -308282,6 +308597,35 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Qwen3.8-27B-4bit (MLX)",
+      "genre": "other",
+      "url": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit",
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「32GBメモリのMac / 16GB VRAMのPC」は投稿者の目安。対象リポジトリはMLX形式で、ページ上の説明はApple silicon向け。PCのGPUでそのまま動くことや、推奨構成での実用性は確認されていない。",
+      "downloads": 1523853,
+      "likes": 275,
+      "created": "2026-08-14",
+      "updated": "2026-11-11",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:32:41.488799+00:00",
+      "path": "models/other/mlx-community-qwen3.8-27b-4bit.md",
+      "summary": "対象はQwen/Qwen3.8-27Bから変換された4-bit MLXモデル。元モデルの公式カードは、画像・動画を理解するvision-language modelとして説明している。投稿者は中国語の文章作成用途を挙げているが、この利用例は投稿者の説明であり、独立評価ではない。",
+      "purposes": [
+        "language",
+        "vision",
+        "writing"
       ]
     },
     {
@@ -308558,6 +308902,34 @@
       "purposes": [
         "language",
         "translation"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-4bit（MLX Community 4-bit量子化）",
+      "genre": "other",
+      "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit",
+      "model": "mlx-community/Qwen4-35B-A3B-4bit",
+      "license": "apache-2.0",
+      "downloads": 67804,
+      "likes": 60,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は64GBメモリのMac向けとして紹介しているが、この配布物のモデルカードでは画像入力の短時間テストでピークメモリ約33GB（M3 Ultra）と記載されている。環境や入力による必要量・実用性能は未確認。動画入力には非対応。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:33:13.897555+00:00",
+      "path": "models/other/mlx-community-qwen4-35b-a3b-4bit.md",
+      "summary": "MLX形式のQwen4-35B-A3B 4-bit量子化モデル。モデルカードによるとテキストと画像を入力でき、動画入力には対応しない。元のモデルカードはQwen4を因果言語モデル＋ビジョンエンコーダと説明している。投稿者は多モーダルモデルとして紹介している。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -309783,6 +310155,31 @@
         "agent",
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "gpt-oss-20b",
+      "genre": "other",
+      "url": "https://huggingface.co/openai/gpt-oss-20b",
+      "model": "openai/gpt-oss-20b",
+      "license": "apache-2.0",
+      "downloads": 4795273,
+      "likes": 5378,
+      "created": "2025-08-04",
+      "updated": "2025-08-26",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:32:53Z",
+      "path": "models/other/openai-gpt-oss-20b.md",
+      "summary": "OpenAIのモデルカードは、gpt-oss-20bをローカルまたは特化用途向けのオープンウェイトモデルと説明し、推論、ツール利用、構造化出力などの用途を挙げています。投稿者はこのモデルを「複雑な論理推理」向けに分類しています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -314383,6 +314780,42 @@
         "prompting",
         "web-ui",
         "documents"
+      ]
+    },
+    {
+      "name": "Awesome Muse Video Prompts & Skills",
+      "genre": "prompt-design",
+      "url": "https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills",
+      "repo": "imagineVid/Awesome-muse-video-prompts-and-skills",
+      "license": "unknown",
+      "stars": 37,
+      "language": "TypeScript",
+      "created": "2026-07-19",
+      "updated": "2026-12-27",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4770,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表示はCC BY 4.0ですが、ライセンス本文や個々の収録素材の利用条件は提示された資料から確認できません。Muse VideoはREADME上で「coming soon」とされ、一般公開APIではないと説明されています。収録ケースやテンプレートの実用性・再現性は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/syexiansheng/status/2132003082838188475"
+      ],
+      "fetched_at": "2026-12-27T05:34:08.944274+00:00",
+      "path": "entries/prompt-design/imaginevid-awesome-muse-video-prompts-and-skills.md",
+      "summary": "動画生成向けのショットブリーフ、モーションパターン、音声を含む制作ワークフローや、プロンプトと結果を結び付けた事例を参照できる。READMEには、被写体・設定などを差し替えて演出構造を再利用するテンプレート例も掲載されている。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen"
       ]
     },
     {
@@ -329559,6 +329992,34 @@
       ],
       "fetched_at": "2026-12-01T09:38:07.490863+00:00",
       "path": "articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md",
+      "purposes": [
+        "tts-audio",
+        "training"
+      ]
+    },
+    {
+      "name": "Qwen3-TTS-12Hz-1.7B-Base",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「32GBメモリのMac / 16GB VRAMのPC」という推奨構成は、このモデル固有の公式要件として確認できず、実行条件は不明。公式READMEのPython 3.12環境とFlashAttention 2は導入例・推奨で、必要条件や記載構成での動作を保証するものではない。",
+      "downloads": 4642601,
+      "likes": 664,
+      "created": "2026-01-21",
+      "updated": "2026-01-23",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ZhongRichard/status/2132015414552993867"
+      ],
+      "fetched_at": "2026-12-27T05:33:07.995089+00:00",
+      "path": "models/tts-audio/qwen-qwen3-tts-12hz-1.7b-base.md",
+      "summary": "Qwen公式は本モデルを、入力音声を基にした短時間の音声クローンに対応するBaseモデルとして掲載し、ファインチューニングにも利用できると説明しています。モデルカードの例では参照音声とその書き起こしを渡して音声を生成します。機能説明は配布者による記載です。",
       "purposes": [
         "tts-audio",
         "training"
