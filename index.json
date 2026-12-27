@@ -1,5 +1,5 @@
 {
-  "count": 11410,
+  "count": 11423,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -39811,6 +39811,42 @@
       ]
     },
     {
+      "name": "Olares",
+      "genre": "agent-framework",
+      "url": "https://github.com/beclab/Olares",
+      "repo": "beclab/Olares",
+      "license": "AGPL-3.0",
+      "stars": 5442,
+      "language": "Go",
+      "created": "2024-04-29",
+      "updated": "2026-12-27",
+      "forks": 342,
+      "open_issues": 165,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 657406,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The X post's reported 24 GB RTX 5090 Laptop setup, e-commerce image workflow, video drafting, music timing, legal-document test results, and cited model/app licensing restrictions are not established by this README. Treat those as the post author's reports; this repository entry does not verify them.",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136852697525682517"
+      ],
+      "fetched_at": "2026-12-27T04:49:30.013792+00:00",
+      "path": "entries/agent-framework/beclab-olares.md",
+      "summary": "READMEによると、Olaresは所有するハードウェア上でAIエージェントとLLMを動かすオープンソースのパーソナルクラウドOS。ローカルAIアプリ・モデルの導入、複数ノードのGPU管理、ファイル・ストレージ管理、プライベートネットワークとアクセス制御などを提供すると説明されています。",
+      "purposes": [
+        "agent-framework",
+        "language",
+        "hardware"
+      ]
+    },
+    {
       "name": "Monid",
       "genre": "agent-framework",
       "url": "https://github.com/monid-ai/monid",
@@ -56920,6 +56956,40 @@
       ]
     },
     {
+      "name": "revenue-ops-agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/Kastarter/revenue-ops-agent",
+      "repo": "Kastarter/revenue-ops-agent",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 8,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行例・数値・夜間エージェントによるPR作成は独立に検証していない。READMEは本リポジトリを実行可能な伴走ワークスペースと説明する一方、投稿の「PR #1で夜間エージェントがルールを補完」はREADME上では例示された差分と人間の承認待ちとして記述されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136960613037523228"
+      ],
+      "fetched_at": "2026-12-27T04:47:47.183155+00:00",
+      "path": "entries/agent-framework/kastarter-revenue-ops-agent.md",
+      "summary": "請求CSVとCRM CSVの照合手順を、skills/weekly-revenue-check.md の平易な指示と data/ の業務データで示す。READMEの例では credit_note を負の金額として扱い、void と TEST-99 を除外し、合計差異を算出する。checks/reconcile.py は",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "typryx",
       "genre": "agent-framework",
       "url": "https://github.com/TAIPANBOX/typryx",
@@ -68299,6 +68369,28 @@
         "3d-motion",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "ClixadでDeepSeek V4.1 Flashを使うターミナル向けコーディングエージェント",
+      "genre": "article",
+      "url": "https://clixad.io/deepseek-coding-agent/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内で無料利用回数が「102 turns a day」と「約512 turns a day」の両方で記載されており、相互に矛盾する。公式モデル文書ではDeepSeek V4.1 Flashの目安を約512 turns/日としているが、実際の利用可能量は共有枠や混雑状況などで変動する。記事の手順・機能は公式サイトの記載に基づき、独立した実機検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136994818232656338"
+      ],
+      "fetched_at": "2026-12-27T04:38:49.254446+00:00",
+      "path": "articles/2026-12-26-author-clixad-deepseek-v4.1-flash.md",
+      "purposes": [
+        "coding-agent",
+        "system"
       ]
     },
     {
@@ -93843,6 +93935,28 @@
         "video-gen",
         "graphics",
         "model-design"
+      ]
+    },
+    {
+      "name": "Streaming 100 TB+ Robot Datasets",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/lerobot/streaming-dataloader",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は記事の著者による特定構成での測定報告で、独立再測定は未確認。記事はサンプリング方法が全データの均一な混合を保証しないこと、学習中にデータセットを変更しないことを説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136850206994153723"
+      ],
+      "fetched_at": "2026-12-27T04:35:43.046828+00:00",
+      "path": "articles/2026-12-22-author-streaming-100-tb-robot-datasets.md",
+      "purposes": [
+        "training",
+        "robotics"
       ]
     },
     {
@@ -135636,6 +135750,40 @@
       "purposes": [
         "coding-agent",
         "data"
+      ]
+    },
+    {
+      "name": "SkillSwitch",
+      "genre": "coding-agent",
+      "url": "https://github.com/DargonLee/skill-switch",
+      "repo": "DargonLee/skill-switch",
+      "license": "unknown",
+      "stars": 100,
+      "language": "TypeScript",
+      "created": "2026-03-23",
+      "updated": "2026-05-01",
+      "forks": 11,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16301,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのReleasesリンクはYOUR_USERNAMEのままで、実際の配布先を確認できない。macOSの初回起動回避策として未署名アプリの隔離属性を削除するコマンドが記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124561548278440340"
+      ],
+      "fetched_at": "2026-12-27T04:45:10.509138+00:00",
+      "path": "entries/coding-agent/dargonlee-skill-switch.md",
+      "summary": "Claude Code、Codex CLI、Gemini CLI、Cursor、Windsurf向けのSkillをまとめて管理するデスクトップアプリ。インストール済みSkillの閲覧、全体・プロジェクト単位の有効状態管理、リポジトリからのSkillの発見・インストール・アンインストール、Skillの作成、スナップショッ",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -218658,6 +218806,27 @@
       ]
     },
     {
+      "name": "Inkling-2-Miniとllama.cppの動作経験・設定共有",
+      "genre": "model-serving",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y1rqz2/inkling2mini_and_llamacpp_experience",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文の速度・動作報告は各投稿者の自己申告で、独立した実測ではありません。Unsloth作者が案内した特定の問題は、関連PRが2026-11-21に公式リポジトリへmergeされたことを確認しました。現在の各ビルドや環境での再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124610135888708051"
+      ],
+      "fetched_at": "2026-12-27T04:35:22.264604+00:00",
+      "path": "articles/2026-11-21-author-inkling-2-mini-llama.cpp.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Kanana-2-o-1.3b",
       "genre": "model-serving",
       "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
@@ -219411,6 +219580,35 @@
       "purposes": [
         "model-serving",
         "vision",
+        "model-design"
+      ]
+    },
+    {
+      "name": "Minico M1.1",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Mincofficial/Minico-M1.1",
+      "model": "Mincofficial/Minico-M1.1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMATH-500、IFEval、GSM8K、ツール呼び出しの評価値は、指定された本体モデルカードを取得できず照合できていない。配布版によって差があり得るとして、公式GGUFカードは本体のベンチマークがフル精度重みで測定されたと記載している。",
+      "downloads": 42,
+      "likes": 3,
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136966716219638162"
+      ],
+      "fetched_at": "2026-12-27T04:44:36Z",
+      "path": "models/model-serving/mincofficial-minico-m1.1.md",
+      "summary": "LiquidAI/LFM2.5-350Mを基にした350M級のテキスト生成モデル。公式のGGUF配布カードではチャットテンプレートの enable_thinking を使って思考の有効・無効を切り替える手順が示されている。GGUF、MLX、ONNXの派生配布が案内され、ONNX版はTransformers.js／ONN",
+      "purposes": [
+        "model-serving",
+        "language",
         "model-design"
       ]
     },
@@ -222992,6 +223190,43 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Tarmac",
+      "genre": "model-serving",
+      "url": "https://github.com/gkgy/tarmac",
+      "repo": "gkgy/tarmac",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1134,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のpageins回数、生成速度、Prefill高速化などの実測値は、提示されたREADME本文では確認できない。性能値としては未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136861698653106332"
+      ],
+      "fetched_at": "2026-12-27T04:50:04.597293+00:00",
+      "path": "entries/model-serving/gkgy-tarmac.md",
+      "summary": "READMEによると、TarmacはApple Silicon Mac上で動作するローカル向けの統合ゲートウェイ兼MCP制御面。OpenAI互換APIや独自エンドポイントを通じたテキスト/VLM、画像、音声、動画、OCR等の受付、モデルのメモリ予算・優先度管理、Ollama・LM Studio・Hugging Face",
+      "purposes": [
+        "model-serving",
+        "vision",
+        "documents",
+        "integration"
       ]
     },
     {
@@ -236511,6 +236746,40 @@
       "purposes": [
         "rag",
         "web-ui"
+      ]
+    },
+    {
+      "name": "zapret",
+      "genre": "other",
+      "url": "https://github.com/bol-van/zapret",
+      "repo": "bol-van/zapret",
+      "license": "unknown",
+      "stars": 17897,
+      "language": "C",
+      "created": "2016-02-15",
+      "updated": "2026-12-06",
+      "forks": 1340,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 20202,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるWindowsの install.bat / start.bat の手順、料金・速度・安定性の主張は、確認したREADME本文では確認できない。READMEはこのリポジトリの版をEOLとし、機能追加を行わないと記載している。現行版として案内される zapret2 は別リポジトリのため、ここでは仕様を流用していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124598252238770306"
+      ],
+      "fetched_at": "2026-12-27T04:35:59.712117+00:00",
+      "path": "entries/other/bol-van-zapret.md",
+      "summary": "READMEでは、第三者サーバーへの接続を必要としないDPI対策ツールとして説明されている。HTTP(S)サイトのブロックや速度低下、TCP・UDPプロトコルのシグネチャ分析によるブロックへの対処を目的とする。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -268420,6 +268689,41 @@
       ]
     },
     {
+      "name": "Desigma",
+      "genre": "other",
+      "url": "https://github.com/deepfounder-ai/desigma",
+      "repo": "deepfounder-ai/desigma",
+      "license": "Apache-2.0",
+      "stars": 1398,
+      "language": "Rust",
+      "created": "2026-10-11",
+      "updated": "2026-12-27",
+      "forks": 150,
+      "open_issues": 10,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21699,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのバッジは「MIT OR Apache-2.0」と示す一方、冒頭説明は「Apache-2.0」と記載しており、ライセンス表現が一致しない。 「5,000レイヤーでも1フレーム未満」などの速度表現はREADMEのプロジェクト側の主張で、独立した実測として確認していない。README内ではライセンスバッジがMIT OR Apache-2.0、本文冒頭がApache-2.0と異なるため、適用ライセンスはリポジトリのライセンスファイルで要確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124615403515121921"
+      ],
+      "fetched_at": "2026-12-27T04:48:32.171409+00:00",
+      "path": "entries/other/deepfounder-ai-desigma.md",
+      "summary": "READMEによると、Desigmaはフレーム、オートレイアウト、コンポーネントとバリアント、プロトタイピング、ベクター編集に対応するローカル優先のデスクトップ向けデザインツール。Figma REST API JSONまたは.figファイルを読み込めると記載されています。Dev modeでは寸法やボックスモデルを表示し",
+      "purposes": [
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "Zoo Design Studio",
       "genre": "other",
       "url": "https://github.com/KittyCAD/modeling-app",
@@ -287576,6 +287880,40 @@
       ]
     },
     {
+      "name": "刘晓艳行动",
+      "genre": "other",
+      "url": "https://github.com/gityuanbao/liuxiaoyan-action",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリおよびアプリのライセンス条件はREADMEの記載だけでは確認できません。公式READMEの機能説明・画面例は作者側の説明であり、独立した実機検証は行っていません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "gityuanbao/liuxiaoyan-action",
+      "stars": 157,
+      "forks": 16,
+      "open_issues": 1,
+      "size_kb": 4008,
+      "language": "unknown",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2136750867110133809"
+      ],
+      "fetched_at": "2026-12-27T04:35:17.198769+00:00",
+      "path": "entries/other/gityuanbao-liuxiaoyan-action.md",
+      "summary": "公式READMEによると、内蔵の中考・高考・大学英語四級・六級・考研の単語帳で、選択式や拼写（スペル入力）による練習ができます。間違えた単語を後の復習用に残し、遠征、百語チャレンジ、キャラクター育成などのゲーム要素も備えると説明されています。独自の単語帳は貼り付けまたはファイルから取り込めます。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI Engineering Fundamentals",
       "genre": "other",
       "url": "https://github.com/elrincondeldev/AI-Engineering-Fundamentals",
@@ -299074,6 +299412,42 @@
       "summary": "READMEによると、8方向移動、浅瀬の移動と深水での自動水泳、昼夜の照明切替、雨の描画を備えた2.5DサンドボックスRPG。等角座標変換、地面基準の描画順、コライダーの実装箇所を参照できる。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "HELIX CLI",
+      "genre": "other",
+      "url": "https://github.com/V1N4Y007/Helix-CLI",
+      "repo": "V1N4Y007/Helix-CLI",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Rust",
+      "created": "2026-04-25",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 10782,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表示はMITバッジのみで、標準LICENSEファイルの有無や利用条件の詳細はこの資料から確認できない。READMEはLLMプロバイダー一覧の途中で終わっているため、対応プロバイダーの全容も不明。対象をスキャンするには明示的な書面許可が必要とREADMEが警告している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136855740732334148"
+      ],
+      "fetched_at": "2026-12-27T04:49:18.509987+00:00",
+      "path": "entries/other/v1n4y007-helix-cli.md",
+      "summary": "READMEによると、HELIX CLIはRust製のWeb脆弱性評価エージェントで、内蔵スキャナーWebSecScanによるクロール、フォーム・パラメーターの検出、ヘッダー・Cookieの監査、各種ペイロード検査を行う。外部セキュリティツールが利用可能な場合は7段階のスキャン工程で連携し、脆弱性レポートをHTML形式",
+      "purposes": [
+        "agent",
+        "web-ui",
+        "security"
       ]
     },
     {
@@ -349547,6 +349921,25 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-sadtalker.ai.md",
       "summary": "写真等から発話映像を作ると紹介されたsadtalker.aiの商用サイト。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "ScaleWorld: High-Resolution World Generation through Shared Prediction and Refinement",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2611.26615",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124601312201310646"
+      ],
+      "fetched_at": "2026-12-27T04:35:59.550153+00:00",
+      "path": "articles/2026-11-19-author-scaleworld-high-resolution-world-generation-through-shared-prediction-and-refine.md",
       "purposes": [
         "video-gen"
       ]
