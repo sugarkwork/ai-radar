@@ -1,5 +1,5 @@
 {
-  "count": 12172,
+  "count": 12187,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -78822,6 +78822,27 @@
       ]
     },
     {
+      "name": "GPT‑6.3 Astra のご紹介：視覚と音声の理解能力",
+      "genre": "article",
+      "url": "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明とテニス動画の再構成例はOpenAIによる記述です。独立した実測結果ではありません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131561155663683664"
+      ],
+      "fetched_at": "2026-12-27T13:49:29.109422+00:00",
+      "path": "articles/2026-12-26-author-gpt-6.3-astra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GPTでアバターを複数の作品風スタイルに展開する",
       "genre": "article",
       "url": "https://x.com/AIWarper/status/2115266851139952684",
@@ -106505,6 +106526,27 @@
       "path": "articles/2026-03-06-author-xgb-ddpm-noise-refreshed-gradient-boosting-for-scalable-diffusion-on-the-cpu.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "XREAL AURAで動作するAndroid XRアプリでAnchorSpaceを使って3Dコンテンツを現実空間に固定する方法",
+      "genre": "article",
+      "url": "https://1planet.co.jp/tech-blog/xreal-aura-android-xr-oneplanet-2612-12",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のサンプル実装の実用性・再現性は独立確認していない。記事本文に記載されたサンプルのアンカーは永続化されず、アプリのセッション破棄後は失われる。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131575703216980423"
+      ],
+      "fetched_at": "2026-12-27T13:41:22.470091+00:00",
+      "path": "articles/2026-12-12-author-xreal-aura-android-xr-anchorspace-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -159920,6 +159962,36 @@
       ]
     },
     {
+      "name": "Qwen4-35B-A3B-Unbound-Lucid LoRA (GGUF)",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-LoRA-GGUF",
+      "model": "banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-LoRA-GGUF",
+      "license": "apache-2.0",
+      "downloads": 656,
+      "likes": 5,
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "誤った関数・設定の生成を抑えるという効果とベンチマーク値は作者による報告で、独立した再現確認はない。関連ページでは評価条件として同一の保留ケース各64件などが記載されているが、実環境での有効性は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131574675507667430"
+      ],
+      "fetched_at": "2026-12-27T13:47:49Z",
+      "path": "models/coding-agent/banyohavlusu23-qwen4-35b-a3b-unbound-lucid-lora-gguf.md",
+      "summary": "Qwen4-35B-A3B-UnboundのGGUFに重ねて使う、14 MBのrank-8 attention LoRA。配布ページはUnbound GGUFの任意の量子化版で使えると説明し、llama.cppでの適用例を掲載している。",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Qwen4-35B-A3B-Unbound-Lucid-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-GGUF",
@@ -187215,6 +187287,41 @@
       ]
     },
     {
+      "name": "ComfyUI Universal LoRA Hub",
+      "genre": "image-gen",
+      "url": "https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub",
+      "repo": "Relic-Studios/ComfyUI-Universal-LoRA-Hub",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル互換性、画質・速度の改善、ベンチマーク値はREADMEで作者が主張している内容で、独立検証は確認できていない。README添付範囲では必要な依存関係・実行条件も確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 22,
+      "forks": 4,
+      "open_issues": 2,
+      "size_kb": 77681,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-12",
+      "archived": false,
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131563507170820296"
+      ],
+      "fetched_at": "2026-12-27T13:46:04.271070+00:00",
+      "path": "entries/image-gen/relic-studios-comfyui-universal-lora-hub.md",
+      "summary": "READMEによると、ComfyUIで複数LoRAを扱うスタックノード、既存のLoRAロードチェーンに挿入するフィルター、スタック拡張・スケジュール設定・A/B比較用の計5ノードを提供する。READMEは幅広い画像・動画モデルやアダプター形式への対応も主張しているが、互換性は独立検証されていない。",
+      "purposes": [
+        "image-gen",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Panova 1.0",
       "genre": "image-gen",
       "url": "https://github.com/fyting/Panova",
@@ -188623,6 +188730,39 @@
       "purposes": [
         "image-gen",
         "prompting"
+      ]
+    },
+    {
+      "name": "Pixel Art Lospec Palettes",
+      "genre": "image-gen",
+      "url": "https://github.com/thalismind/comfyui-pixel-art-lospec",
+      "repo": "thalismind/comfyui-pixel-art-lospec",
+      "license": "Apache-2.0",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 55,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2136975357345501515"
+      ],
+      "fetched_at": "2026-12-27T13:35:10.260296+00:00",
+      "path": "entries/image-gen/thalismind-comfyui-pixel-art-lospec.md",
+      "summary": "Lospecのパレットをスラッグ（例: sweetie-16）またはURLで読み込み、Lospecの順序を保って重複色を除いた#rrggbb形式の色リスト、スウォッチ画像、Lospec掲載のパレット名と作者情報を出力する。READMEでは、色リストをPixel Art NodesのPixel Art Paletteノー",
+      "purposes": [
+        "image-gen",
+        "graphics"
       ]
     },
     {
@@ -196913,6 +197053,43 @@
         "web-ui",
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "Ichoris Asset Pack",
+      "genre": "link-asset",
+      "url": "https://github.com/NfntyExpanson/Ichoris-Asset-Pack",
+      "repo": "NfntyExpanson/Ichoris-Asset-Pack",
+      "license": "unknown",
+      "language": "unknown",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の内容と利用条件は配布者の説明に基づき、各素材の実用性や再現性は独立確認していない。READMEでは一部素材が別途権利確認対象とされているため、該当素材の利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 28536,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2136960254953013661"
+      ],
+      "fetched_at": "2026-12-27T13:35:14.786990+00:00",
+      "path": "entries/link-asset/nfntyexpanson-ichoris-asset-pack.md",
+      "summary": "READMEによると、モジュール式の環境・遊園地素材、アニメーション付きGLB 33点、Robloxモデル、PNGテクスチャ、PBRマップ、UIアイコン、WAV効果音を収録。BlenderなどではGLBをインポートし、テクスチャ類は自身のシェーダーまたはマテリアルに適用する。",
+      "purposes": [
+        "assets",
+        "3d-motion",
+        "web-ui",
+        "animation"
       ]
     },
     {
@@ -214483,6 +214660,43 @@
       ]
     },
     {
+      "name": "ImagineArt CLI",
+      "genre": "mcp-server",
+      "url": "https://github.com/imagine-art/cli",
+      "repo": "imagine-art/cli",
+      "license": "MIT",
+      "stars": 87,
+      "language": "Shell",
+      "created": "2026-12-07",
+      "updated": "2026-12-26",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 442,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成にはImagineArtアカウントのクレジットを使うとREADMEにありますが、料金・利用上限・クレジット条件の詳細は確認できていません。README記載の手順と機能は独立実行で検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2131561992477688237"
+      ],
+      "fetched_at": "2026-12-27T13:49:46.093631+00:00",
+      "path": "entries/mcp-server/imagine-art-cli.md",
+      "summary": "ターミナルからImagineArtの画像・動画・音楽生成を実行できます。Claude Code、Cursor、CodexなどのAIアプリにImagineArt MCPサーバーを接続するセットアップ機能もREADMEに記載されています。",
+      "purposes": [
+        "mcp-server",
+        "tts-audio",
+        "coding-agent",
+        "system"
+      ]
+    },
+    {
       "name": "DCC Buddy for Blender",
       "genre": "mcp-server",
       "url": "https://github.com/dcc-mcp/dcc-mcp-blender",
@@ -231652,6 +231866,42 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "Vision Looped MoE Transformer",
+      "genre": "model-serving",
+      "url": "https://github.com/alfredplpl/Vision-Looped-MoE-Transfomer",
+      "repo": "alfredplpl/Vision-Looped-MoE-Transfomer",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 18,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能計測は作者による特定環境での各条件1回の報告で、独立した再計測はしていません。データセットや配布チェックポイントの取得条件はREADME記載の範囲に限ります。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/alfredplpl/status/2131562850405798353"
+      ],
+      "fetched_at": "2026-12-27T13:48:06.782701+00:00",
+      "path": "entries/model-serving/alfredplpl-vision-looped-moe-transfomer.md",
+      "summary": "VisualAtom_datasetの512×512 RGB画像をクラスフォルダ名で分類するVision Transformerの学習と推論を行えます。READMEにはCPU推論の計測手順もあります。作者はThreadripper 3960Xでスレッド数別に測定した平均推論時間を掲載しています。",
+      "purposes": [
+        "model-serving",
+        "model-design",
+        "training"
       ]
     },
     {
@@ -262391,6 +262641,40 @@
       "purposes": [
         "3d-motion",
         "learning"
+      ]
+    },
+    {
+      "name": "FontForge",
+      "genre": "other",
+      "url": "https://github.com/fontforge/fontforge",
+      "repo": "fontforge/fontforge",
+      "license": "unknown",
+      "stars": 8163,
+      "language": "C",
+      "created": "2012-08-12",
+      "updated": "2026-12-27",
+      "forks": 834,
+      "open_issues": 1016,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 53,
+      "size_kb": 114905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の取得済み本文は途中で切れており、FontForgeへの言及や投稿者が述べる具体的な用途は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131617439121129615"
+      ],
+      "fetched_at": "2026-12-27T13:44:30.914006+00:00",
+      "path": "entries/other/fontforge-fontforge.md",
+      "summary": "フォントを作成、編集、変換できる。READMEではOpenType、TrueType、UFO、CID-keyed、Multiple Masterなどの形式を挙げている。",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -300225,6 +300509,42 @@
       ]
     },
     {
+      "name": "Infinite",
+      "genre": "other",
+      "url": "https://github.com/n1m21n/Infinite",
+      "repo": "n1m21n/Infinite",
+      "stars": 384,
+      "forks": 26,
+      "open_issues": 2,
+      "size_kb": 3467222,
+      "language": "C++",
+      "created": "2026-08-06",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124873107756245135"
+      ],
+      "fetched_at": "2026-12-27T13:45:00.895276+00:00",
+      "path": "entries/other/n1m21n-infinite.md",
+      "summary": "ノードキャンバス上で映像、3D、音声、ノート、制御信号を接続する音響・映像ワークステーション。READMEにはGPU映像合成、プロシージャル3D、PBRレンダリング、モジュラーシンセ、AU/VST3プラグインホスト、Session/Timeline、MIDI・OSC・Syphon・Spout・NDI入出力が記載されてい",
+      "purposes": [
+        "tts-audio",
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "NVIDIA RTXGI SDK",
       "genre": "other",
       "url": "https://github.com/NVIDIA-RTX/RTXGI",
@@ -319293,6 +319613,41 @@
       ]
     },
     {
+      "name": "Ink Flight",
+      "genre": "other",
+      "url": "https://github.com/StarKnightt/ink-flight",
+      "repo": "StarKnightt/ink-flight",
+      "license": "MIT",
+      "stars": 5,
+      "language": "JavaScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-06",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 3499,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のフレーム時間は作者による測定値で、独立検証はしていない。参照画像のうち4点は出典不明または帰属未検証とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131562177462935825"
+      ],
+      "fetched_at": "2026-12-27T13:48:51.710261+00:00",
+      "path": "entries/other/starknightt-ink-flight.md",
+      "summary": "手描きのインクと水彩風の谷を紙飛行機で飛ぶブラウザーゲーム。得点・収集要素・失敗条件はなく、キーボードとマウスで操作する。READMEによると、描画はコードで生成し、three.jsでWebGPUを使い、利用できない環境ではWebGL 2にフォールバックする。風、紙の擦れる音、旋回時の鉛筆音、簡素な音楽もノイズとオシレ",
+      "purposes": [
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "LastPixel",
       "genre": "other",
       "url": "https://github.com/hader-oss/lastpixel",
@@ -323614,6 +323969,35 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "DeepSeek-V3",
+      "genre": "other",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+      "model": "deepseek-ai/DeepSeek-V3",
+      "license": "DeepSeek Model License。公式READMEはDeepSeek-V3系列（Base/Chat）の商用利用を認めています。コードリポジトリのMIT Licenseとは別です。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「未公開リーク」は公式の公開配布ページと整合しません。「SWE-bench上位1%」は公式READMEで確認できず、READMEのSWE Verified欄は42.0です。投稿の14.8Mダウンロード、GGUF配布、一般消費者向けワークステーションでの実行可能性も指定ページ・公式READMEでは確認できません。公式のベンチマーク値は作成者による報告で、独立実測ではありません。",
+      "downloads": 1064279,
+      "likes": 4090,
+      "created": "2024-12-25",
+      "updated": "2025-03-27",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Forhanix/status/2124873516948353213"
+      ],
+      "fetched_at": "2026-12-27T13:47:18Z",
+      "path": "models/other/deepseek-ai-deepseek-v3.md",
+      "summary": "DeepSeek-V3はテキスト生成モデルです。公式READMEはローカル推論の方法としてDeepSeek-Infer Demo、SGLang、LMDeploy、TensorRT-LLM、vLLM、LightLLMを案内しています。公式評価表には複数のベンチマーク結果が掲載されています。",
+      "purposes": [
+        "eval",
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -328660,6 +329044,32 @@
       ]
     },
     {
+      "name": "ThinkingCap: Qwen 4 35B-A3B GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
+      "model": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 85645,
+      "likes": 42,
+      "created": "2026-12-09",
+      "updated": "2026-12-17",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131563232531997017"
+      ],
+      "fetched_at": "2026-12-27T13:46:54Z",
+      "path": "models/other/bottlecapai-thinkingcap-qwen4-35b-a3b-gguf.md",
+      "summary": "Qwen4-35B-A3BをベースにしたThinkingCapのGGUF量子化モデルを、llama.cppや互換ランタイムでローカル実行できます。モデルカードにはllama.cpp、vLLM、Ollamaなどでの起動手順があります。画像入力にはmmprojファイルを使う例も掲載されています。",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "TinyASR",
       "genre": "other",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
@@ -328802,6 +329212,33 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Vision Looped MoE Transformer 100M",
+      "genre": "other",
+      "url": "https://huggingface.co/alfredplpl/Vision-Looped-MoE-Transfomer-100M",
+      "model": "alfredplpl/Vision-Looped-MoE-Transfomer-100M",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 2,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Top-1精度98.92%は作者がVisualAtomの分割検証セットで報告した値で、独立した評価結果ではありません。別データでの性能は確認できていません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/alfredplpl/status/2131562750166110691"
+      ],
+      "fetched_at": "2026-12-27T13:47:32.052050+00:00",
+      "path": "models/other/alfredplpl-vision-looped-moe-transfomer-100m.md",
+      "summary": "VisualAtomの1,000クラス向け画像分類を行い、入力画像に対する上位クラス名とsoftmax確率を出力します。モデルカード記載のCPU推論手順では、入力をRGBに変換し、必要に応じて512×512にリサイズします。",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -372108,6 +372545,33 @@
       ],
       "fetched_at": "2026-12-23T08:28:43.757320+00:00",
       "path": "articles/2026-11-15-author-seedance-2.5.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "SenseNova-Realita (ComfyUI repack)",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Comfy-Org/SenseNova-Realita",
+      "model": "Comfy-Org/SenseNova-Realita",
+      "license": "other",
+      "downloads": 21740,
+      "likes": 33,
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象ページは配置先を示していますが、対象リポジトリ単体で必要な追加ファイルや具体的な実行条件は明記していません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131565302458744913"
+      ],
+      "fetched_at": "2026-12-27T13:46:00Z",
+      "path": "models/video-gen/comfy-org-sensenova-realita.md",
+      "summary": "ComfyUI向けに再梱包したモデルファイルとして掲載されています。対象ページは生成性能や生成結果を説明していません。",
       "purposes": [
         "video-gen"
       ]
