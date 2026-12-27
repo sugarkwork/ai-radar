@@ -1,5 +1,5 @@
 {
-  "count": 11535,
+  "count": 11566,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15011,6 +15011,40 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "ProceduralBuildingsThreeJS",
+      "genre": "3d-motion",
+      "url": "https://github.com/achrefelouafi/ProceduralBuildingsThreeJS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Geometry NodesのBlender評価結果との照合はREADMEにある作者の説明で、ここでは独立に実測していない。",
+      "repo": "achrefelouafi/ProceduralBuildingsThreeJS",
+      "stars": 176,
+      "forks": 32,
+      "open_issues": 0,
+      "size_kb": 33276,
+      "language": "TypeScript",
+      "created": "2026-09-24",
+      "updated": "2026-09-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131909466191020531"
+      ],
+      "fetched_at": "2026-12-27T06:34:08.431819+00:00",
+      "path": "entries/3d-motion/achrefelouafi-proceduralbuildingsthreejs.md",
+      "summary": "BlenderのGeometry Nodesで作られた建物をブラウザー上で表示し、建物の種類や階数、ベイ数、ドーマー、バルコニー、ファサード詳細などを設定できる。READMEではフランス、ニューヨーク、中国の建物を選べると説明している。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -44223,6 +44257,40 @@
       "last_release_at": "2026-11-17",
       "path": "entries/agent-framework/ysr666-dsh-vision-router.md",
       "summary": "DSHから画像入力に対応するモデルへ処理を振り分ける補助として紹介されたdsh-vision-router。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "Dictator for Windows",
+      "genre": "agent-framework",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-17",
+      "forks": 77,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5927,
+      "archived": false,
+      "stars": 1293,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2131927247414251726"
+      ],
+      "fetched_at": "2026-12-27T06:23:03.922663+00:00",
+      "path": "entries/agent-framework/sarvarbekabdupattoyev-dictator-win.md",
+      "summary": "Windows上でデスクトップアプリやファイルを操作し、Chromeでウェブ検索できます。Telegramチャットの検索・要約・返信や、スマートフォンから個人用ボット経由でタスクを送る機能、タイマー・定期タスク、MCPツールの追加にも対応するとREADMEに記載されています。Hermes AgentはWindows上ま",
       "purposes": [
         "agent-framework"
       ]
@@ -79796,6 +79864,27 @@
       ]
     },
     {
+      "name": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "genre": "article",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークはCloudflareが公開テストセットで測定したとする結果で、独立検証ではありません。記事は実際の利用ワークロードで応答時間を測るよう案内しています。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131922861757755522"
+      ],
+      "fetched_at": "2026-12-27T06:26:22.117784+00:00",
+      "path": "articles/2026-12-11-author-introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Introducing EmbeddingGemma for Biomedicine",
       "genre": "article",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -85059,6 +85148,27 @@
       ]
     },
     {
+      "name": "MiniMax H3 派生マップ 12月中旬版——LoRA・finetune・量子化の集計と新しい派生の整理",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-190-minimax-h3-derivatives-map-mid-dec-2026-251-loras-307-finetunes-114-quantized-base-unchanged-since-nov-24-new-anyflow2-steppe-realita-doperef-viggle-remake-int4-hyperflow-flash-14b-ascen/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の集計値・派生の説明を独立に再集計または各配布元資料と照合していない。本文中に作者実測・第三者実測・商用側発表と明記された記述は、それぞれ記事内での帰属として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131924638842470871"
+      ],
+      "fetched_at": "2026-12-27T06:23:23.133966+00:00",
+      "path": "articles/2026-12-13-author-minimax-h3-12-lora-finetune.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era",
       "genre": "article",
       "url": "https://www.minimax.io/blog/minimax-h3-image",
@@ -88834,6 +88944,27 @@
       "purposes": [
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "OpenAIのシャヌエル予想に関するLean形式証明と数値計算への含意",
+      "genre": "article",
+      "url": "https://xenospectrum.com/openai-riemann-abc-lean-proofs/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開後のMIT検査記録は更新されており、2026-12-19時点で全検査完了と記載されている。記事掲載時点の説明（全体を一つのLeanプロセスで再検査できず、lean4leanでの再検査も途中）とは状況が異なる。またMITは形式化された課題の検査と、課題が論文の主張を正確に表すかを区別している。実指数体の決定可能性そのものはMITの検査対象外であり、実用的な高速数値計算ライブラリが実装されたという確認もない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nichimath/status/2131928255867588682"
+      ],
+      "fetched_at": "2026-12-27T06:22:14.292741+00:00",
+      "path": "articles/2026-12-13-author-openai-lean.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -108160,6 +108291,27 @@
       ]
     },
     {
+      "name": "生成AI研究室(191)：MiniMax H3の新顔をRTX 5060 Ti 16GB×2／M5環境で選び、比較する手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-191-how-to-apply-this-weeks-h3-releases-to-our-rigs-rtx-5060-ti-16gb-x2-64gb-ram-and-m5-mac-tela-0-5-20-h3-pro-mie-tela-doperef-steppe-realita-mlx-nodes-ideogram-4-6-order-and-measurement-co/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のVRAM適合性、速度・品質への期待、作者や第三者の実測値は記事での記述として扱う。この記事自体の手順・比較条件について独立した再現確認はない。DopeRefの配布者はComfyUIでのロード条件を示しているが、記事にある全機材・設定での動作を裏付けるものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131926727089897679"
+      ],
+      "fetched_at": "2026-12-27T06:22:59.864669+00:00",
+      "path": "articles/2026-12-13-author-ai-191-minimax-h3-rtx-5060-ti-16gb-2-m5.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/13/genai-lab-193-1tb-local-ai-stock-list-12-of-13-models-run-on-rtx-5060-ti-16gb-x2-ram-64gb-qwen3-8-27b-gemma4-31b-qwen3-coder-next-gpt-oss-120b-qwen-image-2-1-ideogram-4-6-flux-3-klein-ltx-2-5-kokoro-c/",
@@ -117914,6 +118066,41 @@
       "purposes": [
         "coding-agent",
         "automation"
+      ]
+    },
+    {
+      "name": "SwiftUI Pro",
+      "genre": "coding-agent",
+      "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+      "repo": "twostraws/SwiftUI-Agent-Skill",
+      "license": "MIT",
+      "stars": 6830,
+      "language": "unknown",
+      "created": "2026-03-05",
+      "updated": "2026-10-26",
+      "forks": 278,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 70,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「11個のチェック方向」「既定では確認のみでコードを変更しない」「ルールを必要時に読み込んでトークン消費を抑える」という詳細は、確認したREADMEでは裏付けられない。READMEはiOS 26以降・Swift 6.4以降を対象としている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131920523542306990"
+      ],
+      "fetched_at": "2026-12-27T06:28:42.250963+00:00",
+      "path": "entries/coding-agent/twostraws-swiftui-agent-skill.md",
+      "summary": "SwiftUIのAPI利用、デザイン、パフォーマンス、アクセシビリティ、ナビゲーション、レイアウト、アニメーション、状態管理、VoiceOver、非推奨APIなどについて、AIコーディング支援ツールにガイダンスを提供するAgent Skill。READMEはiOS 26以降とSwift 6.4以降を対象としている。効果",
+      "purposes": [
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -137071,6 +137258,41 @@
       "summary": "Jevで項目を分類・判定・採点し、確信度に応じて処理を振り分けるClaude Code向けスキル。READMEでは、確信度の高い項目をラベルに応じて扱い、不確かな項目は全文をClaudeに渡す /jev-route など13種類のコマンドを説明している。Jevの出力は選択肢や数値であり、文章の作成・説明はClaudeが",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Weekend City Trip · 城市周末玩法 Skill 合集",
+      "genre": "coding-agent",
+      "url": "https://github.com/liangdabiao/weekend-city-trip",
+      "repo": "liangdabiao/weekend-city-trip",
+      "license": "unknown",
+      "stars": 104,
+      "language": "HTML",
+      "created": "2026-06-29",
+      "updated": "2026-12-26",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 407,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載内容を紹介しており、各機能の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136836934219817295"
+      ],
+      "fetched_at": "2026-12-27T06:29:06.715003+00:00",
+      "path": "entries/coding-agent/liangdabiao-weekend-city-trip.md",
+      "summary": "READMEによると、2つのAI Skillを収録。weekend-city-tripは11分野の検索結果をまとめた10節のMarkdown攻略を作成し、オプションでHTMLレポートや高徳地図パネルも生成する。weekend-newplay-mapは通常の観光地を除外して新しいイベントを探し、日別ルート表とTencen",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
       ]
     },
     {
@@ -157999,6 +158221,32 @@
       ]
     },
     {
+      "name": "Cloudflare Clef 2",
+      "genre": "eval",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "model": "Cloudflare/clef-2",
+      "license": "apache-2.0",
+      "downloads": 7897,
+      "likes": 691,
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131922861757755522"
+      ],
+      "fetched_at": "2026-12-27T06:26:16Z",
+      "path": "models/eval/cloudflare-clef-2.md",
+      "summary": "テキスト、JSON、画像などの状態情報と、選択肢などを定義した型付き質問を受け取り、複数の質問への確率付き回答を一度の推論で返す意思決定モデル。Cloudflareのモデルカードでは自由形式の文章生成を行わないと説明されている。Workers AI版は最大32枚の画像を受け付ける。",
+      "purposes": [
+        "eval",
+        "writing"
+      ]
+    },
+    {
       "name": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
       "genre": "eval",
       "url": "https://arxiv.org/html/2612.30946v1",
@@ -163864,6 +164112,41 @@
       "summary": "公式READMEによると、Pandas上で80種類以上の金融テクニカル指標を計算できます。移動平均、MACD、RSI、ボリンジャーバンド、出来高系指標などを列挙しています。READMEは、一部指標の結果が正確でない可能性があると注意しています。",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "QuantMind",
+      "genre": "finance-quant",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "repo": "qusong0627/QuantMind",
+      "license": "AGPL-3.0",
+      "stars": 2144,
+      "language": "Python",
+      "created": "2026-04-15",
+      "updated": "2026-12-25",
+      "forks": 492,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 283584,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・市場対応はREADME上の説明で、独立した動作確認や性能評価条件は確認していない。バックテストや模擬取引の説明から実取引の成果を推定できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/_zheergen/status/2124668901627998508"
+      ],
+      "fetched_at": "2026-12-27T06:27:37.034163+00:00",
+      "path": "entries/finance-quant/qusong0627-quantmind.md",
+      "summary": "公式READMEは、Qlibを使ったイベント駆動バックテスト、モデル訓練と一括推論、因子探索、選股、ローカルT+1模擬取引を説明している。QuantBotから自然言語で操作でき、微信・QQ・飛書などのIM連携も記載されている。これらはREADMEに記載された機能で、独立した動作確認や性能評価を示すものではない。実取引の",
+      "purposes": [
+        "finance-quant",
+        "eval"
       ]
     },
     {
@@ -179650,6 +179933,33 @@
       ]
     },
     {
+      "name": "Large Naturals - v1.0 H3I - 3474852",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Sentinel7/minimax-h3-image",
+      "model": "Sentinel7/minimax-h3-image",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では収録ファイル合計約749MB、顔交換用ワークフローJSON付属とされていますが、配布ページで確認できたのは298MBのsafetensorsファイルとREADMEです。投稿記載の合計サイズとワークフローの有無は確認できません。ライセンス欄は「other」で、具体的な利用条件は不明です。",
+      "downloads": 0,
+      "likes": 42,
+      "created": "2026-11-21",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124669193157272023"
+      ],
+      "fetched_at": "2026-12-27T06:28:13Z",
+      "path": "models/image-gen/sentinel7-minimax-h3-image.md",
+      "summary": "READMEでは、MiniMax H3 ImageをベースとするLoRAとして説明されています。配布者の説明によると、女性画像204枚で学習されています。生成品質や顔交換用途での挙動は独立確認していません。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "LiliPixel-V1-190M",
       "genre": "image-gen",
       "url": "https://huggingface.co/Pinkstack/LiliPixel-V1-190M",
@@ -179854,6 +180164,31 @@
       ],
       "fetched_at": "2026-11-10T05:47:18Z",
       "path": "articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "MOSS-Image-SFT Mini Turbo LoRAs",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/PotatoForge/moss-image-sft-mini-turbo-loras",
+      "model": "PotatoForge/moss-image-sft-mini-turbo-loras",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 51,
+      "created": "2026-12-08",
+      "updated": "2026-12-22",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131920047073370150"
+      ],
+      "fetched_at": "2026-12-27T06:27:44Z",
+      "path": "models/image-gen/potatoforge-moss-image-sft-mini-turbo-loras.md",
+      "summary": "MOSS-Image-SFT向けTurbo LoRAのrank 1／rank 4版を配布。作者は元LoRAをSVDで低rank化したものと説明している。モデルカードには3・4・8 step版などのファイルと設定が掲載されている。",
       "purposes": [
         "image-gen"
       ]
@@ -180833,6 +181168,33 @@
       "fetched_at": "2026-12-23T13:12:00Z",
       "path": "models/image-gen/comfy-org-qwen-image-2.1.md",
       "summary": "ComfyUI向けの画像生成・編集用重み。Turbo、LoRA、ControlNet用パッチ、プロンプト拡張モデルも収録。配布カードは背景除去を含むワークフローを案内している。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Qwen-Image 2.1 Direct Pixel Head",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/pocis/Qwen-Image-2.1-PixelHead",
+      "model": "pocis/Qwen-Image-2.1-PixelHead",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の5.55 ms・1024→2048約12 ms・67倍という数値は、確認したモデルカードのベンチマークに見当たらず、版や測定条件を確認できません。カード掲載の速度・画質値は配布者の報告であり、独立実測ではありません。",
+      "downloads": 0,
+      "likes": 32,
+      "created": "2026-11-22",
+      "updated": "2026-11-26",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/wildmindai/status/2124629496062181571"
+      ],
+      "fetched_at": "2026-12-27T06:32:14.501387+00:00",
+      "path": "models/image-gen/pocis-qwen-image-2.1-pixelhead.md",
+      "summary": "モデルカードの説明では、Qwen-Image 2.1の生成後デコードに使うComfyUI用の直接ピクセル読出しヘッドです。標準VAEデコーダの代替として使う構成で、v0.1には1倍・2倍出力、v0.3にはHaarウェーブレット方式の1倍出力が記載されています。",
       "purposes": [
         "image-gen"
       ]
@@ -241114,6 +241476,40 @@
       ]
     },
     {
+      "name": "reinstall",
+      "genre": "other",
+      "url": "https://github.com/bin456789/reinstall",
+      "repo": "bin456789/reinstall",
+      "license": "GPL-3.0",
+      "stars": 14621,
+      "language": "Shell",
+      "created": "2022-09-25",
+      "updated": "2026-12-25",
+      "forks": 2308,
+      "open_issues": 46,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 47,
+      "size_kb": 1832,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131926075299262868"
+      ],
+      "fetched_at": "2026-12-27T06:20:21.532576+00:00",
+      "path": "entries/other/bin456789-reinstall.md",
+      "summary": "READMEでは、Linux 20種類の再インストール、Windowsへの再インストール、LinuxとWindows間を含む任意方向の再インストールに対応すると説明されています。Windowsでは公式ISOの自動取得とVirtIOなどのパブリッククラウド向けドライバーの自動インストールを掲げています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Bitwarden Client Applications",
       "genre": "other",
       "url": "https://github.com/bitwarden/clients",
@@ -247058,6 +247454,40 @@
       ]
     },
     {
+      "name": "ung220z-tool",
+      "genre": "other",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると真機検証済みなのはUNG220Zのみで、その他の機種は未検証。対応機種や各機能の実機での再現性は機種・ファームウェアに依存する。",
+      "repo": "Hut-hzf/ung220z-tool",
+      "stars": 9155,
+      "forks": 1904,
+      "open_issues": 78,
+      "size_kb": 250,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 42,
+      "commits_90d": 58,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131905691153772748"
+      ],
+      "fetched_at": "2026-12-27T06:34:30.112780+00:00",
+      "path": "entries/other/hut-hzf-ung220z-tool.md",
+      "summary": "光猫の設定からWeb管理、Telnet、PPPoE、Wi-Fiなどの認証情報を取り出す用途を掲げるツール。ファームウェア識別や機種別の処理、障害切り分けの案内も含むとREADMEに記載。作者は自分の機器での利用を条件としている。",
+      "purposes": [
+        "network"
+      ]
+    },
+    {
       "name": "Instatic",
       "genre": "other",
       "url": "https://github.com/CoreBunch/Instatic",
@@ -249443,6 +249873,40 @@
       "summary": "READMEによると、YouTube Musicの再生、バックグラウンド再生、オフラインキャッシュ、同期歌詞に対応する。USB DACの排他出力、AutoEQプリセット、15バンドのパラメトリックEQ、FLACアドオンも紹介されている。音質やビットパーフェクト動作は作者の説明に基づく。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "全网 VIP 视频免费解析脚本",
+      "genre": "other",
+      "url": "https://github.com/88lin/video_vip",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス情報はunknown。READMEにはGPL-3.0のバッジがあるが、ライセンス本文は今回の入力に含まれず確認できない。解析品質は第三者インターフェースに依存するとREADMEに記載されており、実用性や現在の動作状況は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "88lin/video_vip",
+      "stars": 7583,
+      "forks": 777,
+      "open_issues": 2,
+      "size_kb": 558,
+      "language": "JavaScript",
+      "created": "2025-05-25",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131912234016125193"
+      ],
+      "fetched_at": "2026-12-27T06:33:43.352417+00:00",
+      "path": "entries/other/88lin-video_vip.md",
+      "summary": "READMEは、複数の動画解析インターフェースを使うユーザースクリプトとして説明している。作品名の自動判定、検索結果の選択、エピソード切替、解析元の切替、自動再生、デスクトップとモバイル向けのレスポンシブ表示を機能として挙げている。これらは作者の説明であり、利用可能性や品質を独立に確認したものではない。",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -261144,6 +261608,40 @@
       "fetched_at": "2026-12-22T06:23:12.651189+00:00",
       "path": "entries/other/openrecall-openrecall.md",
       "summary": "公式READMEによると、画面を定期的にスクリーンショットとして保存し、画像内のテキストや画像を検索可能にして、キーワード検索や履歴のスクロールで過去の活動を見返せます。READMEはローカルAI処理、ローカル保存、Windows・macOS・Linux対応も説明しています。これらはREADME記載の機能説明であり、独",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ExifCleaner",
+      "genre": "other",
+      "url": "https://github.com/szTheory/exifcleaner",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は写真・動画・PDFなどのメタデータが処理後に消えると広く説明していますが、READMEはPDFのメタデータが復元可能で安全な消去を保証できないと明記しています。また、RAFは対応形式一覧に含まれる一方、安全な処理を保証できず書き込み前に拒否されます。 PDFはメタデータの更新を元に戻せるため安全な消去を保証できません。TIFFは一部が残る可能性があり、AVIFにも部分的な削除の報告が調査中です。RAFは安全な処理を保証できず、書き込み前に拒否されます。アプリはコード署名されていません。",
+      "repo": "szTheory/exifcleaner",
+      "stars": 2986,
+      "forks": 182,
+      "open_issues": 41,
+      "size_kb": 27886,
+      "language": "TypeScript",
+      "created": "2019-12-05",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124657430319776078"
+      ],
+      "fetched_at": "2026-12-27T06:21:17.946949+00:00",
+      "path": "entries/other/sztheory-exifcleaner.md",
+      "summary": "ファイルやフォルダーをドラッグ＆ドロップして、対応ファイルのメタデータを処理できます。フォルダー内のファイルを再帰的に処理し、処理前後の差分を確認できます。向きやタイムスタンプの保持、コピーとして保存、macOS拡張属性の削除にも対応するとREADMEにあります。",
       "purposes": [
         "unclassified"
       ]
@@ -275207,6 +275705,42 @@
       ]
     },
     {
+      "name": "tui",
+      "genre": "other",
+      "url": "https://github.com/vercel-labs/tui",
+      "repo": "vercel-labs/tui",
+      "stars": 992,
+      "language": "TypeScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-25",
+      "forks": 46,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8191,
+      "archived": false,
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験的なライブラリで、READMEは1.0より前にAPIが変更される可能性を記載している。パフォーマンス値はREADME記載のベンチマーク主張であり、ここでは独立実測していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131917885106733450"
+      ],
+      "fetched_at": "2026-12-27T06:27:51.321743+00:00",
+      "path": "entries/other/vercel-labs-tui.md",
+      "summary": "TypeScriptでターミナルアプリを作成するライブラリ。runAppで画面を描画し、キー入力、貼り付け、マウス操作、Unicode幅、画面差分を扱う。Node.js 24以降で実行でき、scriptcで単一のネイティブ実行ファイルにビルドできる。コンポーネント、プロンプト、Markdown描画、チャート、画像、アニ",
+      "purposes": [
+        "development",
+        "graphics",
+        "system"
+      ]
+    },
+    {
       "name": "Walzer",
       "genre": "other",
       "url": "https://github.com/DominikScholz/walzer",
@@ -278316,6 +278850,40 @@
         "web-ui",
         "security",
         "data"
+      ]
+    },
+    {
+      "name": "MapMap",
+      "genre": "other",
+      "url": "https://github.com/mapmapteam/mapmap",
+      "repo": "mapmapteam/mapmap",
+      "license": "GPL-3.0",
+      "stars": 747,
+      "language": "C++",
+      "created": "2013-11-11",
+      "updated": "2026-12-22",
+      "forks": 122,
+      "open_issues": 221,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10851,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、バージョン1.0ではQt 6への移行と新しいプロジェクトファイル形式が準備中です。利用する版による差異に注意してください。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131924565194625081"
+      ],
+      "fetched_at": "2026-12-27T06:20:40.926329+00:00",
+      "path": "entries/other/mapmapteam-mapmap.md",
+      "summary": "凹凸のある物体を映像投影面として扱い、プロジェクターで画像を表面に合わせるビデオマッピングソフトウェアです。映像を音声と組み合わせたり、音声をきっかけに再生したりする用途がREADMEに説明されています。また、別プログラムからOSCメッセージで制御できます。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -282005,6 +282573,40 @@
       ]
     },
     {
+      "name": "pitch-replay",
+      "genre": "other",
+      "url": "https://github.com/Sujar-Henry/pitch-replay",
+      "repo": "Sujar-Henry/pitch-replay",
+      "license": "MIT",
+      "stars": 509,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-15",
+      "forks": 89,
+      "open_issues": 5,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 605,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文は途中で終わっており、依存関係資料やライセンス本文は提示されていないため、詳細な依存条件とライセンス条件はREADME記載の範囲に限る。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131917787774021683"
+      ],
+      "fetched_at": "2026-12-27T06:27:44.913616+00:00",
+      "path": "entries/other/sujar-henry-pitch-replay.md",
+      "summary": "サッカーのトラッキングデータをピッチ上の動く点として再生し、ボール保持・パス数、軌跡、ヒートマップ、チーム形状、選手ごとの速度・距離を表示する。GUIでの再生に加え、同じレンダラーからMP4を書き出せる。統計JSONの出力にも対応。READMEによると、表示はGPU・学習済みモデル・映像素材を必要としない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenPE",
       "genre": "other",
       "url": "https://github.com/Open-Power-Electronics/OpenPE",
@@ -282662,6 +283264,40 @@
       "purposes": [
         "training",
         "model-design"
+      ]
+    },
+    {
+      "name": "Zigzag",
+      "genre": "other",
+      "url": "https://github.com/ZigaoWang/zigzag",
+      "repo": "ZigaoWang/zigzag",
+      "license": "Apache-2.0",
+      "stars": 466,
+      "language": "Swift",
+      "created": "2026-10-25",
+      "updated": "2026-12-27",
+      "forks": 67,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 155314,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136800512658059492"
+      ],
+      "fetched_at": "2026-12-27T06:31:58.142661+00:00",
+      "path": "entries/other/zigaowang-zigzag.md",
+      "summary": "READMEによると、WebKitベースのmacOSブラウザーで、スペースごとのタブ管理、プロファイル、タブグループ、最大4タブの分割表示、広告ブロック、Chrome拡張機能に対応します。Arcからは「File › Import from Another Browser…」でスペース、ピン留めしたタブ、履歴、パスワード",
+      "purposes": [
+        "web-tools"
       ]
     },
     {
@@ -287415,6 +288051,43 @@
       ]
     },
     {
+      "name": "张滚滚的 AI 技能树",
+      "genre": "other",
+      "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+      "repo": "zarockfat/zhanggungun-ai-course",
+      "license": "MIT",
+      "stars": 253,
+      "language": "HTML",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 42,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 667622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各レッスンの内容や、READMEに記された学習成果・機能の実用性と再現性は独立に確認していない。README記載の講座説明として扱う。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136821834687656140"
+      ],
+      "fetched_at": "2026-12-27T06:32:29.537903+00:00",
+      "path": "entries/other/zarockfat-zhanggungun-ai-course.md",
+      "summary": "READMEでは、AIの基礎、ツール利用、プロンプト、実用例、RAG、自動化、エージェント、プログラミングと製品開発を8段階・全107回で扱うと説明。講稿、字幕、練習カード、ローカル実験も案内されている。",
+      "purposes": [
+        "agent",
+        "automation",
+        "rag",
+        "development"
+      ]
+    },
+    {
       "repo": "UnderleveledBuilder/awesome-social-media-skills",
       "name": "Awesome Social Media Skills",
       "genre": "other",
@@ -290129,6 +290802,40 @@
       "summary": "文字列内のアクセント付き文字を、対応するアクセントなしASCII文字に変換します。アクセント付き文字の有無を判定するhasメソッドと、変換関数の別名であるremoveメソッドもREADMEに記載されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Altair 8800 Simulator",
+      "genre": "other",
+      "url": "https://github.com/wixette/8800-simulator",
+      "repo": "wixette/8800-simulator",
+      "license": "Apache-2.0",
+      "stars": 166,
+      "language": "JavaScript",
+      "created": "2020-03-05",
+      "updated": "2026-12-09",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 17251,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131917024259445158"
+      ],
+      "fetched_at": "2026-12-27T06:29:34.855663+00:00",
+      "path": "entries/other/wixette-8800-simulator.md",
+      "summary": "ブラウザーでAltair 8800をシミュレートし、前面パネルのスイッチでプログラムを入力・実行できます。READMEには、8080の実行、Microsoft 4K BASICとTeletype、マクロ対応アセンブラ、命令単位で進めるデバッガ、内部カードまで含む3D表示と分解操作が記載されています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -321605,6 +322312,40 @@
       ]
     },
     {
+      "name": "Arkon",
+      "genre": "rag",
+      "url": "https://github.com/nduckmink/arkon",
+      "repo": "nduckmink/arkon",
+      "license": "unknown",
+      "stars": 1546,
+      "language": "Python",
+      "created": "2026-04-30",
+      "updated": "2026-06-03",
+      "forks": 308,
+      "open_issues": 32,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9940,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・セキュリティ説明はプロジェクト作者による記述で、独立検証は未確認。ライセンスバッジはPolyForm Internal Use 1.0.0を示すが、ライセンス本文は確認できていないため利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124662967178268873"
+      ],
+      "fetched_at": "2026-12-27T06:22:07.054250+00:00",
+      "path": "entries/rag/nduckmink-arkon.md",
+      "summary": "READMEによると、文書を相互リンク付きの知識Wikiへまとめ、各ページから元文書を追跡できる。Wikiの全文・意味検索、知識グラフ、版履歴、編集提案と承認も説明されている。部門・全社スコープ、ロール別権限、特権操作の監査ログを備え、MCP経由でClaudeなどのAIクライアントからWiki検索・閲覧や編集フローを利",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
       "name": "EasyRead",
       "genre": "rag",
       "url": "https://github.com/Edwardxlai/easyread",
@@ -322915,6 +323656,42 @@
       "purposes": [
         "rag",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Aetheris Knowledge Assistant",
+      "genre": "rag",
+      "url": "https://github.com/ibrahimabdulrasaq/Aetheris-Knowledge-Assistant",
+      "repo": "ibrahimabdulrasaq/Aetheris-Knowledge-Assistant",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 1085,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された取り込み成功と評価例は作者の報告で、独立した動作確認ではない。READMEではライセンス、依存関係のバージョン、完全な実行条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ademola_980/status/2136907435407245794"
+      ],
+      "fetched_at": "2026-12-27T06:29:01.797224+00:00",
+      "path": "entries/rag/ibrahimabdulrasaq-aetheris-knowledge-assistant.md",
+      "summary": "Google Drive上の社内文書を取り込み、Geminiで埋め込みを生成してPineconeに保存し、n8nのAI Agentからベクトル検索を使って質問に回答するRAGワークフローを構成する。READMEでは架空企業の5文書を対象とし、取り込み実行後に5件が保存されたと作者が報告している。",
+      "purposes": [
+        "rag",
+        "agent",
+        "automation"
       ]
     },
     {
@@ -350604,6 +351381,27 @@
       ]
     },
     {
+      "name": "DopeRef: MiniMax H3のFL2VAとRef2VAを継いだ混成LoRAの構成とComfyUIでの使用手順",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-187-doperef-minimax-h3-fl2va-ref2va-hybrid-now-as-3-95gb-lora-diff-loraloadermodelonly-on-pruned-fl2va-keeps-fl2va-motion-adds-picture-video-reference-less-fast-motion-ghosting-99-tensors-re/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "残像・破綻の低減は配布者による同seed比較の報告で、数値評価は示されていない。記事の著者も未検証としており、参照追従の程度を含む効果は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131916964046250103"
+      ],
+      "fetched_at": "2026-12-27T06:30:21.667606+00:00",
+      "path": "articles/2026-12-13-author-doperef-minimax-h3-fl2va-ref2va-lora-comfyui.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "EXIT：無台詞の短編をつなぐ制作手順",
       "genre": "video-gen",
       "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1yjtmh7/exit/",
@@ -351455,6 +352253,33 @@
       ]
     },
     {
+      "name": "MiniMax H3 (ComfyUI向け再パッケージ)",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
+      "model": "Comfy-Org/MiniMax-H3",
+      "license": "other",
+      "downloads": 38543267,
+      "likes": 2896,
+      "created": "2026-07-30",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページのライセンス表示は minimax-h3-community-license-agreement。READMEはMiniMaxAIのライセンスへのリンクを示すが、ここではライセンス本文を確認できていないため、利用条件の詳細は要確認。README記載の設定・推奨条件は作者側の説明で、独立した実行検証は行っていない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137041171864244619"
+      ],
+      "fetched_at": "2026-12-27T06:33:45.458344+00:00",
+      "path": "models/video-gen/comfy-org-minimax-h3.md",
+      "summary": "ComfyUI向けに再パッケージされたMiniMax H3関連ファイルを配布。READMEにはテキスト・画像・参照画像からの画像／動画生成などのワークフローが掲載されている。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MiniMax H3 + H3-Image 本地部署实战：从 4K 参考图到写意武侠短片，8GB 显卡就能跑！（附完整工作流）",
       "genre": "video-gen",
       "url": "https://x.com/i/article/2122744091620593664",
@@ -352181,6 +353006,34 @@
       "summary": "MiniMax-H3を基にした画像条件付き動画生成モデル。モデルカードは、動き、映像の質感、複数参照画像、音声参照との互換性を意図した調整内容として説明している。これらは配布者の説明であり、独立検証済みの性能を意味しない。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MiniMax-H3 Turbo Fusion",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion",
+      "model": "lightx2v/Minimax-H3-Turbo-Fusion",
+      "license": "other",
+      "downloads": 176602,
+      "likes": 184,
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布元はMiniMax H3 Community License Agreementを表示し、再配布・利用前にLICENSE、NOTICE、上流モデルの条件を確認するよう案内している。具体的な許諾条件はこの確認では精査していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137041171864244619"
+      ],
+      "fetched_at": "2026-12-27T06:34:08Z",
+      "path": "models/video-gen/lightx2v-minimax-h3-turbo-fusion.md",
+      "summary": "MiniMax-H3向けの融合LoRA。配布元の説明では、LightX2VのRef2VA蒸留チェックポイント、PikaのRef2VA Flex adapter、LarryのTurbo v4 step-600 EMAを1つにまとめ、推論時に3つのadapterを重ねる必要をなくす。4-step版と8-step版があり、各",
+      "purposes": [
+        "video-gen",
+        "training"
       ]
     },
     {
@@ -354652,6 +355505,28 @@
       ]
     },
     {
+      "name": "生成AI研究室(118) pi-H3——MiniMax H3を2〜4stepに蒸留し、最後のstepでVAEデコーダを通さず画素を直接出す",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-118-pi-h3-minimax-h3-in-2-to-4-steps-without-vae-decoder-dwd-stanford-luma-ai-nov-21-2026-comfyui-piflow-spark-h3-recommended-unlocked-rtx-3090-1344x768-5s-34-6s-adapters-h3-community-licens/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-11-23公開時点の情報を含み、現在の公式ComfyUI-piFlow資料はpi-H3 1.5のワークフローと手順を案内している。記事中の旧ワークフロー名やSpark-H3導入時の回避手順が現行版にも当てはまるかは未確認。作者ベンチと記事の要約値は独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124650287839453273"
+      ],
+      "fetched_at": "2026-12-27T06:19:44.278193+00:00",
+      "path": "articles/2026-11-23-author-ai-118-pi-h3-minimax-h3-2-4step-step-vae.md",
+      "purposes": [
+        "video-gen",
+        "training"
+      ]
+    },
+    {
       "name": "生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6",
       "genre": "video-gen",
       "url": "https://make-profit.net/2026/12/08/genai-lab-165-nvidia-anyflow-2-0-4-step-lora-minimax-h3-ref2va-t2va-33b-distributional-trajectory-regression-apache-2-0-vs-pi-h3-tela-v0-5-6-anyflow2-preset-rtx-4090-19-7s-to-45-4s-dec-2026/",
@@ -354671,6 +355546,49 @@
       "purposes": [
         "video-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "生成AI研究室(186) tela v0.5.20——RTX 20番台対応、ControlNet-Union v2、潜在2段拡大と第三者ベンチマーク",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-186-tela-v0-5-20-dec-12-turing-sm75-rtx-20xx-backend-controlnet-union-v2-depth-pose-canny-16gb-streaming-fix-3d-conv-latent-upscaler-selflift-dial-steering-relayvsr-x4-third-party-rtx-3090-4/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事執筆者は当方未検証と記載。RTX 3090のベンチマーク値は記事が第三者リポジトリの測定として紹介したもの。記事記載の条件・数値を独立に再測定したものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131915174676476207"
+      ],
+      "fetched_at": "2026-12-27T06:30:52.933557+00:00",
+      "path": "articles/2026-12-15-author-ai-186-tela-v0.5.20-rtx-20-controlnet-union-v2-2.md",
+      "purposes": [
+        "video-gen",
+        "eval"
+      ]
+    },
+    {
+      "name": "生成AI研究室(189) SenseNova-Realita V1.0——H3 を「0.71 秒ずつ生成して次へつなぐ」造りに変えたデジタルヒューマン",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-189-sensenova-realita-v1-0-dec-10-minimax-h3-based-streaming-digital-human-chunked-17-frames-0-71s-prompt-switch-24-hour-continuous-refa2v-refa2va-ref2va-4-step-real-time-24fps-8x5090-768p-4/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の「RTX 5090 1枚でも実行」について、公式READMEで確認できるのは単一GPU用FP8プリセットの提供までで、速度のベンチマーク値は掲載されていません。記事も1枚構成の速度は数値なしと記載しています。24時間連続生成と速度値は公式のデモ・オフラインベンチマークの説明に基づくもので、一般環境での実用性を独立確認した結果ではありません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131922849141326088"
+      ],
+      "fetched_at": "2026-12-27T06:24:11.002302+00:00",
+      "path": "articles/2026-12-13-author-ai-189-sensenova-realita-v1.0-h3-0.71.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
