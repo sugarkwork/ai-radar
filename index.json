@@ -1,5 +1,5 @@
 {
-  "count": 12756,
+  "count": 12763,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -77005,6 +77005,46 @@
       ]
     },
     {
+      "name": "ComfyUI v0.48.0のMiniMax H3関連変更を差分で解説：MLP分割、Spark Attention、長尺の順次サンプリング",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/11/genai-lab-179-comfyui-v0-48-0-minimax-h3-changes-mlp-chunking-8192-tokens-peak-vram-reduction-spark-attn-training-free-sparse-attention-amd-sink-conditioning-text-and-audio-references-sparse-context-w/",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131149092403474926"
+      ],
+      "fetched_at": "2026-12-27T22:57:29.715379+00:00",
+      "path": "articles/2026-12-17-author-comfyui-v0.48.0-minimax-h3-mlp-spark-attention.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
+      "name": "ComfyUI v0.48.0のSpark-AttnとModel Sparse Attentionの設定・注意点",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2131148887847248322",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は特定GPUでの速度・画質を実測したものではなく、設定手順の実用性や再現性も独立確認されていない。効果は環境・モデル・入力長に依存し、短い入力ではDense Attentionの方が速い場合がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131148887847248322"
+      ],
+      "fetched_at": "2026-12-27T22:51:05.355372+00:00",
+      "path": "articles/2026-12-15-author-comfyui-v0.48.0-spark-attn-model-sparse-attention.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "ComfyUI で監督ごとの撮り方を試す Director Storyboard ノードの解説",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-xw1c7vjukgm",
@@ -102127,6 +102167,27 @@
       ]
     },
     {
+      "name": "Recursive self-improvement and the pace of AI progress",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AECIが2028年末までに300を超える確率69%という数値は、著者らが検討したモデルケースにおける結果であり、実現した事実や独立検証済みの予測としては扱えない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131154943038062861"
+      ],
+      "fetched_at": "2026-12-27T22:55:46.924219+00:00",
+      "path": "articles/2026-12-10-author-recursive-self-improvement-and-the-pace-of-ai-progress.md",
+      "purposes": [
+        "automation"
+      ]
+    },
+    {
       "name": "Red'sMiniMaxOutpaint：MiniMax H3で動画の枠を広げるComfyUIノード",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/redsminimaxoutpaint",
@@ -112991,6 +113052,27 @@
       ]
     },
     {
+      "name": "h3-t6000：16GB M1 ProでMiniMax H3を動かす自作エンジンの技術解説",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/11/genai-lab-180-h3-t6000-bare-metal-minimax-h3-engine-apple-m1-pro-16gb-c11-metal-amx-direct-ane-tri-silicon-no-pytorch-dit-peak-ram-2-6gib-640x384-124f-4-step-w4-451s-end-to-end-10-min-11-29-tflops-3-4/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事によれば、性能・メモリ値はエンジン作者の自己申告で第三者の再現はなく、掲載者も未検証。また、記事確認時点で対象リポジトリにLICENSEファイルがないと記載されている。利用・再配布条件は記事から確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131150118179262591"
+      ],
+      "fetched_at": "2026-12-27T22:57:22.749802+00:00",
+      "path": "articles/2026-12-11-author-h3-t6000-16gb-m1-pro-minimax-h3.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "how to build your own uncensored AI (COMPLETE SETUP)",
       "genre": "article",
       "url": "https://x.com/i/article/2122643796886454272",
@@ -120125,6 +120207,29 @@
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(181) H3の文章エンコードをllama.cppでGPUに——16GBで96.5秒→61秒、キャッシュ命中28ms",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/11/genai-lab-181-h3-cliploadergpu-minimax-h3-qwen3-vl-32b-text-encoder-on-gpu-via-llama-cpp-gguf-q4-k-m-30-layers-amd-rx-9060-xt-16gb-rocm-96-5s-to-61s-cache-hit-28ms-why-loading-32b-on-gpu-is-slower-pci/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された性能値、比較、品質評価は作者報告で、独立した再現確認はない。記事は12/11時点のREADMEに基づくとするが、今回そのリポジトリREADMEを独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131151276385903035"
+      ],
+      "fetched_at": "2026-12-27T22:57:15.817673+00:00",
+      "path": "articles/2026-12-11-author-ai-181-h3-llama.cpp-gpu-16gb-96.5-61-28ms.md",
+      "purposes": [
+        "model-serving",
+        "media",
+        "eval"
       ]
     },
     {
@@ -344879,6 +344984,31 @@
       ]
     },
     {
+      "name": "VoxNexus-ASR-en-24M-v1",
+      "genre": "other",
+      "url": "https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1",
+      "model": "voxnexusai/VoxNexus-ASR-en-24M-v1",
+      "license": "other",
+      "downloads": 253,
+      "likes": 139,
+      "created": "2026-11-27",
+      "updated": "2026-12-10",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/wildmindai/status/2131156252495360085"
+      ],
+      "fetched_at": "2026-12-27T22:54:08Z",
+      "path": "models/other/voxnexusai-voxnexus-asr-en-24m-v1.md",
+      "summary": "英語音声をテキスト化するASRモデル。モデルカードでは、ストリーミングとオフラインの両方に対応し、大文字・句読点を含む書き起こしを直接出力すると説明している。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Weekly CEO Letter by Avid",
       "genre": "other",
       "url": "https://x.ai/bot/Y973DvqudqHrT9ZNEFyTy",
@@ -366684,6 +366814,33 @@
       "purposes": [
         "tts-audio",
         "agent"
+      ]
+    },
+    {
+      "name": "QVAC TranscribePsy2-0.6B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+      "model": "qvac/TranscribePsy2-0.6B",
+      "license": "apache-2.0",
+      "downloads": 1384,
+      "likes": 18,
+      "created": "2026-12-01",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者のモデルカードによると、対応言語は記載された25言語のみで、日本語は含まれない。処理はバッチ方式でストリーミングには対応せず、clean modeは文字列を編集するため既定のオフ設定が推奨されている。ベンチマーク比較は配布者が2026-12-02時点のLeaderboardデータで準備・内部確認したものと記載され、Leaderboardへの提出は進行中。実運用の性能や独立した再現性は確認していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2131162258776752322"
+      ],
+      "fetched_at": "2026-12-27T22:51:53Z",
+      "path": "models/tts-audio/qvac-transcribepsy2-0.6b.md",
+      "summary": "ブルガリア語、クロアチア語、チェコ語、デンマーク語、オランダ語、英語、エストニア語、フィンランド語、フランス語、ドイツ語、ギリシャ語、ハンガリー語、イタリア語、ラトビア語、リトアニア語、マルタ語、ポーランド語、ポルトガル語、ルーマニア語、ロシア語、スロバキア語、スロベニア語、スペイン語、スウェーデン語、ウクライナ語の音",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
