@@ -1,5 +1,5 @@
 {
-  "count": 11295,
+  "count": 11309,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -27812,6 +27812,31 @@
       ]
     },
     {
+      "name": "Depth Anything 3 ExecuTorchスキャナー用モデル",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/nklockiewicz/react-native-executorch-demo-models",
+      "model": "nklockiewicz/react-native-executorch-demo-models",
+      "license": "apache-2.0",
+      "downloads": 128,
+      "likes": 0,
+      "created": "2026-09-01",
+      "updated": "2026-10-27",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132015162617954555"
+      ],
+      "fetched_at": "2026-12-27T02:57:46Z",
+      "path": "models/3d-motion/nklockiewicz-react-native-executorch-demo-models.md",
+      "summary": "Depth Anything 3のDA3-BASE/SMALLをExecuTorch向けに書き出したモデルを配布。8枚の画像をまとめて入力し、各画像のdepth・confidenceと、view 0基準のカメラposeを出力する。作者のスキャナーアプリではposeから画素を共通空間へ投影し、confidence・dep",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Depth Pro 2",
       "genre": "3d-motion",
       "url": "https://huggingface.co/apple/DepthPro2",
@@ -43990,6 +44015,43 @@
       "summary": "READMEによると、Pi AgentのAgent Loop、メッセージ、ストリーミングイベント、ツール呼び出し、セッションツリー、コンテキスト圧縮を解説します。4つのTypeScriptデモで最小ループからツール、セッション、圧縮へ段階的に進み、React + Node.js + TypeScriptによる教学版Ag",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "AI Connect",
+      "genre": "agent-framework",
+      "url": "https://github.com/tensorpass/aiconnect",
+      "repo": "tensorpass/aiconnect",
+      "license": "Apache-2.0",
+      "stars": 1010,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-26",
+      "forks": 495,
+      "open_issues": 386,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3567,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト側の費用や訪問者向け無料回答数などの記述はREADME上の説明。実際の利用条件や適用範囲は、導入前に公式サービスの現行案内で確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2124512395112718584"
+      ],
+      "fetched_at": "2026-12-27T02:57:50.293877+00:00",
+      "path": "entries/agent-framework/tensorpass-aiconnect.md",
+      "summary": "WebサイトにAIチャットを組み込み、訪問者が接続したChatGPT、Claude、Gemini、Grok、OpenRouterのアカウントやAPIキーなどを使って回答させるSDK。READMEにはWeb Components、React、Next.js、Vue、Svelte、WordPress、Shopify向けの導",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "development",
+        "hardware"
       ]
     },
     {
@@ -76106,6 +76168,27 @@
       ]
     },
     {
+      "name": "How to Give Every Character a Unique Voice in Your Screenplay",
+      "genre": "article",
+      "url": "https://glcoverage.com/blog/unique-character-voice-dialogue/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順が中国語のウェブ小説でどの程度有効か、また実用上の再現性は独立確認されていない。記事は脚本向けの提案として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Fancf4p/status/2136683526699508032"
+      ],
+      "fetched_at": "2026-12-27T02:59:44.902999+00:00",
+      "path": "articles/2026-11-24-author-how-to-give-every-character-a-unique-voice-in-your-screenplay.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "How to Give Grok Bot Perfect Memory (Obsidian Setup)",
       "genre": "article",
       "url": "https://x.com/aiedge_/status/2130686548488405295",
@@ -76294,6 +76377,48 @@
       "purposes": [
         "animation",
         "graphics"
+      ]
+    },
+    {
+      "name": "How to Write Action Breaks in Dialogue — Examples & Tips",
+      "genre": "article",
+      "url": "https://www.studiobinder.com/blog/how-to-write-action-breaks-in-dialogue/",
+      "published": "2024-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の例と効果説明は脚本執筆に関する著者の説明であり、小説やAI生成文での実用性・再現性は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Fancf4p/status/2136683526699508032"
+      ],
+      "fetched_at": "2026-12-27T02:59:58.582474+00:00",
+      "path": "articles/2024-11-25-author-how-to-write-action-breaks-in-dialogue-examples-tips.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
+      "name": "How to Write Dialogue in 6 Steps",
+      "genre": "article",
+      "url": "https://jerryjenkins.com/how-to-write-dialogue/",
+      "published": "2025-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「ルールを導入してAIの台詞が改善した」という効果は、この記事では検証されていない。また、記事は英語圏の小説・台詞作法を扱っており、中国語ウェブ小説への適用効果は不明。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Fancf4p/status/2136683526699508032"
+      ],
+      "fetched_at": "2026-12-27T03:00:34.870311+00:00",
+      "path": "articles/2025-12-15-author-how-to-write-dialogue-in-6-steps.md",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -97280,6 +97405,27 @@
       ]
     },
     {
+      "name": "What is Subtext — How to Use Subtext in Screenwriting",
+      "genre": "article",
+      "url": "https://www.studiobinder.com/blog/what-is-subtext-definition/",
+      "published": "2024-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は脚本執筆向けです。小説や中国語AI生成への効果は記事で検証されておらず、投稿者が述べるAIの改善効果も独立確認できていません。実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Fancf4p/status/2136683526699508032"
+      ],
+      "fetched_at": "2026-12-27T02:59:46.132920+00:00",
+      "path": "articles/2024-12-10-author-what-is-subtext-how-to-use-subtext-in-screenwriting.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "What is a Match on Action Cut — Definition & Creative Examples",
       "genre": "article",
       "url": "https://www.studiobinder.com/blog/what-is-a-match-on-action-cut/",
@@ -98158,6 +98304,27 @@
       "path": "articles/2026-11-22-author-xeij-g_xwp-x68030.md",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "XFreeze：Grok Botで飲食店の空席確認と予約",
+      "genre": "article",
+      "url": "https://x.com/XFreeze/status/2131837721098489986",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可能な地域、対象店舗・予約サービス、アカウントごとの提供状況は確認できていない。投稿にある36秒のデモや投稿者の利用体験は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132038009985933763"
+      ],
+      "fetched_at": "2026-12-27T02:55:19.167085+00:00",
+      "path": "articles/2026-12-12-author-xfreeze-grok-bot.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -104176,6 +104343,27 @@
       ],
       "fetched_at": "2026-12-26T13:27:09.632823+00:00",
       "path": "articles/2026-12-15-author-final-aip2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "希平のX投稿運用・コンテンツ検証メモ",
+      "genre": "article",
+      "url": "https://x.com/xiping_ai/status/2124057730822603036",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる各テーマの投稿数・閲覧数や、方法を借りた他者の成果は本人の報告であり、独立した実測として確認していない。XpandMaxの配布元ページはフォロワー数表示を説明しているが、表示の正確性や選題・閲覧数への効果は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xiping_ai/status/2124499367310835809"
+      ],
+      "fetched_at": "2026-12-27T02:57:22.874117+00:00",
+      "path": "articles/2026-11-22-author-x.md",
       "purposes": [
         "unclassified"
       ]
@@ -186220,6 +186408,33 @@
       "purposes": [
         "inspiration",
         "model-serving"
+      ]
+    },
+    {
+      "name": "OpenAI Showcase",
+      "genre": "link-inspiration",
+      "url": "https://developers.openai.com/showcase",
+      "pricing": "unknown",
+      "pricing_detail": "Showcaseページに料金の記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Showcaseページでは利用料金は確認できないため unknown。作品ページにあるプロンプトや制作経緯は掲載内容として確認したもので、記載された制作手順の再現性や効果は独立検証していない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132074060653707519"
+      ],
+      "fetched_at": "2026-12-27T02:59:52Z",
+      "path": "links/link-inspiration/developers.openai.com-openai-showcase.md",
+      "summary": "OpenAIのCodexやAPIで制作されたゲーム、アプリ、Webサイト、アニメーション短編などを探すための公式ショーケース。",
+      "purposes": [
+        "inspiration",
+        "coding-agent",
+        "web-ui",
+        "animation"
       ]
     },
     {
@@ -278980,6 +279195,42 @@
       ]
     },
     {
+      "name": "纸序 PDF (ZhiXu PDF)",
+      "genre": "other",
+      "url": "https://github.com/d8349565/pdf-manage",
+      "repo": "d8349565/pdf-manage",
+      "license": "MIT",
+      "stars": 386,
+      "language": "Python",
+      "created": "2026-10-10",
+      "updated": "2026-12-25",
+      "forks": 34,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25183,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PDF翻訳で外部サービスが必要か、利用条件や料金があるかはREADMEから確認できない。OCRの高速認識など一部機能には別途OCRパッケージが必要。READMEは現行ソースの説明で、ダウンロード版の仕様は対応するリリースノートで確認するよう案内されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2132014155498459269"
+      ],
+      "fetched_at": "2026-12-27T02:55:22.508314+00:00",
+      "path": "entries/other/d8349565-pdf-manage.md",
+      "summary": "PDF・OFD・画像の閲覧、ページ整理、結合・分割・圧縮、注釈、スキャン画像の補正、OCR、PDF翻訳、PDF比較（実験的機能）、PDFとWord・Excel・TXT・画像間の変換、印刷に対応するとREADMEに記載。カラー手書きの除去や折りたたみ冊子の印刷も機能一覧にある。",
+      "purposes": [
+        "documents",
+        "translation",
+        "data"
+      ]
+    },
+    {
       "name": "NVIDIA RTXGI SDK",
       "genre": "other",
       "url": "https://github.com/NVIDIA-RTX/RTXGI",
@@ -291157,6 +291408,41 @@
       "summary": "READMEによると、GPT-OSSアーキテクチャ向けのハードウェアアクセラレータをSystemVerilogで実装し、ゴールデンモデルとのビット単位比較、形式検証、FPGAの合成・配置配線、ASICレイアウトを扱います。オフラインのParetoレポートで、固定ストリーム数における投影スループットとコストを比較できます",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "On-device 3D scanner",
+      "genre": "other",
+      "url": "https://github.com/NorbertKlockiewicz/on-device-3d-scanner",
+      "repo": "NorbertKlockiewicz/on-device-3d-scanner",
+      "license": "MIT",
+      "stars": 37,
+      "language": "TypeScript",
+      "created": "2026-09-03",
+      "updated": "2026-09-04",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 585,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値（iPhone 16 Pro）とCoreMLの障害・回避策は作者の報告で、独立検証されていない。Androidはコード経路があるとの記載のみで、作者も実機ベンチマーク未実施としている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132015162617954555"
+      ],
+      "fetched_at": "2026-12-27T02:57:38.705215+00:00",
+      "path": "entries/other/norbertklockiewicz-on-device-3d-scanner.md",
+      "summary": "8枚の写真（カメラ撮影またはライブラリ選択）から深度・信頼度・カメラ姿勢を推定し、共有空間に点群を配置して指で回転・拡大縮小できる3D表示を作る。READMEによると、推論は端末内で実行され、モデルを取得・キャッシュした後は機内モードでも利用できる。",
+      "purposes": [
+        "3d-motion",
+        "development"
       ]
     },
     {
@@ -310926,6 +311212,29 @@
       ]
     },
     {
+      "name": "AI小説の台詞を整えるための6つの公開対話ガイドと編集プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/Fancf4p/status/2136683526699508032",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿者が述べる「AIが自然に話すようになった」という効果は独立確認されていない。紹介されたガイドは脚本・小説向けの一般的な助言であり、中国語のネット小説や各種AIツールでの実用性・再現性は未確認。No Film Schoolの記事は5段階の対話手順を紹介しているが、投稿が述べる「背景情報の8割を隠す」という数値は、確認した記事本文では裏付けられなかった。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Fancf4p/status/2136683526699508032"
+      ],
+      "fetched_at": "2026-12-27T03:00:45.531001+00:00",
+      "path": "articles/2026-12-26-author-ai-6.md",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "writing"
+      ]
+    },
+    {
       "name": "API COST CO. — 出荷前のAPI費用見積もりプロンプト",
       "genre": "prompt-design",
       "url": "https://x.com/RealMarvelX/status/2121196301572329949",
@@ -322872,6 +323181,28 @@
       ],
       "fetched_at": "2026-12-20T22:06:37.316069+00:00",
       "path": "articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "A 32MB Voice Model Points to a More Private AI Future",
+      "genre": "tts-audio",
+      "url": "https://spaisee.com/article/a-32mb-voice-model-points-to-a-more-private-ai-future",
+      "published": "2026-11-23",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "記事末尾でAI生成・自動公開・公開前の人間によるレビューなしと明記（https://spaisee.com/article/a-32mb-voice-model-points-to-a-more-private-ai-future）。 記事はAIで自動生成され、公開前の人間によるレビューがないと自身で開示している。精度の弱点は記事が紹介する第三者レビューの報告であり、独立した再現実験としては確認していない。日本語対応は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/spaisee_com/status/2132011650739769809"
+      ],
+      "fetched_at": "2026-12-27T02:56:16.699480+00:00",
+      "path": "articles/2026-11-23-author-a-32mb-voice-model-points-to-a-more-private-ai-future.md",
       "purposes": [
         "tts-audio"
       ]
@@ -341303,6 +341634,43 @@
       "summary": "READMEでは、ComfyUI上でCasting・Create・RENDERの3系統のワークフローを提供すると説明されています。Castingはキャラクター、声、アクセント、カメラ上のオーディション、CreateはFLUX.2やQwenを使った画像・キャラクターシート・複数角度の作成、RENDERは画像や音声からLT",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "awesome-agent-motion-skills",
+      "genre": "video-gen",
+      "url": "https://github.com/charetterat/awesome-agent-motion-skills",
+      "repo": "charetterat/awesome-agent-motion-skills",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは掲載スキルの導入構文・依存スタック・再現実行を確認済みと述べていますが、この候補のREADME以外でその確認結果は独立に検証していません。掲載数値や品質評価もREADME記載の情報として扱います。 GitHub APIでライセンスを確認できていません。",
+      "stars": 8,
+      "forks": 1,
+      "open_issues": 2,
+      "size_kb": 46,
+      "language": "Python",
+      "created": "2026-10-08",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dking_ai/status/2132040533854081283"
+      ],
+      "fetched_at": "2026-12-27T03:03:27.847614+00:00",
+      "path": "entries/video-gen/charetterat-awesome-agent-motion-skills.md",
+      "summary": "Claude Code、Codex、Cursorなどのコーディングエージェント向けに、動き・映像制作スキル7件を用途別に比較できます。READMEの一覧では、アート系アニメーション、UI遷移、製品紹介映像、連続カメラ演出、ナレーション付き解説映像、Lottieアニメーション、既存モーションの調整を扱っています。",
+      "purposes": [
+        "video-gen",
+        "coding-agent",
+        "web-ui",
+        "animation"
       ]
     },
     {
