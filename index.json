@@ -1,5 +1,5 @@
 {
-  "count": 11099,
+  "count": 11117,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24316,6 +24316,30 @@
       "signup_required": "unknown",
       "path": "links/3d-motion/https-www.dimocap.com-en-agimocap.html.md",
       "summary": "Webカメラ一台で体・指・顔を取るとするDiMocap AGIの商用ソフト案内。"
+    },
+    {
+      "name": "Direct3D-V3",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/wushuang98/Direct3D-V3",
+      "model": "wushuang98/Direct3D-V3",
+      "license": "mit",
+      "downloads": 6995,
+      "likes": 254,
+      "created": "2026-11-19",
+      "updated": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のコマンドはComfy-Org/Direct3D-v3から重みを取得する一方、この候補URLはwushuang98/Direct3D-V3。INT8 1.1重み3種、DINOv3重み、約6.4 GBという投稿記載はComfy-Org側の配布物に関する情報であり、この候補リポジトリの収録ファイルや容量を示すものではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2132136624381473016"
+      ],
+      "fetched_at": "2026-12-27T00:04:41Z",
+      "path": "models/3d-motion/wushuang98-direct3d-v3.md",
+      "summary": "公式モデルカードによると、参照画像と粗いメッシュを使い、段階的に3D形状を生成・精細化してGLBとして出力する。作者は、より高解像度の段階を使うと表面の細部を追加できると説明している。"
     },
     {
       "name": "Direct3D-v3",
@@ -50503,6 +50527,27 @@
       "path": "articles/2026-12-10-author-ai-hulud-ai-github.md"
     },
     {
+      "name": "AI Manga Creative Suite / AIまんが制作エコシステム",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/nbdf826604ce7",
+      "pricing": "freemium",
+      "pricing_detail": "記事作者はアプリ・ワークフローを無料配布と説明し、外部APIには別途料金がかかる場合があるとしている。制作アプリ・プラグイン10本の現行ソースはMITライセンスと記載。ワークフロー、モデル、第三者サービス、FURU Animation Studioの利用条件は個別確認が必要。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の記載は作者による説明。個々のアプリ・ワークフロー、モデル、外部APIの条件はそれぞれ異なり、特にFURU Animation Studioは記事記載の10アプリ共通条件の対象外。独立した実用性・再現性は未確認。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132241342600556802"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/article/note.com-ai-manga-creative-suite-ai.md",
+      "summary": "漫画・ストーリー制作から、翻訳、画像編集、動画・音楽・ナレーション制作までを扱うアプリやComfyUIワークフローの総合案内。"
+    },
+    {
       "name": "AI Manga Creative Suite：アプリ・ComfyUIワークフローの使い方と3D背景制作手順",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/nbdf826604ce7",
@@ -51571,6 +51616,24 @@
       "path": "articles/2026-12-11-author-ai-2026-12.md"
     },
     {
+      "name": "AIチャッティ「NEON CHRISTMAS」の複数生成ツールとPollo Directorを使った動画制作記録",
+      "genre": "article",
+      "url": "https://x.com/ai_chatty/status/2132089049129394607",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。制作手順は作者本人の投稿記述に基づき、独立した再現確認はない。投稿には具体的な設定値や詳細な操作手順は記載されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132342438077641101"
+      ],
+      "fetched_at": "2026-12-27T00:09:28.012217+00:00",
+      "path": "articles/2026-12-13-author-ai-neon-christmas-pollo-director.md"
+    },
+    {
       "name": "AIツールをガンガン使って研究する（2026年版）",
       "genre": "article",
       "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
@@ -52350,6 +52413,22 @@
       ],
       "fetched_at": "2026-12-22T08:51:00.294676+00:00",
       "path": "articles/2026-11-16-author-aws-labs-timestream-for-influxdb-mcp-server-cve-2026-126681.md"
+    },
+    {
+      "name": "AWS QuickのMeta Ads AIコネクタ",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+      "published": "2026-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:11:32.342060+00:00",
+      "path": "articles/2026-11-21-author-aws-quick-meta-ads-ai.md"
     },
     {
       "name": "AWS Secrets Manager のクロスアカウント複製対応",
@@ -55624,6 +55703,24 @@
       "path": "articles/2026-12-24-author-building-vgpu-a-webgpu-library-designed-by-and-for-agents.md"
     },
     {
+      "name": "ByteDanceらのAxion 1.0、エージェント学習を3段階に簡素化する研究",
+      "genre": "article",
+      "url": "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文の取得範囲は冒頭までで、詳細は購読者向け。記事が紹介する性能や、他の学習段階が不要という主張は独立に検証されていない。研究論文は著者らの報告であり、独立した再現結果ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:13:33.216081+00:00",
+      "path": "articles/2026-11-21-author-bytedance-axion-1.0-3.md"
+    },
+    {
       "name": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
       "genre": "article",
       "url": "https://www.ithome.com/1/044/341.htm",
@@ -57109,6 +57206,24 @@
       ],
       "fetched_at": "2026-12-26T23:02:37.754331+00:00",
       "path": "articles/2026-11-05-author-chrishkai-video-x-3d.md"
+    },
+    {
+      "name": "Chrome DevTools MCP を入れずに、CDP に websocket で直接つなぐ Python を Claude Code に書かせる",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の実測・動作報告は著者によるもので、独立した再現確認はありません。著者の記載ではChrome 137とwebsocket-client 1.8.0を1台で確認しており、他のChrome版・OS・ブラウザや実機スマートフォンでの動作は未確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132248158348656676"
+      ],
+      "fetched_at": "2026-12-27T00:12:06.421505+00:00",
+      "path": "articles/2026-12-09-author-chrome-devtools-mcp-cdp-websocket-python-claude-code.md"
     },
     {
       "name": "Classical Energies Learn to Reason 1,000× Faster than Looped Models",
@@ -62541,6 +62656,24 @@
       "path": "articles/2026-12-11-author-gpt-6.3-astra.md"
     },
     {
+      "name": "GPT-6.3 Astraで動画と3Dモデルを作る実験",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のBlender事例は著者個人の報告で、同じ手順による独立再現や一般的なモデル性能の検証は確認していない。著者は再生時に顔と胴体の動きがつながらず、工程ファイルには撮影範囲外の脚・足が作られていなかったと報告している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132342438077641101"
+      ],
+      "fetched_at": "2026-12-27T00:09:36.432068+00:00",
+      "path": "articles/2026-12-13-author-gpt-6.3-astra-3d.md"
+    },
+    {
       "name": "GPT-6.3 Astraで単一動画から視線を追跡したという投稿",
       "genre": "article",
       "url": "https://x.com/datachaz/status/2134692859358167108/video/1",
@@ -66402,6 +66535,24 @@
       ],
       "fetched_at": "2026-12-27T00:00:09.357687+00:00",
       "path": "articles/2026-11-21-author-inkling-2-mini-first-impressions.md"
+    },
+    {
+      "name": "Inkling 2 Miniのループ型Transformerと公開モデルの紹介",
+      "genre": "article",
+      "url": "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は「5.4B active per token」と記載するが、開発元の発表では「3.4B active」「5.4B weight activations per token」と区別されている。記事の32GB以上のMacで動作するという記述は今回確認した開発元の発表では確認できず、発表が示すのは約20GBのメモリフットプリントと48GB搭載Macでのデモ。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:12:06.426534+00:00",
+      "path": "articles/2026-11-21-author-inkling-2-mini-transformer.md"
     },
     {
       "name": "Inkling 2 MiniをUnsloth・llama.cppでローカル実行するガイド",
@@ -71657,6 +71808,22 @@
       "path": "articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md"
     },
     {
+      "name": "Muru開発記録への案内",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/",
+      "published": "2026-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:11:52.810234+00:00",
+      "path": "articles/2026-11-21-author-muru.md"
+    },
+    {
       "name": "Muse Glimmer 1.5 now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
@@ -72520,6 +72687,24 @@
       ],
       "fetched_at": "2026-12-26T03:41:02.410607+00:00",
       "path": "articles/2026-12-15-author-nvidia-decision-model-nemotron-3.5-decision.md"
+    },
+    {
+      "name": "NVIDIA研究者の「You don’t need long context」論文を紹介する記事",
+      "genre": "article",
+      "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の説明は記事およびNVIDIA研究者のプレプリントによる報告で、独立した再現・実用環境での確認は未確認。論文自身も、短いコンテキストが有利とは限らないタスクがあることを認めている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:11:08.082102+00:00",
+      "path": "articles/2026-11-21-author-nvidia-you-don-t-need-long-context.md"
     },
     {
       "name": "NablaPO: Ultra-Efficient Policy Optimization Through Environment Gradients",
@@ -74897,6 +75082,24 @@
       "path": "articles/2026-12-19-author-pixverse-c1.md"
     },
     {
+      "name": "PixVerse Canvasで漫画パネルをアニメ化する公式デモ",
+      "genre": "article",
+      "url": "https://x.com/PixVerse/status/2132143815477838173",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にはモデル名と工程の記載があるが、具体的な設定、入力素材、再現手順は確認できない。デモの出力品質や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132342438077641101"
+      ],
+      "fetched_at": "2026-12-27T00:09:14.747938+00:00",
+      "path": "articles/2026-12-13-author-pixverse-canvas.md"
+    },
+    {
       "name": "PixVerse Creative Partner Program（CPP）の応募・会員ガイド",
       "genre": "article",
       "url": "https://pixverse.ai/en/blog/join-pixverse-creator-partnership-program",
@@ -75143,6 +75346,24 @@
       ],
       "fetched_at": "2026-12-24T18:28:35.315968+00:00",
       "path": "articles/2026-06-23-author-power-flexible-ai-data-centers-a-new-paradigm-for-grid-responsive-compute.md"
+    },
+    {
+      "name": "PowerPoint Copilotで物流プレゼンを作る手順と作例の紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131547097480798339",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と作例の説明は投稿者による紹介。独立した再現確認はしていない。Microsoft 365の契約・機能条件はプランや環境によって異なる可能性があり、この投稿の内容からは確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132106160249696689"
+      ],
+      "fetched_at": "2026-12-27T00:10:52.990308+00:00",
+      "path": "articles/2026-12-12-author-powerpoint-copilot.md"
     },
     {
       "name": "Pracowity początek lipca dla ratowników TOPR",
@@ -76062,6 +76283,22 @@
       ],
       "fetched_at": "2026-12-08T15:33:15.530518+00:00",
       "path": "articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md"
+    },
+    {
+      "name": "RTX 4070 Ti Super（16 GB）でのMOSS-Image・Wan 2.2 I2V制作記録",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yiw5d0/a_3minute_christmas_film_made_on_one_16_gb_card/",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132342438077641101"
+      ],
+      "fetched_at": "2026-12-27T00:10:03.998529+00:00",
+      "path": "articles/2026-12-12-author-rtx-4070-ti-super-16-gb-moss-image-wan-2.2-i2v.md"
     },
     {
       "name": "RTX 5070 Ti ×2で288.8 tok/s：P2P不可の環境でQwen4-35B-A3Bを独自TP=2化した記録",
@@ -79917,6 +80154,22 @@
       "path": "articles/2026-12-16-author-the-modular-geometric-brain-weights-only-frontier-mri-cortex-paper-iii-v49.0.md"
     },
     {
+      "name": "The Outages Are Just Getting Started",
+      "genre": "article",
+      "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
+      "published": "2026-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:13:47.853363+00:00",
+      "path": "articles/2026-11-21-author-the-outages-are-just-getting-started.md"
+    },
+    {
       "name": "The Price of Noise in Online Imitation Learning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.38141",
@@ -80105,6 +80358,24 @@
       ],
       "fetched_at": "2026-12-26T07:36:44.600424+00:00",
       "path": "articles/2026-12-15-author-the-top-100-ai-papers-in-2026.md"
+    },
+    {
+      "name": "The UN fails to agree on rules regulating ‘killer robots’",
+      "genre": "article",
+      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The Verge page itself was inaccessible during verification; publication date and article text were corroborated through search excerpts and secondary reproductions. The reported negotiations and claims attributed to NPR were not independently checked against primary UN or NPR materials.",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:11:23.245409+00:00",
+      "path": "articles/2026-11-21-author-the-un-fails-to-agree-on-rules-regulating-killer-robots.md"
     },
     {
       "name": "The Ultimate LoRA Training Guide for KREA2",
@@ -86872,6 +87143,24 @@
       ],
       "fetched_at": "2026-12-22T23:50:11.699977+00:00",
       "path": "articles/2026-11-23-author-8b8fca8c.md"
+    },
+    {
+      "name": "今日のAIニュース【海外】（2026/11/22）",
+      "genre": "article",
+      "url": "https://blog.aiznoh.com/ai-news-world-20261122/",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は複数のニュースを要約しており、各項目の詳細な実験条件や独立した再現結果は記事から確認できない。NVIDIA論文はarXiv掲載のtechnical reportであり、報告された結果の適用範囲は論文記載の評価タスクに限られる。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiznoh/status/2124433350198734976"
+      ],
+      "fetched_at": "2026-12-27T00:13:53.501314+00:00",
+      "path": "articles/2026-11-22-author-ai-2026-11-22.md"
     },
     {
       "name": "今週のCGとAI #3 ── AIが「制作の流れ」に合わせてきた週",
@@ -194016,6 +194305,37 @@
       "summary": "コンピューター間でファイルやフォルダーを転送するCLIです。READMEでは、リレーへのフォールバックを備えたP2P転送、PAKEを用いたエンドツーエンド暗号化、複数ファイル転送、中断した転送の再開、IPv6優先とIPv4へのフォールバック、プロキシ利用を機能として説明しています。これらはREADMEに記載された機能で"
     },
     {
+      "name": "Polars",
+      "genre": "other",
+      "url": "https://github.com/pola-rs/polars",
+      "repo": "pola-rs/polars",
+      "license": "MIT",
+      "stars": 40913,
+      "language": "Rust",
+      "created": "2020-05-13",
+      "updated": "2026-12-26",
+      "forks": 3352,
+      "open_issues": 3048,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 244834,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fgchiu/status/2124428946007818374"
+      ],
+      "fetched_at": "2026-12-27T00:07:03.458502+00:00",
+      "path": "entries/other/pola-rs-polars.md",
+      "summary": "DataFrame API、SQL、または両者を組み合わせて分析クエリを実行できる。READMEにはParquetファイルを読み込み、条件で絞り込み、顧客ごとに集計して並べ替えるPython例と、同等のSQL例が掲載されている。READMEはRust製、マルチスレッド・ベクトル化実行、ディスクへのspill、NVIDI"
+    },
+    {
       "name": "Maigret",
       "genre": "other",
       "url": "https://github.com/soxoj/maigret",
@@ -296502,6 +296822,22 @@
       "fetched_at": "2026-11-08T04:51:30Z",
       "path": "links/video-gen/kling.ai-kling-ai-motion-control.md",
       "summary": "1枚の静止画キャラクターに、参照動画の動き・表情・カメラを移植する motion control 機能。Higgsfield を使わない代替ルートとして記事の Step 4 が挙げている。"
+    },
+    {
+      "name": "LTX Reframe — Runwareモデル変更履歴",
+      "genre": "video-gen",
+      "url": "https://runware.ai/docs/changelog/models?type=deprecation#ltx-reframe",
+      "published": "2026-12-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132342438077641101"
+      ],
+      "fetched_at": "2026-12-27T00:09:41.062177+00:00",
+      "path": "articles/2026-12-13-author-ltx-reframe-runware-68755794db.md"
     },
     {
       "name": "LTX Video-2.5 Extreme Uncensored Turbo v1.1 (Eros10 NSFW & 4-step LoRA baked-in)",
