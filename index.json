@@ -1,5 +1,5 @@
 {
-  "count": 12064,
+  "count": 12070,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -65220,6 +65220,27 @@
       ]
     },
     {
+      "name": "Airbnb handles 80,000 chats a day with Alibaba’s open-weight Qwen",
+      "genre": "article",
+      "url": "https://maccus.fr/en/chinese-ai-models-house-report/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "報告書の一部の数値はHugging FaceやArtificial Analysis等の外部資料に基づき、記事は報告書の非公開付属資料の内容を確認できないと記している。委員会の見解や企業からの説明と、独立した検証結果は区別して読むこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124836654321954950"
+      ],
+      "fetched_at": "2026-12-27T12:22:50.890445+00:00",
+      "path": "articles/2026-11-21-author-airbnb-handles-80-000-chats-a-day-with-alibaba-s-open-weight-qwen.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Airflow RedshiftHook のスナップショット取得時の例外",
       "genre": "article",
       "url": "https://github.com/apache/airflow/issues/79466",
@@ -86069,6 +86090,26 @@
       ]
     },
     {
+      "name": "Learn Responsive Design",
+      "genre": "article",
+      "url": "https://web.dev/learn/design/",
+      "published": "2021-10-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131699387533287769"
+      ],
+      "fetched_at": "2026-12-27T12:20:00.459710+00:00",
+      "path": "articles/2021-10-14-author-learn-responsive-design.md",
+      "purposes": [
+        "web-ui",
+        "learning"
+      ]
+    },
+    {
       "name": "Learn to think with AI: Stanford opens lectures from its new AI course to everyone, for free",
       "genre": "article",
       "url": "https://engineering.stanford.edu/news/learn-think-ai-stanford-opens-lectures-its-new-ai-course-everyone-free",
@@ -92788,6 +92829,29 @@
         "eval",
         "assistant",
         "security"
+      ]
+    },
+    {
+      "name": "OpenAI「GPT-6.3 Astra」の機能・ベンチマーク・料金を紹介するGIGAZINE記事",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや性能向上の説明にはOpenAIおよび記事の紹介内容が含まれ、独立した再検証は今回行っていない。記事中の個別のベンチマーク値・比較条件は、利用時に公式資料と各ベンチマーク資料で確認すること。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131693421958164865"
+      ],
+      "fetched_at": "2026-12-27T12:21:41.703899+00:00",
+      "path": "articles/2026-12-12-author-openai-gpt-6.3-astra-gigazine.md",
+      "purposes": [
+        "eval",
+        "assistant",
+        "3d-motion"
       ]
     },
     {
@@ -196947,6 +197011,42 @@
       ]
     },
     {
+      "name": "Locomotive Scroll",
+      "genre": "link-inspiration",
+      "url": "https://github.com/locomotivemtl/locomotive-scroll",
+      "repo": "locomotivemtl/locomotive-scroll",
+      "stars": 8912,
+      "forks": 1110,
+      "open_issues": 9,
+      "size_kb": 11105,
+      "language": "TypeScript",
+      "created": "2016-10-12",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131681349052363173"
+      ],
+      "fetched_at": "2026-12-27T12:27:46.297322+00:00",
+      "path": "entries/link-inspiration/locomotivemtl-locomotive-scroll.md",
+      "summary": "READMEでは、スクロール検出、アニメーション、スムーススクロールを提供するライブラリと説明されています。機能や性能に関する説明はREADMEの記載で、独立した実測結果ではありません。",
+      "purposes": [
+        "inspiration",
+        "development",
+        "animation"
+      ]
+    },
+    {
       "name": "AI副業赚钱资讯合集",
       "genre": "link-inspiration",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
@@ -241947,6 +242047,41 @@
       ]
     },
     {
+      "name": "Swiper",
+      "genre": "other",
+      "url": "https://github.com/nolimits4web/swiper",
+      "repo": "nolimits4web/swiper",
+      "license": "MIT",
+      "stars": 41932,
+      "language": "TypeScript",
+      "created": "2012-03-14",
+      "updated": "2026-12-02",
+      "forks": 9569,
+      "open_issues": 265,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 84760,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEのスポンサー欄に、Swiperと無関係なオンラインカジノ等のリンクが複数掲載されている。 READMEにはNode.jsの対応バージョンや依存パッケージのバージョン指定が見当たらず、実行条件の詳細は不明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/naka_1717/status/2131682974487765153"
+      ],
+      "fetched_at": "2026-12-27T12:21:23.934699+00:00",
+      "path": "entries/other/nolimits4web-swiper.md",
+      "summary": "モバイル向けのタッチスライダーを作成できる。READMEには、ページネーション・ナビゲーション・スクロールバー、ループ・自動再生、キーボード・マウスホイール操作、複数行レイアウト、遅延読み込み、仮想スライド、RTL、ブレークポイント設定、アクセシビリティ対応などが記載されている。",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Aseprite",
       "genre": "other",
       "url": "https://github.com/aseprite/aseprite",
@@ -247658,6 +247793,41 @@
         "assets",
         "documents",
         "graphics"
+      ]
+    },
+    {
+      "name": "ScrollReveal",
+      "genre": "other",
+      "url": "https://github.com/jlmakes/scrollreveal",
+      "repo": "jlmakes/scrollreveal",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではGPL-3.0を互換性のあるオープンソースプロジェクトおよび非商用利用向けとし、商用サイト等でソースを非公開にする場合はCommercial Licenseの購入が必要と説明しています。利用条件の詳細はライセンス資料で確認してください。 GitHub APIでライセンスを確認できていません。",
+      "stars": 22473,
+      "forks": 2185,
+      "open_issues": 41,
+      "size_kb": 1135,
+      "language": "JavaScript",
+      "created": "2014-01-16",
+      "updated": "2026-11-11",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131681349052363173"
+      ],
+      "fetched_at": "2026-12-27T12:27:43.957408+00:00",
+      "path": "entries/other/jlmakes-scrollreveal.md",
+      "summary": "スクロールして要素が表示範囲に入るとアニメーションさせるJavaScriptライブラリです。READMEには、.headline要素にScrollReveal().reveal('.headline')を適用する例があります。",
+      "purposes": [
+        "development",
+        "animation"
       ]
     },
     {
