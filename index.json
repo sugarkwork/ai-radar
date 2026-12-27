@@ -1,5 +1,5 @@
 {
-  "count": 12128,
+  "count": 12144,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6511,6 +6511,39 @@
         "3d-motion",
         "development",
         "web-tools"
+      ]
+    },
+    {
+      "name": "three-geospatial",
+      "genre": "3d-motion",
+      "url": "https://github.com/takram-design-engineering/three-geospatial",
+      "repo": "takram-design-engineering/three-geospatial",
+      "license": "MIT",
+      "stars": 1844,
+      "language": "TypeScript",
+      "created": "2024-08-30",
+      "updated": "2026-05-27",
+      "forks": 216,
+      "open_issues": 36,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13045,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137121217769279582"
+      ],
+      "fetched_at": "2026-12-27T13:11:17.044046+00:00",
+      "path": "entries/3d-motion/takram-design-engineering-three-geospatial.md",
+      "summary": "Three.jsでの地理空間レンダリングを補助するモジュール群。READMEには、大気散乱、地理空間ボリュメトリック雲、GISデータ描画の基礎機能、ポストプロセス効果が挙げられています。パッケージの状態はatmosphereとcloudsがBeta、coreとeffectsがAlphaです。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -23803,6 +23836,40 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Anime Face SDF Baker",
+      "genre": "3d-motion",
+      "url": "https://github.com/Timeless0720/Anime-Face-SDF-Baker",
+      "repo": "Timeless0720/Anime-Face-SDF-Baker",
+      "license": "unknown",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 34,
+      "size_kb": 8085,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの配布先リンクは別リポジトリ（Universal-Face-SDF）を指しています。対象リポジトリの配布物・リリース内容、素材ライセンス、対応条件の記載はREADMEから確認できません。README記載の機能・効果は作者の説明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2137156549089104006"
+      ],
+      "fetched_at": "2026-12-27T13:09:21.202826+00:00",
+      "path": "entries/3d-motion/timeless0720-anime-face-sdf-baker.md",
+      "summary": "READMEによると、二次元キャラクターの顔影SDFを16-bitでベイクし、ビューポート上で目尻・鼻・下唇の影を調整し、512pxプレビューで確認できます。出力は、専用のAnimeFaceSDFノードグループで使う2チャンネル形式と、外部トゥーンシェーダー等で使える単チャンネル灰度形式です。これらはREADMEに記載",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -59474,6 +59541,25 @@
       ]
     },
     {
+      "name": "Claude Duet: Work has a new rhythm",
+      "genre": "agent-framework",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131622578368463129"
+      ],
+      "fetched_at": "2026-12-27T13:14:41.737626+00:00",
+      "path": "articles/2026-12-10-author-claude-duet-work-has-a-new-rhythm.md",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "type": "link",
       "name": "Creator Sponsorship Pipeline",
       "genre": "agent-framework",
@@ -77208,6 +77294,27 @@
       ]
     },
     {
+      "name": "Flyoobe：Windowsセットアップ支援ツールの紹介",
+      "genre": "article",
+      "url": "https://www.opensourceprojects.dev/post/flyoobe",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の機能説明は公式READMEとFlyoobe 3.0リリース記載に照合した。記事にある「Flyoobe 2.4.854」とFlyby11 Classicの案内は、現在のREADMEでは旧版として記載されている。実用・再現性は独立確認していない。記事はFlyoobe本体の配布物ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131621317170565584"
+      ],
+      "fetched_at": "2026-12-27T13:15:33.557868+00:00",
+      "path": "articles/2026-12-08-author-flyoobe-windows.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Fock Ball — Claude Codeで構築した架空スポーツリーグ",
       "genre": "article",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1xyklpy/i_invented_a_sports_league_that_runs_itself_fock/",
@@ -78972,6 +79079,27 @@
       "path": "articles/2026-11-19-author-gemini-notebook-api-quickstart.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Gemini Notebook上級者編。使い倒せばこんなに便利なんです。",
+      "genre": "article",
+      "url": "https://x.com/ai_jitan/status/2136930052902363483",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リンク先の記事本文は取得できず、入力された紹介投稿にある5件の要約を確認した。手順の詳細、記事の全10項目、実用性は未確認。紹介投稿の記述と記事本文の確認結果を区別する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2137137671684419689"
+      ],
+      "fetched_at": "2026-12-27T13:13:24.024656+00:00",
+      "path": "articles/2026-12-27-author-gemini-notebook.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -95895,6 +96023,49 @@
       ]
     },
     {
+      "name": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "genre": "article",
+      "url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131630127414976777"
+      ],
+      "fetched_at": "2026-12-27T13:14:27.277532+00:00",
+      "path": "articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation-a6e85ac5d8.md",
+      "purposes": [
+        "tts-audio",
+        "vision",
+        "graphics"
+      ]
+    },
+    {
+      "name": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131630127414976777"
+      ],
+      "fetched_at": "2026-12-27T13:14:26.389997+00:00",
+      "path": "articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation.md",
+      "purposes": [
+        "tts-audio",
+        "vision",
+        "graphics",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価",
       "genre": "article",
       "url": "https://unsloth.ai/docs/models/qwen3.8-next",
@@ -107803,6 +107974,27 @@
       ]
     },
     {
+      "name": "「人間にしかできない仕事に集中を」 AI時代の企業での働き方とは",
+      "genre": "article",
+      "url": "https://www.asahi.com/articles/ASVDR2RX3VDROIPE002M.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "朝日新聞の指定記事本文は取得できず、有料記事のため内容を直接照合できていない。手順・要点は投稿者本人の関連記事に記載された要約に基づく。効果や一般化可能性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137041199823470767"
+      ],
+      "fetched_at": "2026-12-27T13:08:03.641482+00:00",
+      "path": "articles/2026-12-25-author-ai-81b1bd6a601203a0.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "「個人ではChatGPT、会社ではClaude？」日本の生成AI利用実態を調べてみた",
       "genre": "article",
       "url": "https://note.com/hoboai/n/na7a6c4d01dda",
@@ -110558,6 +110750,27 @@
       "path": "articles/2026-12-16-author-ai-1-11-4.5-25.md",
       "purposes": [
         "business"
+      ]
+    },
+    {
+      "name": "中国ライブコマースにおけるAI配信者と市場の変化",
+      "genre": "article",
+      "url": "https://insideretail.asia/2026/09/24/chinas-lipstick-king-takes-on-slower-growth-ai-disruption-in-livestream-retail/",
+      "published": "2026-09-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JDのコスト削減率は記事中でJDの説明として記載されており、独立した測定結果ではない。元投稿で紹介された動画の人物がAIか録画か、撮影場所・時期・撮影元は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136944675512807571"
+      ],
+      "fetched_at": "2026-12-27T13:13:37.280168+00:00",
+      "path": "articles/2026-09-24-author-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -159874,6 +160087,30 @@
       ]
     },
     {
+      "name": "Unreal Engine 5.9: エージェント連携と制作機能",
+      "genre": "coding-agent",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではWeb向けパッケージについてLauncherビルドにも触れているが、確認した公式記事は現時点でソースビルドとC++プロジェクトが必要と説明している。必要条件は公式記事の記載に合わせて扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131599930489778552"
+      ],
+      "fetched_at": "2026-12-27T13:19:38.355086+00:00",
+      "path": "articles/2026-12-10-author-unreal-engine-5.9.md",
+      "purposes": [
+        "coding-agent",
+        "game",
+        "automation",
+        "animation"
+      ]
+    },
+    {
       "name": "Voltron-1 Mini",
       "genre": "coding-agent",
       "url": "https://huggingface.co/Akahsizrr/voltron-1-mini",
@@ -190948,6 +191185,41 @@
       ]
     },
     {
+      "name": "PAPify",
+      "genre": "image-gen",
+      "url": "https://github.com/TuTuS0/PAPify",
+      "repo": "TuTuS0/PAPify",
+      "license": "MIT",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが示す品質比較・VRAM・実行時間などの数値はREADME記載の主張で、独立検証はしていません。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 750,
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2137171646243049912"
+      ],
+      "fetched_at": "2026-12-27T13:11:48.404394+00:00",
+      "path": "entries/image-gen/tutus0-papify.md",
+      "summary": "READMEによると、拡散サンプリング中に画像を指定グリッドと色パレットへ投影し、テキストからピクセルアートを生成します。グリッド、内蔵・カスタムパレット、色数を指定でき、ネイティブサイズPNGと最近傍拡大PNGを保存できます。ComfyUI用に「PAPify Palette」と「PAPify Sampler (Tex",
+      "purposes": [
+        "image-gen",
+        "graphics"
+      ]
+    },
+    {
       "name": "PanoForge / 360° AI Panorama Generator v1.6.0：360°背景の生成・確認・切り出し手順",
       "genre": "image-gen",
       "url": "https://note.com/happy_duck780/n/nb53b121fef88",
@@ -195560,6 +195832,43 @@
       ]
     },
     {
+      "name": "Asia 3D Assets",
+      "genre": "link-asset",
+      "url": "https://github.com/PandhuWibowo/asia-3d-assets",
+      "repo": "PandhuWibowo/asia-3d-assets",
+      "license": "CC-BY-4.0",
+      "stars": 80,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-27",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 57,
+      "commit_cadence": "daily",
+      "commits_90d": 57,
+      "size_kb": 1240095,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付部分は末尾が途中で切れているため、追加の利用条件や形式の記載は確認できない。CC-BY-4.0はリポジトリAPIの表示であり、個別素材に適用される条件や帰属表示の詳細は添付READMEの範囲では確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2137141445597577623"
+      ],
+      "fetched_at": "2026-12-27T13:13:12.341674+00:00",
+      "path": "entries/link-asset/pandhuwibowo-asia-3d-assets.md",
+      "summary": "インドネシアの日常風景に登場する建物、乗り物、人物、商品などの3Dモデルをカテゴリ別に掲載。READMEは172点と記載し、モデルの寸法・三角形数・ダウンロードをギャラリーで案内している。GLBのbecakをWebページに表示するHTML例と、Godotで読み込むGDScript例を掲載。",
+      "purposes": [
+        "assets",
+        "3d-motion",
+        "game",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Pixel Atlas",
       "genre": "link-asset",
       "url": "https://github.com/polang233/pixel-atlas",
@@ -196262,6 +196571,33 @@
         "assets",
         "3d-motion",
         "training"
+      ]
+    },
+    {
+      "name": "Canvas UI",
+      "genre": "link-asset",
+      "url": "https://canvasui.dev/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは無料で恒久利用可能と記載。MIT + Commons Clauseの条件があり、コンポーネント自体の再販売・再配布は禁止。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページ記載のMIT + Commons Clauseでは個人・商用アプリやサイトで利用できる一方、コンポーネント自体の再販売・再配布には制限がある。リンク先短縮URL自体のHTTP応答は確認できていない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137042059991126102"
+      ],
+      "fetched_at": "2026-12-27T13:17:48.869556+00:00",
+      "path": "links/link-asset/canvasui.dev-canvas-ui.md",
+      "summary": "Webページにインタラクティブな視覚効果を加える、HTML-in-canvasコンポーネントライブラリ。",
+      "purposes": [
+        "assets",
+        "web-ui",
+        "development",
+        "web-tools"
       ]
     },
     {
@@ -197529,6 +197865,32 @@
         "assets",
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "huihui_ai/Qwen4-abliterated",
+      "genre": "link-asset",
+      "url": "https://ollama.com/huihui_ai/Qwen4-abliterated",
+      "pricing": "free",
+      "pricing_detail": "Ollamaのモデルページから実行・取得するモデル。ページにモデル利用料金の記載は確認できず、Ollamaのサービス料金条件はこのモデルページだけでは特定できない。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は安全性最適化が大幅に弱められ、センシティブな出力等の可能性があると記載。モデルの出力品質や実用性は独立検証していない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/support_huihui/status/2131597957246116313"
+      ],
+      "fetched_at": "2026-12-27T13:14:27.213897+00:00",
+      "path": "links/link-asset/ollama.com-huihui_ai-qwen4-abliterated.md",
+      "summary": "Ollamaで利用できる、huihui_aiによるQwen4のabliteration版モデル。",
+      "purposes": [
+        "assets",
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -262682,6 +263044,40 @@
       ]
     },
     {
+      "name": "Flyoobe",
+      "genre": "other",
+      "url": "https://github.com/builtbybel/Flyoobe",
+      "repo": "builtbybel/Flyoobe",
+      "license": "MIT",
+      "stars": 7398,
+      "language": "C#",
+      "created": "2024-10-19",
+      "updated": "2026-10-08",
+      "forks": 395,
+      "open_issues": 131,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 7474,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Flyoobe 3のリリースは進行中だが、リファクタ後の3.xソースは公開準備中。リポジトリに現在見えるソースは旧世代で、Flyoobe 3のソース仕様を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131621317170565584"
+      ],
+      "fetched_at": "2026-12-27T13:15:43.683180+00:00",
+      "path": "entries/other/builtbybel-flyoobe.md",
+      "summary": "READMEはFlyoobe 3について、Windowsのセットアップ、推奨事項の確認、アカウント・ネットワーク・ブラウザー・アプリ・個人設定・Windows Updateの設定、プリインストールアプリの確認後の削除、再利用できるレシピの書き出し、任意のSetup Actionsによる拡張、Windowsのアップグレー",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Trafilatura",
       "genre": "other",
       "url": "https://github.com/adbar/trafilatura",
@@ -292554,6 +292950,42 @@
         "model-serving",
         "development",
         "web-tools"
+      ]
+    },
+    {
+      "name": "tinyasr",
+      "genre": "other",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "repo": "dkaraush/tinyasr",
+      "license": "GPL-3.0",
+      "stars": 775,
+      "language": "HTML",
+      "created": "2026-11-09",
+      "updated": "2026-12-23",
+      "forks": 85,
+      "open_issues": 14,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 91,
+      "size_kb": 2023221,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値および対応言語数はREADMEの記載に基づく作者提示で、独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/greatYiTin/status/2137169449707094122"
+      ],
+      "fetched_at": "2026-12-27T13:07:14.885449+00:00",
+      "path": "entries/other/dkaraush-tinyasr.md",
+      "summary": "READMEによると、INT4量子化モデルを利用する軽量な音声認識ライブラリです。ブラウザではWebAssemblyで利用でき、ストリーミング認識と録音完了後のチャンク単位の全体文脈処理、句読点・大文字化・単語タイムスタンプ・段落分割・VAD・発話終了検出を備えると説明されています。README掲載の速度・精度値は作者",
+      "purposes": [
+        "tts-audio",
+        "model-serving",
+        "development"
       ]
     },
     {
