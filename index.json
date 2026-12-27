@@ -1,5 +1,5 @@
 {
-  "count": 12726,
+  "count": 12730,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69619,6 +69619,27 @@
       ]
     },
     {
+      "name": "Animaでポーズとカメラ角度を調整するためのプロンプト例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yhe4fc/how_can_i_get_this_angle_and_pose_using_anima/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コメント投稿者の提案であり、Animaで狙った構図が得られることやWD Tagger 14の説明精度は独立確認されていない。元投稿者は試したタグで狙いを再現できなかったと述べている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131197392666181722"
+      ],
+      "fetched_at": "2026-12-27T21:58:15.506576+00:00",
+      "path": "articles/2026-12-10-author-anima.md",
+      "purposes": [
+        "prompting"
+      ]
+    },
+    {
       "name": "Anthropic Economic Index report: Undercurrents",
       "genre": "article",
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
@@ -80221,6 +80242,28 @@
       "path": "articles/2026-12-22-author-exllamav3-now-supports-amd-and-has-for-a-while.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Excelの工程表をやめて、案件の進み具合を1か所で見たい会社へ｜電子書籍『Plane 入門』",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/excel-koutei-hyou-yameru-plane-project-kanri",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "招待制設定、時刻ずれ、バックアップ復元に関する動作確認は記事著者による報告で、独立検証は未確認。記事中の時刻設定の説明はPlane公式資料のプロジェクトタイムゾーン機能と関連するが、記事が述べる具体的なずれの再現条件までは確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2137015263610679621"
+      ],
+      "fetched_at": "2026-12-27T22:00:27.341784+00:00",
+      "path": "articles/2026-12-27-author-excel-1-plane.md",
+      "purposes": [
+        "data",
+        "learning"
       ]
     },
     {
@@ -118747,6 +118790,27 @@
       "purposes": [
         "security",
         "learning"
+      ]
+    },
+    {
+      "name": "施工管理の事務代行をAIで｜施工計画書の下書き・数量拾い・申請図面の清書",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-27-sekou-kanri-jimu-daikou-ai-kensetsu-4gyomu.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文の一次URLは取得できず、内容は配布元Kurageページに掲載された元記事への案内と動画脚本で確認。提供実績や実務上の精度・再現性は確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2137080724075495475"
+      ],
+      "fetched_at": "2026-12-27T21:53:36.263147+00:00",
+      "path": "articles/2026-12-27-author-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -289371,6 +289435,40 @@
       "purposes": [
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "Anthropic formal-math",
+      "genre": "other",
+      "url": "https://github.com/anthropics/formal-math",
+      "repo": "anthropics/formal-math",
+      "license": "Apache-2.0",
+      "stars": 2609,
+      "language": "Lean",
+      "created": "2026-08-06",
+      "updated": "2026-12-02",
+      "forks": 310,
+      "open_issues": 49,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 32176,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はpermanentの主張が各域で成立すると要約しているが、READMEはpermanentについて標数2以外と限定している。 READMEはvp-vnpについて、Hamiltonian cycle polynomialと標数2以外のpermanentの回路下界を述べている。投稿文の「各域でpermanentにも成立」という要約とは一致しない。READMEはClaudeの論文とLean形式化を記載しているが、人間による査読・検証状況や主張の数学的妥当性は、このREADMEからは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125098941482217839"
+      ],
+      "fetched_at": "2026-12-27T21:58:36.025961+00:00",
+      "path": "entries/other/anthropics-formal-math.md",
+      "summary": "Lean 4による機械検査可能な形式化を公開している。vp-vnpプロジェクトは、Hamiltonian cycle polynomialおよび標数2以外のpermanentについて回路下界を扱い、READMEはVP ≠ VNPなどの帰結を掲げている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {

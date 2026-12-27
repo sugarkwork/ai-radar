@@ -124,15 +124,15 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 12726 件** — リポジトリ 8093, プロンプト 22, リンク集 369, モデル 875, 記事 3367
+**収録 12730 件** — リポジトリ 8094, プロンプト 22, リンク集 369, モデル 875, 記事 3370
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 8093 |
+| リポジトリ | 8094 |
 | プロンプト | 22 |
 | リンク集 | 369 |
 | モデル | 875 |
-| 記事 | 3367 |
+| 記事 | 3370 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
@@ -140,7 +140,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 |---|---:|---|
 | コーディングエージェント | 1995 | `coding-agent` |
 | 3D・モーション | 1874 | `3d-motion` |
-| 用途未判定 | 1562 | `unclassified` |
+| 用途未判定 | 1564 | `unclassified` |
 | Web・UIデザイン | 1194 | `web-ui` |
 | モデル推論・配信 | 1133 | `model-serving` |
 | 言語モデル・自然言語処理 | 1095 | `language` |
@@ -157,14 +157,14 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 評価・ベンチマーク | 521 | `eval` |
 | モデル学習・調整 | 478 | `training` |
 | モデル設計・研究 | 459 | `model-design` |
-| データ分析・可視化 | 434 | `data` |
+| データ分析・可視化 | 435 | `data` |
 | 金融・クオンツ | 421 | `finance-quant` |
 | 文書処理・資料作成 | 380 | `documents` |
 | セキュリティ・プライバシー | 371 | `security` |
 | RAG・検索 | 311 | `rag` |
 | ゲーム開発 | 309 | `game` |
 | 対話AI・アシスタント | 299 | `assistant` |
-| プロンプト設計 | 284 | `prompting` |
+| プロンプト設計 | 285 | `prompting` |
 | メディア再生・変換 | 276 | `media` |
 | インフラ・運用 | 251 | `ops` |
 | ハードウェア・組み込み | 230 | `hardware` |
@@ -172,7 +172,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 端末操作・システム管理 | 178 | `system` |
 | 文章制作・編集 | 172 | `writing` |
 | ロボティクス・自動運転 | 162 | `robotics` |
-| 学習・教育 | 155 | `learning` |
+| 学習・教育 | 156 | `learning` |
 | 業務自動化 | 153 | `automation` |
 | 翻訳・多言語化 | 145 | `translation` |
 | API連携・サービス統合 | 132 | `integration` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 10990 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 10994 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
