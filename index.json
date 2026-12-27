@@ -1,5 +1,5 @@
 {
-  "count": 12050,
+  "count": 12064,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23351,6 +23351,41 @@
         "3d-motion",
         "game",
         "agent"
+      ]
+    },
+    {
+      "name": "EffectCraft",
+      "genre": "3d-motion",
+      "url": "https://github.com/effectcraft-app/effectcraft",
+      "repo": "effectcraft-app/effectcraft",
+      "license": "Apache-2.0",
+      "stars": 19,
+      "language": "Rust",
+      "created": "2026-11-07",
+      "updated": "2026-11-07",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 3623,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのlicense表示はApache-2.0だが、READMEのライセンスバッジはMIT OR Apache-2.0と記載。適用ライセンスを提示情報だけでは確定できない。 READMEはAfter Effectsとの機能差を測定していないと明記しています。GitHub APIのlicense表示はApache-2.0ですが、READMEのバッジはMIT OR Apache-2.0と記載しており、ライセンス表記に差があります。適用条件はLICENSEと対象版で確認してください。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/theozguratillay/status/2124826139470250198"
+      ],
+      "fetched_at": "2026-12-27T12:13:42.450762+00:00",
+      "path": "entries/3d-motion/effectcraft-app-effectcraft.md",
+      "summary": "公式READMEによると、レイヤーを組み合わせてアニメーションタイトル、モーショングラフィックス、合成を作成し、キーフレームやエフェクトを設定してレンダーできます。ソリッド、シェイプ、テキスト、映像、カメラ、ライトなどのレイヤーに対応すると説明されています。3D機能として、3Dレイヤー、被写界深度付きカメラ、ライト、カ",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -49820,6 +49855,41 @@
       ]
     },
     {
+      "name": "TypeSafe AI Python SDK",
+      "genre": "agent-framework",
+      "url": "https://github.com/typesafe-ai/typesafe-sdk-python",
+      "repo": "typesafe-ai/typesafe-sdk-python",
+      "license": "MIT",
+      "stars": 321,
+      "language": "Python",
+      "created": "2026-09-04",
+      "updated": "2026-11-25",
+      "forks": 59,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 319,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「最大400倍安い」という費用比較は、READMEで料金・比較条件を確認できないため未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124821696972570672"
+      ],
+      "fetched_at": "2026-12-27T12:15:41.451535+00:00",
+      "path": "entries/agent-framework/typesafe-ai-typesafe-sdk-python.md",
+      "summary": "TypeSafe AI向けPython SDK。READMEの例では、問い合わせ文をstateに渡し、選択肢と判定基準を定義した質問をsystem_oneに渡して、分類結果を取得する。投稿者はルーティングや採点、二択判断などの軽量な判断に使えると紹介しているが、費用や性能の比較はREADMEから確認できない。",
+      "purposes": [
+        "agent-framework",
+        "development"
+      ]
+    },
+    {
       "name": "Hermes Agent for Android (Termux)",
       "genre": "agent-framework",
       "url": "https://github.com/AbuZar-Ansarii/Hermes-Agent-On-Android",
@@ -52893,6 +52963,40 @@
         "agent-framework",
         "model-serving",
         "vision"
+      ]
+    },
+    {
+      "name": "Jev for Home Assistant",
+      "genre": "agent-framework",
+      "url": "https://github.com/AboveColin/HA-Jev",
+      "repo": "AboveColin/HA-Jev",
+      "license": "MIT",
+      "stars": 93,
+      "language": "Python",
+      "created": "2026-09-17",
+      "updated": "2026-12-24",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 19,
+      "size_kb": 3577,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124821696972570672"
+      ],
+      "fetched_at": "2026-12-27T12:16:42.920828+00:00",
+      "path": "entries/agent-framework/abovecolin-ha-jev.md",
+      "summary": "質問を確率、選択肢と分布、または尺度上の数値としてセンサー化できます。5種類のアクションからオートメーション内で質問し、回答をレスポンス変数として利用できます。READMEでは、AI Task連携、カメラ画像を使う質問、Assist向け会話エージェント、状態確認用のRepairsカード、利用量レポート、25個のブループ",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -58182,6 +58286,40 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "langgraph-jev",
+      "genre": "agent-framework",
+      "url": "https://github.com/iroy2000/langgraph-jev",
+      "repo": "iroy2000/langgraph-jev",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-09-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 168,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JevのAPI料金、恒常的な無料枠、利用上限、カード要否は添付READMEに記載がなく不明。判断品質や費用削減効果の独立検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124821696972570672"
+      ],
+      "fetched_at": "2026-12-27T12:15:20.452587+00:00",
+      "path": "entries/agent-framework/iroy2000-langgraph-jev.md",
+      "summary": "JevをLangGraphの判断ノード（JevNode）またはLangChain Runnable（JevRunnable）として使える。状態と型付きの質問を渡し、確率・confidence付きの選択、真偽、スコア等の結果を得て、アプリケーションコードで分岐やルーティングに使う。READMEは、Jevが文章を生成せず、",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -80360,6 +80498,29 @@
       ]
     },
     {
+      "name": "HTMLとSVGでGitコマンドの動きをアニメーション図解にする方法",
+      "genre": "article",
+      "url": "https://x.com/sora_biz/status/2130637095593230476",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用・再現性は未確認。投稿では、引用元投稿と返信にある指示文をAntigravity、Claude Code、またはMuseへ貼り付ける方法も述べられているが、その指示文や返信全体は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131637709764751387"
+      ],
+      "fetched_at": "2026-12-27T12:15:35.448179+00:00",
+      "path": "articles/2026-12-09-author-html-svg-git.md",
+      "purposes": [
+        "web-ui",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "HUMAN.md — Briana (Mazzio) May",
       "genre": "article",
       "url": "https://human-md.ai/",
@@ -85608,6 +85769,28 @@
       "purposes": [
         "agent",
         "business"
+      ]
+    },
+    {
+      "name": "Language Models Can Rewrite Their Own Weights",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.21885",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: 論文記載の実験結果は独立に再現・検証していない。投稿文の「7.3%→70.2%」は、論文要旨では破損コピーが画像タスクで未破損モデルの80%超まで回復したと説明されている。数値の評価条件・限定は論文本文を参照。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124817576585023499"
+      ],
+      "fetched_at": "2026-12-27T12:07:51.425103+00:00",
+      "path": "articles/2026-12-02-author-language-models-can-rewrite-their-own-weights.md",
+      "purposes": [
+        "language",
+        "training"
       ]
     },
     {
@@ -104668,6 +104851,27 @@
       ],
       "fetched_at": "2026-12-22T01:32:05.355482+00:00",
       "path": "articles/2026-11-09-author-why-is-ai-slop-so-frustrating-to-read.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Why is AI-generated language so hard to understand?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.29162",
+      "published": "2026-10-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文ページの要約に記された研究結果・仮説の紹介であり、ここでは研究方法や結果の独立検証はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124821221241995770"
+      ],
+      "fetched_at": "2026-12-27T12:11:29.802783+00:00",
+      "path": "articles/2026-10-21-author-why-is-ai-generated-language-so-hard-to-understand.md",
       "purposes": [
         "unclassified"
       ]
@@ -134810,6 +135014,40 @@
       ]
     },
     {
+      "name": "Bridge Anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/duozokker/bridge-anything",
+      "repo": "duozokker/bridge-anything",
+      "license": "MIT",
+      "stars": 546,
+      "language": "unknown",
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "forks": 36,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された手順・効果は独立検証されていない。実際の対象ソフトでの再現性や結果は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124827890927734997"
+      ],
+      "fetched_at": "2026-12-27T12:16:56.683154+00:00",
+      "path": "entries/coding-agent/duozokker-bridge-anything.md",
+      "summary": "READMEによると、このスキルはコーディングエージェントに、APIのないソフトウェアのデータ位置・構造・読み書き方法を調べさせ、REST・MCP・CLIで利用できるブリッジを構築させる。各段階に進行前の確認を設け、データ対応付けの根拠を記録する。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "sill",
       "genre": "coding-agent",
       "url": "https://github.com/lemonadesaltbagel/sill",
@@ -137669,6 +137907,42 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Lumo Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/ProtonLumo/lumo-code",
+      "repo": "ProtonLumo/lumo-code",
+      "license": "GPL-3.0",
+      "stars": 304,
+      "language": "Rust",
+      "created": "2026-12-10",
+      "updated": "2026-12-15",
+      "forks": 23,
+      "open_issues": 13,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 12931,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではProtonの内部Rustレジストリ由来クレートが必要で、現時点ではこのリポジトリからビルドできないと説明されています。README記載の機能・プライバシー特性は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131661038135255298"
+      ],
+      "fetched_at": "2026-12-27T12:12:00.611776+00:00",
+      "path": "entries/coding-agent/protonlumo-lumo-code.md",
+      "summary": "READMEによると、ターミナルからコードを読み取り、ファイルを編集し、コマンドを実行します。リスクのある操作の前に確認を求め、ctrl+rで変更差分を確認し、コメントをエージェントへ返せます。セッションの署名付きハッシュチェーントレースを lumo verify で検証できます。MCPサーバー、skills、hook",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "system"
       ]
     },
     {
@@ -144015,6 +144289,40 @@
       ]
     },
     {
+      "name": "Nikon Picture Control Matcher",
+      "genre": "coding-agent",
+      "url": "https://github.com/gerard662/nikon-picture-control-matcher",
+      "repo": "gerard662/nikon-picture-control-matcher",
+      "license": "MIT",
+      "stars": 71,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-16",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 22,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は実験的な共有物で保証なしと記載。NP3の制御範囲により一致は近似で、結果はチャート・照明・カメラに依存する。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124827890927734997"
+      ],
+      "fetched_at": "2026-12-27T12:16:56.680518+00:00",
+      "path": "entries/coding-agent/gerard662-nikon-picture-control-matcher.md",
+      "summary": "参照画像の見た目に近づけるNikon Flexible Color Picture Control（.NP3）を作るClaude Codeスキル。READMEでは、同じ色チャートを同じ照明下でNikonと参照カメラで撮影し、Nikon RAWをNX Studioのレンダリングで処理してチャートの色パッチを比較、プロファ",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "echan",
       "genre": "coding-agent",
       "url": "https://github.com/shino369/echan",
@@ -144537,6 +144845,40 @@
         "coding-agent",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "Coordinator",
+      "genre": "coding-agent",
+      "url": "https://github.com/petekp/coordinator",
+      "repo": "petekp/coordinator",
+      "license": "MIT",
+      "stars": 62,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-27",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の「两个 Claude Code 技能」（Claude Codeの2つのスキル）という説明と、対象リポジトリREADMEが4つのスキルと説明している内容が食い違う。READMEの4スキルの説明を採用。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124827890927734997"
+      ],
+      "fetched_at": "2026-12-27T12:17:25.452831+00:00",
+      "path": "entries/coding-agent/petekp-coordinator.md",
+      "summary": "Claude Codeの1セッションを作業管理役にし、タスクごとにブリーフを作成して別のエージェントセッションへ委任する。各委任先には独立したGit worktree、ブリーフ、Herdrアプリ内のタブが用意される。管理役は質問や完了を受け取り、成果を確認し、終了後の整理を行う。最大3つの委任先を同時に動かす。READ",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -296544,6 +296886,41 @@
       ]
     },
     {
+      "name": "Unclutter",
+      "genre": "other",
+      "url": "https://github.com/kitze/unclutter",
+      "repo": "kitze/unclutter",
+      "license": "MIT",
+      "stars": 399,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-25",
+      "forks": 49,
+      "open_issues": 8,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 287,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文では、依存関係、実行条件、セットアップ手順、機能の詳細は確認できません。投稿にある「最大400倍安い」という主張も、このREADMEでは裏付けられていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124821696972570672"
+      ],
+      "fetched_at": "2026-12-27T12:16:27.240794+00:00",
+      "path": "entries/other/kitze-unclutter.md",
+      "summary": "公式READMEは、Jevを使ったWebページの clutter removal と、再利用可能なテンプレートルールを備えるWXTブラウザー拡張と説明しています。投稿者は、ページ上の不要な要素を識別して取り除く用途を挙げていますが、README本文では具体的な判定手順や対応範囲までは確認できません。",
+      "purposes": [
+        "web-ui",
+        "web-tools"
+      ]
+    },
+    {
       "name": "Hikaku",
       "genre": "other",
       "url": "https://github.com/hikaku-io/hikaku-extension",
@@ -301194,6 +301571,42 @@
       "summary": "READMEでは、Linuxのvfio-mdev上でNVIDIA GPUを複数のVMに分割し、未変更のLinux・Windows NVIDIAゲストドライバーを動かす実験的なRust vGPU実装と説明している。離散GPUでは2 MiB境界にそろえたVRAMスライス（pci-1g、pci-2g、pci-4g、pci-8",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Awesome Jev",
+      "genre": "other",
+      "url": "https://github.com/hellogumbo/awesome-jev",
+      "repo": "hellogumbo/awesome-jev",
+      "license": "CC0-1.0",
+      "stars": 234,
+      "language": "JavaScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-27",
+      "forks": 85,
+      "open_issues": 25,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2282,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。掲載プロジェクトの動作・説明内容や、Jevの機能・効果は独立検証していない。リポジトリはTypeSafe AIと無関係とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124821696972570672"
+      ],
+      "fetched_at": "2026-12-27T12:17:29.296594+00:00",
+      "path": "entries/other/hellogumbo-awesome-jev.md",
+      "summary": "Jevを利用するプロジェクトのディレクトリ。SDK・クライアント、インテグレーション、エージェント関連、ブラウザー操作、アプリ、ゲーム、デモ、ベンチマーク、記事などの区分から項目を探せます。READMEには検索可能なサイトへの案内もあります。",
+      "purposes": [
+        "agent",
+        "eval",
+        "development"
       ]
     },
     {
@@ -358549,6 +358962,43 @@
         "image-gen",
         "coding-agent",
         "translation"
+      ]
+    },
+    {
+      "name": "Film Director / film-director-skill-plugin",
+      "genre": "video-gen",
+      "url": "https://github.com/memoryoffish/film-director-skill-plugin",
+      "repo": "memoryoffish/film-director-skill-plugin",
+      "stars": 156,
+      "forks": 24,
+      "open_issues": 0,
+      "size_kb": 23152,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124827890927734997"
+      ],
+      "fetched_at": "2026-12-27T12:16:03.833376+00:00",
+      "path": "entries/video-gen/memoryoffish-film-director-skill-plugin.md",
+      "summary": "READMEの説明では、脚本から分鏡・キーフレーム・生成・確認・編集まで進めるSkillと、動画・画像モデルへのタスク送信や各ショットの入力・生成結果を確認する機能を提供する。Blenderで白模を作り、位置・向き・カメラを定めて動画モデルの参照にする手順も含む。これらはREADMEに記載された機能・目的であり、独立し",
+      "purposes": [
+        "video-gen",
+        "image-gen",
+        "3d-motion",
+        "writing"
       ]
     },
     {
