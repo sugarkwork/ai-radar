@@ -1,5 +1,5 @@
 {
-  "count": 11829,
+  "count": 11845,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15751,6 +15751,41 @@
       ]
     },
     {
+      "name": "MeshAxiom",
+      "genre": "3d-motion",
+      "url": "https://github.com/AlayaLab/MeshAxiom",
+      "repo": "AlayaLab/MeshAxiom",
+      "license": "Apache-2.0",
+      "stars": 155,
+      "language": "Python",
+      "created": "2026-10-15",
+      "updated": "2026-12-02",
+      "forks": 7,
+      "open_issues": 2,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 56,
+      "size_kb": 1760,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによればworkflow toolsとdocumentationは未整備です。モデル重みとサードパーティコンポーネントにはコードとは別の利用条件があります。投稿にある生成時間・面数・Agentのトークン消費や処理時間の数値は、添付READMEでは確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131734295957897559"
+      ],
+      "fetched_at": "2026-12-27T09:59:11.292910+00:00",
+      "path": "entries/3d-motion/alayalab-meshaxiom.md",
+      "summary": "1枚の画像と目標面数を指定して三角形メッシュを生成します。READMEでは、頂点を疎なoctree上に配置し、続いて頂点から三角形を予測する構成と説明されています。CLI、Python API、ローカルWeb UIで生成でき、出力にはGLB、OBJ、JSON、NPZ形式のファイルが含まれます。",
+      "purposes": [
+        "3d-motion",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Mantaflow",
       "genre": "3d-motion",
       "url": "https://github.com/tum-pbs/mantaflow",
@@ -30205,6 +30240,33 @@
         "3d-motion",
         "video-gen",
         "assets"
+      ]
+    },
+    {
+      "name": "MeshAxiom-Base",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/AlayaLab/MeshAxiom-Base",
+      "model": "AlayaLab/MeshAxiom-Base",
+      "license": "モデル重みは独立した公開ライセンスなし。Apache-2.0は作者のMeshAxiomコードのみ。重みに含まれる凍結DINOv3テンソルはDINOv3 Licenseの対象。",
+      "downloads": 577,
+      "likes": 22,
+      "created": "2026-10-15",
+      "updated": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みには独立した公開ライセンスがなく、Apache-2.0は作者のMeshAxiomコードにのみ適用される。重みに含まれる凍結DINOv3テンソルにはDINOv3 Licenseが適用される。商用利用や再配布の可否は、各条件を確認する必要がある。モデルカードの記載上、実行環境はLinux、Python 3.11または3.12、CUDA版PyTorch 2.7。実機での独立検証は未実施。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131734295957897559"
+      ],
+      "fetched_at": "2026-12-27T10:00:00+00:00",
+      "path": "models/3d-motion/alayalab-meshaxiom-base.md",
+      "summary": "1枚の画像と目標面数を入力し、明示的な頂点と三角形を持つメッシュを生成する。公式モデルカードの例では4,000面を指定し、GLBとOBJ等を出力する。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -45831,6 +45893,40 @@
       "fetched_at": "2026-12-07T18:36:13.622312+00:00",
       "path": "entries/agent-framework/swamp-club-swamp.md",
       "summary": "READMEによると、SwampはCLIで、AIエージェントが問題を再利用可能なbehaviorsに分解し、それらをreview・共有・再実行できるworkflowに接続する。workflowはbehaviorsを順に実行し、依存関係や条件に応じてジョブを実行する。vaultから必要時に認証情報を注入して出力をreda",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "UniLab",
+      "genre": "agent-framework",
+      "url": "https://github.com/Motphys/UniLab",
+      "repo": "Motphys/UniLab",
+      "license": "unknown",
+      "stars": 1032,
+      "language": "Python",
+      "created": "2026-02-04",
+      "updated": "2026-12-27",
+      "forks": 123,
+      "open_issues": 31,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31349,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はライセンスをApache-2.0と主張していますが、対象リポジトリの公式READMEのライセンスバッジはMITNC-1.0を示しています。取得済みGitHub API情報のlicense値はunknownです。 投稿はApache-2.0としていますが、公式READMEのライセンスバッジはMITNC-1.0を示し、取得済みのGitHub API情報ではライセンス不明です。適用ライセンスは確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131712165648458054"
+      ],
+      "fetched_at": "2026-12-27T09:50:20.578680+00:00",
+      "path": "entries/agent-framework/motphys-unilab.md",
+      "summary": "公式READMEによると、Hydraのowner YAMLにactions、observations、rewards、terminations、eventsなどのmanager termsを組み合わせてタスクを構成し、登録されたシミュレータbackendを選択して学習・評価できます。既存termsから作る変種は環境クラ",
       "purposes": [
         "agent-framework"
       ]
@@ -78801,6 +78897,27 @@
       ]
     },
     {
+      "name": "Gyrophone: Recognizing Speech from Gyroscope Signals",
+      "genre": "article",
+      "url": "https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/michalevsky",
+      "published": "2014-07-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本論文の実験対象はスマートフォン等であり、Apple Silicon MacBookのセンサーや投稿文にある開発者の実装への適用は確認できない。論文の実験結果は著者らの報告で、今回独立に再現していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/davidd_ai/status/2124777198037168316"
+      ],
+      "fetched_at": "2026-12-27T09:59:09.462076+00:00",
+      "path": "articles/2014-07-25-author-gyrophone-recognizing-speech-from-gyroscope-signals.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "H3 Imageの高解像度生成と縮小手順",
       "genre": "article",
       "url": "https://x.com/AIWarper/status/2120919911619080626",
@@ -86138,6 +86255,28 @@
       ]
     },
     {
+      "name": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.36484",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "面数・生成時間・エージェントのトークン数や所要時間の結果は論文著者らの実験報告であり、独立した再現・実用性確認は未確認。記載された性能は論文のデータセット、評価手順、GPUおよびエージェント構成に依存する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131734295957897559"
+      ],
+      "fetched_at": "2026-12-27T09:59:06.725383+00:00",
+      "path": "articles/2026-11-26-author-meshaxiom-an-agent-native-3d-foundation-stack-for-programmable-worlds.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
+      ]
+    },
+    {
       "name": "MeshKitのError系メソッドでnilレシーバーによるpanicを防ぐ",
       "genre": "article",
       "url": "https://github.com/meshery/meshkit/issues/1406",
@@ -92077,6 +92216,28 @@
       "path": "articles/2026-12-21-author-piloting-a-speed-limit-on-ai-self-improvement.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.31908",
+      "published": "2026-10-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法・性能値は著者らの論文およびプロジェクトページの報告で、独立実測ではない。公式GitHub READMEではコードは「coming soon」とされ、実装の利用条件や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131713173849878690"
+      ],
+      "fetched_at": "2026-12-27T09:55:11.923159+00:00",
+      "path": "articles/2026-10-22-author-pixgr-pixel-space-generative-decoding-for-fast-feed-forward-3d-reconstruction.md",
+      "purposes": [
+        "3d-motion",
+        "model-design"
       ]
     },
     {
@@ -161803,6 +161964,28 @@
       ]
     },
     {
+      "name": "CascadeEval: 多段LLM防御の構成全体評価と適応的診断",
+      "genre": "eval",
+      "url": "https://prtimes.jp/main/html/rd/p/000000208.000121022.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された実験結果・効果は発表者側の説明であり、独立した再現確認はしていない。EvoRobustは会議録を発行しない形式と記事に記載されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/2001_naoya_AI/status/2131705297442148618"
+      ],
+      "fetched_at": "2026-12-27T09:49:41.360548+00:00",
+      "path": "articles/2026-12-11-author-cascadeeval-llm.md",
+      "purposes": [
+        "eval",
+        "language"
+      ]
+    },
+    {
       "name": "Chonk Nano vs Glimmer 1.5 vs Qwen4 35b",
       "genre": "eval",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yoyjqo/chonk_nano_vs_glimmer_15_vs_qwen4_35b_create/",
@@ -196850,6 +197033,28 @@
       ]
     },
     {
+      "name": "Advent of Code",
+      "genre": "link-service",
+      "url": "https://adventofcode.com/",
+      "pricing": "free",
+      "pricing_detail": "公式AboutおよびSupportでは利用無料と案内。任意の支援制度AoC++あり。",
+      "signup_required": "パズルの閲覧にログインは不要。回答の送信や個人別機能を使う際の要否はこの確認では特定していない。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2131725505758138611"
+      ],
+      "fetched_at": "2026-12-27T10:01:44Z",
+      "path": "links/link-service/adventofcode.com-advent-of-code.md",
+      "summary": "プログラミングの練習、面接準備、授業、競争などに使えるパズルイベント。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Agent Use Cases",
       "genre": "link-service",
       "url": "https://agentusecases.ai/",
@@ -208374,6 +208579,42 @@
       "purposes": [
         "mcp-server",
         "security"
+      ]
+    },
+    {
+      "name": "aseprite-live",
+      "genre": "mcp-server",
+      "url": "https://github.com/N7z/aseprite-live",
+      "repo": "N7z/aseprite-live",
+      "license": "AGPL-3.0",
+      "stars": 23,
+      "language": "HTML",
+      "created": "2026-10-21",
+      "updated": "2026-11-22",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 173,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131720732056908158"
+      ],
+      "fetched_at": "2026-12-27T09:51:19.798771+00:00",
+      "path": "entries/mcp-server/n7z-aseprite-live.md",
+      "summary": "保存ごとのスプライト履歴をブラウザーで確認し、タイムラインから移動・再生できます。アニメーションはタグごとに保存されたフレーム時間でプレビューでき、フレーム一覧、ズーム、ピクセルグリッドも利用できます。任意のMCPプロキシモードでは、各ステップに起因したツール呼び出しを表示します。",
+      "purposes": [
+        "mcp-server",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -279292,6 +279533,40 @@
       ]
     },
     {
+      "name": "apple-silicon-accelerometer",
+      "genre": "other",
+      "url": "https://github.com/olvvier/apple-silicon-accelerometer",
+      "repo": "olvvier/apple-silicon-accelerometer",
+      "license": "MIT",
+      "stars": 1267,
+      "language": "Python",
+      "created": "2026-02-19",
+      "updated": "2026-12-15",
+      "forks": 66,
+      "open_issues": 12,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 6388,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実装・対応状況は作者の説明。実装の独立検証は行っていない。現時点でテスト済みとされるのはMacBook Pro M3 Proのみで、他のApple Silicon Macでの互換性は保証されない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/davidd_ai/status/2124777198037168316"
+      ],
+      "fetched_at": "2026-12-27T09:59:36.796564+00:00",
+      "path": "entries/other/olvvier-apple-silicon-accelerometer.md",
+      "summary": "READMEによると、Apple Silicon MacBook内のIMUから加速度と角速度を読み取り、加速度・角速度のサンプル取得、タイムスタンプ付き読み取り、バックグラウンドコールバック、サンプルレート設定、記録・再生、重力除去やローパス／ハイパスフィルター、ピーク検出を行える。READMEは加速度・角速度の読み取",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "WolvenKit",
       "genre": "other",
       "url": "https://github.com/WolvenKit/WolvenKit",
@@ -281975,6 +282250,40 @@
       "summary": "READMEでは、APKをエミュレーターやVMなしで単一プロセス内に起動し、MacのウィンドウやLinux CIで実行する用途を案内しています。手動操作やスクリプト、adbによる操作、Compose・Espresso・UiAutomatorの計装テスト、ブラウザー共有、UI確認、記録と再生などを挙げています。機能と性能",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "liquid_glass_widgets — Liquid Glass風Flutterウィジェット",
+      "genre": "other",
+      "url": "https://github.com/sdegenaar/liquid_glass_widgets",
+      "repo": "sdegenaar/liquid_glass_widgets",
+      "license": "MIT",
+      "stars": 998,
+      "language": "Dart",
+      "created": "2025-12-12",
+      "updated": "2026-12-27",
+      "forks": 156,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 327586,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124790064777736493"
+      ],
+      "fetched_at": "2026-12-27T10:04:05.479795+00:00",
+      "path": "entries/other/sdegenaar-liquid_glass_widgets.md",
+      "summary": "Flutter向けのLiquid Glass風ウィジェットを提供する。READMEでは65以上のCupertinoウィジェット、GPUシェーダーによる屈折やぼかし、コントロールの融合、ポップオーバーなどを紹介している。対応プラットフォームとしてiOS、Android、macOS、Web、Windows、Linuxを挙げ",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -285260,6 +285569,42 @@
         "web-ui",
         "security",
         "data"
+      ]
+    },
+    {
+      "name": "DataCat",
+      "genre": "other",
+      "url": "https://github.com/replit/datacat",
+      "repo": "replit/datacat",
+      "license": "Apache-2.0",
+      "stars": 759,
+      "language": "TypeScript",
+      "created": "2026-11-17",
+      "updated": "2026-12-17",
+      "forks": 73,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 1463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124778730211934439"
+      ],
+      "fetched_at": "2026-12-27T09:49:58.082220+00:00",
+      "path": "entries/other/replit-datacat.md",
+      "summary": "メトリクスの探索・数式・ダッシュボード・ホストマップ、検索可能なログ・ライブテール・トレース相関、APMのサービス一覧・トレース表示・ウォーターフォール、メトリクス/ログ/トレースの監視とWebhookまたはSlack通知を備えるとREADMEに記載されています。データは自前のインフラに保存し、PostgreSQLを使",
+      "purposes": [
+        "ops",
+        "data",
+        "integration"
       ]
     },
     {
@@ -304577,6 +304922,40 @@
       ]
     },
     {
+      "name": "Game AI Kit",
+      "genre": "other",
+      "url": "https://github.com/boscocp/game-ai-kit",
+      "repo": "boscocp/game-ai-kit",
+      "stars": 32,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 8638,
+      "language": "GDScript",
+      "created": "2026-10-20",
+      "updated": "2026-11-12",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131698074036896250"
+      ],
+      "fetched_at": "2026-12-27T09:59:14.852422+00:00",
+      "path": "entries/other/boscocp-game-ai-kit.md",
+      "summary": "READMEには、minimax、Monte Carlo tree search、behavior tree、GOAP、A*、BFS、DFS、Dijkstra、steering、utility scoring、perception、squad coordinationなどの手法と、それらを使うデモが掲載されています。R",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "LLScenes",
       "genre": "other",
       "url": "https://github.com/lllab-org/llscenes",
@@ -307395,6 +307774,40 @@
       ]
     },
     {
+      "name": "Citadel Downhill",
+      "genre": "other",
+      "url": "https://github.com/SunkenInTime/citadel-downhill",
+      "repo": "SunkenInTime/citadel-downhill",
+      "license": "MIT",
+      "stars": 14,
+      "language": "TypeScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 2,
+      "commits_30d": 52,
+      "commit_cadence": "daily",
+      "commits_90d": 52,
+      "size_kb": 93931,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131705643946140046"
+      ],
+      "fetched_at": "2026-12-27T09:50:09.033346+00:00",
+      "path": "entries/other/sunkenintime-citadel-downhill.md",
+      "summary": "READMEでは、WebGPU対応ブラウザーで遊ぶダウンヒルバイクゲームとして紹介されています。レース、タイムアタック、ラインやトリックで採点するモード、地形が生成され続けるモード、編集可能な練習コースがあります。Sandboxでは練習地点や障害物を選び、パーツ・助走距離・サイズを変更して「Apply & ride」で",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DevReaper",
       "genre": "other",
       "url": "https://github.com/shy3130/devreaper",
@@ -308259,6 +308672,40 @@
       "summary": "細胞と核、腎臓と腫瘍など、入れ子構造の物体を2D画像・3Dボリュームで分割する。READMEによれば、各物体のマスクと子から親への対応を出力する。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Forxé Cozy Cabin",
+      "genre": "other",
+      "url": "https://github.com/QuantumTechCoder/forxmas-2026",
+      "repo": "QuantumTechCoder/forxmas-2026",
+      "license": "unknown",
+      "stars": 10,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 22313,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131698079719952399"
+      ],
+      "fetched_at": "2026-12-27T09:54:21.607566+00:00",
+      "path": "entries/other/quantumtechcoder-forxmas-2026.md",
+      "summary": "窓をクリックして雪・吹雪・晴れた夜空を切り替え、窓にカーソルを合わせてスクロールするとブラインドを上下できます。暖炉の点火切替、マグの湯気補充、ツリーの飾りの音再生も操作できます。暖炉の音、冬の風、ホリデー向けミュージックボックス、キーボード音はWeb Audio APIでリアルタイム生成するとREADMEに記載されて",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -340471,6 +340918,40 @@
       "fetched_at": "2026-12-23T22:27:45.853781+00:00",
       "path": "entries/tts-audio/agczsz-vst3-tse-cpu.md",
       "summary": "作者によると、Stream TSE Burst / Channel はマイク入力から指定話者を抽出する Windows x64 CPU 向け VST3 の構成を提供する。Wet、Output、Bypass を操作できる。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Voice Typing",
+      "genre": "tts-audio",
+      "url": "https://github.com/sk-guritech/voice-typing",
+      "repo": "sk-guritech/voice-typing",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Go",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 75,
+      "size_kb": 1402,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のモデル料金は2026年11月時点の確認値で、現在の料金は未確認。Linuxは仮想マイクと模擬応答での確認、Apple siliconはCIでの起動確認のみ。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GuriTech/status/2124777980304208031"
+      ],
+      "fetched_at": "2026-12-27T09:56:52.564550+00:00",
+      "path": "entries/tts-audio/sk-guritech-voice-typing.md",
+      "summary": "SonioxまたはOpenAIの音声認識を使い、録音終了後に文字起こし結果を入力欄へ送る。Page Downで録音を開始し、もう一度押すと入力する。",
       "purposes": [
         "tts-audio"
       ]
