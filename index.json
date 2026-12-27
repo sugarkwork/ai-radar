@@ -1,5 +1,5 @@
 {
-  "count": 12410,
+  "count": 12426,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47719,6 +47719,41 @@
       ]
     },
     {
+      "name": "ClawSec",
+      "genre": "agent-framework",
+      "url": "https://github.com/prompt-security/clawsec",
+      "repo": "prompt-security/clawsec",
+      "license": "AGPL-3.0",
+      "stars": 1149,
+      "language": "JavaScript",
+      "created": "2026-02-05",
+      "updated": "2026-12-27",
+      "forks": 113,
+      "open_issues": 36,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 25382,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明と手順に基づく登録。機能の実機動作や有効性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137035770028236807"
+      ],
+      "fetched_at": "2026-12-27T17:05:12.784922+00:00",
+      "path": "entries/agent-framework/prompt-security-clawsec.md",
+      "summary": "READMEによると、OpenClaw、NanoClaw、Hermes、Picoclaw向けのセキュリティスキルと署名済みアドバイザリ情報を提供する。フィードとチェックサムマニフェストの検証、インストール済みスキルとのリスク照合、リスク一致時のインストール停止と明示的な再確認、重要ファイルや設定の整合性・ドリフト確認、",
+      "purposes": [
+        "agent-framework",
+        "security"
+      ]
+    },
+    {
       "name": "Reformed Agent",
       "genre": "agent-framework",
       "url": "https://github.com/yungSNAT/reformed-agent",
@@ -80979,6 +81014,29 @@
       ]
     },
     {
+      "name": "Gemini 4 Neon + Nano Banana 3: The Full Design Playbook (Skills, DESIGN.md and Real Assets)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2130680308533952512",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の料金、モデル仕様、Googleの評価結果（ブラインド評価で67〜75%選好）および「4Kサイト」等の説明は、この記事内で独立検証されていない。手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131433690613907839"
+      ],
+      "fetched_at": "2026-12-27T17:18:14.780830+00:00",
+      "path": "articles/2026-12-09-author-gemini-4-neon-nano-banana-3-the-full-design-playbook-skills-design.md-and-real-a.md",
+      "purposes": [
+        "image-gen",
+        "assistant",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Gemini Decision 2: A frontier decision model",
       "genre": "article",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -82927,6 +82985,27 @@
       "purposes": [
         "coding-agent",
         "prompting"
+      ]
+    },
+    {
+      "name": "Guidance on likely to be accessed by children",
+      "genre": "article",
+      "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/childrens-online-privacy-code/likely-to-be-accessed-by-children",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ガイダンス本文の実用性や個別サービスへの適用結果は独立検証していない。対象事業者は本文に記載された要件と自身の状況を確認する必要がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:12:23.349183+00:00",
+      "path": "articles/2026-12-10-author-guidance-on-likely-to-be-accessed-by-children.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -98466,6 +98545,27 @@
       ]
     },
     {
+      "name": "Quest Diagnostics brings lab results, appointment scheduling to ChatGPT",
+      "genre": "article",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/quest-diagnostics-brings-lab-results-appointment-scheduling-to-chatgpt/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可否は米国の対象アカウント・サービス提供状況に依存する。OpenAIの案内ではHealthは医療診断・治療を目的とせず、医療を補助する機能とされる。記事に記載の機能を独立実測したものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:12:41.820248+00:00",
+      "path": "articles/2026-12-09-author-quest-diagnostics-brings-lab-results-appointment-scheduling-to-chatgpt.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
       "genre": "article",
       "url": "https://arxiv.org/abs/2406.10774",
@@ -100367,6 +100467,27 @@
       "path": "articles/2026-12-18-author-sat-solving-with-neural-cellular-automata.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "SBX AI警備をサンシャインシティ全体で本格運用：既設カメラ映像のAI・LLM解析",
+      "genre": "article",
+      "url": "https://www.softbankrobotics.com/jp/news/press/20261210a/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入実績・検知例・今後の効果は発表者側の説明。検知は異常や事故を確定せず、独立した性能評価や巡回工数削減の実績値はこの資料では確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:19:26.519787+00:00",
+      "path": "articles/2026-12-10-author-sbx-ai-ai-llm.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -106372,6 +106493,27 @@
         "agent",
         "3d-motion",
         "robotics"
+      ]
+    },
+    {
+      "name": "UniCredit、ElevenLabs AIエージェントで銀行アプリ内の音声・チャット対応",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/unicredit",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成果値や安全性・規制準拠に関する記述はElevenLabsの記事および引用されたUniCredit関係者の説明であり、独立した検証結果としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:19:14.392809+00:00",
+      "path": "articles/2026-12-11-author-unicredit-elevenlabs-ai.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -118631,6 +118773,30 @@
       "name": "設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-08-setsubi-tenken-app-qr-kurage-tenken.html",
+      "pricing": "paid",
+      "pricing_detail": "記事で紹介するKurage 点検の販売ページには、ソフトウェア一式の買い切り価格として220,000円（税込）と記載。これは記事自体の料金ではない。記事には別途、任意の有料カスタマイズや顧問契約も案内されている。",
+      "signup_required": "記事の閲覧に登録は不要。紹介されている有料商品を購入する場合の購入手続き・アカウント要件は、記事からは確認できない。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年12月8日付。作者は関連商品の配布ページでプロトタイプとし、サーバー環境によっては動かない可能性があると説明している。記事中の機能・効果や利用条件は作者の記述として扱い、実用性・再現性は独立確認していない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2131394765807849956"
+      ],
+      "fetched_at": "2026-12-27T17:06:39Z",
+      "path": "links/article/exbridge.jp-qr-kurage.md",
+      "summary": "設備に貼ったQRコードをスマートフォンで読み取り、該当設備の点検表を開いて点検結果を記録する方法を紹介する記事。紙の点検表で起きる記録回収や転記の手間、点検漏れや不良の発見遅れを減らす用途として、作者がKurage 点検を説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-08-setsubi-tenken-app-qr-kurage-tenken.html",
       "published": "2026-12-08",
       "flags": [
         "unverified"
@@ -118820,6 +118986,51 @@
       "purposes": [
         "finance-quant",
         "learning"
+      ]
+    },
+    {
+      "name": "豪州のChildren’s Online Privacy CodeがAIチャットボットを含む子ども向けオンラインサービスに新たなプライバシー要件",
+      "genre": "article",
+      "url": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はOAICによる制度の説明。個別サービスへの適用範囲や例外は、Code本文およびOAICの適用ガイダンスで確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:12:11.592012+00:00",
+      "path": "articles/2026-12-10-author-children-s-online-privacy-code-ai.md",
+      "purposes": [
+        "language",
+        "security",
+        "learning"
+      ]
+    },
+    {
+      "name": "豪州政府、子どものオンラインプライバシーコード登録を発表",
+      "genre": "article",
+      "url": "https://ministers.ag.gov.au/media-centre/albanese-government-raises-bar-childrens-online-privacy-10-12-2026",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "政府発表時点の説明。実際の適用範囲や運用状況は、コード本文および施行後の情報で確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:12:32.697728+00:00",
+      "path": "articles/2026-12-10-author-ed42d683.md",
+      "purposes": [
+        "security",
+        "language"
       ]
     },
     {
@@ -136255,6 +136466,42 @@
       ]
     },
     {
+      "name": "Sno Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/sno-ai/agent-skills",
+      "repo": "sno-ai/agent-skills",
+      "license": "Apache-2.0",
+      "stars": 890,
+      "language": "Shell",
+      "created": "2026-10-01",
+      "updated": "2026-12-27",
+      "forks": 665,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2921,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、作業完了を実行記録で確認する機能はplに紐づけて説明されています。また、一部スキルはSno Stationのプログラムが必要とされていますが、各スキルの必要条件の詳細は添付READMEだけでは確定できません。効果に関する記述は作者による説明で、独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137035770028236807"
+      ],
+      "fetched_at": "2026-12-27T17:05:28.736380+00:00",
+      "path": "entries/coding-agent/sno-ai-agent-skills.md",
+      "summary": "Claude Code、Codex、Antigravity、Grok Build、OpenCode、Hermes Agent向けのスキル集。READMEでは、別ベンダーのAIによるコードレビュー、変更の簡素化、利用上限に達する前の別エージェントへの引き継ぎなどを案内しています。作業完了を記録された実行で確認する機能は、",
+      "purposes": [
+        "coding-agent",
+        "agent-framework",
+        "development"
+      ]
+    },
+    {
       "name": "claude-motion-design",
       "genre": "coding-agent",
       "url": "https://github.com/howseen-ai/claude-motion-design",
@@ -150445,6 +150692,40 @@
       "purposes": [
         "coding-agent",
         "system"
+      ]
+    },
+    {
+      "name": "Drexpactor",
+      "genre": "coding-agent",
+      "url": "https://github.com/nace-ai/drexpactor",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の評価値・費用・処理時間は作者の評価報告で、独立した再測定は未確認。新規アカウントの $5 クレジットに関する条件も、提示されたREADME範囲では詳細不明。",
+      "repo": "nace-ai/drexpactor",
+      "stars": 52,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 23736,
+      "language": "TypeScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 86,
+      "commits_90d": 86,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137035770028236807"
+      ],
+      "fetched_at": "2026-12-27T17:04:55.259305+00:00",
+      "path": "entries/coding-agent/nace-ai-drexpactor.md",
+      "summary": "READMEによると、Drexpactorはコーディングエージェントの会話履歴を、必要な部分は原文のまま保持し、要旨で足りる部分は短縮、不要なツール呼び出しは除去して設定したサイズに収める。削除・短縮した履歴はディスク上のアーカイブに残り、エージェントが recall で質問すると関連箇所を取得する。pi、OpenCo",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -168515,6 +168796,42 @@
       "summary": "真偽・選択・段階スコアの判定を質問単位で評価する。設定した指標に基づき、自動判定に使えるか、高信頼の回答だけ採用するか、順位付けにとどめるかを判断できる。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "GameDojo",
+      "genre": "eval",
+      "url": "https://github.com/THUSI-Lab/GameDojo",
+      "repo": "THUSI-Lab/GameDojo",
+      "license": "unknown",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-12-18",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 217,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードは非商用の科学研究向けライセンス。ゲーム本体と知的財産は各権利者に属する。全環境バンドルはGitHubチェックアウトに含まれず、README記載のHugging Faceデータセットから取得する。環境ごとの追加条件や必要な計算資源はREADMEの範囲では確定できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131396084962361473"
+      ],
+      "fetched_at": "2026-12-27T17:17:18.376695+00:00",
+      "path": "entries/eval/thusi-lab-gamedojo.md",
+      "summary": "20ゲーム環境の120ボス戦を対象に、対話エージェントを評価できる。computer-useとsemantic actionのインターフェース、および推論中もゲームが進むreal-timeと、推論中に時間を止めるtime-pausedの実行方式を備える。README記載の公開データセットは44,509エピソード、合計6",
+      "purposes": [
+        "eval",
+        "agent",
+        "training"
       ]
     },
     {
@@ -199029,6 +199346,39 @@
         "assets",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "MingCute Icons",
+      "genre": "link-asset",
+      "url": "https://github.com/mingcute-design/mingcute-icons",
+      "repo": "mingcute-design/mingcute-icons",
+      "license": "Apache-2.0",
+      "stars": 1674,
+      "language": "JavaScript",
+      "created": "2021-07-06",
+      "updated": "2026-11-05",
+      "forks": 61,
+      "open_issues": 58,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 36420,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2131433690613907839"
+      ],
+      "fetched_at": "2026-12-27T17:16:01.148364+00:00",
+      "path": "entries/link-asset/mingcute-design-mingcute-icons.md",
+      "summary": "Core RegularとCore Filledの2スタイルで、合計2,263種のアイコンを利用できます。React、Vue、React Native、Svelte、SolidJS、Vanilla JavaScript、Web Components向けパッケージのほか、単体SVG、WOFF2アイコンフォント、フレームワ",
+      "purposes": [
+        "assets",
+        "graphics"
       ]
     },
     {
@@ -229638,6 +229988,43 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Gemini Web Bridge",
+      "genre": "model-serving",
+      "url": "https://github.com/TKY-27/gemini-web-bridge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはEducational Purposes Onlyと表示しています。GoogleアカウントのセッションCookieを使う手順があり、READMEはCookieがアカウントへのアクセス権を与えると説明しています。登録・API呼び出しや実機検証は行っていません。",
+      "repo": "TKY-27/gemini-web-bridge",
+      "stars": 192,
+      "forks": 13,
+      "open_issues": 0,
+      "size_kb": 4867,
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137035770028236807"
+      ],
+      "fetched_at": "2026-12-27T17:05:29.472741+00:00",
+      "path": "entries/model-serving/tky-27-gemini-web-bridge.md",
+      "summary": "ローカルのOpenAI互換バックエンドを介して、Gemini WebモデルをPi、DeepSeek Harness、Hermes、Codex CLI、OpenCode 2.x、Mistral Vibe、Aiderなどから利用するためのゲートウェイです。READMEには、組み込みLocal AgentおよびMCPサーバー",
+      "purposes": [
+        "model-serving",
+        "coding-agent",
+        "mcp-server",
+        "hardware"
       ]
     },
     {
@@ -334695,6 +335082,27 @@
       ]
     },
     {
+      "name": "Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area",
+      "genre": "other",
+      "url": "https://teslanorth.com/2026/12/10/tesla-confirms-5-cybercab-rides-across-its-miami-service-area/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "5ドル運賃と提供状況は記事公開時点の情報で、Teslaは運賃の終了時期を示していない。記事が引用するTesla RobotaxiのX投稿は取得できず、Tesla側の一次投稿は独立確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131410374578614677"
+      ],
+      "fetched_at": "2026-12-27T17:12:02.580534+00:00",
+      "path": "articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ThinkingCap: Qwen 4 35B-A3B GGUF",
       "genre": "other",
       "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
@@ -346291,6 +346699,41 @@
       "purposes": [
         "rag",
         "business"
+      ]
+    },
+    {
+      "name": "ClawMem",
+      "genre": "rag",
+      "url": "https://github.com/yoloshii/ClawMem",
+      "repo": "yoloshii/ClawMem",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-02-06",
+      "updated": "2026-12-24",
+      "commit_cadence": "weekly",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・効果の説明は作者の記述で、独立した実機検証ではない。提供されたREADME本文は末尾が途中で切れているため、記載のない詳細は確認できない。",
+      "stars": 216,
+      "forks": 41,
+      "open_issues": 14,
+      "size_kb": 14112,
+      "commits_30d": 5,
+      "commits_90d": 34,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137035770028236807"
+      ],
+      "fetched_at": "2026-12-27T17:05:19.544355+00:00",
+      "path": "entries/rag/yoloshii-clawmem.md",
+      "summary": "READMEによると、Markdownノートやプロジェクト資料をAIコーディングエージェント向けの永続記憶として検索し、プロンプトごとの関連情報提示、セッション開始時の情報整理、会話履歴からの情報抽出、引き継ぎ生成などを行う。検索はBM25、ベクトル検索、相互ランク融合、クエリ拡張、クロスエンコーダー再ランキングを組み",
+      "purposes": [
+        "rag",
+        "coding-agent"
       ]
     },
     {
