@@ -1,5 +1,5 @@
 {
-  "count": 12039,
+  "count": 12050,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25165,6 +25165,41 @@
       "summary": "公式READMEによると、WebGL2とCanvas2Dを使ったLive2D風キャラクター表示、頭部の2.5Dパララックスや髪のメッシュ変形、12種類の表情、マウス操作、ローカルMediaPipeによる顔トラッキングを備える。OBS向けに背景透過の独立オーバーレイを用意し、Studio画面と同期する。キャラクターはPN",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Stained Glass Game VFX",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamtechartist/stained-glass-game-vfx",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ホール生成スクリプトの実行に必要なBlenderのバージョンや条件はREADMEに記載されていない。",
+      "repo": "iamtechartist/stained-glass-game-vfx",
+      "stars": 11,
+      "forks": 8,
+      "open_issues": 1,
+      "size_kb": 6449,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131622579458736239"
+      ],
+      "fetched_at": "2026-12-27T11:52:42.462580+00:00",
+      "path": "entries/3d-motion/iamtechartist-stained-glass-game-vfx.md",
+      "summary": "READMEによると、ブラウザー上で動く15秒ループの魔法戦闘VFXを、停止・シーク・4分の1速度で再生できる。シェーダー、リグ付きキャラクター2体とアニメーションクリップ、ゴシック様式のホール、JavaScriptで合成したサウンドをリポジトリに収録。ホールは blender/make_hall_kit.py から ",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -83214,6 +83249,29 @@
       "purposes": [
         "rag",
         "science"
+      ]
+    },
+    {
+      "name": "Introducing Familiar-1: Converting text LLMs to duplex models without compromising intelligence",
+      "genre": "article",
+      "url": "https://familiar.io/blog/introducing-familiar-1",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークと通話評価は記事に記載されたFamiliar側の結果で、独立再現は未確認。記事は評価条件と限界（ベンチマークごとの誤差幅、通話試験の条件など）も記載しているため、比較結果を一般的な優位性として断定しない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131615029686411546"
+      ],
+      "fetched_at": "2026-12-27T12:02:24.177417+00:00",
+      "path": "articles/2026-12-08-author-introducing-familiar-1-converting-text-llms-to-duplex-models-without-compromisin.md",
+      "purposes": [
+        "language",
+        "tts-audio",
+        "eval"
       ]
     },
     {
@@ -161074,6 +161132,40 @@
       ]
     },
     {
+      "name": "rea-games",
+      "genre": "eval",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "repo": "erkamyaman/rea-games",
+      "license": "MIT",
+      "stars": 952,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-27",
+      "forks": 199,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 52706,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検証実績と対応ポートの記述はリポジトリREADMEによる。独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131615027337506867"
+      ],
+      "fetched_at": "2026-12-27T11:59:07.321554+00:00",
+      "path": "entries/eval/erkamyaman-rea-games.md",
+      "summary": "元ゲームを変更せずに実行し、入力・各ステップ後の状態・乱数列を記録する。記録から作成したGAME.mdの挙動仕様に沿って別エンジンで再実装し、各記録状態と乱数利用が一致するか検証する。最初に見つかった差分をパス付きで表示する。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "EasyJailbreak",
       "genre": "eval",
       "url": "https://github.com/EasyJailbreak/EasyJailbreak",
@@ -199622,6 +199714,30 @@
       ]
     },
     {
+      "name": "人间防骗指南",
+      "genre": "link-inspiration",
+      "url": "https://qerssd.github.io/HowToAvoidScams/",
+      "pricing": "free",
+      "pricing_detail": "オンライン閲覧と案内されているPDF・EPUB・Anki等の利用に料金表示は確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は中国語。掲載内容の正確性や、紹介された防犯策の実用性は独立検証していない。サイトのREADMEは本文が口播稿由来で、分篇・構造付与を行ったと説明し、タグは個別事案の法的認定を意味しないとしている。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124841082546721215"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-inspiration/qerssd.github.io.md",
+      "summary": "詐欺の手口と注意点を中国語で調べるためのオンライン知識集。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
       "name": "投胎模拟器「中国版」",
       "genre": "link-inspiration",
       "url": "https://toutai.cc/",
@@ -212468,6 +212584,42 @@
         "agent",
         "3d-motion",
         "documents"
+      ]
+    },
+    {
+      "name": "xo",
+      "genre": "mcp-server",
+      "url": "https://github.com/xibbon/xo",
+      "repo": "xibbon/xo",
+      "license": "MIT",
+      "stars": 36,
+      "language": "C++",
+      "created": "2026-12-02",
+      "updated": "2026-12-09",
+      "forks": 2,
+      "open_issues": 5,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 2255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの抜粋が途中で終わっているため、後半の仕様は未確認。実機での動作は未検証。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131622891284533382"
+      ],
+      "fetched_at": "2026-12-27T11:52:36.346260+00:00",
+      "path": "entries/mcp-server/xibbon-xo.md",
+      "summary": "READMEによると、xoは実行中のGodotエディターへJSON-RPCで要求を送り、エディターの状態確認、シーン・ノード・スクリプトの操作、ゲーム実行やテストを行うCLIです。組み込みQuickJS-ngのCode-Mode MCPサーバーは、検索用のxo_search、実行時に読み取り専用を強制するxo_insp",
+      "purposes": [
+        "mcp-server",
+        "game",
+        "hardware"
       ]
     },
     {
@@ -226722,6 +226874,41 @@
         "model-serving",
         "language",
         "hardware"
+      ]
+    },
+    {
+      "name": "moe-expert-forecast",
+      "genre": "model-serving",
+      "url": "https://github.com/grdi1/moe-expert-forecast",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実機速度・キャッシュヒット率は作者による報告で、独立検証は未確認。記載の構成ではQwen3.8-Flash-Nextと特定環境を使用し、別モデルは個別の記録・学習、別マシンは転送パラメーターの調整が必要。出力品質は測定されていない。ループ型モデルへの効果は未検証の予想。",
+      "repo": "grdi1/moe-expert-forecast",
+      "stars": 11,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 17688,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137076632787796129"
+      ],
+      "fetched_at": "2026-12-27T12:00:52.507728+00:00",
+      "path": "entries/model-serving/grdi1-moe-expert-forecast.md",
+      "summary": "MoEモデルで次に必要となるexpertを予測し、GPUへ事前転送するための予測器、学習コード、swap制御、キャッシュシミュレーターを提供する。READMEでは、作者の実機測定として、調整済みの既存キャッシュ規則に対し推論速度が約8%向上したと報告している。これは作者の測定結果であり、独立検証ではない。",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -243063,6 +243250,40 @@
       "summary": "Webサーバー、ロードバランサー、リバースプロキシ、APIゲートウェイ、コンテンツキャッシュとして利用できる。機能はモジュールで構成され、静的または動的モジュールとして組み込める。",
       "purposes": [
         "integration"
+      ]
+    },
+    {
+      "name": "OWASP Cheat Sheet Series",
+      "genre": "other",
+      "url": "https://github.com/OWASP/CheatSheetSeries",
+      "repo": "OWASP/CheatSheetSeries",
+      "stars": 34658,
+      "forks": 4870,
+      "open_issues": 28,
+      "size_kb": 3177298,
+      "language": "JavaScript",
+      "created": "2018-12-21",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "CC-BY-SA-4.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131641449523400874"
+      ],
+      "fetched_at": "2026-12-27T11:54:31.702922+00:00",
+      "path": "entries/other/owasp-cheatsheetseries.md",
+      "summary": "アプリケーションを安全にするためのセキュリティ実践をまとめたOWASP Cheat Sheet Series。READMEは、チートシートの参照先として公式サイトを案内している。",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -278902,6 +279123,41 @@
       ]
     },
     {
+      "name": "30u30: Master Ilya's 30 Foundational AI Papers in 30 Days",
+      "genre": "other",
+      "url": "https://github.com/Ojhaharsh/30u30",
+      "repo": "Ojhaharsh/30u30",
+      "license": "unknown",
+      "stars": 1790,
+      "language": "Python",
+      "created": "2026-01-19",
+      "updated": "2026-02-19",
+      "forks": 244,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3055,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「100% Free」は配布・利用条件の詳細を示すものではない。ライセンス表示はCC BY-NC-ND 4.0。CPUで数分で実行できるという投稿者の説明は、READMEの提示範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124843406430232817"
+      ],
+      "fetched_at": "2026-12-27T12:01:54.864294+00:00",
+      "path": "entries/other/ojhaharsh-30u30.md",
+      "summary": "READMEによると、AIの基礎論文30本を1日1本ずつ学ぶ構成で、各論文にゼロからの実装、詳細ノート、解答付き演習、可視化を用意。例として、Day 1はNumPyによる文字単位RNN、Day 2は4ゲートLSTM、Day 13はTransformerの実装演習を掲載。READMEは全ユニット完了と説明している。",
+      "purposes": [
+        "data",
+        "model-design"
+      ]
+    },
+    {
       "name": "Seal Plus",
       "genre": "other",
       "url": "https://github.com/MaheshTechnicals/Sealplus",
@@ -286771,6 +287027,40 @@
       "summary": "公式READMEによると、PyMeshLabはPythonからMeshLabのフィルターを利用し、3D三角形メッシュを処理できる。READMEにはメッシュの読み込み、凸包フィルターの適用、保存の例がある。投稿にある「多数の部品を一体化する」効果はREADMEで確認できない。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "MapSynth",
+      "genre": "other",
+      "url": "https://github.com/xirtus/Mapsynth",
+      "repo": "xirtus/Mapsynth",
+      "license": "MPL-2.0",
+      "stars": 1008,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "updated": "2026-12-27",
+      "forks": 56,
+      "open_issues": 0,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 27903,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成時間やスキャンとの類似度はREADME内の作者報告で、独立検証は未確認。READMEは近距離では bark・grass・rock の形状が合成的に見えると記載している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136956472177103136"
+      ],
+      "fetched_at": "2026-12-27T11:57:04.816475+00:00",
+      "path": "entries/other/xirtus-mapsynth.md",
+      "summary": "表面の形成過程をシミュレートして、albedo、OpenGL normal、roughness、height のマップを生成するRust製ツール。READMEにはbark、岩、森林床などの生成例、プリセット利用、スキャン画像からのプリセットフィット手順がある。生成マップはPoly Havenのスキャン素材に似たファイル",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -298495,6 +298785,41 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "cs2.c",
+      "genre": "other",
+      "url": "https://github.com/Infatoshi/cs2.c",
+      "repo": "Infatoshi/cs2.c",
+      "license": "MIT",
+      "stars": 295,
+      "language": "Cuda",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 30,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 9947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値や機能は作者側の説明で、独立した実測・動作確認は未確認です。実機での再現性も未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131627807818338542"
+      ],
+      "fetched_at": "2026-12-27T12:03:28.173245+00:00",
+      "path": "entries/other/infatoshi-cs2.c.md",
+      "summary": "READMEによると、NVIDIA GPU向けのCS2エンジンとレイトレーサーを実装し、7つのActive Dutyマップ、492個の3Dモデル、移動・戦闘・手榴弾の物理、GPU上のボーンスキニング、CUDAおよびOptiX 9の描画経路を備えるとされています。これらの機能・性能はREADME記載の作者側の説明で、独立",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -331604,6 +331929,34 @@
         "prompting",
         "web-ui",
         "assistant"
+      ]
+    },
+    {
+      "name": "Gemma-4-31B-JP-VanillaChan-v3",
+      "genre": "prompt-design",
+      "url": "https://huggingface.co/musashi2026/Gemma-4-31B-JP-VanillaChan-v3",
+      "model": "musashi2026/Gemma-4-31B-JP-VanillaChan-v3",
+      "license": "apache-2.0",
+      "downloads": 273,
+      "likes": 5,
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載したベンチマーク値は配布者のBF16評価で、独立検証ではない。JMMLUは82.99%から82.88%だが、JNLIは82.83%から80.16%へ低下しており、知識や能力が一律に維持されるとは言えない。日本語・英語以外の言語は、配布者による語彙削減の説明上、トークン効率や品質が低下する可能性がある。画像入力は調整後の動作確認対象外。12GB/16GB向けGGUFは別リポジトリで、このBF16配布物の収録物ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131615781016203756"
+      ],
+      "fetched_at": "2026-12-27T11:59:09Z",
+      "path": "models/prompt-design/musashi2026-gemma-4-31b-jp-vanillachan-v3.md",
+      "summary": "配布者は、Gemma 4 31Bをベースに日本語・英語中心へ語彙を整理し、日本語の創作・ロールプレイで起こる過剰拒否や指定外の役割語を抑える方向に調整したBF16モデルと説明している。システムプロンプトやキャラクターLoRAで口調・性格を加える素体として想定。配布者掲載のBF16比較では、日本語ハードプロンプトの拒否が",
+      "purposes": [
+        "prompting",
+        "web-ui"
       ]
     },
     {
