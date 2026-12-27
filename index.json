@@ -1,5 +1,5 @@
 {
-  "count": 11896,
+  "count": 11943,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4395,6 +4395,42 @@
         "3d-motion",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "Dexbotic",
+      "genre": "3d-motion",
+      "url": "https://github.com/dexmal/dexbotic",
+      "repo": "dexmal/dexbotic",
+      "license": "MIT",
+      "stars": 2973,
+      "language": "Python",
+      "created": "2025-10-17",
+      "updated": "2026-11-11",
+      "forks": 247,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 35075,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが示す推奨環境はUbuntu 20.04/22.04、学習はGPU 8基推奨、展開は1基。README記載のベンチマーク値はプロジェクト側の報告であり、独立検証済みの結果ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131679273589367159"
+      ],
+      "fetched_at": "2026-12-27T10:48:44.021987+00:00",
+      "path": "entries/3d-motion/dexmal-dexbotic.md",
+      "summary": "PyTorch上でVLAモデルの事前学習、ファインチューニング、推論、評価を行うための開発ツールボックス。READMEではπ0、CogACT、OFT、MemVLAなどを挙げ、UR5、Franka、ALOHA向けの統一データ形式と展開スクリプトを説明している。",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "development"
       ]
     },
     {
@@ -18641,6 +18677,40 @@
       ]
     },
     {
+      "name": "procgen-hy4",
+      "genre": "3d-motion",
+      "url": "https://github.com/wrong-nebula/procgen-hy4",
+      "repo": "wrong-nebula/procgen-hy4",
+      "license": "MIT",
+      "stars": 65,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 6896,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のHy4 Flashによる比較・費用・判定結果は配布者の報告で、独立実測ではない。掲載された4例はいずれも、後から追加された厳しいkit_harnessのintersections gateを通過していない。実機での動作は未検証。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2124812096340975902"
+      ],
+      "fetched_at": "2026-12-27T10:48:08.166765+00:00",
+      "path": "entries/3d-motion/wrong-nebula-procgen-hy4.md",
+      "summary": "Pythonのkit builderからパラメトリックな3Dキット形状を作成し、C++20コアのpgmで形状チェック、制御値の範囲検査、パーツ接触監査、レンダリングを行う。READMEには、lathe、curve+tube、loft、sweep、ブーリアン、ベベル、Chaikin subdivisionなどのプリミティ",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Maya Scene IO",
       "genre": "3d-motion",
       "url": "https://github.com/MenuuTUX/maya-scene-io",
@@ -19303,6 +19373,42 @@
       "summary": "公式READMEは、OpenEmberをデスクトップ向けのリアルタイム煙・炎シミュレーターと説明しています。エミッター、力、マスク、コライダー、シミュレーション、レンダーなどのノードをグラフで接続し、入力中にビューポートを更新するとしています。PNG連番、フリップブック、GIF、MP4、EXR画像、VDBボリュームへの",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "aigccat",
+      "genre": "3d-motion",
+      "url": "https://github.com/RainNameless/aigccat",
+      "repo": "RainNameless/aigccat",
+      "license": "Apache-2.0",
+      "stars": 53,
+      "language": "JavaScript",
+      "created": "2026-09-16",
+      "updated": "2026-09-21",
+      "forks": 5,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 200452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、Tripo APIは実環境で未検収、Meshy・Rodin/Hyper3D・Hunyuan3D・Hi3Dも実検収未完了。Studioの自由プロンプト動作と任意形状のリギングは未対応で、AIテクスチャ機能は上流の継続失敗により入口が無効。READMEに記載された初期ログイン情報は admin / aigccat。公開環境では変更が必要とREADMEが案内している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131690536931098969"
+      ],
+      "fetched_at": "2026-12-27T10:45:17.970698+00:00",
+      "path": "entries/3d-motion/rainnameless-aigccat.md",
+      "summary": "自前の環境に配置して使うAI 3Dアセット制作・管理パイプライン。READMEには、テキスト、単一画像、複数視点、バッチ入力によるモデル生成、アセットの版管理・検証、減面、リトポロジー、四角形ポリゴン化、分割、UV展開、材質調整、拡大、リギング、アニメーション、変換が記載されている。GLB構造検証、複数視点のQAレンダ",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "animation"
       ]
     },
     {
@@ -24853,6 +24959,40 @@
         "3d-motion",
         "agent",
         "animation"
+      ]
+    },
+    {
+      "name": "Brick World",
+      "genre": "3d-motion",
+      "url": "https://github.com/StarKnightt/brick-world",
+      "repo": "StarKnightt/brick-world",
+      "license": "MIT",
+      "language": "HTML",
+      "created": "2026-12-07",
+      "updated": "2026-12-08",
+      "archived": false,
+      "stars": 10,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 11388,
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131682979294642541"
+      ],
+      "fetched_at": "2026-12-27T10:39:56.860026+00:00",
+      "path": "entries/3d-motion/starknightt-brick-world.md",
+      "summary": "ブラウザーで、組み上がっていくレンガ風の街を車で走行したり、9種類のカメラツアーで鑑賞したりできます。READMEでは、約46,000個のパーツ、16軒の家、列車、車、船などを収録し、パーツや人物、音をコードで生成すると説明しています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -55560,6 +55700,38 @@
       ]
     },
     {
+      "name": "CYMONIA",
+      "genre": "agent-framework",
+      "url": "https://github.com/SignalLayerLabs/CYMONIA",
+      "repo": "SignalLayerLabs/CYMONIA",
+      "license": "MIT",
+      "stars": 16,
+      "language": "JavaScript",
+      "created": "2026-09-11",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36504,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131685317631492152"
+      ],
+      "fetched_at": "2026-12-27T10:37:51.213970+00:00",
+      "path": "entries/agent-framework/signallayerlabs-cymonia.md",
+      "summary": "READMEでは、AI住民が学習、避難場所の建設、JavaScriptによるシミュレーション変更を行う人工文明シミュレーションと説明されています。世界の状態はCloudflare Durable Objectが進行・保存し、PixiJS製Observerがチェックポイントを表示する構成です。ブラウザーを閉じても世界が継",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "PerfAgent",
       "genre": "agent-framework",
       "url": "https://github.com/MothCyan/PerfAgent-Unity",
@@ -59706,6 +59878,40 @@
       ]
     },
     {
+      "name": "NemesIIS (CVE-2026-142748) Technical White Paper",
+      "genre": "article",
+      "url": "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
+      "repo": "Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
+      "license": "unknown",
+      "stars": 2,
+      "language": "unknown",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEの影響範囲、実際の悪用状況、パッチ情報、ラボでの再現結果はREADMEの記述のみで、参照されたアドバイザリやPDF本文をこの確認では読めていない。READMEの防御手順も実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2131684443731722504"
+      ],
+      "fetched_at": "2026-12-27T10:44:48.033113+00:00",
+      "path": "entries/article/continuum-ai-corp-nemesiis-cve-2026-142748-technical-white-paper.md",
+      "summary": "READMEは、Classic ASP.NETの脆弱性に関する技術分析と、防御側の検知・修復・インシデント対応の確認項目を案内している。",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2113248494232170760",
@@ -60050,6 +60256,27 @@
       "path": "articles/2026-11-10-author-21-x.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "2D半導体メモリの研究成果と企業の事業計画を紹介する記事",
+      "genre": "article",
+      "url": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の約1/100の書き込みエネルギー、55nmプロセス、容量拡大・量産時期などは企業側の評価や計画として紹介されており、商用製品での性能・歩留まり・信頼性・コストは確認できない。記事中のNature論文2件は今回本文を取得できず、記載内容の独立照合はできていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131678751121687021"
+      ],
+      "fetched_at": "2026-12-27T10:48:36.994058+00:00",
+      "path": "articles/2026-12-11-author-2d.md",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -66747,6 +66974,27 @@
       ],
       "fetched_at": "2026-12-25T04:02:15.922474+00:00",
       "path": "articles/2026-12-22-author-bittorrent-brings-neo-to-windows-as-it-celebrates-25-years-of-peer-to-peer-file.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BitTorrent Ushers in Next-Gen Web3 Infrastructure with Strategic Rebrand and Inaugural BTT Burn",
+      "genre": "article",
+      "url": "https://www.globenewswire.com/news-release/2026/10/18/3382943/0/en/bittorrent-ushers-in-next-gen-web3-infrastructure-with-strategic-rebrand-and-inaugural-btt-burn.html",
+      "published": "2026-10-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "初回バーン数量はニュースリリースが21,621,611,570,729.6 BTTとする一方、BitTorrent公式ホワイトペーパーは21,621,611,510,729.6 BTTとしており不一致。今回、取引ハッシュを独立したチェーン資料で検証していないため数量・評価額の正確性は未確認。価格上昇や価値向上に関する記述は発行者の主張であり、将来の価格を示すものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131687478599753973"
+      ],
+      "fetched_at": "2026-12-27T10:45:04.684469+00:00",
+      "path": "articles/2026-10-18-author-bittorrent-ushers-in-next-gen-web3-infrastructure-with-strategic-rebrand-and-ina.md",
       "purposes": [
         "unclassified"
       ]
@@ -79006,6 +79254,25 @@
       ]
     },
     {
+      "name": "Grok BotとObsidianでノートを記憶として使う手順",
+      "genre": "article",
+      "url": "https://x.com/alucardiox/status/2124146521595650385",
+      "published": "2026-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124790193408381377"
+      ],
+      "fetched_at": "2026-12-27T10:48:40.444204+00:00",
+      "path": "articles/2026-11-21-author-grok-bot-obsidian.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Grok Botによる誤削除を受けた対策会議と、AIエージェントの削除事故対策",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2116378929284215036",
@@ -80813,6 +81080,29 @@
       "path": "articles/2007-02-07-author-how-to-write-dialogue.md",
       "purposes": [
         "writing"
+      ]
+    },
+    {
+      "name": "How two people and a team of AI agents made Take One: The Last Cut in four days",
+      "genre": "article",
+      "url": "https://bokostudio.itch.io/take-one-the-last-cut/devlog/1781948/how-two-people-and-a-team-of-ai-agents-made-take-one-the-last-cut-in-four-days",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術上の出来事・数値・手法は記事著者の報告であり、独立検証は未実施。記録方法は記事に記載されているが、手順や結果の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124807167140368567"
+      ],
+      "fetched_at": "2026-12-27T10:37:35.076615+00:00",
+      "path": "articles/2026-11-15-author-how-two-people-and-a-team-of-ai-agents-made-take-one-the-last-cut-in-four-days.md",
+      "purposes": [
+        "game",
+        "coding-agent",
+        "mcp-server"
       ]
     },
     {
@@ -94104,6 +94394,29 @@
       ]
     },
     {
+      "name": "Qwen4-35b: enable_thinking `false` is honestly underrated",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhsl55/qwen435b_enable_thinking_false_is_honestly/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作業時間が50–75%短縮したという数値とベンチマーク値は投稿者の記述で、独立検証されていない。ベンチマーク値の対応関係も投稿本文だけでは明確でない。公式資料は切替機能を説明しているが、この投稿の速度・品質上の効果を裏付けてはいない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131676309759656139"
+      ],
+      "fetched_at": "2026-12-27T10:48:50.637218+00:00",
+      "path": "articles/2026-12-11-author-qwen4-35b-enable_thinking-false-is-honestly-underrated.md",
+      "purposes": [
+        "language",
+        "web-ui",
+        "ops"
+      ]
+    },
+    {
       "name": "Qwen4-Max now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
@@ -98087,6 +98400,27 @@
       "path": "articles/2026-11-19-author-streaming-aaa-streaming-aaa-game-video-generation-at-high-resolution-high-frame.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Strengthening our defenses against distillation attacks",
+      "genre": "article",
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "published": "2026-10-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の数値、検知・アカウント停止件数、誤検知率はいずれもAnthropicによる報告で、独立検証は確認できていない。同社は高度かつ継続的な回避試行への耐性をまだ確認しておらず、効果がどの程度続くかも不明としている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2124811842409415163"
+      ],
+      "fetched_at": "2026-12-27T10:47:01.777427+00:00",
+      "path": "articles/2026-10-12-author-strengthening-our-defenses-against-distillation-attacks.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -127069,6 +127403,40 @@
       ]
     },
     {
+      "name": "Spec Kitty",
+      "genre": "coding-agent",
+      "url": "https://github.com/open-kitty/spec-kitty",
+      "repo": "open-kitty/spec-kitty",
+      "license": "MIT",
+      "stars": 1800,
+      "language": "Python",
+      "created": "2025-10-09",
+      "updated": "2026-12-27",
+      "forks": 214,
+      "open_issues": 666,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 363735,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmainが4.xのリリース候補系列で、4.0.0の安定版公開は未完了と記載。通常のバージョン指定なしのインストールは最新安定版を選び、4.xのconsolidateコマンドを含まない3.xになる場合がある。実機での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131695705391788350"
+      ],
+      "fetched_at": "2026-12-27T10:39:09.600119+00:00",
+      "path": "entries/coding-agent/open-kitty-spec-kitty.md",
+      "summary": "仕様・計画・タスクを作成し、作業パッケージの状態や受け入れ基準、レビュー、承認、マージをリポジトリ内で管理する。AIコーディングエージェントに作業を割り当て、git worktreeで実装を分離して並行作業できる。READMEはClaude Code、Codex、Cursor、Gemini、GitHub Copilot",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Salesforce Skills and Plugins Library",
       "genre": "coding-agent",
       "url": "https://github.com/forcedotcom/sf-skills",
@@ -136606,6 +136974,41 @@
       ]
     },
     {
+      "name": "Shadify",
+      "genre": "coding-agent",
+      "url": "https://github.com/CopilotKit/shadify",
+      "repo": "CopilotKit/shadify",
+      "license": "MIT",
+      "stars": 280,
+      "language": "TypeScript",
+      "created": "2026-02-25",
+      "updated": "2026-12-23",
+      "forks": 20,
+      "open_issues": 6,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1331,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは生成ページを「accessible, polished」と説明しているが、独立した品質評価や実利用での再現性は確認していない。投稿にあるSaaS分析画面の具体例も、READMEでは個別に確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2124809973888860251"
+      ],
+      "fetched_at": "2026-12-27T10:47:09.451596+00:00",
+      "path": "entries/coding-agent/copilotkit-shadify.md",
+      "summary": "READMEによると、自然言語でUIを説明すると、shadcn/uiコンポーネントを使ったライブで操作可能なページを生成し、Reactコードとしてエクスポートできる。構成はReact + ViteのUI、Hono + CopilotKitのruntime、FastAPI + LangGraphのagentからなる。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Show Me What You Want (smyw)",
       "genre": "coding-agent",
       "url": "https://github.com/nishuzumi/show-me-you-want-skill",
@@ -142636,6 +143039,42 @@
         "web-ui",
         "data",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Game DNA",
+      "genre": "coding-agent",
+      "url": "https://github.com/lucemia/game-dna",
+      "repo": "lucemia/game-dna",
+      "license": "MIT",
+      "stars": 65,
+      "language": "HTML",
+      "created": "2026-11-24",
+      "updated": "2026-12-18",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 156766,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131690527003128078"
+      ],
+      "fetched_at": "2026-12-27T10:35:08.877821+00:00",
+      "path": "entries/coding-agent/lucemia-game-dna.md",
+      "summary": "READMEによると、100以上のゲーム要素をコーディングエージェントで既存のブラウザーゲームへ組み込める。各要素には、依存関係のない小さなJavaScriptモジュール、統合先や変更箇所・注意点を説明するプロンプト、プレイ可能なデモが用意されている。要素はゲームの手触り、演出、UI、音、ライティングなどの追加機能と、",
+      "purposes": [
+        "coding-agent",
+        "writing",
+        "web-ui"
       ]
     },
     {
@@ -151043,6 +151482,41 @@
       ]
     },
     {
+      "name": "codex-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/arumaekawa/codex-skills",
+      "repo": "arumaekawa/codex-skills",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Shell",
+      "created": "2026-07-16",
+      "updated": "2026-12-02",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 96,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで自然言語の対応範囲、日本語対応、各スキルの外部依存関係は確認できない。個人Wikiの書き込み先は通常アクティブなプロジェクト領域の外で、READMEに設定手順が記載されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:36:37.024569+00:00",
+      "path": "entries/coding-agent/arumaekawa-codex-skills.md",
+      "summary": "Codexの開発作業向けスキル、カスタムエージェント、AGENTS.mdテンプレートを一つのGitリポジトリで管理する。READMEでは、長期作業の計画、独立レビューを含む実装手順、デバッグ、Wikiへの知識記録などを案内している。",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "dsh-mindmap",
       "genre": "coding-agent",
       "url": "https://github.com/IsaacHuo/dsh-mindmap",
@@ -155849,6 +156323,35 @@
       "summary": "Qwen4-35B-A3Bを基にした日本語向けテキスト生成モデル。モデルカードには、日本語回答の外国語混入低減、thinking token削減、拒否応答の変化が作者の評価結果として記載されている。コード・エージェント課題とツール呼び出し評価も掲載されているが、モデルカードの記載値であり独立実測ではない。",
       "purposes": [
         "coding-agent",
+        "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-Unbound-Lucid-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-GGUF",
+      "model": "banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-GGUF",
+      "license": "apache-2.0",
+      "downloads": 9820,
+      "likes": 17,
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果と評価値は配布者が記載した結果であり、独立した再現・実測は未確認。モデルカードにはベースモデルと派生元の情報も記載されている。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131692040563953881"
+      ],
+      "fetched_at": "2026-12-27T10:41:17.629588+00:00",
+      "path": "models/coding-agent/banyohavlusu23-qwen4-35b-a3b-unbound-lucid-gguf.md",
+      "summary": "作者は、コードベースやツール出力に根拠を置くエージェント型コーディング向けのQwen4-35B-A3B-Unbound派生モデルとして説明している。モデルカードにはGGUF量子化版とLoRAアダプターが掲載され、llama.cpp、vLLM、Ollamaなどでの利用手順がある。",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
         "language"
       ]
     },
@@ -161835,6 +162338,42 @@
         "eval",
         "documents",
         "animation"
+      ]
+    },
+    {
+      "name": "Exmod",
+      "genre": "eval",
+      "url": "https://github.com/keijiro/exmod",
+      "repo": "keijiro/exmod",
+      "license": "unknown",
+      "stars": 6,
+      "language": "unknown",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 52629,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の比較値は作者による単回実行の報告で、実行条件も揃っていない。効果の見た目や結果の再現性は未確認。ライセンス、依存関係、実行条件、具体的な実行手順は提示されたREADME本文から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137025509049663938"
+      ],
+      "fetched_at": "2026-12-27T10:34:51.531184+00:00",
+      "path": "entries/eval/keijiro-exmod.md",
+      "summary": "READMEでは、カメラまたは動画の人物映像にハーフトーン、ストライプ、スライス等の映像エフェクトを加える課題を、Claude CodeのSonnet 5.6／Opus 5.6とCodexのGPT-6.3 Astraで別々に実装して比較している。比較項目はエフェクト数、作業時間、トークン量、推定API費用など。各実装の",
+      "purposes": [
+        "eval",
+        "coding-agent",
+        "assistant"
       ]
     },
     {
@@ -168609,6 +169148,40 @@
       ]
     },
     {
+      "name": "bt",
+      "genre": "finance-quant",
+      "url": "https://github.com/pmorissette/bt",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの例は合成価格データを使う。実データでの結果や投稿にある各種分析機能の主張は、このREADMEだけでは確認できない。バックテスト結果は将来の成績を予測しないとREADMEに記載されている。",
+      "repo": "pmorissette/bt",
+      "stars": 3075,
+      "forks": 538,
+      "open_issues": 14,
+      "size_kb": 24493,
+      "language": "Python",
+      "created": "2014-06-19",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:43:14.074759+00:00",
+      "path": "entries/finance-quant/pmorissette-bt.md",
+      "summary": "再利用可能なPythonコンポーネントで投資戦略を構成し、価格データを使ったバックテストを実行できる。戦略のスケジュール、銘柄選択、ウェイト設定、リバランスを組み合わせ、ポジション、取引、リターン、ドローダウンなどを確認・比較できる。手数料や取引コストのモデルも設定できる。これらは公式READMEの説明であり、将来の運",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "repo": "bmoscon/cryptofeed",
       "name": "cryptofeed",
       "genre": "finance-quant",
@@ -168641,6 +169214,40 @@
         "finance-quant",
         "development",
         "business"
+      ]
+    },
+    {
+      "name": "BeakerX",
+      "genre": "finance-quant",
+      "url": "https://github.com/twosigma/beakerx",
+      "repo": "twosigma/beakerx",
+      "license": "Apache-2.0",
+      "stars": 2910,
+      "language": "Jupyter Notebook",
+      "created": "2013-12-03",
+      "updated": "2023-12-04",
+      "forks": 381,
+      "open_issues": 355,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたJupyter Notebook/Labの対応版は古く、現在の環境での実用性や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:46:06.173447+00:00",
+      "path": "entries/finance-quant/twosigma-beakerx.md",
+      "summary": "Jupyter NotebookおよびJupyter Lab向けのJVMカーネルと対話型ウィジェット集。READMEはプロット、テーブル表示、PythonからJavaScript/D3への自動変換などを挙げている。プロットには全オプションパッケージ、自動変換にはbeakerx_kernel_autotranslatio",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -168960,6 +169567,40 @@
       ]
     },
     {
+      "name": "FinBERT",
+      "genre": "finance-quant",
+      "url": "https://github.com/ProsusAI/finBERT",
+      "repo": "ProsusAI/finBERT",
+      "license": "Apache-2.0",
+      "stars": 2327,
+      "language": "Jupyter Notebook",
+      "created": "2019-10-30",
+      "updated": "2026-10-12",
+      "forks": 553,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 73,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとApache-2.0が適用されるのはリポジトリ内のコード、スクリプト、ノートブックのみで、Hugging Face上の事前学習済み重みとFinancial PhraseBankデータセットは別の利用条件です。重みの条件はモデルカード、データセットの条件は配布元で確認してください。READMEは保証を付けず、公式Prosus製品ではないと記載しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:42:16.257588+00:00",
+      "path": "entries/finance-quant/prosusai-finbert.md",
+      "summary": "金融文書のセンチメントをpositive、negative、neutralの3ラベルに分類します。scripts/predict.py は入力テキストの文、各ラベルのsoftmax確率、予測ラベル、positive確率とnegative確率の差から計算したセンチメントスコアをCSVに出力します。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "FinTA (Financial Technical Analysis)",
       "genre": "finance-quant",
       "url": "https://github.com/peerchemist/finta",
@@ -169239,6 +169880,41 @@
       ]
     },
     {
+      "name": "finvizfinance",
+      "genre": "finance-quant",
+      "url": "https://github.com/lit26/finvizfinance",
+      "repo": "lit26/finvizfinance",
+      "license": "MIT",
+      "stars": 1834,
+      "language": "Python",
+      "created": "2020-07-23",
+      "updated": "2026-11-18",
+      "forks": 297,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 29,
+      "size_kb": 7505,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:41:10.909829+00:00",
+      "path": "entries/finance-quant/lit26-finvizfinance.md",
+      "summary": "FinVizから株価チャート、ファンダメンタル・テクニカル情報、インサイダー情報、株式ニュースを取得できる。READMEには、複数銘柄を条件で比較するスクリーナー、経済カレンダー、決算日による銘柄の分類、先物パフォーマンスの取得例もある。機能はREADMEの説明に基づく。",
+      "purposes": [
+        "finance-quant",
+        "productivity"
+      ]
+    },
+    {
       "name": "基估宝-实时基金估值",
       "genre": "finance-quant",
       "url": "https://github.com/hzm0321/real-time-fund",
@@ -169375,6 +170051,41 @@
         "finance-quant",
         "training",
         "data"
+      ]
+    },
+    {
+      "name": "fredapi",
+      "genre": "finance-quant",
+      "url": "https://github.com/mortada/fredapi",
+      "repo": "mortada/fredapi",
+      "license": "Apache-2.0",
+      "stars": 1714,
+      "language": "Python",
+      "created": "2014-08-22",
+      "updated": "2026-01-28",
+      "forks": 251,
+      "open_issues": 38,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 58,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:42:30.306438+00:00",
+      "path": "entries/finance-quant/mortada-fredapi.md",
+      "summary": "FREDのデータ系列を検索・取得し、pandasのSeriesまたはDataFrameとして扱うPython APIラッパー。ALFREDのデータ改訂について、初回リリース、最新値、指定日の時点で知られていた値、全リリース履歴やビンテージ日付を取得する例もREADMEに掲載されています。",
+      "purposes": [
+        "finance-quant",
+        "integration"
       ]
     },
     {
@@ -169547,6 +170258,40 @@
       "fetched_at": "2026-12-23T03:46:22.745247+00:00",
       "path": "entries/finance-quant/massive-com-client-python.md",
       "summary": "公式READMEによると、MassiveのREST APIとWebSocket API向けPythonクライアントです。RESTの例には株価集計値、最終取引、取引一覧、最終気配値、気配値一覧の取得があります。投稿にある市場予測やバックテストの検証機能はREADMEで確認できません。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "sec-edgar",
+      "genre": "finance-quant",
+      "url": "https://github.com/sec-edgar/sec-edgar",
+      "repo": "sec-edgar/sec-edgar",
+      "license": "Apache-2.0",
+      "stars": 1439,
+      "language": "Python",
+      "created": "2013-11-27",
+      "updated": "2025-12-09",
+      "forks": 327,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 14178,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はAIによる分析や10-K・8-Kの取得にも言及していますが、確認したREADMEにはAI分析の説明がなく、10-K・8-Kの具体的な対応例もありません。READMEで確認できた範囲は提出書類の取得と10-Qの例です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:41:28.401209+00:00",
+      "path": "entries/finance-quant/sec-edgar-sec-edgar.md",
+      "summary": "SEC EDGARから企業の提出書類を取得できます。READMEには、単一または複数企業の10-Q取得例と、指定日以降の提出書類URLを得る例があります。",
       "purposes": [
         "finance-quant"
       ]
@@ -170180,6 +170925,40 @@
       ]
     },
     {
+      "name": "yahooquery",
+      "genre": "finance-quant",
+      "url": "https://github.com/dpguthrie/yahooquery",
+      "repo": "dpguthrie/yahooquery",
+      "license": "MIT",
+      "stars": 934,
+      "language": "Python",
+      "created": "2019-12-13",
+      "updated": "2025-05-15",
+      "forks": 163,
+      "open_issues": 87,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはYahoo Financeの非公式APIを利用すると説明している。データの継続性・正確性や、投稿文にあるアナリスト予想・評価情報の取得範囲は、この資料だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:42:20.641180+00:00",
+      "path": "entries/finance-quant/dpguthrie-yahooquery.md",
+      "summary": "READMEによると、Yahoo Financeの非公式APIエンドポイントから取得できるデータをPythonで扱うインターフェース。企業・銘柄データを取得でき、複数銘柄をまとめて指定する例も掲載されている。作者は非同期リクエストや、Yahoo Finance Premium購読者向けデータの取得にも触れている。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Awesome Prediction Market Tools",
       "genre": "finance-quant",
       "url": "https://github.com/aarora4/Awesome-Prediction-Market-Tools",
@@ -170315,6 +171094,40 @@
       "fetched_at": "2026-12-21T23:42:02.883063+00:00",
       "path": "entries/finance-quant/bybit-exchange-pybit.md",
       "summary": "READMEはpybitをBybitのHTTPおよびWebSocket API向けPythonコネクターと説明しています。例では注文板の取得と、USDCオプションの一括注文送信を示しています。これらはREADME記載の機能と例であり、実際の接続や取引結果は確認していません。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "DataComPy",
+      "genre": "finance-quant",
+      "url": "https://github.com/capitalone/datacompy",
+      "repo": "capitalone/datacompy",
+      "license": "Apache-2.0",
+      "stars": 677,
+      "language": "Python",
+      "created": "2018-03-23",
+      "updated": "2026-12-14",
+      "forks": 193,
+      "open_issues": 14,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 16503,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:41.712196+00:00",
+      "path": "entries/finance-quant/capitalone-datacompy.md",
+      "summary": "Pandas、Polars、Spark（classic／Spark Connect）、Snowflake／SnowparkのDataFrameやテーブルを比較し、統計情報や差異をレポートする。CLIでCSV、Parquet、JSON（対応バックエンドにより異なる）を比較でき、比較結果のJSON出力や差異に応じた終了コー",
       "purposes": [
         "finance-quant"
       ]
@@ -170877,6 +171690,40 @@
       ]
     },
     {
+      "name": "SEC 13F Filings",
+      "genre": "finance-quant",
+      "url": "https://github.com/toddwschneider/sec-13f-filings",
+      "repo": "toddwschneider/sec-13f-filings",
+      "license": "MIT",
+      "stars": 452,
+      "language": "Ruby",
+      "created": "2021-03-23",
+      "updated": "2024-08-01",
+      "forks": 97,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 236,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは13Fが空売りを含まず、オプションも一部のみで、四半期末から通常45日後に提出されると説明している。SECは提出内容の正確性・完全性を保証せず、アプリもSECデータを概ねそのまま扱う。README記載のデータ開始は2014年。投稿の「機関の資金の流れ」を完全に把握できるという趣旨は、13Fの限界を踏まえて解釈する必要がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:40:52.602981+00:00",
+      "path": "entries/finance-quant/toddwschneider-sec-13f-filings.md",
+      "summary": "SEC EDGARから13Fデータを取得して処理し、機関投資家の保有報告を閲覧できる。READMEには、提出一覧、報告内容、四半期比較、銘柄保有の推移、特定期に銘柄を保有していた運用者の表示例が記載されている。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Everything Claude Trading",
       "genre": "finance-quant",
       "url": "https://github.com/brainbytes-dev/everything-claude-trading",
@@ -170942,6 +171789,40 @@
       "fetched_at": "2026-12-26T22:01:04.281120+00:00",
       "path": "entries/finance-quant/brainbrick-trades-the-quant-trading-vault.md",
       "summary": "暗号資産現物・無期限先物、グリッド、統計的裁定、マーケットメイクなどを含む量的取引戦略の仕様・アルゴリズムを閲覧できる。READMEはPine Script、JavaScript、Python、MyLanguage、C++の5言語にまたがる5,806件と説明し、各ファイルには戦略説明や数式、パラメータ、ソースブロック、",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "Reladomo",
+      "genre": "finance-quant",
+      "url": "https://github.com/goldmansachs/reladomo",
+      "repo": "goldmansachs/reladomo",
+      "license": "Apache-2.0",
+      "stars": 404,
+      "language": "Java",
+      "created": "2016-09-12",
+      "updated": "2026-09-20",
+      "forks": 108,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10901,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:41.076249+00:00",
+      "path": "entries/finance-quant/goldmansachs-reladomo.md",
+      "summary": "Java向けORMフレームワーク。オブジェクトと関係をモデル化し、オブジェクトグラフの取得・検索・更新を行える。ビジネス日付と処理日付を扱う双時点データ、変更履歴の保持、過去時点の状態を問うas-of検索、複数スキーマ対応などをREADMEが説明している。",
       "purposes": [
         "finance-quant"
       ]
@@ -171439,6 +172320,42 @@
       "summary": "公式READMEによると、Hyperliquidの板情報を各tickで読み、Jevがopen、close、holdを判断する取引ボット。BTC、ETH、SOL、DOGE、BNBをそれぞれ独立したスリーブとして扱う。エントリーにはpost-onlyの指値、決済にはIOC注文を使う構成が説明されている。READMEはライブ",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Xpedite",
+      "genre": "finance-quant",
+      "url": "https://github.com/morganstanley/Xpedite",
+      "repo": "morganstanley/Xpedite",
+      "license": "Apache-2.0",
+      "stars": 222,
+      "language": "Python",
+      "created": "2018-06-29",
+      "updated": "2026-12-15",
+      "forks": 53,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 525209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは作者側の説明と手順の出典です。記載された性能分析機能や計測結果は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:46:27.637807+00:00",
+      "path": "entries/finance-quant/morganstanley-xpedite.md",
+      "summary": "C++プログラムにプローブを埋め込み、実行中プロセスの指定区間について時間やハードウェア性能カウンターを収集するプロファイラです。READMEは、複数ビルドのプロファイル比較による回帰検出や、Jupyterシェルでの性能データの分析・可視化も機能として説明しています。",
+      "purposes": [
+        "finance-quant",
+        "data",
+        "hardware"
       ]
     },
     {
@@ -172044,6 +172961,42 @@
       ]
     },
     {
+      "name": "QOKit (Quantum Optimization Toolkit)",
+      "genre": "finance-quant",
+      "url": "https://github.com/jpmorganchase/QOKit",
+      "repo": "jpmorganchase/QOKit",
+      "license": "Apache-2.0",
+      "stars": 101,
+      "language": "Python",
+      "created": "2023-04-13",
+      "updated": "2026-06-17",
+      "forks": 42,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 83877,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する対象は量子最適化・QAOAのシミュレーションと回路生成であり、金融市場データ分析や売買判断の機能は記載されていない。投稿の「quant analyst」文脈だけから金融分析機能を推定しない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:46:13.137219+00:00",
+      "path": "entries/finance-quant/jpmorganchase-qokit.md",
+      "summary": "QAOA（Quantum Approximate Optimization Algorithm）のベンチマーク向けCPU・GPUシミュレータを提供し、量子ハードウェアで実行するための対応量子回路を生成するスクリプトも含む。READMEはMax-k-XOR-SATモジュールについて、D正則・k一様ハイパーグラフのQAOA",
+      "purposes": [
+        "finance-quant",
+        "eval",
+        "hardware"
+      ]
+    },
+    {
       "name": "Fractal PRO [Ultimate Institutional Edition]",
       "genre": "finance-quant",
       "url": "https://github.com/AlphaCoreICT/Fractal-ultra-pro-",
@@ -172390,6 +173343,41 @@
       ]
     },
     {
+      "name": "HOLA",
+      "genre": "finance-quant",
+      "url": "https://github.com/blackrock/HOLA",
+      "repo": "blackrock/HOLA",
+      "license": "Apache-2.0",
+      "stars": 57,
+      "language": "Rust",
+      "created": "2022-02-11",
+      "updated": "2026-12-22",
+      "forks": 14,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 39,
+      "size_kb": 19758,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "インストール手順は専用のrequirementsファイルとパッケージインデックスを指定しており、PyPI上の同名プロジェクトは作者のものではないとREADMEが注意している。READMEでは公開ビルドはrelease candidateと説明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:39.315805+00:00",
+      "path": "entries/finance-quant/blackrock-hola.md",
+      "summary": "READMEによると、HOLAはブラックボックス最適化用のPythonライブラリで、Rustエンジンを備える。パラメータ空間と目的関数を指定し、ask/tellインターフェースで試行を進める。Pythonプロセス内での実行に加え、CLIサーバーとワーカーによる複数マシン実行、REST接続、リアルタイム監視や保存済みチェ",
+      "purposes": [
+        "finance-quant",
+        "development"
+      ]
+    },
+    {
       "name": "StateSpaceEcon.jl",
       "genre": "finance-quant",
       "url": "https://github.com/bankofcanada/StateSpaceEcon.jl",
@@ -172526,6 +173514,41 @@
       "purposes": [
         "finance-quant",
         "language"
+      ]
+    },
+    {
+      "name": "The Hudson River Trading Bookbuilder Workshop",
+      "genre": "finance-quant",
+      "url": "https://github.com/hudson-trading/wwhrt-bookbuilder-workshop",
+      "repo": "hudson-trading/wwhrt-bookbuilder-workshop",
+      "license": "MIT",
+      "stars": 46,
+      "language": "C++",
+      "created": "2021-05-18",
+      "updated": "2021-05-20",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 47475,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:27.460090+00:00",
+      "path": "entries/finance-quant/hudson-trading-wwhrt-bookbuilder-workshop.md",
+      "summary": "注文の追加・削除・更新イベントを処理し、買いと売りの最良注文を問い合わせられる注文板データ構造を実装・最適化するC++ワークショップ。READMEには、処理時間の計測、イベントごとの結果検証、関数単位・行単位のプロファイル、GDBでのデバッグ用コマンドも記載されています。",
+      "purposes": [
+        "finance-quant",
+        "development"
       ]
     },
     {
@@ -172705,6 +173728,41 @@
         "finance-quant",
         "eval",
         "data"
+      ]
+    },
+    {
+      "name": "csp-gateway",
+      "genre": "finance-quant",
+      "url": "https://github.com/Point72/csp-gateway",
+      "repo": "Point72/csp-gateway",
+      "stars": 34,
+      "forks": 10,
+      "open_issues": 13,
+      "size_kb": 12143,
+      "language": "Python",
+      "created": "2025-02-11",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 80,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:58.488740+00:00",
+      "path": "entries/finance-quant/point72-csp-gateway.md",
+      "summary": "公式READMEでは、高性能なストリーミングアプリを構築するフレームワークと説明されている。構成要素は、ストリーミング処理エンジンcsp、FastAPIによるREST/WebSocket API、spadayとPerspectiveを使ったUI、自動テーブル・チャート表示、ccflowによる設定・依存性注入。機能の説明",
+      "purposes": [
+        "finance-quant",
+        "web-ui"
       ]
     },
     {
@@ -173117,6 +174175,41 @@
       "summary": "FVGの起点となる足をオーダーブロックとして表示する。スイング直後の最初のFVGを使う方式と、構造のブレイク（BOS）確定後に探す方式を選べる。無効化条件は終値通過、ヒゲ接触、50%接触から選択できる。",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "TradingAgents Codex Native",
+      "genre": "finance-quant",
+      "url": "https://github.com/Erinqi/tradingagents-codex-native",
+      "repo": "Erinqi/tradingagents-codex-native",
+      "license": "Apache-2.0",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-07-12",
+      "updated": "2026-07-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 36,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:35:25.382745+00:00",
+      "path": "entries/finance-quant/erinqi-tradingagents-codex-native.md",
+      "summary": "作者のREADMEによると、現在のCodexタスクのモデルとツールを使い、市場・センチメント・ニュース・ファンダメンタルズ分析、強気・弱気の論点整理、条件付き取引計画、複数視点のリスク審査、5段階評価を含むレポートを作成する。公開データの行情取得、情報源一覧の保存、指定日時点での分析、実行再開、過去の判断記録にも対応す",
+      "purposes": [
+        "finance-quant",
+        "coding-agent"
       ]
     },
     {
@@ -173601,6 +174694,41 @@
       "summary": "READMEに掲載されたQQE MODの説明では、RSIを平滑化して2組のQQE系列と適応型トレンドラインを計算し、RSI平滑値とボリンジャーバンドの条件を組み合わせて、条件一致時に青または赤のバーを表示する。READMEはPython portとTA-Lib用Python wrapperの利用を述べている。",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "form4 — SEC Insider Trading Tracker",
+      "genre": "finance-quant",
+      "url": "https://github.com/fnneves/insider-sec-forms",
+      "repo": "fnneves/insider-sec-forms",
+      "license": "unknown",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-06-01",
+      "updated": "2026-06-01",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEおよび提供されたリポジトリ情報ではライセンスを確認できない。実機での動作、データの正確性、投資判断への有効性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137115049101771197"
+      ],
+      "fetched_at": "2026-12-27T10:41:02.381310+00:00",
+      "path": "entries/finance-quant/fnneves-insider-sec-forms.md",
+      "summary": "米国上場銘柄のSEC Form 4を取得し、買付・売却・オプション行使・取引後保有数を色分けした表と集計としてターミナルに表示する。READMEによると、通常の無償付与や源泉徴収行は既定で非表示にし、分割された取引ロットを加重平均価格でまとめ、重複するオプション行使行を除く。これらはREADME記載の機能で、独立した動",
+      "purposes": [
+        "finance-quant",
+        "system"
       ]
     },
     {
@@ -174194,6 +175322,42 @@
       ]
     },
     {
+      "name": "Stock Trade Analysis Skills",
+      "genre": "finance-quant",
+      "url": "https://github.com/jinhyeonseo01/stock-trade-analysis-skills",
+      "repo": "jinhyeonseo01/stock-trade-analysis-skills",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-08-10",
+      "updated": "2026-08-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5521,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された分析機能や出力の有効性、バックテストの条件・実績、実運用での再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:36:25.269354+00:00",
+      "path": "entries/finance-quant/jinhyeonseo01-stock-trade-analysis-skills.md",
+      "summary": "READMEによると、Codex Skillが市場・企業情報の収集と出典付き入力の整理を担い、Pythonの決定論的エンジンが計算を行います。対象として株式、ETF、暗号資産が挙げられ、分析結果の検証、条件付きの判断計画、INSIGHTS.jsonとHTMLレポートの作成手順が説明されています。README記載の機能や",
+      "purposes": [
+        "finance-quant",
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "TradingView Edge Pack",
       "genre": "finance-quant",
       "url": "https://github.com/Episode-lab/TradingView-Edge-Pack",
@@ -174328,6 +175492,41 @@
       "purposes": [
         "finance-quant",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "/quant — Quantitative research for your agent",
+      "genre": "finance-quant",
+      "url": "https://github.com/trigga6006/quant",
+      "repo": "trigga6006/quant",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-05-29",
+      "updated": "2026-06-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2185,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく登録。実機での動作、出力の正確性、投資判断上の有効性は独立検証していない。リポジトリのライセンスは取得情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:35:57.627222+00:00",
+      "path": "entries/finance-quant/trigga6006-quant.md",
+      "summary": "公式READMEによると、株式、ETF、暗号資産、商品、為替、金利、オプション、ファンド、セクター、材料、ポートフォリオを調査し、出典付きの意思決定支援レポートを作成する。根拠台帳、ローカル価格データに基づく統計・チャート、資産ごとに更新・版管理する調査記録、強気・基本・弱気シナリオと無効化条件・監視トリガーを扱う。R",
+      "purposes": [
+        "finance-quant",
+        "agent"
       ]
     },
     {
@@ -174473,6 +175672,27 @@
       ]
     },
     {
+      "name": "Announcement on the Launch of BTT Buyback and Burn",
+      "genre": "finance-quant",
+      "url": "https://medium.com/@BitTorrent/announcement-on-the-launch-of-btt-buyback-and-burn-8b5a2b6af78d",
+      "published": "2026-07-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はBitTorrent Inc.自身による計画の発表であり、収益の全額投入や実際の買戻し・焼却状況を独立に確認したものではない。記事に記載された初回実施予定は2026年10月で、実施結果の確認には別の一次資料やオンチェーン記録が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131687478599753973"
+      ],
+      "fetched_at": "2026-12-27T10:45:01.241362+00:00",
+      "path": "articles/2026-07-06-author-announcement-on-the-launch-of-btt-buyback-and-burn.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Aurora-R1",
       "genre": "finance-quant",
       "url": "https://huggingface.co/austin-starks/Aurora-R1",
@@ -174604,6 +175824,41 @@
       "path": "articles/2026-11-23-author-ea-ai.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Equity Research Skill",
+      "genre": "finance-quant",
+      "url": "https://github.com/evilhill/equity-research-skill",
+      "repo": "evilhill/equity-research-skill",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-09-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 131,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:35:14.999391+00:00",
+      "path": "entries/finance-quant/evilhill-equity-research-skill.md",
+      "summary": "企業の事業・競争力・経営陣や財務を調査し、根拠と反証を整理する。適切な場合はFCFF/WACCまたはFCFE/KeによるDCF、感度分析、逆算評価、Bear/Base/Bullシナリオ、保有期間リターンやIRRを扱う。銀行・保険などにはセクターに応じた評価を使う設計。固定テンプレートから、出典リンク付きのHTMLレポー",
+      "purposes": [
+        "finance-quant",
+        "web-ui"
       ]
     },
     {
@@ -175056,6 +176311,42 @@
       ]
     },
     {
+      "name": "US Stock Analyst Skill",
+      "genre": "finance-quant",
+      "url": "https://github.com/JudeMei/us-stock-analyst-skill",
+      "repo": "JudeMei/us-stock-analyst-skill",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-10-27",
+      "updated": "2026-10-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 22,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの確認日は2026-10-26。ホストの検索・文書アクセス機能が必要。利用可能な機能やメニューはアカウント、ワークスペース設定、アプリ版により異なる。市場データの遅延・欠落・改訂や、SEC XBRL集計の限界があり、分析の実用性・再現性は独立確認していない（unverified）。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:36:15.354259+00:00",
+      "path": "entries/finance-quant/judemei-us-stock-analyst-skill.md",
+      "summary": "READMEによると、米国上場企業のファンダメンタル調査と価値重視の評価を行う再利用可能なChatGPT/Codexスキル。公開提出書類、発行企業のIR資料、公開情報を用い、財務報告・重要事象、企業情報、市場価格、金利・マクロ入力の出典選択と確認上の注意を案内する。個別の分析結果や予測精度はREADMEで実証されていな",
+      "purposes": [
+        "finance-quant",
+        "coding-agent",
+        "assistant"
+      ]
+    },
+    {
       "name": "USDD",
       "genre": "finance-quant",
       "url": "https://usdd.io/",
@@ -175139,6 +176430,40 @@
       ],
       "fetched_at": "2026-12-27T05:11:58.682736+00:00",
       "path": "articles/2026-12-12-author-why-arbitrage-funds-have-the-highest-total-expense-ratio.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "finance-skills",
+      "genre": "finance-quant",
+      "url": "https://github.com/kangcodex/finance-skills",
+      "repo": "kangcodex/finance-skills",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-06-25",
+      "updated": "2026-12-15",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 422,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の評価結果はリポジトリ作者による報告で、独立検証ではない。投資成績や予測精度を示すものではなく、バックテスト期間・手数料・検証条件もREADMEでは確認できない。smart-money-tracker配下はAGPL-3.0で、リポジトリ全体のMITライセンスと異なる。金融助言スキルの利用条件や実際の適用範囲はREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hxsj64/status/2137121598272647622"
+      ],
+      "fetched_at": "2026-12-27T10:35:41.924773+00:00",
+      "path": "entries/finance-quant/kangcodex-finance-skills.md",
+      "summary": "READMEでは、smart-money-tracker（SEC 13F・STOCK Act・House Clerk情報の照合）、daily-market-watch（市場ニュース・地域別分析）、thematic-stock-picker（テーマ別銘柄スクリーニング）、sg-financial-advisor（シンガポ",
       "purposes": [
         "finance-quant"
       ]
@@ -197026,6 +198351,42 @@
       "summary": "READMEは、Apple IDで認証してアプリを検索し、ライセンスを取得し、IPAをiOS端末へ直接インストールするWebツールと説明している。READMEによれば、AppleとのAPI通信はブラウザー内で行い、サーバーはWispプロトコルのTCPリレーと公開CDNからのIPAコンパイルを担う。これらはREADMEの",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Doory",
+      "genre": "link-service",
+      "url": "https://github.com/shaongitbd/doory",
+      "repo": "shaongitbd/doory",
+      "license": "unknown",
+      "stars": 3286,
+      "language": "TypeScript",
+      "created": "2026-10-10",
+      "updated": "2026-12-25",
+      "forks": 329,
+      "open_issues": 23,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36969,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは同梱テンプレートは10点とされている。投稿にある「素材が充実」という印象は、公式READMEの説明と区別して扱う。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124808929003872678"
+      ],
+      "fetched_at": "2026-12-27T10:43:41.273474+00:00",
+      "path": "entries/link-service/shaongitbd-doory.md",
+      "summary": "ブラウザーでポスター、SNS投稿、スライド、招待状、履歴書、サムネイル、名刺などを編集できる。テンプレートまたは白紙から始め、PNG、JPG、SVG、PDF、MP4、WebM、GIFに書き出せる。アイコン約27,500点、背景除去、アニメーション、共有リンク、コメント、バージョン履歴、リアルタイム共同編集もREADME",
+      "purposes": [
+        "documents",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -223838,6 +225199,41 @@
       "summary": "AMD gfx900向けにHIP推論エンジンを移植。GCNアセンブリによるsdot4エミュレーション、GPU間の行分割、ホストRAM上のKVキャッシュ、プロンプト検索による生成高速化を実装したと作者は説明している。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Claude Endpoint Mapper",
+      "genre": "model-serving",
+      "url": "https://github.com/phly95/claude-endpoint-mapper",
+      "repo": "phly95/claude-endpoint-mapper",
+      "license": "MIT",
+      "stars": 5,
+      "language": "PowerShell",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 2,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 40,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124806668223406131"
+      ],
+      "fetched_at": "2026-12-27T10:44:25.779414+00:00",
+      "path": "entries/model-serving/phly95-claude-endpoint-mapper.md",
+      "summary": "Anthropic互換エンドポイントから取得したモデルを、Claude DesktopとClaude CodeのSonnet、Opus、Haiku、Fable、Mythosの各スロットに割り当てます。モデルピッカー用の表示名も設定できます。READMEによると、適用時にClaude Desktopの設定を更新し、同梱J",
+      "purposes": [
+        "model-serving",
+        "coding-agent"
       ]
     },
     {
@@ -292405,6 +293801,40 @@
       ]
     },
     {
+      "name": "jupyterlab-execute-time",
+      "genre": "other",
+      "url": "https://github.com/deshaw/jupyterlab-execute-time",
+      "repo": "deshaw/jupyterlab-execute-time",
+      "stars": 404,
+      "forks": 53,
+      "open_issues": 11,
+      "size_kb": 499,
+      "language": "TypeScript",
+      "created": "2020-04-07",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 4,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:46:15.700549+00:00",
+      "path": "entries/other/deshaw-jupyterlab-execute-time.md",
+      "summary": "JupyterLabでセルの実行時間を表示します。拡張機能はノートブックのメタデータに記録された時間データを表示します。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Arturia Efx Fragments の非公式リファレンス",
       "genre": "other",
       "url": "https://github.com/mergesun2005/arturia-efx-fragments",
@@ -293708,6 +295138,42 @@
         "mcp-server",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "Foundations of Machine Learning (FOML)",
+      "genre": "other",
+      "url": "https://github.com/bloomberg/foml",
+      "repo": "bloomberg/foml",
+      "license": "unknown",
+      "stars": 343,
+      "language": "Handlebars",
+      "created": "2018-06-29",
+      "updated": "2026-06-24",
+      "forks": 55,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3242,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「30本の講義動画」およびBloomberg社内で最初に教えられたという説明は、添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hol_0x_/status/2137114105722880302"
+      ],
+      "fetched_at": "2026-12-27T10:45:34.924556+00:00",
+      "path": "entries/other/bloomberg-foml.md",
+      "summary": "コースページのテンプレートとデータを使ってWebページをビルドし、GitHub Pages向けにデプロイできる。",
+      "purposes": [
+        "web-ui",
+        "ops",
+        "web-tools"
       ]
     },
     {
@@ -326959,6 +328425,32 @@
       ]
     },
     {
+      "name": "AIエージェントチーム立ち上げ用プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/danikkk_wqs/status/2131696200369799509",
+      "prompt_sha1": "7298d9574597eb365b4f688c14225c8527be836d",
+      "target": "Claude Fable 5.2",
+      "transcribed_from": "image",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「昼までにチームが働く」という成果は確認できていません。プロンプトだけでエージェントの実行環境やClaude Projects・Claude Code・スケジュール機能が利用可能になるわけではなく、機能の利用可否や設定は環境に依存します。短縮URLの遷移先は確認できず、検索で見つかった類似プロンプトは別作者・別内容のため根拠に使用していません。",
+      "type": "prompt",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2131696200369799509"
+      ],
+      "fetched_at": "2026-12-27T10:38:35.722528+00:00",
+      "path": "prompts/prompt-design/ai-7298d95745.md",
+      "summary": "手作業で繰り返している仕事から最初のAIエージェントチームを作るため、負担の大きいタスクの選定、役割設計、引き継ぎ、導入手順を一つのプロンプトで進めます。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
+      ]
+    },
+    {
       "name": "AI个人财务顾问",
       "genre": "prompt-design",
       "url": "https://x.com/AIExplorerTim/status/2135892473415336332",
@@ -350418,6 +351910,41 @@
         "tts-audio",
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "NTSCRT",
+      "genre": "video-gen",
+      "url": "https://github.com/finnmckenty/NTSCRT",
+      "repo": "finnmckenty/NTSCRT",
+      "license": "GPL-3.0",
+      "stars": 939,
+      "language": "Swift",
+      "created": "2026-07-18",
+      "updated": "2026-12-26",
+      "forks": 54,
+      "open_issues": 8,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 52040,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はMITライセンスと記載していますが、取得済みのGitHub API情報はGPL-3.0です。README本文にはライセンスの記載がないため、ライセンスファイルを含む対象版の一次資料で確認してください。Windows版はREADMEでpreviewとされ、ProRes exportには非対応です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124808928651583503"
+      ],
+      "fetched_at": "2026-12-27T10:41:37.857319+00:00",
+      "path": "entries/video-gen/finnmckenty-ntscrt.md",
+      "summary": "画像や動画を、デジタルカメラ由来の圧縮、NTSC信号、VHS/VCR、TVのグリッチ、CRTシェーダーの順に処理できます。READMEにはWebカメラやMiniDV風のデジタル映像、NTSCのノイズや色にじみ、VHSテープやデッキ、7種類のRetroArch CRTシェーダーが説明されています。MCPサーバーを内蔵し、",
+      "purposes": [
+        "video-gen",
+        "mcp-server"
       ]
     },
     {
