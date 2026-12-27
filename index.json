@@ -1,5 +1,5 @@
 {
-  "count": 12730,
+  "count": 12740,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22200,6 +22200,40 @@
       ]
     },
     {
+      "name": "StreamTAP3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/Charlie839242/StreamTAP3D",
+      "repo": "Charlie839242/StreamTAP3D",
+      "license": "unknown",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-12-04",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 11326,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・処理コストに関する説明は作者側の記述で、独立した実測としては確認していません。ライセンスはコードとモデル重みに関する記述であり、第三者コンポーネントには個別のライセンスが適用されます。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131194001193926763"
+      ],
+      "fetched_at": "2026-12-27T22:13:12.150295+00:00",
+      "path": "entries/3d-motion/charlie839242-streamtap3d.md",
+      "summary": "単眼RGB動画ストリームのクエリ点を、各フレーム到着時に処理して追跡するリポジトリです。READMEによると、カメラ姿勢と深度のオンライン推定にABot-Reconを使用し、短期のスライディングウィンドウと追跡点ごとのfast-weight memoryで長期情報を扱います。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Voxel Bouquet",
       "genre": "3d-motion",
       "url": "https://github.com/ghxfo/voxel-bouquet",
@@ -28866,6 +28900,41 @@
       "summary": "8体のローポリキャラクター（Hero、Knight、Wizard、Pirate、Astronaut、Robot、Zombie、Princess）を収録。全キャラクターが共通の22ボーン人型骨格とMixamo互換のボーン名を使い、idle、walk、run、jump、fall、wave、cheer、dance、punch",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Moth and Lantern Game VFX (three.js)",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
+      "repo": "iamtechartist/moth-lantern-game-vfx",
+      "license": "MIT",
+      "stars": 5,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 4915,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131195240073867341"
+      ],
+      "fetched_at": "2026-12-27T22:09:08.848308+00:00",
+      "path": "entries/3d-motion/iamtechartist-moth-lantern-game-vfx.md",
+      "summary": "READMEによると、夜の森とランタンを舞台にしたブラウザ上の3Dデモを実行できる。蛾の群れを使ったSwarm cloak、Lantern flare、Wing dust、Chain ignite、Eclipseの5演出を収録。Keeperのリグ付きモデル、コード生成の音、WebGPUおよびWebGL 2の描画経路が説",
+      "purposes": [
+        "3d-motion",
+        "animation",
+        "coding-agent",
+        "graphics"
       ]
     },
     {
@@ -69124,6 +69193,27 @@
       "path": "articles/2026-11-12-author-alice-huang-s-companies-invested-in-deepseek-promising-nvidia-chips.md",
       "purposes": [
         "business"
+      ]
+    },
+    {
+      "name": "Alignment Risk Update: December 2026",
+      "genre": "article",
+      "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された評価・観察・リスク判断はAnthropicによる報告であり、独立した再現・検証を確認したものではない。資料自身も、経験的証拠だけではリスクを確定できず、判断や直観に依存する部分があると述べている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131191406295396742"
+      ],
+      "fetched_at": "2026-12-27T22:18:18.484730+00:00",
+      "path": "articles/2026-12-10-author-alignment-risk-update-december-2026.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -214838,6 +214928,30 @@
       ]
     },
     {
+      "name": "Muse（MetaのパーソナルAIエージェント）",
+      "genre": "link-service",
+      "url": "https://muse.ai/join",
+      "pricing": "freemium",
+      "pricing_detail": "公式ヘルプでは無料利用枠と有料サブスクリプションを案内。無料枠の上限や地域別の提供条件はこの参加ページでは不明。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "紹介コードVMMSXFの有効性、特典の適用条件、対象地域は未確認。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/toyxyz3/status/2131195031663099983"
+      ],
+      "fetched_at": "2026-12-27T22:10:19Z",
+      "path": "links/link-service/muse.ai-muse-meta-ai.md",
+      "summary": "MetaのパーソナルAIエージェントMuseへの参加ページ。",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "NaN",
       "genre": "link-service",
       "url": "https://nan.builders/",
@@ -269424,6 +269538,40 @@
       ]
     },
     {
+      "name": "Prism Launcher",
+      "genre": "other",
+      "url": "https://github.com/PrismLauncher/PrismLauncher",
+      "repo": "PrismLauncher/PrismLauncher",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが明記する開発ビルドの対応OSはLinux、Windows、macOS。通常版の対応OSや動作条件はREADME本文から確認できない。",
+      "stars": 11504,
+      "forks": 1823,
+      "open_issues": 600,
+      "size_kb": 45963,
+      "language": "C++",
+      "created": "2022-10-17",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131177392249209177"
+      ],
+      "fetched_at": "2026-12-27T22:18:33.862588+00:00",
+      "path": "entries/other/prismlauncher-prismlauncher.md",
+      "summary": "Minecraftの複数インストールをまとめて管理できるカスタムランチャー。",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "Material Web",
       "genre": "other",
       "url": "https://github.com/material-components/material-web",
@@ -284639,6 +284787,40 @@
       ]
     },
     {
+      "name": "TubeHaus",
+      "genre": "other",
+      "url": "https://github.com/biolend83/tubehaus",
+      "repo": "biolend83/tubehaus",
+      "license": "AGPL-3.0",
+      "stars": 3710,
+      "language": "JavaScript",
+      "created": "2026-10-18",
+      "updated": "2026-12-27",
+      "forks": 273,
+      "open_issues": 83,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43041,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131226215004737729"
+      ],
+      "fetched_at": "2026-12-27T22:07:15.064270+00:00",
+      "path": "entries/other/biolend83-tubehaus.md",
+      "summary": "READMEでは、Googleアカウントなしで動画を視聴でき、広告・トラッキングなしで使えると説明されています。アプリ単体での利用と、自分のサーバーに接続して家族などで共有する利用方法があります。登録情報として、登録チャンネル、履歴、プレイリスト、ダウンロードを端末または管理するサーバーに保持できるとされています。これ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "CyIME",
       "genre": "other",
       "url": "https://github.com/Cyletix/CyIME",
@@ -298039,6 +298221,40 @@
       ]
     },
     {
+      "name": "Laravel for Rust framework",
+      "genre": "other",
+      "url": "https://github.com/laravel/rust-framework",
+      "repo": "laravel/rust-framework",
+      "license": "MIT",
+      "stars": 1452,
+      "language": "Rust",
+      "created": "2026-10-05",
+      "updated": "2026-12-27",
+      "forks": 320,
+      "open_issues": 29,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18835,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはアプリケーション開発には別のlaravel/rustリポジトリを案内しています。この候補はコアコード用です。README記載の機能説明は独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131193311880749181"
+      ],
+      "fetched_at": "2026-12-27T22:11:58.492911+00:00",
+      "path": "entries/other/laravel-rust-framework.md",
+      "summary": "公式READMEは、Rust向けフルスタックWebフレームワークとして、ルーティング、リクエスト検証、セッション／キャッシュの複数バックエンド、ORM、DB非依存のスキーママイグレーション、バックグラウンドジョブ、並行タスク、耐障害性ワークフロー、リアルタイムイベント配信、Inertiaによるフロントエンド連携を挙げて",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "solana-py",
       "genre": "other",
       "url": "https://github.com/michaelhly/solana-py",
@@ -302519,6 +302735,41 @@
       "summary": "作者は、ShadowrocketのHTTPS解読／MITMを使ってAppleの位置情報サービスが返す座標を書き換える、iOS向けGPS模擬位置情報Webパネルとして説明しています。地図上で地点を選ぶ機能、座標入力、位置のお気に入り保存、Cloudflare KVを使う個人向けセルフホスト構成をREADMEに記載していま",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "HyScribe",
+      "genre": "other",
+      "url": "https://github.com/hyscaler/HyScribe",
+      "repo": "hyscaler/HyScribe",
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "created": "2026-11-25",
+      "updated": "2026-12-27",
+      "forks": 33,
+      "open_issues": 46,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 157757,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはPHP2Shellとの関連やメモリ安全性、互換性に関する作者側の説明があるが、独立検証はこの資料から確認できない。",
+      "stars": 1031,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131226215004737729"
+      ],
+      "fetched_at": "2026-12-27T22:06:48.551180+00:00",
+      "path": "entries/other/hyscaler-hyscribe.md",
+      "summary": "READMEによると、HyScribeはRustで書かれたWordPress実行環境で、既存のWordPressデータベースとwp-contentを指定してサイトを提供する。PHPランタイムを使わず、プラグインとテーマはHyScribe SDK向けに移植し、WebAssemblyコンポーネントとして実行する。PHP製W",
+      "purposes": [
+        "development",
+        "data"
       ]
     },
     {
@@ -307186,6 +307437,41 @@
       "purposes": [
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "WPRS",
+      "genre": "other",
+      "url": "https://github.com/cullenwebber/wprs",
+      "repo": "cullenwebber/wprs",
+      "license": "unknown",
+      "stars": 729,
+      "language": "Rust",
+      "created": "2026-11-15",
+      "updated": "2026-12-12",
+      "forks": 81,
+      "open_issues": 18,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 53473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "API取得時点でライセンスはunknown。README中の機能・性能・互換性の説明は作者による記載で、独立検証は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131226215004737729"
+      ],
+      "fetched_at": "2026-12-27T22:07:34.262749+00:00",
+      "path": "entries/other/cullenwebber-wprs.md",
+      "summary": "READMEによると、Rust製の単体バイナリでWordPress 7.2相当のコア機能、管理画面、ブロックエディター、メディアライブラリ、マルチサイト、REST APIなどを提供するとしています。SQLite、MySQL/MariaDB、PostgreSQL/Neonをストレージとして挙げ、12言語でWASMプラグイ",
+      "purposes": [
+        "development",
+        "data"
       ]
     },
     {
@@ -340026,6 +340312,34 @@
         "coding-agent",
         "rag",
         "vision"
+      ]
+    },
+    {
+      "name": "Inkling-2-Mini 8Q RCO-GPTQ",
+      "genre": "other",
+      "url": "https://huggingface.co/Wa1k3r/Inkling-2-Mini-8Q-RCO-GPTQ",
+      "model": "Wa1k3r/Inkling-2-Mini-8Q-RCO-GPTQ",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・精度・長文脈での検索結果は配布者による特定環境での測定報告であり、独立実測ではありません。一般的なハードウェアでの再現性や実用上の効果は未確認です。公式ページはllama.cpp等の利用例も掲載していますが、このファイルは通常のllama.cppビルドでは非対応と明記されています。対応言語は英語タグ以外に明確な一次資料の記載を確認できず、日本語対応は不明です。",
+      "downloads": 5629,
+      "likes": 3,
+      "created": "2026-11-22",
+      "updated": "2026-12-16",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125092807505276937"
+      ],
+      "fetched_at": "2026-12-27T22:14:24Z",
+      "path": "models/other/wa1k3r-inkling-2-mini-8q-rco-gptq.md",
+      "summary": "Inkling-2-MiniをGGUF形式に格納したテキスト生成モデル。配布ページによると、LexiEngine（Vulkan）で利用でき、モデル内蔵のdraft headによる投機的デコードにも対応します。配布者は24GB GPUで最大524,288トークンのコンテキストを設定できると説明しています。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
