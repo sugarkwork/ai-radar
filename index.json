@@ -1,5 +1,5 @@
 {
-  "count": 12243,
+  "count": 12252,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17929,6 +17929,39 @@
       ]
     },
     {
+      "name": "AI 3D Asset Artist / 3d-inflate",
+      "genre": "3d-motion",
+      "url": "https://github.com/PHUMWIWAT/3d-inflate",
+      "repo": "PHUMWIWAT/3d-inflate",
+      "license": "MIT",
+      "stars": 85,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-11",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 24907,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131524438931763470"
+      ],
+      "fetched_at": "2026-12-27T14:36:06.613156+00:00",
+      "path": "entries/3d-motion/phumwiwat-3d-inflate.md",
+      "summary": "READMEによると、PNGの輪郭をトレースして三角形分割し、輪郭からの距離に応じて膨らませ、背面を鏡映して閉じたUV付きメッシュを作成する。穴や複数の島、文字などを扱う機能、GLB/OBJ出力、Blenderでの最適化・プレビュー、PBR素材の適用、リグとアニメーション、FiveM向け出力も記載されている。これらはリ",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "type": "repo",
       "name": "Lida-V/3DCharaMakeSkills-Lida",
       "genre": "3d-motion",
@@ -21751,6 +21784,42 @@
       ]
     },
     {
+      "name": "Crimson Comet",
+      "genre": "3d-motion",
+      "url": "https://github.com/StarKnightt/rollercoaster",
+      "repo": "StarKnightt/rollercoaster",
+      "stars": 27,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 3864,
+      "language": "HTML",
+      "created": "2026-12-08",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131509342595641487"
+      ],
+      "fetched_at": "2026-12-27T14:43:57.962174+00:00",
+      "path": "entries/3d-motion/starknightt-rollercoaster.md",
+      "summary": "ブラウザー上で前席視点の走行、または園内からのシネマティック視点でジェットコースターを体験できる。READMEでは、トラック、園内、群衆、空、水、音、UIをコードで生成し、Web Audioで効果音とオリジナルの園内ワルツを合成すると説明している。",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "web-ui"
+      ]
+    },
+    {
       "name": "PlaneToPBR",
       "genre": "3d-motion",
       "url": "https://github.com/ScarlettStudios/PlaneToPBR",
@@ -22093,6 +22162,41 @@
       "summary": "RGB画像1枚と指示から接触と実空間の3D運動を予測すると著者は説明している。付属例を3Dビューアで探索でき、接触情報の有無を分けた評価手順もある。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Generate, Track, Match (GTM)",
+      "genre": "3d-motion",
+      "url": "https://github.com/royvelich/gtm",
+      "repo": "royvelich/gtm",
+      "license": "unknown",
+      "stars": 25,
+      "language": "unknown",
+      "created": "2026-12-03",
+      "updated": "2026-12-04",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 201802,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには「Code coming soon」とあり、利用できるコードや実行手順は確認できない。ライセンスも確認できないため、利用条件は不明。投稿文の具体的な処理手順は、添付READMEだけでは個別に確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131569738476138837"
+      ],
+      "fetched_at": "2026-12-27T14:36:26.943567+00:00",
+      "path": "entries/3d-motion/royvelich-gtm.md",
+      "summary": "READMEでは、対応点に特化した学習なしで、動画生成を介して3D形状間の対応を求める手法と説明されている。形状間の遷移動画で点を追跡し、対応付ける概要が示されている。",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -79957,6 +80061,28 @@
       "path": "articles/2026-12-16-author-generate-up-to-25-free-ai-videos-in-google-vids.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.05610",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された手法・ベンチマーク結果の独立再現や実用環境での動作は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131569738476138837"
+      ],
+      "fetched_at": "2026-12-27T14:36:01.820826+00:00",
+      "path": "articles/2026-12-03-author-generate-track-match-gtm-zero-shot-3d-shape-correspondence-via-video-generation.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
@@ -169398,6 +169524,34 @@
       ]
     },
     {
+      "name": "RefineICL-2",
+      "genre": "eval",
+      "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+      "model": "inclusionAI/LingSante-Pulse-RefineICL-2",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは対象コード・重み等のライセンスをMITNC-1.0と記載。投稿にある参照先の現行LICENSEはMITNC-1.1で、対象モデルのライセンス本文ではない。対象モデルの適用条件はモデルカード内のLICENSEで確認すること。ベンチマーク値は作者側の評価報告であり、独立実測ではない。",
+      "downloads": 0,
+      "likes": 27,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136965128851689872"
+      ],
+      "fetched_at": "2026-12-27T14:46:49.347904+00:00",
+      "path": "models/eval/inclusionai-lingsante-pulse-refineicl-2.md",
+      "summary": "表形式のラベル付きデータから、分類のクラス確率または回帰の連続値を予測するモデルとして公開されている。モデルカードには、凍結チェックポイントを使うNative Modelと、学習データ上で特徴調整・探索を行うThinking Systemの説明がある。性能値は作者側の評価報告。",
+      "purposes": [
+        "eval",
+        "training"
+      ]
+    },
+    {
       "name": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
       "genre": "eval",
       "url": "https://paperswithcode.com/paper/swe-cowork-evaluating-coding-agents-as",
@@ -197370,6 +197524,40 @@
       "purposes": [
         "assets",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "OpenPixel · 像素万象",
+      "genre": "link-asset",
+      "url": "https://github.com/ma1902056219-coder/openpixel",
+      "repo": "ma1902056219-coder/openpixel",
+      "license": "MIT",
+      "stars": 149,
+      "language": "HTML",
+      "created": "2026-11-16",
+      "updated": "2026-12-02",
+      "forks": 31,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 52000,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文は41件と説明していますが、READMEは56件としています。 投稿本文は41件と説明していますが、確認できたREADMEは56件と記載しています。READMEは作品内UIとソースコメントが主に中国語とも説明しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124895753927881057"
+      ],
+      "fetched_at": "2026-12-27T14:40:15.700632+00:00",
+      "path": "entries/link-asset/ma1902056219-coder-openpixel.md",
+      "summary": "READMEによると、ブラウザー上で動くピクセル実験をオンラインで試し、作品ごとのソースを取得して編集できます。各作品に操作説明があり、READMEはビルドやAIインターフェースが不要と説明しています。",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -254254,6 +254442,41 @@
       "summary": "複数のハードウェアアーキテクチャと多数のボードをサポートする、リソース制約のあるデバイス向けリアルタイムOS。公式READMEでは、環境センサーやウェアラブル機器からスマートウォッチ、IoTゲートウェイまでの用途を挙げている。投稿者はセンサー、コントローラー、接続機器向けの組み込みシステム構築に使えると紹介している。",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "LightCraft",
+      "genre": "other",
+      "url": "https://github.com/storytold/lightcraft",
+      "repo": "storytold/lightcraft",
+      "license": "Apache-2.0",
+      "stars": 17322,
+      "language": "Rust",
+      "created": "2026-09-30",
+      "updated": "2026-12-27",
+      "forks": 6413,
+      "open_issues": 1701,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 144571,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるMCP経由の操作例（露出・ホワイトバランス調整、プレビュー確認後の一括書き出し）は、提示されたREADME本文の確認範囲では個別手順や再現条件を確認できていない。実用性・再現性は未確認。READMEのライセンス表示は「MIT OR Apache-2.0」だが、取得済みのAPI計測値はApache-2.0としているため、適用条件はリポジトリのLICENSEで確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131513104450392223"
+      ],
+      "fetched_at": "2026-12-27T14:39:41.019819+00:00",
+      "path": "entries/other/storytold-lightcraft.md",
+      "summary": "写真ライブラリと非破壊RAW現像を行うアプリ。READMEは露出、コントラスト、ハイライト、シャドウ、ホワイトバランス、カラー調整、トーンカーブ、マスク、書き出し等の機能を説明している。MCPを通じてAIエージェントから操作可能とREADMEに記載。",
+      "purposes": [
+        "agent",
+        "development"
       ]
     },
     {
@@ -315141,6 +315364,40 @@
       ]
     },
     {
+      "name": "WorldGround3D",
+      "genre": "other",
+      "url": "https://github.com/PolyU-VCLab/WorldGround3D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文で確認できる範囲に推論の具体的なセットアップ手順は含まれていないため、依存関係や実行条件の詳細は不明。READMEはコードをApache-2.0、モデルをApache-2.0と表示しているが、モデル利用条件の詳細は確認できていない。",
+      "repo": "PolyU-VCLab/WorldGround3D",
+      "stars": 35,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 3154,
+      "language": "Python",
+      "created": "2026-07-19",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131554630048030821"
+      ],
+      "fetched_at": "2026-12-27T14:48:19.185994+00:00",
+      "path": "entries/other/polyu-vclab-worldground3d.md",
+      "summary": "公式READMEによると、単一のRGB画像とカテゴリ名、画像上の点、2Dボックス、または参照・推論クエリを入力し、該当する対象物の集合をメトリック3Dボックスで返す。対象数は0件・1件・複数件に対応すると説明されている。作者側の説明であり、ここでは独立した実機検証をしていない。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Worldsmith",
       "genre": "other",
       "url": "https://github.com/ovidiuvio/worldsmith",
@@ -370640,6 +370897,27 @@
       "purposes": [
         "video-gen",
         "image-gen"
+      ]
+    },
+    {
+      "name": "AnyFlow 2.0 の basis head が実行時に適用されない問題と ComfyUI wrapper の修正・再計測",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/10/genai-lab-177-anyflow-2-0-basis-head-was-not-applied-at-runtime-confirmed-one-line-fix-args-3-transformer-options-re-measured-rtx-5060-ti-16gb-fixed-1gpu-448-464s-2gpu-334s-fixed-run1-run2-pixel-pcm-i/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 5060 Ti環境の計測値や画質評価は記事著者の報告であり、独立実測ではない。記事自身も2枚生成の334.4秒はGPU0側でLoRAが外れていた値と後日訂正しており、速度比較には使えない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131543953401155626"
+      ],
+      "fetched_at": "2026-12-27T14:40:01.634901+00:00",
+      "path": "articles/2026-12-10-author-anyflow-2.0-basis-head-comfyui-wrapper.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
