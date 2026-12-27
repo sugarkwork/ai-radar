@@ -1,5 +1,5 @@
 {
-  "count": 12651,
+  "count": 12663,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -55672,6 +55672,40 @@
       ]
     },
     {
+      "name": "TG-Persona",
+      "genre": "agent-framework",
+      "url": "https://github.com/MakkaPakka518/TG-Persona",
+      "repo": "MakkaPakka518/TG-Persona",
+      "license": "AGPL-3.0",
+      "stars": 88,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-12-26",
+      "forks": 44,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 26490,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果はREADMEの記述に基づき、実用性や再現性は独立確認していません。Telegram等の各サービス規約と利用許可を確認してください。READMEではPython 3.11とDocker対応を明記していますが、依存関係の詳細はここで確認できた範囲に含まれていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137183719169691723"
+      ],
+      "fetched_at": "2026-12-27T20:52:49.546832+00:00",
+      "path": "entries/agent-framework/makkapakka518-tg-persona.md",
+      "summary": "READMEによると、Telegram個人アカウントでのAIチャット、キーワード自動返信、群聊总结、签到、抢红包、Emby/Jellyfin視聴タスク、複数アカウント管理などをWebパネルから設定できます。AIチャットについては人格・複数タスク・APIローテーション・会話記憶・Token上限などが記載されています。機能",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Hermes Conductor",
       "genre": "agent-framework",
       "url": "https://github.com/forcewake/hermes-conductor",
@@ -69311,6 +69345,27 @@
       "path": "articles/2026-12-24-author-anthropic-claude-222-zcash.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Anthropicの2026年12月リスク更新における公開情報と評価の透明性を論じる投稿",
+      "genre": "article",
+      "url": "https://x.com/JayWisdom12/status/2131225690074689594",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は、公開された説明だけでは評価を独立に再構成できないと批判し、閾値・証拠カテゴリ・重み付け・信頼度・決定権限・停止および再開基準の公開を提案している。これは投稿者の評価と提案であり、Anthropicがその項目を公開済み、またはこれらの開示が独立検証に十分だと確認されたわけではない。Anthropicの更新自体も証拠の一部を機密保護等を理由に伏せていると説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/JayWisdom12/status/2131225690074689594"
+      ],
+      "fetched_at": "2026-12-27T20:58:43.438309+00:00",
+      "path": "articles/2026-12-27-author-anthropic-2026-12.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -93185,6 +93240,27 @@
       ]
     },
     {
+      "name": "Microsoft、最先端AIの公開前の政府審査義務化を提言",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載内容はMicrosoftが提案した政策案であり、成立済みの法律や独立評価の結果を示すものではない。政府評価や暗号解読用途の制限などの効果は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/X_searchhsrf/status/2131224024458174780"
+      ],
+      "fetched_at": "2026-12-27T21:00:46.738682+00:00",
+      "path": "articles/2026-12-09-author-microsoft-ai.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
       "name": "Microsoft、耐量子暗号への移行目標を2027年末に前倒し",
       "genre": "article",
       "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/",
@@ -113756,6 +113832,27 @@
       ]
     },
     {
+      "name": "エンタープライズLLMゲートウェイの要件とは？主要5社を比較",
+      "genre": "article",
+      "url": "https://www.workato.com/the-connector/ja/llm-gateway-router-criteria/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較内容は記事内で各ベンダー自身のページの表現を基にしたと説明されている。記載された機能・効果は著者による紹介であり、独立した実機検証や比較試験は確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/workato_jp/status/2131229063834730739"
+      ],
+      "fetched_at": "2026-12-27T20:56:04.948539+00:00",
+      "path": "articles/2026-12-10-author-llm-5.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "エージェンティックAIの予算超過と推論以外のコスト",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
@@ -130648,6 +130745,40 @@
       "fetched_at": "2026-12-19T17:13:18.515298+00:00",
       "path": "entries/coding-agent/jinchenma94-bazi-skill.md",
       "summary": "READMEによると、対話形式で氏名・生年月日・出生時刻・性別・出生地などを収集し、四柱八字を排盤して、大運・流年を計算します。日主の強弱、十神、五行、格局、大運・流年を分析し、仕事・感情・健康などについて提案すると説明されています。九冊の古典命理書を参照すると記載されています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "fx",
+      "genre": "coding-agent",
+      "url": "https://github.com/vercel-labs/fx",
+      "repo": "vercel-labs/fx",
+      "license": "Apache-2.0",
+      "stars": 4428,
+      "language": "Zig",
+      "created": "2026-08-11",
+      "updated": "2026-12-27",
+      "forks": 523,
+      "open_issues": 576,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 348495,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験段階でリスクを承知の上で使用するよう明記している。WebAssemblyビルドも実験段階。インストール後の実機動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/kelvin2070156/status/2131228737337176354"
+      ],
+      "fetched_at": "2026-12-27T20:56:30.132939+00:00",
+      "path": "entries/coding-agent/vercel-labs-fx.md",
+      "summary": "Zig製のネイティブバイナリとして動くコーディングエージェントCLI。ファイルの検索・読み取り・編集、シェルコマンド実行、Web検索とURL読み込み、サブエージェントへの作業委任をREADMEが案内している。fx askでスクリプトやCIから単発依頼を送り、--jsonで構造化出力を得られる。ACPクライアントからst",
       "purposes": [
         "coding-agent"
       ]
@@ -218338,6 +218469,42 @@
       ]
     },
     {
+      "name": "Colab-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/googlecolab/colab-mcp",
+      "repo": "googlecolab/colab-mcp",
+      "license": "Apache-2.0",
+      "stars": 2228,
+      "language": "Python",
+      "created": "2025-10-24",
+      "updated": "2026-06-23",
+      "forks": 358,
+      "open_issues": 42,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の対応条件は、クライアントがnotifications/tools/list_changedに対応し、端末上でローカル実行されること。投稿にあるAntigravity対応、GPU実行、ファイル転送の詳細はREADMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zhouuohzz/status/2131262200891269144"
+      ],
+      "fetched_at": "2026-12-27T21:04:36.040753+00:00",
+      "path": "entries/mcp-server/googlecolab-colab-mcp.md",
+      "summary": "ローカルのエージェントを、ブラウザー上のColabセッションに接続するMCPサーバー。READMEは対応条件として、クライアントがnotifications/tools/list_changedをサポートし、利用端末上でローカル実行されることを挙げている。",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "model-serving"
+      ]
+    },
+    {
       "name": "mcp-memory-service",
       "genre": "mcp-server",
       "url": "https://github.com/doobidoo/mcp-memory-service",
@@ -274928,6 +275095,40 @@
       ]
     },
     {
+      "name": "torlink",
+      "genre": "other",
+      "url": "https://github.com/baairon/torlink",
+      "repo": "baairon/torlink",
+      "license": "MIT",
+      "stars": 6817,
+      "language": "TypeScript",
+      "created": "2026-06-25",
+      "updated": "2026-12-23",
+      "forks": 451,
+      "open_issues": 7,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 714,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Torrent検索・配布を扱うツール。検索元の稼働状況や取得物の内容・権利関係はREADMEだけでは確認できない。README記載の機能や安全性の説明は作者によるもので、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2137014101679243518"
+      ],
+      "fetched_at": "2026-12-27T20:55:24.853521+00:00",
+      "path": "entries/other/baairon-torlink.md",
+      "summary": "ターミナル上で複数のTorrent検索元を横断検索し、結果のサイズや共有者数を表示してダウンロードできる。検索カテゴリはゲーム、映画、テレビ、アニメ。TUIのほか、検索結果をJSONで返すheadlessモード、seed・watch・HTTP serve・files配信などのCLI機能もREADMEに記載されている。検",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "Automerge",
       "genre": "other",
       "url": "https://github.com/automerge/automerge",
@@ -292988,6 +293189,41 @@
       ]
     },
     {
+      "name": "Keystone",
+      "genre": "other",
+      "url": "https://github.com/seeARMS/keystone",
+      "repo": "seeARMS/keystone",
+      "license": "Apache-2.0",
+      "stars": 1749,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-27",
+      "forks": 199,
+      "open_issues": 70,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は第三者HDカメラを最大10台接続できると主張する一方、READMEはAI Portが最大3台のHDカメラに対応すると記載。 投稿文は第三者カメラを最大10台接続できると述べていますが、添付READMEではAI Portの説明が「up to three HD cameras」となっており、台数が一致しません。READMEの対象機能に関する説明を本文に採用しました。記載された機能の実機動作は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131228876307337354"
+      ],
+      "fetched_at": "2026-12-27T20:56:08.898182+00:00",
+      "path": "entries/other/seearms-keystone.md",
+      "summary": "READMEによると、KeystoneはUniFi Protectに仮想AI Key（任意で仮想AI Port）として登録し、ローカル検索、イベント説明、顔・ナンバープレート認識、第三者カメラのスマート検知、音声文字起こしなどを利用できるソフトウェアです。機能ごとに既定で無効のものや、OllamaまたはAPIのビジョン",
+      "purposes": [
+        "tts-audio",
+        "model-serving"
+      ]
+    },
+    {
       "name": "HGTV",
       "genre": "other",
       "url": "https://github.com/pan8664716/HGTV",
@@ -307641,6 +307877,43 @@
       ]
     },
     {
+      "name": "ModelScope Cookbook（魔搭紫皮书）",
+      "genre": "other",
+      "url": "https://github.com/modelscope/ms-cookbook",
+      "repo": "modelscope/ms-cookbook",
+      "license": "Apache-2.0",
+      "stars": 570,
+      "language": "HTML",
+      "created": "2026-09-11",
+      "updated": "2026-12-14",
+      "forks": 94,
+      "open_issues": 10,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 51,
+      "size_kb": 184788,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125063354989592740"
+      ],
+      "fetched_at": "2026-12-27T21:04:06.280274+00:00",
+      "path": "entries/other/modelscope-ms-cookbook.md",
+      "summary": "開源モデルの選定、推論・デプロイ、データ準備、微調整と評価、RAG、Agent、AIGC、端末向けアプリなどを学べる。READMEは41章・8テーマ構成と説明し、音声助手、企業ナレッジQA、商品画像生成・編集、Agent開発などの事例を案内している。",
+      "purposes": [
+        "image-gen",
+        "agent",
+        "rag",
+        "ops"
+      ]
+    },
+    {
       "name": "OpenCAMLib",
       "genre": "other",
       "url": "https://github.com/aewallin/opencamlib",
@@ -316980,6 +317253,40 @@
       "summary": "数式に基づく表面形成のシミュレーションから、albedo、OpenGL normal、roughness、heightのマップを生成する。READMEでは、樹皮、岩、森林床、泥と落ち葉などの例を示し、512pxから4K以上の解像度とタイル可能性を説明している。プリセット生成のほか、参照スキャンに合わせたフィッティング、",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PC Aquarium",
+      "genre": "other",
+      "url": "https://github.com/ahmtsahin/pc-aquarium",
+      "repo": "ahmtsahin/pc-aquarium",
+      "stars": 212,
+      "forks": 15,
+      "open_issues": 4,
+      "size_kb": 68239,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 37,
+      "commits_90d": 37,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131229990327058764"
+      ],
+      "fetched_at": "2026-12-27T20:54:08.410165+00:00",
+      "path": "entries/other/ahmtsahin-pc-aquarium.md",
+      "summary": "READMEによると、実行中のプログラムを魚として表示し、メモリ使用量を魚の大きさ、CPU負荷を泳ぐ速さ、ネットワーク接続を泡で表現します。プログラムを開くと魚が現れ、閉じると退場し、同じプログラムに属するプロセスは一匹にまとめると説明されています。魚にカーソルを合わせるとメモリ、CPU、接続先の国などを表示。デスクト",
+      "purposes": [
+        "network"
       ]
     },
     {
@@ -377353,6 +377660,42 @@
       ]
     },
     {
+      "name": "RobotDLSS",
+      "genre": "video-gen",
+      "url": "https://github.com/allenai/RobotDLSS",
+      "repo": "allenai/RobotDLSS",
+      "license": "unknown",
+      "stars": 82,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 183154,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131237541944672289"
+      ],
+      "fetched_at": "2026-12-27T20:50:06.238429+00:00",
+      "path": "entries/video-gen/allenai-robotdlss.md",
+      "summary": "シミュレーターのRGB映像と対象シーン・ロボット・物体の参照写真1〜8枚から、シミュレーション映像に画素位置を合わせた写実的なフレームを生成する。深度、インスタンスID、カメラ姿勢は任意入力。全モデルの推論コードと、MuJoCoデータセットを再レンダリングするワークフローを提供する。",
+      "purposes": [
+        "video-gen",
+        "training",
+        "robotics"
+      ]
+    },
+    {
       "name": "AURA: AUdio-dRiven streaming Avatar",
       "genre": "video-gen",
       "url": "https://github.com/kyutai-labs/aura",
@@ -383718,6 +384061,33 @@
       "fetched_at": "2026-12-27T13:59:58Z",
       "path": "models/video-gen/ifm-fastpan2.md",
       "summary": "テキストからの動画生成と、入力画像を最初のフレームに使う画像から動画への生成に対応するとモデルカードに記載されています。記載された設定は1248×704、24 fps、5〜20秒です。モデルカード掲載の評価では、テキスト動画生成は教師モデルより動きが少なく、画像動画生成は開始時に入力画像から大きく変化する場合があるとさ",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "F²Edit",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/pacer12321/F2Edit",
+      "model": "pacer12321/F2Edit",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ページの記載を確認したもので、手順の実機再現性は未確認。利用前にMiniMax H3 Community License Agreementの制限を確認すること。",
+      "downloads": 77,
+      "likes": 10,
+      "created": "2026-12-08",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131223959744004532"
+      ],
+      "fetched_at": "2026-12-27T21:01:50Z",
+      "path": "models/video-gen/pacer12321-f2edit.md",
+      "summary": "動画をテキスト指示で編集するための重み。配布ページでは、動画を17フレーム単位で処理し、姿勢・形状・表情などの構造編集や外観編集を行うと説明されている。",
       "purposes": [
         "video-gen"
       ]
