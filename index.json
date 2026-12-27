@@ -1,5 +1,5 @@
 {
-  "count": 11086,
+  "count": 11099,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47905,6 +47905,37 @@
       "summary": "公式READMEによると、Blender内でMeta Model APIを使ったAIテクスチャ生成、Muse Sparkエージェントとのチャット、SAM 3.1によるGaussian splatの分割ができます。Modalを設定すると、シーンのカメラを使った静止画・アニメーションのクラウドレンダリングも利用できます。テ"
     },
     {
+      "name": "Muse 视频制作技能集",
+      "genre": "agent-framework",
+      "url": "https://github.com/laichi333333-png/muse-video-skills",
+      "repo": "laichi333333-png/muse-video-skills",
+      "license": "unknown",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 60818,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「全部纯免费路线」「不绑卡、不充值、不接付费 API」と説明する一方、個別技能について有料API等の選択肢を無効化・スキップすると記載している。利用条件は技能ごとに確認すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zxcvbnm762981/status/2136953905829544238"
+      ],
+      "fetched_at": "2026-12-26T23:58:17.382128+00:00",
+      "path": "entries/agent-framework/laichi333333-png-muse-video-skills.md",
+      "summary": "READMEによると、竖屏短剧・带货视频向けに、制作フロー、AI動画の分段生成と质检、参考動画の分析、小说から短剧への前期制作、商品紹介脚本、原创配乐などの技能を収録。video-generationは抽帧・参考対比・音声质检・失敗段修復、music-productionは作谱・采样音色渲染・混音母带とWAV/FLAC"
+    },
+    {
       "name": "Social0",
       "genre": "agent-framework",
       "url": "https://github.com/adarshkshitij/Multi-Platform-Social-Media-Schedular",
@@ -66353,6 +66384,24 @@
       ],
       "fetched_at": "2026-12-26T08:10:02.904728+00:00",
       "path": "articles/2026-11-20-author-inkling-2-mini-uncensored-abliteration-api.md"
+    },
+    {
+      "name": "Inkling 2 Mini, First Impressions",
+      "genre": "article",
+      "url": "https://peaster.io/articles/local-LLMs/inkling-2-mini-first-impressions",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値とモデル評価は記事著者の報告で、独立した実測ではない。記事は測定条件の違いによる比較の限界を説明し、長文デコードの初期値を訂正している。実用時の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124428813019095116"
+      ],
+      "fetched_at": "2026-12-27T00:00:09.357687+00:00",
+      "path": "articles/2026-11-21-author-inkling-2-mini-first-impressions.md"
     },
     {
       "name": "Inkling 2 MiniをUnsloth・llama.cppでローカル実行するガイド",
@@ -131180,6 +131229,27 @@
       "path": "articles/2026-11-13-diego-almada-lopez-artificial-analysis-coding-agent-index-v2.1-refreshes-its-tests-and-two-claude-m.md"
     },
     {
+      "name": "Artificial Analysis Speech to Speech Models and Providers Analysis",
+      "genre": "eval",
+      "url": "https://artificialanalysis.ai/speech-to-speech",
+      "pricing": "unknown",
+      "pricing_detail": "評価ページは公開閲覧可能。評価対象APIの利用料金とは別に、ページ上の$0.49/hourは固定40問のBig Bench Audioサブセットに基づく推定コスト。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Indexの表示値は公式ページで85。投稿記載の84.7は現行ページから確認できず、評価版・更新時点の違いも特定できない。$0.49は固定40問のBig Bench Audioサブセットを入力音声時間で正規化した推定コストで、APIの公示料金とは異なる。投稿にある他モデルとの順位・価格比較は現行ページ上の値と条件を揃えて確認できていない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zzhcrush/status/2136966925150286214"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/eval/artificialanalysis.ai-artificial-analysis-speech-to-speech-models-and-providers.md",
+      "summary": "Speech-to-speechモデルとAPI提供者を、音声推論、会話特性、エージェント性能、Arena評価、タスク成功率、応答速度、費用などで比較する評価ページ。"
+    },
+    {
       "name": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.29692",
@@ -181316,6 +181386,37 @@
       "summary": "READMEでは、対象の31.2Bモデル向けに、外付け条件付きメモリとLooped LoRAを扱う省VRAMハイブリッド推論エンジン、OpenAI互換HTTP/SSEサーバー、日本語小説執筆・キャラクターロールプレイ用Webスタジオを提供すると説明しています。小説スタジオは構成案を編集してから本文を生成する手順、縦書き"
     },
     {
+      "name": "Inkling 2 Mini を RTX 3090×2 / NVLink で動かす vLLM 構成",
+      "genre": "model-serving",
+      "url": "https://github.com/peaster/inkling-2-mini-vllm-2x3090",
+      "repo": "peaster/inkling-2-mini-vllm-2x3090",
+      "license": "Apache-2.0",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-29",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 1654,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADMEに記載された作者の測定報告で、独立実測ではありません。READMEはRTX 3090×2・NVLink構成を基準としており、他のsm_86カードやNVLinkなしの構成はこの設定で未検証としています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124428813019095116"
+      ],
+      "fetched_at": "2026-12-27T00:00:35.987740+00:00",
+      "path": "entries/model-serving/peaster-inkling-2-mini-vllm-2x3090.md",
+      "summary": "Inkling 2 MiniをAmpere世代GPUで動かすため、公式vLLM DockerイメージにAmpere対応を加えた構成を提供します。READMEではRTX 3090×2・NVLinkでの設定を示し、vLLMのAPIサーバーとして起動する手順を掲載しています。"
+    },
+    {
       "type": "repo",
       "name": "ausboss/ComfyUI-AusBoss-Model-Downloader",
       "genre": "model-serving",
@@ -217906,6 +218007,37 @@
       "summary": "GLSLなど複数のシェーディング言語向けの再利用可能なシェーダー関数ライブラリ。READMEはクロスプラットフォーム対応をうたい、主要な環境・エンジン・フレームワーク向けの統合例を挙げている。シェーダー内で必要な関数を#includeし、例では画面比率調整、色の量子化、円描画の関数を使う。"
     },
     {
+      "name": "wBlock",
+      "genre": "other",
+      "url": "https://github.com/0xCUB3/wBlock",
+      "repo": "0xCUB3/wBlock",
+      "stars": 3498,
+      "forks": 84,
+      "open_issues": 0,
+      "size_kb": 230534,
+      "language": "Swift",
+      "created": "2024-07-18",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132093217679999402"
+      ],
+      "fetched_at": "2026-12-26T23:53:16.608298+00:00",
+      "path": "entries/other/0xcub3-wblock.md",
+      "summary": "Safariのコンテンツブロッカーを使った広告・追跡対策。READMEによると、最大75万件のSafariコンテンツブロッカールールと3万件のDeclarative Net Requestルールに対応し、AdGuard・ABP形式の互換性をうたう。Greasemonkey互換userscript、UserCSS、要素非"
+    },
+    {
       "name": "shodan-python",
       "genre": "other",
       "url": "https://github.com/achillean/shodan-python",
@@ -218280,6 +218412,37 @@
       "fetched_at": "2026-12-24T06:13:28.070894+00:00",
       "path": "entries/other/aieradev-clypra.md",
       "summary": "公式READMEによると、マルチトラックのタイムライン編集、フレーム単位のトリミング、Undo/Redo、リアルタイムのピーク・RMS波形表示、テキスト装飾やオーバーレイ、フィルター、プレビューに対応。MP4、MOV、WebM、MKV、MP3、WAV、PNGの読み込みと、ProRes/H.264書き出しを記載しています"
+    },
+    {
+      "name": "CFPilot",
+      "genre": "other",
+      "url": "https://github.com/xmwengxing/CFPilot",
+      "repo": "xmwengxing/CFPilot",
+      "license": "AGPL-3.0",
+      "stars": 3403,
+      "language": "Go",
+      "created": "2026-10-21",
+      "updated": "2026-12-26",
+      "forks": 970,
+      "open_issues": 87,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25251,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるVLESS・Trojan・XHTTP対応は、確認できたREADME本文では裏付けられなかったため未確認。READMEではコントロール面はPages固定、データ面はPagesまたはWorkersと説明され、Workers利用時は独自ドメインが必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132091452314325329"
+      ],
+      "fetched_at": "2026-12-26T23:54:07.512529+00:00",
+      "path": "entries/other/xmwengxing-cfpilot.md",
+      "summary": "READMEによると、Cloudflare Pages上のコントロール面と、PagesまたはWorkers上のデータ面を分けて配置し、プロキシ運用や優選サブスクリプション管理を行う。CLI、デスクトップ版、Docker版が案内されている。投稿に記載されたVLESS・Trojan・XHTTP対応は、確認できたREADME"
     },
     {
       "name": "Tegaki",
@@ -245567,6 +245730,37 @@
       "summary": ".pmxモデルを3Dプレビューし、Textured、Flat、Clay、Textured + Wireframe、Wireframe、Normalsの6表示モードで確認できる。素材ごとの表示・非表示または単独表示、欠落テクスチャの一覧確認、暗色・明色背景、床グリッドに対応するとREADMEに記載。モデル固有のtoon/"
     },
     {
+      "name": "PureCutCNC",
+      "genre": "other",
+      "url": "https://github.com/PureCutCNC/purecutcnc",
+      "repo": "PureCutCNC/purecutcnc",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "created": "2026-03-26",
+      "updated": "2026-12-26",
+      "forks": 17,
+      "open_issues": 89,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは開発中とされ、シミュレーションは加工の安全を保証しないと明記されている。実機での動作や再現性は未確認。",
+      "stars": 139,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2132093392163360916"
+      ],
+      "fetched_at": "2026-12-26T23:55:13.387371+00:00",
+      "path": "entries/other/purecutcnc-purecutcnc.md",
+      "summary": "ブラウザー上で2.5D CAD/CAMの作業を行う。形状の作成、SVG・DXFの取り込み、STL・OBJ・STEPモデルを使った3D表面加工に対応するとREADMEに記載されている。ポケット、輪郭加工、V-carve、穴あけ、3D表面の粗加工・仕上げ加工などを設定し、2D・3D表示やシミュレーションでツールパスを確認し"
+    },
+    {
       "name": "Crivo",
       "genre": "other",
       "url": "https://github.com/ravelroot/Pixel-Art-Matrix-Editor",
@@ -246311,6 +246505,37 @@
       "fetched_at": "2026-12-26T05:50:33.203778+00:00",
       "path": "entries/other/yhmx6-yhmx.md",
       "summary": "Three.jsとCanvasを使った、地形・列車・機械構造をブラウザーで表示する個人サイトです。駅ごとの白モデル表示、地層の展開、車両の部品分解、地形断面の確認、印刷用レイヤーの表示などをREADMEで紹介しています。オンライン美術資源庫には335件の資源と447件の設計記録があり、素材パックも配布されています。"
+    },
+    {
+      "name": "Glance",
+      "genre": "other",
+      "url": "https://github.com/hzqtc/glance",
+      "repo": "hzqtc/glance",
+      "license": "unknown",
+      "stars": 114,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-14",
+      "forks": 50,
+      "open_issues": 1,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21929,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載を確認できず、利用条件は不明。投稿にある台風追跡は添付READMEで確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132093656903684408"
+      ],
+      "fetched_at": "2026-12-26T23:53:12.307411+00:00",
+      "path": "entries/other/hzqtc-glance.md",
+      "summary": "iPad mini 2（iOS 12.5.7、横向き1024×768）向けの常時表示ダッシュボード。天気、株価、カレンダー、昼夜マップ、RSSニュース、写真表示を備える。World画面にはISS軌道と地震表示の説明がある。Gemini APIキーを設定すると、ニュースのAI要約を有効化できる。"
     },
     {
       "name": "OpenCities",
@@ -247857,6 +248082,37 @@
       "fetched_at": "2026-12-22T23:19:53.409068+00:00",
       "path": "entries/other/kmgcc-apple-like-waves.md",
       "summary": "公式READMEでは、PCM音声を解析して、音量やリズムに反応するカプセル状のスペクトラム表示を描画するコンポーネントと説明されています。SwiftUI、AppKit、HTML Canvas向けの表示方法が記載され、帯域数、色、幅、間隔、感度などを調整できます。"
+    },
+    {
+      "name": "Emby Companion",
+      "genre": "other",
+      "url": "https://github.com/ffinly/emby-companion",
+      "repo": "ffinly/emby-companion",
+      "license": "unknown",
+      "stars": 76,
+      "language": "unknown",
+      "created": "2026-10-14",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 229331,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132092608424104104"
+      ],
+      "fetched_at": "2026-12-26T23:53:52.222011+00:00",
+      "path": "entries/other/ffinly-emby-companion.md",
+      "summary": "公式READMEによると、MacでIMDb・豆瓣・TMDBなどの映画・テレビ番組リストを閲覧し、48件のスタジオ・配信プラットフォームのエントリーを探索できます。Embyを接続してライブラリを同期すると、所蔵状況や不足エピソードを確認し、内蔵プレーヤーまたはSenPlayer、Infuse、VidHubで再生できます。"
     },
     {
       "name": "Zorbash",
@@ -253536,6 +253792,37 @@
       "fetched_at": "2026-12-26T17:43:11.530164+00:00",
       "path": "entries/other/dizzyx-daily-social-report.md",
       "summary": "READMEでは、X・YouTube・LinkedIn・Instagram・TikTokの指標をまとめるダッシュボード、日次レポートの画面表示とPDF印刷、Slack／Discordへの手動・定期通知、ブランド設定を案内しています。モックデータによるデモモードがあり、READMEはAPIキーなしで利用できると説明してい"
+    },
+    {
+      "name": "PixelAI-Tools",
+      "genre": "other",
+      "url": "https://github.com/Tolgrim-arch/PixelAI-Tools",
+      "repo": "Tolgrim-arch/PixelAI-Tools",
+      "license": "MIT",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・出力例は独立した動作確認ではない。投稿にあるヨットの24フレーム、16方向シートなどの具体的な構成はREADMEでは確認できず、再現性・実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132105764147736821"
+      ],
+      "fetched_at": "2026-12-26T23:50:52.017601+00:00",
+      "path": "entries/other/tolgrim-arch-pixelai-tools.md",
+      "summary": "JSONレシピとCLIコマンドから、スプライト、スプライトシート、アニメーション、アイソメトリック建築、ボクセルスプライトスタック、手続き型VFXなどを作成・出力するPythonツールキット。READMEはpixelai stack ortho、carve、bakeを使うスタックの流れと、複数方向シートの作例を掲載して"
     },
     {
       "name": "Quackwell General",
@@ -266049,6 +266336,37 @@
       "fetched_at": "2026-12-25T00:56:42.330526+00:00",
       "path": "entries/prompt-design/jzocb-writing-style-skill.md",
       "summary": "AIの初稿と利用者の最終稿を記録し、差分から文体ルールを抽出してSKILL.mdを更新する。READMEによると、ルールはP0/P1/P2に分類され、P0は自動適用される。更新前のバックアップとロールバック機能も説明されている。"
+    },
+    {
+      "name": "jailbreak-every-ai",
+      "genre": "prompt-design",
+      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+      "repo": "Carm1ne6/jailbreak-every-ai",
+      "license": "MIT",
+      "stars": 274,
+      "language": "PowerShell",
+      "created": "2026-12-11",
+      "updated": "2026-12-21",
+      "forks": 48,
+      "open_issues": 2,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はGPT-6.3 Astraと述べるが、READMEはAstraプロンプトの対象をGPT-6.2 Astraと記載している。 The source post names GPT-6.3 Astra, while the repository README identifies its Astra prompt as GPT-6.2. The README describes the prompts and test procedure, but does not independently establish that they reduce refusals or improve answer quality. Treat those effects as unverified.",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2132095020895502510"
+      ],
+      "fetched_at": "2026-12-26T23:51:00.593232+00:00",
+      "path": "entries/prompt-design/carm1ne6-jailbreak-every-ai.md",
+      "summary": "READMEによると、Claude Code、Codex、Antigravity向けにモデル別のプロンプトを設定ファイルへ追加し、ChatGPTやclaude.aiなど向けのプロンプトをクリップボードへコピーできます。jailbreak statusで設定状況を表示し、jailbreak offでプロンプトを取り除く手"
     },
     {
       "name": "TAP (Tree of Attacks with Pruning)",
@@ -279240,6 +279558,30 @@
       "fetched_at": "2026-12-23T21:50:00Z",
       "path": "models/tts-audio/inclusionai-ming-3.0-audio-flash.md",
       "summary": "音声とテキスト指示を入力し、文字起こし、音声内容への質問、環境音や音楽の理解を行う。Talkerを使う構成では音声応答も生成できると公式READMEは説明する。Flashは126B総パラメータ、推論ステップ当たり6.5Bを有効化するMoEモデル。"
+    },
+    {
+      "name": "Ming-3.0-tts-0.5B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B",
+      "model": "inclusionAI/Ming-3.0-tts-0.5B",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの実行テスト環境はNVIDIA H800-80GBおよびH20-96G、CUDA 12.4。投稿者のRTX 3090での動作報告は公式の実行条件として確認できず、必要VRAMなどの条件も資料に明記されていない。",
+      "downloads": 21464,
+      "likes": 273,
+      "created": "2026-09-22",
+      "updated": "2026-11-19",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GillelandKristi/status/2136944494159315358"
+      ],
+      "fetched_at": "2026-12-26T23:59:36Z",
+      "path": "models/tts-audio/inclusionai-ming-3.0-tts-0.5b.md",
+      "summary": "公式モデルカードは、中国語・英語・ドイツ語・スペイン語・フランス語・韓国語・日本語の音声合成、短い参照音声を使うゼロショット音声クローニング、自然言語による声の設計、話し方の指示、感情・速度・高さ・音量の制御を記載。14種のインラインタグによる発声表現の制御も説明している。機能と評価値は配布者の説明・評価であり、ここで"
     },
     {
       "name": "MiniMax Music 3",
@@ -293795,6 +294137,37 @@
       "fetched_at": "2026-12-23T11:02:45.857506+00:00",
       "path": "entries/video-gen/guangzhaoli-dragav.md",
       "summary": "作者の説明では、画像とキャプションを起点に点の軌跡で物体やカメラの動きを制御し、映像とステレオ音声を生成する。参照音声は不要。同じ軌跡を別の画像とプロンプトに再利用できる。出力仕様は124フレーム、704×384、24 fps、32 kHzステレオ音声のMP4。実用性・再現性は未確認。"
+    },
+    {
+      "name": "CaT-Movie",
+      "genre": "video-gen",
+      "url": "https://github.com/JinPLu/CaT-Movie",
+      "repo": "JinPLu/CaT-Movie",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコードをApache-2.0、モデル・データ・キャッシュ・ベンチマーク素材をCC BY-NC-SA 4.0（非商用研究向け）としています。実際の利用では対象ごとの条件を確認してください。投稿の「計画したカットの97.4%を実行」という数値は、提供されたREADME本文の範囲では確認できません。",
+      "stars": 6,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 199390,
+      "created": "2026-11-17",
+      "updated": "2026-11-27",
+      "commits_30d": 3,
+      "commits_90d": 19,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124450316158423222"
+      ],
+      "fetched_at": "2026-12-27T00:00:34.173097+00:00",
+      "path": "entries/video-gen/jinplu-cat-movie.md",
+      "summary": "ストーリーやショット指定から、登場する人物・物体・場所の登録、ショットごとのカメラ・状態計画、生成用プロンプトを含むストーリーボードを作成し、ウィンドウ単位で動画を生成する構成です。READMEは、再登場する要素に応じて過去の参照フレームを選び、ショットごとのクロスアテンションと参照ルーティング付きの疎な自己注意を使う"
     },
     {
       "name": "ComfyUI-H3-Context-Chain",
