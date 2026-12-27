@@ -1,5 +1,5 @@
 {
-  "count": 12187,
+  "count": 12201,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33302,6 +33302,27 @@
       ]
     },
     {
+      "name": "表情の参考画像・動画と3Dモデルを並べて見直す制作メモ",
+      "genre": "3d-motion",
+      "url": "https://x.com/tetumemo/status/2137088617835278804",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "表情39種類や制作の進捗は投稿者の説明。制作物の実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2137111998727102879"
+      ],
+      "fetched_at": "2026-12-27T14:00:09.966166+00:00",
+      "path": "articles/2026-12-27-author-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "軍艦島の3D再現とUEの描画・歩行カメラ調整メモ",
       "genre": "3d-motion",
       "url": "https://x.com/KanaWorks_AI/status/2132342886415081809",
@@ -64332,6 +64353,28 @@
       ]
     },
     {
+      "name": "AI動画の今週(8)——Kling 4.5 Previewの線画が39万、Nano Banana 3の写真1枚が雨の路地になり、うちの子がLive2D風に動く。12月第2週に見た8本",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/12/ai-video-weekly-08/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や性能値は記事が紹介する投稿者の説明・報告に基づき、この判定では各投稿・実装を独立検証していない。記事中の『保存数が手順を取っておきたい人が多い証拠』『保存数でも支持』という解釈は著者の推測であり、確認された根拠とは区別する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131555013164163088"
+      ],
+      "fetched_at": "2026-12-27T13:53:25.264089+00:00",
+      "path": "articles/2026-12-12-author-ai-8-kling-4.5-preview-39-nano-banana-3-1-live2d-12-2-8.md",
+      "purposes": [
+        "image-gen",
+        "video-gen"
+      ]
+    },
+    {
       "name": "AI動画の指示を具体化する：カメラワーク名を使う",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119916693346799846",
@@ -73412,6 +73455,27 @@
       "path": "articles/2026-12-18-author-comfyui-mie-tela-0.19.4-0.20.1-v2.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela v0.14.0のModel Residency・native replayとSpark-H3比較",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2131545981233832116",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-11時点のREADMEと差分を参照したスナップショット。現在の公式READMEは後続版の内容を含むため、記事記載の版固有条件を現行仕様として扱わないこと。Spark-H3比較は記事記載の作者実測であり、独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131545981233832116"
+      ],
+      "fetched_at": "2026-12-27T14:02:24.633921+00:00",
+      "path": "articles/2026-12-14-author-comfyui-mie-tela-v0.14.0-model-residency-native-replay-spark-h3.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -83900,6 +83964,27 @@
       ]
     },
     {
+      "name": "Inkling 2 Mini Base — 基盤モデルと研究用途の紹介",
+      "genre": "article",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の研究上の有用性や、紹介されている実験の実用性・再現性は独立に確認していない。モデルの用途・性能等は記事および提供者の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AIWarper/status/2131542165402837292"
+      ],
+      "fetched_at": "2026-12-27T14:04:21.604760+00:00",
+      "path": "articles/2026-12-11-author-inkling-2-mini-base.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Inkling 2 Mini Uncensored: abliteration手法とベンチマーク、API利用手順",
       "genre": "article",
       "url": "https://openuncensored.com/blog/inkling-2-mini-uncensored",
@@ -88024,6 +88109,28 @@
       ]
     },
     {
+      "name": "MTVEdit-H3とH3-MT-VAE：MiniMax H3の反復動画編集とVAE再構成",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/12/genai-lab-184-mtvedit-h3-lovart-lora-for-multi-round-video-editing-on-minimax-h3-ref2va-360mb-keeps-quality-across-5-edits-h3-mt-vae-decoder-finetune-psnr-24-28-to-30-64-db-at-round-10-comfyui-format/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事著者自身が未検証と明記。ComfyUI変換版が元LoRAと同じ内容であることや、紹介された効果の独立再現は確認されていない。H3-MT-VAEの数値はLovart Researchの評価条件に基づく作者報告。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131548453109170454"
+      ],
+      "fetched_at": "2026-12-27T14:00:03.543338+00:00",
+      "path": "articles/2026-12-12-author-mtvedit-h3-h3-mt-vae-minimax-h3-vae.md",
+      "purposes": [
+        "video-gen",
+        "media"
+      ]
+    },
+    {
       "name": "MVCHead: Multi-view Consistent 3D Gaussian Head Avatars “without” Multi-view Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2605.25220",
@@ -89792,6 +89899,25 @@
       ],
       "fetched_at": "2026-12-23T01:43:13.937461+00:00",
       "path": "articles/2026-11-17-author-minimax-h3-image-ncnn-vulkan.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "MiniMax H3 Pro v0.6.1：ComfyUI標準H3をSampling Presetで加速する手順と注意点",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/12/genai-lab-183-minimax-h3-pro-v0-6-1-comfyui-node-pack-sampling-preset-speed-auto-sparse-attention-sol-attn-chunked-int8-dense-mlp-chunking-rtx-5080-16gb-768p-25-9-to-10-9-s-per-step-2k-hires-111-9-to/",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131546919818473514"
+      ],
+      "fetched_at": "2026-12-27T14:03:15.875465+00:00",
+      "path": "articles/2026-12-12-author-minimax-h3-pro-v0.6.1-comfyui-h3-sampling-preset.md",
       "purposes": [
         "unclassified"
       ]
@@ -93822,6 +93948,27 @@
         "eval",
         "assistant",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "OpenAI「GPT-6.3 Astra」リリース：動画・音声理解と利用枠拡大を紹介",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用枠の約3倍という比較はOpenAIの発表内容に基づく。記事にあるベンチマークや作例の性能は、独立した再現・実測を確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/itmedia_news/status/2131547116921348518"
+      ],
+      "fetched_at": "2026-12-27T14:02:45.116501+00:00",
+      "path": "articles/2026-12-12-author-openai-gpt-6.3-astra.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -114408,6 +114555,27 @@
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(185) Ideogram 4.6 Dev：構成・編集手順・ComfyUI設定",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/12/genai-lab-185-ideogram-4-6-dev-open-weights-9-3b-single-stream-dit-34-layers-qwen3-vl-8b-text-encoder-flux2-vae-12-steps-no-cfg-up-to-4096x4096-multi-turn-editing-comfyui-0-48-int8-8-9gb-24gb-license/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は「int8のDiT 8.9GBとQwen3-VL-8B 8.7GBで24GB」と記載していますが、参照した公式モデルカードの配布形式一覧はbf16 38GB、fp8 21GB、nf4 14GBで、このint8構成の容量や24GBでの動作条件は確認できませんでした。記事自身も未検証としています。多段編集で変更箇所以外が保たれるという効果は公式の説明・著者の紹介であり、記事筆者による独立実測ではありません。重みの商用利用条件には年間売上の上限に加えて顧客・雇用主やホスト/API提供に関する条件があります。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131550511904223721"
+      ],
+      "fetched_at": "2026-12-27T13:58:04.607618+00:00",
+      "path": "articles/2026-12-12-author-ai-185-ideogram-4.6-dev-comfyui.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -191789,6 +191957,33 @@
       ]
     },
     {
+      "name": "Ostris Caption Grounding 2B",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/ostris/caption_grounding_2B",
+      "model": "ostris/caption_grounding_2B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "座標精度や各環境での実用性は独立に確認していない。RTX 5090での処理速度・VRAM使用量は作者による記載で、独立実測ではない。",
+      "downloads": 360,
+      "likes": 13,
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131557656754049288"
+      ],
+      "fetched_at": "2026-12-27T13:50:45Z",
+      "path": "models/image-gen/ostris-caption_grounding_2b.md",
+      "summary": "画像とキャプションを受け取り、キャプション中の語句に対応する領域を矩形で示す。出力は語句の開始・終了位置と、画像の幅・高さをそれぞれ0〜1000とする左上・右下座標。複数対象の語句には同じ行に複数の矩形を出力する。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Ostris MGIT (preview)",
       "genre": "image-gen",
       "url": "https://huggingface.co/ostris/ostris_mgit_preview",
@@ -209830,6 +210025,43 @@
       "summary": "x64dbg のネイティブプラグインを HTTP 経由で MCP クライアントに接続する。READMEによると、逆アセンブル、ステップ実行、ブレークポイント設定、レジスタ・メモリの読み取り、モジュールやスレッドの調査などに対応する。Streamable HTTP と SSE を提供する。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Figma MCP Server Guide",
+      "genre": "mcp-server",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "repo": "figma/mcp-server-guide",
+      "license": "unknown",
+      "stars": 2667,
+      "language": "Python",
+      "created": "2025-08-05",
+      "updated": "2026-12-17",
+      "forks": 253,
+      "open_issues": 17,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 1392,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、Starterプランまたは有料プランのView/Collab seatは月最大6回のツール呼び出しと説明されています。Write to the canvasはリモートサーバー限定で、現在ベータ期間中は無料、将来は従量課金予定と記載されています。料金・利用条件は変更される可能性があり、実環境での動作は確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131555582444257636"
+      ],
+      "fetched_at": "2026-12-27T13:53:48.256336+00:00",
+      "path": "entries/mcp-server/figma-mcp-server-guide.md",
+      "summary": "READMEによると、Figma MCP serverはFigmaのデザイン情報やコンテキストをAIエージェントに提供します。機能として、選択したフレームからのコード生成、変数・コンポーネント・レイアウト情報の取得、Code Connectの利用、画像生成、リモートサーバーでのキャンバスへの書き込み、WebページからF",
+      "purposes": [
+        "mcp-server",
+        "web-ui",
+        "image-gen",
+        "coding-agent"
       ]
     },
     {
@@ -299989,6 +300221,40 @@
       ]
     },
     {
+      "name": "hao-patcher",
+      "genre": "other",
+      "url": "https://github.com/lythka/hao",
+      "repo": "lythka/hao",
+      "license": "MIT",
+      "stars": 405,
+      "language": "C",
+      "created": "2026-11-10",
+      "updated": "2026-12-25",
+      "forks": 43,
+      "open_issues": 69,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 26515,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発者プレビューで、READMEが開発・テスト済みとする対象はMacBookPro9,2のみ。他のIntel Macは未テストで、汎用イメージもこのリリースでは動作未確認。専用のテスト用Macでの利用をREADMEが指定し、インストール時は対象ディスク全体が上書きされる。セキュリティ機能の一部が無効化または緩和され、hao-runtimeの実験的なバイナリ変換はプログラムのクラッシュやデータ損傷を起こす可能性がある。投稿にあるARMソフトの速度がネイティブの1/2〜1/3という数値はREADMEで確認できないため記載しない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131546071486628183"
+      ],
+      "fetched_at": "2026-12-27T14:02:43.825268+00:00",
+      "path": "entries/other/lythka-hao.md",
+      "summary": "READMEによると、macOS 27.2.1（26B131）の開発者プレビューを、2012年13インチMacBook Pro（MacBookPro9,2、Ivy Bridge、Intel HD 4000）で動かすためのパッチャー。READMEは同機種でMetalのアクセラレーション、YouTubeの1080pハードウ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "jupyterlab-execute-time",
       "genre": "other",
       "url": "https://github.com/deshaw/jupyterlab-execute-time",
@@ -310726,6 +310992,41 @@
       "summary": "READMEはFreeCAD 1.1.3をWebAssemblyとしてブラウザー内で実行する構成と説明している。作者の説明では、FreeCADのワークベンチ、OCCT形状カーネル、CPythonとPythonワークベンチを含む。READMEの機能一覧にはモデリング、FEM、ファイル入出力、Addon Manager、ブ",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Hello 3DNeko",
+      "genre": "other",
+      "url": "https://github.com/caishi490-pixel/hello-3dneko",
+      "repo": "caishi490-pixel/hello-3dneko",
+      "license": "Apache-2.0",
+      "stars": 75,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-21",
+      "forks": 11,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 42259,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は複数Agentが形状・トポロジー・材質・骨格などを分担すると説明していますが、READMEでは複数Agentの分担協業は設計中で、現状は単一Agent中心としています。 投稿の「キャラクター、衣服、髪などの修復を複数Agentで分担」という説明に対し、READMEでは複数Agentの分担協業は設計中で、現状は単一Agent中心とされています。複雑なキャラクターの一括実測例も補充中です。自動リトポロジー、共有UVアトラス、PBR/AOベイク、GREによる品質確認・ロールバックの各機能は、添付READMEの確認範囲では投稿の説明どおりの現行機能として確認できません。効果や再現性は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131554640474914920"
+      ],
+      "fetched_at": "2026-12-27T13:53:24.900829+00:00",
+      "path": "entries/other/caishi490-pixel-hello-3dneko.md",
+      "summary": "READMEによると、PythonとBlenderを使うローカル3D制作・質検ワークベンチです。外部Agentから工程を呼び出す仕組み、部品ごとのモデリング、UV反投、無頭Blenderでの複数視点レンダリング、WebGL2ビューでの確認と局所修正を説明しています。ローカル記憶、Studio、MCPインターフェースも掲",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -338036,6 +338337,40 @@
       "fetched_at": "2026-12-21T07:27:41.783200+00:00",
       "path": "entries/rag/chroma-core-chroma.md",
       "summary": "文書をコレクションに登録し、クエリに類似する文書を検索できる。READMEでは埋め込みの自動生成と独自の埋め込みの指定、メタデータや文書内容によるフィルターを説明している。検索品質や速度の実測値はREADMEにない。",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
+      "name": "XERJ",
+      "genre": "rag",
+      "url": "https://github.com/xerj-org/xerj",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "298問の評価値や4コアARMでの遅延は投稿者・READMEの報告であり、独立検証は未確認。README抜粋ではQuery-1.5の538msという遅延値を確認できないため、投稿の遅延比較は掲載しない。",
+      "repo": "xerj-org/xerj",
+      "stars": 28025,
+      "forks": 1352,
+      "open_issues": 77,
+      "size_kb": 742390,
+      "language": "Rust",
+      "created": "2026-06-30",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131552823234150903"
+      ],
+      "fetched_at": "2026-12-27T13:54:50.299290+00:00",
+      "path": "entries/rag/xerj-org-xerj.md",
+      "summary": "保存済みの事実をもとに質問を処理し、質問を検索・比較・集計などの短いプログラムに変換して実行する。根拠を出せない場合はUNKNOWN、保存された事実が食い違う場合はCONFLICTを返すとREADMEは説明している。Query-1.5はrc.106からリリースモデルバンドルの既定モデル。",
       "purposes": [
         "rag"
       ]
@@ -369957,6 +370292,33 @@
       "purposes": [
         "video-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "FastPAN2",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/IFM/FastPAN2",
+      "model": "IFM/FastPAN2",
+      "license": "apache-2.0",
+      "downloads": 158,
+      "likes": 27,
+      "created": "2026-10-27",
+      "updated": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較と既知の制約はモデル提供者のモデルカードに記載された評価結果で、独立検証は未確認です。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/toyxyz3/status/2131547985276555716"
+      ],
+      "fetched_at": "2026-12-27T13:59:58Z",
+      "path": "models/video-gen/ifm-fastpan2.md",
+      "summary": "テキストからの動画生成と、入力画像を最初のフレームに使う画像から動画への生成に対応するとモデルカードに記載されています。記載された設定は1248×704、24 fps、5〜20秒です。モデルカード掲載の評価では、テキスト動画生成は教師モデルより動きが少なく、画像動画生成は開始時に入力画像から大きく変化する場合があるとさ",
+      "purposes": [
+        "video-gen"
       ]
     },
     {

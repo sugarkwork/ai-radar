@@ -2,13 +2,13 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 12187 件 — リポジトリ 7764, リンク集 348, 記事 3221, モデル 832, プロンプト 22 / ⚑ 要確認 10510 件
+収録 12201 件 — リポジトリ 7768, リンク集 348, 記事 3229, モデル 834, プロンプト 22 / ⚑ 要確認 10523 件
 
-## リポジトリ（7764）
+## リポジトリ（7768）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### コーディングエージェント（1552）
+### コーディングエージェント（1553）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1387,6 +1387,7 @@
 | [InsForge](entries/mcp-server/insforge-insforge.md) | 13,400 | 1,258 | 週次 | 7 | 2026-12-23 | 2026-12-23 | 2026-12-27 | Apache-2.0 |
 | [iPhone Use](entries/mcp-server/zhongerxin-iphone-use.md) ⚑ | 5,224 | 515 | 月次 | 0 | 2026-10-22 | 2026-12-23 | 2026-12-27 | MIT |
 | [Excel MCP Server](entries/mcp-server/haris-musa-excel-mcp-server.md) | 4,433 | 517 | 毎日 | 77 | 2026-12-22 | 2026-12-23 | 2026-12-27 | MIT |
+| [Figma MCP Server Guide](entries/mcp-server/figma-mcp-server-guide.md) ⚑ | 2,667 | 253 | 週次 | 9 | 2026-12-17 | 2026-12-27 | 2026-12-27 | unknown |
 | [mcp2cli](entries/mcp-server/knowsuchagency-mcp2cli.md) ⚑ | 2,463 | 199 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-27 | MIT |
 | [gflow-cli](entries/mcp-server/ffroliva-gflow-cli.md) ⚑ | 2,449 | 309 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-27 | MIT |
 | [Mirobody](entries/mcp-server/thetahealth-mirobody.md) ⚑ | 2,025 | 311 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-27 | Apache-2.0 |
@@ -1565,7 +1566,7 @@
 | [OpenMontage](entries/video-gen/viganr-openmontage.md) ⚑ | 6 | 0 | 停滞 | 0 | 2026-04-13 | 2026-12-16 | 2026-12-27 | AGPL-3.0 |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-27 | MIT |
 
-### 3D・モーション（1374）
+### 3D・モーション（1375）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2822,6 +2823,7 @@
 | [AnchorSCAD](entries/other/owebeeone-anchorscad.md) | 80 | 2 | 毎日 | 36 | 2026-12-26 | 2026-12-26 | 2026-12-27 | LGPL-2.1 |
 | [cadcore](entries/other/yatskovskyi-cadcore.md) ⚑ | 79 | 10 | 月次 | 0 | 2026-12-16 | 2026-12-26 | 2026-12-27 | MIT |
 | [AssetCat](entries/other/digitalhobbit-assetcat.md) ⚑ | 78 | 7 | 週次 | 6 | 2026-12-13 | 2026-12-25 | 2026-12-27 | MIT |
+| [Hello 3DNeko](entries/other/caishi490-pixel-hello-3dneko.md) ⚑ | 75 | 11 | 毎日 | 100+ | 2026-12-21 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [G-Code Modifier](entries/other/little-did-i-know-gcode.md) ⚑ | 74 | 4 | 毎日 | 42 | 2026-12-27 | 2026-12-27 | 2026-12-27 | MIT |
 | [Perler Beads Generator](entries/other/jett-wu-perler_beads_generator.md) ⚑ | 69 | 27 | 月次 | 0 | 2026-10-11 | 2026-12-17 | 2026-12-27 | MIT |
 | [Noxe Pixel Engine](entries/other/danieljan-design-noxe-pixel-engine.md) ⚑ | 63 | 9 | 週次 | 8 | 2026-11-08 | 2026-11-22 | 2026-12-27 | MIT |
@@ -2944,7 +2946,7 @@
 | [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) ⚑ | 0 | 1 | 週次 | 9 | 2026-12-21 | 2026-12-22 | 2026-12-27 | Apache-2.0 |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-27 | MIT |
 
-### Web・UIデザイン（980）
+### Web・UIデザイン（981）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3371,6 +3373,7 @@
 | [API Anything](entries/mcp-server/goodnight000-api-anything.md) ⚑ | 4,687 | 615 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-27 | MIT |
 | [Dembrandt](entries/mcp-server/dembrandt-dembrandt.md) | 4,350 | 373 | 毎日 | 60 | 2026-12-20 | 2026-12-23 | 2026-12-27 | MIT |
 | [Figma Console MCP Server](entries/mcp-server/southleft-figma-console-mcp.md) ⚑ | 3,668 | 327 | 毎日 | 100+ | 2026-12-23 | 2026-12-25 | 2026-12-27 | MIT |
+| [Figma MCP Server Guide](entries/mcp-server/figma-mcp-server-guide.md) ⚑ | 2,667 | 253 | 週次 | 9 | 2026-12-17 | 2026-12-27 | 2026-12-27 | unknown |
 | [Tavily MCP Server](entries/mcp-server/tavily-ai-tavily-mcp.md) ⚑ | 2,513 | 319 | 週次 | 6 | 2026-11-18 | 2026-12-07 | 2026-12-27 | MIT |
 | [OpenAI Apps SDK Examples Gallery](entries/mcp-server/openai-openai-apps-sdk-examples.md) ⚑ | 2,414 | 537 | 停滞 | 0 | 2026-04-15 | 2026-12-11 | 2026-12-27 | MIT |
 | [Doop](entries/mcp-server/kgoedecke-doop.md) ⚑ | 2,277 | 292 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-27 | AGPL-3.0 |
@@ -4728,7 +4731,7 @@
 | [SkillCorpus](entries/rag/evermind-ai-skillcorpus.md) ⚑ | 723 | 119 | 月次 | 1 | 2026-12-21 | 2026-12-24 | 2026-12-27 | Apache-2.0 |
 | [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) ⚑ | 14 | 2 | 週次 | 16 | 2026-10-29 | 2026-11-09 | 2026-12-27 | MIT |
 
-### 用途未判定（664）
+### 用途未判定（665）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5200,6 +5203,7 @@
 | [SmoovPlay](entries/other/smoovplay-smoovplay.md) ⚑ | 420 | 33 | 毎日 | 37 | 2026-12-24 | 2026-12-24 | 2026-12-27 | MIT |
 | [Calcite](entries/other/ellipog-calcite.md) ⚑ | 419 | 23 | 毎日 | 100+ | 2026-12-27 | 2026-12-27 | 2026-12-27 | MIT |
 | [Valkyrien Skies 2](entries/other/valkyrienskies-valkyrien-skies-2.md) ⚑ | 405 | 210 | 停滞 | 0 | 2026-12-19 | 2026-12-19 | 2026-12-27 | LGPL-3.0 |
+| [hao-patcher](entries/other/lythka-hao.md) ⚑ | 405 | 43 | 毎日 | 100+ | 2026-12-25 | 2026-12-27 | 2026-12-27 | MIT |
 | [jupyterlab-execute-time](entries/other/deshaw-jupyterlab-execute-time.md) ⚑ | 404 | 53 | 週次 | 4 | 2026-12-10 | 2026-12-27 | 2026-12-27 | BSD-3-Clause |
 | [Arturia Efx Fragments の非公式リファレンス](entries/other/mergesun2005-arturia-efx-fragments.md) ⚑ | 399 | 0 | 週次 | 7 | 2026-12-17 | 2026-12-21 | 2026-12-27 | unknown |
 | [swingverse](entries/other/earthtojake-swingverse.md) ⚑ | 397 | 122 | 毎日 | 100+ | 2026-12-22 | 2026-12-26 | 2026-12-27 | MIT |
@@ -8310,7 +8314,7 @@
 | [MiniMax-H3 for Mac](entries/video-gen/akari-sora-minimax-h3-mac.md) ⚑ | 4 | 0 | 毎日 | 100+ | 2026-12-22 | 2026-12-24 | 2026-12-27 | Apache-2.0 |
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-27 | MIT |
 
-### MCPサーバー（466）
+### MCPサーバー（467）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -8491,6 +8495,7 @@
 | [obsidian-local-rest-api](entries/mcp-server/coddingtonbear-obsidian-local-rest-api.md) | 3,314 | 371 | 月次 | 2 | 2026-11-27 | 2026-12-24 | 2026-12-27 | MIT |
 | [terminal-mac](entries/mcp-server/govijr-terminal-mac.md) ⚑ | 3,048 | 219 | 毎日 | 32 | 2026-11-27 | 2026-12-04 | 2026-12-27 | MIT |
 | [x64dbg-MCP Server](entries/mcp-server/duty1g-x64dbg-mcp-server.md) ⚑ | 3,014 | 352 | 月次 | 3 | 2026-11-25 | 2026-12-20 | 2026-12-27 | MIT |
+| [Figma MCP Server Guide](entries/mcp-server/figma-mcp-server-guide.md) ⚑ | 2,667 | 253 | 週次 | 9 | 2026-12-17 | 2026-12-27 | 2026-12-27 | unknown |
 | [12306-mcp](entries/mcp-server/joooook-12306-mcp.md) ⚑ | 2,581 | 357 | 毎日 | 22 | 2026-12-25 | 2026-12-27 | 2026-12-27 | MIT |
 | [Tavily MCP Server](entries/mcp-server/tavily-ai-tavily-mcp.md) ⚑ | 2,513 | 319 | 週次 | 6 | 2026-11-18 | 2026-12-07 | 2026-12-27 | MIT |
 | [mcp2cli](entries/mcp-server/knowsuchagency-mcp2cli.md) ⚑ | 2,463 | 199 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-27 | MIT |
@@ -10128,7 +10133,7 @@
 | [ComfyUI-WhispCut](entries/video-gen/id-fa-comfyui-whispcut.md) ⚑ | 0 | 1 | 週次 | 8 | 2026-12-21 | 2026-12-22 | 2026-12-27 | MIT |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-27 | MIT |
 
-### 画像生成・編集（398）
+### 画像生成・編集（399）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -10434,6 +10439,7 @@
 | [Fumika — ローカル漫画・画像・LoRA学習スタジオ](entries/image-generation/7err4-fumika.md) ⚑ | 6 | 3 | 月次 | 1 | 2026-10-25 | 2026-11-23 | 2026-12-27 | NOASSERTION |
 | [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-27 | unknown |
 | [Aesthetic Atlas](entries/link-inspiration/wechat-numbshark-aesthetic-atlas.md) ⚑ | 15 | 1 | 週次 | 9 | 2026-12-09 | 2026-12-26 | 2026-12-27 | MIT |
+| [Figma MCP Server Guide](entries/mcp-server/figma-mcp-server-guide.md) ⚑ | 2,667 | 253 | 週次 | 9 | 2026-12-17 | 2026-12-27 | 2026-12-27 | unknown |
 | [gflow-cli](entries/mcp-server/ffroliva-gflow-cli.md) ⚑ | 2,449 | 309 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-27 | MIT |
 | [PicLite](entries/mcp-server/amiaoapp-piclite.md) ⚑ | 1,154 | 77 | 毎日 | 62 | 2026-11-23 | 2026-11-23 | 2026-12-27 | GPL-3.0 |
 | [Blueprint MCP](entries/mcp-server/arcadeai-blueprint-mcp.md) ⚑ | 732 | 71 | 停滞 | 0 | 2026-07-22 | 2026-12-27 | 2026-12-27 | unknown |
@@ -10531,7 +10537,7 @@
 | [MiniMax-H3 for Mac](entries/video-gen/akari-sora-minimax-h3-mac.md) ⚑ | 4 | 0 | 毎日 | 100+ | 2026-12-22 | 2026-12-24 | 2026-12-27 | Apache-2.0 |
 | [PRISM H3 控制台](entries/video-gen/mengedameng-prism-h3.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-25 | 2026-12-26 | 2026-12-27 | MIT |
 
-### AIエージェント（382）
+### AIエージェント（383）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -10810,6 +10816,7 @@
 | [AI 测试开发学习路线大全](entries/other/zhoujinjian-ai-testing-guide.md) ⚑ | 206 | 31 | 月次 | 1 | 2026-10-28 | 2026-11-24 | 2026-12-27 | unknown |
 | [obliterate-model](entries/other/0xsero-obliterate-model.md) ⚑ | 195 | 39 | 月次 | 1 | 2026-12-15 | 2026-12-26 | 2026-12-27 | MIT |
 | [Flashduck](entries/other/flashcat-jordan-flashduck.md) ⚑ | 187 | 8 | 週次 | 10 | 2026-11-17 | 2026-11-22 | 2026-12-27 | MIT |
+| [Hello 3DNeko](entries/other/caishi490-pixel-hello-3dneko.md) ⚑ | 75 | 11 | 毎日 | 100+ | 2026-12-21 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [cli-kit](entries/other/benjilx-cli-kit.md) | 50 | 2 | 週次 | 9 | 2026-12-23 | 2026-12-23 | 2026-12-27 | MIT |
 | [agent-caption](entries/other/ahkamboh-agent-caption.md) ⚑ | 44 | 5 | 停滞 | 0 | 2026-10-26 | 2026-12-13 | 2026-12-27 | MIT |
 | [Postbase](entries/other/postbasehq-postbase.md) ⚑ | 35 | 6 | 月次 | 1 | 2026-12-01 | 2026-12-26 | 2026-12-27 | AGPL-3.0 |
@@ -12686,7 +12693,7 @@
 | [Matrix-Game](entries/video-gen/skyworkai-matrix-game.md) ⚑ | 2,972 | 309 | 週次 | 7 | 2026-10-29 | 2026-11-24 | 2026-12-27 | MIT |
 | [noclip: Backroomsのプレイ可能なニューラルワールドモデル](entries/video-gen/yelar-noclip.md) ⚑ | 21 | 3 | 月次 | 1 | 2026-11-28 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 
-### RAG・検索（218）
+### RAG・検索（219）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -12809,6 +12816,7 @@
 | [QMD (Query Markup Documents)](entries/rag/tobi-qmd.md) | 31,265 | 1,973 | 毎日 | 25 | 2026-11-18 | 2026-11-20 | 2026-12-27 | MIT |
 | [OpenDataLoader PDF](entries/rag/opendataloader-project-opendataloader-pdf.md) | 30,261 | 2,897 | 毎日 | 100+ | 2026-11-09 | 2026-11-09 | 2026-12-27 | Apache-2.0 |
 | [Chroma](entries/rag/chroma-core-chroma.md) | 29,922 | 2,679 | 月次 | 2 | 2026-12-18 | 2026-12-21 | 2026-12-27 | Apache-2.0 |
+| [XERJ](entries/rag/xerj-org-xerj.md) ⚑ | 28,025 | 1,352 | 毎日 | 100+ | 2026-12-27 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [Haystack](entries/rag/deepset-ai-haystack.md) ⚑ | 27,296 | 3,630 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-27 | Apache-2.0 |
 | [Typesense](entries/rag/typesense-typesense.md) ⚑ | 27,289 | 1,062 | 月次 | 2 | 2026-12-14 | 2026-12-25 | 2026-12-27 | GPL-3.0 |
 | [RAG-Anything](entries/rag/hkuds-rag-anything.md) ⚑ | 25,186 | 2,952 | 毎日 | 72 | 2026-11-23 | 2026-12-01 | 2026-12-27 | MIT |
@@ -16899,7 +16907,7 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（832）
+## モデル（834）
 
 ### モデル推論・配信（391）
 
@@ -18454,6 +18462,197 @@
 - **[Roblox MPEG Diffusion](models/video-gen/roblox-mpeg-diffusion.md)** ⚑
   - 高解像度の被写体領域と低解像度の背景領域を組み合わせて動画を生成する、Wan2.1ベースのmixed-resolution方式。モデルカードには14B版（704×1280）と1.3B版（480×832）の重みが掲載されている。これは配布元の説明であり、生成品質を独立に実測した結果ではない。
 
+### 画像生成・編集（94）
+
+- **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
+  - 単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。
+- **[AlphaAnything](models/image-gen/wluli-alphaanything.md)** ⚑
+  - 配布ページには、FLUX.2 Klein 9B用のテキストからRGBA生成・画像からRGBA抽出アダプターと、Qwen-Image-2512用のテキスト生成・Qwen-Image-Edit-2511用の画像抽出アダプターが掲載されている。画像抽出では前景または背景レイヤーを指定できるとREADMEに記載。
+- **[AmaFloat版 FLUX.2-klein-4B](models/image-gen/amals367-flux.2-klein-4b-amafloat.md)** ⚑
+  - 投稿者の評価記事では、FLUX.2 Klein 4Bの重みをAmaFloatで圧縮し、推論中に展開する構成を紹介している。著者報告のColab Tesla T4測定ではモデル常駐VRAMが7.22 GiBから5.32 GiBになり、512²のforward passは585 msから681 ms、1024²では2361
+- **[Anima Role Ref KV](models/image-gen/anticpan-anima-role-ref-kv.md)** ⚑
+  - モデルカードでは、キャラクター参照画像とテキストプロンプトを使ってポーズ、衣装、表情、場面を生成でき、v3.1ではポーズ画像も任意で指定可能と説明されている。v3.1はポーズ画像のみでも利用可能とされる。これは配布者の説明で、独立した性能検証ではない。
+- **[Anima-Gem-2.9B](models/image-gen/zamay-anima-gem-2.9b.md)** ⚑
+  - Anima系の拡散モデルを利用したアニメ調の画像生成。配布元はキャラクタータグと自然文を組み合わせた入力を推奨している。
+- **[Anima-Gem-2.9B Turbo LoRA](models/image-gen/aivv73-anima-gem-2.9b.md)** ⚑
+  - Anima-Gem-2.9B向けのTurbo LoRA。モデルカードによると、4〜8ステップでの画像生成を想定し、ComfyUI標準の「Load LoRA (Model Only)」で適用できる。配布者はINT8版との組み合わせも記載している。
+- **[Asuka-FM Air](models/image-gen/aipracticecafe-asuka-fm-air.md)** ⚑
+  - テキストから画像を生成するDiffusion Transformerモデル。配布者は256px・512pxでのベンチマーク結果と、推論時のRoPE座標操作による画面のシフト・ズームを説明している。性能値やカメラ操作の効果は配布者の記述であり、ここでは独立検証していない。
+- **[AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md)** ⚑
+  - Qwen-Image-2.1-Turbo向けのQwen3-VL-8B-InstructテキストエンコーダーをGGUF形式で配布。モデルカードはstable-diffusion.cppでのローカル画像生成と、llama.cppでエンコーダーをチャットモデルとして使う方法を掲載している。作者によれば変更したのはエンコーダー
+- **[AuraFlow](models/image-gen/fal-auraflow.md)**
+  - テキストプロンプトから画像を生成するモデル。Hugging FaceのページはDiffusersからの利用例を掲載しています。
+- **[BEN3 safetensors for ComfyUI](models/image-gen/studioyebisu-ship-it-ben3-safetensors-comfyui.md)** ⚑
+  - 作者のモデルカードでは、ComfyUI上でBEN3の重みを読み込み、画像バッチや動画フレームを処理し、RGBA前景画像または背景合成画像とMASKを出力できると説明されています。FP32とFP16のsafetensorsを収録し、ノードからの自動ダウンロードにも対応するとしています。
+- **[Cactus-Compute/mirage](models/image-gen/cactus-compute-mirage.md)** ⚑  free / Cactus-Compute
+  - 51.3Mパラメータの端末向け視覚モデルMirage。scene記述、検出、OCR、分割、空間関係等を一パスで扱うと説明。
+- **[ChatR Labs Uncensored Omni — Quantized](models/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni-quantized.md)** ⚑
+  - 配布元は、Qwen-Image-2.1をベースにしたコミュニティ改変版として、テキストからの画像生成と画像編集に対応すると説明。GGUF、FP8、INT8、NF4などの量子化ビルドを掲載し、ComfyUIとDiffusersでの利用例を示している。
+- **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
+  - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
+- **[Dreamlet 1.0](models/image-gen/butterfly-ai-labs-dreamlet-1.0.md)** ⚑
+  - ButterFly AI Labsによる実験的な約150Mパラメータのテキスト画像生成モデル。DiT-B/2とFlow Matchingを採用し、Flan-T5-baseでテキストを条件付け、SD 1.5のVAEで画像を復号する。配布コードには256×256・512×512の生成設定とGradio UIがある。
+- **[FLUX 3 Image Klein](models/image-gen/black-forest-labs-flux-3-image-klein.md)** ⚑
+  - 配布元のモデルカードによると、テキストからの画像生成、指示による画像編集、最大10枚の参照画像を使った合成、プロンプト中のバウンディングボックスによるレイアウト指定に対応。記事では、ComfyUIで黒板の日本語を含む画像を生成した所見が報告されている。
+- **[FLUX.2 Klein 4B 2×2 Sprite Sheet LoRA](models/image-gen/fal-flux-2-klein-4b-spritesheet-lora.md)**
+  - モデルカードの説明では、1枚のオブジェクト画像から4方向を配置した2×2画像を生成するLoRA。配置は左上が右前方の斜め視点、右上が左前方の斜め視点、左下が左向き側面、右下が上面視点。赤一色の背景を使うと記載されている。これらの機能・出力品質の説明は配布者によるもので、独立した実機検証結果ではない。
+- **[FLUX.2 [dev]](models/image-gen/black-forest-labs-flux.2-dev.md)** ⚑
+  - 公式モデルカードは、FLUX.2 [dev]をテキスト指示による画像生成、画像編集、複数画像の組み合わせに対応する32Bパラメータのrectified flow transformerと説明している。モデルカードにはDiffusersで画像を読み込み、promptとともに処理する例が掲載されている。
+- **[FLUX.2 [klein] 4B](models/image-gen/black-forest-labs-flux.2-klein-4b.md)**  free / Black Forest Labs
+  - テキストプロンプトから画像を生成する（モデルカードの例は1024×1024、4ステップ、guidance_scale=1.0）。
+- **[FLUX.2 [klein] 9B-KV](models/image-gen/black-forest-labs-flux.2-klein-9b-kv.md)** ⚑
+  - 公式カードによると、テキストからの画像生成と参照画像を使った編集に対応する。初回のノイズ除去で参照画像のKey/Valueを保存し、後続ステップで再利用する。9Bのフローモデルに8BのQwen3テキスト埋め込みモデルを組み合わせ、4推論ステップに蒸留されている。出力文字の歪みや指示との不一致が起こり得る。出典 http
+- **[G-STAR](models/image-gen/dagroup-pku-g-star.md)** ⚑
+  - 公式READMEは、テキストからの画像生成、指示による画像編集、画像理解、事前学習とSFTを説明している。Hugging Face配布には生成モデル、編集モデル、tokenizer、対応リファイナーなどがある。
+- **[H3 Image Character Swap V1](models/image-gen/akatz-ai-minimax-h3-image-character-swap-lora.md)** ⚑
+  - 参照シートのキャラクターで静止画中の人物を置き換える画像編集用LoRA。作者は、キャラクターの顔・衣装・スタイルを移し、元画像のポーズ、構図、照明に沿わせる用途と説明している。ページに掲載された比較は選択例で、作者自身も小さい人物や遮蔽などの確認を勧め、衣装の一部が残る、対象を取り違える等の限界を記載している。
+- **[HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md)** ⚑
+  - Animaベースのチェックポイントで、二次元イラスト生成向け。Basic、Soft、Animeの3種類が公開されています。作者は、複数の自作LoRAをマージして画質・色味・陰影・目の形などを調整したと説明しています。画風が強く固定され、プロンプトで画風を変える効果は限定的との注意もあります。
+- **[Ideogram 4.6 Dev](models/image-gen/ideogram-ai-ideogram-4.6-dev.md)** ⚑
+  - [公式モデルカード](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)によると、文章からの画像生成、参照画像を使った編集、複数画像の要素の合成に対応。編集結果を次の参照画像にして連続編集できる。非編集部分の維持を目指すが、完全な保持は保証されない。
+- **[Ideogram 4.6 Dev TurboTime](models/image-gen/akhaliq-ideogram-4.6-dev-turbotime.md)** ⚑
+  - 作者は、Ideogram 4.6 Dev向けにTurboTimeの少ステップ転送を配布し、テキストからの画像生成と参照画像を使った画像編集に利用できると説明している。4ステップを一般的な開始設定として推奨し、2ステップは実験的としている。
+- **[Ideogram 4.6 Restore LoRA (v1)](models/image-gen/mayradai-id4.6_upscale_lora.md)**
+  - Ideogram 4.6 dev向けの画像編集LoRA。作者によると、小さい画像のぼけ、ノイズ、JPEG圧縮跡を抑え、輪郭や質感を生成し直す。写真とイラストを対象としている。失われた細部は推測生成されるため、証拠保全や本人識別には使用しない。
+- **[Ideogram 4.6 dev 3-Step Distillation LoRA](models/image-gen/lvladikov-ideogram-4.6-dev-distill-3steps-edmd-ladd-lora.md)** ⚑
+  - Ideogram 4.6 dev向けのLoRA。作者の説明では、標準の12ステップに対して3ステップでのテキスト画像生成と画像編集に対応する。Diffusers用のLoRA、ComfyUI用のLoRA、ローカルComfyUIおよびComfy Cloud向けの生成・編集ワークフローが掲載されている。
+- **[Ideogram 4.6 dev for ComfyUI](models/image-gen/ideogram-ai-ideogram-4.6-dev-comfy.md)** ⚑
+  - Ideogram 4.6 devのComfyUI向けモデルファイル一式。公式カードはテキストからの画像生成と画像編集を案内し、Magic Prompt LoRAで短いプロンプトを詳細なJSONキャプションに展開する方法を説明している。これらは公式カードの説明であり、ここでは独立した実機検証を示さない。
+- **[Illustrious XL v2.0-STABLE](models/image-gen/onomaairesearch-illustrious-xl-v2.0.md)** ⚑
+  - イラスト向け画像生成チェックポイント。配布者は v2.0-STABLE について、生成時の挙動が従来版より安定するよう調整したと説明している。動画生成には別の工程が必要。
+- **[Jeveration](models/image-gen/linlinlinlinsdada-jeveration.md)**
+  - 512×512のテキスト画像生成、エッジ・深度マップからの画像生成、白黒写真の色付け、anime・ghibli・watercolorへのスタイル変換。画像のセグメンテーション、深度、表面法線も同じチェックポイントで推定する。画像変換は学習済みの6タスクに限定される。密な予測はNYUv2の屋内シーンで学習されており、他の
+- **[Juggernaut Moss Turbo (Beta)](models/image-gen/kandoo-juggernaut-moss-turbo-beta.md)** ⚑
+  - Juggernaut MossをベースにDMD2 Turbo LoRAを統合した画像生成モデル。作者は6 steps・CFG 1での生成を説明している。ComfyUI向けにint8 ConvRot、BF16、FP8、W6A8、NVFP4、GGUF形式などを配布。ComfyUIワークフローJSONも収録されている。
+- **[Kandinsky ImageSR 2.0 Flash](models/image-gen/kandinskylab-kandinsky-imagesr-2.0-flash.md)** ⚑
+  - 作者の説明では、画像を1ステップで処理する2Bパラメータの超解像モデル。プロンプト不要で、同じ重みを使って等倍の画像改善、2倍・4倍の拡大に対応する。Creativityは0〜8、既定値は4。低い値は文字などの細部を保持したい場合に推奨されている。
+- **[Kandinsky ImageSR 2.0 Flash GGUF](models/image-gen/kandinskylab-kandinsky-imagesr-2.0-flash-gguf.md)** ⚑
+  - 画像を原寸で補正する×1、2倍・4倍の拡大に対応するFlash 2BのGGUF Q8_0版。公式READMEではプロンプト不要の1ステップ処理と説明されている。Creativityは0〜8で、既定値は4。細かい文字や模様を残したい場合は低い値が推奨されている。
+- **[Krea 2 Identity Edit V2](models/image-gen/conradlocke-krea2-identity-edit.md)** ⚑
+  - 作者は、人物写真を別の場面・ポーズ・服装・照明へ再配置する用途を説明している。人物の合成やキャラクターシート作成にも対応するとしている。これは作者の説明であり、独立した性能評価ではない。
+- **[Krea 2 Raw](models/image-gen/krea-krea-2-raw.md)** ⚑
+  - 自然言語のプロンプトから画像を生成するKrea 2のRawチェックポイント。公式はRawをファインチューニング、post-training、LoRA学習向けのベースモデルとして説明し、学習したLoRAをTurboで使う例を案内しています。
+- **[Krea 2 Turbo](models/image-gen/krea-krea-2-turbo.md)** ⚑
+  - 自然言語のプロンプトから画像を生成するテキスト画像生成モデル。公式READMEはTurboを8ステップの蒸留済みチェックポイントと説明し、少ないステップでの推論向けとしている。
+- **[Krea2 Asian Character LoRA](models/image-gen/fidel1234-krea2.md)** ⚑
+  - Krea 2 RawおよびTurbo向けとして説明されているLoRA。モデルカードは、主にアジア系、特に日本人を題材に学習したと記載している。推奨ウェイトは0.8〜1.0、推論ステップは20〜30。これらは配布者の説明であり、独立実測ではない。
+- **[Large Naturals - v1.0 H3I - 3474852](models/image-gen/sentinel7-minimax-h3-image.md)** ⚑
+  - READMEでは、MiniMax H3 ImageをベースとするLoRAとして説明されています。配布者の説明によると、女性画像204枚で学習されています。生成品質や顔交換用途での挙動は独立確認していません。
+- **[LiliPixel-V1-190M](models/image-gen/pinkstack-lilipixel-v1-190m.md)** ⚑
+  - テキストから16×16、32×32、64×64のピクセルアートを生成。16・32pxは透過スプライト、64pxはRGBの場面画像に対応。64pxではプロンプト先頭に realistic photo, を付けるモードもある。作者は複雑な場面や多くの対象、文字生成に制約があると説明している。
+- **[Lyricccco/FLUX.2-klein-base-9B-TailSteer](models/image-gen/lyricccco-flux.2-klein-base-9b-tailsteer.md)** ⚑  free / Lyricccco
+  - FLUX.2 klein Base9BにTailSteerを適用した画像編集重み。
+- **[Lyricccco/Qwen-Image-2.1-TailSteer](models/image-gen/lyricccco-qwen-image-2.1-tailsteer.md)** ⚑  free / Lyricccco
+  - Qwen-Image-2.1にTailSteerを適用した反復画像編集重み。
+- **[MOSS AnyPaint](models/image-gen/yijunwang2-moss-anypaint.md)**
+  - モデルカードでは、MOSS-Image-Base向けの任意形状マスクによる画像内編集、キャンバス拡張、離れた複数領域や細い・曲がった領域の編集を説明している。白いマスク領域を生成・編集し、黒い領域を保持する仕様。カード記載の制限として、生成領域が大きい場合に無関係な内容が加わることがある、細いマスクの形状や小物の位置・
+- **[MOSS-Image LoRA Archive（Civitai日次スクレイプ）](models/image-gen/mossloras-moss-image-lora-archive.md)** ⚑  free / mossloras
+  - MOSS-Image 向けのLoRAを、Civitaiから日次で集めてHugging Faceに置いているアーカイブ。
+- **[MOSS-Image-SFT Mini Turbo LoRAs](models/image-gen/potatoforge-moss-image-sft-mini-turbo-loras.md)**
+  - MOSS-Image-SFT向けTurbo LoRAのrank 1／rank 4版を配布。作者は元LoRAをSVDで低rank化したものと説明している。モデルカードには3・4・8 step版などのファイルと設定が掲載されている。
+- **[MOSS-SFT-Distill-4step-LoRA](models/image-gen/lvladikov-moss-sft-distill-4step-lora.md)** ⚑
+  - MOSS-Image SFT の画像生成を4ステップ、CFG 1で行うための蒸留 LoRA。作者によれば、50ステップ・CFG 3の教師モデルの100回に対し、モデル呼び出しは4回。テキスト画像生成、レイアウト指定、画像編集などの ComfyUI ワークフローも配布。作者は22画像の Comfy Cloud 実行で G
+- **[MOSSFET](models/image-gen/wertz6969-mossfet.md)**
+  - 作者の説明では、MOSS-Image用のVAEで、FLUX.2の元のエンコーダーと、より深いデコーダーを使う。v2、pruned v2、v1の重みが配布されている。
+- **[MiniMax H3 Image 360° Equirectangular Panorama LoRA](models/image-gen/mickmumpitz-minimax-h3-image-360-erp-lora.md)** ⚑
+  - 作者の説明では、写真を緑色の余白がある2:1の正距円筒図法キャンバスに配置し、余白を補完して360°パノラマを生成するLoRA。水平線と左右の継ぎ目を整える用途。テキストのみから360°画像を生成するモードはない。
+- **[MiniMax H3 Image ComfyUI workflows (vyrekai)](models/image-gen/vyrekai-minimax-h3-image-comfyui-workflows.md)** ⚑
+  - MiniMax H3 Imageを使うComfyUIワークフロー。テキストからの画像生成と参照画像を使った編集に対応すると配布元READMEは説明している。8、12、16 GB VRAM向けの各版があり、READMEでは全版が最大16 MPの出力を想定している。
+- **[MiniMax H3 Image（Comfy-Org再パッケージ）](models/image-gen/comfy-org-minimax-h3-image.md)** ⚑
+  - ComfyUI向けのMiniMax H3 Imageモデルファイル一式。モデルカードはText-to-Imageモデルとして分類し、Image Edit、Text to Image、Character Swapのワークフローを掲載している。
+- **[MiniMax H3-Image GGUF](models/image-gen/hearthscale-minimax-h3-image-gguf.md)** ⚑
+  - 配布ページでは、MiniMax H3-Imageのpruned diffusion transformerをGGUFに量子化したファイルとして案内。元モデルはテキストからの画像生成と画像編集に対応し、最大16メガピクセル、蒸留時の6ステップ利用と説明されている。
+- **[MiniMax-H3-Image](models/image-gen/minimaxai-minimax-h3-image.md)**
+  - 公式モデルカードは、テキストからの画像生成と、1枚以上の参照画像を使った画像編集に対応すると説明しています。参照画像は最大16枚で、約4–20MPの画像を扱い、約16MPで最良の結果を得られるとしています。高い指示追従性や出力品質に関する記述は配布者の説明です。
+- **[MiniMax-H3-Image Character Swap](models/image-gen/akhaliq-minimax-h3-image-character-swap.md)** ⚑
+  - 公開者の説明では、シーン画像を<Picture 1>、キャラクター参照画像を<Picture 2>として対象人物を指定し、背景・照明・他の人物・ポーズを保ちながらキャラクターを差し替える画像編集モデル。公開者はアニメ・イラストから実写シーンへの差し替えも説明している。これらの効果は公開者の主張であり、独立検証は未確認。
+- **[MiniMax-H3-Image-PE](models/image-gen/minimaxai-minimax-h3-image-pe.md)** ⚑
+  - 短い文章から画像の詳細な描写と推奨アスペクト比を生成する。SGLangの例では expanded_caption と aspect_ratio をJSONで受け取る。画像編集については、参照画像の順序と比率を含めて視覚言語モデルに渡すプロンプト例がある。編集PEは開発中。
+- **[MiniMax-H3-Image-WarpBit-T2.5](models/image-gen/jugan1996-minimax-h3-image-warpbit-t2.5.md)** ⚑
+  - MiniMax-H3-Imageの画像生成用DiTを量子化したモデルを配布。モデルカードは、DiffusersのDiffusionPipeline.from_pretrainedを使う生成例を掲載している。
+- **[MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md)** ⚑
+  - MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。
+- **[Mitsua Likes](models/image-gen/mitsua-mitsua-likes.md)** ⚑
+  - テキストから画像を生成する潜在拡散モデル。配布者によると、シンプルなアニメ調ポートレートや風景画を得意とする。VAE Decoderに不可視透かしを組み込み、生成画像と許諾キャラクターの類似性判定結果を返す。類似性判定は未学習のキャラクターを検出できず、透かしもあらゆる加工に耐えるわけではない。
+- **[Moss Image NSFW Uncensored LoRA](models/image-gen/axiomofmind-moss-image-nsfw-uncensored-lora.md)** ⚑
+  - 配布者は、このLoRAをMOSS-Image-SFTまたはMOSS-Image-Baseに適用し、成人を対象とした写真風の画像生成に使うものと説明している。MOSS-Image-SFTを推奨ベースモデルとしている。機能・用途の説明は配布者によるもので、独立した生成検証は未実施。
+- **[Nemotron-Labs-Image-30B-A3B](models/image-gen/nvidia-nemotron-labs-image-30b-a3b.md)** ⚑
+  - Hugging Faceの公式モデルカードは、この配布物をテキストからラスター画像を生成する自己回帰モデルと説明し、同梱のNemotron-Labs-Image-Tokenizerで視覚トークンを画像へ復号するとしている。モデル単体の対象は画像生成。VisualCreation harnessは別コンポーネントとして案
+- **[Noct Q: Qwen Image 2.1 Uncensored Realism](models/image-gen/noctaluna-noct-q-uncensored-qwen-image-2.1.md)** ⚑
+  - Qwen Image 2.1を基にした画像生成モデル。モデルカードでは、成人ヌード・露骨なシーンをLoRAなしで生成できること、写実的な写真表現、文字描画、アニメ・絵画風を特徴として挙げている。これらは配布者の説明であり、独立した性能確認ではない。
+- **[NoobAI XL 1.1](models/image-gen/laxhar-noobai-xl-1.1.md)** ⚑
+  - テキストとタグから画像を生成する拡散モデル。公式カードにプロンプトの書式と生成設定がある。
+- **[Ostris Caption Grounding 2B](models/image-gen/ostris-caption_grounding_2b.md)** ⚑
+  - 画像とキャプションを受け取り、キャプション中の語句に対応する領域を矩形で示す。出力は語句の開始・終了位置と、画像の幅・高さをそれぞれ0〜1000とする左上・右下座標。複数対象の語句には同じ行に複数の矩形を出力する。
+- **[Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md)** ⚑
+  - テキストから画像を生成する、拡散モデルではない masked generative image transformer（MGIT）のプレビュー版です。モデルカードでは1024×1024画像を既定30ステップで生成すると説明しています。
+- **[Ostris Tokenizer DI16 v1](models/image-gen/ostris-ostris_tokenizer_di16_v1.md)** ⚑
+  - 画像を16×16ピクセル単位のトークン格子に符号化し、整数コード列から画像へ復元する離散画像トークナイザー。配布者の説明では1トークンあたり8個のコードを使い、各コードの語彙数は64,000。画像の縦横は16の倍数が必要。
+- **[P-Q-Image-2.1-Outpaint](models/image-gen/prunaai-p-q-image-2.1-outpaint.md)** ⚑
+  - 写真を大きなキャンバス上に配置し、生成したい部分をフラットグレー (128, 128, 128) にすると、グレー領域を周囲のシーンに続く画像で補完するoutpainting用LoRA。モデルカードは、元写真を配置したまま保持しグレー部分を埋める用途と説明している。6-step、8-step、Turbo用8-step、
+- **[P-Q-Image-2.1-Outpaint-Comfy](models/image-gen/prunaai-p-q-image-2.1-outpaint-comfy.md)** ⚑
+  - Qwen-Image-2.1向けLoRAで、写真の外側にキャンバスを広げ、追加領域を生成するoutpainting用配布物。配布元の説明では、元画像を位置・サイズを保って残すことを狙い、6または8ステップ（Turbo版は8ステップ、base版は40ステップ）で実行します。
+- **[P-Q-Image-2.1-Remove-Object-Comfy](models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md)** ⚑
+  - Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。
+- **[Quality LoRA and ID LoRA for Qwen-Image 2.1](models/image-gen/mayradai-qwen2.1_quality_lora.md)** ⚑
+  - 配布されているQuality LoRAはテキストからの画像生成と一般的な画像編集向け、ID LoRAはQuality LoRAと併用する顔・頭部置換向け。作者はComfyUI用ワークフローと設定済みプロンプト例も掲載している。
+- **[Qwen-Image 2.1 (ComfyUI Repackaged)](models/image-gen/comfy-org-qwen-image-2.1.md)** ⚑
+  - ComfyUI向けの画像生成・編集用重み。Turbo、LoRA、ControlNet用パッチ、プロンプト拡張モデルも収録。配布カードは背景除去を含むワークフローを案内している。
+- **[Qwen-Image 2.1 Direct Pixel Head](models/image-gen/pocis-qwen-image-2.1-pixelhead.md)** ⚑
+  - モデルカードの説明では、Qwen-Image 2.1の生成後デコードに使うComfyUI用の直接ピクセル読出しヘッドです。標準VAEデコーダの代替として使う構成で、v0.1には1倍・2倍出力、v0.3にはHaarウェーブレット方式の1倍出力が記載されています。
+- **[Qwen-Image-2.1](models/image-gen/qwen-qwen-image-2.1.md)**
+  - 公式モデルカードでは、テキストからの画像生成、画像編集、透明背景を含むRGBA画像生成に対応すると説明されている。また、最大10枚の参照画像を使う編集や、円・注釈・マスクによる局所編集も記載されている。これらは提供元の説明であり、独立評価としては扱わない。
+- **[Qwen-Image-2.1 360° Panorama Outpaint LoRA v0.1](models/image-gen/nomadoor-qwen-image-2.1-360-panorama-outpaint-lora.md)** ⚑
+  - 配布者の説明では、Qwen-Image-2.1用の画像編集LoRA。2:1の正距円筒図法（ERP）キャンバスに配置した写真をもとに、緑色の領域を補完して360°パノラマを作り、左右の端がつながる出力を目指す。配布者のテストでは、ベースモデル単体でも緑色領域は補完でき、このLoRAの主な効果は左右の継ぎ目をより自然につな
+- **[Qwen-Image-Edit-2511](models/image-gen/qwen-qwen-image-edit-2511.md)** ⚑
+  - 画像を入力し、テキスト指示に沿って編集した画像を生成するモデル。公式モデルカードは、人物の特徴の維持、複数人物画像の融合、LoRA効果の統合、工業デザインや幾何学的な補助線生成などを強化点として説明している。これらは提供者の説明であり、独立した実機評価ではない。
+- **[RMBG-3.0-Comfy](models/image-gen/briaai-rmbg-3.0-comfy.md)** ⚑
+  - 背景除去向けRMBG 3.0のComfyUI用モデルファイルを配布します。元モデルの公式カードは、画像から被写体のアルファマットを生成するモデルと説明しています。
+- **[RepressedMouse（压抑鼠鼠）](models/image-gen/eas00000n-repressedmouse.md)** ⚑
+  - 投稿者は、画像を入力すると髪色・靴下・姿勢などに言及する文章を生成し、画像なしのチャットにも使えると説明している。これらの機能説明は投稿者によるもので、実動作は未確認。
+- **[SPAR3D (Stable Point-Aware Reconstruction of 3D Objects from Single Images)](models/image-gen/stabilityai-stable-point-aware-3d.md)** ⚑
+  - 単一画像を入力して、テクスチャ付き・UV展開済みの3Dメッシュを生成する画像から3Dへのモデル。点群を中間表現として使い、点群を編集してからメッシュを再生成できる。GLB出力ではテクスチャ解像度を指定でき、三角形または四角形のリメッシュを選べる。四角形メッシュはGLB出力時に三角形へ分割される。
+- **[Seedreamstyle-H3-6K](models/image-gen/nebsh-seedreamstyle-h3-6k.md)**
+  - MiniMax H3 Image用の写真調スタイルLoRA。作者は人物のポートレート、会話、環境を含む場面にSeedream 5.5風の映画的な描写を加える目的で学習したと説明している。作者は20場面の比較と動画での追加実験を掲載している。動画互換性は作者による実験例で、一般的な動作保証は確認していない。
+- **[SenseNova U1（ComfyUI向け配布版）](models/image-gen/comfy-org-sensenova-u1.md)** ⚑
+  - 配布元はSenseNova U1.6を使うテキストからの画像生成と、参照画像への編集指示による画像編集のComfyUIワークフローを案内している。
+- **[SenseNova-U1.6-8B-MoT](models/image-gen/sensenova-sensenova-u1.6-8b-mot.md)** ⚑
+  - 公式モデルカードによると、同一モデルで画像理解、画像生成、画像編集ができ、テキストと画像を交互に含む出力にも対応する。U1.6の主な用途としてポートレート、ポスター、イラストを挙げ、画像内テキストの自己修正機能も説明している。これらの機能・効果の記載は提供者の説明であり、独立評価ではない。
+- **[ShadeNet-5](models/image-gen/singam96-shadenet-5-35m.md)** ⚑
+  - 作者のモデルカードによると、1枚のRGB写真からアルベド、相対深度、表面法線の3種のマップを推定する。出力は7チャンネルで、各マップの値域は[-1, 1]。シェーディング出力は含まれない。
+- **[SnapRef v2a](models/image-gen/0ppxnhximxr-snapref-v2a.md)** ⚑
+  - 公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載
+- **[SnapRef v3](models/image-gen/0ppxnhximxr-snapref-v3.md)**
+  - Anima向けの参照画像アダプター。モデルカードでは、キャラクター参照、画風参照、両者の組み合わせに加え、最大2人のキャラクターを別々の参照画像から生成する使い方を案内している。
+- **[SnapRef-Moss-v4](models/image-gen/0ppxnhximxr-snapref-moss-v4.md)** ⚑
+  - 作者のモデルカードでは、MOSS-Image Base向けの参照画像アダプターとして、同一キャラクターの複数ビュー、複数キャラクター、キャラクター参照と画風参照の併用、画風参照を扱うと説明されている。4モードはSnapRef Mossノードで利用する。これは作者の説明であり、独立した性能評価ではない。
+- **[Steppe-AyVAE-2D](models/image-gen/tensorforger-steppe-ayvae-2d.md)** ⚑
+  - 画像をVAE潜在表現上で拡大するSteppeのAyVAE-2D向けモデル。公式READMEでは、画像ファイルをAyVAEでエンコードしてSteppe Upscale Latentに通し、AyVAEでデコードする手順を案内している。RGBAではエンコードとデコードのalpha設定を有効にし、入力のMASKを接続する。
+- **[Tongyi-MAI / Z-Image-Turbo](models/image-gen/tongyi-mai-z-image-turbo.md)**
+  - Tongyi-MAIの6Bパラメータ画像生成モデル。公式READMEでは、Z-Image-Turboは蒸留版で、8 NFEsでの生成、英語・中国語テキスト描画、16GB VRAMの消費者向けデバイスへの適合を説明している。これらは配布元の説明であり、独立した性能測定ではない。
+- **[Unlimited-SVG](models/image-gen/baidu-unlimited-svg.md)** ⚑
+  - 画像を構造化された編集可能なSVGとして生成するマルチモーダルモデル。公式資料は2048×2048の画像をタイル分割せずに処理する推論例を示しています。細部の再現性や生成品質は入力画像や設定に左右され、ここでは独立に検証していません。
+- **[WAI NSFW Illustrious v8.0 SDXL](models/image-gen/john6666-wai-nsfw-illustrious-v80-sdxl.md)** ⚑
+  - テキストプロンプトから画像を生成するSDXL系モデル。配布カードはanime、girls、illustriousのタグを付け、NSFWを含むセンシティブな内容への注意を表示している。画質やキャラクター再現性の定量評価は掲載されていない。
+- **[facebook/sam3.1](models/image-gen/facebook-sam3.1.md)** ⚑  free / facebook
+  - SAM3.1の配布重み。複数人モーション制作例では対象を分離する前段として紹介される。
+- **[flyfront/FFF_MOSS-Alba](models/image-gen/flyfront-fff_moss-alba.md)** ⚑  free / flyfront
+  - MOSS-Image SFTをFFF_ANIMA-Alba画風でfull fine-tuneした画像モデル。LoRA・トリガーワード不要と説明。
+- **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
+  - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
+- **[Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md)** ⚑
+  - ポートレート・シネマティックシーンの生成
+- **[MiniMax H3 Image Prompt Enhancer Heretic NVFP4 for ComfyUI](models/prompt-design/tuanlai001-h3-image-pe-heretic-nvfp4-comfyui.md)** ⚑
+  - 短いユーザープロンプトを、画像生成向けの長く構造化された説明文へ書き換えるMiniMax-H3-ImageのPrompt Enhancerを、ComfyUIで読み込むための単一NVFP4チェックポイント。カードの説明では拒否動作を弱める処理を施した版とされる。作者の評価ではテスト100件中10件が拒否された。
+- **[Anima RGBA](models/video-gen/localai0301-anima-rgba.md)**  free / localai0301
+  - アニメ画像モデル **Anima** で、**透過（RGBA）画像を生成**するための VAE と LoRA のセット。
+- **[H3 Ripple](models/video-gen/wepenerd-h3-ripple.md)**  free / WepeNerd
+  - **MiniMax H3 FL2VA 用の LoRA**。既存の動画ショットから1〜2枚のアンカーフレームを選び、画像編集で直した内容を、指定した区間の全フレームへ伝播させる。
+- **[P-H3-Image](models/video-gen/prunaai-p-h3-image.md)** ⚑  free / PrunaAI
+  - 動画モデル **MiniMax-H3** を画像生成・画像編集モデルに転用したもの。PrunaAI が H3 から蒸留・再構成し、約7分の1のサイズ・約5倍の速度（同社比較）を主張している。
+- **[TaoMate-RefVSR](models/video-gen/taoliveaigc-taomate-refvsr.md)** ⚑
+  - 参照画像で見た目や細部を導きながら動画を2Kへ超解像するモデル。配布ページでは、480pから2560×1440への3倍処理や、720pから2Kへの2倍処理を例示している。
+
 ### 音声認識・合成・音響（94）
 
 - **[Garlic LLM for PS4](models/model-serving/garlic-llm-garlic-llm-ps4.md)** ⚑
@@ -18645,195 +18844,6 @@
 - **[SenseNova-Realita V1.0](models/video-gen/sensenova-sensenova-realita-v1.0.md)** ⚑
   - モデルカードは、参照画像をもとに、テキストから音声と動画を生成するモード、入力音声に合わせて動画を生成するモード、参照音声の声質を条件にテキストから音声と動画を生成するモードを説明している。チャンクごとに4回のdenoising stepsを使うとも記載。
 
-### 画像生成・編集（93）
-
-- **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
-  - 単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。
-- **[AlphaAnything](models/image-gen/wluli-alphaanything.md)** ⚑
-  - 配布ページには、FLUX.2 Klein 9B用のテキストからRGBA生成・画像からRGBA抽出アダプターと、Qwen-Image-2512用のテキスト生成・Qwen-Image-Edit-2511用の画像抽出アダプターが掲載されている。画像抽出では前景または背景レイヤーを指定できるとREADMEに記載。
-- **[AmaFloat版 FLUX.2-klein-4B](models/image-gen/amals367-flux.2-klein-4b-amafloat.md)** ⚑
-  - 投稿者の評価記事では、FLUX.2 Klein 4Bの重みをAmaFloatで圧縮し、推論中に展開する構成を紹介している。著者報告のColab Tesla T4測定ではモデル常駐VRAMが7.22 GiBから5.32 GiBになり、512²のforward passは585 msから681 ms、1024²では2361
-- **[Anima Role Ref KV](models/image-gen/anticpan-anima-role-ref-kv.md)** ⚑
-  - モデルカードでは、キャラクター参照画像とテキストプロンプトを使ってポーズ、衣装、表情、場面を生成でき、v3.1ではポーズ画像も任意で指定可能と説明されている。v3.1はポーズ画像のみでも利用可能とされる。これは配布者の説明で、独立した性能検証ではない。
-- **[Anima-Gem-2.9B](models/image-gen/zamay-anima-gem-2.9b.md)** ⚑
-  - Anima系の拡散モデルを利用したアニメ調の画像生成。配布元はキャラクタータグと自然文を組み合わせた入力を推奨している。
-- **[Anima-Gem-2.9B Turbo LoRA](models/image-gen/aivv73-anima-gem-2.9b.md)** ⚑
-  - Anima-Gem-2.9B向けのTurbo LoRA。モデルカードによると、4〜8ステップでの画像生成を想定し、ComfyUI標準の「Load LoRA (Model Only)」で適用できる。配布者はINT8版との組み合わせも記載している。
-- **[Asuka-FM Air](models/image-gen/aipracticecafe-asuka-fm-air.md)** ⚑
-  - テキストから画像を生成するDiffusion Transformerモデル。配布者は256px・512pxでのベンチマーク結果と、推論時のRoPE座標操作による画面のシフト・ズームを説明している。性能値やカメラ操作の効果は配布者の記述であり、ここでは独立検証していない。
-- **[AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md)** ⚑
-  - Qwen-Image-2.1-Turbo向けのQwen3-VL-8B-InstructテキストエンコーダーをGGUF形式で配布。モデルカードはstable-diffusion.cppでのローカル画像生成と、llama.cppでエンコーダーをチャットモデルとして使う方法を掲載している。作者によれば変更したのはエンコーダー
-- **[AuraFlow](models/image-gen/fal-auraflow.md)**
-  - テキストプロンプトから画像を生成するモデル。Hugging FaceのページはDiffusersからの利用例を掲載しています。
-- **[BEN3 safetensors for ComfyUI](models/image-gen/studioyebisu-ship-it-ben3-safetensors-comfyui.md)** ⚑
-  - 作者のモデルカードでは、ComfyUI上でBEN3の重みを読み込み、画像バッチや動画フレームを処理し、RGBA前景画像または背景合成画像とMASKを出力できると説明されています。FP32とFP16のsafetensorsを収録し、ノードからの自動ダウンロードにも対応するとしています。
-- **[Cactus-Compute/mirage](models/image-gen/cactus-compute-mirage.md)** ⚑  free / Cactus-Compute
-  - 51.3Mパラメータの端末向け視覚モデルMirage。scene記述、検出、OCR、分割、空間関係等を一パスで扱うと説明。
-- **[ChatR Labs Uncensored Omni — Quantized](models/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni-quantized.md)** ⚑
-  - 配布元は、Qwen-Image-2.1をベースにしたコミュニティ改変版として、テキストからの画像生成と画像編集に対応すると説明。GGUF、FP8、INT8、NF4などの量子化ビルドを掲載し、ComfyUIとDiffusersでの利用例を示している。
-- **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
-  - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
-- **[Dreamlet 1.0](models/image-gen/butterfly-ai-labs-dreamlet-1.0.md)** ⚑
-  - ButterFly AI Labsによる実験的な約150Mパラメータのテキスト画像生成モデル。DiT-B/2とFlow Matchingを採用し、Flan-T5-baseでテキストを条件付け、SD 1.5のVAEで画像を復号する。配布コードには256×256・512×512の生成設定とGradio UIがある。
-- **[FLUX 3 Image Klein](models/image-gen/black-forest-labs-flux-3-image-klein.md)** ⚑
-  - 配布元のモデルカードによると、テキストからの画像生成、指示による画像編集、最大10枚の参照画像を使った合成、プロンプト中のバウンディングボックスによるレイアウト指定に対応。記事では、ComfyUIで黒板の日本語を含む画像を生成した所見が報告されている。
-- **[FLUX.2 Klein 4B 2×2 Sprite Sheet LoRA](models/image-gen/fal-flux-2-klein-4b-spritesheet-lora.md)**
-  - モデルカードの説明では、1枚のオブジェクト画像から4方向を配置した2×2画像を生成するLoRA。配置は左上が右前方の斜め視点、右上が左前方の斜め視点、左下が左向き側面、右下が上面視点。赤一色の背景を使うと記載されている。これらの機能・出力品質の説明は配布者によるもので、独立した実機検証結果ではない。
-- **[FLUX.2 [dev]](models/image-gen/black-forest-labs-flux.2-dev.md)** ⚑
-  - 公式モデルカードは、FLUX.2 [dev]をテキスト指示による画像生成、画像編集、複数画像の組み合わせに対応する32Bパラメータのrectified flow transformerと説明している。モデルカードにはDiffusersで画像を読み込み、promptとともに処理する例が掲載されている。
-- **[FLUX.2 [klein] 4B](models/image-gen/black-forest-labs-flux.2-klein-4b.md)**  free / Black Forest Labs
-  - テキストプロンプトから画像を生成する（モデルカードの例は1024×1024、4ステップ、guidance_scale=1.0）。
-- **[FLUX.2 [klein] 9B-KV](models/image-gen/black-forest-labs-flux.2-klein-9b-kv.md)** ⚑
-  - 公式カードによると、テキストからの画像生成と参照画像を使った編集に対応する。初回のノイズ除去で参照画像のKey/Valueを保存し、後続ステップで再利用する。9Bのフローモデルに8BのQwen3テキスト埋め込みモデルを組み合わせ、4推論ステップに蒸留されている。出力文字の歪みや指示との不一致が起こり得る。出典 http
-- **[G-STAR](models/image-gen/dagroup-pku-g-star.md)** ⚑
-  - 公式READMEは、テキストからの画像生成、指示による画像編集、画像理解、事前学習とSFTを説明している。Hugging Face配布には生成モデル、編集モデル、tokenizer、対応リファイナーなどがある。
-- **[H3 Image Character Swap V1](models/image-gen/akatz-ai-minimax-h3-image-character-swap-lora.md)** ⚑
-  - 参照シートのキャラクターで静止画中の人物を置き換える画像編集用LoRA。作者は、キャラクターの顔・衣装・スタイルを移し、元画像のポーズ、構図、照明に沿わせる用途と説明している。ページに掲載された比較は選択例で、作者自身も小さい人物や遮蔽などの確認を勧め、衣装の一部が残る、対象を取り違える等の限界を記載している。
-- **[HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md)** ⚑
-  - Animaベースのチェックポイントで、二次元イラスト生成向け。Basic、Soft、Animeの3種類が公開されています。作者は、複数の自作LoRAをマージして画質・色味・陰影・目の形などを調整したと説明しています。画風が強く固定され、プロンプトで画風を変える効果は限定的との注意もあります。
-- **[Ideogram 4.6 Dev](models/image-gen/ideogram-ai-ideogram-4.6-dev.md)** ⚑
-  - [公式モデルカード](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)によると、文章からの画像生成、参照画像を使った編集、複数画像の要素の合成に対応。編集結果を次の参照画像にして連続編集できる。非編集部分の維持を目指すが、完全な保持は保証されない。
-- **[Ideogram 4.6 Dev TurboTime](models/image-gen/akhaliq-ideogram-4.6-dev-turbotime.md)** ⚑
-  - 作者は、Ideogram 4.6 Dev向けにTurboTimeの少ステップ転送を配布し、テキストからの画像生成と参照画像を使った画像編集に利用できると説明している。4ステップを一般的な開始設定として推奨し、2ステップは実験的としている。
-- **[Ideogram 4.6 Restore LoRA (v1)](models/image-gen/mayradai-id4.6_upscale_lora.md)**
-  - Ideogram 4.6 dev向けの画像編集LoRA。作者によると、小さい画像のぼけ、ノイズ、JPEG圧縮跡を抑え、輪郭や質感を生成し直す。写真とイラストを対象としている。失われた細部は推測生成されるため、証拠保全や本人識別には使用しない。
-- **[Ideogram 4.6 dev 3-Step Distillation LoRA](models/image-gen/lvladikov-ideogram-4.6-dev-distill-3steps-edmd-ladd-lora.md)** ⚑
-  - Ideogram 4.6 dev向けのLoRA。作者の説明では、標準の12ステップに対して3ステップでのテキスト画像生成と画像編集に対応する。Diffusers用のLoRA、ComfyUI用のLoRA、ローカルComfyUIおよびComfy Cloud向けの生成・編集ワークフローが掲載されている。
-- **[Ideogram 4.6 dev for ComfyUI](models/image-gen/ideogram-ai-ideogram-4.6-dev-comfy.md)** ⚑
-  - Ideogram 4.6 devのComfyUI向けモデルファイル一式。公式カードはテキストからの画像生成と画像編集を案内し、Magic Prompt LoRAで短いプロンプトを詳細なJSONキャプションに展開する方法を説明している。これらは公式カードの説明であり、ここでは独立した実機検証を示さない。
-- **[Illustrious XL v2.0-STABLE](models/image-gen/onomaairesearch-illustrious-xl-v2.0.md)** ⚑
-  - イラスト向け画像生成チェックポイント。配布者は v2.0-STABLE について、生成時の挙動が従来版より安定するよう調整したと説明している。動画生成には別の工程が必要。
-- **[Jeveration](models/image-gen/linlinlinlinsdada-jeveration.md)**
-  - 512×512のテキスト画像生成、エッジ・深度マップからの画像生成、白黒写真の色付け、anime・ghibli・watercolorへのスタイル変換。画像のセグメンテーション、深度、表面法線も同じチェックポイントで推定する。画像変換は学習済みの6タスクに限定される。密な予測はNYUv2の屋内シーンで学習されており、他の
-- **[Juggernaut Moss Turbo (Beta)](models/image-gen/kandoo-juggernaut-moss-turbo-beta.md)** ⚑
-  - Juggernaut MossをベースにDMD2 Turbo LoRAを統合した画像生成モデル。作者は6 steps・CFG 1での生成を説明している。ComfyUI向けにint8 ConvRot、BF16、FP8、W6A8、NVFP4、GGUF形式などを配布。ComfyUIワークフローJSONも収録されている。
-- **[Kandinsky ImageSR 2.0 Flash](models/image-gen/kandinskylab-kandinsky-imagesr-2.0-flash.md)** ⚑
-  - 作者の説明では、画像を1ステップで処理する2Bパラメータの超解像モデル。プロンプト不要で、同じ重みを使って等倍の画像改善、2倍・4倍の拡大に対応する。Creativityは0〜8、既定値は4。低い値は文字などの細部を保持したい場合に推奨されている。
-- **[Kandinsky ImageSR 2.0 Flash GGUF](models/image-gen/kandinskylab-kandinsky-imagesr-2.0-flash-gguf.md)** ⚑
-  - 画像を原寸で補正する×1、2倍・4倍の拡大に対応するFlash 2BのGGUF Q8_0版。公式READMEではプロンプト不要の1ステップ処理と説明されている。Creativityは0〜8で、既定値は4。細かい文字や模様を残したい場合は低い値が推奨されている。
-- **[Krea 2 Identity Edit V2](models/image-gen/conradlocke-krea2-identity-edit.md)** ⚑
-  - 作者は、人物写真を別の場面・ポーズ・服装・照明へ再配置する用途を説明している。人物の合成やキャラクターシート作成にも対応するとしている。これは作者の説明であり、独立した性能評価ではない。
-- **[Krea 2 Raw](models/image-gen/krea-krea-2-raw.md)** ⚑
-  - 自然言語のプロンプトから画像を生成するKrea 2のRawチェックポイント。公式はRawをファインチューニング、post-training、LoRA学習向けのベースモデルとして説明し、学習したLoRAをTurboで使う例を案内しています。
-- **[Krea 2 Turbo](models/image-gen/krea-krea-2-turbo.md)** ⚑
-  - 自然言語のプロンプトから画像を生成するテキスト画像生成モデル。公式READMEはTurboを8ステップの蒸留済みチェックポイントと説明し、少ないステップでの推論向けとしている。
-- **[Krea2 Asian Character LoRA](models/image-gen/fidel1234-krea2.md)** ⚑
-  - Krea 2 RawおよびTurbo向けとして説明されているLoRA。モデルカードは、主にアジア系、特に日本人を題材に学習したと記載している。推奨ウェイトは0.8〜1.0、推論ステップは20〜30。これらは配布者の説明であり、独立実測ではない。
-- **[Large Naturals - v1.0 H3I - 3474852](models/image-gen/sentinel7-minimax-h3-image.md)** ⚑
-  - READMEでは、MiniMax H3 ImageをベースとするLoRAとして説明されています。配布者の説明によると、女性画像204枚で学習されています。生成品質や顔交換用途での挙動は独立確認していません。
-- **[LiliPixel-V1-190M](models/image-gen/pinkstack-lilipixel-v1-190m.md)** ⚑
-  - テキストから16×16、32×32、64×64のピクセルアートを生成。16・32pxは透過スプライト、64pxはRGBの場面画像に対応。64pxではプロンプト先頭に realistic photo, を付けるモードもある。作者は複雑な場面や多くの対象、文字生成に制約があると説明している。
-- **[Lyricccco/FLUX.2-klein-base-9B-TailSteer](models/image-gen/lyricccco-flux.2-klein-base-9b-tailsteer.md)** ⚑  free / Lyricccco
-  - FLUX.2 klein Base9BにTailSteerを適用した画像編集重み。
-- **[Lyricccco/Qwen-Image-2.1-TailSteer](models/image-gen/lyricccco-qwen-image-2.1-tailsteer.md)** ⚑  free / Lyricccco
-  - Qwen-Image-2.1にTailSteerを適用した反復画像編集重み。
-- **[MOSS AnyPaint](models/image-gen/yijunwang2-moss-anypaint.md)**
-  - モデルカードでは、MOSS-Image-Base向けの任意形状マスクによる画像内編集、キャンバス拡張、離れた複数領域や細い・曲がった領域の編集を説明している。白いマスク領域を生成・編集し、黒い領域を保持する仕様。カード記載の制限として、生成領域が大きい場合に無関係な内容が加わることがある、細いマスクの形状や小物の位置・
-- **[MOSS-Image LoRA Archive（Civitai日次スクレイプ）](models/image-gen/mossloras-moss-image-lora-archive.md)** ⚑  free / mossloras
-  - MOSS-Image 向けのLoRAを、Civitaiから日次で集めてHugging Faceに置いているアーカイブ。
-- **[MOSS-Image-SFT Mini Turbo LoRAs](models/image-gen/potatoforge-moss-image-sft-mini-turbo-loras.md)**
-  - MOSS-Image-SFT向けTurbo LoRAのrank 1／rank 4版を配布。作者は元LoRAをSVDで低rank化したものと説明している。モデルカードには3・4・8 step版などのファイルと設定が掲載されている。
-- **[MOSS-SFT-Distill-4step-LoRA](models/image-gen/lvladikov-moss-sft-distill-4step-lora.md)** ⚑
-  - MOSS-Image SFT の画像生成を4ステップ、CFG 1で行うための蒸留 LoRA。作者によれば、50ステップ・CFG 3の教師モデルの100回に対し、モデル呼び出しは4回。テキスト画像生成、レイアウト指定、画像編集などの ComfyUI ワークフローも配布。作者は22画像の Comfy Cloud 実行で G
-- **[MOSSFET](models/image-gen/wertz6969-mossfet.md)**
-  - 作者の説明では、MOSS-Image用のVAEで、FLUX.2の元のエンコーダーと、より深いデコーダーを使う。v2、pruned v2、v1の重みが配布されている。
-- **[MiniMax H3 Image 360° Equirectangular Panorama LoRA](models/image-gen/mickmumpitz-minimax-h3-image-360-erp-lora.md)** ⚑
-  - 作者の説明では、写真を緑色の余白がある2:1の正距円筒図法キャンバスに配置し、余白を補完して360°パノラマを生成するLoRA。水平線と左右の継ぎ目を整える用途。テキストのみから360°画像を生成するモードはない。
-- **[MiniMax H3 Image ComfyUI workflows (vyrekai)](models/image-gen/vyrekai-minimax-h3-image-comfyui-workflows.md)** ⚑
-  - MiniMax H3 Imageを使うComfyUIワークフロー。テキストからの画像生成と参照画像を使った編集に対応すると配布元READMEは説明している。8、12、16 GB VRAM向けの各版があり、READMEでは全版が最大16 MPの出力を想定している。
-- **[MiniMax H3 Image（Comfy-Org再パッケージ）](models/image-gen/comfy-org-minimax-h3-image.md)** ⚑
-  - ComfyUI向けのMiniMax H3 Imageモデルファイル一式。モデルカードはText-to-Imageモデルとして分類し、Image Edit、Text to Image、Character Swapのワークフローを掲載している。
-- **[MiniMax H3-Image GGUF](models/image-gen/hearthscale-minimax-h3-image-gguf.md)** ⚑
-  - 配布ページでは、MiniMax H3-Imageのpruned diffusion transformerをGGUFに量子化したファイルとして案内。元モデルはテキストからの画像生成と画像編集に対応し、最大16メガピクセル、蒸留時の6ステップ利用と説明されている。
-- **[MiniMax-H3-Image](models/image-gen/minimaxai-minimax-h3-image.md)**
-  - 公式モデルカードは、テキストからの画像生成と、1枚以上の参照画像を使った画像編集に対応すると説明しています。参照画像は最大16枚で、約4–20MPの画像を扱い、約16MPで最良の結果を得られるとしています。高い指示追従性や出力品質に関する記述は配布者の説明です。
-- **[MiniMax-H3-Image Character Swap](models/image-gen/akhaliq-minimax-h3-image-character-swap.md)** ⚑
-  - 公開者の説明では、シーン画像を<Picture 1>、キャラクター参照画像を<Picture 2>として対象人物を指定し、背景・照明・他の人物・ポーズを保ちながらキャラクターを差し替える画像編集モデル。公開者はアニメ・イラストから実写シーンへの差し替えも説明している。これらの効果は公開者の主張であり、独立検証は未確認。
-- **[MiniMax-H3-Image-PE](models/image-gen/minimaxai-minimax-h3-image-pe.md)** ⚑
-  - 短い文章から画像の詳細な描写と推奨アスペクト比を生成する。SGLangの例では expanded_caption と aspect_ratio をJSONで受け取る。画像編集については、参照画像の順序と比率を含めて視覚言語モデルに渡すプロンプト例がある。編集PEは開発中。
-- **[MiniMax-H3-Image-WarpBit-T2.5](models/image-gen/jugan1996-minimax-h3-image-warpbit-t2.5.md)** ⚑
-  - MiniMax-H3-Imageの画像生成用DiTを量子化したモデルを配布。モデルカードは、DiffusersのDiffusionPipeline.from_pretrainedを使う生成例を掲載している。
-- **[MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md)** ⚑
-  - MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。
-- **[Mitsua Likes](models/image-gen/mitsua-mitsua-likes.md)** ⚑
-  - テキストから画像を生成する潜在拡散モデル。配布者によると、シンプルなアニメ調ポートレートや風景画を得意とする。VAE Decoderに不可視透かしを組み込み、生成画像と許諾キャラクターの類似性判定結果を返す。類似性判定は未学習のキャラクターを検出できず、透かしもあらゆる加工に耐えるわけではない。
-- **[Moss Image NSFW Uncensored LoRA](models/image-gen/axiomofmind-moss-image-nsfw-uncensored-lora.md)** ⚑
-  - 配布者は、このLoRAをMOSS-Image-SFTまたはMOSS-Image-Baseに適用し、成人を対象とした写真風の画像生成に使うものと説明している。MOSS-Image-SFTを推奨ベースモデルとしている。機能・用途の説明は配布者によるもので、独立した生成検証は未実施。
-- **[Nemotron-Labs-Image-30B-A3B](models/image-gen/nvidia-nemotron-labs-image-30b-a3b.md)** ⚑
-  - Hugging Faceの公式モデルカードは、この配布物をテキストからラスター画像を生成する自己回帰モデルと説明し、同梱のNemotron-Labs-Image-Tokenizerで視覚トークンを画像へ復号するとしている。モデル単体の対象は画像生成。VisualCreation harnessは別コンポーネントとして案
-- **[Noct Q: Qwen Image 2.1 Uncensored Realism](models/image-gen/noctaluna-noct-q-uncensored-qwen-image-2.1.md)** ⚑
-  - Qwen Image 2.1を基にした画像生成モデル。モデルカードでは、成人ヌード・露骨なシーンをLoRAなしで生成できること、写実的な写真表現、文字描画、アニメ・絵画風を特徴として挙げている。これらは配布者の説明であり、独立した性能確認ではない。
-- **[NoobAI XL 1.1](models/image-gen/laxhar-noobai-xl-1.1.md)** ⚑
-  - テキストとタグから画像を生成する拡散モデル。公式カードにプロンプトの書式と生成設定がある。
-- **[Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md)** ⚑
-  - テキストから画像を生成する、拡散モデルではない masked generative image transformer（MGIT）のプレビュー版です。モデルカードでは1024×1024画像を既定30ステップで生成すると説明しています。
-- **[Ostris Tokenizer DI16 v1](models/image-gen/ostris-ostris_tokenizer_di16_v1.md)** ⚑
-  - 画像を16×16ピクセル単位のトークン格子に符号化し、整数コード列から画像へ復元する離散画像トークナイザー。配布者の説明では1トークンあたり8個のコードを使い、各コードの語彙数は64,000。画像の縦横は16の倍数が必要。
-- **[P-Q-Image-2.1-Outpaint](models/image-gen/prunaai-p-q-image-2.1-outpaint.md)** ⚑
-  - 写真を大きなキャンバス上に配置し、生成したい部分をフラットグレー (128, 128, 128) にすると、グレー領域を周囲のシーンに続く画像で補完するoutpainting用LoRA。モデルカードは、元写真を配置したまま保持しグレー部分を埋める用途と説明している。6-step、8-step、Turbo用8-step、
-- **[P-Q-Image-2.1-Outpaint-Comfy](models/image-gen/prunaai-p-q-image-2.1-outpaint-comfy.md)** ⚑
-  - Qwen-Image-2.1向けLoRAで、写真の外側にキャンバスを広げ、追加領域を生成するoutpainting用配布物。配布元の説明では、元画像を位置・サイズを保って残すことを狙い、6または8ステップ（Turbo版は8ステップ、base版は40ステップ）で実行します。
-- **[P-Q-Image-2.1-Remove-Object-Comfy](models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md)** ⚑
-  - Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。
-- **[Quality LoRA and ID LoRA for Qwen-Image 2.1](models/image-gen/mayradai-qwen2.1_quality_lora.md)** ⚑
-  - 配布されているQuality LoRAはテキストからの画像生成と一般的な画像編集向け、ID LoRAはQuality LoRAと併用する顔・頭部置換向け。作者はComfyUI用ワークフローと設定済みプロンプト例も掲載している。
-- **[Qwen-Image 2.1 (ComfyUI Repackaged)](models/image-gen/comfy-org-qwen-image-2.1.md)** ⚑
-  - ComfyUI向けの画像生成・編集用重み。Turbo、LoRA、ControlNet用パッチ、プロンプト拡張モデルも収録。配布カードは背景除去を含むワークフローを案内している。
-- **[Qwen-Image 2.1 Direct Pixel Head](models/image-gen/pocis-qwen-image-2.1-pixelhead.md)** ⚑
-  - モデルカードの説明では、Qwen-Image 2.1の生成後デコードに使うComfyUI用の直接ピクセル読出しヘッドです。標準VAEデコーダの代替として使う構成で、v0.1には1倍・2倍出力、v0.3にはHaarウェーブレット方式の1倍出力が記載されています。
-- **[Qwen-Image-2.1](models/image-gen/qwen-qwen-image-2.1.md)**
-  - 公式モデルカードでは、テキストからの画像生成、画像編集、透明背景を含むRGBA画像生成に対応すると説明されている。また、最大10枚の参照画像を使う編集や、円・注釈・マスクによる局所編集も記載されている。これらは提供元の説明であり、独立評価としては扱わない。
-- **[Qwen-Image-2.1 360° Panorama Outpaint LoRA v0.1](models/image-gen/nomadoor-qwen-image-2.1-360-panorama-outpaint-lora.md)** ⚑
-  - 配布者の説明では、Qwen-Image-2.1用の画像編集LoRA。2:1の正距円筒図法（ERP）キャンバスに配置した写真をもとに、緑色の領域を補完して360°パノラマを作り、左右の端がつながる出力を目指す。配布者のテストでは、ベースモデル単体でも緑色領域は補完でき、このLoRAの主な効果は左右の継ぎ目をより自然につな
-- **[Qwen-Image-Edit-2511](models/image-gen/qwen-qwen-image-edit-2511.md)** ⚑
-  - 画像を入力し、テキスト指示に沿って編集した画像を生成するモデル。公式モデルカードは、人物の特徴の維持、複数人物画像の融合、LoRA効果の統合、工業デザインや幾何学的な補助線生成などを強化点として説明している。これらは提供者の説明であり、独立した実機評価ではない。
-- **[RMBG-3.0-Comfy](models/image-gen/briaai-rmbg-3.0-comfy.md)** ⚑
-  - 背景除去向けRMBG 3.0のComfyUI用モデルファイルを配布します。元モデルの公式カードは、画像から被写体のアルファマットを生成するモデルと説明しています。
-- **[RepressedMouse（压抑鼠鼠）](models/image-gen/eas00000n-repressedmouse.md)** ⚑
-  - 投稿者は、画像を入力すると髪色・靴下・姿勢などに言及する文章を生成し、画像なしのチャットにも使えると説明している。これらの機能説明は投稿者によるもので、実動作は未確認。
-- **[SPAR3D (Stable Point-Aware Reconstruction of 3D Objects from Single Images)](models/image-gen/stabilityai-stable-point-aware-3d.md)** ⚑
-  - 単一画像を入力して、テクスチャ付き・UV展開済みの3Dメッシュを生成する画像から3Dへのモデル。点群を中間表現として使い、点群を編集してからメッシュを再生成できる。GLB出力ではテクスチャ解像度を指定でき、三角形または四角形のリメッシュを選べる。四角形メッシュはGLB出力時に三角形へ分割される。
-- **[Seedreamstyle-H3-6K](models/image-gen/nebsh-seedreamstyle-h3-6k.md)**
-  - MiniMax H3 Image用の写真調スタイルLoRA。作者は人物のポートレート、会話、環境を含む場面にSeedream 5.5風の映画的な描写を加える目的で学習したと説明している。作者は20場面の比較と動画での追加実験を掲載している。動画互換性は作者による実験例で、一般的な動作保証は確認していない。
-- **[SenseNova U1（ComfyUI向け配布版）](models/image-gen/comfy-org-sensenova-u1.md)** ⚑
-  - 配布元はSenseNova U1.6を使うテキストからの画像生成と、参照画像への編集指示による画像編集のComfyUIワークフローを案内している。
-- **[SenseNova-U1.6-8B-MoT](models/image-gen/sensenova-sensenova-u1.6-8b-mot.md)** ⚑
-  - 公式モデルカードによると、同一モデルで画像理解、画像生成、画像編集ができ、テキストと画像を交互に含む出力にも対応する。U1.6の主な用途としてポートレート、ポスター、イラストを挙げ、画像内テキストの自己修正機能も説明している。これらの機能・効果の記載は提供者の説明であり、独立評価ではない。
-- **[ShadeNet-5](models/image-gen/singam96-shadenet-5-35m.md)** ⚑
-  - 作者のモデルカードによると、1枚のRGB写真からアルベド、相対深度、表面法線の3種のマップを推定する。出力は7チャンネルで、各マップの値域は[-1, 1]。シェーディング出力は含まれない。
-- **[SnapRef v2a](models/image-gen/0ppxnhximxr-snapref-v2a.md)** ⚑
-  - 公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載
-- **[SnapRef v3](models/image-gen/0ppxnhximxr-snapref-v3.md)**
-  - Anima向けの参照画像アダプター。モデルカードでは、キャラクター参照、画風参照、両者の組み合わせに加え、最大2人のキャラクターを別々の参照画像から生成する使い方を案内している。
-- **[SnapRef-Moss-v4](models/image-gen/0ppxnhximxr-snapref-moss-v4.md)** ⚑
-  - 作者のモデルカードでは、MOSS-Image Base向けの参照画像アダプターとして、同一キャラクターの複数ビュー、複数キャラクター、キャラクター参照と画風参照の併用、画風参照を扱うと説明されている。4モードはSnapRef Mossノードで利用する。これは作者の説明であり、独立した性能評価ではない。
-- **[Steppe-AyVAE-2D](models/image-gen/tensorforger-steppe-ayvae-2d.md)** ⚑
-  - 画像をVAE潜在表現上で拡大するSteppeのAyVAE-2D向けモデル。公式READMEでは、画像ファイルをAyVAEでエンコードしてSteppe Upscale Latentに通し、AyVAEでデコードする手順を案内している。RGBAではエンコードとデコードのalpha設定を有効にし、入力のMASKを接続する。
-- **[Tongyi-MAI / Z-Image-Turbo](models/image-gen/tongyi-mai-z-image-turbo.md)**
-  - Tongyi-MAIの6Bパラメータ画像生成モデル。公式READMEでは、Z-Image-Turboは蒸留版で、8 NFEsでの生成、英語・中国語テキスト描画、16GB VRAMの消費者向けデバイスへの適合を説明している。これらは配布元の説明であり、独立した性能測定ではない。
-- **[Unlimited-SVG](models/image-gen/baidu-unlimited-svg.md)** ⚑
-  - 画像を構造化された編集可能なSVGとして生成するマルチモーダルモデル。公式資料は2048×2048の画像をタイル分割せずに処理する推論例を示しています。細部の再現性や生成品質は入力画像や設定に左右され、ここでは独立に検証していません。
-- **[WAI NSFW Illustrious v8.0 SDXL](models/image-gen/john6666-wai-nsfw-illustrious-v80-sdxl.md)** ⚑
-  - テキストプロンプトから画像を生成するSDXL系モデル。配布カードはanime、girls、illustriousのタグを付け、NSFWを含むセンシティブな内容への注意を表示している。画質やキャラクター再現性の定量評価は掲載されていない。
-- **[facebook/sam3.1](models/image-gen/facebook-sam3.1.md)** ⚑  free / facebook
-  - SAM3.1の配布重み。複数人モーション制作例では対象を分離する前段として紹介される。
-- **[flyfront/FFF_MOSS-Alba](models/image-gen/flyfront-fff_moss-alba.md)** ⚑  free / flyfront
-  - MOSS-Image SFTをFFF_ANIMA-Alba画風でfull fine-tuneした画像モデル。LoRA・トリガーワード不要と説明。
-- **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
-  - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
-- **[Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md)** ⚑
-  - ポートレート・シネマティックシーンの生成
-- **[MiniMax H3 Image Prompt Enhancer Heretic NVFP4 for ComfyUI](models/prompt-design/tuanlai001-h3-image-pe-heretic-nvfp4-comfyui.md)** ⚑
-  - 短いユーザープロンプトを、画像生成向けの長く構造化された説明文へ書き換えるMiniMax-H3-ImageのPrompt Enhancerを、ComfyUIで読み込むための単一NVFP4チェックポイント。カードの説明では拒否動作を弱める処理を施した版とされる。作者の評価ではテスト100件中10件が拒否された。
-- **[Anima RGBA](models/video-gen/localai0301-anima-rgba.md)**  free / localai0301
-  - アニメ画像モデル **Anima** で、**透過（RGBA）画像を生成**するための VAE と LoRA のセット。
-- **[H3 Ripple](models/video-gen/wepenerd-h3-ripple.md)**  free / WepeNerd
-  - **MiniMax H3 FL2VA 用の LoRA**。既存の動画ショットから1〜2枚のアンカーフレームを選び、画像編集で直した内容を、指定した区間の全フレームへ伝播させる。
-- **[P-H3-Image](models/video-gen/prunaai-p-h3-image.md)** ⚑  free / PrunaAI
-  - 動画モデル **MiniMax-H3** を画像生成・画像編集モデルに転用したもの。PrunaAI が H3 から蒸留・再構成し、約7分の1のサイズ・約5倍の速度（同社比較）を主張している。
-- **[TaoMate-RefVSR](models/video-gen/taoliveaigc-taomate-refvsr.md)** ⚑
-  - 参照画像で見た目や細部を導きながら動画を2Kへ超解像するモデル。配布ページでは、480pから2560×1440への3倍処理や、720pから2Kへの2倍処理を例示している。
-
 ### コーディングエージェント（85）
 
 - **[Shot Reader 8B](models/3d-motion/voyager-so-shot-reader-8b.md)** ⚑
@@ -19007,7 +19017,7 @@
 - **[Nemotron-Labs-Sigma-8B-instruct](models/other/nvidia-nemotron-labs-sigma-8b-instruct.md)**
   - NVIDIAのモデルカードによると、8Bパラメータのinstruction-following向け連続拡散言語モデル。会話、質問応答、推論、コード生成を用途として挙げ、テキストをブロック単位で並列生成すると説明している。これらはモデル提供元の説明であり、独立した性能評価ではない。
 
-### 動画生成・編集（83）
+### 動画生成・編集（84）
 
 - **[Stable Video 3D (SV3D)](models/3d-motion/stabilityai-sv3d.md)** ⚑
   - 単一の物体画像から576×576、21フレームの周回動画を生成する。SV3D_uはカメラ条件なし、SV3D_pは指定したカメラ経路に対応する。
@@ -19039,6 +19049,8 @@
   - テキストから832×480、81フレーム、16 fpsの動画を生成する。Appleは自己回帰型の2ステップ拡散モデルと説明している。[公式モデルカード](https://huggingface.co/apple/FastFrames-S)
 - **[FastFrames-S-MLX](models/video-gen/pratikgx-fastframes-s-mlx.md)**
   - AppleのFastFrames-S（1.3B）のテキスト動画生成推論をApple Silicon上で実行する非公式MLX移植。READMEでは標準出力を832×480、81フレーム、16 fps（約5秒）と説明している。重みは実行時に取得し、メモリ上でMLX用に変換する。FastFrames-L、LingBotのカメ
+- **[FastPAN2](models/video-gen/ifm-fastpan2.md)** ⚑
+  - テキストからの動画生成と、入力画像を最初のフレームに使う画像から動画への生成に対応するとモデルカードに記載されています。記載された設定は1248×704、24 fps、5〜20秒です。モデルカード掲載の評価では、テキスト動画生成は教師モデルより動きが少なく、画像動画生成は開始時に入力画像から大きく変化する場合があるとさ
 - **[H3 Ripple](models/video-gen/wepenerd-h3-ripple.md)**  free / WepeNerd
   - **MiniMax H3 FL2VA 用の LoRA**。既存の動画ショットから1〜2枚のアンカーフレームを選び、画像編集で直した内容を、指定した区間の全フレームへ伝播させる。
 - **[H3 Style Transfer LoRA](models/video-gen/ashmotv-h3-style-transfer-lora.md)** ⚑
@@ -20216,9 +20228,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3221）
+## 記事（3229）
 
-### 用途未判定（745）
+### 用途未判定（747）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -20507,6 +20519,7 @@
 - **[Independent Assessment of AI R&D Acceleration at Anthropic in October 2026](articles/2026-11-05-author-independent-assessment-of-ai-r-d-acceleration-at-anthropic-in-october-2026.md)** ⚑
 - **[InfKey: AI API price changes — Dec 12, 2026](articles/2026-12-12-author-infkey-ai-api-price-changes-dec-12-2026.md)** ⚑
 - **[Infinite Worlds with Versatile Interactions（LingBot-World 2.0 / LingBot-World-Infinity）](articles/2026-07-08-author-infinite-worlds-with-versatile-interactions-lingbot-world-2.0-lingbot-world-infi.md)**
+- **[Inkling 2 Mini Base — 基盤モデルと研究用途の紹介](articles/2026-12-11-author-inkling-2-mini-base.md)** ⚑
 - **[Inside India’s scramble for AI independence](articles/2025-07-04-author-inside-india-s-scramble-for-ai-independence.md)** ⚑
 - **[InternLM Sage-NCP-Preview: 9BモデルのNext Concept Prediction解説](articles/2026-12-24-author-internlm-sage-ncp-preview-9b-next-concept-prediction.md)** ⚑
 - **[Introducing Clef 2: our most accurate decision model, now on Workers AI](articles/2026-12-11-author-introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai.md)** ⚑
@@ -20581,6 +20594,7 @@
 - **[Migrating our Messages API to Rust](articles/2026-11-25-author-migrating-our-messages-api-to-rust.md)** ⚑
 - **[MiniMax H3 Character Swap Preprocessor Map Fro 0.99 の使い方](articles/2026-11-10-author-minimax-h3-character-swap-preprocessor-map-fro-0.99.md)** ⚑
 - **[MiniMax H3 Imageをncnn-vulkanで実行する手順と仕様](articles/2026-11-17-author-minimax-h3-image-ncnn-vulkan.md)** ⚑
+- **[MiniMax H3 Pro v0.6.1：ComfyUI標準H3をSampling Presetで加速する手順と注意点](articles/2026-12-12-author-minimax-h3-pro-v0.6.1-comfyui-h3-sampling-preset.md)**
 - **[MiniMax H3 Relight 12GB ComfyUIワークフローの導入・設定・制限をまとめた解説](articles/2026-11-16-author-minimax-h3-relight-12gb-comfyui.md)** ⚑
 - **[MiniMax H3 Temporal Upscaler v2.0の仕組みとComfyUI導入手順](articles/2026-12-18-author-minimax-h3-temporal-upscaler-v2.0-comfyui.md)** ⚑
 - **[MiniMax H3: 20 Steps vs. 5 + Turbo LoRAs — I Wasn’t Expecting These Results](articles/2026-12-24-author-minimax-h3-20-steps-vs.-5-turbo-loras-i-wasn-t-expecting-these-results.md)** ⚑
@@ -21715,7 +21729,7 @@
 - **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
 - **[WavJourney：LLMで構成するストーリー音声生成の研究デモページ](articles/2023-07-26-author-wavjourney-llm.md)**
 
-### 3D・モーション（317）
+### 3D・モーション（318）
 
 - **[3D用の参考キャラ画像を仕上げた5工程の記録](articles/2026-12-21-author-3d-5.md)** ⚑
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
@@ -21829,6 +21843,7 @@
 - **[歸藏による人形モデルの作成・リギング工程メモ](articles/2026-12-25-author-5f15bdf5.md)** ⚑
 - **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
+- **[表情の参考画像・動画と3Dモデルを並べて見直す制作メモ](articles/2026-12-27-author-3d.md)** ⚑
 - **[軍艦島の3D再現とUEの描画・歩行カメラ調整メモ](articles/2026-12-14-author-3d-ue.md)** ⚑
 - **[Claude Code × Blender：ゲーム向け3D制作手順](articles/agent/2026-11-08-rektwild-blender-game-pipeline.md)** ⚑
 - **[Meng To：Claudeでthree.jsの部屋を制作](articles/agent/2026-11-07-meng-to-threejs-room.md)** ⚑
@@ -22276,7 +22291,7 @@
 - **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
 - **[Codex + Seedance 2.5 で2Dアニメを1コマ打ちにするワークフロー](articles/2026-11-08-kof97ai-codex-seedance-keyframe.md)** ⚑  @KOF97AI
 
-### 動画生成・編集（231）
+### 動画生成・編集（233）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[Making Beyond the Diceverse in Blender](articles/2026-12-17-cgi-nerd-making-beyond-the-diceverse-in-blender.md)**  CGI Nerd
@@ -22292,6 +22307,7 @@
 - **[7 Simple, Yet Powerful, Video Editing Tricks for Every Editor](articles/2022-10-03-author-7-simple-yet-powerful-video-editing-tricks-for-every-editor.md)**
 - **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](articles/2026-12-03-author-abot-world-0.5-reliable-physical-intelligence-via-scaling.md)** ⚑
 - **[AIチャッティ「NEON CHRISTMAS」の複数生成ツールとPollo Directorを使った動画制作記録](articles/2026-12-13-author-ai-neon-christmas-pollo-director.md)** ⚑
+- **[AI動画の今週(8)——Kling 4.5 Previewの線画が39万、Nano Banana 3の写真1枚が雨の路地になり、うちの子がLive2D風に動く。12月第2週に見た8本](articles/2026-12-12-author-ai-8-kling-4.5-preview-39-nano-banana-3-1-live2d-12-2-8.md)** ⚑
 - **[AI動画の指示を具体化する：カメラワーク名を使う](articles/2026-11-09-author-ai.md)**
 - **[AI漫剧“抽卡师”：在“盲盒”里找镜头的人](articles/2026-12-16-author-ai-556478d7b3cdb5b8.md)**
 - **[AI漫剧导演 有人为圆梦卖房 有人三个月就得转型](articles/2026-12-14-author-ai.md)** ⚑
@@ -22334,6 +22350,7 @@
 - **[LOLLIPOP: AI Short Film, Art Direction and Production Pipeline](articles/2026-12-12-author-lollipop-ai-short-film-art-direction-and-production-pipeline.md)**
 - **[LongCat Video Avatar 1.6をComfyUIで使う手順と構成](articles/2026-11-19-author-longcat-video-avatar-1.6-comfyui.md)** ⚑
 - **[Lyra 2.0: Explorable Generative 3D Worlds](articles/2026-04-14-author-lyra-2.0-explorable-generative-3d-worlds.md)**
+- **[MTVEdit-H3とH3-MT-VAE：MiniMax H3の反復動画編集とVAE再構成](articles/2026-12-12-author-mtvedit-h3-h3-mt-vae-minimax-h3-vae.md)** ⚑
 - **[MVTrack4Gen: Multi-View Point Tracking for Persistent 4D Video Generation](articles/2026-06-24-author-mvtrack4gen-multi-view-point-tracking-for-persistent-4d-video-generation.md)** ⚑
 - **[Meta Muse Video 2の短い演技映像とマイクロ表情プロンプト](articles/2026-12-18-author-meta-muse-video-2.md)** ⚑
 - **[MiniMax H3で全身動画の顔を保つための設定と補正](articles/2026-12-18-author-minimax-h3.md)**
@@ -23266,7 +23283,7 @@
 - **[PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md)** ⚑
 - **[生成AI研究室(186) tela v0.5.20——RTX 20番台対応、ControlNet-Union v2、潜在2段拡大と第三者ベンチマーク](articles/2026-12-15-author-ai-186-tela-v0.5.20-rtx-20-controlnet-union-v2-2.md)** ⚑
 
-### 対話AI・アシスタント（165）
+### 対話AI・アシスタント（166）
 
 - **[BlenderとClaude Opus 5.5でスタイライズドキャラクターを作成・アニメーションする手順](articles/2026-11-12-author-blender-claude-opus-5.5.md)**
 - **[Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md)** ⚑  @seventhgraphics
@@ -23381,6 +23398,7 @@
 - **[OpenAI、研究者に先着順でChatGPT有料プランを無償提供、最大15万人分　日本からも応募できます](articles/2026-11-17-author-openai-chatgpt-15.md)** ⚑
 - **[OpenAI「GPT-6.2 Cyber」発表と性能評価を伝える記事](articles/2026-12-22-author-openai-gpt-6.2-cyber.md)** ⚑
 - **[OpenAI「GPT-6.3 Astra」の機能・ベンチマーク・料金を紹介するGIGAZINE記事](articles/2026-12-12-author-openai-gpt-6.3-astra-gigazine.md)** ⚑
+- **[OpenAI「GPT-6.3 Astra」リリース：動画・音声理解と利用枠拡大を紹介](articles/2026-12-12-author-openai-gpt-6.3-astra.md)** ⚑
 - **[OpenAIがChatGPTのdotに複数の個人メールアドレスを接続する機能を準備中](articles/2026-12-22-author-openai-chatgpt-dot.md)** ⚑
 - **[OpenAIが児童ポルノ検出ツールを開発し監視団体に提供開始](articles/2026-11-17-author-openai.md)**
 - **[OpenAIによるSkydiveのChatGPT向け告知](articles/2026-12-14-author-openai-skydive-chatgpt.md)** ⚑
@@ -23434,7 +23452,7 @@
 - **[Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md)** ⚑
 - **[用国产AI破解了GPT-6.3 Astra 9种神级玩法，一口气全公开](articles/2026-12-26-author-ai-gpt-6.3-astra-9.md)** ⚑
 
-### モデル設計・研究（156）
+### モデル設計・研究（157）
 
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
 - **[AnyGarment: Physics-Grounded Dynamics for Arbitrary 3D Garments via UV Diffusion Transformers](articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md)** ⚑
@@ -23460,6 +23478,7 @@
 - **[Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](articles/2026-12-15-author-certify-with-cheap-keys-attend-with-exact-ones-shadow-key-mass-certificates-for.md)**
 - **[ChatGPT is everywhere. Here’s where it came from](articles/2023-02-08-will-douglas-heaven-chatgpt-is-everywhere.-here-s-where-it-came-from.md)** ⚑  Will Douglas Heaven
 - **[Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](articles/2026-12-07-author-coarse-to-sparse-diffusion-for-efficient-image-and-video-generation.md)** ⚑
+- **[ComfyUI-Mie-Tela v0.14.0のModel Residency・native replayとSpark-H3比較](articles/2026-12-14-author-comfyui-mie-tela-v0.14.0-model-residency-native-replay-spark-h3.md)** ⚑
 - **[Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](articles/2026-01-12-author-conditional-memory-via-scalable-lookup-a-new-axis-of-sparsity-for-large-language.md)** ⚑
 - **[Controllable Fluid Motion Synthesis with Video Diffusion Model（SketchFluid）](articles/2026-12-15-author-controllable-fluid-motion-synthesis-with-video-diffusion-model-sketchfluid.md)**
 - **[D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](articles/2026-11-04-author-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.md)** ⚑
@@ -23851,11 +23870,12 @@
 - **[Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](articles/2026-12-19-author-web.md)** ⚑
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 
-### 画像生成・編集（97）
+### 画像生成・編集（99）
 
 - **[3D用の参考キャラ画像を仕上げた5工程の記録](articles/2026-12-21-author-3d-5.md)** ⚑
 - **[AI Comic Translation Tool｜漫画を10言語で読み直せる翻訳アプリ](articles/2026-04-08-author-ai-comic-translation-tool-10.md)** ⚑
 - **[AIで作ったLINEスタンプ、12月の売上は260円でした｜実績報告①](articles/2026-12-26-author-ai-line-12-260.md)** ⚑
+- **[AI動画の今週(8)——Kling 4.5 Previewの線画が39万、Nano Banana 3の写真1枚が雨の路地になり、うちの子がLive2D風に動く。12月第2週に見た8本](articles/2026-12-12-author-ai-8-kling-4.5-preview-39-nano-banana-3-1-live2d-12-2-8.md)** ⚑
 - **[Asuka-FM: A System-Architectural Co-Design Framework for Efficient Text-to-Image Pretraining on Consumer Hardware](articles/2026-11-19-author-asuka-fm-a-system-architectural-co-design-framework-for-efficient-text-to-image.md)** ⚑
 - **[BlenderとNano Banana 3で複数視点からキャラクターにテクスチャを投影する手順](articles/2026-12-14-author-blender-nano-banana-3.md)** ⚑
 - **[Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation](articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md)** ⚑
@@ -23911,6 +23931,7 @@
 - **[コードで作るAIイラストは、専用画像モデルの出力より便利](articles/2026-11-28-author-ai.md)** ⚑
 - **[動画・画像生成ツールの更新と試行手順](articles/2026-12-10-author-16c96002.md)** ⚑
 - **[無料の画像生成AI「P-H3-Image」がすごい　参照画像1枚で同じ人物を自在に再現](articles/2026-11-09-author-ai-p-h3-image-1.md)** ⚑
+- **[生成AI研究室(185) Ideogram 4.6 Dev：構成・編集手順・ComfyUI設定](articles/2026-12-12-author-ai-185-ideogram-4.6-dev-comfyui.md)** ⚑
 - **[生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録](articles/2026-12-13-author-ai-193-1tb-13-rtx-5060-ti-16gb-2-ram-64gb.md)** ⚑
 - **[難しいことはMuseに丸投げ！ 無料で始めるStable Diffusion入門](articles/2026-11-13-author-muse-stable-diffusion.md)** ⚑
 - **[Apache 2.0で何にでも使えるMOSS-Imageをさらに活用しよう（西川和久）](articles/2026-11-17-d106057e-apache-2.0-moss-image.md)**  西川和久
@@ -25037,6 +25058,28 @@
 - **[ZONOS3-Smallの機能・評価・推論要件をまとめた解説](articles/2026-12-23-author-zonos3-small.md)** ⚑
 - **[GoShortのAI短編ドラマ制作・配信構想](articles/2026-11-09-goshort-goshort-ai.md)** ⚑  GoShort
 
+### メディア再生・変換（19）
+
+- **[1枚の静止画から歌舞伎町の3D空間と25秒ナレーション動画を制作した事例](articles/2026-12-12-author-1-3d-25.md)** ⚑
+- **[AI Voice Comic Maker：漫画画像を音声付き動画にする手順](articles/2026-05-16-author-ai-voice-comic-maker.md)** ⚑
+- **[Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md)** ⚑
+- **[DFloat11: Dynamic-Length FloatによるLLM・拡散モデルのロスレス圧縮論文](articles/2025-04-15-author-dfloat11-dynamic-length-float-llm.md)** ⚑
+- **[GPT-6.3 Astraで動画と3Dモデルを作る実験](articles/2026-12-13-author-gpt-6.3-astra-3d.md)** ⚑
+- **[Instagram Trial ReelsとClaude Codeで短尺動画を量産・予約投稿する手順](articles/2026-11-23-author-instagram-trial-reels-claude-code.md)** ⚑
+- **[LibVNCServer の Tight エンコーダーにおけるヒープ破壊](articles/2026-12-22-author-libvncserver-tight.md)**
+- **[MTVEdit-H3とH3-MT-VAE：MiniMax H3の反復動画編集とVAE再構成](articles/2026-12-12-author-mtvedit-h3-h3-mt-vae-minimax-h3-vae.md)** ⚑
+- **[Sakana AIシンポジウム開催レポート：世界モデル・LLM・AIサイエンティスト・Physical AI](articles/2026-11-02-author-sakana-ai-llm-ai-physical-ai.md)**
+- **[Shotcut「Subtitles > Speech To Text」](articles/2024-10-31-author-shotcut-subtitles-speech-to-text.md)** ⚑
+- **[Theta: A Foundation Model of Neural Networks](articles/2026-12-08-author-theta-a-foundation-model-of-neural-networks.md)** ⚑
+- **[ナレーション動画メーカー v2.0.5｜Gemini・OpenAI対応、Blenderで映像を演出](articles/2026-10-10-author-v2.0.5-gemini-openai-blender.md)** ⚑
+- **[動画編集で使える、読みやすい字幕のルール](articles/2026-12-09-author-4671383e.md)** ⚑
+- **[只花 4.55 CU！我用 Blender + Colab G4 MiniMax-H3 做出超写实《纽约城市全貌》大片（附全链路工作流）](articles/2026-11-23-author-4.55-cu-blender-colab-g4-minimax-h3.md)** ⚑
+- **[用 Muse、Google Flow 零成本做商业引流视频（实测教程）](articles/2026-12-22-author-muse-google-flow.md)** ⚑
+- **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
+- **[Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md)** ⚑
+- **[YuE2の曲をMiniMax H3でMVにする｜複数キャラ・可変尺・字幕・元曲](articles/2026-09-22-author-yue2-minimax-h3-mv.md)** ⚑
+- **[浴室の型板ガラス越しの映像をffmpegで局所ぼかしする手順](articles/2026-11-22-author-ffmpeg.md)** ⚑
+
 ### 法務・制度・ガバナンス（19）
 
 - **[AI Scenarios 2030: Helping policymakers plan for the future of AI](articles/2026-06-15-author-ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai.md)** ⚑
@@ -25058,27 +25101,6 @@
 - **[デジタル化・AI導入補助金の申請条件と交付順序](articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md)** ⚑  @ai_ai_ailover
 - **[国会ファクトを作りました｜こくみんファクトの発想に学び、政策の疑問に国会の会議録の原文で答える](articles/2026-11-14-author-d2f62557.md)** ⚑
 - **[高盛如何用政策文本分析构建中国股票组合：十五五规划解读](articles/2026-11-16-author-530050f0.md)** ⚑
-
-### メディア再生・変換（18）
-
-- **[1枚の静止画から歌舞伎町の3D空間と25秒ナレーション動画を制作した事例](articles/2026-12-12-author-1-3d-25.md)** ⚑
-- **[AI Voice Comic Maker：漫画画像を音声付き動画にする手順](articles/2026-05-16-author-ai-voice-comic-maker.md)** ⚑
-- **[Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md)** ⚑
-- **[DFloat11: Dynamic-Length FloatによるLLM・拡散モデルのロスレス圧縮論文](articles/2025-04-15-author-dfloat11-dynamic-length-float-llm.md)** ⚑
-- **[GPT-6.3 Astraで動画と3Dモデルを作る実験](articles/2026-12-13-author-gpt-6.3-astra-3d.md)** ⚑
-- **[Instagram Trial ReelsとClaude Codeで短尺動画を量産・予約投稿する手順](articles/2026-11-23-author-instagram-trial-reels-claude-code.md)** ⚑
-- **[LibVNCServer の Tight エンコーダーにおけるヒープ破壊](articles/2026-12-22-author-libvncserver-tight.md)**
-- **[Sakana AIシンポジウム開催レポート：世界モデル・LLM・AIサイエンティスト・Physical AI](articles/2026-11-02-author-sakana-ai-llm-ai-physical-ai.md)**
-- **[Shotcut「Subtitles > Speech To Text」](articles/2024-10-31-author-shotcut-subtitles-speech-to-text.md)** ⚑
-- **[Theta: A Foundation Model of Neural Networks](articles/2026-12-08-author-theta-a-foundation-model-of-neural-networks.md)** ⚑
-- **[ナレーション動画メーカー v2.0.5｜Gemini・OpenAI対応、Blenderで映像を演出](articles/2026-10-10-author-v2.0.5-gemini-openai-blender.md)** ⚑
-- **[動画編集で使える、読みやすい字幕のルール](articles/2026-12-09-author-4671383e.md)** ⚑
-- **[只花 4.55 CU！我用 Blender + Colab G4 MiniMax-H3 做出超写实《纽约城市全貌》大片（附全链路工作流）](articles/2026-11-23-author-4.55-cu-blender-colab-g4-minimax-h3.md)** ⚑
-- **[用 Muse、Google Flow 零成本做商业引流视频（实测教程）](articles/2026-12-22-author-muse-google-flow.md)** ⚑
-- **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
-- **[Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md)** ⚑
-- **[YuE2の曲をMiniMax H3でMVにする｜複数キャラ・可変尺・字幕・元曲](articles/2026-09-22-author-yue2-minimax-h3-mv.md)** ⚑
-- **[浴室の型板ガラス越しの映像をffmpegで局所ぼかしする手順](articles/2026-11-22-author-ffmpeg.md)** ⚑
 
 ### 作業効率化（9）
 
@@ -25986,6 +26008,7 @@
 - [歸藏による人形モデルの作成・リギング工程メモ](articles/2026-12-25-author-5f15bdf5.md) — unverified / 作者の工程説明と数値は本人の報告。プロンプト、スクリプト、.blendファイル、詳細設定は投稿に含まれず、再現性や実用性は未確認。
 - [白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md) — unverified / 著者自身が効果を切り分けられないと明記。脚の細さの効果だけを実証した比較とは扱わない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [维多利亚港 · 蓝调时刻](entries/3d-motion/xiaogoulingdi-victoria-harbour.md) — unverified / READMEによると、建物輪郭は簡略化され、一般建築の高さは推定を含む。地理モデルは測量用途ではなく、航路も構図用で実航路や流体力学を再現しない。READMEにライセンスの記載はなく、利用条件は不明。 GitHub APIでライセンスを確認できていません。
+- [表情の参考画像・動画と3Dモデルを並べて見直す制作メモ](articles/2026-12-27-author-3d.md) — unverified / 表情39種類や制作の進捗は投稿者の説明。制作物の実用性・再現性は独立に確認していない。
 - [軍艦島の3D再現とUEの描画・歩行カメラ調整メモ](articles/2026-12-14-author-3d-ue.md) — unverified / 社宅の位置・階数は参照資料をもとにしつつ一部を推定したと投稿者が説明している。親子の物語や室内のしつらえは映像用の創作とのこと。各手順や結果の独立した再現確認はない。
 - [agent-browser](entries/agent/vercel-labs-agent-browser.md) — unverified / Apache-2.0。要素が隠れている等でクリック失敗する場合がある。更新された画面の古いrefを再利用しない。 実行・品質は未検証。
 - [niubigeo](entries/agent/albert-weasker-niubigeo.md) — unverified / Apache-2.0。ソフト本体と別にモデルAPI・インフラの費用が発生し得る。順位や言及は質問・モデル・時点に依存する。 実行・品質は未検証。
@@ -26800,6 +26823,7 @@
 - [AI作品の売れるコンセプト選定に関する販促記事（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118611825109729280.md) — unverified, low-quality / 18+ / NSFWに関連。露骨な例・本文は転載しない。具体的手法、売上効果、教材内容・価格は未確認で成功例として断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [AI動画のショット間の連続性を保つための確認・プロンプト手順](articles/2026-12-09-author-ai.md) — unverified / 映画の不整合や作者が述べる原因・編集回数は投稿者の観察・説明であり、独立確認はしていない。手順の実用性や再現性も未確認。
 - [AI動画の今週(5)：11月第3週に伸びた型](articles/2026-11-21-author-ai-5-11-3.md) — unverified / SNS投稿の表示・いいね数や著者の観測結果は記事内の報告で、独立確認していない。各SNSでの検索順位・表示条件も変動しうる。
+- [AI動画の今週(8)——Kling 4.5 Previewの線画が39万、Nano Banana 3の写真1枚が雨の路地になり、うちの子がLive2D風に動く。12月第2週に見た8本](articles/2026-12-12-author-ai-8-kling-4.5-preview-39-nano-banana-3-1-live2d-12-2-8.md) — unverified / 手順や性能値は記事が紹介する投稿者の説明・報告に基づき、この判定では各投稿・実装を独立検証していない。記事中の『保存数が手順を取っておきたい人が多い証拠』『保存数でも支持』という解釈は著者の推測であり、確認された根拠とは区別する。
 - [AI搞钱入门：分享一条普通人也有机会参与、从0跑通的变现路径](articles/2026-11-16-author-ai-0.md) — unverified / 報酬額・参加回数・入金実績・各プラットフォームの参加者の体験談は著者の報告で、独立確認していません。募集状況、報酬、審査・決済条件は案件や時期によって異なり、記事に記載された条件が現在も有効かは未確認です。
 - [AI支援開発と従来型開発の速度・コスト・品質比較](articles/2026-12-18-author-ai.md) — unverified / 記事中のコスト削減や品質・セキュリティへの効果は、著者の解釈やベンダー調査を含み、個々のチームでの実用効果を保証しない。記事が引用する研究は異なる対象・条件で実施されており、結果を一般化できる範囲には限界がある。
 - [AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず](articles/2026-12-21-author-ai-notta.md) — unverified / 記事公開時点で顧客データへの影響とサービス再開の見通しは調査中と報じられている。記事内の説明はNottaの発表内容を伝えたもので、独立した技術検証ではない。
@@ -27134,6 +27158,7 @@
 - [ComfyUI-Easy-Useの脆弱性と対処法](articles/2026-11-13-author-comfyui-easy-use.md) — unverified / 記事は2026年11月13日公開。CERT/CCはバージョン1.4.1以前が影響を受けるとし、拡張機能の削除または信頼できる利用者のみにネットワークアクセスを制限することを案内している。修正はmainブランチのcommit 8a0f2fc412として示されている。READMEのv1.4.2変更履歴には関連するプレビュー経路の修正が記載されているが、CERT/CC資料が修正版として指定するのはcommitであり、記事は公開下書きの別資料ではない。脆弱性の実機再現や対処の動作確認はしていない。
 - [ComfyUI-Mie-Tela 0.15〜0.18.0：セグメント継続、潜在拡大、Color Match、LoRA Autoの解説](articles/2026-12-15-author-comfyui-mie-tela-0.15-0.18.0-color-match-lora-auto.md) — unverified / 記事のRTX 5080・RTX 3060の結果は著者がREADMEの実測として紹介した値で、独立実測ではない。確認できた公式READMEは現在の新しい版であり、対象記事が扱う0.15〜0.18.0当時の仕様・測定条件を版ごとに照合できていない。
 - [ComfyUI-Mie-Tela 0.19.4〜0.20.1の更新内容とV2ワークフロー例](articles/2026-12-18-author-comfyui-mie-tela-0.19.4-0.20.1-v2.md) — unverified / 記事は当方未実測と明記している。記載された各ワークフローや手順の実用性・再現性は未確認。記事の対象版は0.19.4〜0.20.1で、参照した公式READMEは後続版の現行内容を含むため、後続版の説明を対象版の独立した動作証明とは扱わない。
+- [ComfyUI-Mie-Tela v0.14.0のModel Residency・native replayとSpark-H3比較](articles/2026-12-14-author-comfyui-mie-tela-v0.14.0-model-residency-native-replay-spark-h3.md) — unverified / 記事は2026-12-11時点のREADMEと差分を参照したスナップショット。現在の公式READMEは後続版の内容を含むため、記事記載の版固有条件を現行仕様として扱わないこと。Spark-H3比較は記事記載の作者実測であり、独立検証は未確認。
 - [ComfyUI×Ideogram 4.6で日本語指示による画像編集を行う2段階ワークフロー](articles/2026-12-14-author-comfyui-ideogram-4.6-2.md) — unverified / 記事内で紹介されるComfyUIワークフローとRunpodテンプレートの具体的な設定・配布物は会員向け部分にあり、公開範囲では確認できない。Snapbackの効果や記事の作例は作者の説明であり、独立した再現・実測は未確認。記事が紹介するIdeogram 4.6の重みは公式README上でゲート付きで、利用にはHugging Faceでのライセンス同意と認証が必要。
 - [ComfyUI×MiniMax H3の時間方向アップスケーラーで動画の残像を修復する手順](articles/2026-12-18-author-comfyui-minimax-h3-eadd5006fe7536b9.md) — unverified / 記事が案内するComfyUIワークフローの詳細はメンバーシップ限定。改善効果と処理時間は著者の説明・測定値で、独立した再現確認はしていない。
 - [ComfyUIで複数人物を入れ替える動画ワークフローの紹介](articles/2026-11-19-author-comfyui.md) — unverified / 処理時間・品質・人物追跡の挙動は投稿者の報告で、独立した実測や再現確認はない。投稿者自身も、人物が近接する場合などの制限を挙げている。
@@ -27526,6 +27551,7 @@
 - [IndiaAI-backed Chariot launches speech AI model that understands context across 12 languages](articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md) — unverified / 対応言語数の説明には資料間の差がある。記事は11のIndic言語と英語と記載する一方、2026-11-26のインド政府PIB発表は英語と10のインド言語を列挙し、Chariotの現行製品ページは15以上の言語を掲げている。記事掲載時の正確な言語範囲とモデル版ごとの差は、確認した資料だけでは確定できない。ベンチマーク値は記事およびChariotの発表にある自己評価で、独立検証は確認できていない。
 - [InfKey: AI API price changes — Dec 12, 2026](articles/2026-12-12-author-infkey-ai-api-price-changes-dec-12-2026.md) — unverified / 記事は独立した価格トラッカーによる公開価格情報のスナップショットで、提供元の公式料金表そのものではない。ページも支払い前に提供元で確認するよう記載している。価格は変動するため、掲載値を現在の料金として扱わないこと。
 - [Initial Pre-Training Checkpoints for Marin “Mochi” 535B-A23B](articles/2026-11-17-author-initial-pre-training-checkpoints-for-marin-mochi-535b-a23b.md) — unverified / 記事は未検証（unverified）。実用性・再現性は独立確認していない。元投稿の「最終チェックポイントもmainにある」は公式モデルカードと相違する。確認時のmainは65Kの平均化チェックポイントで、最終262K版はstep-393491。
+- [Inkling 2 Mini Base — 基盤モデルと研究用途の紹介](articles/2026-12-11-author-inkling-2-mini-base.md) — unverified / 記事の研究上の有用性や、紹介されている実験の実用性・再現性は独立に確認していない。モデルの用途・性能等は記事および提供者の説明として扱う。
 - [Inkling 2 Mini Uncensored: abliteration手法とベンチマーク、API利用手順](articles/2026-11-20-author-inkling-2-mini-uncensored-abliteration-api.md) — unverified / 記事記載のベンチマークと手法の効果はOpenUncensoredによる報告で、独立した再現確認はしていない。少数のプロンプトによる評価には著者自身がばらつきへの注意を記載している。
 - [Inkling 2 Mini, First Impressions](articles/2026-11-21-author-inkling-2-mini-first-impressions.md) — unverified / 性能値とモデル評価は記事著者の報告で、独立した実測ではない。記事は測定条件の違いによる比較の限界を説明し、長文デコードの初期値を訂正している。実用時の再現性は未確認。
 - [Inkling 2 Miniのループ型Transformerと公開モデルの紹介](articles/2026-11-21-author-inkling-2-mini-transformer.md) — unverified / 記事は「5.4B active per token」と記載するが、開発元の発表では「3.4B active」「5.4B weight activations per token」と区別されている。記事の32GB以上のMacで動作するという記述は今回確認した開発元の発表では確認できず、発表が示すのは約20GBのメモリフットプリントと48GB搭載Macでのデモ。
@@ -27675,6 +27701,7 @@
 - [MOSS-Image SFTを4ステップで使うeDMD蒸留LoRAの手順と評価](articles/2026-11-19-author-moss-image-sft-4-edmd-lora.md) — unverified / 生成速度・画質・文字描画の数値は記事および配布者が述べた測定結果で、独立した包括的検証ではない。記事は限定的なユーザー比較にも触れるが、その条件や再現性はここでは確認できていない。
 - [MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表](articles/2026-12-21-author-mos.md) — unverified / 記事は2026-12-24 11:30時点の更新を含む。情報漏えいの有無や影響範囲について、この告知で確認できる範囲を超えて断定しない。
 - [MS-SWIFT 5.0の非同期RL・TrainBenchとModelScopeリモートLoRA学習](articles/2026-12-21-author-ms-swift-5.0-rl-trainbench-modelscope-lora.md) — unverified / 記事はModelScope Training Serviceを無料APIとして紹介しているが、無料利用の上限・継続条件・アカウントやトークン発行に関する追加要件、現時点のモデル提供状況は独立したサービス資料で確認できていない。記事記載の手順と性能・実験結果は著者側の説明であり、こちらで実行・独立検証していない。
+- [MTVEdit-H3とH3-MT-VAE：MiniMax H3の反復動画編集とVAE再構成](articles/2026-12-12-author-mtvedit-h3-h3-mt-vae-minimax-h3-vae.md) — unverified / 記事著者自身が未検証と明記。ComfyUI変換版が元LoRAと同じ内容であることや、紹介された効果の独立再現は確認されていない。H3-MT-VAEの数値はLovart Researchの評価条件に基づく作者報告。
 - [MVCHead: Multi-view Consistent 3D Gaussian Head Avatars “without” Multi-view Generation](articles/2026-05-24-author-mvchead-multi-view-consistent-3d-gaussian-head-avatars-without-multi-view-genera.md) — unverified / コード、重み、FaceGS-10Kデータセットは公式READMEで「Coming Soon」とされており、現時点で配布物の利用可能性は確認できません。論文の手法・評価値は著者の報告で、独立した実機検証ではありません。
 - [MVTrack4Gen: Multi-View Point Tracking for Persistent 4D Video Generation](articles/2026-06-24-author-mvtrack4gen-multi-view-point-tracking-for-persistent-4d-video-generation.md) — unverified / 公開コードは記事上で「Coming Soon」とされ、再現可能な実行手順や実用時の条件は確認できていない。数値・効果は著者らが改訂原稿に基づいて掲載した報告で、独立検証ではない。
 - [MY GROK BOT CREATES VIRAL X POSTS FOR ME (FREE TOOL)](articles/2026-11-12-author-my-grok-bot-creates-viral-x-posts-for-me-free-tool.md) — unverified / 作者は投稿の表示数や作業時間などの成果を述べているが、独立した実測としては確認していない。公式READMEではwatchlistを約15〜30アカウントとしており、記事関連投稿の「18アカウント」とは粒度が異なる。公開ボードはデモ／例示用と説明されているため、実運用の証明とは扱わない。
@@ -27898,6 +27925,7 @@
 - [OpenAI、研究者に先着順でChatGPT有料プランを無償提供、最大15万人分　日本からも応募できます](articles/2026-11-17-author-openai-chatgpt-15.md) — unverified / 記事は募集開始時点の情報。現在の枠の残数や個別の承認可否は不明。公式ヘルプでは対象国・所属機関・研究分野などの条件があり、申請しても承認は保証されない。APIクレジットは含まれない。
 - [OpenAI「GPT-6.2 Cyber」発表と性能評価を伝える記事](articles/2026-12-22-author-openai-gpt-6.2-cyber.md) — unverified / ExploitBench Plusなどの性能値や内部調査の結果はOpenAIが公表した内容であり、独立した再現確認ではない。利用は審査済みDaybreak Red参加者などに限られ、一般提供ではない。記事はGPT-6.2 Cyberの料金未公表とする。
 - [OpenAI「GPT-6.3 Astra」の機能・ベンチマーク・料金を紹介するGIGAZINE記事](articles/2026-12-12-author-openai-gpt-6.3-astra-gigazine.md) — unverified / ベンチマークや性能向上の説明にはOpenAIおよび記事の紹介内容が含まれ、独立した再検証は今回行っていない。記事中の個別のベンチマーク値・比較条件は、利用時に公式資料と各ベンチマーク資料で確認すること。
+- [OpenAI「GPT-6.3 Astra」リリース：動画・音声理解と利用枠拡大を紹介](articles/2026-12-12-author-openai-gpt-6.3-astra.md) — unverified / 利用枠の約3倍という比較はOpenAIの発表内容に基づく。記事にあるベンチマークや作例の性能は、独立した再現・実測を確認していない。
 - [OpenAIがChatGPTのdotに複数の個人メールアドレスを接続する機能を準備中](articles/2026-12-22-author-openai-chatgpt-dot.md) — unverified / 投稿者は開発中の機能として紹介している。OpenAI公式資料では、dotのメールアドレスは1つだけ設定できると案内されており、複数アドレス接続は公式資料で確認できない。提供時期や最終仕様も未確認。
 - [OpenAIによるSkydiveのChatGPT向け告知](articles/2026-12-14-author-openai-skydive-chatgpt.md) — unverified / 未確認：実機での動作、速度・精度、実用性と再現性。10倍超の速度はOpenAIの説明であり、独立した実測ではありません。告知時点の提供条件は、今後変更される可能性があります。
 - [OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開](articles/2026-12-22-author-openai-3d-ai-gpt-ada-2-2.md) — unverified / 制作時間、AIが担った範囲、開発効率などの記事内の数値・効果はOpenAIまたは制作関係者の説明として扱う。AUTOMATON記者によるプレイ確認は同記事の記述であり、独立した再現検証ではない。
@@ -28670,6 +28698,7 @@
 - [生成AIと日本のクリエイターの未来についての実態調査（回答数24,991件）](articles/2026-01-20-author-ai-24-991.md) — unverified / 回答者の71.3％が「絵を描く人」とされ、調査結果を国内クリエイター全体の割合として一般化できるかは不明。収入減少は回答者の自己申告。
 - [生成AI活用で22pのモノクロ漫画を制作｜自分の絵柄を再現したすぎる〖制作データ公開〗](articles/2026-12-15-author-ai-22p.md) — unverified / 制作データの案内は確認できるが、記事に各ファイルの再配布・商用利用条件の明記はない。制作時間や生成結果の評価は作者の報告で、独立検証ではない。
 - [生成AI研究室(106) Xの推薦アルゴリズム・続報——「リンクをコピー」の重みが4日で20→0→20に戻った。「見た履歴を送る」設定もOFFへ。新しい採点方式は追加されたが既定は従来のまま](articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md) — unverified / 記事は本番環境で実際に使われている値や掛け算型の係数を確認できないと明記している。したがって、コード上の既定値や変更が全利用者に適用されたこと、本番での推薦効果は未確認。
+- [生成AI研究室(185) Ideogram 4.6 Dev：構成・編集手順・ComfyUI設定](articles/2026-12-12-author-ai-185-ideogram-4.6-dev-comfyui.md) — unverified / 記事は「int8のDiT 8.9GBとQwen3-VL-8B 8.7GBで24GB」と記載していますが、参照した公式モデルカードの配布形式一覧はbf16 38GB、fp8 21GB、nf4 14GBで、このint8構成の容量や24GBでの動作条件は確認できませんでした。記事自身も未検証としています。多段編集で変更箇所以外が保たれるという効果は公式の説明・著者の紹介であり、記事筆者による独立実測ではありません。重みの商用利用条件には年間売上の上限に加えて顧客・雇用主やホスト/API提供に関する条件があります。
 - [生成AI研究室(191)：MiniMax H3の新顔をRTX 5060 Ti 16GB×2／M5環境で選び、比較する手順](articles/2026-12-13-author-ai-191-minimax-h3-rtx-5060-ti-16gb-2-m5.md) — unverified / 記事内のVRAM適合性、速度・品質への期待、作者や第三者の実測値は記事での記述として扱う。この記事自体の手順・比較条件について独立した再現確認はない。DopeRefの配布者はComfyUIでのロード条件を示しているが、記事にある全機材・設定での動作を裏付けるものではない。
 - [生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録](articles/2026-12-13-author-ai-193-1tb-13-rtx-5060-ti-16gb-2-ram-64gb.md) — unverified / 性能値・出力所見は著者の環境での簡易測定（各1条件・1〜3回）。一般化や独立再現は未確認。音声は無音でないことまでの確認で、聴感評価や認識誤りの原因切り分けは未実施。著者自身が画像3モデルの複数seed比較、LTX-2.5の2枚GPU構成、音声の聴感確認を今後の課題としている。
 - [生成AI研究室(200)：LTX-2.5の動画生成時間をRTX Spark搭載ノートとRTX 5060 Tiで比較](articles/2026-12-14-author-ai-200-ltx-2.5-rtx-spark-rtx-5060-ti.md) — unverified / RTX Spark搭載3機種の時間は記事がASCII.jpの実機レビューから引用した値で、この確認では該当するASCII.jpレビュー本文を直接取得できていない。価格も記事内の記載に基づき、独立確認は未実施。比較条件が揃っていないため、約15秒の差は記事自身が目安としている。
@@ -30779,6 +30808,7 @@
 - [Noct Q: Qwen Image 2.1 Uncensored Realism](models/image-gen/noctaluna-noct-q-uncensored-qwen-image-2.1.md) — unverified / 成人向け・写実的な生成性能やLoRA不要という説明は配布者の主張で、独立した動作・品質検証は確認していない。
 - [NoobAI XL 1.1](models/image-gen/laxhar-noobai-xl-1.1.md) — unverified / 投稿の画質・キャラクター認識に関する最上級の評価は裏付け未確認。公式モデルカードは商用利用を禁止し、派生物の公開と制作手順の共有を要求している。
 - [Orime — ComfyUI Canvas](entries/image-gen/aiwithyou-orime.md) — unverified / 開発初期版。カスタムノードの互換性は個別確認が必要。モデルは別途用意し、各配布元の利用条件に従う。任意のノード構成の簡易設定への逆変換、画像レイヤー管理、テキスト描画、複数人利用は未実装。
+- [Ostris Caption Grounding 2B](models/image-gen/ostris-caption_grounding_2b.md) — unverified / 座標精度や各環境での実用性は独立に確認していない。RTX 5090での処理速度・VRAM使用量は作者による記載で、独立実測ではない。
 - [Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md) — unverified / 作者はこのモデルを学習継続中のプレビューと説明し、品質・プロンプト追従・文字描画は未完成で失敗例があると記載しています。RTX 5090での速度とVRAM使用量は作者記載の値で、独立した実測は確認していません。
 - [Ostris Tokenizer DI16 v1](models/image-gen/ostris-ostris_tokenizer_di16_v1.md) — unverified / 品質比較と速度・メモリに関する数値は配布者による記載で、独立検証は確認できていません。比較は単一画像であり、作者自身もベンチマークとして一般化できない旨を記載しています。
 - [P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md) — unverified, low-quality / 18+ / NSFW。成人向けのP-H3利用レポート。本文は露骨な内容を含むため、当エントリでは内容を転載・詳細化しない。投稿はLINE登録と『12大特典』へ誘導する販促色が強く、技術的な検証は示されていない。P-H3-Image自体は既出（models/video-gen/prunaai-p-h3-image.md）。
@@ -31265,6 +31295,7 @@
 - [Stealth Browser MCP](entries/mcp-server/vibheksoni-stealth-browser-mcp.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿は97ツール・最小20ツールとしているが、確認した公式READMEは101ツール・最小21ツールと記載。 投稿では97ツール・最小20ツールと説明されているが、確認したREADMEは101ツール・最小21ツールと記載。Cloudflare等への対応はREADME上の作者報告で、サイトや環境によって結果が異なるとされており、独立した動作確認はしていない。
 - [terminal-mac](entries/mcp-server/govijr-terminal-mac.md) — unverified / 投稿は表示端末をKittyまたはiTerm2としているが、READMEにはGhosttyも対応とあり、他の端末ではネイティブVMウィンドウを使うと記載されている。投稿の「デフォルトネットワークでホストやLANにアクセスできる」という条件は添付READMEでは確認できない。READMEはライブゲストでの受け入れ確認が未完了とも記載している。
 - [x64dbg-MCP Server](entries/mcp-server/duty1g-x64dbg-mcp-server.md) — unverified / READMEでは既定の待受アドレスが 0.0.0.0 とされている。トークン認証は必須と記載されているが、通信の暗号化やネットワーク公開範囲の制御は添付範囲では確認できない。
+- [Figma MCP Server Guide](entries/mcp-server/figma-mcp-server-guide.md) — unverified / READMEでは、Starterプランまたは有料プランのView/Collab seatは月最大6回のツール呼び出しと説明されています。Write to the canvasはリモートサーバー限定で、現在ベータ期間中は無料、将来は従量課金予定と記載されています。料金・利用条件は変更される可能性があり、実環境での動作は確認していません。 GitHub APIでライセンスを確認できていません。
 - [12306-mcp](entries/mcp-server/joooook-12306-mcp.md) — unverified / READMEは「学習用」としています。検索結果の正確性や実際の利用可能性は独立検証していません。投稿にある、AIに旅行計画・抢票・ホテル予約まで任せられるという見通しはREADMEで確認できず、登録内容には含めていません。
 - [Tavily MCP Server](entries/mcp-server/tavily-ai-tavily-mcp.md) — unverified / README記載の接続手順・機能説明は独立検証していない。APIキー認証またはOAuth認証が必要で、APIキーの取得条件や料金・利用上限はこのREADMEでは確認できない。
 - [mcp2cli](entries/mcp-server/knowsuchagency-mcp2cli.md) — unverified / 一次資料で未確認: 有効性・依存関係。
@@ -33674,6 +33705,7 @@
 - [Baalda](entries/other/naveedharri-baalda.md) — unverified / 一次資料で未確認: 有効性。
 - [ResumeForge](entries/other/magicapple123-resumeforge.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Valkyrien Skies 2](entries/other/valkyrienskies-valkyrien-skies-2.md) — unverified / READMEの機能説明や手順は掲載内容の根拠として記録したもので、独立した実機検証はしていません。
+- [hao-patcher](entries/other/lythka-hao.md) — unverified / 開発者プレビューで、READMEが開発・テスト済みとする対象はMacBookPro9,2のみ。他のIntel Macは未テストで、汎用イメージもこのリリースでは動作未確認。専用のテスト用Macでの利用をREADMEが指定し、インストール時は対象ディスク全体が上書きされる。セキュリティ機能の一部が無効化または緩和され、hao-runtimeの実験的なバイナリ変換はプログラムのクラッシュやデータ損傷を起こす可能性がある。投稿にあるARMソフトの速度がネイティブの1/2〜1/3という数値はREADMEで確認できないため記載しない。
 - [jupyterlab-execute-time](entries/other/deshaw-jupyterlab-execute-time.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Arturia Efx Fragments の非公式リファレンス](entries/other/mergesun2005-arturia-efx-fragments.md) — unverified / READMEに記載された製品機能、リリース履歴、互換性、移行手順の正確性や実用性は独立に確認できていない。READMEは非公式情報ページと明記しており、配布物の存在や動作も確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Unclutter](entries/other/kitze-unclutter.md) — unverified / 提供されたREADME本文では、依存関係、実行条件、セットアップ手順、機能の詳細は確認できません。投稿にある「最大400倍安い」という主張も、このREADMEでは裏付けられていません。
@@ -33962,6 +33994,7 @@
 - [Emby Companion](entries/other/ffinly-emby-companion.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Zorbash](entries/other/goblinhack-zorbash.md) — unverified / 依存関係と実行条件はREADMEに記載がなく不明。
 - [freecad-web](entries/other/virtastic-freecad-web.md) — unverified / 機能・対応状況・精度の説明はリポジトリREADMEに記載された作者側の報告であり、独立検証ではない。共有セッションを有効にすると共有文書はディスク上に暗号化されず保存されるとREADMEに記載。
+- [Hello 3DNeko](entries/other/caishi490-pixel-hello-3dneko.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は複数Agentが形状・トポロジー・材質・骨格などを分担すると説明していますが、READMEでは複数Agentの分担協業は設計中で、現状は単一Agent中心としています。 投稿の「キャラクター、衣服、髪などの修復を複数Agentで分担」という説明に対し、READMEでは複数Agentの分担協業は設計中で、現状は単一Agent中心とされています。複雑なキャラクターの一括実測例も補充中です。自動リトポロジー、共有UVアトラス、PBR/AOベイク、GREによる品質確認・ロールバックの各機能は、添付READMEの確認範囲では投稿の説明どおりの現行機能として確認できません。効果や再現性は独立検証していません。
 - [TronCut](entries/other/achuan-2-troncut.md) — unverified / READMEによると新バージョンのインストーラーは自動生成されず、自分でビルドする必要がある。READMEがリンクするCamtasia実プロジェクトの検証内容は未確認であり、投稿にあるテスト結果は独立確認できていない。アプリの対応言語はREADMEから確認できない。
 - [izomapa](entries/other/adamklatovsky-izomapa.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [G-Code Modifier](entries/other/little-did-i-know-gcode.md) — unverified / READMEは解析結果を推定値と説明し、複数の入力が仮定に基づくとしている。Curaのオブジェクトを1つずつ印刷するG-codeは解析できず、複数材料ファイルのAdvanced設定には選択中材料の既定値のみが表示される。
@@ -34708,6 +34741,7 @@
 - [Cognee](entries/rag/topoteretes-cognee.md) — unverified / 一次資料で未確認: 技術背景。
 - [Graphiti](entries/rag/getzep-graphiti.md) — unverified / README says users supply the graph database, LLM, and embedder and build the surrounding service. It identifies Neo4j, FalkorDB, and Amazon Neptune as graph backend options. Specific setup requirements, effects, and costs are not verified here.
 - [STORM / Co-STORM](entries/rag/stanford-oval-storm.md) — unverified / 実際の品質・効果は利用する言語モデル、検索・取得モジュール、設定、入力トピックに依存する。README自身も生成記事には大幅な編集が必要な場合があると述べている。
+- [XERJ](entries/rag/xerj-org-xerj.md) — unverified / 298問の評価値や4コアARMでの遅延は投稿者・READMEの報告であり、独立検証は未確認。README抜粋ではQuery-1.5の538msという遅延値を確認できないため、投稿の遅延比較は掲載しない。
 - [Haystack](entries/rag/deepset-ai-haystack.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [Typesense](entries/rag/typesense-typesense.md) — unverified / 性能値は作者によるベンチマーク。日本語対応の範囲は添付READMEでは不明。
 - [RAG-Anything](entries/rag/hkuds-rag-anything.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
@@ -35500,6 +35534,7 @@
 - [EXIT：無台詞の短編をつなぐ制作手順](articles/2026-12-13-author-exit.md) — unverified / 手順と制作結果は投稿者本人の説明に基づき、独立した再現確認はない。投稿では全161世代・プロンプト・参照素材を公開したと述べているが、今回それらの全件は確認していない。
 - [EverWorld-Omni-1.0-ComfyUI](models/video-gen/everworld-everworld-omni-1.0-comfyui.md) — unverified / 重みはMiniMax H3 Community License Agreementの対象。公式READMEはEU、英国、韓国、米国を適用地域から除外している。対象のHugging Face配布ページ本文は取得できず、実際のファイル一覧とサイズは未確認。
 - [Face Motion v1.0 for MiniMax H3: mesh guide and prompt setup](articles/2026-12-21-author-face-motion-v1.0-for-minimax-h3-mesh-guide-and-prompt-setup.md) — unverified / 元投稿の疑問にあるMMH3 Imageとの互換性は、この記事では確認できません。記事の手順はMiniMax H3 Ref2VA向けであり、MMH3 Imageでの動作や実用性は未確認です。
+- [FastPAN2](models/video-gen/ifm-fastpan2.md) — unverified / 性能比較と既知の制約はモデル提供者のモデルカードに記載された評価結果で、独立検証は未確認です。
 - [GPT-6.3 Astra＋Blender＋HappyWanで一鏡到底動画を作る手順](articles/2026-12-17-author-gpt-6.3-astra-blender-happywan.md) — unverified / 手順と制作結果は作者の説明に基づく。独立した再現・実用性の確認はしていない。
 - [Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md) — unverified / unverified。記事の手順の実用性・再現性は未確認。Google Flowの無料枠は公式資料で確認できるが、記事の1本50〜100クレジットという実績は作者報告。利用条件や生成回数によって費用は変わる。
 - [GoShortのAI短編ドラマ制作・配信構想](articles/2026-11-09-goshort-goshort-ai.md) — unverified / 使用モデル、モーションキャプチャーから映像生成までの実装、総制作期間、費用削減の比較条件と実測値は未確認。市場規模予測と実際の配信開始日も未確認。
