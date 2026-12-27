@@ -1,5 +1,5 @@
 {
-  "count": 11389,
+  "count": 11397,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -84630,6 +84630,27 @@
       ]
     },
     {
+      "name": "MultiBinder: Preventing Multi-Subject Identity Leakage in Personalized Video Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.26164v1",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の手法・評価結果は著者らの報告であり、独立した実機検証ではありません。公開実装や一般利用向けの手順は、この論文ページから確認できません。投稿にあるVACE-1.3Bとの88.3%、Phantom-1.3Bとの76.5%は、論文記載のユーザー調査条件におけるsubject consistencyの比較結果です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124540914362388810"
+      ],
+      "fetched_at": "2026-12-27T04:07:05.388164+00:00",
+      "path": "articles/2026-11-19-author-multibinder-preventing-multi-subject-identity-leakage-in-personalized-video-gene.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network",
       "genre": "article",
       "url": "https://arxiv.org/abs/2410.09289",
@@ -147933,6 +147954,29 @@
       ]
     },
     {
+      "name": "Hairline Skills",
+      "genre": "coding-agent",
+      "url": "https://hairline.lucasmarkes.com/skills",
+      "pricing": "free",
+      "pricing_detail": "公式トップページはHairlineをMIT licensedかつfreeと説明。GitHub Sponsorsによる月額スポンサー枠も掲載。Skillsの導入コマンド自体の料金については明記なし。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/heyDhavall/status/2124510748441456754"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/coding-agent/hairline.lucasmarkes.com-hairline-skills.md",
+      "summary": "コーディングエージェント向けの2つのスキルを案内するページ。hairline-createはアイデアから図形を作り、hairline-adoptは手持ちのSVGを元に図形を新たに作る。",
+      "purposes": [
+        "coding-agent",
+        "graphics"
+      ]
+    },
+    {
       "name": "How I use Claude Code to build apps",
       "genre": "coding-agent",
       "url": "https://x.com/i/article/2132665966761062400",
@@ -191598,6 +191642,30 @@
       ]
     },
     {
+      "name": "SMSToMe",
+      "genre": "link-service",
+      "url": "https://smstome.com/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは全番号無料、広告で運営と説明。登録・クレジットカード不要とも記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載された米・加・英・仏・芬・瑞の番号構成は、現行トップページの国一覧と一致しない。公式FAQでは共有番号の受信メッセージを誰でも閲覧でき、SMSは受信専用と説明されている。サービスの利用先での受理可否は保証されず、公式ページも共有番号をブロックするサービスがあると説明している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2132094452080713927"
+      ],
+      "fetched_at": "2026-12-27T04:12:58Z",
+      "path": "links/link-service/smstome.com-smstome.md",
+      "summary": "一時電話番号でSMSを受信し、実際の電話番号を入力せずに確認コードなどを受け取る用途として案内されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Sakutto - Local AI translation",
       "genre": "link-service",
       "url": "https://chromewebstore.google.com/detail/sakutto-local-ai-translat/mhlbjjijfkoghmcjndgdimhdlfkhadfl",
@@ -197375,6 +197443,42 @@
       ]
     },
     {
+      "name": "YouTube Transcript Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+      "repo": "kimtaeyoon83/mcp-server-youtube-transcript",
+      "license": "MIT",
+      "stars": 620,
+      "language": "TypeScript",
+      "created": "2024-11-29",
+      "updated": "2026-12-17",
+      "forks": 104,
+      "open_issues": 16,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 119,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "広告・スポンサー表現の除去はチャプターマーカーに基づく機能としてREADMEに記載されており、除去精度や実際の動作は独立確認していない。投稿文の「無料」や他のMCPとの連携結果も確認対象外。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/777iiikk/status/2132003253676126365"
+      ],
+      "fetched_at": "2026-12-27T04:10:45.173514+00:00",
+      "path": "entries/mcp-server/kimtaeyoon83-mcp-server-youtube-transcript.md",
+      "summary": "YouTube動画、Shorts、動画IDを指定して字幕・文字起こしを取得できるMCPサーバー。言語コードを指定でき、指定言語がない場合は利用可能な言語へ自動フォールバックする。タイムスタンプ出力と、チャプターマーカーに基づく広告・スポンサー表現のフィルタリング（既定で有効）にも対応するとREADMEに記載されている。",
+      "purposes": [
+        "mcp-server",
+        "tts-audio",
+        "media"
+      ]
+    },
+    {
       "name": "MCP SuperAssistant G",
       "genre": "mcp-server",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
@@ -197759,6 +197863,40 @@
         "mcp-server",
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "MCP Reddit Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/adhikasp/mcp-reddit",
+      "repo": "adhikasp/mcp-reddit",
+      "license": "MIT",
+      "stars": 450,
+      "language": "Python",
+      "created": "2024-12-20",
+      "updated": "2025-05-11",
+      "forks": 55,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はMuseとの連携、無料利用、評価の収集や広告フィルタリングを述べていますが、このREADMEでは確認できません。READMEに記載された利用例はVictoria 3 subredditのhotスレッド取得です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/777iiikk/status/2132003253676126365"
+      ],
+      "fetched_at": "2026-12-27T04:10:55.338757+00:00",
+      "path": "entries/mcp-server/adhikasp-mcp-reddit.md",
+      "summary": "READMEによると、任意のsubredditからhotスレッドを取得でき、コメントを含む投稿内容を取得できます。テキスト、リンク、ギャラリー形式の投稿に対応すると記載されています。",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -284898,6 +285036,40 @@
       ]
     },
     {
+      "name": "Kurlo",
+      "genre": "other",
+      "url": "https://github.com/stormhop/kurlo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "起動時間・メモリ・ダウンロードサイズはREADME記載の作者側測定値で、独立した実測ではありません。",
+      "repo": "stormhop/kurlo",
+      "stars": 243,
+      "forks": 15,
+      "open_issues": 2,
+      "size_kb": 330715,
+      "language": "TypeScript",
+      "created": "2026-05-25",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136992013660934574"
+      ],
+      "fetched_at": "2026-12-27T04:19:41.437175+00:00",
+      "path": "entries/other/stormhop-kurlo.md",
+      "summary": "HTTP、GraphQL、gRPC、WebSocket、Socket.IO、SSE、Kafka、NATS、RabbitMQ、MQTT、SOAP、MCP、AIリクエストに対応するとREADMEに記載されています。リクエストはYAMLファイルとしてGitワークスペースに保存できます。Postman、Insomnia、Bru",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DashHub",
       "genre": "other",
       "url": "https://github.com/alexistb2904/DashHub",
@@ -306581,6 +306753,34 @@
       "summary": "Qwen4-35B-A3Bを使ったローカルのテキスト生成・チャット。配布ページはApple SiliconのMLXとNVIDIA CUDAでの推論例を掲載し、MLX LM経由のOpenAI互換サーバー起動例も示している。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B LookAtMyQuant 3.5–10.6GB",
+      "genre": "other",
+      "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "model": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "license": "未確認",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるRTX 3060での195.33 tok/s、通常デコード63–69 tok/s、16K Prefill約2325 tok/s、512Kコンテキストは、このモデルカードでは確認できない。モデルカードがこの版について記載する速度はH100 80GBで3.06 tok/s（LookAtMyQuant 0.6.2、stock router、64トークン生成、ウォームアップ後。モデル読み込みとプロンプト読み込みを除外）。投稿の測定条件・値と対象版の一致は未確認。ライセンス表記も確認できない。",
+      "downloads": 152947,
+      "likes": 477,
+      "created": "2026-12-05",
+      "updated": "2026-12-15",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131990222460350502"
+      ],
+      "fetched_at": "2026-12-27T04:09:48Z",
+      "path": "models/other/shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3.5-10.6gb.md",
+      "summary": "Qwen4-35B-A3Bを分割量子化したテキスト生成モデル。モデルカードでは、常駐ウェイトとストレージから読み込むcold expertを分け、stock / fastのルーターモードを切り替える構成を説明している。カード記載の評価値・性能値は配布者の報告であり、独立検証ではない。",
+      "purposes": [
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -343097,6 +343297,41 @@
       "purposes": [
         "video-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "noclip: Backroomsのプレイ可能なニューラルワールドモデル",
+      "genre": "video-gen",
+      "url": "https://github.com/Yelar/noclip",
+      "repo": "Yelar/noclip",
+      "license": "Apache-2.0",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-28",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 5146,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・動作特性は作者の説明。独立した実機検証は行っていない。Mac向け手順ではPyTorchのインストール指定がREADMEに見当たらず、環境構築の詳細は不明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2124550223590838563"
+      ],
+      "fetched_at": "2026-12-27T04:07:59.723437+00:00",
+      "path": "entries/video-gen/yelar-noclip.md",
+      "summary": "キー・マウス操作と直近の画面を入力として、ニューラルネットワークが次の画面を生成するプレイ可能なBackrooms風ワールドモデル。READMEでは、マップやゲームエンジンが画面の裏で動くのではなく、歩行に応じて部屋を生成すると説明している。操作にはW/A/S/D、Shift、F、レベル選択などがある。",
+      "purposes": [
+        "video-gen",
+        "game"
       ]
     },
     {
