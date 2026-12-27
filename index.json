@@ -1,5 +1,5 @@
 {
-  "count": 12774,
+  "count": 12794,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53999,6 +53999,43 @@
       ]
     },
     {
+      "name": "DrawAI",
+      "genre": "agent-framework",
+      "url": "https://github.com/Renaissance-Mind/DrawAI",
+      "repo": "Renaissance-Mind/DrawAI",
+      "license": "Apache-2.0",
+      "stars": 214,
+      "language": "Python",
+      "created": "2026-06-15",
+      "updated": "2026-12-02",
+      "forks": 21,
+      "open_issues": 4,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 37,
+      "size_kb": 94794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125110918405108057"
+      ],
+      "fetched_at": "2026-12-27T23:20:56.874412+00:00",
+      "path": "entries/agent-framework/renaissance-mind-drawai.md",
+      "summary": "ビットマップの論文図、技術図、スライド画像を、編集可能なSVGやPPTXとして再構成するツール。Agent Session、ブラウザー上のWorkbench、CLIから利用できる。Workbenchでは画像生成、複数画像の変換、処理段階の進捗確認に対応し、ページ内の文字・図形・線・表・グラフ・画像を編集できるPPTXを",
+      "purposes": [
+        "agent-framework",
+        "image-gen",
+        "documents",
+        "graphics"
+      ]
+    },
+    {
       "name": "EduGraph",
       "genre": "agent-framework",
       "url": "https://github.com/OpenRaiser/EduGraph",
@@ -71517,6 +71554,27 @@
       ]
     },
     {
+      "name": "Basalt v0.7.2のコミュニティ実行報告と設定・性能比較",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1ygmkv4/basalt_72_improved_performance_quite_a_bit_for_me",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿内の測定値や性能差は投稿者らの自己申告で、独立した再現確認はない。公式コミュニティページは開けたが、run-334の個別データは今回確認できなかったため、RTX 5070 Tiの報告内容との照合は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131147955121897777"
+      ],
+      "fetched_at": "2026-12-27T23:20:27.313962+00:00",
+      "path": "articles/2026-12-09-author-basalt-v0.7.2.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Basalt：Mistral 5のゼロ重みニューロン検出と圧縮の検討",
       "genre": "article",
       "url": "https://github.com/jesdga95/basalt/issues/3690",
@@ -86221,6 +86279,27 @@
       "path": "articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "How Do Vision Transformers Work?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2202.06709",
+      "published": "2022-02-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「低域通過／高域通過」や損失景観に関する記述は論文著者の分析・主張として掲載。今回の確認は論文の要旨と書誌情報に基づき、独立した再現実験や結果の検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peony__snow/status/2137030927486448087"
+      ],
+      "fetched_at": "2026-12-27T23:32:00.422301+00:00",
+      "path": "articles/2022-02-14-author-how-do-vision-transformers-work.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -109973,6 +110052,27 @@
       "purposes": [
         "agent",
         "data"
+      ]
+    },
+    {
+      "name": "VeilGS: Solving Darkness as a Veil of 2D Basis Maps over Retinex 3DGS",
+      "genre": "article",
+      "url": "https://errorlogic1211.github.io/VeilGS/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装コードはプロジェクトページで「coming soon」とされており、再現・実用性は未確認。著者ページが挙げる制約として、色付き光源による色かぶりを除去できないこと、低テクスチャ場面で学習が不安定になり得ること、暗部のアルベドに緑かぶりが残り得ることがある。評価値・ユーザー調査結果は著者らの報告で、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125119223378612467"
+      ],
+      "fetched_at": "2026-12-27T23:30:21.870005+00:00",
+      "path": "articles/2026-11-20-author-veilgs-solving-darkness-as-a-veil-of-2d-basis-maps-over-retinex-3dgs.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -139630,6 +139730,42 @@
       "summary": "公式READMEによると、~/.hermes/ のデータを読み取り、会話やスキル、訂正履歴、メモリ容量、ツール利用傾向、プロジェクトなどを対話式TUIで表示する。9個のタブ、4種類のテーマ、スナップショット差分、cron監視、ヘルスチェックなどを備えると説明されている。これらはREADMEの機能説明であり、独立した動作",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Qwenputer",
+      "genre": "coding-agent",
+      "url": "https://github.com/divagr18/qwenputer",
+      "repo": "divagr18/qwenputer",
+      "license": "unknown",
+      "stars": 959,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-11-29",
+      "forks": 134,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 49,
+      "size_kb": 5652,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknown。README記載のベンチマーク、速度、動作結果は作者の報告で、独立した実測として確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137088439292223934"
+      ],
+      "fetched_at": "2026-12-27T23:26:33.732778+00:00",
+      "path": "entries/coding-agent/divagr18-qwenputer.md",
+      "summary": "READMEによると、Qwen3.5-4Bの重みに32-bit RISC-V CPUを組み込み、モデルのforward pass内でCとMicroPythonのコードを実行する。CPUのメモリにはQwen3.5のGated DeltaNet stateを利用し、READMEはriscv-tests suiteの通過を報",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "hardware"
       ]
     },
     {
@@ -170350,6 +170486,42 @@
       ]
     },
     {
+      "name": "Maestro",
+      "genre": "eval",
+      "url": "https://github.com/mobile-dev-inc/Maestro",
+      "repo": "mobile-dev-inc/Maestro",
+      "license": "Apache-2.0",
+      "stars": 16873,
+      "language": "Kotlin",
+      "created": "2022-03-31",
+      "updated": "2026-12-23",
+      "forks": 1088,
+      "open_issues": 499,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 99,
+      "size_kb": 1098372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137322645481734180"
+      ],
+      "fetched_at": "2026-12-27T23:27:34.316496+00:00",
+      "path": "entries/eval/mobile-dev-inc-maestro.md",
+      "summary": "Android、iOS、Webアプリ向けのUI・E2Eテストを、YAMLのフローとして記述して実行できる。READMEでは、Maestro MCPを使うとMCP対応のコーディングエージェントがエミュレーター、シミュレーター、またはAndroid実機を確認・操作し、画面要素の検査、タップ、スクロール、アサーションを行える",
+      "purposes": [
+        "eval",
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Arize Phoenix",
       "genre": "eval",
       "url": "https://github.com/Arize-ai/phoenix",
@@ -170494,6 +170666,41 @@
       "purposes": [
         "eval",
         "language"
+      ]
+    },
+    {
+      "name": "Artillery",
+      "genre": "eval",
+      "url": "https://github.com/artilleryio/artillery",
+      "repo": "artilleryio/artillery",
+      "license": "MPL-2.0",
+      "stars": 9139,
+      "language": "TypeScript",
+      "created": "2015-05-28",
+      "updated": "2026-12-08",
+      "forks": 578,
+      "open_issues": 491,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 54775,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、リポジトリ内の大半のコードはMPL 2.0、Azure固有モジュールの一部はBSLとされ、Azureでの商用または本番利用には商用ライセンスが必要と記載されています。個別モジュールの適用範囲はLICENSE-BSL.txtで確認してください。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137207375111307515"
+      ],
+      "fetched_at": "2026-12-27T23:31:25.411568+00:00",
+      "path": "entries/eval/artilleryio-artillery.md",
+      "summary": "APIやPlaywrightの負荷テストを行うツール。READMEはHTTP、WebSocket、Socket.io、gRPC、Kinesisなどのテスト、複数ステップやトランザクションを含むユーザー行動のモデル化、監視・可観測性・CI/CD向けの20以上の統合を機能として挙げています。AWS LambdaまたはAWS",
+      "purposes": [
+        "eval",
+        "ops"
       ]
     },
     {
@@ -171161,6 +171368,40 @@
       "purposes": [
         "eval",
         "ops"
+      ]
+    },
+    {
+      "name": "StrykerJS",
+      "genre": "eval",
+      "url": "https://github.com/stryker-mutator/stryker-js",
+      "repo": "stryker-mutator/stryker-js",
+      "license": "Apache-2.0",
+      "stars": 3552,
+      "language": "TypeScript",
+      "created": "2016-02-12",
+      "updated": "2026-12-27",
+      "forks": 345,
+      "open_issues": 194,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 51,
+      "size_kb": 140350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではOSや必要なNode.jsの具体的なバージョンは確認できない。小規模プロジェクト向けの例として案内されているため、他の規模・構成での実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137322645481734180"
+      ],
+      "fetched_at": "2026-12-27T23:27:36.400929+00:00",
+      "path": "entries/eval/stryker-mutator-stryker-js.md",
+      "summary": "ミューテーションテストを実行するJavaScript向けツール。READMEは公式サイトに機能紹介と対応ミューテーターの一覧を案内している。",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -190179,6 +190420,43 @@
       ]
     },
     {
+      "name": "Hugging Face Diffusers",
+      "genre": "image-gen",
+      "url": "https://github.com/huggingface/diffusers",
+      "repo": "huggingface/diffusers",
+      "license": "Apache-2.0",
+      "stars": 35204,
+      "language": "Python",
+      "created": "2022-05-30",
+      "updated": "2026-12-24",
+      "forks": 7627,
+      "open_issues": 1829,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 122052,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137222474534171017"
+      ],
+      "fetched_at": "2026-12-27T23:29:38.895017+00:00",
+      "path": "entries/image-gen/huggingface-diffusers.md",
+      "summary": "拡散モデルの推論パイプライン、ノイズスケジューラ、事前学習済みモデルを提供し、画像・音声・分子の3D構造の生成に利用できる。テキストから画像を生成する例では、DiffusionPipeline.from_pretrainedでモデルを読み込み、プロンプトを渡して画像を得る。",
+      "purposes": [
+        "image-gen",
+        "3d-motion",
+        "training",
+        "model-design"
+      ]
+    },
+    {
       "name": "ControlNet",
       "genre": "image-gen",
       "url": "https://github.com/lllyasviel/ControlNet",
@@ -192029,6 +192307,43 @@
       "summary": "画像のアップスケーリングと補正を行うAI画像ツール。READMEはCog実装として説明し、ComfyUIやA1111から使う方法も案内している。READMEの更新欄には出力形式としてJPG、PNG、WebPの対応が記載されている。",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "SwarmUI",
+      "genre": "image-gen",
+      "url": "https://github.com/mcmonkeyprojects/SwarmUI",
+      "repo": "mcmonkeyprojects/SwarmUI",
+      "license": "MIT",
+      "stars": 4930,
+      "language": "C#",
+      "created": "2024-06-21",
+      "updated": "2026-12-24",
+      "forks": 511,
+      "open_issues": 154,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 41942,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137222474534171017"
+      ],
+      "fetched_at": "2026-12-27T23:29:24.380908+00:00",
+      "path": "entries/image-gen/mcmonkeyprojects-swarmui.md",
+      "summary": "公式READMEでは、画像生成モデル（Krea 2、Stable Diffusion、Fluxなど）、動画モデル（MiniMax H3、Wan、LTX-2など）、一部の音声モデルを扱うモジュラー型Web UIと説明されています。初心者向けのGenerateタブや、Comfyの生グラフを扱うWorkflowタブ、画像エデ",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "tts-audio",
+        "web-ui"
       ]
     },
     {
@@ -241003,6 +241318,42 @@
       ]
     },
     {
+      "name": "fable5_llm",
+      "genre": "model-serving",
+      "url": "https://github.com/coreyhahn/fable5_llm",
+      "repo": "coreyhahn/fable5_llm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが「State moved to DDR」節の途中で終わっているため、セットアップ手順、必要な依存関係、実行条件の詳細は確認できない。速度・一致性などの数値はREADMEの表示ラベルに従い、silicon実測、sim、model予測、derivedを区別して記載する。",
+      "stars": 14,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 157185,
+      "language": "Python",
+      "created": "2026-08-12",
+      "updated": "2026-10-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137054374040092883"
+      ],
+      "fetched_at": "2026-12-27T23:27:17.719107+00:00",
+      "path": "entries/model-serving/coreyhahn-fable5_llm.md",
+      "summary": "READMEによると、このリポジトリはQwen3.5-9Bを単一のSQRL BCU-1525 FPGAボード（Xilinx xcvu9p）上でデコードする実装。カスタムSystemVerilog、命令セット、固定小数点参照モデルを用い、ホストPCからPCIe経由でチップ上のシーケンサ、レイヤーエンジン、4つの行列ベクト",
+      "purposes": [
+        "model-serving",
+        "language",
+        "hardware"
+      ]
+    },
+    {
       "name": "ttf-conversion",
       "genre": "model-serving",
       "url": "https://github.com/oguzeldereli/ttf-conversion",
@@ -269882,6 +270233,42 @@
       ]
     },
     {
+      "name": "OSV-Scanner",
+      "genre": "other",
+      "url": "https://github.com/google/osv-scanner",
+      "repo": "google/osv-scanner",
+      "license": "Apache-2.0",
+      "stars": 11888,
+      "language": "Go",
+      "created": "2022-11-14",
+      "updated": "2026-12-23",
+      "forks": 930,
+      "open_issues": 115,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 46114,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は複数ツールをまとめて紹介しており、APIキーなどの漏えい検出がOSV-Scanner自身の機能だとは確認できない。READMEの記載は最新のV2 beta向けで、V1とは手順・仕様が異なる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137213918175248578"
+      ],
+      "fetched_at": "2026-12-27T23:30:57.601442+00:00",
+      "path": "entries/other/google-osv-scanner.md",
+      "summary": "依存関係をOSVデータベースと照合して既知の脆弱性を探す。対応するパッケージファイルを含むディレクトリの再帰スキャン、コンテナイメージのスキャン、依存ライセンスの確認、ローカルデータベースを使ったオフラインスキャンに対応するとREADMEに記載。ガイド付き修正は実験的機能として、指定条件に沿ったパッケージ更新案を提示す",
+      "purposes": [
+        "ops",
+        "security",
+        "data"
+      ]
+    },
+    {
       "name": "CodeBurn",
       "genre": "other",
       "url": "https://github.com/getagentseal/codeburn",
@@ -275082,6 +275469,41 @@
       ]
     },
     {
+      "name": "NVIDIA Warp",
+      "genre": "other",
+      "url": "https://github.com/NVIDIA/warp",
+      "repo": "NVIDIA/warp",
+      "license": "Apache-2.0",
+      "stars": 8058,
+      "language": "Python",
+      "created": "2022-03-18",
+      "updated": "2026-12-22",
+      "forks": 832,
+      "open_issues": 675,
+      "commits_30d": 98,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 223270,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137091187903459773"
+      ],
+      "fetched_at": "2026-12-27T23:22:48.415696+00:00",
+      "path": "entries/other/nvidia-warp.md",
+      "summary": "Python関数をCPUまたはGPUで実行するカーネルコードへJITコンパイルする。物理シミュレーション、ロボティクス、ジオメトリ処理などのプリミティブを備え、PyTorch、JAX、Paddleを使う機械学習パイプラインに組み込める。READMEには100万粒子の重力シミュレーション例がある。",
+      "purposes": [
+        "robotics",
+        "science"
+      ]
+    },
+    {
       "name": "Blood",
       "genre": "other",
       "url": "https://github.com/anomalyco/blood",
@@ -276415,6 +276837,40 @@
       "fetched_at": "2026-12-27T13:15:43.683180+00:00",
       "path": "entries/other/builtbybel-flyoobe.md",
       "summary": "READMEはFlyoobe 3について、Windowsのセットアップ、推奨事項の確認、アカウント・ネットワーク・ブラウザー・アプリ・個人設定・Windows Updateの設定、プリインストールアプリの確認後の削除、再利用できるレシピの書き出し、任意のSetup Actionsによる拡張、Windowsのアップグレー",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Free My TV",
+      "genre": "other",
+      "url": "https://github.com/simbasjungles/free-my-tv",
+      "repo": "simbasjungles/free-my-tv",
+      "license": "MIT",
+      "stars": 7394,
+      "language": "Java",
+      "created": "2026-10-19",
+      "updated": "2026-12-22",
+      "forks": 1337,
+      "open_issues": 120,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28028,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125110918753480729"
+      ],
+      "fetched_at": "2026-12-27T23:28:20.867771+00:00",
+      "path": "entries/other/simbasjungles-free-my-tv.md",
+      "summary": "Google TV・Android TV、LG TV、Samsung TV向けのホーム画面アプリ。READMEでは、選択したアプリからのトレンド作品表示、Google TV・Android TVでのContinue Watching、天気・市場価格表示、テーマ変更、スクリーンセーバーなどを案内しています。機能ごとに対応",
       "purposes": [
         "unclassified"
       ]
@@ -289919,6 +290375,40 @@
       ]
     },
     {
+      "name": "Meltano",
+      "genre": "other",
+      "url": "https://github.com/meltano/meltano",
+      "repo": "meltano/meltano",
+      "license": "MIT",
+      "stars": 2711,
+      "language": "Python",
+      "created": "2021-06-21",
+      "updated": "2026-12-26",
+      "forks": 291,
+      "open_issues": 174,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 161646,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137194294767141354"
+      ],
+      "fetched_at": "2026-12-27T23:32:37.227283+00:00",
+      "path": "entries/other/meltano-meltano.md",
+      "summary": "公式READMEでは、Meltanoを宣言的でコード中心のデータ統合エンジンと説明し、複数ツールにまたがるデータプラットフォームやデータワークフローの構築を案内している。Meltano HubからプラグインやSinger taps/targetsを探し、追加したプラグインをMeltanoで利用できると記載。README",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ESP-Drone",
       "genre": "other",
       "url": "https://github.com/espressif/esp-drone",
@@ -299073,6 +299563,41 @@
       "summary": "Delveのグラフィカルフロントエンド。watchpoint、ブレークポイントのヒット回数条件、core dump作成、reverse step/next/stepoutなどを備えるとREADMEに記載されています。",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "TerriaJS",
+      "genre": "other",
+      "url": "https://github.com/TerriaJS/terriajs",
+      "repo": "TerriaJS/terriajs",
+      "license": "Apache-2.0",
+      "stars": 1425,
+      "language": "TypeScript",
+      "created": "2014-02-25",
+      "updated": "2026-12-27",
+      "forks": 407,
+      "open_issues": 886,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 124384,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125122250324246894"
+      ],
+      "fetched_at": "2026-12-27T23:32:16.596138+00:00",
+      "path": "entries/other/terriajs-terriajs.md",
+      "summary": "ブラウザーで地理空間データの閲覧アプリを構築するTypeScript/JavaScriptライブラリ。Cesiumによる3D地球儀表示と、Cesiumを実行できない環境でのLeafletによる2D表示に対応。GeoJSON、KML、CSV、GPX、CZML、シェープファイルなどのローカルファイルや、WMS・WFS・WM",
+      "purposes": [
+        "3d-motion",
+        "development"
       ]
     },
     {
@@ -331423,6 +331948,40 @@
       ]
     },
     {
+      "name": "NootedYellow",
+      "genre": "other",
+      "url": "https://github.com/umeow0716/NootedYellow",
+      "repo": "umeow0716/NootedYellow",
+      "license": "unknown",
+      "stars": 18,
+      "language": "C++",
+      "created": "2026-09-25",
+      "updated": "2026-12-16",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 70,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済み情報でunknown。READMEに利用条件の記載を確認できないため、ライセンスと利用条件は不明。機能・対応状況はREADMEの記述で、独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131122279211995340"
+      ],
+      "fetched_at": "2026-12-27T23:34:49.260945+00:00",
+      "path": "entries/other/umeow0716-nootedyellow.md",
+      "summary": "READMEでは、TahoeのIce LakeグラフィックスドライバをGen12向けに変換するICL構成でMetal 3、WindowServerの透明・ぼかし効果、ハードウェアOpenGL/OpenCL、GPU上のMPS・MPSGraph・Core ML、SafariのWebGL/WebGL2/WebGPU、H.26",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "Open City Streets",
       "genre": "other",
       "url": "https://github.com/rami-maalouf/open-city-streets",
@@ -354048,6 +354607,40 @@
         "mcp-server",
         "language",
         "documents"
+      ]
+    },
+    {
+      "name": "Advanced RAG Techniques",
+      "genre": "rag",
+      "url": "https://github.com/NirDiamant/RAG_Techniques",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文で確認できた範囲では、ライセンス、依存関係、実行環境、各ノートブックの具体的な手順は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "NirDiamant/RAG_Techniques",
+      "stars": 30901,
+      "forks": 3757,
+      "open_issues": 11,
+      "size_kb": 39995,
+      "language": "Jupyter Notebook",
+      "created": "2024-07-13",
+      "updated": "2026-11-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 17,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2125122009730568509"
+      ],
+      "fetched_at": "2026-12-27T23:31:35.789091+00:00",
+      "path": "entries/rag/nirdiamant-rag_techniques.md",
+      "summary": "READMEは、基礎から新しい手法までを扱う42以上の実行可能なノートブックをまとめ、検索拡張生成システムの構築に向けた考え方、コード、参考資料を掲載すると説明しています。",
+      "purposes": [
+        "rag"
       ]
     },
     {
@@ -382170,6 +382763,40 @@
       ]
     },
     {
+      "name": "Launch Motion Library",
+      "genre": "video-gen",
+      "url": "https://github.com/acooldora/launch-video-skills",
+      "repo": "acooldora/launch-video-skills",
+      "license": "MIT",
+      "stars": 44,
+      "language": "TypeScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-08",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 107096,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・品質に関する説明と作例は作者側の記載です。独立した再現性や実用上の効果は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131116750544466327"
+      ],
+      "fetched_at": "2026-12-27T23:34:56.821388+00:00",
+      "path": "entries/video-gen/acooldora-launch-video-skills.md",
+      "summary": "製品URLと告知内容を入力し、サイトから名前・数値・引用を取得して、20秒・1920×1080・60 fpsのローンチ動画をRemotionコードで生成する手順を案内します。動画に使う情報を site-facts.json にまとめ、視聴者向け台本とショット計画を作成し、24種類のショットレシピや再利用可能なコンポーネ",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "Geiru Cutting Room",
       "genre": "video-gen",
       "url": "https://github.com/roycho87/geiru_cutting_room",
@@ -387139,6 +387766,29 @@
       "purposes": [
         "video-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "DWD UltraFrame v1.2のVAE再エンコードなし延長・ループとRTX 3090ベンチマークを解説する記事",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/09/genai-lab-169-dwd-ultraframe-v1-2-zero-vae-encode-native-latent-extend-loop-56s-768x1344-17-frame-block-splice-rtx-3090-78s-29-3db-vs-5b-vae-zero-vae-t2v-photoreal-dense10-relic-studios-dec-2026/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 3090の数値はREADMEが第三者測定として掲載する報告値で、ここでは独立再測定していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131151699473821714"
+      ],
+      "fetched_at": "2026-12-27T23:19:31.801671+00:00",
+      "path": "articles/2026-12-09-author-dwd-ultraframe-v1.2-vae-rtx-3090.md",
+      "purposes": [
+        "video-gen",
+        "eval",
+        "media"
       ]
     },
     {
