@@ -1,5 +1,5 @@
 {
-  "count": 11682,
+  "count": 11698,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37037,6 +37037,41 @@
       ]
     },
     {
+      "name": "GenericAgent",
+      "genre": "agent-framework",
+      "url": "https://github.com/lsdefine/GenericAgent",
+      "repo": "lsdefine/GenericAgent",
+      "license": "MIT",
+      "stars": 14610,
+      "language": "Python",
+      "created": "2026-01-16",
+      "updated": "2026-12-26",
+      "forks": 1694,
+      "open_issues": 216,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48407,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの成功率・低コスト・トークン効率などの効果主張と、自律動作のデモは独立に検証していません。README記載のPython 3.11/3.12推奨およびPython 3.14非互換の条件は、記載時点や依存関係の更新で変わる可能性があります。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:18:23.392963+00:00",
+      "path": "entries/agent-framework/lsdefine-genericagent.md",
+      "summary": "READMEによると、9つのツールとエージェントループで、ブラウザー、ターミナル、ファイルシステム、キーボード・マウス入力、画面認識、ADB経由のモバイル端末を扱う自律エージェントフレームワークです。タスクの実行経路を再利用可能なSkillとして保存する仕組みを説明しています。Claude、Gemini、Kimi、Mi",
+      "purposes": [
+        "agent-framework",
+        "system"
+      ]
+    },
+    {
       "name": "e2e",
       "genre": "agent-framework",
       "url": "https://github.com/e2e-inc/e2e",
@@ -42162,6 +42197,41 @@
       ]
     },
     {
+      "name": "HyperAgents",
+      "genre": "agent-framework",
+      "url": "https://github.com/facebookresearch/HyperAgents",
+      "repo": "facebookresearch/HyperAgents",
+      "license": "unknown",
+      "stars": 3010,
+      "language": "Python",
+      "created": "2026-03-19",
+      "updated": "2026-07-31",
+      "forks": 384,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16194,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "README自身が、モデル生成コードは能力やアラインメントの限界により破壊的に振る舞う可能性があると警告しています。 READMEはモデル生成コードを実行すると説明し、安全上のリスクを警告しています。利用時の安全性は未確認です。READMEのライセンスバッジはCC BY-NC-SA 4.0を示していますが、LICENSE.md本文は今回の資料に含まれていないため、利用条件の詳細は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:17:40.807257+00:00",
+      "path": "entries/agent-framework/facebookresearch-hyperagents.md",
+      "summary": "READMEでは、自己参照型・自己改善エージェントが計算可能なタスクを最適化するプロジェクトと説明されています。generate_loop.py --domains <domain>で指定ドメインのループを実行し、出力は既定でoutputs/に保存されます。性能向上などの効果はREADMEから独立に検証されていません。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Omega",
       "genre": "agent-framework",
       "url": "https://github.com/future-agi/omega",
@@ -42479,6 +42549,42 @@
       "summary": "READMEによると、ChatAgentに検索・vision・locate・stocksなどの既定ツールを含められ、独自ツールの追加・削除もできる。FalkorDB利用時はuser_idを指定した複数エージェントの例がある。知識グラフ検索や会話に応じたメモリ更新などの説明はREADME上の機能説明であり、独立した実測結",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Darwin Gödel Machine (DGM)",
+      "genre": "agent-framework",
+      "url": "https://github.com/jennyzzt/dgm",
+      "repo": "jennyzzt/dgm",
+      "license": "Apache-2.0",
+      "stars": 2646,
+      "language": "Python",
+      "created": "2025-05-23",
+      "updated": "2025-08-13",
+      "forks": 482,
+      "open_issues": 30,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8954,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEのSafety Considerationに、信頼できないモデル生成コードを実行し、能力やアラインメントの限界により破壊的に動作する可能性があると記載されています。 READMEは、モデル生成コードを実行することに伴う安全上のリスクを明記しています。生成コードが破壊的に動作する可能性があるとの説明は作者による注意喚起であり、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:17:33.738354+00:00",
+      "path": "entries/agent-framework/jennyzzt-dgm.md",
+      "summary": "READMEによると、DGMは自身のコードを反復的に変更し、各変更をコーディングベンチマークで評価するシステムです。READMEにはSWE-benchとPolyglotの評価環境に関する準備手順もあります。",
+      "purposes": [
+        "agent-framework",
+        "eval"
       ]
     },
     {
@@ -43882,6 +43988,40 @@
       ]
     },
     {
+      "name": "ShinkaEvolve",
+      "genre": "agent-framework",
+      "url": "https://github.com/SakanaAI/ShinkaEvolve",
+      "repo": "SakanaAI/ShinkaEvolve",
+      "license": "Apache-2.0",
+      "stars": 1636,
+      "language": "Python",
+      "created": "2025-09-17",
+      "updated": "2026-12-24",
+      "forks": 315,
+      "open_issues": 5,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12969,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:17:25.100467+00:00",
+      "path": "entries/agent-framework/sakanaai-shinkaevolve.md",
+      "summary": "LLMをコード変更の提案役として進化的探索に組み込み、プログラムの候補を世代ごとに探索・改善するフレームワーク。候補の並列評価に対応し、ローカルまたはSlurmクラスタで実行できるとREADMEに記載されている。",
+      "purposes": [
+        "agent-framework",
+        "language",
+        "hardware"
+      ]
+    },
+    {
       "name": "COG Second Brain",
       "genre": "agent-framework",
       "url": "https://github.com/huytieu/COG-second-brain",
@@ -44664,6 +44804,41 @@
       "purposes": [
         "agent-framework",
         "model-serving"
+      ]
+    },
+    {
+      "name": "CORAL",
+      "genre": "agent-framework",
+      "url": "https://github.com/Human-Agent-Society/CORAL",
+      "repo": "Human-Agent-Society/CORAL",
+      "license": "Apache-2.0",
+      "stars": 1225,
+      "language": "Python",
+      "created": "2026-03-16",
+      "updated": "2026-10-19",
+      "forks": 153,
+      "open_issues": 36,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 79979,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順を掲載。独立した実機検証は未実施のため、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:17:00.388523+00:00",
+      "path": "entries/agent-framework/human-agent-society-coral.md",
+      "summary": "公式READMEによると、複数のコーディングエージェントをそれぞれのgit worktreeで実行し、試行・メモ・スキルなどの共有状態を通じて協調させる。grader daemonがコミットを評価する。対応エージェントとしてClaude Code、Codex、DeepSeek Harness、Cursor Agent、",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
       ]
     },
     {
@@ -80189,6 +80364,27 @@
       ]
     },
     {
+      "name": "InfKey: AI API price changes — Dec 12, 2026",
+      "genre": "article",
+      "url": "https://infkey.com/changes/2026-12-12",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は独立した価格トラッカーによる公開価格情報のスナップショットで、提供元の公式料金表そのものではない。ページも支払い前に提供元で確認するよう記載している。価格は変動するため、掲載値を現在の料金として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/gdrpaul/status/2131899595605127427"
+      ],
+      "fetched_at": "2026-12-27T08:14:18.441880+00:00",
+      "path": "articles/2026-12-12-author-infkey-ai-api-price-changes-dec-12-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Infinite Worlds with Versatile Interactions（LingBot-World 2.0 / LingBot-World-Infinity）",
       "genre": "article",
       "url": "https://arxiv.org/abs/2607.07534",
@@ -101272,6 +101468,25 @@
       "path": "articles/2026-12-16-author-why-we-finetuned-a-4b-model-to-code-invoices.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Wikipedia:Signs of AI writing",
+      "genre": "article",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+      "published": "2023-01-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2131939165717819649"
+      ],
+      "fetched_at": "2026-12-27T08:05:19.787180+00:00",
+      "path": "articles/2023-01-01-author-wikipedia-signs-of-ai-writing.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -124462,6 +124677,40 @@
       ]
     },
     {
+      "name": "autoresearch-mlx",
+      "genre": "coding-agent",
+      "url": "https://github.com/trevin-creator/autoresearch-mlx",
+      "repo": "trevin-creator/autoresearch-mlx",
+      "license": "MIT",
+      "stars": 1924,
+      "language": "Python",
+      "created": "2026-03-08",
+      "updated": "2026-07-02",
+      "forks": 382,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値・実験結果は作者による報告で、独立検証は未確認。READMEでは単回実験のval_bpbに約0.03の揺れがあると説明している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:17:13.707102+00:00",
+      "path": "entries/coding-agent/trevin-creator-autoresearch-mlx.md",
+      "summary": "Apple Silicon向けMLX版の自律学習実験ループ。エージェントがtrain.pyを変更し、固定時間の学習を実行してval_bpbを評価し、改善時は変更を残し、そうでなければgitで差し戻す構成。任意のrigor.pyでは複数seedとbootstrapによる判定を行うとREADMEに記載されています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "nanolize",
       "genre": "coding-agent",
       "url": "https://github.com/NVlabs/nanolize",
@@ -125265,6 +125514,42 @@
         "animation",
         "mcp-server",
         "graphics"
+      ]
+    },
+    {
+      "name": "evo",
+      "genre": "coding-agent",
+      "url": "https://github.com/evo-hq/evo",
+      "repo": "evo-hq/evo",
+      "license": "Apache-2.0",
+      "stars": 1541,
+      "language": "Python",
+      "created": "2026-04-05",
+      "updated": "2026-11-17",
+      "forks": 121,
+      "open_issues": 37,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 16252,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・性能の説明は作者による記述で、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131904386225860915"
+      ],
+      "fetched_at": "2026-12-27T08:11:48.812764+00:00",
+      "path": "entries/coding-agent/evo-hq-evo.md",
+      "summary": "既存のコードベースで最適化対象と評価指標を設定し、ベンチマーク実行と変更を反復するエージェント用オーケストレーター。READMEによると、複数のサブエージェントを分離したgit worktreeで並列実行し、共有された失敗トレースや仮説を参照できる。ゲートに失敗した実験は破棄され、ダッシュボードで実験を確認できる。これ",
+      "purposes": [
+        "coding-agent",
+        "eval",
+        "data"
       ]
     },
     {
@@ -181246,6 +181531,33 @@
       ]
     },
     {
+      "name": "Ideogram 4.6 dev for ComfyUI",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Face上でファイルにアクセスするには条件への同意が必要。モデルカードにはComfyUIの最低バージョンが記載されていないため、投稿記載の0.48以上という要件はこの一次資料では確認できていない。",
+      "model": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "downloads": 599057,
+      "likes": 1844,
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131870318310609352"
+      ],
+      "fetched_at": "2026-12-27T08:09:21.221948+00:00",
+      "path": "models/image-gen/ideogram-ai-ideogram-4.6-dev-comfy.md",
+      "summary": "Ideogram 4.6 devのComfyUI向けモデルファイル一式。公式カードはテキストからの画像生成と画像編集を案内し、Magic Prompt LoRAで短いプロンプトを詳細なJSONキャプションに展開する方法を説明している。これらは公式カードの説明であり、ここでは独立した実機検証を示さない。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Illustrious XL v2.0-STABLE",
       "genre": "image-gen",
       "url": "https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0",
@@ -196487,6 +196799,32 @@
       "summary": "一時的なメールアドレスを生成し、受信メールを確認するWebサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Tencent EdgeOne Makers",
+      "genre": "link-service",
+      "url": "https://pages.edgeone.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは$0で継続提供。Proは公式料金ページに$10/月（割引表示、通常$20/月）と記載。無料枠にはプロジェクト40件、総プロジェクトストレージ5 GB、Edge Functions月300万回、Cloud Functions月100万回、内蔵モデル月500,000トークン。無料枠超過時は該当機能が停止し、超過利用料は発生しない。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料枠はSLA保証なし。公式料金ページでは、割当量を超えると該当機能が停止すると説明されている。内蔵モデルの無料枠は月500,000トークンで、モデルごとの配分や利用条件の詳細はこの確認範囲では不明。投稿にある「自動課金なし」は無料枠の超過分について公式資料と一致するが、アカウント全体の請求条件までは確認していない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nyboys4/status/2131811833548075391"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-service/pages.edgeone.ai-tencent-edgeone-makers.md",
+      "summary": "WebアプリやAIエージェントを開発・デプロイするためのTencent EdgeOne Makersのサービスページ。",
+      "purposes": [
+        "agent",
+        "web-ui",
+        "ops"
       ]
     },
     {
@@ -215428,6 +215766,43 @@
       ]
     },
     {
+      "name": "rip-gpt-6.3-astra",
+      "genre": "model-serving",
+      "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+      "repo": "STARMEXXX/rip-gpt-6.3-astra",
+      "license": "MIT",
+      "stars": 118,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-21",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 2579,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はAstraを完全に置き換えると主張していますが、READMEはAstraそのものではないと明記しています。 READMEの性能、モデル選定、無制限・オフライン動作などの説明は作者による主張で、独立検証は未確認です。投稿の「Astraを完全に置き換える」という説明について、READMEは「is it astra? no lol」と明記しています。READMEの手順では初回にPython、Ollama、モデルを取得するため、セットアップ時にはネット接続が必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/starmexxx/status/2131832784125673599"
+      ],
+      "fetched_at": "2026-12-27T08:07:25.416636+00:00",
+      "path": "entries/model-serving/starmexxx-rip-gpt-6.3-astra.md",
+      "summary": "READMEによると、PCのGPU・メモリ・空きディスク容量を調べ、ハードウェアに収まるモデルと量子化を選び、Ollama経由でGGUFを取得して設定します。READMEには端末チャット、Telegram連携、コーディングエージェント連携などのコマンド例もあります。これらの機能や性能は作者の説明であり、独立検証は未確認",
+      "purposes": [
+        "model-serving",
+        "assistant",
+        "coding-agent",
+        "hardware"
+      ]
+    },
+    {
       "name": "Tencent Hy4 flash",
       "genre": "model-serving",
       "url": "https://github.com/Tencent-Hunyuan/Hy4-flash",
@@ -232913,6 +233288,41 @@
       ]
     },
     {
+      "name": "Made With ML",
+      "genre": "other",
+      "url": "https://github.com/GokuMohandas/Made-With-ML",
+      "repo": "GokuMohandas/Made-With-ML",
+      "license": "MIT",
+      "stars": 50499,
+      "language": "Jupyter Notebook",
+      "created": "2018-11-05",
+      "updated": "2026-03-04",
+      "forks": 7866,
+      "open_issues": 26,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131867942296109435"
+      ],
+      "fetched_at": "2026-12-27T08:08:37.480835+00:00",
+      "path": "entries/other/gokumohandas-made-with-ml.md",
+      "summary": "機械学習の基礎概念を学びながら、MLアプリケーションの設計、開発、本番環境へのデプロイ、運用後の反復改善を扱う教材とコードを提供する。READMEでは、追跡、テスト、サービング、オーケストレーションを含むMLOpsや、CI/CDによる継続的な学習・デプロイも扱うと説明している。",
+      "purposes": [
+        "ops",
+        "learning"
+      ]
+    },
+    {
       "name": "Slidev",
       "genre": "other",
       "url": "https://github.com/slidevjs/slidev",
@@ -236803,6 +237213,40 @@
       "summary": "Webサイトのトラフィックを集計し、カスタムイベントやディメンションによる目標・コンバージョン・収益帰属・ファネルの計測、リアルタイム表示、メールやSlackでの定期レポート、Stats APIやCSVによるデータ出力を行う。READMEでは、Cookieや永続識別子を使わず個人データやIPアドレスを保存しない設計を掲",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Dive into Deep Learning (英語版)",
+      "genre": "other",
+      "url": "https://github.com/d2l-ai/d2l-en",
+      "repo": "d2l-ai/d2l-en",
+      "license": "unknown",
+      "stars": 30221,
+      "language": "Python",
+      "created": "2018-10-09",
+      "updated": "2024-08-18",
+      "forks": 5163,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 317904,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが示す更新日は2024-08-18で、直近30日・90日のコミットは計測上0件。依存関係と実行条件は添付READMEに記載がなく未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131867942296109435"
+      ],
+      "fetched_at": "2026-12-27T08:08:26.072589+00:00",
+      "path": "entries/other/d2l-ai-d2l-en.md",
+      "summary": "深層学習の概念や背景を学びながら、数学的説明、図、Jupyter notebookの実行可能なコード例を参照できる。READMEでは複数のフレームワークに対応する教材と説明されているが、対応フレームワークの詳細は添付READMEに記載がない。",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -358971,6 +359415,49 @@
       ],
       "fetched_at": "2026-12-25T03:26:12.945930+00:00",
       "path": "articles/2026-12-17-eric-michaelis-eleven-lipsync.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "摩尔线程 × 炫佳科技：Kino 3.0 视频模型后训练适配与性能优化",
+      "genre": "video-gen",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxh5952053.shtml",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習・評価・性能改善の数値は記事で紹介された共同実験の段階的検証結果で、独立検証ではありません。再現に必要なコード、完全な設定、データや評価手順の詳細は記事から確認できません。記事の説明を再現可能な手順として保証するものではありません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131853188781457651"
+      ],
+      "fetched_at": "2026-12-27T08:04:46.706785+00:00",
+      "path": "articles/2026-12-11-author-kino-3.0.md",
+      "purposes": [
+        "video-gen",
+        "model-design"
+      ]
+    },
+    {
+      "name": "摩尔线程 × 炫佳科技：Kino3.0视频大模型后训练适配与物理世界建模",
+      "genre": "video-gen",
+      "url": "https://www.nxrte.com/zixun/73878.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値・訓練結果・評価結果は記事が報告する共同実験の段階的な結果で、独立検証は未確認。記載手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131853188781457651"
+      ],
+      "fetched_at": "2026-12-27T08:04:48.879208+00:00",
+      "path": "articles/2026-12-10-author-kino3.0.md",
       "purposes": [
         "video-gen"
       ]
