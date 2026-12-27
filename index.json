@@ -1,5 +1,5 @@
 {
-  "count": 12663,
+  "count": 12688,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -61870,6 +61870,42 @@
       ]
     },
     {
+      "name": "webrail",
+      "genre": "agent-framework",
+      "url": "https://github.com/webrail-dev/webrail",
+      "repo": "webrail-dev/webrail",
+      "license": "MIT",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 52,
+      "commit_cadence": "daily",
+      "commits_90d": 52,
+      "size_kb": 2463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は `npx webrail init` で無料APIキーを申請すると述べる一方、READMEは公開サイトでローカル利用する場合はサインアップ不要と記載。投稿の月5,000 creditsという枠はREADMEに見当たらず、条件は確認できない。 投稿にある月5,000 creditsの無料枠は添付READMEで確認できず、条件は不明。投稿は初期化時に無料APIキーを申請するとしているが、READMEは公開サイトでローカル利用ならサインアップ不要と記載しており、利用条件に食い違いがある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/OharaNiko/status/2131253001495204171"
+      ],
+      "fetched_at": "2026-12-27T21:08:18.491468+00:00",
+      "path": "entries/agent-framework/webrail-dev-webrail.md",
+      "summary": "READMEでは、Webページの構造化データ読み取り、フォーム入力、サイト上の操作を行い、直接HTTPSで処理できない場合はローカルブラウザーを起動すると説明している。MCP接続、サイト・アクションの検索、実行、スキャン、操作の記録と再利用も案内されている。",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "web-tools"
+      ]
+    },
+    {
       "name": "64個の業務エージェントを作り、別エージェントのレビューで見つかった安全上の抜けと連携上の学び",
       "genre": "agent-framework",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yrygt7/i_built_64_agency_bots_with_claude_code_a_second/",
@@ -98828,6 +98864,27 @@
       ]
     },
     {
+      "name": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "genre": "article",
+      "url": "https://zhuomanliu.github.io/PhysDuo/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "最大1,219物体へのゼロショット一般化や精度・物理妥当性の改善は著者側の報告。独立した再現・実用検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/thoma_gu/status/2131242064369115214"
+      ],
+      "fetched_at": "2026-12-27T21:13:13.035682+00:00",
+      "path": "articles/2026-12-10-author-physduo-learning-self-and-pairwise-contact-dynamics-for-compositional-multi-obje.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30632",
@@ -107485,6 +107542,27 @@
       ]
     },
     {
+      "name": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.16389",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値は論文著者の実験報告であり、独立検証結果ではない。対象は論文記載のGemma-4構成・評価条件で、一般的なモデルや環境への効果は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Wu005887/status/2131251859205800100"
+      ],
+      "fetched_at": "2026-12-27T21:10:04.373414+00:00",
+      "path": "articles/2026-12-10-author-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Transfer files with connectors",
       "genre": "article",
       "url": "https://claude.com/changelog/files-now-work-with-connectors",
@@ -109516,6 +109594,28 @@
         "eval",
         "training",
         "model-design"
+      ]
+    },
+    {
+      "name": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15097",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能や実サービスでの効果は論文著者による報告で、独立した再現・実測は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131269259313471869"
+      ],
+      "fetched_at": "2026-12-27T21:07:11.810406+00:00",
+      "path": "articles/2026-12-09-author-wemm-embedding-omni-pushing-the-embedding-frontier-across-modalities-tasks-and-s.md",
+      "purposes": [
+        "rag",
+        "vision"
       ]
     },
     {
@@ -146253,6 +146353,41 @@
       ]
     },
     {
+      "name": "Roqer",
+      "genre": "coding-agent",
+      "url": "https://github.com/S4US/Roqer",
+      "repo": "S4US/Roqer",
+      "license": "AGPL-3.0",
+      "stars": 246,
+      "language": "TypeScript",
+      "created": "2026-09-25",
+      "updated": "2026-12-20",
+      "forks": 36,
+      "open_issues": 5,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14165,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOSは未テストとされている。モデル接続はChatGPT/Codex、Claude Code、Gemini Antigravity CLI、またはOpenAI/Anthropic互換エンドポイントが必要。各モデル提供元の料金・アカウント条件はこのREADMEでは特定されていない。READMEに記載された機能・効果は作者の説明であり、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131263962922529224"
+      ],
+      "fetched_at": "2026-12-27T21:10:34.156507+00:00",
+      "path": "entries/coding-agent/s4us-roqer.md",
+      "summary": "Roblox Studio内のインスタンス、プロパティ、スクリプトを読み書きし、ソロ/複数クライアントのプレイテスト、ログ確認、スクリーンショット取得、性能プロファイリングを行うとREADMEにある。任意のBlender連携で、Robloxのパーツでは作りにくい形状をモデリングし、プレビュー後にplaceへアップロード",
+      "purposes": [
+        "coding-agent",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "mote",
       "genre": "coding-agent",
       "url": "https://github.com/slavingia/mote",
@@ -147261,6 +147396,40 @@
       "fetched_at": "2026-12-24T22:29:22.399282+00:00",
       "path": "entries/coding-agent/hminhphi-kicad-pcb-workflow.md",
       "summary": "KiCadでのPCB設計を、仕様からGerber出力までエージェントと進めるためのスキル群とスクリプトを提供します。回路図、配置、配線、ERC/DRC等の検証、電流チェック、製造用ファイル出力を扱います。READMEの事例では、2層基板の再配置・配線後にDRC 0 errors、unrouted 0を報告しています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "DESIGN:OS Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/jangtrinh/design-os-studio",
+      "repo": "jangtrinh/design-os-studio",
+      "license": "unknown",
+      "stars": 186,
+      "language": "Rust",
+      "created": "2026-10-15",
+      "updated": "2026-12-26",
+      "forks": 28,
+      "open_issues": 608,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 586888,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは0.6.0について、保存時に番号付きリストの書式が失われ、インスタンス上の継承または変数連動ペイントが固定値として書き込まれる既知問題を記載しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131256412999491905"
+      ],
+      "fetched_at": "2026-12-27T21:06:26.145498+00:00",
+      "path": "entries/coding-agent/jangtrinh-design-os-studio.md",
+      "summary": "公式READMEによると、Studioは.figファイルを開いて編集・保存でき、ウィンドウなしのCLI操作やdesignos-mcp経由の操作にも対応します。Agentsパネルでは、利用者自身のClaude Code、Codex、Grok、Antigravity、Gemini CLIのサインインを使って、開いているファ",
       "purposes": [
         "coding-agent"
       ]
@@ -156329,6 +156498,41 @@
       ]
     },
     {
+      "name": "chort",
+      "genre": "coding-agent",
+      "url": "https://github.com/deeflect/chort",
+      "repo": "deeflect/chort",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは配布版はmacOS Apple silicon向けベータとされている。ソースからの実行にはNode.js 22.23.4以降、npm、Google Chromeが必要。READMEに記載のない対応OSや自然言語対応は不明。",
+      "stars": 30,
+      "forks": 2,
+      "open_issues": 2,
+      "size_kb": 34449,
+      "language": "TypeScript",
+      "created": "2026-11-20",
+      "updated": "2026-12-25",
+      "archived": false,
+      "commits_30d": 34,
+      "commits_90d": 39,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131256412999491905"
+      ],
+      "fetched_at": "2026-12-27T21:07:10.851207+00:00",
+      "path": "entries/coding-agent/deeflect-chort.md",
+      "summary": "公式READMEによると、React/Vite/Next.jsのローカルリポジトリをキャンバスにリンクして、構成図、ボード、ソースへのテキスト・スタイル・トークン編集を扱える。デザインシステムの静的検査、ブラウザーUIの機械的lint、キャンバスからコードへの移植と差分検出、ローカルMCP経由でのエージェント接続も説明",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "jev-enforce",
       "genre": "coding-agent",
       "url": "https://github.com/erkamyaman/jev-enforce",
@@ -156395,6 +156599,41 @@
       "purposes": [
         "coding-agent",
         "assets"
+      ]
+    },
+    {
+      "name": "Firmópolis",
+      "genre": "coding-agent",
+      "url": "https://github.com/HelbertMoura/escritorio-agentes",
+      "repo": "HelbertMoura/escritorio-agentes",
+      "license": "AGPL-3.0",
+      "stars": 29,
+      "language": "JavaScript",
+      "created": "2026-11-04",
+      "updated": "2026-12-26",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 159160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125070409204994313"
+      ],
+      "fetched_at": "2026-12-27T21:10:17.694979+00:00",
+      "path": "entries/coding-agent/helbertmoura-escritorio-agentes.md",
+      "summary": "agentes.chatのワークスペースを、エージェントが机で働いたり、承認待ちになったりするピクセルアートのオフィスとして表示する。オプションのローカルブリッジを使うと、Claude Code、Codex、agy、OpenCode、MiniMax、Maestriなど、このPC上の端末状態も表示できる。READMEは、",
+      "purposes": [
+        "coding-agent",
+        "graphics"
       ]
     },
     {
@@ -166112,6 +166351,34 @@
         "coding-agent",
         "tts-audio",
         "system"
+      ]
+    },
+    {
+      "name": "NousResearch Hermes 4 14B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/NousResearch/Hermes-4-14B",
+      "model": "NousResearch/Hermes-4-14B",
+      "license": "apache-2.0",
+      "downloads": 3809,
+      "likes": 221,
+      "created": "2025-08-30",
+      "updated": "2026-01-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "低拒否率や用途適性に関する効果はモデル作者の主張であり、ここでは独立実測を確認していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131252624481734719"
+      ],
+      "fetched_at": "2026-12-27T21:15:56Z",
+      "path": "models/coding-agent/nousresearch-hermes-4-14b.md",
+      "summary": "Qwen 3 14Bを基盤とするテキスト生成モデル。公式モデルカードはhybrid reasoning、ChatML、function/tool calling、JSONなどの構造化出力に対応すると説明し、数学・コード・STEM・創作などの改善を主張している。機能説明と作者による効果の主張を含み、独立実測ではない。",
+      "purposes": [
+        "coding-agent",
+        "language"
       ]
     },
     {
@@ -213003,6 +213270,30 @@
       ]
     },
     {
+      "name": "Google Developer Program",
+      "genre": "link-service",
+      "url": "https://developers.google.com/program",
+      "pricing": "freemium",
+      "pricing_detail": "Standard会員は無料。Google AI Pro連携で月$10、Google AI Ultra 5xで月$40、Google AI Ultra 20xで月$100のGenAIおよびGoogle Cloud開発者クレジット。旧standalone Premiumの新規登録・更新は終了。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "クレジットの利用にはGoogle Developer Programプロフィールの作成とBenefitsページでの特典claimが必要。Cloud Billingへの自動適用には、有効で良好な状態の請求先アカウントと有効な支払い方法が必要。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zhouuohzz/status/2131262200891269144"
+      ],
+      "fetched_at": "2026-12-27T21:04:56Z",
+      "path": "links/link-service/developers.google.com-google-developer-program.md",
+      "summary": "Google技術を使う開発者向けに、学習、開発ツール、プロフィールやコミュニティなどを提供するプログラム。Google AIプランを連携すると、開発者向けクレジットなどの特典を利用できる。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "GreenVideo",
       "genre": "link-service",
       "url": "https://greenvideo.cc/",
@@ -220981,6 +221272,40 @@
       ]
     },
     {
+      "name": "Roblox Studio MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/Roblox/studio-rust-mcp-server",
+      "repo": "Roblox/studio-rust-mcp-server",
+      "license": "MIT",
+      "stars": 514,
+      "language": "Rust",
+      "created": "2025-05-09",
+      "updated": "2026-04-03",
+      "forks": 105,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本サーバーが積極的に開発されていないと明記し、Roblox Studio内蔵MCPサーバーを推奨しています。README記載の動作や手順は独立実測していません。第三者ツールが開いたplaceの読み書きを行うため、データの取扱いは各ツールの規約に依存します。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131263962922529224"
+      ],
+      "fetched_at": "2026-12-27T21:09:06.292500+00:00",
+      "path": "entries/mcp-server/roblox-studio-rust-mcp-server.md",
+      "summary": "Roblox StudioとClaude DesktopやCursorなどのMCPクライアントを接続し、Studio上でコード実行、Creator Storeからのモデル挿入、コンソール出力取得、プレイモードやサーバーの開始・停止、プレイ中のスクリプト実行、Studioモード取得を行うツールを提供する。READMEでは",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "fxhoudinimcp",
       "genre": "mcp-server",
       "url": "https://github.com/healkeiser/fxhoudinimcp",
@@ -221155,6 +221480,41 @@
         "mcp-server",
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "Roblox Studio MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/Chrrxs/robloxstudio-mcp",
+      "repo": "Chrrxs/robloxstudio-mcp",
+      "license": "MIT",
+      "stars": 460,
+      "language": "Lua",
+      "created": "2026-05-23",
+      "updated": "2026-12-19",
+      "forks": 59,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 65,
+      "size_kb": 4182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、Experience設定変更など一部機能にOpen Cloud APIキーが必要とされ、エージェントはキーに付与された権限を利用できると説明されている。利用時は必要なスコープに限定すること。機能の実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131263962922529224"
+      ],
+      "fetched_at": "2026-12-27T21:10:21.410226+00:00",
+      "path": "entries/mcp-server/chrrxs-robloxstudio-mcp.md",
+      "summary": "READMEによると、Roblox Studioの編集・実行コンテキストでLuauを実行し、プロパティやスクリプトを編集できます。ソロ／複数クライアントのプレイテスト、ログ・スクリーンショット・プロファイラ・メモリ情報の取得、Creator Storeアセットの検索・検査・挿入にも対応すると説明されています。Exper",
+      "purposes": [
+        "mcp-server",
+        "assets"
       ]
     },
     {
@@ -222227,6 +222587,39 @@
       ]
     },
     {
+      "name": "Google Workspace MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/aaronsb/google-workspace-mcp",
+      "repo": "aaronsb/google-workspace-mcp",
+      "license": "Apache-2.0",
+      "stars": 225,
+      "language": "TypeScript",
+      "created": "2025-01-27",
+      "updated": "2026-12-11",
+      "forks": 66,
+      "open_issues": 34,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3155,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/zhouuohzz/status/2131262200891269144"
+      ],
+      "fetched_at": "2026-12-27T21:11:38.979550+00:00",
+      "path": "entries/mcp-server/aaronsb-google-workspace-mcp.md",
+      "summary": "READMEでは、Gmail、Calendar、Drive、Docs、Sheets、Tasks、Meet、Contactsを含むGoogle Workspace各サービスをMCP経由で操作する機能を説明しています。メールやカレンダーの操作、Driveの検索・入出力、Docs・Sheetsの編集、複数アカウント管理、複数",
+      "purposes": [
+        "mcp-server",
+        "productivity"
+      ]
+    },
+    {
       "name": "DroidPod",
       "genre": "mcp-server",
       "url": "https://github.com/HyunSeob/droidpod",
@@ -223181,6 +223574,40 @@
         "agent",
         "automation",
         "web-ui"
+      ]
+    },
+    {
+      "name": "WEPPY Roblox AI Toolkit",
+      "genre": "mcp-server",
+      "url": "https://github.com/hope1026/weppy-roblox-mcp",
+      "repo": "hope1026/weppy-roblox-mcp",
+      "license": "unknown",
+      "stars": 100,
+      "language": "PowerShell",
+      "created": "2026-01-26",
+      "updated": "2026-12-27",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 76488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスが確認できず、API応答のライセンス値もunknown。利用条件は不明。機能説明はREADME上の作者の記述で、独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131263962922529224"
+      ],
+      "fetched_at": "2026-12-27T21:10:43.107218+00:00",
+      "path": "entries/mcp-server/hope1026-weppy-roblox-mcp.md",
+      "summary": "READMEの説明では、WEPPY MCP ServerがAIクライアントとWEPPY Roblox Studio Pluginを接続し、Studio内のインスタンス、スクリプト、プロパティ、地形などを作成・変更する。最大5つのStudioウィンドウを開いて複数Placeを扱う機能や、画像をAsset Libraryに",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -225125,6 +225552,43 @@
         "mcp-server",
         "image-gen",
         "assistant"
+      ]
+    },
+    {
+      "name": "gemini-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/azmym/gemini-mcp",
+      "repo": "azmym/gemini-mcp",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-04-17",
+      "updated": "2026-09-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7175,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Antigravityでの互換性はREADMEに明記されていません。MCP対応クライアントとして利用できるかは、対象環境で未確認です。機能や効果の説明はREADME記載に基づき、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zhouuohzz/status/2131262200891269144"
+      ],
+      "fetched_at": "2026-12-27T21:11:38.061183+00:00",
+      "path": "entries/mcp-server/azmym-gemini-mcp.md",
+      "summary": "READMEによると、Google AI Studio APIをMCPツールとして公開し、テキスト生成、画像生成、Veo動画生成、音楽生成、音声合成、Deep Research、コード実行、ファイル分析、検索連携などを利用できます。ツールは13個と説明されています。これらはREADME記載の機能で、独立した動作確認はあ",
+      "purposes": [
+        "mcp-server",
+        "image-gen",
+        "video-gen",
+        "tts-audio"
       ]
     },
     {
@@ -242559,6 +243023,34 @@
       ]
     },
     {
+      "name": "Dolphin 3.0 Mistral 24B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/dphn/Dolphin3.0-Mistral-24B",
+      "model": "dphn/Dolphin3.0-Mistral-24B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある無料API提供と128Kコンテキストは、このモデルの公式資料では確認できません。公式ページ上ではInference Provider未配備です。",
+      "downloads": 1174,
+      "likes": 112,
+      "created": "2025-02-02",
+      "updated": "2026-11-21",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131252624481734719"
+      ],
+      "fetched_at": "2026-12-27T21:15:12Z",
+      "path": "models/model-serving/dphn-dolphin3.0-mistral-24b.md",
+      "summary": "公式モデルカードは、汎用の指示追従モデルとして、コーディング、数学、エージェント用途、function calling、一般用途を想定すると説明しています。これは作者側の説明で、評価欄はTBDです。",
+      "purposes": [
+        "model-serving",
+        "agent"
+      ]
+    },
+    {
       "name": "Edge0-145B · Q3_K",
       "genre": "model-serving",
       "url": "https://huggingface.co/Edge0/Edge0-145B-q3k",
@@ -242877,6 +243369,33 @@
         "language",
         "tts-audio",
         "integration"
+      ]
+    },
+    {
+      "name": "Gemma 4 26B A4B IT Ultra Uncensored Heretic GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+      "model": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 374258,
+      "likes": 238,
+      "created": "2026-04-07",
+      "updated": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "16GBで実行できるという投稿の主張は配布元資料で確認できず、必要メモリは不明。README記載の拒否率・ベンチマーク値は配布者の報告で、独立検証は確認できていない。画像入力にはREADME記載のVision Projectorファイルが必要。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131252624481734719"
+      ],
+      "fetched_at": "2026-12-27T21:15:37Z",
+      "path": "models/model-serving/llmfan46-gemma-4-26b-a4b-it-ultra-uncensored-heretic-gguf.md",
+      "summary": "配布者は、Gemma 4 26B A4B ITをHeretic v1.2.0のArbitrary-Rank Ablation（ARA）方式で調整したモデルと説明している。READMEにはGGUF量子化版が複数掲載され、llama.cpp、LM Studio、OllamaなどGGUF対応ツールで使えると記載。画像入力には",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -245462,6 +245981,34 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "MythoMax-L2-13B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Gryphe/MythoMax-L2-13b",
+      "model": "Gryphe/MythoMax-L2-13b",
+      "license": "other",
+      "downloads": 1883,
+      "likes": 427,
+      "created": "2023-08-10",
+      "updated": "2024-04-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードのライセンス表記は「other」で、利用条件を特定できません。利用前に元モデルを含む適用条件を確認してください。投稿にある「ほぼどのGPUでも動く」という主張を裏付けるハードウェア要件は、確認した公式カードに記載されていません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131252624481734719"
+      ],
+      "fetched_at": "2026-12-27T21:15:25Z",
+      "path": "models/model-serving/gryphe-mythomax-l2-13b.md",
+      "summary": "作者はロールプレイと物語執筆に向くモデルと説明しています。主にAlpaca形式のプロンプトを使う案内があり、モデルカードに推奨形式の例があります。用途の適合性は作者の説明で、独立した性能評価は確認していません。",
+      "purposes": [
+        "model-serving",
+        "eval"
       ]
     },
     {
@@ -294262,6 +294809,40 @@
       ]
     },
     {
+      "name": "KeepTrack",
+      "genre": "other",
+      "url": "https://github.com/thkruz/keeptrack.space",
+      "repo": "thkruz/keeptrack.space",
+      "license": "AGPL-3.0",
+      "stars": 1653,
+      "language": "TypeScript",
+      "created": "2016-12-21",
+      "updated": "2026-12-27",
+      "forks": 216,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1230486,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "軌道位置はブラウザーによる実時間観測ではなく軌道データに基づく計算。予測はデータの出典・鮮度と伝播モデルに依存する。既定のアプリはカタログ等をネットワーク取得し、オフライン利用には必要なデータと素材の事前準備が必要。ホスト版には非公開Proモジュールの商用機能が含まれ、機能の利用可否はビルドとアカウントによって異なる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125061593348325724"
+      ],
+      "fetched_at": "2026-12-27T21:07:31.247427+00:00",
+      "path": "entries/other/thkruz-keeptrack.space.md",
+      "summary": "ブラウザーで衛星、宇宙ごみ、太陽系を可視化する。READMEによると、衛星カタログを名前またはNORAD IDで検索して軌道データを確認でき、軌道経路・地上軌跡・異なる時刻の衛星位置を表示できる。センサーのカバー範囲を可視化し、視線角と通過を計算する。独自の軌道データの読み込み、打ち上げ・破砕シミュレーション、Walk",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "Window Sweaters",
       "genre": "other",
       "url": "https://github.com/saragordic/window-sweaters",
@@ -336971,6 +337552,35 @@
       ]
     },
     {
+      "name": "Dolphin 3.0 Llama 3.1 8B",
+      "genre": "other",
+      "url": "https://huggingface.co/dphn/Dolphin3.0-Llama3.1-8B",
+      "model": "dphn/Dolphin3.0-Llama3.1-8B",
+      "license": "llama3.1",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「8GBで実行可能」というハードウェア条件はモデルカードで確認できない。必要VRAM、量子化別の実行条件、性能は不明。",
+      "downloads": 5193,
+      "likes": 452,
+      "created": "2024-12-29",
+      "updated": "2026-11-21",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2131252624481734719"
+      ],
+      "fetched_at": "2026-12-27T21:15:41Z",
+      "path": "models/other/dphn-dolphin3.0-llama3.1-8b.md",
+      "summary": "モデルカードでは、コーディング、数学、エージェント用途、function calling、一般用途向けのinstruction-tunedモデルと説明されている。これらは作者側の説明であり、独立した性能評価を示すものではない。",
+      "purposes": [
+        "language",
+        "agent",
+        "eval"
+      ]
+    },
+    {
       "name": "Dust Research v1 2B",
       "genre": "other",
       "url": "https://huggingface.co/Sandflow/dust-research-v1-2b",
@@ -351190,6 +351800,42 @@
       ]
     },
     {
+      "name": "kotaemon",
+      "genre": "rag",
+      "url": "https://github.com/Cinnamon/kotaemon",
+      "repo": "Cinnamon/kotaemon",
+      "license": "Apache-2.0",
+      "stars": 25979,
+      "language": "Python",
+      "created": "2024-03-25",
+      "updated": "2026-07-14",
+      "forks": 2182,
+      "open_issues": 285,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 45738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131253643890340161"
+      ],
+      "fetched_at": "2026-12-27T21:05:52.992026+00:00",
+      "path": "entries/rag/cinnamon-kotaemon.md",
+      "summary": "公式READMEは、文書を対象にしたRAG質問応答Web UIと、独自のRAGパイプラインを構築するためのフレームワークとして紹介している。ハイブリッド検索（全文検索とベクトル検索）と再ランキング、複数文書中の図表を扱うQA、引用箇所をブラウザー内PDFビューアーで確認する機能、質問分解やReAct・ReWOOなどのエ",
+      "purposes": [
+        "rag",
+        "documents",
+        "web-ui"
+      ]
+    },
+    {
       "name": "RAG-Anything",
       "genre": "rag",
       "url": "https://github.com/HKUDS/RAG-Anything",
@@ -351412,6 +352058,77 @@
       ]
     },
     {
+      "name": "SurfSense",
+      "genre": "rag",
+      "url": "https://github.com/MODSetter/SurfSense",
+      "repo": "MODSetter/SurfSense",
+      "license": "Apache-2.0",
+      "stars": 17585,
+      "language": "Python",
+      "created": "2024-07-30",
+      "updated": "2026-12-27",
+      "forks": 1752,
+      "open_issues": 62,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 479212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131253643890340161"
+      ],
+      "fetched_at": "2026-12-27T21:12:29.310168+00:00",
+      "path": "entries/rag/modsetter-surfsense.md",
+      "summary": "ローカルまたはリモートのモデルを選び、文書を検索して出典付きで質問に答えたり、文書を編集・変換したりするデスクトップアプリです。PDF、Word、Excel、PowerPoint、画像、Markdown、HTML、電子書籍、録音などの形式を扱う機能がREADMEに記載されています。",
+      "purposes": [
+        "rag",
+        "documents",
+        "web-ui",
+        "data"
+      ]
+    },
+    {
+      "name": "Memvid",
+      "genre": "rag",
+      "url": "https://github.com/memvid/memvid",
+      "repo": "memvid/memvid",
+      "license": "Apache-2.0",
+      "stars": 17565,
+      "language": "Rust",
+      "created": "2025-05-27",
+      "updated": "2026-07-14",
+      "forks": 1463,
+      "open_issues": 46,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 30510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131253643890340161"
+      ],
+      "fetched_at": "2026-12-27T21:14:32.889011+00:00",
+      "path": "entries/rag/memvid-memvid.md",
+      "summary": "READMEによると、Memvidはデータ、埋め込み、検索構造、メタデータを単一ファイルにまとめるAI向けメモリシステムです。文書の追加と検索、過去のメモリ状態の参照、状態の巻き戻し・再生・分岐を機能として説明しています。READMEには、Rust、Node.js、Python向けのパッケージとCLIも案内されています",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
       "name": "unstructured",
       "genre": "rag",
       "url": "https://github.com/Unstructured-IO/unstructured",
@@ -351517,6 +352234,43 @@
         "rag",
         "agent",
         "documents"
+      ]
+    },
+    {
+      "name": "txtai",
+      "genre": "rag",
+      "url": "https://github.com/neuml/txtai",
+      "repo": "neuml/txtai",
+      "license": "Apache-2.0",
+      "stars": 13906,
+      "language": "Python",
+      "created": "2020-08-09",
+      "updated": "2026-12-27",
+      "forks": 1207,
+      "open_issues": 36,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 68469,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にある「引用付き回答」や「研究アシスタント」としての利用は、提供されたREADME本文では具体的に確認できません。READMEに記載された機能の説明と、実用・再現性の独立確認は区別してください。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131253643890340161"
+      ],
+      "fetched_at": "2026-12-27T21:14:44.319629+00:00",
+      "path": "entries/rag/neuml-txtai.md",
+      "summary": "意味検索、LLMオーケストレーション、RAG、ワークフロー、エージェントを構築するためのPython製AIフレームワーク。READMEには、テキスト・文書・音声・画像・動画の埋め込み、疎・密ベクトル検索、グラフ分析、SQL、モデルによる質問応答・分類・文字起こし・翻訳・要約、Web APIとMCP APIが挙げられてい",
+      "purposes": [
+        "rag",
+        "tts-audio",
+        "agent",
+        "language"
       ]
     },
     {
@@ -352884,6 +353638,40 @@
         "coding-agent",
         "documents",
         "learning"
+      ]
+    },
+    {
+      "name": "WeMM-Embedding-Omni",
+      "genre": "rag",
+      "url": "https://github.com/Tencent/WeMM-Embedding",
+      "repo": "Tencent/WeMM-Embedding",
+      "license": "unknown",
+      "stars": 2001,
+      "language": "Python",
+      "created": "2026-08-25",
+      "updated": "2026-12-25",
+      "forks": 134,
+      "open_issues": 6,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 7604,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではApache 2.0のライセンスバッジが示されていますが、LICENSE本文は入力に含まれていないため条件の詳細は未確認です。CUDA 12.9とPyTorch 2.13.0で例を検証したとの記載は作者による報告で、独立した実機検証ではありません。README添付内容は末尾が途中で切れており、後半の条件は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131269259313471869"
+      ],
+      "fetched_at": "2026-12-27T21:07:08.587665+00:00",
+      "path": "entries/rag/tencent-wemm-embedding.md",
+      "summary": "WeMM-Embedding-Omniは、テキスト、画像、視覚文書、音声、動画を共有ベクトル空間に写像するモデル群です。各モデルはMatryoshka embeddingsに対応するとREADMEに記載されています。",
+      "purposes": [
+        "rag"
       ]
     },
     {
