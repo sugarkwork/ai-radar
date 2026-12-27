@@ -1,5 +1,5 @@
 {
-  "count": 11596,
+  "count": 11606,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -58295,6 +58295,27 @@
       ]
     },
     {
+      "name": "11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料",
+      "genre": "article",
+      "url": "https://panding.info/fx/market-2026-11-23/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-11-23時点の相場情報と見通しで、以後の値動きは反映していない。記載された相場数値や報道内容はこの記事上で確認したもので、独立した一次資料との照合は行っていない。価格条件や相場への影響の説明は著者の分析であり、将来の値動きを保証しない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cha3_1984/status/2124660299274109202"
+      ],
+      "fetched_at": "2026-12-27T06:49:40.089198+00:00",
+      "path": "articles/2026-11-23-author-11-23-ea.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "15 things you can do with Grok Bot while you're busy doing something else",
       "genre": "article",
       "url": "https://x.com/XFreeze/status/2113510936242016555",
@@ -58462,6 +58483,27 @@
       "path": "articles/2026-11-09-author-2026-11-9-kintone-documentation-mcp.md",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "2026年12月13日のITトレンドまとめ",
+      "genre": "article",
+      "url": "https://obataka.com/2026%e5%b9%b412%e6%9c%8813%e6%97%a5%e3%81%aeit%e3%83%88%e3%83%ac%e3%83%b3%e3%83%89%e3%81%be%e3%81%a8%e3%82%81/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "複数の話題をまとめた二次記事。記事中でも情報源間の不一致や未確認点が示されており、個々の製品仕様・脆弱性情報・効果は掲載された出典で確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/obataka123/status/2131943756740153843"
+      ],
+      "fetched_at": "2026-12-27T07:01:49.716646+00:00",
+      "path": "articles/2026-12-13-author-2026-12-13-it.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -85472,6 +85514,27 @@
       ]
     },
     {
+      "name": "MiniMax H3の足音を音声後処理で差し替える手順（生成AI研究室119）",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-119-minimax-h3-washroom-10s-carry-folded-change-take-off-jacket-hold-hands-at-skirt-hook-six-reference-sheets-00132-to-00139-adopted-shoe-like-footsteps-not-fixed-by-prompt-replaced-by-synth/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理結果の採用と聴取評価は記事著者の報告で、独立実測ではない。記載された処理の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124692434257154279"
+      ],
+      "fetched_at": "2026-12-27T06:58:07.793185+00:00",
+      "path": "articles/2026-11-23-author-minimax-h3-ai-119.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MiniMax H3向けTemporal Upscaler V2の3-pass構成と実行設定",
       "genre": "article",
       "url": "https://x.com/hiwise_aigc/status/2132850978860974434",
@@ -91616,6 +91679,28 @@
       "path": "articles/2026-11-16-author-qwen4-max-your-new-teammate-has-arrived-0bcef1caf0.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Workers AIのAPIは入力100万トークンあたり0.24ドルで、出力トークンは無料。記事の「出力無料」はサービス全体が無料という意味ではない。ベンチマーク値はCloudflare公表値で、個別業務での精度や効果を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131890599032975371"
+      ],
+      "fetched_at": "2026-12-27T06:55:09.913793+00:00",
+      "path": "articles/2026-12-12-author-qwen4-ai-clef-2-jev.md",
+      "purposes": [
+        "language",
+        "eval"
       ]
     },
     {
@@ -149675,6 +149760,36 @@
       ]
     },
     {
+      "name": "CCORE Web Coder 4B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/ccore/CCORE-Web-Coder-4B",
+      "model": "ccore/CCORE-Web-Coder-4B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードのシステムプロンプトは画面に表示する文章を英語にするよう指定している。日本語入力への対応や日本語出力の品質は一次資料で確認できない。生成物の品質・実用性は独立検証していない。",
+      "downloads": 25730,
+      "likes": 97,
+      "created": "2026-11-20",
+      "updated": "2026-11-24",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124641835213537648"
+      ],
+      "fetched_at": "2026-12-27T06:50:01Z",
+      "path": "models/coding-agent/ccore-ccore-web-coder-4b.md",
+      "summary": "作者の説明では、単一の brief からWebサイト、スライドデッキ、Webインフォグラフィックを生成し、Reactコンポーネント・スタイル・インタラクションを含む単一のHTMLファイルを返す。モデルカード掲載のシステムプロンプト例は、ブラウザで直接開けるHTMLを返し、React・ReactDOM・BabelをCDN",
+      "purposes": [
+        "coding-agent",
+        "prompting",
+        "documents",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Capy Free",
       "genre": "coding-agent",
       "url": "https://capy.ai/free",
@@ -157782,6 +157897,40 @@
       ]
     },
     {
+      "name": "l8w8 - Videos, Benchmarks & Data",
+      "genre": "eval",
+      "url": "https://github.com/l8w8/videos",
+      "repo": "l8w8/videos",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 22,
+      "size_kb": 25150,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果・推奨設定はリポジトリ記載の作者報告であり、独立検証や計測方法への指摘の解決状況は確認していない。コードはMIT、ベンチマークデータ・文書・チャートはCC BY 4.0とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131948736154608059"
+      ],
+      "fetched_at": "2026-12-27T06:58:24.279076+00:00",
+      "path": "entries/eval/l8w8-videos.md",
+      "summary": "ローカルAIのベンチマーク結果を、エピソード別のCSV/JSONデータ、チャート、コードや採点資料とともに参照できます。READMEには、OpenCodeの自動セッションタイトル設定、長いコンテキストでのキャッシュ、MTPやJSON出力に関する設定上の注意も記載されています。結果と効果の数値はリポジトリ作者による報告で",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "No Cap",
       "genre": "eval",
       "url": "https://github.com/jedbrnth-eng/no-cap",
@@ -159674,6 +159823,28 @@
         "eval",
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "Recall at 950K Tokens: Qwen4-35B-A3B Finds Facts but Misses Callers",
+      "genre": "eval",
+      "url": "https://doug.sh/research/qwen4-long-prompt-recall/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者が記事で報告した結果で、独立した再現確認はしていない。質問セット、プロンプト、回答データは公開されていないと記事に記載されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131889845194695031"
+      ],
+      "fetched_at": "2026-12-27T06:53:22.274461+00:00",
+      "path": "articles/2026-12-11-author-recall-at-950k-tokens-qwen4-35b-a3b-finds-facts-but-misses-callers.md",
+      "purposes": [
+        "eval",
+        "language"
       ]
     },
     {
@@ -219200,6 +219371,40 @@
       ]
     },
     {
+      "name": "Inkling 2 Mini 12GB（inkling-fast / mixB）",
+      "genre": "model-serving",
+      "url": "https://github.com/hridaya423/inkling-2-mini-12gb",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できず、利用条件は不明。速度・品質の数値はREADME記載の作者報告で、独立検証は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "hridaya423/inkling-2-mini-12gb",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 8,
+      "language": "unknown",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124642085621907793"
+      ],
+      "fetched_at": "2026-12-27T07:02:24.705224+00:00",
+      "path": "entries/model-serving/hridaya423-inkling-2-mini-12gb.md",
+      "summary": "READMEでは、Inkling 2 MiniのmixB GGUFをinkling-fast版llama.cppで実行し、チャット、ツール呼び出し、画像入力、プロンプトキャッシュを有効にしたOpenAI互換サーバーを起動する手順を案内している。速度・VRAM使用量・品質の数値はREADMEに記載された作者の測定報告であ",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Kimi-Weaver",
       "genre": "model-serving",
       "url": "https://github.com/operantboog/Kimi-Weaver",
@@ -221646,6 +221851,33 @@
       "fetched_at": "2026-12-26T17:01:55Z",
       "path": "models/model-serving/jesdga-inkling-2-mini-basalt.md",
       "summary": "Thinking Machines LabのInkling 2 MiniをBasaltで動かすための自己完結型パック。重み、画像エンコーダー、トークナイザー、チャットテンプレート、DSpark drafterを含み、画像入力、ツール呼び出し、reasoning effortに対応すると配布者が説明。最大1,048,57",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "Inkling 2 Mini mixB GGUF（12GB GPU向け）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/hridya423/Inkling-2-Mini-12GB-GGUF",
+      "model": "hridya423/Inkling-2-Mini-12GB-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・VRAM使用量・品質指標は配布者が記載した測定結果で、独立検証は未確認。対象環境はREADME記載のRTX 4070 Ti 12GB、Windows、CUDA 12.4等に限られ、他環境での再現性は未確認。上流版llama.cppではmixBを読み込めず、指定forkが必要。",
+      "downloads": 652,
+      "likes": 1,
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124642085621907793"
+      ],
+      "fetched_at": "2026-12-27T07:02:33Z",
+      "path": "models/model-serving/hridya423-inkling-2-mini-12gb-gguf.md",
+      "summary": "Inkling 2 MiniのmixB混合2〜3bit量子化GGUFを、inkling-fast版llama.cppで実行するためのモデルと手順。作者READMEは、12GB GPUで64Kコンテキストを使う構成、チャット・ツール呼び出し・画像入力に対応するOpenAI互換サーバーの起動例を掲載しています。これらの機能",
       "purposes": [
         "model-serving"
       ]
@@ -226933,6 +227165,43 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "hridaya423/llama.cpp — Inkling 2 Mini 向け llama.cpp フォーク",
+      "genre": "model-serving",
+      "url": "https://github.com/hridaya423/llama.cpp",
+      "repo": "hridaya423/llama.cpp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C++",
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 508480,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは `inkling-fast` ブランチで Inkling 2 Mini が12 GB GPU上で51–64 tok/sと述べているが、これはリポジトリ作者側の記載であり、独立した実測結果ではない。添付READMEだけでは当該ブランチの手順、実行条件、性能を確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124642085621907793"
+      ],
+      "fetched_at": "2026-12-27T07:02:33.144288+00:00",
+      "path": "entries/model-serving/hridaya423-llama.cpp.md",
+      "summary": "READMEでは、幅広いハードウェアでLLMおよびマルチモーダルLLM（MLLM）の推論をローカルまたはクラウド上で実行することを主な目的としている。作者のREADMEは inkling-fast ブランチについて、Inkling 2 Miniを12 GB GPUで51–64 tok/sで実行すると記載している。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "vision",
+        "hardware"
       ]
     },
     {
