@@ -1,5 +1,5 @@
 {
-  "count": 11423,
+  "count": 11440,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22198,6 +22198,41 @@
       ]
     },
     {
+      "name": "photo-to-playable-metahuman",
+      "genre": "3d-motion",
+      "url": "https://github.com/c2h5oh0802/photo-to-playable-metahuman",
+      "repo": "c2h5oh0802/photo-to-playable-metahuman",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-24",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 34,
+      "size_kb": 9489,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはOptional extrasの衣装説明の途中で終わっているため、衣装変換の詳細や投稿にある33ポーズの結果は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131952629584629817"
+      ],
+      "fetched_at": "2026-12-27T05:00:01.110523+00:00",
+      "path": "entries/3d-motion/c2h5oh0802-photo-to-playable-metahuman.md",
+      "summary": "READMEによると、1枚のポートレートから作った頭部モデルをMetaHumanに合わせ、Epicのクラウド自動リグを実行する。ポートレートから目・肌・眉・髪の色を読み取り、キャラクターを構築し、Third Personテンプレートの移動アニメーションをリターゲットする。任意機能として、生成した衣装モデルをMetaHu",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "vid2anim",
       "genre": "3d-motion",
       "url": "https://github.com/mehulcode12/vid2anim",
@@ -23007,6 +23042,43 @@
         "3d-motion",
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "Hero skills for Claude Code",
+      "genre": "3d-motion",
+      "url": "https://github.com/kenneth705/hero-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。記載された品質評価や制作上の効果は独立に検証していない。作者は実プロジェクト由来の作業メモであり、完成品ではなく、数値や教訓は個別素材に合わせて調整するよう説明している。",
+      "repo": "kenneth705/hero-skills",
+      "stars": 16,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 3508,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131960451147993422"
+      ],
+      "fetched_at": "2026-12-27T04:55:52.128721+00:00",
+      "path": "entries/3d-motion/kenneth705-hero-skills.md",
+      "summary": "READMEによると、anymachine-heroはAnyMachine方式を拡張し、形状・厚み・ベベル・画面サイズに応じたセグメント数などの品質ゲートを設け、クレイレンダーの確認後にテクスチャ工程へ進む手順を扱う。ゲーム用メッシュ、リトポロジー、ベイク、4Kテクスチャ上限にも触れ、形状監査・クレイレンダー・bmes",
+      "purposes": [
+        "3d-motion",
+        "coding-agent",
+        "assets",
+        "game"
       ]
     },
     {
@@ -56672,6 +56744,33 @@
       ]
     },
     {
+      "name": "Nexus SmallDecision 26B A4B v2.0 SystemOne Jev",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev",
+      "model": "nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含む対応言語はモデルカードで明示されていない。RTX 5090での速度や精度・校正値は配布者が記載した評価で、独立検証ではない。配布者は公開スコアが設定選定に使われたため楽観的な可能性があること、実データでの校正を測っていないこと、選択肢キー名や指示文の小変更で回答が変わることを記載している。",
+      "downloads": 212,
+      "likes": 2,
+      "created": "2026-11-21",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131961567730438405"
+      ],
+      "fetched_at": "2026-12-27T04:53:37.749222+00:00",
+      "path": "models/agent-framework/nexus-syntegra-nexus-smalldecision-26b-a4b-v2.0-systemone-jev.md",
+      "summary": "テキストで与えた状態と型付き質問に対し、回答候補ごとの確率を返すモデル。二択、最大255個の選択肢、最大10段階のスコアに対応するとモデルカードに記載されている。回答用トークン位置の次トークン分布を候補トークンに限定して正規化し、1回のforward passで読む設計。文章を逐次生成しない。主な用途例として意図分類、",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Open banking is for agents: the moment open banking has been waiting for",
       "genre": "agent-framework",
       "url": "https://truelayer.com/resources/blog/open-banking-is-for-agents/",
@@ -58042,6 +58141,25 @@
       "purposes": [
         "business",
         "assistant"
+      ]
+    },
+    {
+      "name": "6つのGmailとMuse Mailを1画面で見る統合ビューアの設計",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2124382404689469581",
+      "published": "2026-11-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2124624368760422549"
+      ],
+      "fetched_at": "2026-12-27T04:59:37.982396+00:00",
+      "path": "articles/2026-11-22-author-6-gmail-muse-mail-1.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -64951,6 +65069,27 @@
       "path": "articles/2026-12-17-author-build-a-wordpress-mcp-plugin-from-scratch.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Build a holiday virtual fireplace with Antigravity Apps",
+      "genre": "article",
+      "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の暖炉アプリ固有の機能や公開結果は執筆者の報告であり、この確認では独立に再現・検証していない。Antigravity Appsの一般的な公開手順とStarter Tierの条件は公式ドキュメントで確認した。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/antigravity/status/2136872647807922298"
+      ],
+      "fetched_at": "2026-12-27T04:59:34.298785+00:00",
+      "path": "articles/2026-12-24-author-build-a-holiday-virtual-fireplace-with-antigravity-apps.md",
+      "purposes": [
+        "prompting"
       ]
     },
     {
@@ -76696,6 +76835,30 @@
       ]
     },
     {
+      "name": "How I steered Claude agents to build a 3D robot from one piece of concept art",
+      "genre": "article",
+      "url": "https://x.com/i/article/2131129165805924352",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "採点値、制作結果、ツールの効果は記事著者の報告で、独立検証は確認できていない。記事自身が、最終テクスチャは最終形状ではなくround 9の形状に適用されたままと記している。記事記載の手順の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131960423226445973"
+      ],
+      "fetched_at": "2026-12-27T04:54:17.638646+00:00",
+      "path": "articles/2026-12-10-author-how-i-steered-claude-agents-to-build-a-3d-robot-from-one-piece-of-concept-art.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "game",
+        "robotics"
+      ]
+    },
+    {
       "name": "How I use Claude Code to build apps",
       "genre": "article",
       "url": "https://x.com/addyosmani/status/2132737146096353512",
@@ -78434,6 +78597,25 @@
       "path": "articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Infinite Worlds with Versatile Interactions（LingBot-World 2.0 / LingBot-World-Infinity）",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2607.07534",
+      "published": "2026-07-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124561706453971127"
+      ],
+      "fetched_at": "2026-12-27T04:56:43.587707+00:00",
+      "path": "articles/2026-07-08-author-infinite-worlds-with-versatile-interactions-lingbot-world-2.0-lingbot-world-infi.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -80663,6 +80845,27 @@
       "path": "articles/2026-12-21-author-lfm3-dflash2-hardware-aware-draft-trees-for-edge-devices.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "LIFT: Lifting Language-Controlled Image Fusion to Free-Viewpoint 3D Scenes",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.25696v1",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未検証。論文記載の実験結果・効果は著者らの報告であり、独立した再現確認はしていない。公開ページで実装コードや配布物は確認できず、実用時の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124616412572389442"
+      ],
+      "fetched_at": "2026-12-27T04:50:10.292955+00:00",
+      "path": "articles/2026-11-19-author-lift-lifting-language-controlled-image-fusion-to-free-viewpoint-3d-scenes.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -121726,6 +121929,40 @@
       ]
     },
     {
+      "name": "OPC Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/ReScienceLab/opc-skills",
+      "repo": "ReScienceLab/opc-skills",
+      "license": "Apache-2.0",
+      "stars": 1965,
+      "language": "Python",
+      "created": "2026-01-17",
+      "updated": "2026-12-26",
+      "forks": 177,
+      "open_issues": 22,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 14973,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのライセンスバッジはMITと表示する一方、README本文のLicense節はApache 2.0としている。 README内でライセンス表記が食い違う。バッジはMIT、本文はApache 2.0としており、適用ライセンスをREADMEだけでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124624212107386973"
+      ],
+      "fetched_at": "2026-12-27T04:54:34.436021+00:00",
+      "path": "entries/coding-agent/resciencelab-opc-skills.md",
+      "summary": "READMEでは、SEO・GEO最適化、Reddit・X・GitHubでの需要調査、ドメイン探索、AIによるロゴ・バナー作成、RedditやXの検索・取得、Product Hunt検索、セッション知識の整理など10種類のSkillを掲載。Claude Code、Cursor、Codexなど16以上のAIエージェントで利",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Claude Agent SDK (TypeScript)",
       "genre": "coding-agent",
       "url": "https://github.com/anthropics/claude-agent-sdk-typescript",
@@ -137660,6 +137897,43 @@
       "summary": "READMEによると、ローカルモデルを使うデスクトップアプリとコーディングエージェントを提供する。エージェントはプロジェクトの読み取り、検索、編集、実行を行い、変更を並べて表示する。IDА・Ghidraを使ったリバースエンジニアリング、複数エージェント、複数モデルやPC間での共有、スマートフォンからの利用、コードのファ",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "WASD Engine",
+      "genre": "coding-agent",
+      "url": "https://github.com/WASDEngine/WASD-Engine",
+      "repo": "WASDEngine/WASD-Engine",
+      "license": "GPL-3.0",
+      "stars": 54,
+      "language": "TypeScript",
+      "created": "2026-11-05",
+      "updated": "2026-12-27",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 517849,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Blender・Godot等の機能や作例の効果はREADMEの説明に基づくもので、独立した動作確認・比較検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131977413991252330"
+      ],
+      "fetched_at": "2026-12-27T04:51:02.917085+00:00",
+      "path": "entries/coding-agent/wasdengine-wasd-engine.md",
+      "summary": "READMEによると、WASD EngineはAIエージェントがGodot 4とBlenderを使い、ゲームのコードやモデル、テクスチャ等を制作し、ゲームを実行・プレイテスト・デバッグするためのデスクトップ用ハーネス。Blenderは3Dモデリング、リギング、アニメーションに使うと説明されている。READMEはPoly",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets",
+        "game"
       ]
     },
     {
@@ -153600,6 +153874,42 @@
         "eval",
         "model-serving",
         "web-ui"
+      ]
+    },
+    {
+      "name": "MMView",
+      "genre": "eval",
+      "url": "https://github.com/yandex-research/mmview",
+      "repo": "yandex-research/mmview",
+      "license": "MIT",
+      "stars": 89,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1097,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは論文の結果やベンチマーク順位を紹介していますが、この確認では独立に検証していません。完全なK>0実行の環境・データ要件はREADMEから確定できないため、GPU再現条件はREPRODUCE.mdを含む資料での確認が必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136969725087477985"
+      ],
+      "fetched_at": "2026-12-27T04:59:00.547361+00:00",
+      "path": "entries/eval/yandex-research-mmview.md",
+      "summary": "マルチモーダル表形式データを8ビューに割り当てるアンサンブル方式の研究用コード。先頭Kビューは個別に微調整したLoRAアダプター、残りは凍結したエンコーダー層を使用し、READMEではK=0〜8と4アダプター混合方式を比較対象としている。全80データセット、2種類のエンコーダーサイズ、6つの公式foldを含む事前計算済",
+      "purposes": [
+        "eval",
+        "training",
+        "vision"
       ]
     },
     {
@@ -174653,6 +174963,43 @@
       "purposes": [
         "image-gen",
         "language"
+      ]
+    },
+    {
+      "name": "SpriteGameGen",
+      "genre": "image-gen",
+      "url": "https://github.com/Nether403/SpriteGameGen",
+      "repo": "Nether403/SpriteGameGen",
+      "stars": 15,
+      "forks": 0,
+      "open_issues": 6,
+      "size_kb": 1152,
+      "language": "HTML",
+      "created": "2026-07-21",
+      "updated": "2026-10-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131962319164858623"
+      ],
+      "fetched_at": "2026-12-27T04:51:23.516313+00:00",
+      "path": "entries/image-gen/nether403-spritegamegen.md",
+      "summary": "テキストプロンプトと任意の参照画像からスプライトを生成し、名前付きアニメーションクリップを作成・編集できます。フレームのループ範囲や表示時間をプレビューでき、スプライトシート、アトラス、個別フレームZIP、Godot向けキャラクターバンドルを出力できます。READMEによると、サイドビューの歩行ではGeminiに8段階",
+      "purposes": [
+        "image-gen",
+        "game",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -236222,6 +236569,40 @@
       ]
     },
     {
+      "name": "Harper",
+      "genre": "other",
+      "url": "https://github.com/Automattic/harper",
+      "repo": "Automattic/harper",
+      "license": "Apache-2.0",
+      "stars": 18634,
+      "language": "Rust",
+      "created": "2023-10-22",
+      "updated": "2026-12-26",
+      "forks": 975,
+      "open_issues": 1279,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の対応言語は英語のみ。投稿の「数ミリ秒」「LanguageToolの1/50未満のメモリ」「ローカル処理」などの性能・プライバシー比較はREADMEにも記載があるが、独立した実測ではなく作者の説明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124627482955440411"
+      ],
+      "fetched_at": "2026-12-27T05:02:47.928114+00:00",
+      "path": "entries/other/automattic-harper.md",
+      "summary": "英語文書の文法チェックを行う。公式READMEはWebAssemblyでの利用と、Obsidian、Visual Studio Code、Neovim、Helix、Emacs、Zed向けの連携資料を案内している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "VitePress",
       "genre": "other",
       "url": "https://github.com/vuejs/vitepress",
@@ -267679,6 +268060,41 @@
       ]
     },
     {
+      "name": "PMP (Polygon Mesh Processing Library)",
+      "genre": "other",
+      "url": "https://github.com/pmp-library/pmp-library",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存ライブラリ、対応OS、必要な実行環境の詳細は添付READMEに記載がなく確認できない。",
+      "repo": "pmp-library/pmp-library",
+      "stars": 1529,
+      "forks": 226,
+      "open_issues": 18,
+      "size_kb": 31538,
+      "language": "C++",
+      "created": "2017-09-30",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 44,
+      "commits_90d": 74,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131960945786401195"
+      ],
+      "fetched_at": "2026-12-27T04:55:30.194998+00:00",
+      "path": "entries/other/pmp-library-pmp-library.md",
+      "summary": "ポリゴン表面メッシュの処理・可視化を行うC++ライブラリ。メッシュデータ構造、decimation・remeshing・subdivision・smoothingなどのアルゴリズム、ビューアを備えるとREADMEに記載されています。JavaScriptへのクロスコンパイルにも対応すると説明されています。",
+      "purposes": [
+        "development",
+        "data"
+      ]
+    },
+    {
       "name": "CUPS Web",
       "genre": "other",
       "url": "https://github.com/hanxi/cups-web",
@@ -288666,6 +289082,40 @@
       ]
     },
     {
+      "name": "Storm Passage",
+      "genre": "other",
+      "url": "https://github.com/heldeneye/storm-passage",
+      "repo": "heldeneye/storm-passage",
+      "license": "MIT",
+      "stars": 139,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 32,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 2428,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131954766041264533"
+      ],
+      "fetched_at": "2026-12-27T04:59:06.645594+00:00",
+      "path": "entries/other/heldeneye-storm-passage.md",
+      "summary": "3Dの海上で小型ボートを操縦するブラウザーゲーム。デスクトップではWASDまたは矢印キー、モバイルでは左側のジョイスティックで操縦と速度を操作できる。視点移動とズームにも対応。設定またはEキーで、クジラ、クラゲ、水中遺跡、異常波をまとめて切り替えられる。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Crivo",
       "genre": "other",
       "url": "https://github.com/ravelroot/Pixel-Art-Matrix-Editor",
@@ -293101,6 +293551,40 @@
         "model-serving",
         "security",
         "integration"
+      ]
+    },
+    {
+      "name": "Tokyo Subway Simulator",
+      "genre": "other",
+      "url": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
+      "repo": "oneplus7profan-jpg/tokyo-subway-simulator",
+      "license": "MIT",
+      "stars": 50,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-19",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 74158,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131962315616797159"
+      ],
+      "fetched_at": "2026-12-27T04:54:15.063436+00:00",
+      "path": "entries/other/oneplus7profan-jpg-tokyo-subway-simulator.md",
+      "summary": "ブラウザー上で東京の地下鉄13路線と方南町支線を乗車または運転できる。路線図から列車を選び、車内を歩くか運転台を操作する。駅名は英語・日本語または駅コードで検索でき、旅行中に言語を切り替えて同じ座席・運転台から再開できる。駅内装、車両、信号、音、勾配は近似。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -325623,6 +326107,40 @@
       "last_release_at": "",
       "path": "entries/tts-audio/lowkeytea-scyllasband.md",
       "summary": "Scylla's Bandの音声・歌唱モデルをC API、Python、iPhone/Android等から利用するランタイム。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "ACE Music V1 Flash for ComfyUI",
+      "genre": "tts-audio",
+      "url": "https://github.com/T8mars/Comfyui-ACE-Music-V1-Flash-T8",
+      "repo": "T8mars/Comfyui-ACE-Music-V1-Flash-T8",
+      "license": "Apache-2.0",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-19",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 7877,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音楽生成用の重みはノードコードと別のコミュニティライセンス。任意の転譜モデルはCC BY-NC 4.0と記載されている。重みの詳細な利用条件は、ここで提供されたREADMEの記述だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131952303272059184"
+      ],
+      "fetched_at": "2026-12-27T05:00:58.613631+00:00",
+      "path": "entries/tts-audio/t8mars-comfyui-ace-music-v1-flash-t8.md",
+      "summary": "READMEによると、31個のComfyUIネイティブノードでACE Music v1 Flashを利用し、テキストと歌詞からの曲生成、ABC楽譜の編集、録音からの転譜と編曲を行う。例には中文歌唱、分割生成、再開、部分的な作り直し、書き出し、LoRA関連のワークフローがある。",
       "purposes": [
         "tts-audio"
       ]
