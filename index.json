@@ -1,5 +1,5 @@
 {
-  "count": 11161,
+  "count": 11187,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14577,6 +14577,37 @@
       "fetched_at": "2026-12-15T22:44:23.600209+00:00",
       "path": "entries/3d-motion/irohauwu-fbtpods.md",
       "summary": "READMEによると、AirPodsをBluetoothアダプター経由で接続し、各イヤホンのモーションセンサーからSteamVR向けの仮想トラッカーを作ります。内蔵ソルバーではヘッドセットとイヤホンから腰・膝・足を推定し、VMTを通じてSteamVRへ送ります。AirPodsは1組で1トラッカーです。2組では両すねに装"
+    },
+    {
+      "name": "Halation",
+      "genre": "3d-motion",
+      "url": "https://github.com/AR13X3/halation",
+      "repo": "AR13X3/halation",
+      "license": "AGPL-3.0",
+      "stars": 111,
+      "language": "JavaScript",
+      "created": "2026-10-04",
+      "updated": "2026-12-01",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 17947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2136959743503602066"
+      ],
+      "fetched_at": "2026-12-27T01:14:53.949872+00:00",
+      "path": "entries/3d-motion/ar13x3-halation.md",
+      "summary": "ブラウザーのGPUで、アニメーションするグラデーション背景、ガラスや画面効果を調整し、静止画・連番フレーム・ループ動画として書き出せるとREADMEに記載されています。別モードで3Dのユリ、蓮、バラやブーケを設計し、花の向きを変えたりPNGを書き出したりできます。"
     },
     {
       "name": "NeILF++",
@@ -48795,6 +48826,30 @@
       "summary": "公式モデルカードでは、総パラメータ15B・活性化パラメータ2.5Bの疎MoE型テキスト生成モデルと説明され、ローカル端末での一般作業、コーディング、ツール利用、複雑な推論を用途として挙げています。ハイブリッド思考モード、長文脈、単一ターンでの並列複数ツール呼び出し、複数ターンのエージェント作業にも対応すると開発者は説明"
     },
     {
+      "name": "MiniMax-M3.1-Flash",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "model": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "license": "other",
+      "downloads": 63358,
+      "likes": 601,
+      "created": "2026-10-17",
+      "updated": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は13モデル中12モデルが動作したと報告していますが、どのモデルが動作したかは投稿文では特定できず、MiniMax-M3.1-Flashの動作可否は不明です。必要VRAMや投稿環境での性能も確認できていません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:10:13.121901+00:00",
+      "path": "models/agent-framework/minimaxai-minimax-m3.1-flash.md",
+      "summary": "MiniMax公式モデルカードでは、テキスト・画像・動画を入力し、テキストを出力するマルチモーダルMoEモデルと説明されています。コーディング、エージェント型ワークフロー、コンピューター操作、サイバーセキュリティ用途を挙げています。総パラメーター数は約428B、トークンあたりの活性化パラメーターは23B、コンテキスト長"
+    },
+    {
       "name": "Muse",
       "genre": "agent-framework",
       "url": "https://muse.ai/",
@@ -50914,6 +50969,24 @@
       "path": "articles/2026-12-09-author-ai-helps-doctors-develop-personalized-radiotherapy-plans-for-cervical-cancer.md"
     },
     {
+      "name": "AI in Blender — Build and Edit 3D Game Assets from Chat",
+      "genre": "article",
+      "url": "https://ai-game.dev/blog/ai-blender-3d-assets-from-chat",
+      "published": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の宝箱作成・編集例は著者によるデモ報告で、独立した再現確認はない。記事記載の操作や結果の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132064589030576464"
+      ],
+      "fetched_at": "2026-12-27T01:04:33.128670+00:00",
+      "path": "articles/2026-10-26-author-ai-in-blender-build-and-edit-3d-game-assets-from-chat.md"
+    },
+    {
       "name": "AI is dramatically accelerating AI research right now",
       "genre": "article",
       "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
@@ -52465,6 +52538,24 @@
       "path": "articles/2026-12-17-author-api-5-gemini-tasks-notebook-0-e582d1d04c6449c2.md"
     },
     {
+      "name": "ARTEMIS でAIエージェントによるAndroid端末の操作を試す",
+      "genre": "article",
+      "url": "https://note.com/npaka/n/n59b51850dde4",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のGemini以外のAPIキー利用可否とモデル切り替え条件は、今回確認した公式READMEでは詳細を確認できていない。記事に記載された手順の実用性・再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:15:43.492742+00:00",
+      "path": "articles/2026-12-24-author-artemis-ai-android.md"
+    },
+    {
       "name": "ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage",
       "genre": "article",
       "url": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/",
@@ -53697,6 +53788,24 @@
       ],
       "fetched_at": "2026-12-19T22:12:03.369129+00:00",
       "path": "articles/2026-08-14-author-anthropic-risk-report-august-2026.md"
+    },
+    {
+      "name": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する分析や試算はClaudeによる未完成の研究ノートに基づく。AnthropicのREADMEもノートを未整理の作業中資料として「現状のまま、保証なし」で提示しており、記載内容の実用性・再現性や安全性は独立に確認していない。暗号が破られたことを示す資料ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:19:02.401361+00:00",
+      "path": "articles/2026-12-24-author-anthropic-claude-222-zcash.md"
     },
     {
       "name": "AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化",
@@ -57306,6 +57415,24 @@
       "path": "articles/2026-11-15-author-chatgpt.md"
     },
     {
+      "name": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenAI公式ヘルプは有料ChatGPTプランでWeb・デスクトップ利用可能、利用上限あり、APIでは未提供と説明している。記事の「Goプラン以上」という記載と公式ヘルプのプラン表現には差があるため、具体的な対象プランは公式ヘルプ上で確認できた範囲に限定。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:17:55.287310+00:00",
+      "path": "articles/2026-12-24-author-chatgpt-codex-ai-bgm.md"
+    },
+    {
       "name": "ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/pcuser/spv/2612/21/news074.html",
@@ -58355,6 +58482,24 @@
       ],
       "fetched_at": "2026-12-21T21:04:02.545466+00:00",
       "path": "articles/2026-12-14-author-claude-chatgpt-gemini-1-oss-t3-code-ai.md"
+    },
+    {
+      "name": "Claude・Codex・Seedanceで2D手描き風アニメを作る手順",
+      "genre": "article",
+      "url": "https://x.com/EianLu/status/2116433797017436333",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は確認できた範囲で作者の説明・手順として掲載。記事に記された品質や費用面の効果、各サービスの現行仕様、手順の実用性・再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132079364661768278"
+      ],
+      "fetched_at": "2026-12-27T01:09:58.902417+00:00",
+      "path": "articles/2026-11-03-author-claude-codex-seedance-2d.md"
     },
     {
       "name": "Claude账号封禁个案：作者称3天损失6个账号",
@@ -72983,6 +73128,24 @@
       "path": "articles/2026-12-08-author-nano-banana-3-brings-precise-creative-control-to-your-images.md"
     },
     {
+      "name": "Nano Banana 3で全景画像を作ってビューアーで見る手順",
+      "genre": "article",
+      "url": "https://x.com/ivy432hz/status/2131072347524481435",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の説明に基づく手順と作品例で、生成結果やビューアーの実用性・再現性は独立確認していない。作者自身も21:9画像ではビューアー表示時に上下が歪むと述べている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132090669732925515"
+      ],
+      "fetched_at": "2026-12-27T01:07:37.114646+00:00",
+      "path": "articles/2026-12-10-author-nano-banana-3.md"
+    },
+    {
       "name": "Nano Banana 3とAIエージェントでLive2D風モデルを作る手順",
       "genre": "article",
       "url": "https://x.com/SushiNFTart/status/2133526342532817001",
@@ -86468,6 +86631,24 @@
       "path": "articles/2026-11-28-author-ai.md"
     },
     {
+      "name": "コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践",
+      "genre": "article",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261224",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された成果・所要時間・検出件数は著者の報告で、独立した実測としては確認していない。取り組みはPOC段階であり、本番環境で未構築の検証も含まれる。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:17:00.121780+00:00",
+      "path": "articles/2026-12-24-author-ai-ai.md"
+    },
+    {
       "name": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ",
       "genre": "article",
       "url": "https://www.neweconomy.jp/posts/637129",
@@ -86502,6 +86683,24 @@
       ],
       "fetched_at": "2026-12-25T10:47:13.025190+00:00",
       "path": "articles/2026-11-16-author-wordpress-30-web.md"
+    },
+    {
+      "name": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提案内容は記事がアルトマン氏の投稿について報じたもので、独立した実施・効果の検証ではない。記事はAIの賢さの測定方法が示されていないと記している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:17:31.829083+00:00",
+      "path": "articles/2026-12-24-author-ceo-ai.md"
     },
     {
       "name": "ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較",
@@ -90856,6 +91055,24 @@
       "path": "articles/2026-10-19-author-knowledge-tracing.md"
     },
     {
+      "name": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは",
+      "genre": "article",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "採用見送りと時間短縮効果に関する情報は、記事および参照先がPoliceAIディレクターの説明として報じた内容。試用した警察組織、計測方法、時間の数値は公開記事から確認できず、独立した実測結果としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:19:16.786246+00:00",
+      "path": "articles/2026-12-24-author-ai-29750073d8983a0b.md"
+    },
+    {
       "name": "蒸気機関車の3Dシーンを4つのAIワークフローで比較",
       "genre": "article",
       "url": "https://x.com/Lummox_eth/status/2119364713930690712",
@@ -91528,6 +91745,22 @@
       ],
       "fetched_at": "2026-12-26T03:33:27.238263+00:00",
       "path": "articles/2026-11-20-author-tco.md"
+    },
+    {
+      "name": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:16:07.289504+00:00",
+      "path": "articles/2026-12-24-author-mac-ai-hover.md"
     },
     {
       "name": "驯服视频 Agent：一张图捏出可量产的 AI 女主",
@@ -125406,6 +125639,30 @@
       "summary": "配布ページは、Flintをコードベースの調査、バグ修正、機能実装、テスト作成を想定するMoE言語モデルと説明している。テキスト入出力、reasoning、複数ターンのツール利用をサポートすると記載。これらはモデルカードの説明であり、この登録での独立動作確認ではない。"
     },
     {
+      "name": "GLM-5.3",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/zai-org/GLM-5.3",
+      "model": "zai-org/GLM-5.3",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記事のRTX 5060 Ti 16GB×2環境での検証対象は、GLM-5.3ではなく別モデルのリストです。記事の速度・VRAM等の実測値をGLM-5.3の結果として扱わないでください。",
+      "downloads": 681150,
+      "likes": 2668,
+      "created": "2026-08-25",
+      "updated": "2026-10-14",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:13:20Z",
+      "path": "models/coding-agent/zai-org-glm-5.3.md",
+      "summary": "テキスト生成を行うオープンウェイトモデル。モデルカードでは複雑なコーディングや長期タスク向けの性能を説明し、複数のベンチマーク結果を掲載しています。これらの性能説明・数値は提供者による報告です。"
+    },
+    {
       "name": "GLM-5.4",
       "genre": "coding-agent",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
@@ -125713,6 +125970,28 @@
       ],
       "fetched_at": "2026-12-23T12:23:01.864325+00:00",
       "path": "articles/2025-10-14-author-just-talk-to-it-the-no-bs-way-of-agentic-engineering.md"
+    },
+    {
+      "name": "Kimi K2.7 Code",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+      "model": "moonshotai/Kimi-K2.7-Code",
+      "license": "other",
+      "downloads": 60178,
+      "likes": 1418,
+      "created": "2026-06-11",
+      "updated": "2026-06-15",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:12:52Z",
+      "path": "models/coding-agent/moonshotai-kimi-k2.7-code.md",
+      "summary": "Moonshot AIは本モデルをコーディング向けのエージェントモデルと説明している。モデルカードには画像入力を含む利用例があり、公式APIの動画入力例も掲載されている。動画入力は、公式カードによれば第三者提供のvLLM/SGLang環境では未対応で、公式APIのみの実験的機能。"
     },
     {
       "repo": "CMaintz/leash",
@@ -126222,6 +126501,30 @@
       "fetched_at": "2026-12-25T23:32:52Z",
       "path": "models/coding-agent/gokaygokay-qwen-9b-shader.md",
       "summary": "英語でシーンを記述し、GLSL ES 3.00のアニメーション付きWebGL2フラグメントシェーダーを生成する。出力コードを確認・編集し、ローカルのviewerで実行できる。"
+    },
+    {
+      "name": "Qwen3-Coder-Next",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+      "model": "Qwen/Qwen3-Coder-Next",
+      "license": "apache-2.0",
+      "downloads": 353578,
+      "likes": 1786,
+      "created": "2026-01-30",
+      "updated": "2026-02-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 5060 Ti 16GB×2・RAM 64GBでの速度・メモリ使用量は記事投稿者による簡易測定で、独立した再現確認はありません。別環境での実用性・再現性は未確認です。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:04:06.641650+00:00",
+      "path": "models/coding-agent/qwen-qwen3-coder-next.md",
+      "summary": "Qwen公式は、コーディングエージェントとローカル開発向けのオープンウェイト言語モデルと説明しています。全80Bパラメータのうち活性化パラメータは3Bで、公式カード記載のネイティブコンテキスト長は262,144トークンです。ツール呼び出しや複数のCLI・IDEとの連携例も掲載されています。"
     },
     {
       "name": "Qwen3-Coder-Next-GGUF",
@@ -150235,6 +150538,30 @@
       "summary": "ButterFly AI Labsによる実験的な約150Mパラメータのテキスト画像生成モデル。DiT-B/2とFlow Matchingを採用し、Flan-T5-baseでテキストを条件付け、SD 1.5のVAEで画像を復号する。配布コードには256×256・512×512の生成設定とGradio UIがある。"
     },
     {
+      "name": "FLUX 3 Image Klein",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+      "model": "black-forest-labs/flux-3-image-klein",
+      "license": "other",
+      "downloads": 129323,
+      "likes": 1425,
+      "created": "2026-10-13",
+      "updated": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU・生成時間・出力品質の数値は記事の投稿者による自己報告。画像比較は各モデル1枚で、独立実測や再現性は確認していない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:05:56.973189+00:00",
+      "path": "models/image-gen/black-forest-labs-flux-3-image-klein.md",
+      "summary": "配布元のモデルカードによると、テキストからの画像生成、指示による画像編集、最大10枚の参照画像を使った合成、プロンプト中のバウンディングボックスによるレイアウト指定に対応。記事では、ComfyUIで黒板の日本語を含む画像を生成した所見が報告されている。"
+    },
+    {
       "name": "FLUX.2 Klein 4B 2×2 Sprite Sheet LoRA",
       "genre": "image-gen",
       "url": "https://huggingface.co/fal/flux-2-klein-4b-spritesheet-lora",
@@ -170986,6 +171313,37 @@
       "summary": "YAMLでゲーム経済モデルやメカニクスマップを記述し、ローカルWebアプリでグラフとして確認できる。READMEによると、フィードバックループ、ボトルネック、サブシステム間の結合、未接続の相互作用候補などを分析できる。経済モデルのステップ実行・一括実行や、モンテカルロシミュレーション、境界値探索、戦略の組み合わせの検査"
     },
     {
+      "name": "Brainμ MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/BAAI-Brain-Inspired-Group/brainmu-mcp",
+      "repo": "BAAI-Brain-Inspired-Group/brainmu-mcp",
+      "license": "Apache-2.0",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 1087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能説明および合成データでの検証例は、独立した実機検証を示すものではありません。新規記録の処理には別途モデルのダウンロードが必要で、データセットや例示録音には各自のライセンス・帰属条件が適用されます。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/wquguru/status/2136754814436663660"
+      ],
+      "fetched_at": "2026-12-27T01:14:58.214767+00:00",
+      "path": "entries/mcp-server/baai-brain-inspired-group-brainmu-mcp.md",
+      "summary": "Brainμ MCPは神経科学研究向けのMCPサーバーです。AIエージェントをBrainTokenモデルとBrainRosettaデータプラットフォームに接続し、自然言語で神経データを解析したり仮説を調べたりする用途を説明しています。神経記録を離散トークンや連続表現に変換し、イベントログ・行動・動画の観測を試行に対応付"
+    },
+    {
       "name": "PULSE8.ai Cortex",
       "genre": "mcp-server",
       "url": "https://github.com/synpulse8-opensource/pulse8-ai-cortex-knowledge-vault",
@@ -184726,6 +185084,30 @@
       "summary": "DeepSeek V4.1 Flash 1214を基にした、編集済みGGUFモデルをローカル推論に使うための配布物。配布ページでは6種類のビルドを案内し、1ビルドにつき対応する7シャードを揃えて先頭シャードを開くよう説明している。"
     },
     {
+      "name": "DeepSeek-V4-Flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の報告ではDeepSeek V4 Flashは動作しなかった。公式資料はモデルを284Bパラメータ、混合FP4/FP8、コンテキスト長1Mと説明しているが、当該GPU構成での実行可否や必要メモリ量は未確認。",
+      "downloads": 493763,
+      "likes": 2381,
+      "created": "2026-04-22",
+      "updated": "2026-06-22",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:04:44.064132+00:00",
+      "path": "models/model-serving/deepseek-ai-deepseek-v4-flash.md",
+      "summary": "テキスト生成用のMixture-of-Experts言語モデル。公式モデルカードでは総パラメータ数284B、活性化パラメータ13B、コンテキスト長1M、MoE専門家パラメータFP4・その他の多くをFP8とする混合精度と説明されている。Transformers、vLLM、SGLangからの利用例が掲載されている。"
+    },
+    {
       "name": "DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/Synchopate/DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF",
@@ -184796,6 +185178,30 @@
       "fetched_at": "2026-12-15T07:29:01.905004+00:00",
       "path": "models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md",
       "summary": "GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "license": "mit",
+      "downloads": 828343,
+      "likes": 5243,
+      "created": "2026-09-10",
+      "updated": "2026-10-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文にある5060 Ti 16GB×2・RAM 64GBでの実行報告は「1TBの部」のモデル群に関するもので、4TBの部に挙げられたDeepSeek V4.1 Flashの動作を確認した報告ではない。このモデルの同環境での動作条件・速度は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:09:28Z",
+      "path": "models/model-serving/deepseek-ai-deepseek-v4.1-flash.md",
+      "summary": "公式モデルカードでは、画像とテキストを入力し、テキストを生成するマルチモーダルMoEモデルと説明されています。コンテキスト長は最大100万トークンと記載されています。"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1017 GGUF（Unsloth）",
@@ -185087,6 +185493,30 @@
       ],
       "fetched_at": "2026-12-26T09:50:42.290435+00:00",
       "path": "articles/2026-12-25-author-from-31-to-200-tok-s-muse-glimmer-1.5-30b-qat-int4-on-one-intel-arc-pro-b70.md"
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "model": "zai-org/GLM-5.3-Flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記事では GLM-5.3-Flash の当該環境での動作結果を確認できない。公式カードは Transformers・vLLM・SGLang 等の利用例を示すが、RTX 5060 Ti 16GB×2での実行可否・速度は未確認。公式説明の性能比較・効果は提供者の主張。",
+      "downloads": 2426843,
+      "likes": 3349,
+      "created": "2026-08-25",
+      "updated": "2026-10-15",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:10:55.351443+00:00",
+      "path": "models/model-serving/zai-org-glm-5.3-flash.md",
+      "summary": "公式モデルカードは、GLM-5.3-Flashを320B総パラメータ・18Bアクティブパラメータのネイティブマルチモーダルモデルとして紹介し、画像とテキストを含む入力例を掲載。Transformers、vLLM、SGLangなどでローカル推論する手順も案内している。モデル提供者はGLM-5.2とのベンチマーク・実運用比"
     },
     {
       "name": "GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）",
@@ -247970,6 +248400,37 @@
       "summary": "READMEでは、Gmailのメールを「返信が必要」「更新情報」「プロモーション」「営業」「スパム」の5分類に振り分け、緊急度を1〜5で付けるアプリと説明されている。Jevの分類結果と確率を保存し、利用者の修正は元の判定と分けて保存するとのこと。メール取得にはgmail.readonlyスコープを使い、分類・修正データ"
     },
     {
+      "name": "SubGraft",
+      "genre": "other",
+      "url": "https://github.com/Fallensakura715/Sub-Graft",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Clash、sing-box、Xray、Loon、Shadowrocketへの個別対応は添付READMEで確認できず、未確認。",
+      "repo": "Fallensakura715/Sub-Graft",
+      "stars": 110,
+      "forks": 24,
+      "open_issues": 1,
+      "size_kb": 3053,
+      "language": "JavaScript",
+      "created": "2026-12-01",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 72,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132088001790632243"
+      ],
+      "fetched_at": "2026-12-27T01:05:29.922525+00:00",
+      "path": "entries/other/fallensakura715-sub-graft.md",
+      "summary": "プロキシ設定を作成・保存・同期する可視化パネル。複数クライアント向けの設定サブスクリプションリンクを提供するとREADMEに記載されている。"
+    },
+    {
       "name": "ACCORD",
       "genre": "other",
       "url": "https://github.com/be2rlab/ACCORD",
@@ -262358,6 +262819,30 @@
       "summary": "NVIDIAの説明では、分類ではクラス確率、回帰では999個の分位点を予測する表形式データ向けモデル。数値・カテゴリ特徴量を持つ単一テーブルのラベル付き行をコンテキストとして、同じテーブルの未ラベル行を推論する。タスク固有の学習や調整なしに予測する方式とされる。"
     },
     {
+      "name": "NVIDIA Nemotron 3 Ultra 550B-A55B BF16",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "model": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "license": "other",
+      "downloads": 230539,
+      "likes": 442,
+      "created": "2026-06-03",
+      "updated": "2026-08-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードの最低GPU要件は8x GB200/B200/GB300/B300、16x H100、または8x H200です。元投稿のRTX 5060 Ti 16GB×2・RAM 64GBでの実行可否や性能は、公式資料では確認できません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:10:37Z",
+      "path": "models/other/nvidia-nvidia-nemotron-3-ultra-550b-a55b-bf16.md",
+      "summary": "NVIDIAのモデルカードは、複雑なエージェント処理、長文脈分析、コード・数学・科学に関する推論、会話、ツール利用向けのテキスト生成モデルと説明しています。入力と出力はいずれもテキストです。これらは提供元の説明であり、個別環境での性能を保証しません。"
+    },
+    {
       "name": "NVIDIA Nemotron 3.5 Bolt E2B 2GB",
       "genre": "other",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
@@ -263278,6 +263763,28 @@
       "fetched_at": "2026-12-15T08:27:02Z",
       "path": "models/other/kiyo1130-qwen3.8-27b-qsa-heretic-gguf.md",
       "summary": "Qwen3.8-27B-QSAをHereticで処理したモデルのGGUF量子化版。モデルカードの説明ではHereticは拒否挙動を対象としており、同じ入力でも親モデルと異なる応答を返すことがある。v2はTrial #100のBF16チェックポイントから独立に量子化した版で、Q6_K、Q4_K_M、IQ4_XS、NVFP"
+    },
+    {
+      "name": "Qwen3.8-Flash-Next",
+      "genre": "other",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "model": "Qwen/Qwen3.8-Flash-Next",
+      "license": "other",
+      "downloads": 175251,
+      "likes": 7552,
+      "created": "2026-08-24",
+      "updated": "2026-11-07",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:12:03Z",
+      "path": "models/other/qwen-qwen3.8-flash-next.md",
+      "summary": "Qwen公式モデルカードによると、テキスト入出力に加えてVision Encoderを備える因果言語モデル。Transformersの画像・テキスト入力例が掲載され、vLLM、SGLang、TokenSpeedなどの推論環境との互換性が記載されている。長文脈処理、エージェント用途、画像を含む入力に関する機能説明とベンチ"
     },
     {
       "name": "Qwen3.8-Flash-Next GSQ-RCO IQ3_S — uncensored, layers 6–41",
@@ -279834,6 +280341,30 @@
       "summary": "英語・中国語の音声合成に対応するとモデルカードに記載。参照音声と正確な文字起こしを使うvoice clone、自然言語の指示から声を設計するvoice design、参照話者の声を保ちながら話し方を指示するvoice direction、テキスト内の記法による発声イベント、ストリーミング生成を案内している。速度・品質に"
     },
     {
+      "name": "Chatterbox",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/ResembleAI/chatterbox",
+      "model": "ResembleAI/chatterbox",
+      "license": "mit",
+      "downloads": 4564927,
+      "likes": 1992,
+      "created": "2025-04-24",
+      "updated": "2026-06-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による一括導入・動作報告は独立検証ではない。モデル単独のVRAM使用量や速度は公式資料で確認できない。公式READMEは2026年8月時点で研究終了・保守終了と記載。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:09:43Z",
+      "path": "models/tts-audio/resembleai-chatterbox.md",
+      "summary": "テキストから音声を生成する英語向けTTSモデル。公式モデルページには音声プロンプトを指定した生成例もある。多言語版は別モデルで、公式READMEにMultilingual V3の対応言語が記載されている。"
+    },
+    {
       "name": "Chotu-TTS v0.3",
       "genre": "tts-audio",
       "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
@@ -280735,6 +281266,30 @@
       "fetched_at": "2026-12-20T19:34:29Z",
       "path": "models/tts-audio/kittenml-kitten-tts-2.md",
       "summary": "公式モデルカードは、テキストから24 kHz音声を生成する1.7Bパラメータの音声言語モデルと説明している。内蔵音声または5〜30秒の単一話者音声を参照して生成できる。感情タグ、発声イベントタグ、三重括弧による強調にも対応すると説明されている。表現制御はベータで、効果は音声と文によって異なり、保証されない。"
+    },
+    {
+      "name": "Kokoro-82M",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "model": "hexgrad/Kokoro-82M",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の速度・VRAM・音声内容は投稿者の単一環境での報告。複数条件での独立検証ではなく、投稿者自身も合成音声の聴感確認をしていないと記載。公式の対応言語一覧は音声の存在を示すもので、品質は言語や音声で差があり得ると公式資料が注意している。",
+      "downloads": 13900526,
+      "likes": 7615,
+      "created": "2024-12-26",
+      "updated": "2025-04-10",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085758005809258"
+      ],
+      "fetched_at": "2026-12-27T01:07:18.963914+00:00",
+      "path": "models/tts-audio/hexgrad-kokoro-82m.md",
+      "summary": "82MパラメータのオープンウェイトTTSモデル。記事では日本語音声を生成し、作者はKokoro 0.9.4、声 jf_alpha、lang_code='j' で7.6秒の音声を生成したと報告している。"
     },
     {
       "name": "LARA-Gen",
@@ -297940,6 +298495,24 @@
       "fetched_at": "2026-11-08T04:58:00Z",
       "path": "links/video-gen/higgsfield.ai-higgsfield-genjutsu.md",
       "summary": "撮影済みの実写動画の動き・カメラ・タイミングをそのまま残し、演じている人物や周囲の世界だけを差し替える動画ツール。AIインフルエンサーの「実写の動きに顔だけ載せる」工程を担う。"
+    },
+    {
+      "name": "Higgsfield映画祭『Fukushima』の制作工程とSeedance 2.5 Editによる部分修正",
+      "genre": "video-gen",
+      "url": "https://x.com/Arminn_Ai/status/2127881608040415627",
+      "published": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "工程の具体例と制作規模は記事作者の記述で、独立した実測ではない。Seedance 2.5 Editで同じ結果を再現できるかは未確認。記事は有料パートナーシップと表示されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132079376531636240"
+      ],
+      "fetched_at": "2026-12-27T01:07:08.253468+00:00",
+      "path": "articles/2026-12-01-author-higgsfield-fukushima-seedance-2.5-edit.md"
     },
     {
       "name": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
