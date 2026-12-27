@@ -1,5 +1,5 @@
 {
-  "count": 12638,
+  "count": 12651,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53014,6 +53014,42 @@
       ]
     },
     {
+      "name": "ZhiMing（知命）",
+      "genre": "agent-framework",
+      "url": "https://github.com/stanGSA/ZhiMing",
+      "repo": "stanGSA/ZhiMing",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事実の検証や幻覚の抑制に関する効果はREADMEでの作者の説明であり、独立した実測結果は確認していません。占術の解釈・予測の正確性を示す根拠もREADMEからは確認できません。",
+      "stars": 258,
+      "forks": 47,
+      "open_issues": 3,
+      "size_kb": 20313,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 13,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137193533656477880"
+      ],
+      "fetched_at": "2026-12-27T20:46:57.532801+00:00",
+      "path": "entries/agent-framework/stangsa-zhiming.md",
+      "summary": "READMEによると、Tarot、Liu Yao、西洋占星術、八字、姓名学、夢解釈、日運の決定論的プラグインを備えるPython製LLMエージェント基盤です。singleモードと、最大5人の専門エージェントを並列に使うmultiモードが説明されています。MCPサーバーとしても利用でき、READMEは10個の決定論的な計",
+      "purposes": [
+        "agent-framework",
+        "mcp-server",
+        "language"
+      ]
+    },
+    {
       "name": "Hermes Life OS",
       "genre": "agent-framework",
       "url": "https://github.com/Lethe044/hermes-life-os",
@@ -58116,6 +58152,41 @@
       "summary": "Piの親エージェントから作業を委譲し、tmux、Zellij、Herdr、WezTerm、cmux、kittyなどで実際の子Piセッションを監視・接続・継続できます。再利用可能なワークフロー、バックグラウンド委譲、並列実行やパイプライン、ワークフローの状態表示・キャンセル機能もREADMEに説明されています。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "procgen-kit",
+      "genre": "agent-framework",
+      "url": "https://github.com/wrong-nebula/procgen-kit",
+      "repo": "wrong-nebula/procgen-kit",
+      "stars": 30,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 6212,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131245088734896247"
+      ],
+      "fetched_at": "2026-12-27T20:41:04.232743+00:00",
+      "path": "entries/agent-framework/wrong-nebula-procgen-kit.md",
+      "summary": "言語モデルがPythonのkit builderを作成し、C++20コアがパラメトリックなジオメトリグラフに変換して検査・レンダリングする構成です。READMEでは、閉じたmanifoldメッシュ、制御値の範囲、パーツ間の接触、衝突などの検査を説明しています。エージェントループには編集・プレビュー・検査のツールがあり、",
+      "purposes": [
+        "agent-framework",
+        "language"
       ]
     },
     {
@@ -81425,6 +81496,27 @@
       ]
     },
     {
+      "name": "GPT-6.2 SolのTerminal-Bench 4.0評価を紹介する投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2123189576424673522",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「mediumでClaude Opus 5.5とGemini 4 Hydrogenを上回る」「GPT-6.1から大幅向上」「コスト据え置き」という評価は投稿者の紹介内容。確認したVals AIのTerminal-Bench 4.0資料には別設定を含む結果や手法の記載があるが、この投稿で述べるmedium設定の比較結果および料金比較とは条件を揃えて照合できていない。独立検証済みの結論としては扱わない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131252697403888088"
+      ],
+      "fetched_at": "2026-12-27T20:36:22.041515+00:00",
+      "path": "articles/2026-11-18-author-gpt-6.2-sol-terminal-bench-4.0.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "GPT-6.2 System Card",
       "genre": "article",
       "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
@@ -95322,6 +95414,27 @@
         "agent",
         "model-serving",
         "security"
+      ]
+    },
+    {
+      "name": "NVIDIA、オープン モデルで企業と産業の最前線を切り拓く",
+      "genre": "article",
+      "url": "https://blogs.nvidia.co.jp/blog/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるGated DeltaNet、Sparse Attention、拡散型モデル、Lightningの100B/5B構成は、確認した記事本文では裏付けられない。記事が述べる「最大5倍のスループット」はNVIDIAの発表内容であり、独立実測としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131260751893701014"
+      ],
+      "fetched_at": "2026-12-27T20:36:28.203639+00:00",
+      "path": "articles/2026-12-03-author-nvidia.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -119597,6 +119710,27 @@
       ]
     },
     {
+      "name": "画面外熬夜玩 GTA 6，画面里督促主角健身早睡：我用本地开源 AI，给自己搭了套现实版健康面板",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125062803132502016",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の実行結果・画面・性能評価は著者の報告で、独立実測ではない。確認した公式READMEには記事記載のバージョン1.6.2や語彙件数と異なる現行記述があるため、記事掲載時点の結果として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FiniYang/status/2125067759424098600"
+      ],
+      "fetched_at": "2026-12-27T20:39:12.048830+00:00",
+      "path": "articles/2026-11-24-author-gta-6-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "百度Q3财报：营收308亿元，AI云基础设施收入增长94%",
       "genre": "article",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxpwx1129259.shtml",
@@ -125478,6 +125612,40 @@
         "image-gen",
         "rag",
         "learning"
+      ]
+    },
+    {
+      "name": "GitDiagram",
+      "genre": "coding-agent",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "repo": "ahmedkhaleel2004/gitdiagram",
+      "license": "MIT",
+      "stars": 20736,
+      "language": "TypeScript",
+      "created": "2024-12-15",
+      "updated": "2026-12-26",
+      "forks": 1569,
+      "open_issues": 66,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 75807,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。生成図の正確性は保証されず、依存関係の一部が省略されたり誤った接続が描かれたりする場合があるとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131272883397857716"
+      ],
+      "fetched_at": "2026-12-27T20:42:27.923999+00:00",
+      "path": "entries/coding-agent/ahmedkhaleel2004-gitdiagram.md",
+      "summary": "公開・非公開のGitHubリポジトリから、主要部分と接続を示すインタラクティブな構成図、短い説明文を生成する。リポジトリによっては約1分のナレーション付き動画も利用できる。図のコンポーネントから関連ファイルやディレクトリへ移動でき、PNG出力やMermaidソースのコピーに対応。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -135430,6 +135598,41 @@
       "summary": "公式READMEはRust開発向けのClaude Codeプラグインとして、Domain → Design → Mechanicsの3層メタ認知フレームワーク、Cargo.tomlの依存関係からの動的なSkills生成、Rustの最新バージョンやcrate情報の取得、FinTech・ML・Cloud-Native・Io",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "learn-from-materials",
+      "genre": "coding-agent",
+      "url": "https://github.com/dmoshehun-prog/learn-from-materials",
+      "repo": "dmoshehun-prog/learn-from-materials",
+      "license": "MIT",
+      "stars": 1707,
+      "language": "Python",
+      "created": "2026-09-08",
+      "updated": "2026-10-19",
+      "forks": 163,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 22604,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131244584638259693"
+      ],
+      "fetched_at": "2026-12-27T20:41:57.277005+00:00",
+      "path": "entries/coding-agent/dmoshehun-prog-learn-from-materials.md",
+      "summary": "書籍、PDF、スライド、Word文書、Webページ、複数素材を処理し、.learnkb/知識ベース、自己完結型の対話HTMLページ、同じ内容データから派生するMarkdownを生成する。Quick OverviewとSystematic Studyの2つの学習深度があり、PDFページ、PPTスライド、EPUB章単位の出",
+      "purposes": [
+        "coding-agent",
+        "documents",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
@@ -217356,6 +217559,40 @@
       ]
     },
     {
+      "name": "Cloudflare MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "repo": "cloudflare/mcp-server-cloudflare",
+      "license": "Apache-2.0",
+      "stars": 4558,
+      "language": "TypeScript",
+      "created": "2024-11-27",
+      "updated": "2026-12-21",
+      "forks": 597,
+      "open_issues": 68,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 20,
+      "size_kb": 5419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「20 MCP servers」や各サーバーの機能説明は、このリポジトリのREADMEでは確認できません。このリポジトリが説明するのはCloudflare向けサーバー群で、複数の旧サーバーはdeprecatedとされています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131276901343740025"
+      ],
+      "fetched_at": "2026-12-27T20:35:35.077261+00:00",
+      "path": "entries/mcp-server/cloudflare-mcp-server-cloudflare.md",
+      "summary": "Cloudflareの製品領域ごとのMCPサーバーをMCPクライアントに接続し、アカウント設定の読み取り、情報処理、データに基づく提案や変更を行えるとREADMEは説明しています。用途に応じて、広いAPIアクセス向けのCloudflare API MCP Serverと、特定製品向けの型付きツールを提供するドメイン別サ",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Excel MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/haris-musa/excel-mcp-server",
@@ -227328,6 +227565,29 @@
       "summary": "READMEによると、list_dealsでカテゴリ・店舗・割引率などから特売を閲覧できる。search_dealsはキーワード検索、get_dealは個別案件の詳細と有効・期限切れの状態、get_site_statsは掲載件数・店舗・更新情報を取得する。MCP Apps対応クライアントではカード表示、非対応クライアン",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Stripe MCP",
+      "genre": "mcp-server",
+      "url": "https://docs.stripe.com/mcp",
+      "pricing": "unknown",
+      "pricing_detail": "MCPサーバー自体の料金はこの資料に記載なし。Stripe APIの利用料金についてもこのページでは確認できない。",
+      "signup_required": "StripeアカウントへのOAuth認証、またはAgent API keyが必要。Claude Codeでは接続後に/mcpからOAuth認証できる。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131276901343740025"
+      ],
+      "fetched_at": "2026-12-27T20:34:59Z",
+      "path": "links/mcp-server/docs.stripe.com-stripe-mcp.md",
+      "summary": "AIエージェントをStripe APIおよびStripeのドキュメント・サポート記事検索に接続する公式MCPサーバー。",
+      "purposes": [
+        "mcp-server",
+        "agent"
       ]
     },
     {
@@ -247264,6 +247524,36 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-qwen4_fast",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/chenwainuo/Qwen4-35B-A3B-qwen4_fast",
+      "model": "chenwainuo/Qwen4-35B-A3B-qwen4_fast",
+      "license": "apache-2.0",
+      "downloads": 46579,
+      "likes": 31,
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度・長文脈の数値は配布者が記載した測定結果で、独立には確認していない。環境やハードウェアによって結果が異なる可能性がある。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131249920032272390"
+      ],
+      "fetched_at": "2026-12-27T20:41:20Z",
+      "path": "models/model-serving/chenwainuo-qwen4-35b-a3b-qwen4_fast.md",
+      "summary": "Qwen4-35B-A3Bをローカル環境で動かすための事前パッケージ済み重みを配布。モデルカードにはCUDAおよびApple Silicon向けMetal 3.1の推論エンジン、ブラウザチャットUI、OpenAI互換APIの利用方法が掲載されている。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "web-ui",
+        "assistant"
       ]
     },
     {
@@ -295498,6 +295788,41 @@
       ]
     },
     {
+      "name": "StradaOS",
+      "genre": "other",
+      "url": "https://github.com/lordnordic-debug/StradaOS",
+      "repo": "lordnordic-debug/StradaOS",
+      "license": "GPL-3.0",
+      "stars": 1492,
+      "language": "Java",
+      "created": "2026-11-04",
+      "updated": "2026-12-27",
+      "forks": 179,
+      "open_issues": 52,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2627347,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはGPL-3.0と表示されているが、添付内容にLICENSE本文は含まれないため、ライセンス条項の詳細は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137189507439247482"
+      ],
+      "fetched_at": "2026-12-27T20:46:47.350870+00:00",
+      "path": "entries/other/lordnordic-debug-stradaos.md",
+      "summary": "Android車載画面向けのホーム画面アプリ。READMEは、OpenStreetMapの国別地図をダウンロードしてオフライン利用できるナビゲーション、音声案内・代替ルート・3D表示・再計算、OBD-II ELM327経由のエンジン情報表示、音楽操作、GPS速度計、テーマ、設定バックアップを挙げている。StradaOS",
+      "purposes": [
+        "3d-motion",
+        "ops"
+      ]
+    },
+    {
       "name": "Sakuga VFX",
       "genre": "other",
       "url": "https://github.com/finktheartist/sakuga-vfx",
@@ -312423,6 +312748,41 @@
       ]
     },
     {
+      "name": "Live2D Studio",
+      "genre": "other",
+      "url": "https://github.com/dijia9723/live2d-studio",
+      "repo": "dijia9723/live2d-studio",
+      "license": "unknown",
+      "stars": 332,
+      "language": "Go",
+      "created": "2026-11-17",
+      "updated": "2026-12-17",
+      "forks": 70,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 133420,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提示内容が途中で切れているため、見えていない箇所の依存関係や実行条件、ライセンス条件は確認できない。機能説明はREADME記載に基づき、独立した動作確認ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131237541223297312"
+      ],
+      "fetched_at": "2026-12-27T20:49:04.755602+00:00",
+      "path": "entries/other/dijia9723-live2d-studio.md",
+      "summary": "Live2Dモデルの表示、マウストラッキング、カメラ動作トラッキング、表情・モーション、背景切り替えに対応。キャラクター設定や記憶、チャット、履歴、カメラ、ライブモードをまとめたワークベンチを備える。テキストチャットはOpenAI Chat Completions互換APIとストリーミングに対応し、ローカルOllama",
+      "purposes": [
+        "model-serving",
+        "integration"
+      ]
+    },
+    {
       "name": "nanoemoji",
       "genre": "other",
       "url": "https://github.com/googlefonts/nanoemoji",
@@ -321024,6 +321384,41 @@
       "purposes": [
         "graphics",
         "system"
+      ]
+    },
+    {
+      "name": "Frostwind",
+      "genre": "other",
+      "url": "https://github.com/trinity-works/frostwind",
+      "repo": "trinity-works/frostwind",
+      "license": "MIT",
+      "stars": 96,
+      "language": "JavaScript",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 2370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125076944438100466"
+      ],
+      "fetched_at": "2026-12-27T20:47:30.192533+00:00",
+      "path": "entries/other/trinity-works-frostwind.md",
+      "summary": "READMEでは、自然・生命・文化・制作・アートディレクションの明示的なモデルから、決定的で検査可能なピクセルアートのゲーム世界を生成すると説明している。地形は解析的フィールドから問い合わせ、スプライトは色ではなく材質・法線・オクルージョン・厚みを保持する。ワールドモデル、スプライト合成、配置、GPU合成、量子化の5段",
+      "purposes": [
+        "model-serving",
+        "graphics"
       ]
     },
     {
