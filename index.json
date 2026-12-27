@@ -1,5 +1,5 @@
 {
-  "count": 12218,
+  "count": 12243,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51611,6 +51611,40 @@
       ]
     },
     {
+      "name": "Hermes Teammates",
+      "genre": "agent-framework",
+      "url": "https://github.com/100yenadmin/hermes-teammates",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると2026年12月25日にメンテナンスを終了し、最終版は1.8.0。Hermes 0.21.4〜1.2向けで、Hermes 1.3以降ではteammate呼び出しが停止後も待ち続ける場合があると記載されている。実用性や再現性は独立確認していない。",
+      "repo": "100yenadmin/hermes-teammates",
+      "stars": 217,
+      "forks": 4,
+      "open_issues": 1,
+      "size_kb": 7611,
+      "language": "Python",
+      "created": "2026-10-05",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131600013708980392"
+      ],
+      "fetched_at": "2026-12-27T14:20:18.224321+00:00",
+      "path": "entries/agent-framework/100yenadmin-hermes-teammates.md",
+      "summary": "Hermes Agentに名前・役割・指示・ツールセットを設定したteammateのロスターを追加する。READMEでは、teammateへの割り当て、実行中の確認・誘導・停止、実行結果の記録、以前の結果を引き継いだフォローアップ、KanbanカードをReviewへ送る流れを説明している。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "EduGraph",
       "genre": "agent-framework",
       "url": "https://github.com/OpenRaiser/EduGraph",
@@ -60709,6 +60743,28 @@
       ]
     },
     {
+      "name": "X-Scientist: 創薬向け再帰的自己改善エージェントAIプラットフォーム",
+      "genre": "agent-framework",
+      "url": "https://www.xaira.com/news/x-scientist-recursive-self-improving-agentic-ai-platform",
+      "published": "2026-10-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値や実験結果はXairaによる報告で、この記事とは別の独立検証は確認していない。一般利用者が再現できる公開実装・データ・詳細手順も記事からは確認できず、実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:25:00.689625+00:00",
+      "path": "articles/2026-10-21-author-x-scientist-ai.md",
+      "purposes": [
+        "agent-framework",
+        "science"
+      ]
+    },
+    {
       "name": "laiaric-open",
       "genre": "agent-framework",
       "url": "https://huggingface.co/xeditai/laiaric-open",
@@ -64958,6 +65014,27 @@
       ],
       "fetched_at": "2026-12-25T05:16:57.137345+00:00",
       "path": "articles/2026-12-17-author-ai-ds-930.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AMARO v2.0：生体分子複合体の動力学向け統一粗視化ニューラルネットワークポテンシャル",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.37606",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文はarXivのプレプリントで、査読済み論文としての確認はできていない。記載された性能は著者らの評価結果であり、独立した実測・再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:24:09.153419+00:00",
+      "path": "articles/2026-10-27-author-amaro-v2.0.md",
       "purposes": [
         "unclassified"
       ]
@@ -69851,6 +69928,28 @@
       ]
     },
     {
+      "name": "CIDER: Causal Diffusion for Extreme Super-Resolution in Interactive Games",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26963",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の性能値は著者らの実験報告であり、独立した再現確認ではない。約13 FPSはNVIDIA RTX Pro 6000 Blackwell GPUでの超解像処理時間に基づく理論値で、低解像度入力のレイトレーシング時間を含まない。本文ではゲーム別LoRA適応が未見ゲームへの拡張性を制限すると説明されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124883671895171470"
+      ],
+      "fetched_at": "2026-12-27T14:25:58.759557+00:00",
+      "path": "articles/2026-11-20-author-cider-causal-diffusion-for-extreme-super-resolution-in-interactive-games.md",
+      "purposes": [
+        "model-design",
+        "image-gen"
+      ]
+    },
+    {
       "name": "CLO Virtual Fashion releases Marvelous Designer 2026.2",
       "genre": "article",
       "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/",
@@ -72668,6 +72767,27 @@
       ]
     },
     {
+      "name": "Claudeを用いた創薬開発の初期事例と技術報告",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値や成果はAnthropicおよび協力企業が記事内で報告した内容で、独立検証済みの結果とは確認できない。記事は研究が初期段階で、主に前臨床と説明している。個々の成果の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:22:37.639786+00:00",
+      "path": "articles/2026-10-27-author-claude.md",
+      "purposes": [
+        "science"
+      ]
+    },
+    {
       "name": "Claudeを管理役、DeepSeekを実装役にした動画制作の報告",
       "genre": "article",
       "url": "https://x.com/Iampuranthapa/status/2120210216457543974",
@@ -73353,6 +73473,27 @@
       "path": "articles/2026-10-22-author-cola2-co-adaptive-hierarchical-language-modeling-with-continuous-semantic-compre.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Collective-Variable Stein Variational Gradient Descent for Free Energy Surface Exploration",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.27429",
+      "published": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレプリントで、記載された検証・サンプリング効率は著者らの報告であり、独立した実機評価は確認していない。実用上の適用範囲は本文で示されたテスト（最大4 CV、トリペプチドはペアごとの射影比較）に限られ、より高次元での実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:24:01.163012+00:00",
+      "path": "articles/2026-10-20-author-collective-variable-stein-variational-gradient-descent-for-free-energy-surface-e.md",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -74187,6 +74328,27 @@
       "purposes": [
         "3d-motion",
         "training"
+      ]
+    },
+    {
+      "name": "Curriculum Learning for Generative Flexible Docking",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.28145",
+      "published": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者によるベンチマーク報告です。独立した再現確認はしていません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:23:58.002878+00:00",
+      "path": "articles/2026-10-20-author-curriculum-learning-for-generative-flexible-docking.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -78358,6 +78520,28 @@
       "path": "articles/2026-12-23-author-glm-5.4-uncensored.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "genre": "article",
+      "url": "https://z.ai/blog/glm-5.4",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・速度・比較結果はZ.aiによる報告で、独立評価や実機での再現は未確認。30Bモデルの比較結果をGLM-5.4本体の独立評価として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/reactthreefiber/status/2124874953350656345"
+      ],
+      "fetched_at": "2026-12-27T14:33:17.429453+00:00",
+      "path": "articles/2026-11-23-author-glm-5.4-toward-generalized-coding-with-our-first-loop-transformer.md",
+      "purposes": [
+        "model-design",
+        "3d-motion"
       ]
     },
     {
@@ -83680,6 +83864,27 @@
       ]
     },
     {
+      "name": "Iambic、IAM1363のESMO 2026更新臨床データを発表",
+      "genre": "article",
+      "url": "https://www.iambic.ai/post/iambic-presents-updated-iam1363-clinical-data-at-esmo-2026",
+      "published": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "臨床結果は企業発表による早期試験データであり、データカットオフは2026-08-31。記事は少数例の結果が継続中の試験で変わる可能性と、後続試験の結果を予測しない可能性を明記している。独立した査読済み検証はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:22:59.823304+00:00",
+      "path": "articles/2026-10-26-author-iambic-iam1363-esmo-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Ibai Abad Waited Years to Make The Child of the Sea",
       "genre": "article",
       "url": "https://www.thedaringcreatives.com/creator-stories/ibai-abad-child-of-the-sea-ai-animated-short/",
@@ -88129,6 +88334,28 @@
       "path": "articles/2026-02-24-author-minar-mechanistic-interpretability-for-neural-algorithmic-reasoning.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MLIPDiff: 機械学習原子間ポテンシャルで拡散モデルを誘導する構造ベース薬物設計",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.33315",
+      "published": "2026-10-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は著者らによる計算ベンチマークの報告で、独立した再現や実験的な薬効を確認したものではない。入力された週報本文にはこの論文の記載が見当たらず、投稿本文と対象論文の対応は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:23:52.847520+00:00",
+      "path": "articles/2026-10-23-author-mlipdiff.md",
+      "purposes": [
+        "model-design",
+        "training"
       ]
     },
     {
@@ -94736,6 +94963,28 @@
       ]
     },
     {
+      "name": "PHENOMSによる分子動力学シミュレーションの水素結合ネットワーク解析",
+      "genre": "article",
+      "url": "https://doi.org/10.64898/2026.10.26.761768",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度比較やHDX-MS保護パターンとの対応は著者らが記事内で報告した結果で、独立検証ではない。実行環境や入力データにより再現性・実用性が変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:25:22.776513+00:00",
+      "path": "articles/2026-10-30-author-phenoms.md",
+      "purposes": [
+        "network",
+        "science"
+      ]
+    },
+    {
       "name": "PHP 8 ChangeLog",
       "genre": "article",
       "url": "https://www.php.net/ChangeLog-8.php",
@@ -94754,6 +95003,28 @@
       "path": "articles/2026-12-17-author-php-8-changelog.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "PIFT：ペプチド由来の相互作用パターンを小分子設計へ移す拡散・フローマッチング誘導法",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.41322",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の評価は計算実験に基づく報告であり、湿式実験や臨床での有効性は確認されていません。プレプリントで、独立した再現確認も未確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:24:32.411514+00:00",
+      "path": "articles/2026-10-30-author-pift.md",
+      "purposes": [
+        "3d-motion",
+        "science"
       ]
     },
     {
@@ -98379,6 +98650,27 @@
       ],
       "fetched_at": "2026-12-21T17:31:07.188658+00:00",
       "path": "articles/2026-12-18-author-sae-locked-lora-edit-specific-sparse-feature-gradient-routing-for-low-interferen.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SAP、AIネイティブ企業計画プラットフォームPigmentの買収に向け独占交渉",
+      "genre": "article",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "買収は発表時点で協議中の計画で、Pigmentの従業員代表との協議や規制当局の承認などが条件。実際の成立や記事内で述べられた製品効果は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mikogen/status/2135631814999916882"
+      ],
+      "fetched_at": "2026-12-27T14:22:14.162781+00:00",
+      "path": "articles/2026-12-22-author-sap-ai-pigment.md",
       "purposes": [
         "unclassified"
       ]
@@ -107262,6 +107554,27 @@
       ]
     },
     {
+      "name": "Z.aiのGLM-5.4が28層を2回実行するLoop Transformerを採用",
+      "genre": "article",
+      "url": "https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GLM-5.4自体のベンチマークスコアは記事で未公表とされている。2T〜3T級モデル相当という評価、速度、30Bモデルの改善値はZ.aiの主張であり、独立評価は確認できていない。公式技術ブログは記事からリンクされているが、本文を取得できず、記事の詳細な技術説明との独立照合はできなかった。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/reactthreefiber/status/2124874953350656345"
+      ],
+      "fetched_at": "2026-12-27T14:33:23.189964+00:00",
+      "path": "articles/2026-11-23-author-z.ai-glm-5.4-28-2-loop-transformer.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions",
       "genre": "article",
       "url": "https://arxiv.org/html/2611.25389v1",
@@ -107302,6 +107615,27 @@
       "purposes": [
         "model-serving",
         "training"
+      ]
+    },
+    {
+      "name": "Zhipu rolls out GLM-5.4 with vision and million-token context",
+      "genre": "article",
+      "url": "https://technode.com/2026/11/23/zhipu-rolls-out-glm-5-4-with-vision-and-million-token-context/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点では、Z.aiの詳しい技術解説、パラメータ数、ベンチマーク結果は公表されていないと記事が記載。記事中の提供状況は公開時点の報道であり、現在の利用条件は別途確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/reactthreefiber/status/2124874953350656345"
+      ],
+      "fetched_at": "2026-12-27T14:33:45.922372+00:00",
+      "path": "articles/2026-11-23-author-zhipu-rolls-out-glm-5.4-with-vision-and-million-token-context.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -108108,6 +108442,27 @@
       "path": "articles/2026-11-20-author-making-neurons-by-hand.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "micro1 acquires OpenHands",
+      "genre": "article",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "買収の完了状況や、記事に記載された利用者数・ダウンロード数、製品効果は独立に確認していない。記事では買収合意とmicro1側の構想・主張として記載されている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mikogen/status/2135631814999916882"
+      ],
+      "fetched_at": "2026-12-27T14:23:16.549816+00:00",
+      "path": "articles/2026-12-21-author-micro1-acquires-openhands.md",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -113897,6 +114252,27 @@
       "path": "articles/2026-12-25-author-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "日立製作所とSakana AIのサイバーセキュリティ・ソブリンAI戦略的アライアンス",
+      "genre": "article",
+      "url": "https://sakana.ai/hitachi-sakanaai/#English",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "脆弱性対応の高度化やAIの安全性向上は発表者が述べる目標であり、独立した有効性評価はこの資料では確認できない。Sakana Sawaraの小規模モデルは2027年春公開予定とされており、公開・提供条件は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2131537288031256844"
+      ],
+      "fetched_at": "2026-12-27T14:31:57.601371+00:00",
+      "path": "articles/2026-12-11-author-sakana-ai-ai.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -123008,6 +123384,40 @@
       ]
     },
     {
+      "name": "45+ Claude Code Tips: From Basics to Advanced",
+      "genre": "coding-agent",
+      "url": "https://github.com/ykdojo/claude-code-tips",
+      "repo": "ykdojo/claude-code-tips",
+      "license": "unknown",
+      "stars": 10469,
+      "language": "HTML",
+      "created": "2025-11-28",
+      "updated": "2026-09-25",
+      "forks": 832,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 27349,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124892731080335384"
+      ],
+      "fetched_at": "2026-12-27T14:33:31.737634+00:00",
+      "path": "entries/coding-agent/ykdojo-claude-code-tips.md",
+      "summary": "Claude Codeの使い方や作業フローのtipsをまとめている。READMEでは45件以上を掲げ、モデル、作業ディレクトリ、Gitブランチ、未コミットファイル数、originとの同期状況、トークン使用量などを表示するカスタムステータスラインを紹介している。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "SoduWork",
       "genre": "coding-agent",
       "url": "https://github.com/mdiri-ai/SoduWork",
@@ -131246,6 +131656,40 @@
       "last_release_at": "",
       "path": "entries/coding-agent/openai-php2shell-checker.md",
       "summary": "URLモードは管理対象サイトがHTTPヘッダーで公開するPHP版数を読み取り、OK、POTENTIALLY VULNERABLE、UNKNOWNのいずれかを返す。JSON出力にも対応する。攻撃用のリクエストは送信しない。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Hermes Plan Mode",
+      "genre": "coding-agent",
+      "url": "https://github.com/100yenadmin/hermes-plan-mode",
+      "repo": "100yenadmin/hermes-plan-mode",
+      "license": "MIT",
+      "stars": 1460,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-12-25",
+      "forks": 15,
+      "open_issues": 23,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 8478,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131600013708980392"
+      ],
+      "fetched_at": "2026-12-27T14:20:03.782368+00:00",
+      "path": "entries/coding-agent/100yenadmin-hermes-plan-mode.md",
+      "summary": "Hermes Agentにプランモードを追加し、読み取り中心の調査と計画作成の後、承認を受けて同じターン内に実装へ進む。READMEによると、承認カードで自動編集許可、ファイル編集ごとの確認、計画継続を選べる。計画ファイルはMarkdownで<cwd>/.hermes/plansに保存され、進捗をtodoリストやカード",
       "purposes": [
         "coding-agent"
       ]
@@ -140896,6 +141340,40 @@
         "security",
         "network",
         "assistant"
+      ]
+    },
+    {
+      "name": "mote",
+      "genre": "coding-agent",
+      "url": "https://github.com/slavingia/mote",
+      "repo": "slavingia/mote",
+      "license": "MIT",
+      "stars": 246,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-24",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2861,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「No permissions」と説明し、すべてのコマンドを実行するとしている。実行環境の制限はmote外で設定する必要がある。投稿の「標準ライブラリだけ」「Python 3.10以上」「初期導入」の説明はREADMEと一致する。費用・時間・トークン比較はREADME記載の作者ベンチマークであり、独立検証値ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sumika45379/status/2131526953295655190"
+      ],
+      "fetched_at": "2026-12-27T14:33:48.643793+00:00",
+      "path": "entries/coding-agent/slavingia-mote.md",
+      "summary": "モデルが回答またはツール呼び出しを行い、回答が完了するまでツール結果を戻して処理を続けるエージェント。bashでシェルコマンド、readでファイルや画像の読み取り、editでファイル編集、mcpでコネクターを呼び出す。記憶とスキルはホーム内のMarkdownファイルとして保持し、mote recallとgrepで必要な",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -204957,6 +205435,30 @@
       "fetched_at": "2026-11-10T03:00:10Z",
       "path": "links/link-service/claude.com-claude-duet.md",
       "summary": "業務上対応が必要な項目の通知と、依頼作業のバックグラウンド処理。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Claude Holiday 2026 usage promotion",
+      "genre": "link-service",
+      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "pricing": "freemium",
+      "pricing_detail": "期間限定でPro、Max、Ultra、Team、seat-based Enterpriseの利用量が通常の半分として計上され、利用枠が実質2倍。FreeプランとAPI利用は対象外。キャンペーンは2026年12月21日11:00 PTから2027年1月3日16:00 PTまで。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キャンペーンは2027年1月3日16:00 PTに終了予定。投稿記載の終了日（1月4日）とは異なる。適用にはプラン種別とアカウントまたは組織の作成日時などの条件がある。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/feie05/status/2137146977615786152"
+      ],
+      "fetched_at": "2026-12-27T14:21:59Z",
+      "path": "links/link-service/support.claude.com-claude-holiday-2026-usage-promotion.md",
+      "summary": "Claudeの対象有料プラン利用者向けに、期間限定で利用枠の消費を半分にする公式キャンペーン。",
       "purposes": [
         "unclassified"
       ]
@@ -291828,6 +292330,42 @@
       ]
     },
     {
+      "name": "OpenFold3-preview",
+      "genre": "other",
+      "url": "https://github.com/aqlaboratory/openfold-3",
+      "repo": "aqlaboratory/openfold-3",
+      "license": "Apache-2.0",
+      "stars": 951,
+      "language": "Python",
+      "created": "2025-10-21",
+      "updated": "2026-12-23",
+      "forks": 198,
+      "open_issues": 80,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 122398,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはOpenFold3-previewを研究プレビューと位置付け、最終版は開発中としている。OpenBind-0はOpenFold3 >=0.5.0の既定パラメータで、preview2の重みは旧版が必要。README中のベンチマーク性能はプロジェクト側の報告であり、独立検証として扱っていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:25:46.851832+00:00",
+      "path": "entries/other/aqlaboratory-openfold-3.md",
+      "summary": "標準・非標準のタンパク質、RNA、DNA鎖および小分子の構造予測に対応する。ColabFoldサーバーまたはJackHMMER / hhblitsを使うMSA生成、タンパク質単量体向け構造テンプレート、複数GPUに分散する予測、メモリ制約のあるGPU向け設定、学習データ処理とモデル学習の機能をREADMEで案内している",
+      "purposes": [
+        "training",
+        "data",
+        "science"
+      ]
+    },
+    {
       "name": "NSGo",
       "genre": "other",
       "url": "https://github.com/nsgo-dev/nsgo",
@@ -324190,6 +324728,40 @@
       ]
     },
     {
+      "name": "CVSVGD",
+      "genre": "other",
+      "url": "https://github.com/ZhangGroup-MITChemistry/CVSVGD",
+      "repo": "ZhangGroup-MITChemistry/CVSVGD",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-11-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 34,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力された投稿抜粋はAI創薬週報で、CVSVGDとの関連を確認できない。READMEに記載された内容は確認したが、投稿とこのリポジトリの関係は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:24:38.698291+00:00",
+      "path": "entries/other/zhanggroup-mitchemistry-cvsvgd.md",
+      "summary": "CV空間でSVGDを実行し、Parslを使ってmean-force samplingを並列化する。READMEにはOpenMM向けの設定・利用例と、解析的なdouble-well toy model、alanine dipeptide、alanine tripeptideの例が挙げられている。",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "CellGemma E4B",
       "genre": "other",
       "url": "https://huggingface.co/google/cellgemma-e4b",
@@ -326666,6 +327238,41 @@
       "summary": "Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "ML vs FEP:タンパク質–リガンド結合親和性予測の比較",
+      "genre": "other",
+      "url": "https://github.com/rinikerlab/ML_vs_FEP",
+      "repo": "rinikerlab/ML_vs_FEP",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "created": "2026-10-22",
+      "updated": "2026-10-31",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 87325,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスの実際の条件は、添付READMEではETH_LICENSE.txtとPYCOMSIA_LICENSE.txtへの参照のみで本文を確認できないため不明。README記載の評価内容・結果はリポジトリ作者の説明であり、独立実測として確認したものではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:25:55.324405+00:00",
+      "path": "entries/other/rinikerlab-ml_vs_fep.md",
+      "summary": "READMEによると、2D特徴量、3D特徴量、3D QSARなど複数の機械学習手法とFEP計算を比較し、メタ学習器のアンサンブルも評価するワークフローと結果を扱います。相対結合自由エネルギー（ΔΔG）・絶対結合自由エネルギー（ΔG）の比較結果や個別予測の配置先も示されています。",
+      "purposes": [
+        "science",
+        "3d-motion"
       ]
     },
     {
@@ -346945,6 +347552,42 @@
       "purposes": [
         "tts-audio",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Hermes Talk",
+      "genre": "tts-audio",
+      "url": "https://github.com/TheSmokeDev/hermes-talk",
+      "repo": "TheSmokeDev/hermes-talk",
+      "license": "MIT",
+      "stars": 223,
+      "language": "Python",
+      "created": "2026-08-02",
+      "updated": "2026-12-14",
+      "forks": 41,
+      "open_issues": 15,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 12982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131600013708980392"
+      ],
+      "fetched_at": "2026-12-27T14:20:12.174453+00:00",
+      "path": "entries/tts-audio/thesmokedev-hermes-talk.md",
+      "summary": "Hermes Agentに双方向の音声対話を追加するプラグイン。ターミナル、Discord音声チャンネル、Hermes dashboardのTalkタブ、Hermes Desktopで利用でき、話している途中で応答を遮って発話できるとREADMEに記載されています。Hermes Agentのツールを使い、長い作業をバッ",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "system"
       ]
     },
     {
