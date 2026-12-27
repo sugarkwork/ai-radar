@@ -1,5 +1,5 @@
 {
-  "count": 12070,
+  "count": 12111,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13645,6 +13645,39 @@
         "3d-motion",
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "Open Scenes",
+      "genre": "3d-motion",
+      "url": "https://github.com/egeozin/open-scenes",
+      "repo": "egeozin/open-scenes",
+      "license": "MIT",
+      "stars": 285,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 38,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 3986,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:35:38.480172+00:00",
+      "path": "entries/3d-motion/egeozin-open-scenes.md",
+      "summary": "READMEによると、1枚の画像からブラウザーで操作できる3Dシーンを構築し、追加した3Dオブジェクトや照明、天候などを動かせる。工程として、MoGe-2による深度とカメラ内部パラメーターの推定、Blenderでの3Dプロキシ作成、WebGPUでの描画・シミュレーションを説明している。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -27444,6 +27477,42 @@
       ]
     },
     {
+      "name": "Paper Pop-up for Godot",
+      "genre": "3d-motion",
+      "url": "https://github.com/solshark/godot-paper-popup",
+      "repo": "solshark/godot-paper-popup",
+      "license": "MIT",
+      "stars": 3,
+      "language": "GDScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 13122,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付内容は「The heaviest settings are the 8192 di」で途切れており、続きの制約は確認できない。README記載ではGodot 4.7.2のエディタで再生済み、エクスポート済みビルドは未テスト。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131599928279576757"
+      ],
+      "fetched_at": "2026-12-27T12:37:30.683186+00:00",
+      "path": "entries/3d-motion/solshark-godot-paper-popup.md",
+      "summary": "READMEによると、画像のアルファ輪郭から厚みのあるカードメッシュを生成し、紙面上で折り上げるポップアップブック風の3D表現を作れる。カードの切断面、紙の繊維、紙の反射を想定したライティング、チルトシフト風のぼかし、色調補正を含む。デモには暖色の紙ライティングとノワール照明の切替、実用灯のシーケンス、折りたたみ操作が",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "writing"
+      ]
+    },
+    {
       "name": "Particle Studio",
       "genre": "3d-motion",
       "url": "https://github.com/TheIrumStudio/particle-studio",
@@ -37884,6 +37953,39 @@
       "purposes": [
         "agent-framework",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Corsair",
+      "genre": "agent-framework",
+      "url": "https://github.com/corsairdev/corsair",
+      "repo": "corsairdev/corsair",
+      "license": "Apache-2.0",
+      "stars": 15529,
+      "language": "TypeScript",
+      "created": "2025-10-14",
+      "updated": "2026-12-27",
+      "forks": 763,
+      "open_issues": 358,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 722637,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2136893525623255267"
+      ],
+      "fetched_at": "2026-12-27T12:41:14.995236+00:00",
+      "path": "entries/agent-framework/corsairdev-corsair.md",
+      "summary": "サードパーティAPIとの連携を共通の構文で扱う統合レイヤーを提供する。READMEでは、エージェント、バックエンドサービス、顧客向けダッシュボードで使えるREST API基盤のプラットフォームと説明されている。連携アダプターはパッケージとして追加する構成と投稿者は述べているが、README本文ではパッケージ構成の詳細ま",
+      "purposes": [
+        "agent-framework",
+        "data"
       ]
     },
     {
@@ -53636,6 +53738,42 @@
       ]
     },
     {
+      "name": "AmpUp Memory",
+      "genre": "agent-framework",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "repo": "A79-ai/ampup-memory",
+      "license": "Apache-2.0",
+      "stars": 75,
+      "language": "Rust",
+      "created": "2026-11-10",
+      "updated": "2026-12-27",
+      "forks": 12,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 79479,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク結果や性能上の効果はプロジェクト作者の報告であり、独立検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131593887168766198"
+      ],
+      "fetched_at": "2026-12-27T12:45:55.103779+00:00",
+      "path": "entries/agent-framework/a79-ai-ampup-memory.md",
+      "summary": "AIエージェントやアプリで、ユーザーごとの情報をセッションをまたいで保存・検索する。過去の実行結果から助言を学ぶ機能、出典付きの事実検索、Studio UIをREADMEで紹介している。READMEにある性能値は作者によるベンチマーク報告。",
+      "purposes": [
+        "agent-framework",
+        "eval",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Awesome Muse Connectors",
       "genre": "agent-framework",
       "url": "https://github.com/Anil-matcha/awesome-muse-connectors",
@@ -60675,6 +60813,27 @@
       "purposes": [
         "agent",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "10 years: From a landmark paper to one million AI eye screenings",
+      "genre": "article",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はGoogle Research側の説明・報告であり、記載された性能や導入効果を独立に検証したものではない。モデルはパートナーにライセンスされ、実際の利用には各地域の規制承認や運用条件が関係する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:09.836422+00:00",
+      "path": "articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -73840,6 +73999,27 @@
       ]
     },
     {
+      "name": "DWPサービス復旧に関する議会宛て書簡",
+      "genre": "article",
+      "url": "https://committees.parliament.uk/publications/56186/documents/316833/default/",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃がAIツールによって可能になったという説明は、書簡に記載された政府側の説明であり、この資料単独では独立に検証されていない。調査は継続中とされている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:24.688477+00:00",
+      "path": "articles/2026-12-02-author-dwp.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Daniel Zambriniの「動画からプレイ可能なゲームへ」ワークフロー",
       "genre": "article",
       "url": "https://x.com/DanielZambrini/status/2135886080750637205",
@@ -75433,6 +75613,48 @@
       ]
     },
     {
+      "name": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/spring-financial",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "費用58%減、成約率15%増、平均3日での資金提供などの数値はElevenLabsが掲載したSpring Financialの顧客事例・報告であり、独立検証された測定結果ではない。比較条件や算出方法の詳細は記事内で確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:05.932488+00:00",
+      "path": "articles/2026-12-10-author-elevenagents-helps-spring-financial-give-customers-a-path-to-building-credit-at.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
+      "name": "ElevenLabs、AIで復元した声による『Impact Album, Volume 1』を発表",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/impact-album",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作経緯や技術の効果はElevenLabsおよび記事中の関係者による説明で、独立した検証結果ではない。利用条件や再現手順を示す記事ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:20.371402+00:00",
+      "path": "articles/2026-12-11-author-elevenlabs-ai-impact-album-volume-1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "genre": "article",
       "url": "https://hexagonmath.org/2612.02490v1",
@@ -75648,6 +75870,25 @@
       "path": "articles/2025-10-16-author-equipping-agents-for-the-real-world-with-agent-skills.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Ericsson AI RAN: live and delivering tangible benefits in multiple regions",
+      "genre": "article",
+      "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:43:29.553247+00:00",
+      "path": "articles/2026-12-11-author-ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -80997,6 +81238,27 @@
       "path": "articles/2026-11-13-author-how-ai-is-opening-a-window-to-a-1-000-year-old-world.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/acorn-insurance",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入内容と初夜の数値はElevenLabsの記事に記載された事業者側の報告で、独立した検証は確認できていない。記事には再現可能な構築手順や設定値は記載されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:12.528944+00:00",
+      "path": "articles/2026-12-10-author-how-acorn-insurance-put-an-ai-agent-on-the-overnight-shift-in-eight-weeks.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -94562,6 +94824,27 @@
       ]
     },
     {
+      "name": "Practical lessons in the global scaling of clinical AI: from one hospital to over a million patients screened",
+      "genre": "article",
+      "url": "https://www.nature.com/articles/s41591-026-04643-9",
+      "published": "2026-09-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開プレビューでは具体的な導入手順や各知見の詳細を確認できず、本文は購読制限あり。100万人超のスクリーニングや記事が述べる知見は著者らの説明として扱い、独立実測・一般化可能な効果とはみなさない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:04.368787+00:00",
+      "path": "articles/2026-09-23-author-practical-lessons-in-the-global-scaling-of-clinical-ai-from-one-hospital-to-over.md",
+      "purposes": [
+        "science"
+      ]
+    },
+    {
       "name": "Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2603.16127",
@@ -96569,6 +96852,27 @@
       "path": "articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Reuters: OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "genre": "article",
+      "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "長時間の自律実行や音声・動画理解の性能について、記事はOpenAIの説明を報じている。独立した性能検証を示す記事ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:43:17.683681+00:00",
+      "path": "articles/2026-12-11-author-reuters-openai-unveils-gpt-6.3-astra-as-it-seeks-to-keep-pace-with-anthropic.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -99844,6 +100148,27 @@
       ]
     },
     {
+      "name": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27030",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研究論文に記載された手法・実験結果であり、実用環境での再現性や制作パイプラインへの適用は未確認。Blender用アドオンや汎用配布素材としての提供は確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124853220791185458"
+      ],
+      "fetched_at": "2026-12-27T12:40:38.432292+00:00",
+      "path": "articles/2026-11-20-author-tsir-ray-traced-triangle-splats-for-inverse-rendering.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models",
       "genre": "article",
       "url": "https://test-time-baking.github.io/",
@@ -102437,6 +102762,48 @@
       "path": "articles/2026-08-14-author-twin-playing-an-unknown-game-with-a-test-time-digital-twin.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "TÜBİTAK BİLGEMの大規模言語モデル「BİLGE」紹介記事",
+      "genre": "article",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/cumhurbaskani-erdoganin-yapay-zeka-asistani-bilge-vitrine-cikiyor-949648.html",
+      "published": "2026-06-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点ではBİLGEは一般公開前で、アクセス方法や利用条件も未発表と記載されています。性能比較、コスト、エネルギー効率などの記事中の主張は独立に検証されていません。動画説明の「一部モデルの公開ダウンロード」という記述とは公開状況が異なるため、配布可能性は公式発表で要確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:43:42.604433+00:00",
+      "path": "articles/2026-06-29-author-t-bi-tak-bi-lgem-bi-lge.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
+      "name": "Türkiye'nin Türkçe büyük dil modeli “BİLGE” kullanıma sunuldu",
+      "genre": "article",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの性能、利用可能性、データ保護、用途に関する記述は記事および記事内で引用された関係者の説明であり、独立した動作確認や評価は確認していない。記事は配布ページや実行手順そのものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:43:44.630141+00:00",
+      "path": "articles/2026-12-11-author-t-rkiye-nin-t-rk-e-b-y-k-dil-modeli-bi-lge-kullan-ma-sunuldu.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -109564,6 +109931,27 @@
       ]
     },
     {
+      "name": "メリーランド州の緊急事態宣言：AI関連を含むサイバーインシデントへの対応",
+      "genre": "article",
+      "url": "https://governor.maryland.gov/media/1165",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIを用いた攻撃や被害の実態は命令文中の州側の認定として記載されており、この資料だけでは個々のインシデントやAIの関与を独立に検証できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:43:24.163595+00:00",
+      "path": "articles/2026-12-11-author-ai-9d0e55c31e29fdc7.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "メリーランド州知事室：AI関連サイバーインシデントを受けた非常事態宣言",
       "genre": "article",
       "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
@@ -114444,6 +114832,27 @@
       "purposes": [
         "agent",
         "assistant"
+      ]
+    },
+    {
+      "name": "英国下院でのDWPサイバーインシデント声明と質疑",
+      "genre": "article",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/details",
+      "published": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIツールが攻撃を可能にしたとの記述は、首相の説明を受けた労働・年金相の発言であり、この記録内では独立検証されていない。侵入経路・攻撃者の帰属は調査中。個人情報流出についても「証拠はない」という当時の政府説明で、調査継続中とされている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131653217133985999"
+      ],
+      "fetched_at": "2026-12-27T12:44:40.663965+00:00",
+      "path": "articles/2026-11-30-author-dwp.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -130017,6 +130426,43 @@
       ]
     },
     {
+      "name": "Nano PDF Editor",
+      "genre": "coding-agent",
+      "url": "https://github.com/gavrielc/Nano-PDF",
+      "repo": "gavrielc/Nano-PDF",
+      "license": "MIT",
+      "stars": 1335,
+      "language": "Python",
+      "created": "2025-11-28",
+      "updated": "2025-12-03",
+      "forks": 87,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8509,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Gemini APIキーには課金有効化が必要とREADMEに記載されています。画像生成の結果やOCRの精度は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:36:26.351814+00:00",
+      "path": "entries/coding-agent/gavrielc-nano-pdf.md",
+      "summary": "自然言語の指示でPDFスライドの既存ページを編集し、新しいスライドを追加するCLIです。READMEによると、Gemini 3 Pro Imageでページ画像を生成し、Tesseract OCRで検索可能なテキスト層を復元してPDFへ差し替えます。複数ページの並列処理、スタイル参照ページ、出力解像度の指定に対応すると説",
+      "purposes": [
+        "coding-agent",
+        "documents",
+        "image-gen",
+        "assistant"
+      ]
+    },
+    {
       "name": "EvoSkill",
       "genre": "coding-agent",
       "url": "https://github.com/sentient-agi/EvoSkill",
@@ -134163,6 +134609,40 @@
       ]
     },
     {
+      "name": "Agentic Engineering Language (AEL)",
+      "genre": "coding-agent",
+      "url": "https://github.com/0xff-ai/ael",
+      "repo": "0xff-ai/ael",
+      "license": "Apache-2.0",
+      "stars": 619,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "updated": "2026-12-26",
+      "forks": 39,
+      "open_issues": 42,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5617,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2136909815129739511"
+      ],
+      "fetched_at": "2026-12-27T12:41:17.778318+00:00",
+      "path": "entries/coding-agent/0xff-ai-ael.md",
+      "summary": ".ael/にリポジトリの意図、アーキテクチャ、振る舞い、設計判断を記述し、ファイルglob、ASTシンボル、@ael-labelセクション、テスト検証器でコードと結び付けます。ael checkは仕様と構文木を照合し、境界違反、シグネチャ変更、アンカー欠落、紐付いたテストの変更を報告するとREADMEにあります。ael",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "MDA Open Spec",
       "genre": "coding-agent",
       "url": "https://github.com/sno-ai/mda",
@@ -137936,6 +138416,76 @@
       "purposes": [
         "coding-agent",
         "documents"
+      ]
+    },
+    {
+      "name": "agent-trace (agent-strace)",
+      "genre": "coding-agent",
+      "url": "https://github.com/Siddhant-K-code/agent-trace",
+      "repo": "Siddhant-K-code/agent-trace",
+      "license": "MIT",
+      "stars": 313,
+      "language": "Python",
+      "created": "2026-03-15",
+      "updated": "2026-12-27",
+      "forks": 62,
+      "open_issues": 41,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11529,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はExperimentalと明記し、独自の脅威モデル・対策・テストなしに本番環境のセキュリティ境界として扱わないよう注意している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2137124159792804116"
+      ],
+      "fetched_at": "2026-12-27T12:45:50.050131+00:00",
+      "path": "entries/coding-agent/siddhant-k-code-agent-trace.md",
+      "summary": "コーディングエージェントのセッションをローカルファイルに記録し、記録を読み込んでPR向けのレビュー所見を作成する。healthで記録された内容と取りこぼしを確認し、cognitive-debtでレビューなしにマージされたエージェント作成コードを追跡する。READMEはこれらの処理についてLLM不要と説明している。",
+      "purposes": [
+        "coding-agent",
+        "language"
+      ]
+    },
+    {
+      "name": "AI Skills Collection（design-process）",
+      "genre": "coding-agent",
+      "url": "https://github.com/julianromli/ai-skills",
+      "repo": "julianromli/ai-skills",
+      "license": "unknown",
+      "stars": 312,
+      "language": "Python",
+      "created": "2025-11-29",
+      "updated": "2026-12-21",
+      "forks": 44,
+      "open_issues": 3,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 41,
+      "size_kb": 43941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはdesign-processの概要のみで、投稿にある個別手順や利用条件の詳細までは確認できていない。投稿者の説明として扱い、実用性・再現性は未確認。リポジトリのライセンスは取得済み情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131580045952991316"
+      ],
+      "fetched_at": "2026-12-27T12:47:48.395458+00:00",
+      "path": "entries/coding-agent/julianromli-ai-skills.md",
+      "summary": "READMEでは、design-processを「5-step first-principles AI design process」と説明し、Paper、Wonder、pen.dev、Figma MCP、Figma Console MCPなどのAI canvas toolを対象例として挙げている。投稿者の説明では、利",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
       ]
     },
     {
@@ -144876,6 +145426,41 @@
       ]
     },
     {
+      "name": "Nano Banana ASO",
+      "genre": "coding-agent",
+      "url": "https://github.com/chawlaaditya/NanoBananaASO",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはリポジトリのライセンス、必要な実行環境・依存パッケージの詳細が記載されていません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "chawlaaditya/NanoBananaASO",
+      "stars": 63,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 2816,
+      "language": "Python",
+      "created": "2026-03-29",
+      "updated": "2026-03-31",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:36:25.772830+00:00",
+      "path": "entries/coding-agent/chawlaaditya-nanobananaaso.md",
+      "summary": "アプリのコードベースを調べ、ブランドや訴求点を整理して、Nano Banana Proで一貫性のあるApp Storeスクリーンショットキャンペーンを作るための手順を提供します。レイアウト計画、スタイルアンカーの作成、画像生成、書き出しサイズへの正規化、クロップ確認、レビュー用素材の作成を扱います。",
+      "purposes": [
+        "coding-agent",
+        "image-gen"
+      ]
+    },
+    {
       "name": "ArchLayers",
       "genre": "coding-agent",
       "url": "https://github.com/wei-yuming/archlayers-skill",
@@ -151448,6 +152033,43 @@
       "purposes": [
         "coding-agent",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Agami",
+      "genre": "coding-agent",
+      "url": "https://github.com/Sagar120312/agami",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには60fps、アクセシビリティ、SEO、操作確認などの目標や機能説明があるが、独立した実測結果としては確認していない。",
+      "repo": "Sagar120312/agami",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 601,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131600681543078197"
+      ],
+      "fetched_at": "2026-12-27T12:35:18.117149+00:00",
+      "path": "entries/coding-agent/sagar120312-agami.md",
+      "summary": "READMEによると、UI設計・レビュー・監査を行う agami-ui、Web向けインタラクティブ3Dを扱う agami-3d、アニメーションの計画と実装を扱う agami-motion の3つのスキルを提供する。対象エージェントの例として Claude、Codex、Cursor、Gemini CLI、OpenCode",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "web-ui",
+        "animation"
       ]
     },
     {
@@ -182076,6 +182698,41 @@
       ]
     },
     {
+      "name": "Banana Claude",
+      "genre": "image-gen",
+      "url": "https://github.com/AgriciDaniel/banana-claude",
+      "repo": "AgriciDaniel/banana-claude",
+      "license": "MIT",
+      "stars": 1347,
+      "language": "Python",
+      "created": "2026-03-13",
+      "updated": "2026-12-25",
+      "forks": 292,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 28353,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画像生成・編集は有料のGemini APIを使い、課金が有効なGoogle AIプロジェクトとAPIキーが必要。READMEは出力の一貫性、綴り、形状、権利確認などを保証しないと明記。実機での独立検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:35:55.853247+00:00",
+      "path": "entries/image-gen/agricidaniel-banana-claude.md",
+      "summary": "Claude CodeからGemini画像の生成、編集、継続制作、最大3プロンプト×3モデル経路の比較、出力レビューを行う。READMEによると、Nano Banana 2.1（既定）、Nano Banana 2 Lite、Nano Banana Proを利用し、非推奨のNano Banana 2は512ドラフト用に残",
+      "purposes": [
+        "image-gen",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Nano Banana 3 Pixel Character Craft V3",
       "genre": "image-gen",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
@@ -182211,6 +182868,41 @@
       "summary": "Gemini CLIから画像生成、既存画像の編集、写真の復元を行う拡張です。READMEには、アイコン、シームレスパターン、画像ストーリー、図表の生成コマンドも掲載されています。",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "Image Extender",
+      "genre": "image-gen",
+      "url": "https://github.com/boona13/image-extender",
+      "repo": "boona13/image-extender",
+      "license": "MIT",
+      "stars": 1133,
+      "language": "TypeScript",
+      "created": "2026-05-26",
+      "updated": "2026-05-31",
+      "forks": 140,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1198,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能や品質上の効果は作者による説明です。実用性・再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:35:21.456109+00:00",
+      "path": "entries/image-gen/boona13-image-extender.md",
+      "summary": "公式READMEによると、画像のアウトペイント、テキストからの画像生成、パララックス背景・オートタイル・スプライト・装飾用スプライトの生成に対応する5つの作業スペースがあります。パララックスはSky / Far / Mid / Nearのレイヤーを扱い、プレビューとZIP書き出しを備えると説明されています。タイルは13",
+      "purposes": [
+        "image-gen",
+        "graphics"
       ]
     },
     {
@@ -182627,6 +183319,41 @@
         "image-gen",
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Nano Banana Infinimap",
+      "genre": "image-gen",
+      "url": "https://github.com/seezatnap/nano-banana-infinimap",
+      "repo": "seezatnap/nano-banana-infinimap",
+      "license": "MIT",
+      "stars": 614,
+      "language": "TypeScript",
+      "created": "2025-09-06",
+      "updated": "2025-09-10",
+      "forks": 92,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 83,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的ソフトウェアと明記し、空画像や位置ずれが起きること、再生成が必要な場合があると作者が説明している。生成品質、費用、現在のGemini API利用条件は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:35:41.025052+00:00",
+      "path": "entries/image-gen/seezatnap-nano-banana-infinimap.md",
+      "summary": "READMEによると、Leafletベースの操作画面でマップを移動・拡大し、GoogleのNano Bananaモデルでタイル画像を生成する実験用アプリ。隣接タイルを考慮した生成と、既存タイルとのブレンドを使って連続したマップを作る構成で、生成タイルの再生成・編集・削除にも対応すると説明されている。",
+      "purposes": [
+        "image-gen",
+        "graphics"
       ]
     },
     {
@@ -183329,6 +184056,42 @@
         "image-gen",
         "assets",
         "graphics"
+      ]
+    },
+    {
+      "name": "FalSprite",
+      "genre": "image-gen",
+      "url": "https://github.com/lovisdotio/falsprite",
+      "repo": "lovisdotio/falsprite",
+      "license": "unknown",
+      "stars": 221,
+      "language": "JavaScript",
+      "created": "2026-02-26",
+      "updated": "2026-02-26",
+      "forks": 40,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2216,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIで取得したライセンス情報はunknown。READMEにはMITバッジとMITの記載があるため、実際の配布条件はLICENSEファイルを確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131662840637341999"
+      ],
+      "fetched_at": "2026-12-27T12:35:50.657580+00:00",
+      "path": "entries/image-gen/lovisdotio-falsprite.md",
+      "summary": "READMEでは、キャラクターの説明、グリッドサイズ、アニメーション動作を指定してスプライトシートを生成し、フレーム単位のプレビューやPNG・GIFのダウンロードができると説明されています。参照画像のアップロードにも対応すると記載されています。",
+      "purposes": [
+        "image-gen",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -202364,6 +203127,30 @@
       ]
     },
     {
+      "name": "ElevenAI",
+      "genre": "link-service",
+      "url": "https://elevenlabs.io/elevenai",
+      "pricing": "free",
+      "pricing_detail": "早期アクセス中は無料（fair use適用）。Enterpriseは個別見積もり。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式製品ページはMacとWindows対応と案内する一方、FAQとQuickstartにはApple Silicon Mac・macOS 12以降のみとの記載が残っており、Windowsの対応条件は資料間で一致しない。早期アクセスは順次提供で、利用にはアクセス申請とElevenLabsアカウントが必要。料金は早期アクセス中無料だがfair use適用、上限の詳細は未確認。文字起こし・ディクテーションの90以上の対応言語は公式FAQが示すが、個別言語の一覧は今回確認できず。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131637678063903119"
+      ],
+      "fetched_at": "2026-12-27T12:49:40Z",
+      "path": "links/link-service/elevenlabs.io-elevenai.md",
+      "summary": "ElevenLabsのデスクトップアプリ。会議の文字起こし・ノート作成と、アプリを問わない音声入力を提供し、記録した会議内容を検索して後から質問できる。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "ElevenLabs ElevenCreative 料金ページ",
       "genre": "link-service",
       "url": "https://elevenlabs.io/pricing",
@@ -208556,6 +209343,42 @@
       ]
     },
     {
+      "name": "Panache",
+      "genre": "mcp-server",
+      "url": "https://github.com/SXP-Simon/Panache",
+      "repo": "SXP-Simon/Panache",
+      "license": "AGPL-3.0",
+      "stars": 1193,
+      "language": "Rust",
+      "created": "2026-09-30",
+      "updated": "2026-12-27",
+      "forks": 157,
+      "open_issues": 72,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 411050,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と利用手順は作者による記述。独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124841833721446862"
+      ],
+      "fetched_at": "2026-12-27T12:45:42.288370+00:00",
+      "path": "entries/mcp-server/sxp-simon-panache.md",
+      "summary": "TXT、DOCX、PDF、RTFの取り込みやテキスト入力から、文章、数式、表、フローチャート、回路図を手書き風ページに配置し、PNG、PDF、画像ZIPとして書き出せるとREADMEに記載。用紙テンプレートまたは撮影した紙の写真に合わせた配置、フォント・インク・レイアウトの調整にも対応すると作者は説明しています。Win",
+      "purposes": [
+        "mcp-server",
+        "assets",
+        "documents"
+      ]
+    },
+    {
       "name": "MP Manager",
       "genre": "mcp-server",
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
@@ -209088,6 +209911,43 @@
         "game",
         "development",
         "assistant"
+      ]
+    },
+    {
+      "name": "WeftCut",
+      "genre": "mcp-server",
+      "url": "https://github.com/WeftCut/WeftCut",
+      "repo": "WeftCut/WeftCut",
+      "license": "MIT",
+      "stars": 856,
+      "language": "TypeScript",
+      "created": "2026-05-22",
+      "updated": "2026-12-27",
+      "forks": 112,
+      "open_issues": 28,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 70478,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはv1.0.0前の開発中と説明しています。README後半が入力で途中までのため、依存関係など未提示部分は確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2137050346203820299"
+      ],
+      "fetched_at": "2026-12-27T12:39:03.157511+00:00",
+      "path": "entries/mcp-server/weftcut-weftcut.md",
+      "summary": "動画編集ソフト上のプロジェクトを、ローカルMCPサーバー経由でエージェントから編集できます。READMEはトリミング、キーフレーム、字幕、音声ミキシング、書き出しなどを挙げています。手動編集にも対応すると説明されています。",
+      "purposes": [
+        "mcp-server",
+        "video-gen",
+        "agent",
+        "media"
       ]
     },
     {
@@ -213167,6 +214027,40 @@
       ]
     },
     {
+      "name": "Encrust",
+      "genre": "mcp-server",
+      "url": "https://github.com/vvvlladimir/Encrust",
+      "repo": "vvvlladimir/Encrust",
+      "license": "AGPL-3.0",
+      "stars": 31,
+      "language": "Rust",
+      "created": "2026-10-02",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 15,
+      "commits_30d": 90,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77646,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく登録。印刷品質や検出・自動修正の実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2136979031786676617"
+      ],
+      "fetched_at": "2026-12-27T12:39:04.032252+00:00",
+      "path": "entries/mcp-server/vvvlladimir-encrust.md",
+      "summary": "MSLA/SLA樹脂プリンター用にモデルをスライスし、出力ファイルを読み戻して各層を検査する。READMEでは、島状部、吸盤状部、薄い部分、弱いネックとその層・測定値の確認、島状部へのサポート追加・除去、吸盤状部への穴あけ、造形時間・樹脂量などの算出を説明している。STL・OBJ・3MFの読み込み、モデル修復、中空化、",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Gua",
       "genre": "mcp-server",
       "url": "https://github.com/gua-project/gua",
@@ -213236,6 +214130,40 @@
       "purposes": [
         "mcp-server",
         "agent"
+      ]
+    },
+    {
+      "name": "CADCLAW",
+      "genre": "mcp-server",
+      "url": "https://github.com/sunnyday-technologies/CADCLAW",
+      "repo": "sunnyday-technologies/CADCLAW",
+      "license": "MIT",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-04-18",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 5,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 94469,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋で確認できる範囲では、インストール手順、依存パッケージ、対応OS・実行条件は特定できません。機能や効果は作者の説明であり、独立した実機検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2136962472171176010"
+      ],
+      "fetched_at": "2026-12-27T12:39:31.364775+00:00",
+      "path": "entries/mcp-server/sunnyday-technologies-cadclaw.md",
+      "summary": "作者のREADMEによると、CADCLAWは利用者が作成したSTEP部品を、コネクタフレームやデータムチェーンに基づくアセンブリ仕様から組み立て、設計インベントリ、BOM、レビュー用画像、組立手順を出力します。STEPアセンブリとBOM JSONに対し、部品インベントリ、干渉、隣接、寸法、向き、浮き部品、色・材質、AP",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -213664,6 +214592,39 @@
         "mcp-server",
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Print3D",
+      "genre": "mcp-server",
+      "url": "https://github.com/ThinkArtWork/Print3D",
+      "repo": "ThinkArtWork/Print3D",
+      "license": "MIT",
+      "stars": 20,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2308,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2131602806008418377"
+      ],
+      "fetched_at": "2026-12-27T12:42:15.856613+00:00",
+      "path": "entries/mcp-server/thinkartwork-print3d.md",
+      "summary": "公式READMEによると、Print3DはMCP経由で3Dモデル作成、モデル検査、切片、プリンター制御を行う自托管サービス。build123dによるパラメトリックCAD、Blender bpyスクリプト、既存STL・STEP等の入力、モデルの分割・組み立て確認、印刷可能性のヒューリスティック検査、OrcaSlicer・",
+      "purposes": [
+        "mcp-server",
+        "3d-motion"
       ]
     },
     {
@@ -217228,6 +218189,41 @@
         "model-serving",
         "language",
         "integration"
+      ]
+    },
+    {
+      "name": "AirLLM",
+      "genre": "model-serving",
+      "url": "https://github.com/lyogavin/airllm",
+      "repo": "lyogavin/airllm",
+      "license": "Apache-2.0",
+      "stars": 44654,
+      "language": "Jupyter Notebook",
+      "created": "2023-06-12",
+      "updated": "2026-12-27",
+      "forks": 4626,
+      "open_issues": 172,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは低VRAMでの大規模モデル実行や速度・精度に関する効果を主張していますが、この候補では独立検証していません。必要ディスク容量はモデルごとに異なり、推論前にモデルをレイヤー単位で分割保存するため、十分な空き容量が必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mingzi206/status/2124849485637664928"
+      ],
+      "fetched_at": "2026-12-27T12:41:43.612238+00:00",
+      "path": "entries/model-serving/lyogavin-airllm.md",
+      "summary": "Hugging FaceのモデルIDまたはローカルパスを指定してモデルを読み込み、Transformersに似た方法で推論を実行するPythonパッケージ。READMEにはAutoModelを使い、入力トークンを生成処理に渡して出力をデコードする手順がある。",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -274483,6 +275479,40 @@
       ]
     },
     {
+      "name": "Cloudscape Design System React components",
+      "genre": "other",
+      "url": "https://github.com/cloudscape-design/components",
+      "repo": "cloudscape-design/components",
+      "license": "Apache-2.0",
+      "stars": 2714,
+      "language": "TypeScript",
+      "created": "2022-06-08",
+      "updated": "2026-12-24",
+      "forks": 262,
+      "open_issues": 228,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71683,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「60以上のUIコンポーネント」「30以上の設計規範」「20以上のデモ例」の各件数は、添付READMEでは確認できない。Claude CodeやCodexでの利用例も記載されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131597474804756548"
+      ],
+      "fetched_at": "2026-12-27T12:37:38.687375+00:00",
+      "path": "entries/other/cloudscape-design-components.md",
+      "summary": "Cloudscape Design SystemのReactコンポーネントを利用してWebアプリケーションのUIを実装できる。READMEにはnpmでのインストール例と、Buttonコンポーネントを表示する最小例が掲載されている。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ESP-Drone",
       "genre": "other",
       "url": "https://github.com/espressif/esp-drone",
@@ -278393,6 +279423,40 @@
       ]
     },
     {
+      "name": "Sync-in",
+      "genre": "other",
+      "url": "https://github.com/Sync-in/server",
+      "repo": "Sync-in/server",
+      "license": "AGPL-3.0",
+      "stars": 2065,
+      "language": "TypeScript",
+      "created": "2025-07-13",
+      "updated": "2026-12-25",
+      "forks": 164,
+      "open_issues": 16,
+      "commits_30d": 82,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10731,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131595396631929073"
+      ],
+      "fetched_at": "2026-12-27T12:47:14.713054+00:00",
+      "path": "entries/other/sync-in-server.md",
+      "summary": "公式READMEによると、Sync-inは自己ホスト型のファイル保存・同期・チーム協業プラットフォーム。ドラッグ＆ドロップやファイルプレビューを備えたWeb UI、50以上の言語に対応するインターフェース、OIDC・LDAP・MFAを含む認証、スペース・共有・ゲスト・細かな権限設定、期限・パスワード・アクセス制限付き公",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Obsidian Help",
       "genre": "other",
       "url": "https://github.com/obsidianmd/obsidian-help",
@@ -278456,6 +279520,40 @@
       "fetched_at": "2026-12-03T09:18:39.139473+00:00",
       "path": "entries/other/lilinji-english.md",
       "summary": "試験・学習分野ごとの英語語彙集を.xlsx/.txt形式で参照・利用できるとしている。READMEではIPA発音表記や定義を含む語彙集を掲げ、Anki、Quizlet、RemNote、Eudic向けに利用可能と説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Piko",
+      "genre": "other",
+      "url": "https://github.com/NihilDigit/piko",
+      "repo": "NihilDigit/piko",
+      "license": "AGPL-3.0",
+      "stars": 2025,
+      "language": "Kotlin",
+      "created": "2026-09-18",
+      "updated": "2026-12-23",
+      "forks": 111,
+      "open_issues": 35,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明は公式READMEの記載に基づき、独立した実機検証は未実施です。macOS、Linux、iOS/iPadOSは実験的対応とされています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131580045126963412"
+      ],
+      "fetched_at": "2026-12-27T12:47:41.459706+00:00",
+      "path": "entries/other/nihildigit-piko.md",
+      "summary": "公式READMEによると、磁力・torrent・共有リンクを保存前に解析し、内容をプレビューして選択したり、クラウド上の圧縮ファイルを解凍せずに閲覧したりできます。動画・画像のフィード表示、動画の無劣化切り出し、一括リネーム、重複確認、ローカル索引による検索にも対応すると説明されています。投稿文が挙げるed2k、迅雷リ",
       "purposes": [
         "unclassified"
       ]
@@ -285299,6 +286397,40 @@
       ]
     },
     {
+      "name": "BoxTurtle",
+      "genre": "other",
+      "url": "https://github.com/ArmoredTurtle/BoxTurtle",
+      "repo": "ArmoredTurtle/BoxTurtle",
+      "license": "GPL-3.0",
+      "stars": 1231,
+      "language": "unknown",
+      "created": "2024-10-24",
+      "updated": "2026-12-20",
+      "forks": 91,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 170048,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2137140552214999287"
+      ],
+      "fetched_at": "2026-12-27T12:41:52.799669+00:00",
+      "path": "entries/other/armoredturtle-boxturtle.md",
+      "summary": "Klipperマシン向けのAMS形式自動フィラメント切替器。READMEによると、BoxTurtleの利用にはAFC-Klipper Add-Onが必要。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Media Downloader",
       "genre": "other",
       "url": "https://github.com/pixel-point/media-downloader",
@@ -288021,6 +289153,40 @@
         "3d-motion",
         "development",
         "graphics"
+      ]
+    },
+    {
+      "name": "Hookshot",
+      "genre": "other",
+      "url": "https://github.com/ItsNotRexed/Hookshot",
+      "repo": "ItsNotRexed/Hookshot",
+      "license": "GPL-3.0",
+      "stars": 966,
+      "language": "C++",
+      "created": "2026-11-20",
+      "updated": "2026-12-18",
+      "forks": 59,
+      "open_issues": 28,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 89325,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験的プロジェクト。READMEでは対応ゲーム版は指定された1版のみで、他版は動作しないとしている。対応GPUや各地域での進行状況には制限・未解決問題がある。READMEはゲーム、キー、実行ファイルを配布せず、入手方法も説明しない。投稿文の「Switch 2リメイクのネイティブPC移植」「GTA 6 portのチームによる」といった説明のうち、後者は添付READMEで確認できず、プロジェクト自身の説明は静的再コンパイル。動作状況・機能の記載はREADMEの説明であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124839128491573673"
+      ],
+      "fetched_at": "2026-12-27T12:38:49.371349+00:00",
+      "path": "entries/other/itsnotrexed-hookshot.md",
+      "summary": "READMEは、ゲームコードをCへ変換してWindows/Linux向けにコンパイルし、コンソールのシステムソフトウェアを再実装、Switch 2のグラフィックスをVulkanで再構築する静的再コンパイルと説明。高フレームレート設定、解像度・アップスケーリング・フレーム生成、操作設定、MOD、セーブ編集などの機能を列挙",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -295923,6 +297089,40 @@
       "purposes": [
         "web-ui",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Minecraft Server on Orange Cloud",
+      "genre": "other",
+      "url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
+      "repo": "sshkeda/minecraft-server-on-orange-cloud",
+      "license": "MIT",
+      "stars": 460,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 9,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1436,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月額費用と起動時間はREADME記載の目安で、利用条件や実環境での結果は未確認。Spectrum routes to Workers と Alchemy はREADMEでbetaとされている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124839128491573673"
+      ],
+      "fetched_at": "2026-12-27T12:38:49.377678+00:00",
+      "path": "entries/other/sshkeda-minecraft-server-on-orange-cloud.md",
+      "summary": "READMEによると、Minecraft Java向けPaperサーバーをCloudflare上に配置し、Spectrum、Worker、Durable Object、コンテナを経由して接続する。10分間プレイヤーがいないとサーバーを停止し、次の接続で起動する構成。起動中は約5分ごとにワールドをR2へ保存し、起動時に復",
+      "purposes": [
+        "ops"
       ]
     },
     {
@@ -307726,6 +308926,40 @@
       "purposes": [
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "G-Code Modifier",
+      "genre": "other",
+      "url": "https://github.com/little-did-I-know/Gcode",
+      "repo": "little-did-I-know/Gcode",
+      "license": "MIT",
+      "stars": 74,
+      "language": "G-code",
+      "created": "2026-02-20",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 60,
+      "size_kb": 65547,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは解析結果を推定値と説明し、複数の入力が仮定に基づくとしている。Curaのオブジェクトを1つずつ印刷するG-codeは解析できず、複数材料ファイルのAdvanced設定には選択中材料の既定値のみが表示される。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2137084779489337529"
+      ],
+      "fetched_at": "2026-12-27T12:38:54.209573+00:00",
+      "path": "entries/other/little-did-i-know-gcode.md",
+      "summary": "G-codeを3Dで表示してレイヤーや移動を確認し、印刷シミュレーション、解析、個別移動の編集・削除、変更内容の比較と書き出しができる。穴の検出と停止位置の自動追加、停止・フィラメント変更・Zオフセット等の変更にも対応するとREADMEに記載されている。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
