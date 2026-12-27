@@ -1,5 +1,5 @@
 {
-  "count": 12252,
+  "count": 12267,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16230,6 +16230,40 @@
       ]
     },
     {
+      "name": "4K4World",
+      "genre": "3d-motion",
+      "url": "https://github.com/weiyixue999/4K4World",
+      "repo": "weiyixue999/4K4World",
+      "stars": 139,
+      "forks": 5,
+      "open_issues": 3,
+      "size_kb": 482173,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・品質はプロジェクト側の説明で、独立した実測結果ではありません。モデル重みと依存する第三者モデルのライセンス条件は、このREADME抜粋からは確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131512600550674672"
+      ],
+      "fetched_at": "2026-12-27T15:02:17.444099+00:00",
+      "path": "entries/3d-motion/weiyixue999-4k4world.md",
+      "summary": "3〜9枚の入力画像（5枚推奨）から正面向きの3D Gaussian sceneを再構成し、4K解像度でレンダリングする推論コードとモデル重みを提供。未ポーズ画像ではカメラ姿勢・内部パラメータを自動推定できます。FoV拡張はexpand、folded、three-baseの各モードを選べます。約2秒という速度はREADM",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Squirrel View",
       "genre": "3d-motion",
       "url": "https://github.com/Zambrini/squirrel-view-opus-5-6",
@@ -20981,6 +21015,40 @@
       ]
     },
     {
+      "name": "SceneEvolve Code",
+      "genre": "3d-motion",
+      "url": "https://github.com/haoyu-agent/SceneEvolve_Code",
+      "repo": "haoyu-agent/SceneEvolve_Code",
+      "license": "MIT",
+      "stars": 33,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-11-23",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 8965,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順や効果は独立実測していません。実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131539542050292217"
+      ],
+      "fetched_at": "2026-12-27T14:57:49.388332+00:00",
+      "path": "entries/3d-motion/haoyu-agent-sceneevolve_code.md",
+      "summary": "単一のRGB参照画像を使った構成的な3D再構成の実験を実行し、ハーネス進化の実験を評価できます。READMEでは、実験ごとに既定で30ラウンド、各ラウンド2件の提案を生成すると説明されています。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "WrapFit Rig",
       "genre": "3d-motion",
       "url": "https://github.com/criel2019/wrapfit-rig",
@@ -23904,6 +23972,43 @@
       "summary": "READMEでは、PoseAssist、スマートIK、IK/FK切り替え、反対側コピー、チェーンモーション、FreePivot、別Actionからの全身ポーズ流用、Rig Tweakを案内しています。PoseAssistは手のIK操作に応じた肩・胸郭・骨盤などの動きの補助、チェーンモーションは親ボーンの回転配分や遅れて",
       "purposes": [
         "3d-motion",
+        "animation"
+      ]
+    },
+    {
+      "name": "Keyframe Coach",
+      "genre": "3d-motion",
+      "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach",
+      "repo": "Guilherme-M-Mateus/keyframe-coach",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-10-21",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 5106,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者の説明。比較結果はClaude Opus 5.5、同一モデルで各1回の実行であり、独立検証ではない。監査結果はヒントとして扱うようREADMEに記載。実用性・再現性は未確認（unverified）。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131494242916716701"
+      ],
+      "fetched_at": "2026-12-27T14:51:25.695830+00:00",
+      "path": "entries/3d-motion/guilherme-m-mateus-keyframe-coach.md",
+      "summary": "Claude Code向けのBlenderアニメーションスキル。用途に応じてゲームエンジン、スタイル、ループ有無、in-placeかroot motionか、複数脚の歩容を確認し、フレーム単位のタイミング計画、主要ポーズのブロック、ブレイクダウン、弧・オーバーラップ・フォロースルー・イージングの調整を案内するとREAD",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "coding-agent",
         "animation"
       ]
     },
@@ -50311,6 +50416,40 @@
       ]
     },
     {
+      "name": "understory",
+      "genre": "agent-framework",
+      "url": "https://github.com/thecodacus/understory",
+      "repo": "thecodacus/understory",
+      "license": "Apache-2.0",
+      "stars": 358,
+      "language": "TypeScript",
+      "created": "2026-07-09",
+      "updated": "2026-10-15",
+      "forks": 87,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 216,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131540653653852366"
+      ],
+      "fetched_at": "2026-12-27T15:00:48.092694+00:00",
+      "path": "entries/agent-framework/thecodacus-understory.md",
+      "summary": "READMEによると、OKF v0.1準拠のプレーンMarkdownをエージェントの記憶として扱います。MCP server、Web UI、CLIを通じて記憶の検索・追加・更新・保守を行い、Web UIでは知識グラフ表示やエージェントとのチャットも利用できます。複数の独立した記憶をプロファイルとしてホストする機能も記載",
+      "purposes": [
+        "agent-framework",
+        "mcp-server",
+        "web-ui"
+      ]
+    },
+    {
       "name": "muse-xkit",
       "genre": "agent-framework",
       "url": "https://github.com/Jonnyhlkw/muse-xkit",
@@ -74810,6 +74949,25 @@
       ]
     },
     {
+      "name": "DHT Protocol（BEP 5）",
+      "genre": "article",
+      "url": "https://www.bittorrent.org/beps/bep_0005.html",
+      "published": "2008-01-31",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131490919098507537"
+      ],
+      "fetched_at": "2026-12-27T14:51:18.369824+00:00",
+      "path": "articles/2008-01-31-author-dht-protocol-bep-5.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DJV 3.8：無料の連番画像ビューアツールに矢印・図形・文字の注釈と HDR 表示が加わり、$79 買い切りの Studio 版も出た",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition",
@@ -77326,6 +77484,27 @@
       "path": "articles/2026-12-17-author-ftc-doj-hsr.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "FUJIのPowerPoint Copilot物流プレゼン紹介",
+      "genre": "article",
+      "url": "https://x.com/yoshifujidesign/status/2131194613943992799/video/1",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力本文の「Microsoft 365の契約があれば追加購入なしで利用できる」という説明は一律には確認できない。Microsoft公式情報では利用可否は契約・ライセンス・組織設定によって異なり、一部機能には追加ライセンス要件がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131547097480798339"
+      ],
+      "fetched_at": "2026-12-27T14:56:32.766175+00:00",
+      "path": "articles/2026-12-11-author-fuji-powerpoint-copilot.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -87624,6 +87803,28 @@
       ]
     },
     {
+      "name": "Learning to Code the World: Harness Evolution for Compositional 3D Reconstruction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.37046",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載した性能値と効果は論文著者らの評価報告で、独立した再現・実機検証は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131539542050292217"
+      ],
+      "fetched_at": "2026-12-27T14:57:30.379325+00:00",
+      "path": "articles/2026-10-27-author-learning-to-code-the-world-harness-evolution-for-compositional-3d-reconstruction.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
+      ]
+    },
+    {
       "name": "LensArt：Unreal EngineでComfyUIの生成画像をメッシュに投影する手順",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/i-made-a-plugin-that-textures-meshes-with-your",
@@ -96202,6 +96403,28 @@
       ]
     },
     {
+      "name": "PowerPoint Copilotで物流プレゼンを作成した事例",
+      "genre": "article",
+      "url": "https://x.com/yoshifujidesign/status/2131194613943992799",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Microsoft 365契約があればCopilotを追加契約なしで使えるという紹介文の説明は一律には確認できない。Microsoft公式資料では、利用可否は契約、ライセンス、組織設定などによって異なるとしている。投稿者本人はMicrosoft 365 Personalで作成したと返信しているが、これは投稿者の報告であり、契約条件全般の裏付けではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131547097480798339"
+      ],
+      "fetched_at": "2026-12-27T14:56:36.803366+00:00",
+      "path": "articles/2026-12-11-author-powerpoint-copilot.md",
+      "purposes": [
+        "documents",
+        "learning"
+      ]
+    },
+    {
       "name": "Pracowity początek lipca dla ratowników TOPR",
       "genre": "article",
       "url": "https://topr.pl/pracowity-poczatek-lipca-dla-ratownikow-topr/",
@@ -101203,6 +101426,28 @@
       "path": "articles/2026-12-24-author-strata-muse-glimmer-1.5-30b.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Strataのキャッシュ設定とコード生成品質に関するA/B報告",
+      "genre": "article",
+      "url": "https://github.com/Niko1221/Strata/issues/7700",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者のベンチマーク結果・コード品質評価はissue内の報告で、独立検証は確認できていない。本文でもサンプル数や確率性などの限界が述べられており、設定が品質低下を引き起こしたとは確定していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131540653653852366"
+      ],
+      "fetched_at": "2026-12-27T15:00:28.254349+00:00",
+      "path": "articles/2026-12-03-author-strata-a-b.md",
+      "purposes": [
+        "coding-agent",
+        "language"
       ]
     },
     {
@@ -110191,6 +110436,27 @@
       "path": "articles/2026-12-02-author-pop-idc2026.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "オープンモデル推論サービス事業者のGPU採算と市場動向に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/deedydas/status/2114195317860266432",
+      "published": "2026-10-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU単価、トークン売上、事業者の成長・売上、モデル提供元との収益分配に関する数値や状況は著者の概算・報告であり、独立監査や各事業者の資料による確認はしていない。投稿は採算の一般保証ではなく、実際の粗利は稼働率、モデル・チップごとのスループット、料金、運用条件などで変わる。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2124896096564760619"
+      ],
+      "fetched_at": "2026-12-27T14:59:22.636730+00:00",
+      "path": "articles/2026-10-25-author-gpu.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -134211,6 +134477,41 @@
       "summary": "Oxlint用ルールを追加し、テストダブルによる依存挙動の置換、固定待機、テスト再試行、MSWの未処理リクエストを許容する設定などを検出する。READMEでは、各ルールのエラーに修正方針を示すとしている。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "hoophq/hoop — エージェント向けランタイム制御サイドカー",
+      "genre": "coding-agent",
+      "url": "https://github.com/hoophq/hoop",
+      "repo": "hoophq/hoop",
+      "license": "MIT",
+      "stars": 896,
+      "language": "Go",
+      "created": "2022-08-29",
+      "updated": "2026-12-25",
+      "forks": 68,
+      "open_issues": 92,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 171755,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPII検出がパターンベースで完全ではないこと、各SQL文を個別に判定しトランザクション文脈を見ないこと、TLSがサイドカーを通過すると検査できないことを記載しています。無料プランではサイドカー1プロセスあたりガードレール1ルール・マスキング1ルールまでで、上限解除にはライセンスが必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131483261671207353"
+      ],
+      "fetched_at": "2026-12-27T14:57:30.233893+00:00",
+      "path": "entries/coding-agent/hoophq-hoop.md",
+      "summary": "エージェントとデータベース/APIの間にサイドカーを置き、応答の機微情報をメモリ上でマスキングし、設定したガードレールに該当するSQLを拒否できます。リスクのある操作は人の承認待ちにできます。README記載の対応プロトコルは postgres、mysql、mssql、oracle、mongodb、clickhouse",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -202866,6 +203167,31 @@
       ]
     },
     {
+      "name": "MIT OpenCourseWare",
+      "genre": "link-inspiration",
+      "url": "https://ocw.mit.edu/",
+      "pricing": "free",
+      "pricing_detail": "コース教材の閲覧・利用は無料。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コースごとに公開教材の内容は異なり、すべてに動画講義があるわけではない。MITは単位・資格を提供しない。教材の多くは非営利目的での利用条件が示されているが、第三者著作物など個別の例外があるため、利用時は各教材の条件を確認すること。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dilesh2004/status/2124886459199242573"
+      ],
+      "fetched_at": "2026-12-27T15:02:39Z",
+      "path": "links/link-inspiration/ocw.mit.edu-mit-opencourseware.md",
+      "summary": "MITのコース教材を公開し、自分のペースで学習したり、教育に活用したりできるようにする。",
+      "purposes": [
+        "inspiration",
+        "learning"
+      ]
+    },
+    {
       "name": "Minimal Gallery",
       "genre": "link-inspiration",
       "url": "https://minimal.gallery/",
@@ -203033,6 +203359,31 @@
       "purposes": [
         "inspiration",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Open Yale Courses",
+      "genre": "link-inspiration",
+      "url": "https://oyc.yale.edu/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトで公開中の選定科目と資料は無料。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト上の講義視聴では単位・学位・修了証は得られず、教員への質問や課題提出にも対応しない。サイトでは新規科目の追加を終了したと案内している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dilesh2004/status/2124886459199242573"
+      ],
+      "fetched_at": "2026-12-27T15:02:49Z",
+      "path": "links/link-inspiration/oyc.yale.edu-open-yale-courses.md",
+      "summary": "Yaleの選定された学部科目の講義と関連資料を、独学者や教育者など一般の利用者にオンラインで公開する教育リソース。",
+      "purposes": [
+        "inspiration",
+        "learning"
       ]
     },
     {
@@ -306522,6 +306873,40 @@
       ]
     },
     {
+      "name": "Device Hub Pro",
+      "genre": "other",
+      "url": "https://github.com/gitemre/device-hub-pro",
+      "repo": "gitemre/device-hub-pro",
+      "license": "MIT",
+      "stars": 224,
+      "language": "Swift",
+      "created": "2026-10-06",
+      "updated": "2026-12-23",
+      "forks": 24,
+      "open_issues": 3,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 56,
+      "size_kb": 35922,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく登録で、独立した実機検証は未確認。iOSの一部機能はAppleのprivate interfaceを使い、macOSまたはXcodeの更新で一時的に動作しなくなる場合があるとREADMEに記載。シミュレーターのタッチ・キーボード操作にはXcode 27（macOS 26.6以降）が必要で、それより古いXcodeでは表示のみ。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124904559143268389"
+      ],
+      "fetched_at": "2026-12-27T14:54:01.979142+00:00",
+      "path": "entries/other/gitemre-device-hub-pro.md",
+      "summary": "READMEによると、Android・iOSのシミュレーターと実機をMac上で一覧表示し、画面を最大60 fpsでミラーしてクリック、文字入力、画面回転、ハードウェアボタン操作ができる。ダークモード、文字サイズ、ネットワーク、バッテリー、位置情報、言語などの設定変更、スクリーンショット・画面録画、ログ・クラッシュレポー",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "svg.filter.js",
       "genre": "other",
       "url": "https://github.com/svgdotjs/svg.filter.js",
@@ -371422,6 +371807,34 @@
       "summary": "READMEによると、ComfyUI向けのMiniMax H3動画生成ノード群、ワークフロー、ライブプレビュー、Showrunner Studio、動画の補正・書き出し機能を提供します。これらの機能・性能の説明は作者によるものです。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "DWD UltraFrame",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
+      "license": "agpl-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質・VRAMに関する数値と比較結果は配布者のモデルカードに記載されたもので、独立した再現確認はしていない。",
+      "model": "Relic-Studios/DWD-UltraFrame",
+      "downloads": 0,
+      "likes": 99,
+      "created": "2026-12-06",
+      "updated": "2026-12-08",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131513038100631748"
+      ],
+      "fetched_at": "2026-12-27T15:01:42Z",
+      "path": "models/video-gen/relic-studios-dwd-ultraframe.md",
+      "summary": "作者の説明では、MiniMax H3 Ref2VA向けにDiTの隠れ状態から映像を直接デコードするDecoder-Free Diffusionアダプター。T2V、I2V、F2L、複数画像参照のR2Vに対応し、音声付き映像の生成に使う。ComfyUIノードとワークフローを併用し、2+1（3ステップ）または3+1（4ステッ",
+      "purposes": [
+        "video-gen",
+        "model-design"
       ]
     },
     {
