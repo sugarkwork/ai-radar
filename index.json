@@ -1,5 +1,5 @@
 {
-  "count": 11661,
+  "count": 11682,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3806,6 +3806,41 @@
         "3d-motion",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "SysMocap",
+      "genre": "3d-motion",
+      "url": "https://github.com/xianfei/SysMocap",
+      "repo": "xianfei/SysMocap",
+      "license": "MPL-2.0",
+      "stars": 3305,
+      "language": "JavaScript",
+      "created": "2022-03-09",
+      "updated": "2026-12-01",
+      "forks": 491,
+      "open_issues": 41,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 329611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131796226458698036"
+      ],
+      "fetched_at": "2026-12-27T08:00:43.556720+00:00",
+      "path": "entries/3d-motion/xianfei-sysmocap.md",
+      "summary": "公式READMEによると、SysMocapは映像駆動のリアルタイムモーションキャプチャと3Dバーチャルキャラクター描画を行う、VTuber・Live・AR/VR向けのクロスプラットフォームアプリです。全身モーションキャプチャ、モデルビューア（ボーン表示・衣装操作）、OBS配信連携を紹介しています。VRM 0.x/1.0",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -14205,6 +14240,42 @@
         "3d-motion",
         "assets",
         "game"
+      ]
+    },
+    {
+      "name": "00gamedevs vfx",
+      "genre": "3d-motion",
+      "url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
+      "repo": "00vchannel/00GameDevs-VFX-Library",
+      "license": "MIT",
+      "stars": 219,
+      "language": "JavaScript",
+      "created": "2026-11-03",
+      "updated": "2026-12-26",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 40587,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136967797725134909"
+      ],
+      "fetched_at": "2026-12-27T07:54:47.929340+00:00",
+      "path": "entries/3d-motion/00vchannel-00gamedevs-vfx-library.md",
+      "summary": "Three.js用のプロシージャル3Dビジュアルエフェクトを107種収録。メッシュ、リボン、データテクスチャ、GLSLシェーダーを実行時に生成し、色やサイズ、速度、細部、密度、数量、広がりをパラメータで調整できるとREADMEは説明している。個々のエフェクトをシーンに追加し、更新・終了時に破棄するコード例も掲載。",
+      "purposes": [
+        "3d-motion",
+        "animation",
+        "assets"
       ]
     },
     {
@@ -46032,6 +46103,43 @@
       ]
     },
     {
+      "name": "Windows-Use",
+      "genre": "agent-framework",
+      "url": "https://github.com/Jeomon/Windows-Use",
+      "repo": "Jeomon/Windows-Use",
+      "license": "MIT",
+      "stars": 766,
+      "language": "Python",
+      "created": "2026-03-10",
+      "updated": "2026-11-24",
+      "forks": 101,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 1457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「any LLM provider」としていますが、各プロバイダーのアカウント/APIキー要件や費用条件は、この資料だけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131803772372562100"
+      ],
+      "fetched_at": "2026-12-27T07:50:16.316086+00:00",
+      "path": "entries/agent-framework/jeomon-windows-use.md",
+      "summary": "Windows UI Automation APIで画面上の情報を読み取り、LLMの判断に基づいてウィンドウ操作、クリック、文字入力、スクロール、ドラッグ、キーボードショートカットを行うとREADMEにあります。PowerShellコマンドの実行、Webページのアクセシビリティツリー経由の取得、ファイルの読み書き、仮想",
+      "purposes": [
+        "agent-framework",
+        "automation",
+        "language",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Anton",
       "genre": "agent-framework",
       "url": "https://github.com/mindsdb/anton",
@@ -53859,6 +53967,40 @@
       "fetched_at": "2026-12-26T10:19:43.368287+00:00",
       "path": "entries/agent-framework/hybroai-hybro.md",
       "summary": "公式READMEでは、Hybroをエージェント相互運用プラットフォームとして説明しています。A2A経由でエージェントを接続し、互換MCPクライアントからエージェントの検索、メッセージ送信、セッションの読み取りができます。アプリ、MCP、APIから作業を送信する手順も掲載されています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "OpenNPC",
+      "genre": "agent-framework",
+      "url": "https://github.com/LISK819129/OpenNPC",
+      "repo": "LISK819129/OpenNPC",
+      "license": "unknown",
+      "stars": 26,
+      "language": "C#",
+      "created": "2026-09-13",
+      "updated": "2026-09-21",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 70511,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "応答速度やペルソナ準拠率はREADMEに記載された作者側の報告で、測定条件や独立検証は確認できない。バックエンドの詳細条件はREADMEからリンクされた別資料にあり、今回の確認対象では未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131803771365908494"
+      ],
+      "fetched_at": "2026-12-27T07:51:17.600785+00:00",
+      "path": "entries/agent-framework/lisk819129-opennpc.md",
+      "summary": "ペルソナJSONに性格、口調、知識、意見などを定義し、会話履歴とともに対話バックエンドへ渡してNPCの返答を生成する。オフラインのMockDialogueProviderもあり、ペルソナの知識や意見などを使った応答ができる。Unityデモ、ブラウザ版、JSON over HTTPの対話契約を含み、READMEではGod",
       "purposes": [
         "agent-framework"
       ]
@@ -96999,6 +97141,27 @@
       ]
     },
     {
+      "name": "The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere",
+      "genre": "article",
+      "url": "https://zenodo.org/records/24616012",
+      "published": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "匿名著者によるプレプリント。電磁場の幾何学的構成から時空の本質や情報の重力質量までを導く主張は、このレコードの記載だけでは独立に裏付けられていない。著者の解釈と確立した物理的結論を区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/WhatMathMeans/status/2131797854528188898"
+      ],
+      "fetched_at": "2026-12-27T07:54:07.125137+00:00",
+      "path": "articles/2026-11-28-author-the-intrinsic-geometry-of-electromagnetism-is-the-poincar-homology-sphere.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The Johnson brothers — AIキャラを「家族」に増やす成長プレイブック",
       "genre": "article",
       "url": "https://x.com/Y0urDumble/status/2111203140145959338",
@@ -109773,6 +109936,27 @@
       ],
       "fetched_at": "2026-12-21T22:08:35.763177+00:00",
       "path": "articles/2026-11-16-author-q3-308-ai-94.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "程序员鱼皮：全网免费 AI 额度汇总与重置监控介绍",
+      "genre": "article",
+      "url": "https://developer.aliyun.com/article/1797947",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月額節約額、無料枠の条件・上限・有効期間、各社の再設定時刻や「公式」性は、記事執筆者およびリンク先ページの記載であり、各提供元の一次資料との照合は未完了。条件は変更される可能性があるため、利用前に提供元で確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/abccdinx/status/2131792885003833656"
+      ],
+      "fetched_at": "2026-12-27T07:56:49.117397+00:00",
+      "path": "articles/2026-12-12-author-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -125151,6 +125335,41 @@
       "summary": "URLモードは管理対象サイトがHTTPヘッダーで公開するPHP版数を読み取り、OK、POTENTIALLY VULNERABLE、UNKNOWNのいずれかを返す。JSON出力にも対応する。攻撃用のリクエストは送信しない。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "CodeSight",
+      "genre": "coding-agent",
+      "url": "https://github.com/Houseofmvps/codesight",
+      "repo": "Houseofmvps/codesight",
+      "license": "MIT",
+      "stars": 1445,
+      "language": "TypeScript",
+      "created": "2026-04-04",
+      "updated": "2026-07-27",
+      "forks": 128,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 847,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン削減量、処理時間、検出精度、対応プロジェクト数などの数値・効果はREADMEの作者側の説明で、独立した実測は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131788418162024667"
+      ],
+      "fetched_at": "2026-12-27T07:58:59.760609+00:00",
+      "path": "entries/coding-agent/houseofmvps-codesight.md",
+      "summary": "READMEによると、CodeSightはコードベースを解析して構造化したMarkdown資料やWikiを生成する。npx codesight --wikiで.codesight/wiki/を作成し、--initで各種AIコーディングツール向けの設定ファイルを生成、--mcpでMCPサーバーとして起動できる。ファイルの",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
       ]
     },
     {
@@ -141847,6 +142066,41 @@
       ]
     },
     {
+      "name": "Shadcnblocks-Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/masonjames/Shadcnblocks-Skill",
+      "repo": "masonjames/Shadcnblocks-Skill",
+      "license": "MIT",
+      "stars": 39,
+      "language": "Shell",
+      "created": "2026-01-29",
+      "updated": "2026-01-30",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 37,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ShadcnBlocks APIキーは有料プランが必要とREADMEに記載。READMEにある機能説明は作者の記述で、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2124722386448925040"
+      ],
+      "fetched_at": "2026-12-27T07:51:30.461466+00:00",
+      "path": "entries/coding-agent/masonjames-shadcnblocks-skill.md",
+      "summary": "READMEによると、このClaude Code SkillはShadcnBlocksの1,338個のブロックと1,189個のコンポーネントのカタログ情報を提供し、フロントエンド作業に合う候補の選択やセットアップを支援する。ブロックはページセクション、コンポーネントは再利用可能なUI要素として説明されている。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "brain-recall",
       "genre": "coding-agent",
       "url": "https://github.com/0xTaoZ/brain-recall",
@@ -143348,6 +143602,42 @@
         "assets",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "Ludra",
+      "genre": "coding-agent",
+      "url": "https://github.com/ersingvn/ludra",
+      "repo": "ersingvn/ludra",
+      "license": "MIT",
+      "stars": 25,
+      "language": "TypeScript",
+      "created": "2026-10-24",
+      "updated": "2026-12-19",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や品質に関する効果の記述は公式READMEの説明に基づき、独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/slot_yameta/status/2131829885647954101"
+      ],
+      "fetched_at": "2026-12-27T07:58:08.366486+00:00",
+      "path": "entries/coding-agent/ersingvn-ludra.md",
+      "summary": "READMEによると、LudraはAIエージェント向けの2D・3Dゲームエンジンです。シーンをJSONで扱い、check、ヘッドレス実行のplay、スクリプト入力とアサーションによるtest、品質レビュー用のreviewなどを提供すると説明されています。READMEは、シミュレーションが固定ステップで決定的に動作すると",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -157788,6 +158078,41 @@
         "eval",
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Parsimony",
+      "genre": "eval",
+      "url": "https://github.com/La5u/Parsimony",
+      "repo": "La5u/Parsimony",
+      "stars": 14,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 82617,
+      "language": "Python",
+      "created": "2026-09-21",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 41,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131857636232417445"
+      ],
+      "fetched_at": "2026-12-27T08:02:13.817404+00:00",
+      "path": "entries/eval/la5u-parsimony.md",
+      "summary": "AIエージェントが課題を解く際に追加・削除したコード量を構文単位で数え、純増分を比較する。コメント、整形、テスト、ドキュメント、生成ファイルは計数対象外。README記載の比較サイトでは、モデルやエージェント構成別の結果を閲覧できる。",
+      "purposes": [
+        "eval",
+        "agent"
       ]
     },
     {
@@ -173690,6 +174015,41 @@
       ]
     },
     {
+      "name": "Inpaint-web",
+      "genre": "image-gen",
+      "url": "https://github.com/lxfater/inpaint-web",
+      "repo": "lxfater/inpaint-web",
+      "license": "GPL-3.0",
+      "stars": 6143,
+      "language": "TypeScript",
+      "created": "2023-11-18",
+      "updated": "2025-12-23",
+      "forks": 711,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 175923,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「数秒で補完」「ローカル実行で画像がアップロードされない」および業務上の効果は、READMEの記載からは確認できません。READMEではSegment AnythingとStable Diffusionの統合は未実装のロードマップ項目です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zhanglin0829/status/2131789682690384133"
+      ],
+      "fetched_at": "2026-12-27T07:58:53.643084+00:00",
+      "path": "entries/image-gen/lxfater-inpaint-web.md",
+      "summary": "WebGPUとWASMを使い、ブラウザー上で画像修復（inpainting）と画像アップスケーリングを行うツールです。READMEでは画像変更履歴、モデル最適化、モデルへの後処理統合、アップスケーリングを完了項目として挙げています。Segment Anythingによる選択・除去とStable Diffusionによる",
+      "purposes": [
+        "image-gen",
+        "model-design"
+      ]
+    },
+    {
       "repo": "0x0funky/agent-sprite-forge",
       "name": "Agent Sprite Forge",
       "genre": "image-gen",
@@ -187524,6 +187884,41 @@
         "assets",
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "AssetBake Lite",
+      "genre": "link-asset",
+      "url": "https://github.com/mendbox/assetbake-lite",
+      "repo": "mendbox/assetbake-lite",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 9149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境は作者の説明。LiteのWindows対応は未テストと記載されており、実用上の再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2137035754077405592"
+      ],
+      "fetched_at": "2026-12-27T07:52:50.703495+00:00",
+      "path": "entries/link-asset/mendbox-assetbake-lite.md",
+      "summary": "READMEによると、選択したメッシュを最大5,000三角形の予算に軽量化し、自動UV展開、ベースカラー・AO・法線マップの1kベイク、GLB出力を行うBlenderアドオンです。処理はバックグラウンドのBlenderプロセスで実行され、進捗表示・キャンセル・1段階のUndoに対応すると説明されています。Liteは1選",
+      "purposes": [
+        "assets",
+        "3d-motion"
       ]
     },
     {
@@ -218518,6 +218913,42 @@
       ]
     },
     {
+      "name": "vllm-redshift",
+      "genre": "model-serving",
+      "url": "https://github.com/abhinand5/vllm-redshift",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknownです。README掲載の性能・品質値は独立検証済みとは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "abhinand5/vllm-redshift",
+      "stars": 14,
+      "forks": 4,
+      "open_issues": 2,
+      "size_kb": 2141,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 31,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124700977076854977"
+      ],
+      "fetched_at": "2026-12-27T08:01:55.494023+00:00",
+      "path": "entries/model-serving/abhinand5-vllm-redshift.md",
+      "summary": "READMEによると、Radeon RDNA4（gfx1201）向けのHIP・Tritonカーネルやメモリ管理を含むvLLMポートを提供し、Qwen4-35B-A3BとInkling-2-Miniを対象にしています。OpenAI互換のDockerイメージも案内されています。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "ops"
+      ]
+    },
+    {
       "name": "Colab Notebooks",
       "genre": "model-serving",
       "url": "https://github.com/donvito/notebooks",
@@ -218836,6 +219267,42 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "crazydiamond-on-ampere",
+      "genre": "model-serving",
+      "url": "https://github.com/Mr-Moonsilver/crazydiamond-on-ampere",
+      "repo": "Mr-Moonsilver/crazydiamond-on-ampere",
+      "license": "Apache-2.0",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 29963,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のスループット、同時実行数、精度、タスク成功数は作者の報告で、独立した実測結果ではありません。記載されたGPU・ホストRAM・ドライバー・モデルチェックポイント等の条件に依存し、別環境での再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124700725418532927"
+      ],
+      "fetched_at": "2026-12-27T07:52:00.143454+00:00",
+      "path": "entries/model-serving/mr-moonsilver-crazydiamond-on-ampere.md",
+      "summary": "READMEでは、vLLMのHiSparse connectorでKV cacheの一部をホストRAMへ移し、CUDA green contextでprefillとdecodeを並行させる構成を説明しています。Qwen3.8-Flash-Next向けは通常のvLLMにプラグインとして組み込み、Mistral 5 Nan",
+      "purposes": [
+        "model-serving",
+        "language",
+        "hardware"
       ]
     },
     {
@@ -227196,6 +227663,40 @@
       ]
     },
     {
+      "name": "SenseNova Loop向け fused mHC Sinkhorn llama.cpp fork",
+      "genre": "model-serving",
+      "url": "https://github.com/yudhanjaya/llama.cpp",
+      "repo": "yudhanjaya/llama.cpp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 426463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・精度・長文脈結果は配布者の報告であり、独立実測では未確認。CUDA 13.0、RTX 3080 10 GBなど記載条件に依存する。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124685876424843269"
+      ],
+      "fetched_at": "2026-12-27T07:50:47.406734+00:00",
+      "path": "entries/model-serving/yudhanjaya-llama.cpp.md",
+      "summary": "SenseNova-Loop-9BのmHC Sinkhorn処理をGGML_OP_MHC_SINKHORN2 fused opで実行し、READMEによればCUDAでは20回の反復をレジスタ内で処理する。FP32 router matmulをCUDA側で処理する変更も含む。README記載の比較ではRTX 3080 1",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "SenseNova-Loop-9B 6GB GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/drofn/SenseNova-Loop-9B-6GB-GGUF",
@@ -229804,6 +230305,38 @@
       "fetched_at": "2026-12-24T13:31:19.212172+00:00",
       "path": "entries/other/astral-sh-uv.md",
       "summary": "uvはPythonのパッケージとプロジェクトを管理するツールです。READMEでは、プロジェクト依存関係とロックファイルの管理、単一ファイルスクリプトの依存関係管理と実行、Pythonバージョン管理、Pythonパッケージで提供されるCLIツールの実行・インストール、pip互換インターフェースを紹介しています。READ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Machine Learning for Beginners",
+      "genre": "other",
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "repo": "microsoft/ML-For-Beginners",
+      "license": "MIT",
+      "stars": 93051,
+      "language": "Jupyter Notebook",
+      "created": "2021-03-03",
+      "updated": "2026-12-23",
+      "forks": 23142,
+      "open_issues": 14,
+      "commits_30d": 66,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2859979,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131867942296109435"
+      ],
+      "fetched_at": "2026-12-27T08:01:16.677739+00:00",
+      "path": "entries/other/microsoft-ml-for-beginners.md",
+      "summary": "READMEによると、主にScikit-learnを使う古典的機械学習を、世界各地の文化に関するデータを題材に学ぶ。各レッスンには事前・事後クイズ、説明、演習、解答、課題などが含まれる。",
       "purposes": [
         "unclassified"
       ]
@@ -256155,6 +256688,40 @@
       ]
     },
     {
+      "name": "LightC",
+      "genre": "other",
+      "url": "https://github.com/Chunyu33/light-c",
+      "repo": "Chunyu33/light-c",
+      "license": "unknown",
+      "stars": 5427,
+      "language": "Rust",
+      "created": "2026-01-26",
+      "updated": "2026-12-25",
+      "forks": 235,
+      "open_issues": 2,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16362,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131790683010723965"
+      ],
+      "fetched_at": "2026-12-27T07:55:45.720250+00:00",
+      "path": "entries/other/chunyu33-light-c.md",
+      "summary": "公式READMEによると、一時ファイルなどの不要データ整理、大容量ファイル検索、対応アプリのキャッシュ確認、古いドライバーやアンインストール残留物の検出、レジストリ参照の整理、フォルダー単位の容量分析、ディスクスナップショット比較に対応。削除対象を確認してから操作する機能も記載されている。これらはREADMEに記された",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "BallonsTranslator",
       "genre": "other",
       "url": "https://github.com/dmMaze/BallonsTranslator",
@@ -258301,6 +258868,41 @@
       "purposes": [
         "vision",
         "science"
+      ]
+    },
+    {
+      "name": "LittleJS",
+      "genre": "other",
+      "url": "https://github.com/KilledByAPixel/LittleJS",
+      "repo": "KilledByAPixel/LittleJS",
+      "license": "MIT",
+      "stars": 4451,
+      "language": "JavaScript",
+      "created": "2021-09-23",
+      "updated": "2026-12-27",
+      "forks": 249,
+      "open_issues": 3,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45420,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136982899152805978"
+      ],
+      "fetched_at": "2026-12-27T08:00:21.315765+00:00",
+      "path": "entries/other/killedbyapixel-littlejs.md",
+      "summary": "READMEによると、LittleJSはHTML5ゲームエンジンで、WebGL2とCanvas2Dのハイブリッド描画、2D/3Dレンダリング、物理、パーティクル、音声、入力処理を備える。3Dでは形状生成、OBJ読み込み、glTFのインポートとエクスポート、地形・ボクセル、ライトや反射、カメラ、レベルエディターなどを説明",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "web-ui",
+        "graphics"
       ]
     },
     {
@@ -278865,6 +279467,41 @@
       "purposes": [
         "language",
         "documents"
+      ]
+    },
+    {
+      "name": "NVX",
+      "genre": "other",
+      "url": "https://github.com/microsoft/nvx",
+      "repo": "microsoft/nvx",
+      "license": "MIT",
+      "stars": 925,
+      "language": "Rust",
+      "created": "2026-08-27",
+      "updated": "2026-12-23",
+      "forks": 79,
+      "open_issues": 76,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 143911,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131785628065161286"
+      ],
+      "fetched_at": "2026-12-27T08:00:22.311422+00:00",
+      "path": "entries/other/microsoft-nvx.md",
+      "summary": "信頼できないワークロードを、ハードウェアによる隔離を使う軽量マイクロVM内で実行する。Linuxをゲストとして動かし、NVXのCLIまたはRustライブラリから利用できる。READMEにはAlpine、Ubuntu、Azure Linuxのユーザーランドを起動する例がある。",
+      "purposes": [
+        "development",
+        "hardware"
       ]
     },
     {
@@ -304360,6 +304997,40 @@
       ]
     },
     {
+      "name": "RuneFlora",
+      "genre": "other",
+      "url": "https://github.com/SamG-Coder/runeflora",
+      "repo": "SamG-Coder/runeflora",
+      "license": "MIT",
+      "stars": 9,
+      "language": "JavaScript",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "forks": 2,
+      "open_issues": 6,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 142,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順は作者の説明に基づきます。実用性と再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131788673431539845"
+      ],
+      "fetched_at": "2026-12-27T08:01:15.224191+00:00",
+      "path": "entries/other/samg-coder-runeflora.md",
+      "summary": "公式READMEによると、RustとWebAssemblyを使うブラウザー上のプロシージャル植生エディターです。樹木、針葉樹、ヤシ、低木、草、シダ、花、サボテン、キノコの9種類のシード付きジェネレーターを備え、JavaScriptのPlant Scriptsで新しいジェネレーターも作成できます。Rune Blockを積",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Camera–LiDAR Fusion 3D Object Detection on KITTI (CenterPoint)",
       "genre": "other",
       "url": "https://github.com/rezatorabi13/Autonomous-driving",
@@ -320694,6 +321365,31 @@
         "prompting",
         "web-ui",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Clashのアプリ別ルーティング設定プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/yttySs/status/2136993142058762318",
+      "prompt_sha1": "3d9ffaf02325445a1a7cb33a00caea185b874e2b",
+      "target": "Clashの分流設定",
+      "transcribed_from": "image",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定したルートの動作や各アプリの通信経路は独立確認していません。",
+      "type": "prompt",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yttySs/status/2136993142058762318"
+      ],
+      "fetched_at": "2026-12-27T07:58:35.964446+00:00",
+      "path": "prompts/prompt-design/clash-3d9ffaf023.md",
+      "summary": "Clashでアプリごとの通信ルートを指定する。",
+      "purposes": [
+        "prompting",
+        "web-ui"
       ]
     },
     {
