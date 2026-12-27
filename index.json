@@ -1,5 +1,5 @@
 {
-  "count": 12608,
+  "count": 12620,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33050,6 +33050,26 @@
       "path": "articles/3d-motion/2026-11-03-mobius-motion-language.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Object Anchor: Scaling Instance-Centric Generative Video Rendering",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.14777",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131290388212089230"
+      ],
+      "fetched_at": "2026-12-27T20:12:15.082629+00:00",
+      "path": "articles/2026-12-09-author-object-anchor-scaling-instance-centric-generative-video-rendering.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -128525,6 +128545,38 @@
       ]
     },
     {
+      "name": "Agy Powertools",
+      "genre": "coding-agent",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "repo": "WhiteBr1ck/agy-powertools",
+      "stars": 7463,
+      "forks": 443,
+      "open_issues": 25,
+      "size_kb": 40861,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Feljoy_ix/status/2131291141567865107"
+      ],
+      "fetched_at": "2026-12-27T20:12:49.893707+00:00",
+      "path": "entries/coding-agent/whitebr1ck-agy-powertools.md",
+      "summary": "READMEでは、Antigravityの入力欄付近でコンテキストの分類、キャッシュ再利用率、圧縮回数、速度やキャッシュヒット状況を表示し、用量統計を確認できると説明されています。多アカウント切り替え、独立プロキシ、SSH・WSL2対応なども掲載されています。これらはプロジェクト作者による機能説明です。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "100x Engineer Skill",
       "genre": "coding-agent",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
@@ -138328,6 +138380,41 @@
       ]
     },
     {
+      "name": "Pi Extensions for the Pi Coding Agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/narumiruna/pi-extensions",
+      "repo": "narumiruna/pi-extensions",
+      "license": "MIT",
+      "stars": 846,
+      "language": "TypeScript",
+      "created": "2026-05-07",
+      "updated": "2026-12-27",
+      "forks": 186,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 39164,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPi拡張機能がユーザー権限で動作すると注意している。導入前に各拡張の内容を確認すること。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131282914423808094"
+      ],
+      "fetched_at": "2026-12-27T20:16:00.924822+00:00",
+      "path": "entries/coding-agent/narumiruna-pi-extensions.md",
+      "summary": "Pi Coding Agent向けの独立導入型拡張機能と再利用可能な拡張ライブラリを収録。READMEでは、サイド質問、複数アカウント切替、設定同期、利用量確認、LSP診断、ブラウザー操作、作業管理、状態表示などを挙げている。",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "editonny",
       "genre": "coding-agent",
       "url": "https://github.com/soumatheusgomes/editonny",
@@ -140177,6 +140264,40 @@
       "fetched_at": "2026-12-19T17:13:54.460283+00:00",
       "path": "entries/coding-agent/xr843-master-skill.md",
       "summary": "READMEの説明では、仏教の原典を出典として示すことを目指すAI祖師ペルソナのAgentSkillフレームワークです。16人の祖師と複数の学習モードを収録し、Claude Code、Cursor、Codex CLI、OpenCode、Gemini CLI向けに提供するとしています。FoJinの検索連携、オフラインの経",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "working-activity",
+      "genre": "coding-agent",
+      "url": "https://github.com/ccch1mneyyy/working-activity",
+      "repo": "ccch1mneyyy/working-activity",
+      "license": "MIT",
+      "stars": 629,
+      "language": "TypeScript",
+      "created": "2026-07-23",
+      "updated": "2026-12-12",
+      "forks": 215,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 3699,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131282914423808094"
+      ],
+      "fetched_at": "2026-12-27T20:16:07.155676+00:00",
+      "path": "entries/coding-agent/ccch1mneyyy-working-activity.md",
+      "summary": "Pi CLI向けの作業状態行拡張。READMEによると、実行中のツールや経過時間、モデルの⏵自述、コンテキスト警告などを状態行に表示する。",
       "purposes": [
         "coding-agent"
       ]
@@ -142292,6 +142413,40 @@
       "fetched_at": "2026-12-21T05:54:40.685917+00:00",
       "path": "entries/coding-agent/cloudspannerecosystem-spannercg.md",
       "summary": "READMEによると、チームで共有するコードグラフを通じて、登録済みリポジトリのソース、呼び出し経路、変更の影響範囲をエージェントから調べられます。ローカルにcloneしていない登録済みリポジトリも対象にできます。投稿にあるToken消費・ツール呼び出し削減率はREADMEで確認できた機能説明とは分けて扱います。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "pi-anthropic-auth",
+      "genre": "coding-agent",
+      "url": "https://github.com/gotgenes/pi-anthropic-auth",
+      "repo": "gotgenes/pi-anthropic-auth",
+      "license": "MIT",
+      "stars": 460,
+      "language": "TypeScript",
+      "created": "2026-04-22",
+      "updated": "2026-12-26",
+      "forks": 40,
+      "open_issues": 0,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1811,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131282914423808094"
+      ],
+      "fetched_at": "2026-12-27T20:16:09.444943+00:00",
+      "path": "entries/coding-agent/gotgenes-pi-anthropic-auth.md",
+      "summary": "PiでClaude Pro/MaxのOAuthログインを使う際、Anthropicへのリクエストを互換性向けに整形する拡張。READMEによると、OAuthアクセストークン（sk-ant-oat）を検出した場合に限り適用され、通常のAnthropic APIキーや他プロバイダーへのリクエストはそのまま通る。対話中のリク",
       "purposes": [
         "coding-agent"
       ]
@@ -149263,6 +149418,38 @@
       ]
     },
     {
+      "name": "Pi Review Loop",
+      "genre": "coding-agent",
+      "url": "https://github.com/nicobailon/pi-review-loop",
+      "repo": "nicobailon/pi-review-loop",
+      "stars": 113,
+      "forks": 14,
+      "open_issues": 8,
+      "size_kb": 1426,
+      "language": "TypeScript",
+      "created": "2026-01-20",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131282914423808094"
+      ],
+      "fetched_at": "2026-12-27T20:16:31.634647+00:00",
+      "path": "entries/coding-agent/nicobailon-pi-review-loop.md",
+      "summary": "Pi coding agentにレビューを繰り返し依頼するループを追加する。レビューで問題を修正した場合は次のレビューを続け、問題なしと判定した場合は終了する。READMEでは、最大反復回数、起動パターン、終了パターン、修正済み判定パターン、レビュー用プロンプトを設定できると説明されている。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "omp-persistent-mode",
       "genre": "coding-agent",
       "url": "https://github.com/MiaAI-Lab/omp-persistent-mode",
@@ -149608,6 +149795,40 @@
       "fetched_at": "2026-12-22T13:37:38.972374+00:00",
       "path": "entries/coding-agent/globalmpc-nomore.md",
       "summary": "セッション内で繰り返された指示をまとめ、既存ルールと照合する。選択した指示を CLAUDE.md または AGENTS.md に追加できる。プロジェクト単位の分析と、合計値のみの共有用サマリーにも対応すると README は説明している。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "pi-hashline-readmap",
+      "genre": "coding-agent",
+      "url": "https://github.com/coctostan/pi-hashline-readmap",
+      "repo": "coctostan/pi-hashline-readmap",
+      "license": "MIT",
+      "stars": 109,
+      "language": "TypeScript",
+      "created": "2026-02-28",
+      "updated": "2026-12-27",
+      "forks": 22,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6650,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131282914423808094"
+      ],
+      "fetched_at": "2026-12-27T20:16:46.750440+00:00",
+      "path": "entries/coding-agent/coctostan-pi-hashline-readmap.md",
+      "summary": "Piのread、edit、grep、write、ls、findを置き換え、ast_searchを強化する拡張。ファイル内容由来のLINE:HASHアンカーを使った編集、シンボル単位のナビゲーション、検索結果から編集用アンカーへの移行、対応画像のPi添付読み込み、bash出力のANSIコード除去に対応する。lsとfind",
       "purposes": [
         "coding-agent"
       ]
@@ -194394,6 +194615,40 @@
       ]
     },
     {
+      "name": "ComfyUI Ideogram Edit Canvas",
+      "genre": "image-gen",
+      "url": "https://github.com/Moses2917/ComfyUI-Ideogram-Edit-Canvas",
+      "repo": "Moses2917/ComfyUI-Ideogram-Edit-Canvas",
+      "license": "MIT",
+      "stars": 10,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 28,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで説明されているのは編集指示の生成までで、Ideogram側での画像編集結果や品質は独立確認されていない。Ideogram本体の利用条件・商用利用条件はこのリポジトリのREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ner0__chan/status/2131291245641355395"
+      ],
+      "fetched_at": "2026-12-27T20:10:29.201220+00:00",
+      "path": "entries/image-gen/moses2917-comfyui-ideogram-edit-canvas.md",
+      "summary": "ボックスを選択・移動・サイズ変更し、その操作をIdeogram向けの編集指示キャプションに変換する。対象の移動、追加、編集、色変更、削除、背景切り抜きなどの操作を扱い、座標は0〜1000の正規化値で出力する。SAM 3などComfyUIのMASK出力を接続する任意機能もある。READMEは、出力を「ready-to-u",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "ComicCrafter AI",
       "genre": "image-gen",
       "url": "https://github.com/Balajee2k/AI-Comic-Crafter",
@@ -211085,6 +211340,28 @@
       "summary": "ADC 106th Annual Awardsの「AI Filmmaking - CapCut AI」部門に応募するための公式案内。CapCut Video Studioを使って映画を制作し、ADCの応募システムから提出する。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI Fluency for nonprofits（非営利団体向けAIリテラシー講座）",
+      "genre": "link-service",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-nonprofits",
+      "pricing": "free",
+      "pricing_detail": "公式ページでは「Free course」と記載。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2137062168780476535"
+      ],
+      "fetched_at": "2026-12-27T20:17:16Z",
+      "path": "links/link-service/academy.claude.com-ai-fluency-for-nonprofits-ai.md",
+      "summary": "非営利団体の職員が、組織の使命や価値を保ちながらAIを活用するための実践的な講座。",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -317948,6 +318225,40 @@
       ]
     },
     {
+      "name": "X News",
+      "genre": "other",
+      "url": "https://github.com/joeseesun/xnews",
+      "repo": "joeseesun/xnews",
+      "license": "unknown",
+      "stars": 149,
+      "language": "HTML",
+      "created": "2026-11-05",
+      "updated": "2026-12-27",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40675,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「完全で自然な中国語への書き換え」と説明しているが、品質や実用性は独立検証していない。GitHub APIのライセンス欄はunknownだが、READMEにはMITと記載されているため、リポジトリのライセンス表示は要確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125044480571314433"
+      ],
+      "fetched_at": "2026-12-27T20:17:47.589667+00:00",
+      "path": "entries/other/joeseesun-xnews.md",
+      "summary": "READMEによると、海外の創業者による長文投稿、X Articles、話題のAI動画を中国語に書き換え、元記事へのリンクと原メディアを添えて公開するサイト。公開サイトとRSSのURLもREADMEに記載されている。書き換え品質の独立検証はしていない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenHouse 3D",
       "genre": "other",
       "url": "https://github.com/yunfanye/openhouse-3d",
@@ -361412,6 +361723,33 @@
       ]
     },
     {
+      "name": "Irodori-TTS-v5-Small",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+      "model": "Aratako/Irodori-TTS-v5-Small",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 360,
+      "created": "2026-12-07",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "英語音声は入力できるが品質は評価されておらず、日本語より低い見込みと作者が記載。音声の自然さや指示追従などについて大規模な人手評価は行われていない。利用前に音声クローンの同意など、モデルカード記載の倫理上の制限を確認すること。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131296564375392284"
+      ],
+      "fetched_at": "2026-12-27T20:17:53Z",
+      "path": "models/tts-audio/aratako-irodori-tts-v5-small.md",
+      "summary": "日本語テキストからの音声合成。話者の文章による設計、参照音声によるボイスクローン、スタイル説明、テキスト内タグによる発話制御、既存音声の続きの生成に対応するとモデルカードに記載。1回の生成は最大60秒。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "King Balance Preview",
       "genre": "tts-audio",
       "url": "https://huggingface.co/longyu1315/king-balance-preview",
@@ -384934,6 +385272,31 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-runway.com.md",
       "summary": "動画生成サービスRunway。一覧の「Gen-3 trial」という説明は旧世代に基づく。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "SANA-Video 2.5",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+      "model": "Efficient-Large-Model/SANA-Video_2.5",
+      "license": "apache-2.0",
+      "downloads": 153303,
+      "likes": 66,
+      "created": "2026-11-30",
+      "updated": "2026-12-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131296564375392284"
+      ],
+      "fetched_at": "2026-12-27T20:18:24Z",
+      "path": "models/video-gen/efficient-large-model-sana-video_2.5.md",
+      "summary": "公式モデルカードによると、テキストから5・10・15秒、1344×768・24 FPSの動画と32 kHzステレオ音声を生成する。映像と音声を一度に生成し、台詞、効果音、環境音、音楽を含められる。複数ショットの指示にも対応する。これらはモデル提供者の説明であり、独立した実機検証ではない。",
       "purposes": [
         "video-gen"
       ]
