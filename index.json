@@ -1,5 +1,5 @@
 {
-  "count": 12342,
+  "count": 12352,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -56597,6 +56597,43 @@
       ]
     },
     {
+      "name": "Agentic Video Motion Editing with Point Tracks",
+      "genre": "agent-framework",
+      "url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+      "repo": "cdfan0627/Agentic-Video-Motion-Editing",
+      "license": "Apache-2.0",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 25405,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と要件に基づく登録。独立した実機動作確認および効果の検証は行っていない。動画生成モデルは832×480・49フレーム・16 fpsに限定される。セットアップでは約200 GBの生成モデル重みを取得し、全体で約250 GBのディスクが必要と記載。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131435593183994086"
+      ],
+      "fetched_at": "2026-12-27T16:10:39.324432+00:00",
+      "path": "entries/agent-framework/cdfan0627-agentic-video-motion-editing.md",
+      "summary": "動画内の動きを点軌跡として測定し、エージェントが編集先の軌跡を作成、軌跡条件付き動画変換モデルが入力動画と編集前後の軌跡から編集動画を生成する構成。テキスト指示に加え、ユーザーヒント、動き参照動画、物理シミュレーションを利用できる。README記載の対応入力は832×480、16 fps、49フレーム（約3.06秒）。",
+      "purposes": [
+        "agent-framework",
+        "video-gen",
+        "science",
+        "media"
+      ]
+    },
+    {
       "name": "Kinetic2D Skill",
       "genre": "agent-framework",
       "url": "https://github.com/leozanee/kinetic2d-skill",
@@ -68845,6 +68882,27 @@
       ]
     },
     {
+      "name": "BTTC Proposer Bonus",
+      "genre": "article",
+      "url": "https://doc.bt.io/docs/validator/core-components/proposer-bonus",
+      "published": "2022-08-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページの更新日は2022-08-29。記載された報酬設計が現在も適用されるか、実際の支給状況や再現性は確認していない。投稿本文の報酬配分率・年次収入式・委任者報酬の手数料条件は、この対象ページでは確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131460967292641768"
+      ],
+      "fetched_at": "2026-12-27T16:05:07.640565+00:00",
+      "path": "articles/2022-08-29-author-bttc-proposer-bonus.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BTTC Validator Staking",
       "genre": "article",
       "url": "https://doc.bt.io/docs/validator/staking",
@@ -73931,6 +73989,27 @@
       ],
       "fetched_at": "2026-12-24T18:46:59.887645+00:00",
       "path": "articles/2026-12-23-author-cluster-structure-predicts-and-improves-transfer-across-graphs.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Clustering and Sharing Incentives in BitTorrent Systems",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/cs/0703107",
+      "published": "2007-03-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は本論文を「フリーライドを完全には排除しない」点の根拠として挙げている。論文はその点を既存研究に基づく記述として紹介し、自身の実験では主に準拠クライアントの挙動と初期シード容量の影響を調べている。論文の結論を投稿の解釈と混同しないこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131457126828802371"
+      ],
+      "fetched_at": "2026-12-27T16:05:53.555245+00:00",
+      "path": "articles/2007-03-22-author-clustering-and-sharing-incentives-in-bittorrent-systems.md",
       "purposes": [
         "unclassified"
       ]
@@ -85080,6 +85159,27 @@
       "purposes": [
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Incentives Build Robustness in BitTorrent",
+      "genre": "article",
+      "url": "https://bittorrent.org/bittorrentecon.pdf",
+      "published": "2003-05-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が言及する「2007年のSIGMETRICS研究」はこの指定PDFとは別資料であり、ここでは検証していない。投稿の「長期比率を要求しない」は仕様上の数値比率要件が書かれていないことに関する投稿者の解釈で、論文の明示的な結論とは区別する。アルゴリズム説明は原文資料に基づくが、現在の各クライアントでの実装・挙動は個別確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131457126828802371"
+      ],
+      "fetched_at": "2026-12-27T16:05:51.041330+00:00",
+      "path": "articles/2003-05-22-author-incentives-build-robustness-in-bittorrent.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -97695,6 +97795,28 @@
       "path": "articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md",
       "purposes": [
         "training",
+        "model-serving"
+      ]
+    },
+    {
+      "name": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・速度の比較は記事内の説明によるもので、記事では2026-12-02時点のOpen ASR Leaderboardに対する内部レビュー済みとされ、後日の変更を反映しない。また、leaderboardへの提出は進行中と記載されている。記事に掲載された手順の実用性・再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/andresvilarino/status/2131426285494620507"
+      ],
+      "fetched_at": "2026-12-27T16:15:29.544160+00:00",
+      "path": "articles/2026-12-10-author-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to.md",
+      "purposes": [
+        "tts-audio",
         "model-serving"
       ]
     },
@@ -143349,6 +143471,41 @@
       "summary": "READMEの説明では、Muse.aiサンドボックスにcf-probe探针、Hermes、三層の保活機構（watchdog、platform hook探针、起動時hook）、MuseAutoApproveを導入する。READMEはMuseAutoApproveについて、サンドボックスからの外部通信に関する承認カードを自",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Film Studio Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/machina-exm/film-studio-skills",
+      "repo": "machina-exm/film-studio-skills",
+      "license": "unknown",
+      "language": "unknown",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「数百万ドル規模のAI映画制作で使われる手法」や一貫性向上などの効果はREADMEの作者説明で、独立検証は確認できていない。対応モデル、必要な実行環境・依存関係、ライセンスの詳細はREADMEに記載がない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 210,
+      "forks": 32,
+      "open_issues": 1,
+      "size_kb": 2552,
+      "created": "2026-08-14",
+      "updated": "2026-08-14",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/pas_pino0620/status/2131499258251776154"
+      ],
+      "fetched_at": "2026-12-27T16:13:54.285448+00:00",
+      "path": "entries/coding-agent/machina-exm-film-studio-skills.md",
+      "summary": "READMEでは、7つのスキルを順に使い、企画や脚本から生成用のショットプロンプトを準備する構成を説明している。順序は setup → studio-init → film-breakdown → reference-board → asset-passport → stress-test → shot-prompt。",
+      "purposes": [
+        "coding-agent",
+        "writing"
       ]
     },
     {
@@ -292888,6 +293045,40 @@
       ]
     },
     {
+      "name": "tufazip v2",
+      "genre": "other",
+      "url": "https://github.com/Tufalabs/tufazip",
+      "repo": "Tufalabs/tufazip",
+      "license": "MIT",
+      "stars": 1083,
+      "language": "Python",
+      "created": "2026-09-03",
+      "updated": "2026-11-21",
+      "forks": 74,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 4334,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行条件はLinux x86-64、NVIDIA B200 GPU 2基、GCC、CUDA 13.0、cuDNN 9.20、Python 3.12.3、uv。圧縮・展開時間やサイズは作者の提出データであり、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124925956720840758"
+      ],
+      "fetched_at": "2026-12-27T16:07:08.032386+00:00",
+      "path": "entries/other/tufalabs-tufazip.md",
+      "summary": "enwik9-v2.binを決定的に展開する。READMEは入力アーカイブのサイズを100,958,324 bytes、展開後のenwik9を1,000,000,000 bytesと記載している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "repo": "anishfn/shapeshift",
       "name": "Shapeshift",
       "genre": "other",
@@ -306165,6 +306356,40 @@
       "summary": "CityEngineのshape grammarルールを使ってUnreal Engine 5内でプロシージャルな建物を生成できます。パラメトリックなインターフェースから建物の高さ、スタイル、外観を調整でき、ランタイム生成にも対応するとREADMEに記載されています。建築スタイルはCityEngineで作成したRPK（C",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "Hydra",
+      "genre": "other",
+      "url": "https://github.com/ojack/hydra",
+      "repo": "ojack/hydra",
+      "stars": 283,
+      "forks": 15,
+      "open_issues": 2,
+      "size_kb": 92602,
+      "language": "unknown",
+      "created": "2022-06-13",
+      "updated": "2022-10-27",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2131487075488919840"
+      ],
+      "fetched_at": "2026-12-27T16:15:26.218796+00:00",
+      "path": "entries/other/ojack-hydra.md",
+      "summary": "ブラウザー上で映像をライブコーディングし、ソースの合成、色や座標の変換、Webカメラ・画像・動画・画面キャプチャの取り込み、別ウィンドウのHydraからの映像ストリーム利用ができる。READMEでは実験中・開発中と説明されている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -328163,6 +328388,35 @@
       "summary": "READMEには、FLUX 3 Action DROIDポリシーが元モデルの8個の未来動画潜在表現のうち位置1、3、5、7の4個を予測し、応答ごとに32個のロボットコマンドを出力するとある。また、Linux上でのネイティブ起動、合成リクエストの確認、練習用シーンの評価、アブレーション比較の手順を掲載している。",
       "purposes": [
         "robotics"
+      ]
+    },
+    {
+      "name": "FahadPrimeX-HexaQwen4-28B-A3B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/FahadPrimeX-HexaQwen4-28B-A3B-GGUF",
+      "model": "mradermacher/FahadPrimeX-HexaQwen4-28B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 4659,
+      "likes": 2,
+      "created": "2026-12-11",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「再学習なし」は作者ページの説明と一致しない。作者はRidge refit後にCoding-RL、Router調整、教師KL蒸留を行ったと記載している。ベンチマーク値は作者報告で、独立検証ではない。Q4_K_Mの配布ページ記載サイズは31.8 GB。作者ページには29.09 GiBとある。32 GB以上での利用を一律に保証する根拠や、実環境での必要メモリ量は確認できない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131404389004747180"
+      ],
+      "fetched_at": "2026-12-27T16:05:01Z",
+      "path": "models/other/mradermacher-fahadprimex-hexaqwen4-28b-a3b-gguf.md",
+      "summary": "Qwen4系を基にしたGGUFモデルをローカル推論に利用できる。配布ページにはllama.cpp、Ollama、Docker Model Runnerなどの起動例がある。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "ops"
       ]
     },
     {
@@ -376142,6 +376396,33 @@
       "purposes": [
         "video-gen",
         "vision"
+      ]
+    },
+    {
+      "name": "Nostos",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/laputazz/nostos",
+      "model": "laputazz/nostos",
+      "license": "apache-2.0",
+      "downloads": 73,
+      "likes": 1,
+      "created": "2026-12-02",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論フロントエンドには別配布のDepth Anything 3が必要で、モデルカードではCC BY-NC 4.0（非商用）とされている。この制約は同モデルを実行するパイプラインにも適用される。Windows版は量子化ビルドであり、論文の結果とは別の構成。ベンチマーク値とWindows版の速度・必要VRAMは作者側の記載で、独立実測ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131433837590913054"
+      ],
+      "fetched_at": "2026-12-27T16:12:10Z",
+      "path": "models/video-gen/laputazz-nostos.md",
+      "summary": "Hy-Nomasの動画生成に、過去の視点を現在のカメラへ投影して参照するreaderを追加するモデル重み。論文は、静的な背景の再訪時の整合性を高めつつ、人物や車などの動体を過去位置に固定しにくくする設計を説明している。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
