@@ -1,5 +1,5 @@
 {
-  "count": 12763,
+  "count": 12774,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45598,6 +45598,40 @@
       ]
     },
     {
+      "name": "ExecOrchestra",
+      "genre": "agent-framework",
+      "url": "https://github.com/AgenticOrgLab/ExecOrchestra",
+      "repo": "AgenticOrgLab/ExecOrchestra",
+      "license": "unknown",
+      "stars": 3203,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-10",
+      "forks": 14,
+      "open_issues": 2,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 20,
+      "size_kb": 10120,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用条件は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131158266075906392"
+      ],
+      "fetched_at": "2026-12-27T23:19:10.402401+00:00",
+      "path": "entries/agent-framework/agenticorglab-execorchestra.md",
+      "summary": "READMEでは、ツール、モデル、スキル、エージェントを実行可能なワークフローにまとめ、タスクに応じて生成処理と直接実行を割り当てるフレームワークと説明されています。実行モードは、処理内容を計画で固定するDirect、モデルに限定した役割を与えるLocalized、許可されたツールとセッション制限の範囲でモデルまたはエ",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "OpenHack",
       "genre": "agent-framework",
       "url": "https://github.com/openhackai/OpenHack",
@@ -81616,6 +81650,27 @@
       ]
     },
     {
+      "name": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns — Leaderboard",
+      "genre": "article",
+      "url": "https://ming053l.github.io/ForceEdit/#leaderboard",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果と性能の説明は記事著者による報告で、独立実測として確認したものではない。記事に記載された条件では、FLUX.2-klein-9B、768×768、pixel re-encoding、keep turnsなしの1,000編集比較でWall ΔEを示している。別の設定や環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131164819889831949"
+      ],
+      "fetched_at": "2026-12-27T23:15:47.048522+00:00",
+      "path": "articles/2026-12-10-author-forceedit-scaling-multi-turn-image-editing-to-1-000-turns-leaderboard.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.21099",
@@ -84668,6 +84723,27 @@
       ]
     },
     {
+      "name": "Google、Gemini agent for businessの世界展開を発表",
+      "genre": "article",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、提供範囲、精度・遅延・トークン使用量の数値はGoogleの記事内の説明・主張であり、独立した動作確認や実測ではない。OpenAIモデルは記事時点で翌週にプレビュー提供予定とされている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/N6MAC41717/status/2131163346888212849"
+      ],
+      "fetched_at": "2026-12-27T23:17:45.531001+00:00",
+      "path": "articles/2026-12-09-author-google-gemini-agent-for-business.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化",
       "genre": "article",
       "url": "https://japan.cnet.com/article/35256400/",
@@ -86551,6 +86627,28 @@
       "path": "articles/2026-12-18-author-how-many-neurons-does-a-model-use-to-store-someone-s-birthday.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "How much water and electricity does AI use?",
+      "genre": "article",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenAI自身による推定。調査対象は推論容量の4分の1強、単月のデータで、米国外の発電由来の水使用量・排出量は含まれない。見出しの数値には学習、API通信、データセンター建設、チップ製造を含まず、個別施設や地域への影響を示すものでもない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/N6MAC41717/status/2131163346888212849"
+      ],
+      "fetched_at": "2026-12-27T23:18:01.035913+00:00",
+      "path": "articles/2026-12-09-author-how-much-water-and-electricity-does-ai-use.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
       ]
     },
     {
@@ -97014,6 +97112,27 @@
       "path": "articles/2026-12-10-author-new-rf-detr-sizes-atto-femto-and-pico.md",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "New updates to SynthID Detector",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Verify AIはallowlistによる利用制限がある。Google公式ドキュメントではJPEG・PNG・WebP画像が対象で、検出は確率的であり誤検出・見逃しがあり得ると説明されている。Google Cloudの利用条件、クォータ、アカウント要件の個別適用はここでは確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/N6MAC41717/status/2131163346888212849"
+      ],
+      "fetched_at": "2026-12-27T23:18:23.604097+00:00",
+      "path": "articles/2026-12-10-author-new-updates-to-synthid-detector.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -119888,6 +120007,27 @@
       ]
     },
     {
+      "name": "流れていくMuseのスペース事例266件を1つにまとめました。ジャンルとブクマ順で作りたいものが見つかる全件レポートと、私の実作7個の頼み方をシェアします",
+      "genre": "article",
+      "url": "https://x.com/i/article/2129116997539483648",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "266件の集計値や事例の選定・解釈は著者の記事内の報告で、独立検証はしていない。記事本文では全件HTMLレポートが有料部分で案内されており、今回確認できた公開範囲から元データ全件は照合できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131167078963118422"
+      ],
+      "fetched_at": "2026-12-27T23:07:45.508235+00:00",
+      "path": "articles/2026-11-25-author-muse-266-1-7.md",
+      "purposes": [
+        "web-tools"
+      ]
+    },
+    {
       "name": "海光信息发布新一代DCU产品“深算四号”，已向重点客户送样验证",
       "genre": "article",
       "url": "https://www.thepaper.cn/newsDetail_forward_34697304",
@@ -137630,6 +137770,42 @@
         "web-ui",
         "mcp-server",
         "graphics"
+      ]
+    },
+    {
+      "name": "unslop-ui",
+      "genre": "coding-agent",
+      "url": "https://github.com/felipebasurto/unslop-ui",
+      "repo": "felipebasurto/unslop-ui",
+      "license": "MIT",
+      "stars": 1353,
+      "language": "TypeScript",
+      "created": "2026-10-27",
+      "updated": "2026-12-23",
+      "forks": 31,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 47,
+      "size_kb": 3341,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や変更結果の説明はREADMEに記載された作者の説明で、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131158266075906392"
+      ],
+      "fetched_at": "2026-12-27T23:13:32.183310+00:00",
+      "path": "entries/coding-agent/felipebasurto-unslop-ui.md",
+      "summary": "READMEによると、Webページ、アプリ、チャートの文言・装飾・視覚スタイル・レイアウト・挙動を確認し、定型的な装飾や冗長な表示などを整理するエージェントスキル。変更した文字列、残した項目、未解決タスクを含む短いレポートを返すと説明されている。",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
@@ -173531,6 +173707,41 @@
       ]
     },
     {
+      "name": "FA-Bench",
+      "genre": "eval",
+      "url": "https://github.com/olewave/fa-bench",
+      "repo": "olewave/fa-bench",
+      "license": "Apache-2.0",
+      "stars": 36,
+      "language": "Python",
+      "created": "2026-08-17",
+      "updated": "2026-12-26",
+      "forks": 9,
+      "open_issues": 4,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 46,
+      "size_kb": 1375,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載されたGemini Transcribe 1の順位・スコア・比較値は、添付READMEでは確認できず独立検証していない。READMEのベンチマーク基準は英語のTIMITとBuckeyeに基づく。公開数値の再現にはライセンス対象データと各システム固有の導入手順が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/weiwchu/status/2131160029957165315"
+      ],
+      "fetched_at": "2026-12-27T23:12:22.969202+00:00",
+      "path": "entries/eval/olewave-fa-bench.md",
+      "summary": "音声の単語・音素境界のタイムスタンプ精度と、ノイズ条件下での精度変化を評価する。参照トランスクリプトを与える強制アライナーと、独自に単語を認識するタイムスタンプ付きASRを別トラックで採点する。",
+      "purposes": [
+        "eval",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "porism",
       "genre": "eval",
       "url": "https://github.com/yusuftayman/porism",
@@ -176143,6 +176354,26 @@
       "summary": "短い推論の後にanswer、confidence、decision（answerまたはescalate）をJSON形式で返す。escalateは、より強いモデルへ引き継ぐ判断を表す。引き継ぎ先のモデルは利用側で選ぶ。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "FA-Bench: 強制アライメントとASRの単語・音素タイムスタンプ精度ベンチマーク",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2609.32396",
+      "published": "2026-09-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/weiwchu/status/2131160029957165315"
+      ],
+      "fetched_at": "2026-12-27T23:12:07.918453+00:00",
+      "path": "articles/2026-09-26-author-fa-bench-asr.md",
+      "purposes": [
+        "eval",
+        "tts-audio"
       ]
     },
     {
@@ -332885,6 +333116,40 @@
       ]
     },
     {
+      "name": "SpeakLeash Bielik Papers",
+      "genre": "other",
+      "url": "https://github.com/speakleash/bielik-papers",
+      "repo": "speakleash/bielik-papers",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "レポートの評価値は著者らの評価条件における報告で、一般利用環境での独立再現を示すものではない。言語の収録はその言語での能力や信頼性を保証しない。リポジトリのライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 3885,
+      "language": "unknown",
+      "created": "2025-12-31",
+      "updated": "2026-12-08",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131178043725001169"
+      ],
+      "fetched_at": "2026-12-27T23:09:43Z",
+      "path": "entries/other/speakleash-bielik-papers.md",
+      "summary": "SpeakLeashが公開するBielikモデル関連論文のリポジトリ。v3.2技術レポートを含み、学習データ構成や評価結果を参照できる。",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "AR:S_Track",
       "genre": "other",
       "url": "https://github.com/romashkoalex-tech/ars-track",
@@ -376083,6 +376348,40 @@
       "fetched_at": "2026-11-24T00:32:19.757493+00:00",
       "path": "entries/video-gen/tencent-hunyuan-hunyuan-gamecraft-1.0.md",
       "summary": "参照画像とプロンプトに、キーボードやマウスの操作信号を組み合わせてゲーム環境の映像を生成する。READMEの推論例では、アクションを33フレームごとに指定し、--action-listと--action-speed-listで操作と移動量を渡す。アクション列を長くして映像を延長できると説明されている。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "Gary AI 实时直播间",
+      "genre": "video-gen",
+      "url": "https://github.com/garycaogan/gary-ai-live-avatar",
+      "repo": "garycaogan/gary-ai-live-avatar",
+      "license": "MIT",
+      "stars": 760,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-11-16",
+      "forks": 180,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は歌唱と带货を対応機能として挙げていますが、READMEは両方を未対応として明記しています。背景変更・道具利用は既定で無効と説明されていますが、READMEには私的テスト向けの有効化設定も記載されているため、未対応とは扱いません。READMEにない点歌・自動録画・複数平台の弾幕取り込みは、記載がないことだけでは反証としません。 Viduの料金はREADME記載値で、公式料金表とは照合していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aehyok/status/2125104363798671844"
+      ],
+      "fetched_at": "2026-12-27T23:15:56.132699+00:00",
+      "path": "entries/video-gen/garycaogan-gary-ai-live-avatar.md",
+      "summary": "作者のREADMEでは、弾幕をフィルタリングして順番に処理し、会話、衣装変更、小さな動作などに振り分けるライブ配信制御プロジェクトと説明されています。画面・音声・応答の生成はVidu S2のリアルタイムデジタルヒューマンが担当し、このリポジトリは弾幕処理、キャラクターと衣装管理、配信画面のオーバーレイ、ローカル作業画面",
       "purposes": [
         "video-gen"
       ]
