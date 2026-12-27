@@ -1,5 +1,5 @@
 {
-  "count": 12003,
+  "count": 12022,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3517,6 +3517,40 @@
         "3d-motion",
         "development",
         "animation"
+      ]
+    },
+    {
+      "name": "mjlab",
+      "genre": "3d-motion",
+      "url": "https://github.com/mujocolab/mjlab",
+      "repo": "mujocolab/mjlab",
+      "license": "Apache-2.0",
+      "stars": 3580,
+      "language": "Python",
+      "created": "2025-06-10",
+      "updated": "2026-12-22",
+      "forks": 641,
+      "open_issues": 74,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 117694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習にはNVIDIA GPUが必要。macOSは評価のみ対応。READMEの手順・機能説明に基づく登録で、実機での動作や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131652729332441569"
+      ],
+      "fetched_at": "2026-12-27T11:31:27.350708+00:00",
+      "path": "entries/3d-motion/mujocolab-mjlab.md",
+      "summary": "Isaac Labのmanager-based APIとMuJoCo Warpを組み合わせ、環境設計用の構成可能な部品とMuJoCoネイティブデータ構造への直接アクセスを提供する。Unitree G1の速度追従および参照モーション模倣の学習例がREADMEにある。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -18536,6 +18570,40 @@
       ]
     },
     {
+      "name": "Fly around Bangkok, or your own city",
+      "genre": "3d-motion",
+      "url": "https://github.com/pk-code-pk/flyaroundbkk",
+      "repo": "pk-code-pk/flyaroundbkk",
+      "license": "MIT",
+      "stars": 68,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-27",
+      "forks": 21,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 1247720,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、バンコクの地表画像はMaxar Open Data由来で商用利用不可、地図データはOpenStreetMap contributorsのODbLで、ページ上にクレジットが必要。DATA.mdの内容は未確認のため、個別データの条件やクレジット表記の詳細は不明。投稿者が述べるロッテルダム生成時間・仕上がりは独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136971571491401738"
+      ],
+      "fetched_at": "2026-12-27T11:29:10.201657+00:00",
+      "path": "entries/3d-motion/pk-code-pk-flyaroundbkk.md",
+      "summary": "ブラウザー上で3D都市を表示し、飛行視点で移動できる。READMEでは、パイプラインが都市ごとの建物・高さ・道路・水域・樹木を用意し、エンジンがファサード、交通、人、船、天候、光を加えると説明している。バンコクには手作業で作った地区やランドマーク等も含まれる。他都市は生成直後には同種の手作業パーツを持たず、追加可能。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "fal-3d-unreal",
       "genre": "3d-motion",
       "url": "https://github.com/blendi-remade/fal-3d-unreal",
@@ -18916,6 +18984,41 @@
       "summary": "2Dの編集済み参照画像と、変更箇所をマスクした複数視点画像を使って、別視点からレンダリング可能な3Dシーンのインペインティングを行う研究実装です。READMEでは、2Dインペイント案から3Dシーンを生成する参照ベースのfeed-forward方式と説明されています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Layer Explode for Nano Banana 3",
+      "genre": "3d-motion",
+      "url": "https://github.com/paolotosolini/nano-banana-3-layer-explode",
+      "repo": "paolotosolini/nano-banana-3-layer-explode",
+      "license": "MIT",
+      "stars": 62,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 16712,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの所要時間や分解結果の品質は作者の説明で、独立した実測ではありません。結果の分割は実行ごとに変わり、小さな背景要素や地面の影が保持されない場合があるとREADMEに記載されています。利用には有料tierのGemini APIキーが必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131660331474710967"
+      ],
+      "fetched_at": "2026-12-27T11:23:29.118676+00:00",
+      "path": "entries/3d-motion/paolotosolini-nano-banana-3-layer-explode.md",
+      "summary": "写真を背景と前景要素の透過レイヤーに分け、Three.jsの画面で前後に広げたり、奥行き・表示・順序を調整したりできます。写真の正面表示ではマウス、矢印キー、WASDまたは端末の傾きで視差を操作できます。2:1の正距円筒360°画像は入れ子の球として表示し、内側から見回すか、外側から層を確認できます。各レイヤーをフル解",
+      "purposes": [
+        "3d-motion",
+        "image-gen"
       ]
     },
     {
@@ -31249,6 +31352,27 @@
       "purposes": [
         "3d-motion",
         "robotics"
+      ]
+    },
+    {
+      "name": "PhysForce: Physics-aware Force Control for Interactive Video World Model",
+      "genre": "3d-motion",
+      "url": "https://xuxuancheng0208.github.io/PhysForce_page/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法の説明と性能値は著者らの資料に基づく。実機での動作、独立した再現性、実用上の有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124822769905057945"
+      ],
+      "fetched_at": "2026-12-27T11:23:18.067431+00:00",
+      "path": "articles/2026-11-20-author-physforce-physics-aware-force-control-for-interactive-video-world-model.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -66848,6 +66972,27 @@
       ]
     },
     {
+      "name": "BTTC Validator Staking",
+      "genre": "article",
+      "url": "https://doc.bt.io/docs/validator/staking",
+      "published": "2022-08-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象の公式ステーキング文書は2022-08-29更新で、現在の記載はバリデーターのステークと80 checkpointsのロックが中心。投稿にある1兆BTT、ノードごとの一票、パートナー報酬分配、委任の詳細は当該文書には見当たらず、2026年10月版白書の記述。白書の設計説明であり、実運用での適用状況は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131664774320570637"
+      ],
+      "fetched_at": "2026-12-27T11:28:31.862610+00:00",
+      "path": "articles/2022-08-29-author-bttc-validator-staking.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.33031",
@@ -67302,6 +67447,27 @@
       ],
       "fetched_at": "2026-12-24T08:48:37.140336+00:00",
       "path": "articles/2026-12-18-author-bit-face.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BitTorrent (BTT) White Paper — Oct. 2026",
+      "genre": "article",
+      "url": "https://www.bittorrent.com/btt/btt-docs/BitTorrent_(BTT)_White_Paper_2026_Oct_EN.pdf",
+      "published": "2026-10-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "白書記載の設計説明を登録。稼働中の実装や投稿にある「旧BTTC Bridgeサービス停止」の現状は、この白書だけでは確認していない。ステーキング条件・ロック期間等の実運用も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131664774320570637"
+      ],
+      "fetched_at": "2026-12-27T11:28:30.723325+00:00",
+      "path": "articles/2026-10-01-author-bittorrent-btt-white-paper-oct.-2026.md",
       "purposes": [
         "unclassified"
       ]
@@ -111671,6 +111837,27 @@
       ]
     },
     {
+      "name": "時事通信：最先端「6.3アストラ」公開　音声や動画を直接理解",
+      "genre": "article",
+      "url": "https://www.jiji.com/jc/article?k=2026121200451&g=int",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "時事通信の元ページは取得できず、記事の公開日・本文はYahoo!ファイナンスに転載された時事通信配信記事で確認。音声・動画理解などの機能説明や性能評価はOpenAIの発表に基づくもので、記事中の記述だけでは独立した実機検証を示さない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/jijicom/status/2131645532045193322"
+      ],
+      "fetched_at": "2026-12-27T11:34:16.250258+00:00",
+      "path": "articles/2026-12-12-author-6.3-55fec4ee43.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました",
       "genre": "article",
       "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
@@ -146161,6 +146348,43 @@
       ]
     },
     {
+      "name": "2D-in-3D Animated Shorts — Antigravity Free Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/SandeshYaar/antigravity-animated-shorts",
+      "repo": "SandeshYaar/antigravity-animated-shorts",
+      "license": "MIT",
+      "stars": 39,
+      "language": "TypeScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 47800,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「Proven on」とする短編の制作実績や出力品質はREADME作者の説明であり、独立検証はしていない。参照フレームはスタイル研究用のみとREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131652778036695538"
+      ],
+      "fetched_at": "2026-12-27T11:25:58.843401+00:00",
+      "path": "entries/coding-agent/sandeshyaar-antigravity-animated-shorts.md",
+      "summary": "READMEによると、Google Antigravity向けスキルが、話題・事実の調査、脚本、音声、ショット計画、静止画制作、レンダリングまでの制作工程を案内する。Three.jsをRemotion内で使い、2Dキャラクターをカラフルな3D空間に配置した縦型アニメーション短編をローカルPCでレンダリングする構成。",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "writing",
+        "animation"
+      ]
+    },
+    {
       "name": "Blender Low Poly Modelling Skill",
       "genre": "coding-agent",
       "url": "https://github.com/ozanzeng/blender-LPM-skill",
@@ -153413,6 +153637,40 @@
       "last_release_at": "",
       "path": "entries/coding-agent/du8866-nice-jobfit.md",
       "summary": "求人票の要件を必須・歓迎に分け、履歴書との一致を「一致・一部一致・不足」で整理する。該当箇所の引用、求人票にあって履歴書にない語、既存の記述に基づく編集案、就労資格に関するフラグを表示する。英語・中国語に対応するとREADMEに記載。モデルの引用は履歴書内に存在するかコードで検証し、見つからない引用は除去する。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Open-Claude",
+      "genre": "coding-agent",
+      "url": "https://github.com/armand0e/open-claude-desktop",
+      "repo": "armand0e/open-claude-desktop",
+      "license": "MIT",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 10332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README冒頭はWindowsとLinux向けと説明していますが、実行要件はWindowsと記載されています。Linuxでの実行条件はREADME内で確定できません。READMEの機能説明と手順は作者の記述で、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124806669951435037"
+      ],
+      "fetched_at": "2026-12-27T11:22:36.126934+00:00",
+      "path": "entries/coding-agent/armand0e-open-claude-desktop.md",
+      "summary": "READMEによると、ローカルモードのChatとCodeを備え、OpenAI Chat Completions互換の接続先およびAnthropic Messages接続を利用できます。モデル・エンドポイント設定、会話やCodeセッションの保存、ファイル・検索・シェル等のツール、MCP設定も説明されています。これらはRE",
       "purposes": [
         "coding-agent"
       ]
@@ -165786,6 +166044,33 @@
       ]
     },
     {
+      "name": "Stet-9B",
+      "genre": "eval",
+      "url": "https://huggingface.co/strangelab/stet-9b",
+      "model": "strangelab/stet-9b",
+      "license": "apache-2.0",
+      "downloads": 363,
+      "likes": 0,
+      "created": "2026-12-09",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク数値はモデル作者の報告で、独立実測ではない。公式カードも誤りが残ると明記している。日本語は英語専用の対象範囲外。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131662085734175060"
+      ],
+      "fetched_at": "2026-12-27T11:22:16Z",
+      "path": "models/eval/strangelab-stet-9b.md",
+      "summary": "英語文章の推敲・書き換えを行い、数値、事実、帰属、条件、例外などの保持を目指すモデル。監査用LoRAを使って編集文を元文と照合し、必要に応じて修正する2段階の手順が案内されている。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "StetによるOpus 5.6とOpus 5.5の69件の開発タスク比較",
       "genre": "eval",
       "url": "https://www.stet.sh/blog/opus-5-6-vs-opus-5-5",
@@ -176814,6 +177099,27 @@
       "purposes": [
         "finance-quant",
         "agent"
+      ]
+    },
+    {
+      "name": "Bank of America: Dividends and quality lead in Asia ex-Japan year to date, while cyclical signals remain positive",
+      "genre": "finance-quant",
+      "url": "https://unhidea.com/en/articles/bank-of-america-dividends-and-quality-lead-in-asia-ex-japan-1e490216",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はBofAのレポート内容を紹介する二次資料で、記載された仮想バックテストの数値や市場解釈を独立検証したものではない。記事自身も、Quantessentialは推奨ポートフォリオではなく、掲載成績は特定戦略の仮想バックテストで実際に直接達成できる投資家リターンではないと説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/UnHideA/status/2131665321819881591"
+      ],
+      "fetched_at": "2026-12-27T11:19:44.906507+00:00",
+      "path": "articles/2026-12-12-author-bank-of-america-dividends-and-quality-lead-in-asia-ex-japan-year-to-date-while-c.md",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -202562,6 +202868,30 @@
       ]
     },
     {
+      "name": "Site Audit",
+      "genre": "link-service",
+      "url": "https://grok-bot.directory/bots/site-audit",
+      "pricing": "unknown",
+      "pricing_detail": "掲載ページに料金の記載なし。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金の記載は確認できず不明。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/grokbot_studio/status/2124807684646154362"
+      ],
+      "fetched_at": "2026-12-27T11:33:17Z",
+      "path": "links/link-service/grok-bot.directory-site-audit.md",
+      "summary": "SEOやコンテンツなど、ウェブサイトの複数領域を監査するGrok Botとして掲載されている。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Smallpdf",
       "genre": "link-service",
       "url": "https://smallpdf.com/",
@@ -223439,6 +223769,40 @@
         "model-serving",
         "eval",
         "model-design"
+      ]
+    },
+    {
+      "name": "ComfyUI-StrataRing",
+      "genre": "model-serving",
+      "url": "https://github.com/alexeyvolkoff/ComfyUI-StrataRing",
+      "repo": "alexeyvolkoff/ComfyUI-StrataRing",
+      "license": "unknown",
+      "stars": 43,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-23",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 55,
+      "size_kb": 7349,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・VRAM・DMA隠蔽率などは作者による報告で、独立した実測ではありません。掲載手順・数値の実用性や再現性は未確認です。ライセンスは取得情報で不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2131665753573388308"
+      ],
+      "fetched_at": "2026-12-27T11:26:38.695670+00:00",
+      "path": "entries/model-serving/alexeyvolkoff-comfyui-strataring.md",
+      "summary": "READMEによると、ComfyUIで大きなBF16 DiTモデルをGPU VRAMより大きい状態で実行するための「StrataRing Offload」ノードを提供します。READMEは、連続したpinned host buffer、2スロットのGPU ring buffer、PCIe先読み、LoRA適用、Comfy",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -287129,6 +287493,40 @@
       ]
     },
     {
+      "name": "PocketNT",
+      "genre": "other",
+      "url": "https://github.com/everettjf/PocketNT",
+      "repo": "everettjf/PocketNT",
+      "license": "GPL-3.0",
+      "stars": 923,
+      "language": "C++",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 60,
+      "open_issues": 100,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3358,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、動作確認はPixel 10 Pro 1台のみで、多くのプログラムはまだ起動しない可能性があります。Windowsのファイル権限などの境界をPocketNT内部では強制せず、ブラウザーのサンドボックスもWindows上より保護が弱いと説明されています。信頼できないファイルは開かないようREADMEが案内しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137130115976872180"
+      ],
+      "fetched_at": "2026-12-27T11:24:23.016823+00:00",
+      "path": "entries/other/everettjf-pocketnt.md",
+      "summary": "Android上でWindowsの64ビットプログラムを動かすユーザーモードNTカーネルです。ARM64プログラムは端末のCPU上で直接実行し、x64プログラムはWindows 11 for ArmのPrismを介して実行するとREADMEは説明しています。対応例としてFirefox、Visual Studio Cod",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Hermes Conduit",
       "genre": "other",
       "url": "https://github.com/kaishi00/hermes-conduit",
@@ -295161,6 +295559,40 @@
       "fetched_at": "2026-12-24T19:15:23.384745+00:00",
       "path": "entries/other/smoovplay-smoovplay.md",
       "summary": "コンソールからPCへ送られる映像に対して、RIFEで中間フレームを生成し、30 fpsの映像を60、90、最大120 fpsで表示する機能を提供するとREADMEは説明している。AMD FSR 1またはExperimentalのNVIDIA RTX Video Super Resolutionによる拡大・鮮明化にも対応",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Calcite",
+      "genre": "other",
+      "url": "https://github.com/ellipog/calcite",
+      "repo": "ellipog/calcite",
+      "license": "MIT",
+      "stars": 419,
+      "language": "unknown",
+      "created": "2026-10-26",
+      "updated": "2026-12-27",
+      "forks": 23,
+      "open_issues": 21,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 651084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131661836688777717"
+      ],
+      "fetched_at": "2026-12-27T11:28:27.062468+00:00",
+      "path": "entries/other/ellipog-calcite.md",
+      "summary": "Minecraft: Java Edition 26.4.1向けのサーバー実装。READMEは、バニラと同じワールド形式や地形、コマンド、データパック、Mojangアカウントによるオンラインモードなどを挙げる。Calcite独自APIのネイティブおよびサンドボックス化WebAssemblyプラグインに対応すると説明して",
       "purposes": [
         "unclassified"
       ]
@@ -309728,6 +310160,40 @@
       ]
     },
     {
+      "name": "GreedyTile",
+      "genre": "other",
+      "url": "https://github.com/GeEom/greedytile",
+      "repo": "GeEom/greedytile",
+      "license": "MIT",
+      "stars": 28,
+      "language": "Rust",
+      "created": "2025-07-06",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 1827,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124820253297267114"
+      ],
+      "fetched_at": "2026-12-27T11:20:43.043631+00:00",
+      "path": "entries/other/geeom-greedytile.md",
+      "summary": "入力画像から3×3ピクセルタイルを抽出して新しいパターンを生成する。タイルの配置では有効な選択肢が少ない位置を優先し、元画像のピクセル比率やピクセル間の距離パターンを考慮する。選択肢がなくなった場合は局所領域のピクセルを取り除いて続行する。回転、反転、配置アニメーションの生成に対応する。",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "HairFlow NPR",
       "genre": "other",
       "url": "https://github.com/silkkk0812-ops/HairFlow-NPR",
@@ -311477,6 +311943,40 @@
       ]
     },
     {
+      "name": "Jeff Live 2d",
+      "genre": "other",
+      "url": "https://github.com/jeffstudio-dev/Jeff-live2d",
+      "repo": "jeffstudio-dev/Jeff-live2d",
+      "license": "MIT",
+      "stars": 17,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 79677,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "60fps、変形品質、QAゲートの効果はREADME上の作者の説明で、独立した実測や再現確認はしていない。Agent Skillで新規キャラクターを作成する場合はGemini APIまたはGoogle Flowを使う手順が記載されているが、利用条件はこのREADME抜粋では確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131645226678648832"
+      ],
+      "fetched_at": "2026-12-27T11:33:22.030269+00:00",
+      "path": "entries/other/jeffstudio-dev-jeff-live2d.md",
+      "summary": "READMEによると、WebGL2を使って複数レイヤーのイラストにメッシュ変形、まばたき、胸部の呼吸表現、GPUシェーダー効果を加え、ブラウザー上で表示する。ズーム・パン、レイヤー確認、WebM録画、PNG出力機能も説明されている。静止画から動くキャラクターを作るAgent Skillを同梱し、レイヤー計画、物理設定、",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "京东青龙脚本仓库",
       "genre": "other",
       "url": "https://github.com/993052100-sketch/jd-qinglong",
@@ -312343,6 +312843,40 @@
       "summary": "SQLから二値判定、候補ラベルへの分類、順序付き尺度での採点を行う。テキスト、JSON、DuckDBのSTRUCT・LIST・ARRAYを入力にできる。",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "pix-canvas",
+      "genre": "other",
+      "url": "https://github.com/hmldns/pix-canvas",
+      "repo": "hmldns/pix-canvas",
+      "license": "unknown",
+      "stars": 14,
+      "language": "TypeScript",
+      "created": "2025-07-20",
+      "updated": "2026-10-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 4278,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある「200ms未満で更新」「滑らかな60 FPS描画」などの性能記述は作者側の説明で、独立した実測としては確認していません。READMEにライセンスの記載を確認できず、利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124827805594833368"
+      ],
+      "fetched_at": "2026-12-27T11:30:57.868644+00:00",
+      "path": "entries/other/hmldns-pix-canvas.md",
+      "summary": "匿名で参加して、5000×5000ピクセルの共有キャンバスに描画できます。ズーム・パン、参加者のカーソル表示、オンライン参加者とのチャットに対応するとREADMEに記載されています。ピクセル更新はWebSocket、カーソルとチャットはWebRTCのデータチャネルを使う構成です。",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -361684,6 +362218,41 @@
         "video-gen",
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "ComfyUI H3 piFlow X2 Stream",
+      "genre": "video-gen",
+      "url": "https://github.com/sepiablue-ai/ComfyUI-H3-piFlow-X2-Stream",
+      "repo": "sepiablue-ai/ComfyUI-H3-piFlow-X2-Stream",
+      "license": "GPL-3.0",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 1626,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質・音声の結果はREADME記載の作者による測定・評価。RTX 50シリーズでは未実機テストで、動作保証なし。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2124816029037760771"
+      ],
+      "fetched_at": "2026-12-27T11:24:14.166025+00:00",
+      "path": "entries/video-gen/sepiablue-ai-comfyui-h3-piflow-x2-stream.md",
+      "summary": "ComfyUIでpi-H3とSpark-H3のsparse attention、X2 VAEを組み合わせ、音声付き動画を生成するワークフローを提供する。READMEでは5秒・1088×1920の生成例と、RTX 4070 12GBでの作者測定値を掲載。ワークフローはGPU世代別に用意されている。",
+      "purposes": [
+        "video-gen",
+        "model-design"
       ]
     },
     {
