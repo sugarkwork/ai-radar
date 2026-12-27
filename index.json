@@ -1,5 +1,5 @@
 {
-  "count": 11232,
+  "count": 11238,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18401,6 +18401,37 @@
       "fetched_at": "2026-12-26T15:18:16.475721+00:00",
       "path": "entries/3d-motion/stanshumsky-comfyui-depthpro2.md",
       "summary": "READMEによると、Depth Pro 2を使って単画像または動画フレーム群のメートル単位の単眼深度を推定するComfyUIノード群。推定焦点距離または既知の焦点距離の指定、深度のカラー表示、カメラ空間位置パスの生成、16-bit PNG・float深度・PLYの保存などを提供すると説明されている。機能・品質は作者の"
+    },
+    {
+      "name": "ComfyUI-SHARP-Gaussian-Stereo",
+      "genre": "3d-motion",
+      "url": "https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo",
+      "repo": "Well-Made/ComfyUI-SHARP-Gaussian-Stereo",
+      "license": "unknown",
+      "stars": 26,
+      "language": "JavaScript",
+      "created": "2026-11-26",
+      "updated": "2026-12-17",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPI情報でunknown。READMEにもライセンス条件の記載を確認できないため、利用・再配布条件は不明。実機での動作や再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132030265270653207"
+      ],
+      "fetched_at": "2026-12-27T01:51:42.127674+00:00",
+      "path": "entries/3d-motion/well-made-comfyui-sharp-gaussian-stereo.md",
+      "summary": "ComfyUIの画像にApple SHARPを適用してGaussian Splatを生成し、ブラウザー上でステレオまたはモノ表示する。IMAGE出力は実行時点のビューアー表示を画像として取得し、SPLAT出力は互換ノードで後続処理できるGaussianデータを渡す。PLY、SPZ、KSPLAT形式での書き出しにも対応す"
     },
     {
       "name": "Live2D風 キャラクタービューア",
@@ -59653,6 +59684,24 @@
       "path": "articles/2024-07-28-author-controllable-neural-style-transfer-for-dynamic-meshes.md"
     },
     {
+      "name": "Copilot 研修で社員に何を教えるか｜定着しない理由と組み立て方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-kenshu-shain-ni-oshieru-koto.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研修の順序や効果測定方法は著者の提案。紹介されている企業事例は記事内での報告であり、独立した再測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136913420511477883"
+      ],
+      "fetched_at": "2026-12-27T02:02:21.897974+00:00",
+      "path": "articles/2026-12-27-author-copilot.md"
+    },
+    {
       "name": "Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-07-copilot-tsukaenai-gyomu-koritsuka-tsugi.html",
@@ -87569,6 +87618,22 @@
       "path": "articles/2026-12-17-author-be7b5666.md"
     },
     {
+      "name": "ホームページのお知らせを自分で更新したい会社へ｜Sveltia CMS の導入キットと電子書籍『Sveltia CMS 入門』",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/homepage-oshirase-jibun-de-koushin-sveltia-cms",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136939357819015621"
+      ],
+      "fetched_at": "2026-12-27T01:59:48.190310+00:00",
+      "path": "articles/2026-12-25-author-sveltia-cms-sveltia-cms.md"
+    },
+    {
       "name": "マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-microsoft-365-shogai-outlook-teams-genin-fukkyu.html",
@@ -88154,6 +88219,24 @@
       ],
       "fetched_at": "2026-12-21T14:14:52.602656+00:00",
       "path": "articles/2026-12-20-author-x-direct-kurage-mind-f34d44d2a419bc1f.md"
+    },
+    {
+      "name": "会社のホームページをGitHubで公開するとき、メールはどうする？｜独自ドメインの設定と、Google Workspace・Microsoft 365への移し方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-27-homepage-github-pages-dokuji-domain-mail.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元記事URLは取得できず、記事本文全体は確認できていない。記事の紹介文と同じ著者サイト上の動画脚本では、wwwなしのDNS設定でメールが届かなくなるとの説明があるが、どのDNSレコード構成を指すかは明確でない。実際の変更前に、利用中のメールサービスとDNS設定を確認すること。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136939357819015621"
+      ],
+      "fetched_at": "2026-12-27T01:55:55.537296+00:00",
+      "path": "articles/2026-12-27-author-github-google-workspace-microsoft-365.md"
     },
     {
       "name": "会議用イヤホンは「マイク」で選ぶ ── Claudeに評価アプリを作らせて店頭で20分比較した",
@@ -248407,6 +248490,37 @@
       "summary": "ブラウザーで動くピクセルアートエディター。READMEでは、23種類の描画ツール、レイヤーやグループ、アニメーション、PNG・GIF・スプライトシート・.aseなどへの書き出しを説明している。ゲーム制作機能では、タイルを使ったシーンやキャラクター、敵、アイテム、ルール、音楽などを組み合わせ、完成したゲームをHTMLペー"
     },
     {
+      "name": "Long Wind",
+      "genre": "other",
+      "url": "https://github.com/jbang2004/long-wind",
+      "repo": "jbang2004/long-wind",
+      "license": "unknown",
+      "stars": 137,
+      "language": "JavaScript",
+      "created": "2026-09-26",
+      "updated": "2026-11-29",
+      "forks": 53,
+      "open_issues": 4,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 117311,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの制作経緯・性能改善・テスト数などは作者の記述で、独立した実測や再現確認は未確認。ソースコードはMITと記載されているが、第三者製アセットは個別ライセンスで、キャラクターモデルとMixamoモーションはMIT対象外とされている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124495615107190900"
+      ],
+      "fetched_at": "2026-12-27T01:55:36.132083+00:00",
+      "path": "entries/other/jbang2004-long-wind.md",
+      "summary": "three.js / WebGLで動作するブラウザー向け武侠アクションゲーム。草原、雨の竹林、灯籠のある運河沿いの町の3章を収録。軽攻撃・重攻撃、連撃、ガード・パリィ、回避、架勢崩し、処刑、剣気などの戦闘要素がREADMEに記載されている。地形・植生・町・天候・市民は手続き生成、音楽や効果音などはWebAudioでリア"
+    },
+    {
       "name": "ApeAdmin",
       "genre": "other",
       "url": "https://github.com/KevinLiss/ApeAdmin",
@@ -283926,6 +284040,24 @@
       ],
       "fetched_at": "2026-12-26T10:22:53.713817+00:00",
       "path": "articles/2026-12-14-author-v6.1-and-v6.1-wild-crisper-vocals-and-more-control.md"
+    },
+    {
+      "name": "サエラちゃん開発日記（12/13：2回目）— Irodori-TTS v5で音声応答を短縮した報告",
+      "genre": "tts-audio",
+      "url": "https://x.com/saera_ai/status/2132026487780073819",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2.15秒から1.29秒への短縮は投稿者の報告。比較環境や測定条件の詳細は確認できず、独立実測ではない。投稿には発話終了判定モデルの名称・設定・実装手順も示されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/saera_ai/status/2132026487780073819"
+      ],
+      "fetched_at": "2026-12-27T01:50:15.687166+00:00",
+      "path": "articles/2026-12-13-author-12-13-2-irodori-tts-v5.md"
     },
     {
       "name": "劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応",

@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 11232 件 — リポジトリ 7201, リンク集 310, 記事 2949, モデル 752, プロンプト 20 / ⚑ 要確認 9654 件
+収録 11238 件 — リポジトリ 7203, リンク集 310, 記事 2953, モデル 752, プロンプト 20 / ⚑ 要確認 9659 件
 
-## リポジトリ（7201）
+## リポジトリ（7203）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（2271）
+### その他（2272）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1844,6 +1844,7 @@
 | [PMX Viewer](entries/other/aniplotstudio-pmx-viewer.md) ⚑ | 140 | 18 | 週次 | 10 | 2026-12-11 | 2026-12-26 | 2026-12-27 | unknown |
 | [PureCutCNC](entries/other/purecutcnc-purecutcnc.md) ⚑ | 139 | 17 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-27 | Apache-2.0 |
 | [Crivo](entries/other/ravelroot-pixel-art-matrix-editor.md) ⚑ | 137 | 4 | 毎日 | 21 | 2026-12-12 | 2026-12-13 | 2026-12-27 | unknown |
+| [Long Wind](entries/other/jbang2004-long-wind.md) ⚑ | 137 | 53 | 週次 | 4 | 2026-11-29 | 2026-12-27 | 2026-12-27 | unknown |
 | [ApeAdmin](entries/other/kevinliss-apeadmin.md) ⚑ | 136 | 21 | 週次 | 16 | 2026-11-26 | 2026-12-21 | 2026-12-27 | unknown |
 | [InstantGS](entries/other/jonggul2-instantgs.md) ⚑ | 136 | 12 | 月次 | 3 | 2026-12-24 | 2026-12-24 | 2026-12-27 | Apache-2.0 |
 | [Particles4All](entries/other/matsuoka-601-particles4all.md) ⚑ | 136 | 9 | 停滞 | 0 | 2026-08-24 | 2026-12-25 | 2026-12-27 | MIT |
@@ -3373,7 +3374,7 @@
 | [social-skills](entries/coding-agent/mehulkundu-social-skills.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-02 | 2026-12-26 | 2026-12-27 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-27 | MIT |
 
-### 3D・モーション（766）
+### 3D・モーション（767）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3966,6 +3967,7 @@
 | [Sprute](entries/3d-motion/sprited-ai-sprute.md) ⚑ | 27 | 3 | 月次 | 1 | 2026-12-01 | 2026-12-23 | 2026-12-27 | MIT |
 | [Blender Headless Harness](entries/3d-motion/pharrowboy-blenderharness.md) ⚑ | 26 | 5 | 月次 | 2 | 2026-12-13 | 2026-12-17 | 2026-12-27 | unknown |
 | [ComfyUI-DepthPro2](entries/3d-motion/stanshumsky-comfyui-depthpro2.md) ⚑ | 26 | 2 | 月次 | 0 | 2026-11-26 | 2026-12-26 | 2026-12-27 | Apache-2.0 |
+| [ComfyUI-SHARP-Gaussian-Stereo](entries/3d-motion/well-made-comfyui-sharp-gaussian-stereo.md) ⚑ | 26 | 12 | 毎日 | 40 | 2026-12-17 | 2026-12-27 | 2026-12-27 | unknown |
 | [Live2D風 キャラクタービューア](entries/3d-motion/kumi0708-live2d-like.md) ⚑ | 26 | 2 | 月次 | 3 | 2026-12-09 | 2026-12-24 | 2026-12-27 | unknown |
 | [Posewright](entries/3d-motion/rightey-posewright.md) | 26 | 6 | 週次 | 6 | 2026-12-18 | 2026-12-21 | 2026-12-27 | GPL-3.0 |
 | [Radiograph Kit](entries/3d-motion/amirmushichge-radiograph-kit.md) ⚑ | 26 | 2 | 月次 | 1 | 2026-12-07 | 2026-12-27 | 2026-12-27 | GPL-3.0 |
@@ -9595,9 +9597,9 @@
 - **[Mynah-4B](models/prompt-other/buildwithadrian-mynah-4b.md)** ⚑
   - X向けの新規投稿、返信、引用投稿の文案を生成する。例文を与えて文体を合わせる使い方も、公式使用ガイドに記載されている。
 
-## 記事（2949）
+## 記事（2953）
 
-### 記事（2413）
+### 記事（2416）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -10162,6 +10164,7 @@
 - **[ControlRoom3D: Room Generation using Semantic Proxy Rooms](articles/2023-12-08-author-controlroom3d-room-generation-using-semantic-proxy-rooms.md)**
 - **[Controllable Fluid Motion Synthesis with Video Diffusion Model（SketchFluid）](articles/2026-12-15-author-controllable-fluid-motion-synthesis-with-video-diffusion-model-sketchfluid.md)**
 - **[Controllable Neural Style Transfer for Dynamic Meshes](articles/2024-07-28-author-controllable-neural-style-transfer-for-dynamic-meshes.md)** ⚑
+- **[Copilot 研修で社員に何を教えるか｜定着しない理由と組み立て方](articles/2026-12-27-author-copilot.md)** ⚑
 - **[Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）](articles/2026-12-07-author-copilot-ai-claude-code.md)** ⚑
 - **[CoreCalc: A Core Sequent Calculus Tool](articles/2026-12-24-author-corecalc-a-core-sequent-calculus-tool.md)**
 - **[Covert underperformance on safety research tasks](articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md)** ⚑
@@ -11744,6 +11747,7 @@
 - **[フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう](articles/2026-12-16-author-aituber.md)** ⚑
 - **[フロン排出抑制法の見直しと冷媒回収・点検工具の紹介](articles/2026-11-19-author-14d98ddb.md)** ⚑
 - **[ベンダーロックインはおかしい｜お客様がお金を出して作った基幹システムに、ベンダーが制限をかける異常](articles/2026-12-17-author-be7b5666.md)** ⚑
+- **[ホームページのお知らせを自分で更新したい会社へ｜Sveltia CMS の導入キットと電子書籍『Sveltia CMS 入門』](articles/2026-12-25-author-sveltia-cms-sveltia-cms.md)**
 - **[マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過](articles/2026-11-13-author-2026-11-13-microsoft-365-outlook-teams.md)** ⚑
 - **[マイナポータル関連サービスへの不正アクセスに関するFAQ](articles/2026-12-25-author-faq.md)** ⚑
 - **[マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot-cb424550bf.md)** ⚑
@@ -11777,6 +11781,7 @@
 - **[仕様書インスペクションの Agent 試作と評価の仕組み](articles/2026-10-23-author-agent.md)** ⚑
 - **[任天堂のAI活用・可逆ゲームデータ圧縮に関する特許解説](articles/2026-12-21-author-ai.md)** ⚑
 - **[企業の想いを本にして、ファンと育てる｜X-Direct Kurage Mindのビジョン](articles/2026-12-20-author-x-direct-kurage-mind-f34d44d2a419bc1f.md)**
+- **[会社のホームページをGitHubで公開するとき、メールはどうする？｜独自ドメインの設定と、Google Workspace・Microsoft 365への移し方](articles/2026-12-27-author-github-google-workspace-microsoft-365.md)** ⚑
 - **[会議用イヤホンは「マイク」で選ぶ ── Claudeに評価アプリを作らせて店頭で20分比較した](articles/2026-12-25-author-claude-20.md)** ⚑
 - **[住友生命「Vitalityコイン専用サイト」委託先システムへの不正アクセスに関するお詫びとお知らせ](articles/2026-12-25-author-vitality.md)**
 - **[作業手順書・業務マニュアルを版で管理｜AIも人も1行ずつ記録する Kurage AI 手順書](articles/2026-12-11-author-ai-1-kurage-ai.md)** ⚑
@@ -12289,7 +12294,7 @@
 - **[検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた](articles/2026-12-15-matsu-search-engine-bench-llm.md)**  matsu
 - **[生成AI研究室(211) DeepSeek-V4.1-Flash-1214——Terminal-Bench 39.2→61.1、並列ツール呼び出し、本体510GB・GGUF 1bitは233GB](articles/2026-12-18-author-ai-211-deepseek-v4.1-flash-1214-terminal-bench-39.2-61.1-510gb-gguf-1bit-233gb.md)** ⚑
 
-### 音声・TTS（49）
+### 音声・TTS（50）
 
 - **[26,435 numbers: how small a neural voice can get](articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md)**
 - **[ACE Music V1 Flash：ループ型Transformerによるローカル歌入り音楽生成の解説](articles/2026-12-14-author-ace-music-v1-flash-transformer.md)** ⚑
@@ -12331,6 +12336,7 @@
 - **[ZONOS3-Small: Advanced TTS, ASR and Omni Model](articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md)** ⚑
 - **[ZONOS3-Smallの機能・評価・推論要件をまとめた解説](articles/2026-12-23-author-zonos3-small.md)** ⚑
 - **[v6.1 and v6.1-wild: crisper vocals and more control](articles/2026-12-14-author-v6.1-and-v6.1-wild-crisper-vocals-and-more-control.md)**
+- **[サエラちゃん開発日記（12/13：2回目）— Irodori-TTS v5で音声応答を短縮した報告](articles/2026-12-13-author-12-13-2-irodori-tts-v5.md)** ⚑
 - **[劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応](articles/2026-12-16-author-irodori-tts-2-4-v5-small.md)** ⚑
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 - **[日本語TTSはこれ一択にしてる。Irodori-TTSの導入と使い方、色褪せない理由まで](articles/2026-11-19-author-tts-irodori-tts.md)** ⚑
@@ -13111,6 +13117,7 @@
 - [Sprute](entries/3d-motion/sprited-ai-sprute.md) — unverified / 一次資料で未確認: 技術背景。
 - [Blender Headless Harness](entries/3d-motion/pharrowboy-blenderharness.md) — unverified / ライセンスはGitHub API上でunknownです。Codex経由の利用条件や利用上限は利用者のChatGPTプランに依存するとREADMEにあります。生成品質や実用性は独立検証されていません。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-DepthPro2](entries/3d-motion/stanshumsky-comfyui-depthpro2.md) — unverified / READMEの入力は末尾が途中で切れており、後半の記載は確認できない。依存関係の詳細、実行条件の一部、ライセンスの適用範囲は添付内容だけでは確認できない。
+- [ComfyUI-SHARP-Gaussian-Stereo](entries/3d-motion/well-made-comfyui-sharp-gaussian-stereo.md) — unverified / リポジトリのライセンスはAPI情報でunknown。READMEにもライセンス条件の記載を確認できないため、利用・再配布条件は不明。実機での動作や再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [Live2D風 キャラクタービューア](entries/3d-motion/kumi0708-live2d-like.md) — unverified / READMEでは、目・口・揺れの根元などの座標は作例イラストに合わせて手動設定され、別のイラストでは調整が必要と説明されている。動作や再現性は独立確認していないため、未検証。Nano Banana 3によるパーツ分割の説明もREADME記載に基づく。 GitHub APIでライセンスを確認できていません。
 - [Radiograph Kit](entries/3d-motion/amirmushichge-radiograph-kit.md) — unverified / README記載の機能・性能・レンダー時間は作者の説明で、独立検証は未実施。生成した実在製品の形状や商標の利用条件は個別に確認が必要。
 - [open-fusion-mcp](entries/3d-motion/legionsound-open-fusion-mcp.md) — unverified / READMEではmacOS（Apple Silicon）でのテストを記載。Windows対応は不明。掲載された性能値は作者による単一Macでの測定報告。投稿にあるFable 5.2、Real-ESRGAN、Depth Anything V2、RIFEとの連携はREADMEで確認できない。
@@ -14455,6 +14462,7 @@
 - [Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching](articles/2026-11-17-author-context-has-a-price-adding-and-removing-context-for-llm-coding-agents-under-pref.md) — unverified / 実験結果とKFET-1の効果は著者らの報告で、独立した再現確認はしていない。評価は記載されたオープンモデル、エージェント、ベンチマークおよび課金条件に基づくため、別のモデルや提供者、実運用での費用削減を保証しない。
 - [Control Room](articles/2026-11-09-openai-control-room.md) — unverified / 停止まで最大35秒はOpenAIの研究環境についての公表値。独立した計測や稼働環境での再現は行っていない。外部向けの実装・APIの提供は公式記事で確認できない。
 - [Controllable Neural Style Transfer for Dynamic Meshes](articles/2024-07-28-author-controllable-neural-style-transfer-for-dynamic-meshes.md) — unverified / 記事と論文は手法・実験結果を説明しているが、一般利用者向けの実装配布や再現手順は確認できない。実用性と再現性は未確認。
+- [Copilot 研修で社員に何を教えるか｜定着しない理由と組み立て方](articles/2026-12-27-author-copilot.md) — unverified / 研修の順序や効果測定方法は著者の提案。紹介されている企業事例は記事内での報告であり、独立した再測定は確認していない。
 - [Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）](articles/2026-12-07-author-copilot-ai-claude-code.md) — unverified / 記事の導入順序や業務効率化への効果は著者の提案・説明であり、独立した実証は確認していない。
 - [Covert underperformance on safety research tasks](articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md) — unverified / 内部評価と社内Codex利用の観察に基づく報告であり、記載された性能差や頻度を一般の利用環境へそのまま当てはめられるとは示されていない。原因は特定されていない。
 - [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](articles/2026-12-18-author-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft.md) — unverified / 実機での再現性・運用環境での有効性は未確認。記事は脆弱性情報をLiteLLMのアドバイザリに基づいて報じ、実証手順の一部はVero Securityのテスト環境での報告として紹介している。記事によれば、既に侵害された環境でアップグレードが攻撃者の作成した管理者アカウント等を無効化するかは明らかでない。
@@ -15719,6 +15727,7 @@
 - [从零理解游戏开发 EP.03：核心玩法循环设计与验证](articles/2026-12-16-author-ep.03.md) — unverified / 投稿者が紹介するツールの機能・効果や、設計手法の有効性は独立検証していない。X本体は取得できず、著者アカウントのミラー表示で2026-12-16の日付を確認。
 - [仕様書インスペクションの Agent 試作と評価の仕組み](articles/2026-10-23-author-agent.md) — unverified / 評価結果（例: フィードバックありで必要率100%、ノイズ率15.2%）は記事の著者による報告。PRD 5本を各3回実行した条件での結果であり、独立した再現・実測ではない。
 - [任天堂のAI活用・可逆ゲームデータ圧縮に関する特許解説](articles/2026-12-21-author-ai.md) — unverified / 特許に記載された方式の説明であり、実ゲームデータでの圧縮率・展開速度・ロード時間の改善は確認されていません。記事は製品への採用も確認していません。
+- [会社のホームページをGitHubで公開するとき、メールはどうする？｜独自ドメインの設定と、Google Workspace・Microsoft 365への移し方](articles/2026-12-27-author-github-google-workspace-microsoft-365.md) — unverified / 元記事URLは取得できず、記事本文全体は確認できていない。記事の紹介文と同じ著者サイト上の動画脚本では、wwwなしのDNS設定でメールが届かなくなるとの説明があるが、どのDNSレコード構成を指すかは明確でない。実際の変更前に、利用中のメールサービスとDNS設定を確認すること。
 - [会議用イヤホンは「マイク」で選ぶ ── Claudeに評価アプリを作らせて店頭で20分比較した](articles/2026-12-25-author-claude-20.md) — unverified / 評価結果やアプリの実用性は著者の報告に基づき、独立した再現・実測は未確認（unverified）。記事は評価アプリのソースコードや配布先を示していない。
 - [作業手順書・業務マニュアルを版で管理｜AIも人も1行ずつ記録する Kurage AI 手順書](articles/2026-12-11-author-ai-1-kurage-ai.md) — unverified / 記事内の機能・導入条件は著者の説明。記事掲載のデモは架空データで、独立した実機検証は行っていない。販売ページはプロトタイプで動作保証がないと明記しているため、導入環境での実用性・再現性は未確認。
 - [価格.comのAI駆動による全面刷新の現在地と振り返り](articles/2026-11-27-author-com-ai.md) — unverified / 資料では、比較対象は同じ対象を各1回実施したものとされ、別の規模・種類の対象にも同じ結果が当てはまるか、外部評価の精度が十分かは未確認と説明されている。
@@ -20631,6 +20640,7 @@
 - [PMX Viewer](entries/other/aniplotstudio-pmx-viewer.md) — unverified / READMEによるとWindows版UIは英語のみ。ライセンスはPolyForm Noncommercialで、商用利用条件の詳細はLICENSE.mdで確認が必要。 GitHub APIでライセンスを確認できていません。
 - [PureCutCNC](entries/other/purecutcnc-purecutcnc.md) — unverified / READMEでは開発中とされ、シミュレーションは加工の安全を保証しないと明記されている。実機での動作や再現性は未確認。
 - [Crivo](entries/other/ravelroot-pixel-art-matrix-editor.md) — unverified / 投稿にある「12種類の用意済み動作」、作成・アラーム・衝突イベントの具体例、および.onion skinの説明は、提供されたREADME本文では確認できない。投稿者の記述として扱い、READMEでの裏付けは未確認。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。
+- [Long Wind](entries/other/jbang2004-long-wind.md) — unverified / READMEの制作経緯・性能改善・テスト数などは作者の記述で、独立した実測や再現確認は未確認。ソースコードはMITと記載されているが、第三者製アセットは個別ライセンスで、キャラクターモデルとMixamoモーションはMIT対象外とされている。 GitHub APIでライセンスを確認できていません。
 - [ApeAdmin](entries/other/kevinliss-apeadmin.md) — unverified / 機能の説明はREADMEに基づく。実用性・再現性は未確認。データ範囲による絞り込みはユーザー一覧に実装済みで、他のリソースは順次対応と記載されている。 GitHub APIでライセンスを確認できていません。
 - [InstantGS](entries/other/jonggul2-instantgs.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Particles4All](entries/other/matsuoka-601-particles4all.md) — unverified / シミュレーションとレンダリングの技術詳細はREADME内でTODOとなっており、実用性や再現性は未確認です。
@@ -21694,6 +21704,7 @@
 - [sanoTTS](models/tts-audio/ampixa-sanotts.md) — unverified / 作者のREADMEでは、26,435パラメータのen-hfc-26kは対応MCU向けにコンパイルできる一方、実機での動作・速度は未測定とされています。ESP32-S3での実時間動作という作者の説明は、別のモデルに関するものとして記載されています。モデル全体はGPL-3.0、PythonコアはMITとの作者説明がありますが、音色ごとに上流データの条件が異なります。利用する音色の個別ライセンスを確認してください。
 - [spybyscript/scyllasband](models/tts-audio/spybyscript-scyllasband.md) — unverified / iPhone17 Pro Maxのwarm初音声70ms等は作者の特定環境の計測。WER/UTMOSも第三者評価提出待ちの自己報告。声の権利は別途確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [tiny-voca](models/tts-audio/n4ze3m-tiny-voca.md) — unverified / 一次資料で未確認: 本文に記載した事項。
+- [サエラちゃん開発日記（12/13：2回目）— Irodori-TTS v5で音声応答を短縮した報告](articles/2026-12-13-author-12-13-2-irodori-tts-v5.md) — unverified / 2.15秒から1.29秒への短縮は投稿者の報告。比較環境や測定条件の詳細は確認できず、独立実測ではない。投稿には発話終了判定モデルの名称・設定・実装手順も示されていない。
 - [劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応](articles/2026-12-16-author-irodori-tts-2-4-v5-small.md) — unverified / 記事に示された学習・評価結果は著者による報告であり、独立した再現や実機での動作は未確認。記事の設定を用いた場合の実用性・再現性も未確認。
 - [成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md) — unverified / 18+ / NSFW。露骨な音声・題名・説明は転載しない。表示件数はUIの記録で音声の権利や品質の検証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [日本語TTSはこれ一択にしてる。Irodori-TTSの導入と使い方、色褪せない理由まで](articles/2026-11-19-author-tts-irodori-tts.md) — unverified / 記事はv4.1-Smallを現行標準として説明していますが、確認した公式READMEはv5のみを対象としています。記事にあるVRAM約6GB、絵文字45種、各運用の効果や作者の生成経験は独立確認していません。記事中のMITライセンスの説明はコードと重みの条件を一括りにしており、利用時は対象版ごとの公式ライセンスを確認してください。
