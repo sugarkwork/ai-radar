@@ -1,5 +1,5 @@
 {
-  "count": 11370,
+  "count": 11389,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8717,6 +8717,41 @@
       ]
     },
     {
+      "name": "DeepOpen-3d-webs",
+      "genre": "3d-motion",
+      "url": "https://github.com/deepopen-com/deepopen-3d-webs",
+      "repo": "deepopen-com/deepopen-3d-webs",
+      "license": "unknown",
+      "stars": 1059,
+      "language": "Python",
+      "created": "2026-10-26",
+      "updated": "2026-11-05",
+      "forks": 103,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 31416,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できない。本文で確認できたREADME範囲にライセンス条件の記載はないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131984965340664069"
+      ],
+      "fetched_at": "2026-12-27T03:50:20.395229+00:00",
+      "path": "entries/3d-motion/deepopen-com-deepopen-3d-webs.md",
+      "summary": "参照画像とプロンプトを入力して3Dシーンを生成し、生成時に空間を観察するカメラ軌道と、最終映像を動かすレンダー軌道を別々に指定できる。GaussianをPLYとして出力し、カラーアニメーションと深度アニメーションを生成できる。READMEによると、ブラウザー上でGaussian点群をプレビューし、PLYをダウンロードで",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Talking Head(?) Anime from A Single Image 3 Demo",
       "genre": "3d-motion",
       "url": "https://github.com/pkhungurn/talking-head-anime-3-demo",
@@ -16253,6 +16288,40 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "RecGen3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/zsh523/RecGen3D",
+      "repo": "zsh523/RecGen3D",
+      "license": "unknown",
+      "stars": 127,
+      "language": "Python",
+      "created": "2026-04-01",
+      "updated": "2026-09-19",
+      "forks": 4,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 53905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の検証環境はPython 3.10、CUDA 12.1、PyTorch 2.5.1、RTX 4090（24 GB）です。他の構成は検証済みとされていません。モデル重みを含む配布物のライセンス・利用条件は、提示されたREADMEから確認できません。実機での動作や再現性は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131992519466447248"
+      ],
+      "fetched_at": "2026-12-27T03:50:05.125641+00:00",
+      "path": "entries/3d-motion/zsh523-recgen3d.md",
+      "summary": "背景を除去した単一物体のRGBA PNGを2〜8視点分入力し、三角形メッシュを生成します。出力にはメッシュ（PLY、または指定によりglTF）と、生成を条件付けたStage 1の4096点のcanonical point cloudが含まれます。中間出力を指定するとStage 1の再構成も保存できます。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -29939,6 +30008,33 @@
       ]
     },
     {
+      "name": "RecGen3D",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/zsh523/RecGen3D",
+      "model": "zsh523/RecGen3D",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "単一のライセンスは設定されていません。公式READMEは複数の上流プロジェクトの利用条件、とくに非商用研究向けの制限があると説明しています。利用前にLICENSES内の各契約を確認してください。",
+      "downloads": 0,
+      "likes": 2,
+      "created": "2026-09-18",
+      "updated": "2026-09-19",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131992519466447248"
+      ],
+      "fetched_at": "2026-12-27T03:49:32Z",
+      "path": "models/3d-motion/zsh523-recgen3d.md",
+      "summary": "背景を除去した1物体の画像2〜8枚から三角形メッシュを生成する。出力はPLYまたはGLBにでき、生成を条件付けた4096点のcanonical point cloudも保存する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Research Preview: Pika Enact",
       "genre": "3d-motion",
       "url": "https://pika.art/blog/pika-enact",
@@ -31038,6 +31134,41 @@
       "path": "articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "维多利亚港 · 蓝调时刻",
+      "genre": "3d-motion",
+      "url": "https://github.com/xiaogoulingdi/victoria-harbour",
+      "repo": "xiaogoulingdi/victoria-harbour",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 93370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、建物輪郭は簡略化され、一般建築の高さは推定を含む。地理モデルは測量用途ではなく、航路も構図用で実航路や流体力学を再現しない。READMEにライセンスの記載はなく、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/lanxi_net/status/2131999276989608016"
+      ],
+      "fetched_at": "2026-12-27T03:59:50.556445+00:00",
+      "path": "entries/3d-motion/xiaogoulingdi-victoria-harbour.md",
+      "summary": "Blenderシーンには、ビクトリア・ハーバー周辺の地形、海面、建物、船、プログラム材質、空が含まれる。8つのカメラ位置を用意し、3隻の二階建てフェリー、赤い帆船、4隻の高速艇には移動キーフレームが設定されている。タイムラインの1〜300フレームを25 fpsで再生すると12秒のアニメーションを確認できる。",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -80633,6 +80764,27 @@
       ]
     },
     {
+      "name": "Lang-SVG: Hierarchical Image Vectorization with Language Priors",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.15941",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と性能に関する記述は論文著者の報告。独立した再現・実用検証は未確認で、利用時の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124556012187169174"
+      ],
+      "fetched_at": "2026-12-27T03:54:40.025446+00:00",
+      "path": "articles/2026-11-11-author-lang-svg-hierarchical-image-vectorization-with-language-priors.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "LangChain、3億ドルのシリーズCを調達し、企業価値30億ドルに",
       "genre": "article",
       "url": "https://www.langchain.com/blog/series-c",
@@ -88195,6 +88347,27 @@
       "path": "articles/2026-11-16-author-perplexity-launches-monitor-api-to-automate-web-change-detection.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Perplexity and Intelligence",
+      "genre": "article",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「内部モデルが0.73」という数値は、記事本文で確認できた記述と照合できなかったため未確認。記事はOpenAI内部の固定評価データセットに基づく測定値を示す一方、データセット選択による比較可能性の課題も説明している。数学・サイバーセキュリティ分野の能力や2027年の進展は著者の報告・予測であり、独立実測としては確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124562806959980582"
+      ],
+      "fetched_at": "2026-12-27T03:52:59.604005+00:00",
+      "path": "articles/2026-11-22-author-perplexity-and-intelligence.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -99513,6 +99686,27 @@
       ]
     },
     {
+      "name": "Zotero MCP 0.18.1への不正コード混入と公開経路をまとめた記事",
+      "genre": "article",
+      "url": "https://debono.co.jp/media/zotero-mcp-server-hijack-0181/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-12時点の情報としている。PyPI隔離時刻、0.18.2の作成者、実際の起動台数と被害は記事中でも未確定。記事はAIを活用して作成され、完全性・正確性等を保証しない旨を記載している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/web_se/status/2132001031425020145"
+      ],
+      "fetched_at": "2026-12-27T03:50:40.815183+00:00",
+      "path": "articles/2026-12-12-author-zotero-mcp-0.18.1.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Zotero MCP Serverの配布版0.18.1に関するサプライチェーン攻撃報道",
       "genre": "article",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
@@ -101206,6 +101400,27 @@
       "path": "articles/2026-11-23-author-fd4c68b6.md",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "〖キャラが別人にならない〗ローカルもクラウドも今いちばんイケてる画像編集！ComfyUI×P-H3-Image＋一貫性LoRAで顔も服も保ち、Kandinsky SR 2.0で約16MPまで拡大",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/n3fe90bb5766f",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中で紹介されるワークフロー、Runpodテンプレート、詳細な使い方はメンバー限定部分にあり、今回確認できた公開本文だけではその配布内容や再現性を確認できない。記事の作例・効果は著者の説明で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132003753297334425"
+      ],
+      "fetched_at": "2026-12-27T03:58:05.795216+00:00",
+      "path": "articles/2026-12-13-author-comfyui-p-h3-image-lora-kandinsky-sr-2.0-16mp.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -119484,6 +119699,41 @@
       "purposes": [
         "coding-agent",
         "eval"
+      ]
+    },
+    {
+      "name": "CompozyOS",
+      "genre": "coding-agent",
+      "url": "https://github.com/compozy/compozy",
+      "repo": "compozy/compozy",
+      "license": "MIT",
+      "stars": 2960,
+      "language": "Go",
+      "created": "2026-03-28",
+      "updated": "2026-12-27",
+      "forks": 207,
+      "open_issues": 59,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 532181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131980096458379622"
+      ],
+      "fetched_at": "2026-12-27T03:54:46.395163+00:00",
+      "path": "entries/coding-agent/compozy-compozy.md",
+      "summary": "Claude Code、Codex、CursorなどのエージェントCLIを、端末を閉じても継続するセッションとして起動・管理する。セッションごとのGit worktree、ツール呼び出しの人間承認、エージェントCLI間の引き継ぎ、サブエージェントへの委任、スケジュールやイベントを使う自動化を備える。常駐エージェントはス",
+      "purposes": [
+        "coding-agent",
+        "automation"
       ]
     },
     {
@@ -183430,6 +183680,31 @@
       ]
     },
     {
+      "name": "Colorion CSS Text Effects",
+      "genre": "link-asset",
+      "url": "https://text-effects.colorion.co/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは無料と記載。全効果はMITライセンスで、個人・商用プロジェクトで利用、改変、配布可能と説明。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2136829431209480612"
+      ],
+      "fetched_at": "2026-12-27T04:04:09.487749+00:00",
+      "path": "links/link-asset/text-effects.colorion.co-colorion-css-text-effects.md",
+      "summary": "WebページやUIに使うCSSテキスト効果・アニメーションの例と、コピー可能なコードおよびAIコーディングエージェント向けプロンプトを提供する。",
+      "purposes": [
+        "assets",
+        "web-ui",
+        "coding-agent",
+        "animation"
+      ]
+    },
+    {
       "name": "Creative Commons Attribution 4.0 International（CC BY 4.0）",
       "genre": "link-asset",
       "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -203121,6 +203396,27 @@
       ]
     },
     {
+      "name": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "genre": "mcp-server",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の動的解析結果はSocketが調査した実行環境での結果であり、すべての被害環境でペイロードが同様に停止したことを示さない。記事は0.18.1の侵害について記述しており、現在の配布状態は確認時点に依存する。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/web_se/status/2132001031425020145"
+      ],
+      "fetched_at": "2026-12-27T03:50:57.179405+00:00",
+      "path": "articles/2026-12-11-author-zotero-mcp-server-compromise-delivers-malfunctioning-windows-and-macos-malware.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "cadence-noca-adapter",
       "genre": "mcp-server",
       "url": "https://github.com/happypeepo/cadence-noca-adapter",
@@ -215469,6 +215765,40 @@
       ]
     },
     {
+      "name": "Koyori",
+      "genre": "model-serving",
+      "url": "https://github.com/05yuki/koyori",
+      "repo": "05yuki/koyori",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-29",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 84,
+      "commit_cadence": "daily",
+      "commits_90d": 84,
+      "size_kb": 2068,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値・精度結果は独立実測で確認していません。提示されたREADMEは途中で切れているため、末尾の内容は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ay_novel/status/2131967443535040651"
+      ],
+      "fetched_at": "2026-12-27T04:01:28.646782+00:00",
+      "path": "entries/model-serving/05yuki-koyori.md",
+      "summary": "公式READMEでは、KoyoriをBF16重み向けのlossless 12-bit (p12) 形式、カーネル群、PyTorch向け透過MODとして説明しています。対象としてPyTorch/Hugging Face、vLLM、Vulkan、Metalなどを挙げ、koyori.fold_model()で対象のnn.Li",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "NInfer",
       "genre": "model-serving",
       "url": "https://github.com/andrewleech/ninfer-v100",
@@ -222154,6 +222484,33 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Spark-X2.6-4B-abliterated-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/fnjerry/Spark-X2.6-4B-abliterated-GGUF",
+      "model": "fnjerry/Spark-X2.6-4B-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Q4_K_Mの重みファイルは2.60 GBだが、実行に必要なメモリ量はコンテキスト長や環境に依存する。配布者は1Mトークンのコンテキスト対応を記載する一方、1Mトークン時はサーバー向けの負荷と説明しているため、2.6 GBのノートPCで動作するとは確認できない。拒否率の数値は配布者の報告で、独立検証ではない。",
+      "downloads": 2520,
+      "likes": 4,
+      "created": "2026-11-16",
+      "updated": "2026-11-16",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SparkLLM/status/2124558415896965284"
+      ],
+      "fetched_at": "2026-12-27T03:51:52.841004+00:00",
+      "path": "models/model-serving/fnjerry-spark-x2.6-4b-abliterated-gguf.md",
+      "summary": "Spark-X2.6-4BをHeretic v2とArbitrary-Rank Ablationで加工したモデルのGGUF量子化ファイルを配布。配布者は、thinkingの制御とtool-call形式を維持したと説明している。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -257146,6 +257503,40 @@
       ]
     },
     {
+      "name": "SadServers",
+      "genre": "other",
+      "url": "https://github.com/SadServers/sadservers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではサービスをSaaSと説明していますが、料金、利用アカウントの条件、現在の利用可能範囲は確認できません。リポジトリのライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "SadServers/sadservers",
+      "stars": 3190,
+      "forks": 124,
+      "open_issues": 3,
+      "size_kb": 14901,
+      "language": "HCL",
+      "created": "2022-08-06",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124577151450243119"
+      ],
+      "fetched_at": "2026-12-27T04:03:10.389597+00:00",
+      "path": "entries/other/sadservers-sadservers.md",
+      "summary": "LinuxやDevOpsの障害対応シナリオを使い、実サーバー上で問題の調査と修正を練習できる。READMEによると、各シナリオには障害の説明と解決確認テストがあり、ブラウザー内のSSHシェルから作業する。",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "WinScript",
       "genre": "other",
       "url": "https://github.com/flick9000/winscript",
@@ -276667,6 +277058,41 @@
       ]
     },
     {
+      "name": "TINY 2.1",
+      "genre": "other",
+      "url": "https://github.com/WollyMonjac/Tiny-2.1",
+      "repo": "WollyMonjac/Tiny-2.1",
+      "stars": 640,
+      "forks": 91,
+      "open_issues": 5,
+      "size_kb": 1885,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124582102775869554"
+      ],
+      "fetched_at": "2026-12-27T04:04:06.619401+00:00",
+      "path": "entries/other/wollymonjac-tiny-2.1.md",
+      "summary": "READMEによると、DOS向けの質問応答Transformerを実行できます。学習用のfactsを追加し、質問・回答ペア生成、学習、評価、DOS用モデルファイルへのエクスポートを行う手順も掲載されています。モデルの性能や実機での動作は独立には確認していません。",
+      "purposes": [
+        "learning",
+        "model-design"
+      ]
+    },
+    {
       "name": "Portal 2 Source",
       "genre": "other",
       "url": "https://github.com/3kh0/portal-2",
@@ -281955,6 +282381,40 @@
       "summary": "READMEは、VROOOMをRust製の64-bitソフトウェアVulkan 1.4 Installable Client Driver (ICD) と説明している。Craneliftによるシェーダー・サンプラーのJIT、マルチコアのコマンド処理、最大8Kのレンダーターゲット、Geometry Shaders、Tra",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "BiliFlow（bilibili-downloader）",
+      "genre": "other",
+      "url": "https://github.com/itsVicOC/bilibili-downloader",
+      "repo": "itsVicOC/bilibili-downloader",
+      "license": "MIT",
+      "stars": 319,
+      "language": "Python",
+      "created": "2026-05-16",
+      "updated": "2026-12-22",
+      "forks": 30,
+      "open_issues": 12,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 726236,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「有権利保存できるコンテンツ」の整理を用途として掲げ、会員・有料・地域・DRM・アカウント権限の回避をしないと説明している。利用時は保存・利用権限を確認すること。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124559283497193551"
+      ],
+      "fetched_at": "2026-12-27T03:53:09.772788+00:00",
+      "path": "entries/other/itsvicoc-bilibili-downloader.md",
+      "summary": "Bilibiliの動画・多P・番組・合集・シリーズ・收藏夹の解析とダウンロード、ライブ録画、ローカル整理に使えるGUI・CLIツール。動画や音声とともに字幕、弾幕、カバー画像、メタデータを保存できる。READMEには一時停止後の再開、1～8並列、ライブの開播監視・再接続・録画の結合出力も記載されている。",
+      "purposes": [
+        "media"
       ]
     },
     {
@@ -295277,6 +295737,40 @@
       ]
     },
     {
+      "name": "cockpit-gen",
+      "genre": "other",
+      "url": "https://github.com/pradvan/cockpit-gen",
+      "repo": "pradvan/cockpit-gen",
+      "license": "MIT",
+      "stars": 19,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 95,
+      "commit_cadence": "daily",
+      "commits_90d": 95,
+      "size_kb": 58390,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131969868706586643"
+      ],
+      "fetched_at": "2026-12-27T03:59:05.074245+00:00",
+      "path": "entries/other/pradvan-cockpit-gen.md",
+      "summary": "作者のREADMEによると、2Dゲーム向けに宇宙船コックピットのピクセルアートを生成します。コックピットは機体タイプ別に用意され、ゲーム側で背後の世界を描画できる透過ガラスを備えます。被弾によるガラスのひび・破損、火災、煙、計器の故障や火花、修理演出、起動シーケンス、複数の機体の爆発・破壊表現も説明されています。ブラウ",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "Open City Streets",
       "genre": "other",
       "url": "https://github.com/rami-maalouf/open-city-streets",
@@ -304092,6 +304586,33 @@
       ]
     },
     {
+      "name": "LingSante-3.1-air-VL",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+      "model": "inclusionAI/LingSante-3.1-air-VL",
+      "license": "mit",
+      "downloads": 4784,
+      "likes": 141,
+      "created": "2026-11-19",
+      "updated": "2026-11-22",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124558989631574133"
+      ],
+      "fetched_at": "2026-12-27T03:53:03Z",
+      "path": "models/other/inclusionai-lingsante-3.1-air-vl.md",
+      "summary": "モデルカードでは、画像とテキストを入力し、医療画像の理解・レポート生成、皮膚や食事画像などの評価、医療検索と根拠統合、ツール利用やGUIエージェント開発に使えると説明している。検索・ツール利用・GUI操作には、ツール提供や状態管理、操作の検証を行う外部環境が必要。ベンチマーク結果は作者側の評価であり、臨床上の有効性を示",
+      "purposes": [
+        "agent",
+        "eval",
+        "science"
+      ]
+    },
+    {
       "name": "LingSante-3.1-flash",
       "genre": "other",
       "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
@@ -311281,6 +311802,42 @@
         "prompting",
         "web-ui",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "krea2-prompting",
+      "genre": "prompt-design",
+      "url": "https://github.com/rakshazi/krea2-prompting",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは作者が自身の実行環境で検証したと述べているが、独立した実機検証は未確認。X投稿のCC BY-SA 4.0という記述に対し、GitHub APIのライセンス情報はunknownで、README本文からライセンス条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "rakshazi/krea2-prompting",
+      "stars": 189,
+      "forks": 15,
+      "open_issues": 0,
+      "size_kb": 5850,
+      "language": "Python",
+      "created": "2026-10-18",
+      "updated": "2026-11-30",
+      "archived": false,
+      "commits_30d": 3,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124512691876467129"
+      ],
+      "fetched_at": "2026-12-27T04:01:59.321938+00:00",
+      "path": "entries/prompt-design/rakshazi-krea2-prompting.md",
+      "summary": "Krea 2 Turbo向けに、プロンプトの書き方、設定、ポーズブロック、スタイル名、失敗例をまとめたエージェント用Skill。READMEによると、ComfyUIの導入、モデル取得手順の案内、サーバー確認、プロンプト作成、画像レンダリングまでの流れも扱う。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
       ]
     },
     {
