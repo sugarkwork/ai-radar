@@ -1,5 +1,5 @@
 {
-  "count": 11791,
+  "count": 11807,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26882,6 +26882,41 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Storyworld",
+      "genre": "3d-motion",
+      "url": "https://github.com/HemanthUnfetterworks/storyworld",
+      "repo": "HemanthUnfetterworks/storyworld",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 1461,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2137081641130508408"
+      ],
+      "fetched_at": "2026-12-27T09:32:24.947483+00:00",
+      "path": "entries/3d-motion/hemanthunfetterworks-storyworld.md",
+      "summary": "READMEによると、AIコーディングツール向けのスキルで、プロジェクトを読み取り、3Dスクロールサイトや動画、または両方を作る。ストーリーをstory.js、見た目やカメラをtheme.jsで編集でき、テーマやカメラの設定例もある。動画はフレーム単位でレンダリングする手順が掲載されている。これらはREADMEの説明で",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
@@ -76148,6 +76183,28 @@
       "path": "articles/2026-11-17-author-gpt-6.2-system-card.md",
       "purposes": [
         "assistant"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra System Card",
+      "genre": "article",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果はOpenAIによる内部評価の報告で、独立検証済みの結果ではない。評価環境やプロンプト条件に依存する記述があり、記事に記載された結果を一般的な利用環境へそのまま適用できるとは限らない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Av1dlive/status/2131804399823704076"
+      ],
+      "fetched_at": "2026-12-27T09:22:11.953408+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-system-card.md",
+      "purposes": [
+        "assistant",
+        "security"
       ]
     },
     {
@@ -129990,6 +130047,41 @@
       ]
     },
     {
+      "name": "AIUsage",
+      "genre": "coding-agent",
+      "url": "https://github.com/sylearn/AIUsage",
+      "repo": "sylearn/AIUsage",
+      "stars": 769,
+      "forks": 60,
+      "open_issues": 4,
+      "size_kb": 158135,
+      "language": "Swift",
+      "created": "2026-04-11",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 70,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131725640340848900"
+      ],
+      "fetched_at": "2026-12-27T09:34:15.102978+00:00",
+      "path": "entries/coding-agent/sylearn-aiusage.md",
+      "summary": "MacのメニューバーからCodex、Claude Code、OpenCodeなどのクライアントについて、利用枠、利用量、費用、アカウントやモデルを管理できます。ローカルセッションの検索・再開、MCPサーバーとSkillsのクライアント別有効化、利用回数や失敗率の分析もREADMEに記載されています。機能説明は作者による",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "RuiC Card Skill",
       "genre": "coding-agent",
       "url": "https://github.com/HRuiCcc/RuiC-card-skill",
@@ -138958,6 +139050,40 @@
       ]
     },
     {
+      "name": "Free Oracle ARM Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/gokuscraper/free-oracle-arm-skill",
+      "repo": "gokuscraper/free-oracle-arm-skill",
+      "license": "MIT",
+      "stars": 119,
+      "language": "Shell",
+      "created": "2026-07-25",
+      "updated": "2026-07-25",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 271,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の自動取得、通知、防回收などの機能・効果は作者の説明であり、独立した動作確認はしていない。Always Free の割当や実際の取得可否は時期・リージョン等に左右される可能性がある。READMEでは新政策として2026年6月以降の割当を記載しているが、ここではOracle公式条件との照合を行っていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/milesfroqx/status/2131803648292471000"
+      ],
+      "fetched_at": "2026-12-27T09:32:58.494320+00:00",
+      "path": "entries/coding-agent/gokuscraper-free-oracle-arm-skill.md",
+      "summary": "Oracle Cloud Free Tier の Ampere A1 ARM インスタンス取得を支援するAI agent skillと、Linuxサーバーで動かす grab_arm.sh を提供する。READMEによると、スクリプトは OCI API で容量を照会し、空きがあればインスタンス作成を試み、Server酱経",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "JevGrep",
       "genre": "coding-agent",
       "url": "https://github.com/nassim-arifette/jevgrep",
@@ -143559,6 +143685,40 @@
       "fetched_at": "2026-12-22T14:46:12.517995+00:00",
       "path": "entries/coding-agent/infinigence-evoinf-evokernel.md",
       "summary": "READMEによると、コーディングエージェントを隔離ワークスペースで動かし、実GPUでカーネルのテストとプロファイリングを行う。提出スナップショットをホスト側で評価し、タスクごとの最良コミットを追跡する。評価中もエージェントは編集を継続できる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Fennec",
+      "genre": "coding-agent",
+      "url": "https://github.com/runta-dev/fennec",
+      "repo": "runta-dev/fennec",
+      "stars": 40,
+      "forks": 5,
+      "open_issues": 2,
+      "size_kb": 91327,
+      "language": "Go",
+      "created": "2026-11-06",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/milesfroqx/status/2131803648292471000"
+      ],
+      "fetched_at": "2026-12-27T09:33:35.985001+00:00",
+      "path": "entries/coding-agent/runta-dev-fennec.md",
+      "summary": "Codex、Claude Code、Antigravityなどのエージェントセッションをクラウドコンピューターで継続実行し、fen CLIから同じセッションへ再接続できます。iPhoneアプリからセッションの確認や応答もできるとREADMEは説明しています。",
       "purposes": [
         "coding-agent"
       ]
@@ -162565,6 +162725,34 @@
       ]
     },
     {
+      "name": "PrismTool-Clean-4B",
+      "genre": "eval",
+      "url": "https://huggingface.co/flintglass/PrismTool-Clean-4B",
+      "model": "flintglass/PrismTool-Clean-4B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価は配布者による合成データ500件での報告で、テストデータも学習・検証データと同じ合成生成パイプラインを共有すると記載されています。独立した実測結果ではありません。",
+      "downloads": 206,
+      "likes": 3,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131729278740164706"
+      ],
+      "fetched_at": "2026-12-27T09:31:25.149468+00:00",
+      "path": "models/eval/flintglass-prismtool-clean-4b.md",
+      "summary": "配布者は、ツール呼び出しと、ツールを使わない判断（abstention）向けに調整した4Bパラメータのテキスト生成モデルと説明しています。カード記載の合成テスト500件では、ベースモデル比でツール呼び出しの完全一致率が95.30%から99.37%、abstentionの完全一致率が65.75%から98.90%、全体完全",
+      "purposes": [
+        "eval",
+        "language"
+      ]
+    },
+    {
       "name": "Qwen4とMuse Glimmer 1.5のオランダ語品質・量子化比較",
       "genre": "eval",
       "url": "https://www.reddit.com/r/LocalLLM/comments/1ytfmgc/qwen4_vs_muse_glimmer_15_dutch_language_quality/",
@@ -177009,6 +177197,41 @@
       ]
     },
     {
+      "name": "Nano Bananary",
+      "genre": "image-gen",
+      "url": "https://github.com/ZHO-ZHO-ZHO/Nano-Bananary",
+      "repo": "ZHO-ZHO-ZHO/Nano-Bananary",
+      "license": "unknown",
+      "stars": 1849,
+      "language": "TypeScript",
+      "created": "2025-09-05",
+      "updated": "2025-09-16",
+      "forks": 310,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画生成や各生成機能の実用性・再現性は独立確認していない。Gemini APIの対象モデル、料金、利用上限、キー以外のアカウント条件はREADMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131847110299455746"
+      ],
+      "fetched_at": "2026-12-27T09:27:36.488653+00:00",
+      "path": "entries/image-gen/zho-zho-zho-nano-bananary.md",
+      "summary": "Gemini APIを使って画像を生成・編集するアプリ。READMEは、生成画像を次の編集の入力に使う連続編集、画像の局所選択、履歴からの再利用、比較表示、動画生成を紹介している。動画生成を含む効果や品質は作者の説明であり、独立検証されていない。",
+      "purposes": [
+        "image-gen",
+        "video-gen"
+      ]
+    },
+    {
       "name": "AI Comic Factory",
       "genre": "image-gen",
       "url": "https://github.com/jbilcke-hf/ai-comic-factory",
@@ -177217,6 +177440,40 @@
       ]
     },
     {
+      "name": "Nano Banana Hackathon Kit",
+      "genre": "image-gen",
+      "url": "https://github.com/google-gemini/nano-banana-hackathon-kit",
+      "repo": "google-gemini/nano-banana-hackathon-kit",
+      "license": "Apache-2.0",
+      "stars": 1037,
+      "language": "Jupyter Notebook",
+      "created": "2025-09-04",
+      "updated": "2025-09-08",
+      "forks": 181,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 624,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の48時間無料枠と1日500リクエスト枠は2025年のチャレンジ向け条件で、現在も利用できるとは確認できない。READMEではGemini 2.5 Flash Image Preview（Nano Banana）を案内しており、投稿文のGemini 4 Neon／Nano Banana 3とは対象モデルが異なる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131847110299455746"
+      ],
+      "fetched_at": "2026-12-27T09:28:46.433617+00:00",
+      "path": "entries/image-gen/google-gemini-nano-banana-hackathon-kit.md",
+      "summary": "Gemini APIでNano Bananaを使うためのAPIキー取得ガイド、画像の生成・編集を扱うノートブック、機能別のコード例を提供。READMEは、自然言語による編集、画像の合成、知識を活用した画像制作をモデルの特徴として紹介している。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "MVDream",
       "genre": "image-gen",
       "url": "https://github.com/bytedance/MVDream",
@@ -177419,6 +177676,40 @@
       "fetched_at": "2026-12-20T08:24:40.004826+00:00",
       "path": "entries/image-gen/ali-vilab-manganinjia.md",
       "summary": "作者は、参照画像を線画に自動で位置合わせして着色する手法と、点による制御を説明しています。Gradioでは参照画像と対象画像を入力し、必要に応じて対応点を指定して生成します。これらはREADMEにある作者の機能説明で、独立した実機検証結果ではありません。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Nano Banana Editor",
+      "genre": "image-gen",
+      "url": "https://github.com/markfulton/NanoBananaEditor",
+      "repo": "markfulton/NanoBananaEditor",
+      "license": "AGPL-3.0",
+      "stars": 745,
+      "language": "TypeScript",
+      "created": "2025-08-31",
+      "updated": "2026-10-07",
+      "forks": 167,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1844,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のモデルID・機能・クレジット条件は、Googleの現行仕様やサービス上で独立確認していません。対応する自然言語はREADMEに記載がなく不明です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131847110299455746"
+      ],
+      "fetched_at": "2026-12-27T09:28:26.260645+00:00",
+      "path": "entries/image-gen/markfulton-nanobananaeditor.md",
+      "summary": "READMEによると、Gemini画像モデルを使い、テキストや参照画像からの生成、文章による画像編集、ブラシと消しゴムを使ったマスク編集、検索情報に基づくプロンプト、生成結果の比較、履歴管理ができます。PNG・JPG・WebPでのダウンロードも記載されています。対応モデル、入力枚数、出力サイズなどはREADME記載のモ",
       "purposes": [
         "image-gen"
       ]
@@ -196960,6 +197251,30 @@
       ]
     },
     {
+      "name": "Epic Extras Holiday Sale guide: Discord Nitro 1か月特典",
+      "genre": "link-service",
+      "url": "https://store.epicgames.com/news/epic-extras-holiday-sale-free-goodies-guide",
+      "pricing": "free",
+      "pricing_detail": "Epic GamesはDiscord Nitro 1か月分をEpic Extras特典として掲載。Holiday Sale期間は2026-12-10 11:00 ETから2027-01-07 11:00 ETまで。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Epic公式記事では、投稿にある「2027年1月8日 00:00までの引換」「12か月以内にNitroを利用した人は対象外」「引換後の自動更新条件」は確認できない。Nitro特典はnew and returning users向けとだけ記載され、個別の受取条件は不明。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/milesfroqx/status/2131803648292471000"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-service/store.epicgames.com-epic-extras-holiday-sale-guide-discord-nitro-1.md",
+      "summary": "Epic Games Holiday Sale期間中に提供されるEpic Extrasを案内する公式記事。Discord Nitroの1か月特典を含む。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "FLUX Agent",
       "genre": "link-service",
       "url": "https://flux.bfl.ai/studio/agent",
@@ -203758,6 +204073,42 @@
       "summary": "Search Consoleのクリック数・表示回数・掲載順位、Google AI検索の指標、サイトクロール結果、Core Web Vitalsを集約する。MCP経由でClaudeやCursorからデータを読み取れる。MCPの操作は読み取り専用と説明されている。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Blueprint MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/ArcadeAI/blueprint-mcp",
+      "repo": "ArcadeAI/blueprint-mcp",
+      "license": "unknown",
+      "stars": 732,
+      "language": "Python",
+      "created": "2025-11-22",
+      "updated": "2026-07-22",
+      "forks": 71,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 14844,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからライセンスは確認できない。利用にはArcadeへのサインアップとログイン、Google AI Studio APIキーの設定が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131847110299455746"
+      ],
+      "fetched_at": "2026-12-27T09:28:33.978723+00:00",
+      "path": "entries/mcp-server/arcadeai-blueprint-mcp.md",
+      "summary": "Nano Banana Proを使い、コードベースやシステム設計を理解するための図を生成するMCPサーバー。READMEでは、コード構成図、APIシーケンス図、業務フローチャート、データフロー図のプロンプト例を掲載。start_diagram_jobで生成を開始し、check_job_statusで状態を確認、down",
+      "purposes": [
+        "mcp-server",
+        "image-gen",
+        "prompting"
       ]
     },
     {
@@ -280548,6 +280899,40 @@
       ]
     },
     {
+      "name": "House Control",
+      "genre": "other",
+      "url": "https://github.com/0xProbabillity/house-control",
+      "repo": "0xProbabillity/house-control",
+      "license": "MIT",
+      "stars": 1061,
+      "language": "Swift",
+      "created": "2026-10-14",
+      "updated": "2026-12-16",
+      "forks": 156,
+      "open_issues": 24,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 55,
+      "size_kb": 11681,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アプリは有料Apple Developer IDで署名・公証されておらず、初回起動時にmacOSの許可操作が必要とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124766146809463052"
+      ],
+      "fetched_at": "2026-12-27T09:34:16.749955+00:00",
+      "path": "entries/other/0xprobabillity-house-control.md",
+      "summary": "公式READMEによると、部屋・壁・ドア・窓・家具をJSONファイルから組み立てた3DモデルをMacのメニューバーやiPhoneで表示できます。照明のオン・オフや調光、エアコンの電源・温度・モード・風速の操作に対応すると説明されています。Smart Life / Tuya、Home Assistant、Philips ",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Flutter Casual Games Toolkit",
       "genre": "other",
       "url": "https://github.com/flutter/games",
@@ -281267,6 +281652,40 @@
         "development",
         "graphics",
         "system"
+      ]
+    },
+    {
+      "name": "Midulive",
+      "genre": "other",
+      "url": "https://github.com/midudev/midulive",
+      "repo": "midudev/midulive",
+      "license": "GPL-3.0",
+      "stars": 986,
+      "language": "Rust",
+      "created": "2026-11-18",
+      "updated": "2026-12-25",
+      "forks": 138,
+      "open_issues": 7,
+      "commits_30d": 97,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語対応はREADMEに記載がなく不明。Intel版はベータで、実Intel Macでは未テストとREADMEに明記。性能比較はREADME記載の条件（Apple M4 Max、H.264 1080p30・6000 kbps CBR、ローカルRTMP、60秒平均）に限られる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131724843087507872"
+      ],
+      "fetched_at": "2026-12-27T09:34:36.968349+00:00",
+      "path": "entries/other/midudev-midulive.md",
+      "summary": "macOS向けのネイティブライブ配信アプリ。YouTube、Twitch、Kick、Instagram、TikTok、X、Facebook、LinkedIn、任意のRTMPサーバーへの同時配信、横長と9:16の縦長キャンバスの同時出力、TwitchとYouTubeのチャット統合、カメラ背景除去、配信からのMP4録画に対",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -308455,6 +308874,38 @@
       ]
     },
     {
+      "name": "Simple Bevel",
+      "genre": "other",
+      "url": "https://github.com/IuriiKruglov/SimpleBevel",
+      "repo": "IuriiKruglov/SimpleBevel",
+      "license": "GPL-3.0",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 34603,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CY160909/status/2136987677379735687"
+      ],
+      "fetched_at": "2026-12-27T09:30:49.539369+00:00",
+      "path": "entries/other/iuriikruglov-simplebevel.md",
+      "summary": "公式READMEによると、メッシュを変更せずシェーダーでベベルを表現し、エッジごとの幅設定、部品の接触線に沿った面取り、厚みのないシートの開放エッジ処理ができます。CyclesとEeveeに対応すると記載されています。法線をベイクし、材質ごとの32-bit float画像と16-bit TIFFコピーを保存する機能も説",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Tinyplanet",
       "genre": "other",
       "url": "https://github.com/lasseastrup/Tinyplanet",
@@ -321652,6 +322103,43 @@
         "prompting",
         "web-ui",
         "business"
+      ]
+    },
+    {
+      "name": "Trending AI Image Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/jau123/nanobanana-trending-prompts",
+      "repo": "jau123/nanobanana-trending-prompts",
+      "license": "unknown",
+      "stars": 776,
+      "language": "unknown",
+      "created": "2026-01-23",
+      "updated": "2026-04-29",
+      "forks": 107,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10681,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xclayo/status/2131847110299455746"
+      ],
+      "fetched_at": "2026-12-27T09:27:22.933942+00:00",
+      "path": "entries/prompt-design/jau123-nanobanana-trending-prompts.md",
+      "summary": "画像生成向けのプロンプトをモデルやカテゴリで探せる。READMEには1,446件とあり、JSONデータと、短い入力から詳細な画像説明を作るためのSystem Promptを掲載。掲載例には撮影、商品画像、ポスター、UI、3Dレンダー等の指示が含まれる。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "image-gen",
+        "3d-motion"
       ]
     },
     {
@@ -338168,6 +338656,34 @@
       "summary": "モデルカードは、arousal（覚醒度）とvalence（感情価）を1〜9の連続値で指定して音楽を生成するモデルとして説明している。入力値は(arousal, valence)の順で、(x-5)/4により正規化される。カード記載の実行例はarousal 7.4、valence 5.8。著者らの論文も連続valence–",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "LLM-jp-Live-v1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/llm-jp/llm-jp-live-v1",
+      "model": "llm-jp/llm-jp-live-v1",
+      "license": "apache-2.0",
+      "downloads": 139,
+      "likes": 6,
+      "created": "2026-12-18",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEでは試作段階であり、不自然または事実と異なる応答があり得ると説明されています。公式の評価結果は公開元による評価で、独立した実機検証ではありません。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136978527581016129"
+      ],
+      "fetched_at": "2026-12-27T09:29:47.871533+00:00",
+      "path": "models/tts-audio/llm-jp-llm-jp-live-v1.md",
+      "summary": "日本語の同時双方向音声対話モデル。ユーザーの音声を聞きながら、テキストと音声を生成します。公式説明では、相づち、割り込み時に発話を止めること、相手が黙った後に話し直すことに対応します。",
+      "purposes": [
+        "tts-audio",
+        "language"
       ]
     },
     {
