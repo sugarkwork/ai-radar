@@ -1,5 +1,5 @@
 {
-  "count": 11757,
+  "count": 11773,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28395,6 +28395,25 @@
       ]
     },
     {
+      "name": "CADENCE: Temporally Coherent Whole-Body Human Mesh Recovery that Preserves Expressive Hand Motion",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.26783",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124759856133575100"
+      ],
+      "fetched_at": "2026-12-27T08:59:28.596245+00:00",
+      "path": "articles/2026-11-19-author-cadence-temporally-coherent-whole-body-human-mesh-recovery-that-preserves-expres.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "CCORE GLB-3D-Coder 1.7B",
       "genre": "3d-motion",
       "url": "https://huggingface.co/ccore/Qwen3-1.7B-GLB-3D-Coder",
@@ -43348,6 +43367,41 @@
         "tts-audio",
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "UnitySkills",
+      "genre": "agent-framework",
+      "url": "https://github.com/Besty0728/Unity-Skills",
+      "repo": "Besty0728/Unity-Skills",
+      "license": "MIT",
+      "language": "C#",
+      "created": "2026-01-18",
+      "updated": "2026-12-26",
+      "archived": false,
+      "stars": 2014,
+      "forks": 180,
+      "open_issues": 0,
+      "commits_30d": 97,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 251480,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿の「873個のSkills」とREADMEの「71 REST Skills Toolkit」が食い違うため、README記載の71を採用。 投稿は873個のSkillsとする一方、READMEは71 REST Skills Toolkitと記載。本文ではREADMEで確認できた71に訂正する。READMEにある機能説明は作者の記述で、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2124753377187782814"
+      ],
+      "fetched_at": "2026-12-27T09:01:57.873113+00:00",
+      "path": "entries/agent-framework/besty0728-unity-skills.md",
+      "summary": "READMEによると、Unity EditorをREST API経由で操作する71個のSkillsを提供。dryRun/planによる実行前のパラメータ検証・影響見積もり、Approval / Auto / Bypassの権限モード、JSONL監査ログ、タスク単位のworkflow_undo_task、失敗時にロールバ",
+      "purposes": [
+        "agent-framework",
+        "integration"
       ]
     },
     {
@@ -60006,6 +60060,27 @@
       "purposes": [
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15931",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ArxivSound/status/2131738456611225661"
+      ],
+      "fetched_at": "2026-12-27T08:52:12.358239+00:00",
+      "path": "articles/2026-12-10-author-a-bag-of-tricks-for-training-a-frontier-llm-based-1b-asr-model.md",
+      "purposes": [
+        "tts-audio",
+        "training",
+        "language"
       ]
     },
     {
@@ -80289,6 +80364,27 @@
       ]
     },
     {
+      "name": "HybridLVLM: Semantic Core-Frame Selection and Two-Stage Chain-of-Thought Reasoning for Continuous Driver Action Recognition",
+      "genre": "article",
+      "url": "https://hal.science/hal-05904311v1",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "HALの対象ページは今回取得できず、HAL掲載版のメタデータや本文は直接照合できていない。公開日は同一論文の掲載誌ページで確認。52.0%のVideo-mAPと61.4%のmean F1-scoreは著者らの論文中の実験報告であり、独立実測ではない。実用条件や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2131739156023783896"
+      ],
+      "fetched_at": "2026-12-27T08:50:35.039710+00:00",
+      "path": "articles/2026-10-15-author-hybridlvlm-semantic-core-frame-selection-and-two-stage-chain-of-thought-reasonin.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "HyperQuant: A Rate-Distortion-Optimal Quantization Pipeline for Large Language and Diffusion Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2606.23406",
@@ -96891,6 +96987,26 @@
       "path": "articles/2026-12-23-author-strategic-planning-for-full-clearances-in-chinese-eight-ball-billiards.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Strategist: Evolving Reasoning with Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.03618",
+      "published": "2026-11-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124730167629160933"
+      ],
+      "fetched_at": "2026-12-27T09:03:28.490460+00:00",
+      "path": "articles/2026-11-02-author-strategist-evolving-reasoning-with-agents.md",
+      "purposes": [
+        "agent",
+        "language"
       ]
     },
     {
@@ -121965,6 +122081,42 @@
       ]
     },
     {
+      "name": "simbox",
+      "genre": "coding-agent",
+      "url": "https://github.com/anshpay/simbox",
+      "repo": "anshpay/simbox",
+      "license": "MIT",
+      "stars": 3790,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-27",
+      "forks": 344,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131822644043661590"
+      ],
+      "fetched_at": "2026-12-27T08:55:39.009770+00:00",
+      "path": "entries/coding-agent/anshpay-simbox.md",
+      "summary": "公式READMEによると、Simboxはアプリの状態スナップショット、隔離コピーの作成、HTTP障害注入、データベース差分確認、ルール検証、失敗トレースの縮小、履歴の二分探索を行うCLIと検証エンジンを提供する。MCPサーバーはstdio経由で19個のツールを公開すると説明されている。iOS・Android・macOS",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "data"
+      ]
+    },
+    {
       "name": "EAC-Desktop",
       "genre": "coding-agent",
       "url": "https://github.com/Ebony-Vinyl/EAC-Desktop",
@@ -126486,6 +126638,41 @@
       "summary": "READMEによると、Codex向けの16個のAgent Skills、AGENTS.mdに追加する10個のルール、codex -p astraで起動するプロファイルをまとめて導入する。スキルは指示・作業内容に応じて使う構成と説明されている。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Unity Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Unity-Technologies/skills",
+      "repo": "Unity-Technologies/skills",
+      "license": "unknown",
+      "stars": 1435,
+      "language": "C#",
+      "created": "2026-05-05",
+      "updated": "2026-12-19",
+      "forks": 85,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 31,
+      "size_kb": 2476,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるC#実行とPlay Mode検証の具体的な対応は、確認したREADMEには記載がない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2124753377187782814"
+      ],
+      "fetched_at": "2026-12-27T09:01:31.731089+00:00",
+      "path": "entries/coding-agent/unity-technologies-skills.md",
+      "summary": "Unityの作業で使う再利用可能なAIエージェントスキルを提供する。READMEでは、アプリ内課金の追加、ピクセルアートの表示問題、タイルパレット作成、Unity Editorのインストールなどを利用例として挙げている。多くのスキルはUnity CLIを通して開いているEditorを操作し、CLIはビルドやテストの実行",
+      "purposes": [
+        "coding-agent",
+        "graphics"
       ]
     },
     {
@@ -189160,6 +189347,28 @@
       ]
     },
     {
+      "name": "Aftershock",
+      "genre": "link-asset",
+      "url": "https://www.spawn.co/@mattshumer/aftershock",
+      "pricing": "free",
+      "pricing_detail": "Spawnの公式ページはブラウザーで無料、ダウンロード不要と案内。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/R_Nikaido/status/2131738449325756439"
+      ],
+      "fetched_at": "2026-12-27T09:02:20.106382+00:00",
+      "path": "links/link-asset/spawn.co-aftershock.md",
+      "summary": "ブラウザーで遊べる一人用・マルチプレイ対応ゲーム。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "Animata",
       "genre": "link-asset",
       "url": "https://animata.design/",
@@ -223209,6 +223418,34 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Aurora2-400M-A20M-QAT",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AuroraAI-Research/Aurora2-400M-A20M-QAT",
+      "model": "AuroraAI-Research/Aurora2-400M-A20M-QAT",
+      "license": "apache-2.0",
+      "downloads": 342,
+      "likes": 11,
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質評価値と学習・圧縮の説明は配布者による報告で、独立検証は未確認。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124748895007949125"
+      ],
+      "fetched_at": "2026-12-27T08:57:23Z",
+      "path": "models/model-serving/auroraai-research-aurora2-400m-a20m-qat.md",
+      "summary": "配布者の説明では、Aurora2-400M-A20MをLittleBit-2で量子化し、元モデルを教師とする知識蒸留で品質回復を試みたモデル。専門家部分は約0.5 bit/weight、注意機構と共有専門家は約4 bit/weight、埋め込みとn-gram表はINT4で保存される。",
+      "purposes": [
+        "model-serving",
+        "training"
       ]
     },
     {
@@ -258473,6 +258710,41 @@
       ]
     },
     {
+      "name": "Pts",
+      "genre": "other",
+      "url": "https://github.com/williamngan/pts",
+      "repo": "williamngan/pts",
+      "license": "Apache-2.0",
+      "stars": 5391,
+      "language": "TypeScript",
+      "created": "2017-03-24",
+      "updated": "2026-12-16",
+      "forks": 186,
+      "open_issues": 23,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 25536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124759855714230493"
+      ],
+      "fetched_at": "2026-12-27T08:59:09.413400+00:00",
+      "path": "entries/other/williamngan-pts.md",
+      "summary": "TypeScriptとJavaScriptで可視化やクリエイティブコーディングを行うライブラリ。公式READMEは利用方法として、ブラウザのclassic script、npmパッケージ経由のESMおよびCommonJS互換エントリを案内しています。",
+      "purposes": [
+        "development",
+        "data"
+      ]
+    },
+    {
       "name": "Sesame Robot Project",
       "genre": "other",
       "url": "https://github.com/dorianborian/sesame-robot",
@@ -277054,6 +277326,40 @@
       ]
     },
     {
+      "name": "WCLab",
+      "genre": "other",
+      "url": "https://github.com/huami1314/WCLab",
+      "repo": "huami1314/WCLab",
+      "license": "GPL-3.0",
+      "stars": 1321,
+      "language": "Swift",
+      "created": "2026-12-06",
+      "updated": "2026-12-16",
+      "forks": 58,
+      "open_issues": 29,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 41,
+      "size_kb": 570,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と互換性は作者の記述であり、独立した実機検証は未実施。操作前のWeChat終了とデータのバックアップがREADMEで案内されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131822644043661590"
+      ],
+      "fetched_at": "2026-12-27T08:55:51.356765+00:00",
+      "path": "entries/other/huami1314-wclab.md",
+      "summary": "iPhone上でWeChatのローカル実験キャッシュを変更し、実験項目を切り替えるアプリ。READMEでは、設定のインポート・エクスポート、アカウントの実験キーの閲覧・編集、書き込み前の自動バックアップ（最大15件）、復元、複数アカウントやアプリ複製への対応を説明している。変更前にWeChatを完全に終了するよう案内し",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "Rigs of Rods",
       "genre": "other",
       "url": "https://github.com/RigsOfRods/rigs-of-rods",
@@ -287429,6 +287735,41 @@
       "summary": "サッカーのトラッキングデータをピッチ上の動く点として再生し、ボール保持・パス数、軌跡、ヒートマップ、チーム形状、選手ごとの速度・距離を表示する。GUIでの再生に加え、同じレンダラーからMP4を書き出せる。統計JSONの出力にも対応。READMEによると、表示はGPU・学習済みモデル・映像素材を必要としない。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Marionette",
+      "genre": "other",
+      "url": "https://github.com/TuringSoftware/Marionette",
+      "repo": "TuringSoftware/Marionette",
+      "license": "GPL-3.0",
+      "stars": 500,
+      "language": "Swift",
+      "created": "2026-11-27",
+      "updated": "2026-12-26",
+      "forks": 38,
+      "open_issues": 2,
+      "commits_30d": 52,
+      "commit_cadence": "daily",
+      "commits_90d": 78,
+      "size_kb": 3816,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2131822644043661590"
+      ],
+      "fetched_at": "2026-12-27T08:56:49.443424+00:00",
+      "path": "entries/other/turingsoftware-marionette.md",
+      "summary": "公式READMEによると、iPhone・iPad向けのMacリモートデスクトップアプリ。Mac標準のScreen SharingプロトコルとVNCサーバーに接続でき、SSHトンネル、SFTPでのファイル操作、クリップボード共有、タッチ・トラックパッド・キーボード入力、複数ディスプレイ表示にも対応すると説明されている。",
+      "purposes": [
+        "productivity",
+        "system"
       ]
     },
     {
@@ -303747,6 +304088,40 @@
       "purposes": [
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "pix68k",
+      "genre": "other",
+      "url": "https://github.com/j3tm0t0/pix68k",
+      "repo": "j3tm0t0/pix68k",
+      "license": "GPL-3.0",
+      "stars": 27,
+      "language": "C++",
+      "created": "2026-11-15",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 6059,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は、ふろっぴU君対応はベータで実物未確認と説明している。添付READMEではこの対応を確認できないため、対応状況は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/j3tm0t0/status/2124754861204095161"
+      ],
+      "fetched_at": "2026-12-27T08:53:01.293320+00:00",
+      "path": "entries/other/j3tm0t0-pix68k.md",
+      "summary": "Sharp X68000をRaspberry Pi上でOSなしのベアメタル環境で動かすエミュレータ。READMEにはX68000、X68030、060turboの構成、フロッピー・SASI/SCSIハードディスク・CD-ROM、OPM/ADPCM音声などの対応が記載されている。macOSとLinux向けのSDL2ホスト",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -335702,6 +336077,40 @@
       ]
     },
     {
+      "name": "kome-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/satoru-net/kome-tts",
+      "repo": "satoru-net/kome-tts",
+      "license": "Apache-2.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 32,
+      "size_kb": 2624,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のREADMEには商用利用時に学習音声の由来を考慮するよう記載があるが、学習元音声データの内訳は公開されていない。README記載の速度・精度・サイズ比較は作者による測定であり、独立検証ではない。README抜粋末尾が途中で切れているため、記載範囲外の追加条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/satorunet/status/2137059226774389001"
+      ],
+      "fetched_at": "2026-12-27T08:57:38.288119+00:00",
+      "path": "entries/tts-audio/satoru-net-kome-tts.md",
+      "summary": "日本語テキストを音声合成する試作版TTSエンジン。音響モデルは15.8KB、30.4KB、58.9KBの3サイズで、OSの辞書機能から読みを取得し、軽量モデルでアクセントを推定する。サンプリング周波数は24kHz、音声は女性音声1種（mio）。作者の測定では、Mac（M3 Max、CPUのみ）で短い文を16〜19msで",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "ACE Radio",
       "genre": "tts-audio",
       "url": "https://github.com/old-pgmrs-will/AceRadio",
@@ -349070,6 +349479,42 @@
       ]
     },
     {
+      "name": "Wan2GP on Google Colab",
+      "genre": "video-gen",
+      "url": "https://github.com/Square-Zero-Labs/Wan2GP-on-Colab",
+      "repo": "Square-Zero-Labs/Wan2GP-on-Colab",
+      "license": "Apache-2.0",
+      "stars": 231,
+      "language": "Jupyter Notebook",
+      "created": "2025-10-28",
+      "updated": "2026-11-12",
+      "forks": 95,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるWan、Hunyuan Video、LTX、Flux、Qwen Imageの対応範囲は、このリポジトリのREADMEでは確認できない。READMEは無料ColabのT4（通常15 GB VRAM）では多くのWan2GPチェックポイントに不足し、Wan 2.2 TextImage2Video 5B FastWanを480pで使うよう案内している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenghouxuyao/status/2124751727639642390"
+      ],
+      "fetched_at": "2026-12-27T09:02:22.689795+00:00",
+      "path": "entries/video-gen/square-zero-labs-wan2gp-on-colab.md",
+      "summary": "Google ColabのGPUランタイムにWan2GPをセットアップし、Gradio UIを起動するノートブック。READMEでは、Wan2GPの取得・更新、システムおよびPython依存関係の導入、起動までを自動化すると説明している。",
+      "purposes": [
+        "video-gen",
+        "automation",
+        "web-ui"
+      ]
+    },
+    {
       "name": "YTB Edit Kit",
       "genre": "video-gen",
       "url": "https://github.com/Mohcen56/ytb-edit-kit",
@@ -361310,6 +361755,27 @@
       ],
       "fetched_at": "2026-12-27T08:31:40.709739+00:00",
       "path": "articles/2026-11-23-author-ai-120.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "生成AI研究室(122) テレビをつける5秒——「ニュースを見るまで」の10秒案は1ステップ目で止まり、「置く→取る→押す」の5秒に分けて採用",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-122-minimax-h3-turn-on-tv-5s-put-phone-down-pick-up-remote-press-power-10s-6-refs-plan-stopped-at-step-1-of-10-split-to-5s-5-refs-tv-off-screen-00150-adopted-543s-28clips-198s-16gb/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の成功・所要時間・生成結果は著者の報告で、独立した動作確認はないため、実用性・再現性は未確認。記事によると、採用された00150は後日、紙パックの見え方を理由に00178へ置き換えられている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124759066044195097"
+      ],
+      "fetched_at": "2026-12-27T08:56:19.456304+00:00",
+      "path": "articles/2026-11-23-author-ai-122-5-10-1-5.md",
       "purposes": [
         "video-gen"
       ]
