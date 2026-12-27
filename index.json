@@ -1,5 +1,5 @@
 {
-  "count": 12287,
+  "count": 12307,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -469,6 +469,40 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Qwen3-VL",
+      "genre": "3d-motion",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "repo": "QwenLM/Qwen3-VL",
+      "license": "Apache-2.0",
+      "stars": 20374,
+      "language": "Jupyter Notebook",
+      "created": "2024-08-29",
+      "updated": "2026-01-30",
+      "forks": 1930,
+      "open_issues": 459,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 138076,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文では、実行条件と依存関係を確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:24:33.116533+00:00",
+      "path": "entries/3d-motion/qwenlm-qwen3-vl.md",
+      "summary": "公式READMEは、長時間動画の理解、秒単位のインデックス付け、空間認識と3D groundingを機能として説明している。動画から見どころを抽出して順位付けする用途への適合性は、READMEでは確認できない。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -18877,6 +18911,41 @@
       "summary": "READMEでは、架空のパリのベーカリー「Maison Levain」を歩いて見て回るインタラクティブな3Dサイトとして紹介されている。屋根を外したドールハウス表示から、部屋を選んで屋根を戻し、目線の高さで店内に入る。5か所の移動、ミニマップ、俯瞰表示、照明やオーブン等の切替、商品ドットを押してクロワッサンの箱を満たす",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "BlendClone",
+      "genre": "3d-motion",
+      "url": "https://github.com/blixvip/BlendClone",
+      "repo": "blixvip/BlendClone",
+      "license": "MIT",
+      "stars": 66,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 19,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 34,
+      "size_kb": 20858,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindowsを要件として挙げ、macOS/Linuxは未テストとしています。Codex CLIとChatGPTアカウントが必要と記載されています。READMEにある機能・品質の説明は作者側の記述で、独立した動作確認や再現性の確認はしていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131464038001328253"
+      ],
+      "fetched_at": "2026-12-27T15:32:14.792794+00:00",
+      "path": "entries/3d-motion/blixvip-blendclone.md",
+      "summary": "動画のリンクまたはローカル動画を読み込み、指定区間のフレームを時刻付きでサンプリングします。READMEによると、AIプランナーが形状、素材、カメラ、照明、カット、アニメーションを含むシーンJSONを作り、検証後にBlenderのネイティブオブジェクトやキーフレームへコンパイルします。参照動画との比較、自然言語での修正",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -49119,6 +49188,41 @@
       "purposes": [
         "agent-framework",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "GeoAgent",
+      "genre": "agent-framework",
+      "url": "https://github.com/opengeos/GeoAgent",
+      "repo": "opengeos/GeoAgent",
+      "license": "MIT",
+      "stars": 591,
+      "language": "Python",
+      "created": "2026-02-01",
+      "updated": "2026-12-21",
+      "forks": 110,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 20,
+      "size_kb": 1091,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文が入力内で途中までのため、依存関係・実行条件・最短手順の後半は確認できず、記載を限定した。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124910850964423157"
+      ],
+      "fetched_at": "2026-12-27T15:27:38.228448+00:00",
+      "path": "entries/agent-framework/opengeos-geoagent.md",
+      "summary": "地理空間Pythonパッケージ、ライブマップウィジェット、QGISプラグイン向けに、LLMへ構造化ツールを公開する共通エージェント層を提供する。READMEでは、leafmap・anymap・geoai・geemap・STAC・NASA Earthdataなどとの統合、QGISセッションや地図へのバインド、対応プロバイ",
+      "purposes": [
+        "agent-framework",
+        "language"
       ]
     },
     {
@@ -100927,6 +101031,25 @@
       ]
     },
     {
+      "name": "SkyProduction天工配音台：短剧多语译制与配音工作台",
+      "genre": "article",
+      "url": "https://www.cs.com.cn/ssgs/01/2026/12/10/detail_2026121010058095.html",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:21:08.376445+00:00",
+      "path": "articles/2026-12-10-author-skyproduction.md",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "Sleipnir Mobile for iPhone / iPadの偽アドレスバー表示脆弱性",
       "genre": "article",
       "url": "https://jvn.jp/en/vu/JVNVU92356658/",
@@ -102098,6 +102221,25 @@
       "path": "articles/2026-12-21-author-totolink-a3700r-setstaticdhcprules-os-cve-2026-156583-bcb1e03ae5.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "TRON completed Coin Burn of 1 billion TRX",
+      "genre": "article",
+      "url": "https://medium.com/tron-foundation/tron-completed-coin-burn-of-1-billion-trx-d64e1317a308",
+      "published": "2018-06-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131463643803910450"
+      ],
+      "fetched_at": "2026-12-27T15:31:47.888283+00:00",
+      "path": "articles/2018-06-26-author-tron-completed-coin-burn-of-1-billion-trx.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -107198,6 +107340,27 @@
       ]
     },
     {
+      "name": "Why This Founder Who Sold His Startup for $200 Mn is Choosing To Stay Put in India",
+      "genre": "article",
+      "url": "https://analyticsindiamag.com/ai-news-updates/why-this-founder-who-sold-his-startup-for-200-mn-is-choosing-to-stay-put-in-indiaaras-chopra/",
+      "published": "2025-01-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力されたpost_textは、確認した記事ページの内容と一致しない。記事中のTuring’s Dreamの紹介は2025年時点の記述であり、公式サイトでは現在Lossfunk名義で案内されている。記事中のGPU提供額など、現在も同じ条件かは確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2124897472937910675"
+      ],
+      "fetched_at": "2026-12-27T15:19:31.938513+00:00",
+      "path": "articles/2025-01-25-author-why-this-founder-who-sold-his-startup-for-200-mn-is-choosing-to-stay-put-in-indi.md",
+      "purposes": [
+        "business"
+      ]
+    },
+    {
       "name": "Why are there a scarcity of never censored models instead of uncensored/abliterated ones?",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yq7bmr/why_are_there_a_scarcity_of_never_censored_models/",
@@ -110533,6 +110696,27 @@
       "purposes": [
         "3d-motion",
         "assistant"
+      ]
+    },
+    {
+      "name": "インド政府がSarvamを主権LLM開発に選定",
+      "genre": "article",
+      "url": "https://www.fortuneindia.com/business-news/govt-picks-sarvam-to-build-indias-sovereign-llm/122472",
+      "published": "2025-04-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル性能、コスト効率、展開規模などの効果は記事内でSarvamまたは政府関係者の説明として紹介されており、この記事だけでは独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2124897472937910675"
+      ],
+      "fetched_at": "2026-12-27T15:21:40.795290+00:00",
+      "path": "articles/2025-04-26-author-sarvam-llm.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -138051,6 +138235,42 @@
       ]
     },
     {
+      "name": "Roblox AI Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/SyphoDev-yt/roblox-ai-skills",
+      "repo": "SyphoDev-yt/roblox-ai-skills",
+      "license": "unknown",
+      "stars": 532,
+      "language": "Python",
+      "created": "2026-10-07",
+      "updated": "2026-12-10",
+      "forks": 76,
+      "open_issues": 3,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2297,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLICENSE.txtを案内し、チャンネル登録者数の節目で無料公開したと説明していますが、ライセンス本文は確認できていません。利用・再配布条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131471581268394168"
+      ],
+      "fetched_at": "2026-12-27T15:31:02.844978+00:00",
+      "path": "entries/coding-agent/syphodev-yt-roblox-ai-skills.md",
+      "summary": "READMEでは、アイデア選定から制作、公開後の分析までを支援する18個のスキルと7個のagentsを案内しています。制作系には、RojoとKnitのプロジェクトを扱うコード支援、JSON仕様からPNGモックアップ・Rojoモデル・Luau builderを作るUI支援、マップ設計、BlenderでのMeshParts",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "web-ui"
+      ]
+    },
+    {
       "name": "awesome-free-fable",
       "genre": "coding-agent",
       "url": "https://github.com/RitOnchain/awesome-free-fable",
@@ -152820,6 +153040,40 @@
       ]
     },
     {
+      "name": "t3-muse",
+      "genre": "coding-agent",
+      "url": "https://github.com/mzkmnk-labs/t3-muse",
+      "repo": "mzkmnk-labs/t3-muse",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 57,
+      "size_kb": 59761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136961297199853802"
+      ],
+      "fetched_at": "2026-12-27T15:34:38.546600+00:00",
+      "path": "entries/coding-agent/mzkmnk-labs-t3-muse.md",
+      "summary": "Museがチャットで作業を管理し、T3 Codeが実装を行います。T3 Connect MCP経由でスレッドを読み、権限があれば作業を開始・送信できます。Mac側のファイルメールボックスブリッジは、状態確認、質問や承認への回答の中継、MCP利用不能時のフォールバックを担います。Gadget通知を受けて進捗を確認します。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "@getpipher/vision",
       "genre": "coding-agent",
       "url": "https://github.com/getpipher/vision",
@@ -156265,6 +156519,40 @@
       "summary": "OpenCodeのコンテキスト使用量をメッセージ、ツール、システムプロンプト、AGENTS.md、Skills、MCP、残り容量に分けて表示します。圧縮しきい値をコンテキストウィンドウの10〜95%で設定でき、手動圧縮も実行できます。セッション統計や、初回トークン待ち時間、書き込み速度、直近40応答の速度なども表示しま",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "star-on-download",
+      "genre": "coding-agent",
+      "url": "https://github.com/yebisu0529-ship-it/star-on-download",
+      "repo": "yebisu0529-ship-it/star-on-download",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 3626,
+      "language": "unknown",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137114332869833169"
+      ],
+      "fetched_at": "2026-12-27T15:29:53.119155+00:00",
+      "path": "entries/coding-agent/yebisu0529-ship-it-star-on-download.md",
+      "summary": "直接依頼したツールやモデルの導入・ダウンロードが成功した後、配布元ごとに一度、GitHubリポジトリにはStar、Hugging Faceのモデル・データセット・SpacesとModelScopeのモデル・データセット・Studiosには、本人ログイン済みの公式UIにLikeボタンがある場合にLikeを付ける。既存のS",
+      "purposes": [
+        "coding-agent",
+        "training",
+        "web-ui"
       ]
     },
     {
@@ -257229,6 +257517,41 @@
       ]
     },
     {
+      "name": "OpenCLIP",
+      "genre": "other",
+      "url": "https://github.com/mlfoundations/open_clip",
+      "repo": "mlfoundations/open_clip",
+      "license": "unknown",
+      "stars": 14345,
+      "language": "Python",
+      "created": "2021-07-28",
+      "updated": "2026-12-27",
+      "forks": 1393,
+      "open_issues": 42,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「チャット急増、叫び声、笑い声、顔カメラ反応から配信の見どころを検出する20リポジトリ」という説明は、添付READMEでは確認できない。READMEが説明するのはOpenCLIPの画像・テキストおよび音声・テキスト関連機能。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:24:50.874632+00:00",
+      "path": "entries/other/mlfoundations-open_clip.md",
+      "summary": "CLIPによる画像・テキスト処理と、CLAPなどの音声・テキストモデルを扱う。READMEには、事前学習済みモデルで画像と候補テキストの特徴量を計算し、類似度に基づく確率を出す例がある。",
+      "purposes": [
+        "training",
+        "language"
+      ]
+    },
+    {
       "name": "Open3D",
       "genre": "other",
       "url": "https://github.com/isl-org/Open3D",
@@ -280000,6 +280323,40 @@
       ]
     },
     {
+      "name": "Decord",
+      "genre": "other",
+      "url": "https://github.com/dmlc/decord",
+      "repo": "dmlc/decord",
+      "license": "Apache-2.0",
+      "stars": 2532,
+      "language": "C++",
+      "created": "2019-01-18",
+      "updated": "2024-07-17",
+      "forks": 228,
+      "open_issues": 220,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20424,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の抜粋は複数の配信ハイライト検出ツールを紹介しているが、確認済みの対象リポジトリ Decord との関係は抜粋から確認できない。READMEのベンチマークや性能説明は作者側の記述であり、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:24:28.921191+00:00",
+      "path": "entries/other/dmlc-decord.md",
+      "summary": "動画ファイルからフレームを直接読み込み、指定インデックスのフレームや複数フレームのバッチを取得できる。動画・音声ファイルから音声サンプルを読み込み、AVReaderでは音声と動画を同時にスライスできる。VideoLoaderは多数の動画を扱う深層学習向けの読み込み機能として説明されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Awesome Telegram",
       "genre": "other",
       "url": "https://github.com/TGrpg/awesome-telegram",
@@ -298864,6 +299221,41 @@
       "summary": "PyGarmentのEdge、Panel、Component、Interfaceなどを使った衣服の型紙設計。GUIと設計・体型寸法のプリセットが提供されている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "SignDrop",
+      "genre": "other",
+      "url": "https://github.com/MSNightmare/SignDrop",
+      "repo": "MSNightmare/SignDrop",
+      "license": "MIT",
+      "stars": 578,
+      "language": "C",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "forks": 170,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 550,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEはPoCがSYSTEMシェルを起動すると述べ、さらに任意のアンチマルウェア製品の保護を無効化できると主張している。悪用可能性を伴う権限昇格・防御回避の内容。 SYSTEM権限への昇格やセキュリティ製品の保護回避に使えるとREADMEは主張しているが、独立した検証は未確認。影響範囲や修正状況もこの資料だけでは確定できない。README中の「Windows導入環境の約80%」という推定には根拠が示されていないため採用しない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131460256047731006"
+      ],
+      "fetched_at": "2026-12-27T15:32:40.012625+00:00",
+      "path": "entries/other/msnightmare-signdrop.md",
+      "summary": "Windows CLFSの認証ファイル「.cnpf」の作成時に生じる権限処理の問題を示すPoC。READMEは、条件が揃うとSYSTEM権限の取得やアンチマルウェア製品の保護回避につながると主張している。これらの効果は独立検証していない。",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -343464,6 +343856,41 @@
       ]
     },
     {
+      "name": "RustCrawl",
+      "genre": "rag",
+      "url": "https://github.com/RustXNG/RustCrawl",
+      "repo": "RustXNG/RustCrawl",
+      "license": "AGPL-3.0",
+      "stars": 23,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 1308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「0.28秒で218ページ」「Firecrawlより速い・軽い・高性能」という比較は、添付READMEだけでは同じ条件の測定として確認できない。READMEのベンチマーク画像説明には64 KiB HTMLの処理速度としてRustCrawl 4,903 pages/sec、Firecrawl公式画像 27〜103 pages/secとあるが、測定条件の詳細は提示された本文から確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sahenjpn/status/2137056292938318168"
+      ],
+      "fetched_at": "2026-12-27T15:29:10.504465+00:00",
+      "path": "entries/rag/rustxng-rustcrawl.md",
+      "summary": "単一URLの取得とMarkdown・テキスト・HTML抽出、複数URLのバッチ処理、サイトクロール、サイト内URLの発見、ページ変更の差分確認を提供するとREADMEに記載。HTTP APIとMCPの両方から利用でき、Firecrawlの/v1/*互換エンドポイントも説明されている。",
+      "purposes": [
+        "rag",
+        "web-ui"
+      ]
+    },
+    {
       "repo": "DimitrisLianos/LLM_Wiki_SecondBrain",
       "name": "LLM_Wiki_SecondBrain",
       "genre": "rag",
@@ -351291,6 +351718,33 @@
       ]
     },
     {
+      "name": "Drama-3-Japanese-v2",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
+      "model": "Aratako/Drama-3-Japanese-v2",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルのREADME本文を取得できなかったため、ライセンスの具体的な条件、実行条件、依存関係、機能の詳細は確認できていない。ライセンス欄の「other」だけでは利用条件を特定できない。",
+      "downloads": 48,
+      "likes": 32,
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137042173627596813"
+      ],
+      "fetched_at": "2026-12-27T15:33:47.595877+00:00",
+      "path": "models/tts-audio/aratako-drama-3-japanese-v2.md",
+      "summary": "作者のHugging Faceコレクションでは、36BのText-to-Speechモデルとして掲載されています。投稿者は新作の公開に気づいたことを知らせています。モデルカード本文を取得できず、音声生成の具体的な機能や制御方法は確認できていません。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
       "genre": "tts-audio",
       "url": "https://arxiv.org/abs/2612.29415",
@@ -353488,6 +353942,27 @@
       ]
     },
     {
+      "name": "Xiaomi MiMo API 按量计费与 V2.5 TTS 限时免费说明",
+      "genre": "tts-audio",
+      "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料提供の終了日は公式料金ページに記載されていない。投稿にある「通常APIキー作成」「アカウントごと各100 RPM・10M TPM」は今回確認した料金ページだけでは確認できず、別の公式モデル資料には同一モデルの上限として記載があるが、キー単位かアカウント単位かは特定できない。投稿の「自分の声のみクローン可能」という制限も確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xiao_wang24004/status/2131513106996318405"
+      ],
+      "fetched_at": "2026-12-27T15:32:27.716526+00:00",
+      "path": "articles/2026-11-18-author-xiaomi-mimo-api-v2.5-tts.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "YuE2 (Comfy-Org)",
       "genre": "tts-audio",
       "url": "https://huggingface.co/Comfy-Org/YuE2",
@@ -354317,6 +354792,28 @@
       "path": "articles/2026-09-15-author-irodori-qwen-gemini-elevenlabs.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "昆仑万维天工配音台：短剧译制与配音工作流",
+      "genre": "tts-audio",
+      "url": "https://www.stcn.com/article/detail/4374954.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "38言語対応、配音費用が2元/分から、体験公開中という条件は記事の記述であり、対象言語の内訳・適用条件・価格条件・現在の利用可否は独立確認していない。機能の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:21:32.881021+00:00",
+      "path": "articles/2026-12-10-author-9c16439f.md",
+      "purposes": [
+        "tts-audio",
+        "translation"
       ]
     },
     {
@@ -363272,6 +363769,41 @@
       ]
     },
     {
+      "name": "UniVTG",
+      "genre": "video-gen",
+      "url": "https://github.com/showlab/UniVTG",
+      "repo": "showlab/UniVTG",
+      "license": "MIT",
+      "stars": 383,
+      "language": "Python",
+      "created": "2023-05-27",
+      "updated": "2024-05-08",
+      "forks": 31,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23760,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「20-repo」構成、チャット急増・叫び声・笑い声・顔映像の反応検出と自動ランキングは、添付READMEでは確認できません。READMEに記載された機能との対応は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:24:50.253714+00:00",
+      "path": "entries/video-gen/showlab-univtg.md",
+      "summary": "動画内のテキストに対応する時間区間の検索、ハイライト検出、動画要約に使う動画・言語モデルです。READMEには、配布チェックポイントを使った動画推論の手順があります。",
+      "purposes": [
+        "video-gen",
+        "language"
+      ]
+    },
+    {
       "name": "WorldFoundry",
       "genre": "video-gen",
       "url": "https://github.com/OpenEnvision/WorldFoundry",
@@ -363413,6 +363945,40 @@
         "coding-agent",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "Moment-DETR",
+      "genre": "video-gen",
+      "url": "https://github.com/jayleicn/moment_detr",
+      "repo": "jayleicn/moment_detr",
+      "license": "MIT",
+      "stars": 359,
+      "language": "Python",
+      "created": "2021-07-20",
+      "updated": "2026-03-09",
+      "forks": 57,
+      "open_issues": 47,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 37779,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はチャット急増・叫び声・笑い声・顔カメラ反応を検出して配信の見どころを自動順位付けすると説明するが、READMEが説明するのは自然言語クエリに基づく動画区間・saliency scoreの予測であり、投稿の機能説明を確認できない。 元投稿の自動クリップ候補検出の説明はREADMEで確認できず、Moment-DETRは自然言語クエリによる動画区間・saliency予測として記載。README記載の環境・性能説明は作者による説明で、独立した再現確認はしていない。独自動画での推論には特徴抽出用ライブラリ等が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:24:57.877365+00:00",
+      "path": "entries/video-gen/jayleicn-moment_detr.md",
+      "summary": "自然言語クエリを入力として、動画内の該当区間の座標と saliency score を予測する。READMEにはQVHighlightsでの学習・評価と、独自動画およびクエリで推論する手順がある。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -372481,6 +373047,27 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "FLUX 3.1 Video: AI video generator with image, video and audio references",
+      "genre": "video-gen",
+      "url": "https://bfl.ai/blog/flux-3-1-video",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531655940571379"
+      ],
+      "fetched_at": "2026-12-27T15:26:53.000467+00:00",
+      "path": "articles/2026-12-09-author-flux-3.1-video-ai-video-generator-with-image-video-and-audio-references.md",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "animation"
       ]
     },
     {
