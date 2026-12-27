@@ -1,5 +1,5 @@
 {
-  "count": 12433,
+  "count": 12446,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -81222,6 +81222,48 @@
       ]
     },
     {
+      "name": "Gemini NotebookとGemini Tasksで漫画にナレーション・BGMを付ける手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131346166130598228",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Google AI Proの範囲内でAPI不要という利用条件、および投稿者が述べるTTS・Lyria 3.5を含む一連の工程の実用性は、独立には確認できていない。Google公式資料で確認できたのは、Gemini Appsで文書やNotebookLMノートブックからAudio Overviewを生成できることまで。unverified。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131347875653390690"
+      ],
+      "fetched_at": "2026-12-27T17:43:34.071432+00:00",
+      "path": "articles/2026-12-11-author-gemini-notebook-gemini-tasks-bgm.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Gemini NotebookとTasksで記事を漫画・音声付き動画にする手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131360347466432828",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Google AI Proの契約内でAPI追加料金なしに利用できるという点は著者の報告です。利用枠、対象アカウント、機能の提供状況による条件を独立に確認できていません。実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131360347466432828"
+      ],
+      "fetched_at": "2026-12-27T17:34:57.459078+00:00",
+      "path": "articles/2026-12-17-author-gemini-notebook-tasks.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Gemini Notebook上級者編。使い倒せばこんなに便利なんです。",
       "genre": "article",
       "url": "https://x.com/ai_jitan/status/2136930052902363483",
@@ -89878,6 +89920,27 @@
       ]
     },
     {
+      "name": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.15402v1",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレプリント著者らの実験報告であり、独立した再現確認は未確認。報告された改善はLlama-3.1-8B-InstructとARC-Challenge、MASSIVE、HellaSwagの設定に限られ、翻訳・会話一般への効果は確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/triangle_chain/status/2131360125940326834"
+      ],
+      "fetched_at": "2026-12-27T17:35:04.999131+00:00",
+      "path": "articles/2026-12-09-author-mapp-cross-lingual-transfer-through-representation-alignment-with-performance-ga.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MAS and Future of Finance Institute Set Out Initiatives in Support of National AI Missions for Financial Services",
       "genre": "article",
       "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-ai-missions",
@@ -97507,6 +97570,28 @@
       ]
     },
     {
+      "name": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.16851",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用時の再現性や実機での動作は独立に確認していない。論文の評価結果・性能に関する記述は著者らの報告。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131381855618232569"
+      ],
+      "fetched_at": "2026-12-27T17:37:32.726648+00:00",
+      "path": "articles/2026-12-10-author-planopolis-from-a-single-layout-to-a-realistic-3d-urban-world.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Plato’s Key",
       "genre": "article",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
@@ -103230,6 +103315,27 @@
       "path": "articles/2026-12-10-author-stripe-in-claude-duet.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Structure-based prediction of kinase signalling across evolution",
+      "genre": "article",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文は査読中のプレプリントで、著者らはコードとモデル重みを最終出版時に公開予定と記載。評価値と生細胞での検証は論文著者らの報告であり、独立再現は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131364455527432694"
+      ],
+      "fetched_at": "2026-12-27T17:43:52.840203+00:00",
+      "path": "articles/2026-12-10-author-structure-based-prediction-of-kinase-signalling-across-evolution.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -171700,6 +171806,29 @@
       ]
     },
     {
+      "name": "Harness Leaderboard",
+      "genre": "eval",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "pricing": "free",
+      "pricing_detail": "公開ページの閲覧は無料。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131360187113967656"
+      ],
+      "fetched_at": "2026-12-27T17:35:38Z",
+      "path": "links/eval/huggingface.co-harness-leaderboard.md",
+      "summary": "同じモデルと重み、同じ推論設定でコーディングエージェントのハーネスを比較する。",
+      "purposes": [
+        "eval",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "genre": "eval",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -221426,6 +221555,43 @@
       "purposes": [
         "mcp-server",
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Godot MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/SrDarkoll/godot-mcp",
+      "repo": "SrDarkoll/godot-mcp",
+      "license": "MIT",
+      "stars": 8,
+      "language": "TypeScript",
+      "created": "2026-09-07",
+      "updated": "2026-11-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 11595,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「Gemini 3.8 Flashが100%自律でゲームを作成した」という記述は作者による報告で、独立した実測結果としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2131354614549406107"
+      ],
+      "fetched_at": "2026-12-27T17:40:28.774538+00:00",
+      "path": "entries/mcp-server/srdarkoll-godot-mcp.md",
+      "summary": "Godot 4.xに接続するMCPサーバー。READMEでは、シーンツリーの調査、2D/3Dノードやリソースの作成・編集、アニメーション編集、ライブDAPデバッグ、2D/3Dビューポートや実行中画面のキャプチャなどを説明している。ツールは8つのプロファイルに分かれ、合計194個と記載。",
+      "purposes": [
+        "mcp-server",
+        "game",
+        "3d-motion",
+        "development"
       ]
     },
     {
@@ -314254,6 +314420,41 @@
       ]
     },
     {
+      "name": "Co-Evolution",
+      "genre": "other",
+      "url": "https://github.com/wrong-nebula/coevolution",
+      "repo": "wrong-nebula/coevolution",
+      "license": "Apache-2.0",
+      "stars": 123,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-09",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 32,
+      "size_kb": 46023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能値は作者の説明で、独立した実測や再現確認はしていない。添付READMEの末尾が途中で切れており、依存関係と全実行条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131350791164187050"
+      ],
+      "fetched_at": "2026-12-27T17:42:24.022278+00:00",
+      "path": "entries/other/wrong-nebula-coevolution.md",
+      "summary": "READMEによると、校正済み複数視点、ブロックアウトGLB、アセット領域を入力し、形状の更新や構造監査を行うPythonシステム。Blender 5.xのwatertightな.blend素材をMarsoへ渡し、4K PBRマップ、.blend、.glbを出力するCLI手順も掲載されている。",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "CADFit",
       "genre": "other",
       "url": "https://github.com/ghadinehme/CADFit",
@@ -325648,6 +325849,40 @@
       ]
     },
     {
+      "name": "Dullahan Artisan",
+      "genre": "other",
+      "url": "https://github.com/jayzone80/DullahanArtisan",
+      "repo": "jayzone80/DullahanArtisan",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "Rust",
+      "created": "2026-11-23",
+      "updated": "2026-12-13",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 55590,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131358345390891215"
+      ],
+      "fetched_at": "2026-12-27T17:44:58.154885+00:00",
+      "path": "entries/other/jayzone80-dullahanartisan.md",
+      "summary": "READMEによると、.mdlからglTF/GLBのモデルやリグ・アニメーション、.tex・.ptexからPBRテクスチャ、.terから地形データ、.sfx・.kitからWAV、.svgからPNGスプライトを生成できます。プレビューや診断機能も記載されています。",
+      "purposes": [
+        "assets",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "Ink Flight",
       "genre": "other",
       "url": "https://github.com/StarKnightt/ink-flight",
@@ -334209,6 +334444,34 @@
       "summary": "Qwen4-35B-A3Bを使ったローカルのテキスト生成・チャット。配布ページはApple SiliconのMLXとNVIDIA CUDAでの推論例を掲載し、MLX LM経由のOpenAI互換サーバー起動例も示している。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B LookAtMyQuant 3.5+17.1GB",
+      "genre": "other",
+      "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
+      "model": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
+      "license": "不明",
+      "downloads": 58339,
+      "likes": 57,
+      "created": "2026-12-09",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページでライセンスを確認できず、利用・再配布条件は不明です。メモリ・速度・ベンチマーク値は配布者が掲載した測定・評価結果で、独立検証は未確認です。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/aiaicreate/status/2131357862828052944"
+      ],
+      "fetched_at": "2026-12-27T17:39:59Z",
+      "path": "models/other/shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3.5-17.1gb.md",
+      "summary": "Qwen4-35B-A3Bの分割量子化チェックポイントを使ってテキスト生成を実行できます。READMEにはApple SiliconのMLXとNVIDIA CUDAでの実行例があり、stock、balanced、fastのルーターモード切替も記載されています。",
+      "purposes": [
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -355632,6 +355895,28 @@
       ]
     },
     {
+      "name": "Gemini Transcribe 1 / Gemini Transcribe Live 1 公式紹介",
+      "genre": "tts-audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「約$0.19/時間」とLiteLLM互換性は、確認した公式ブログ記事では確認できない。料金や接続条件はこの記事から確定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2131359017029304705"
+      ],
+      "fetched_at": "2026-12-27T17:36:43.607019+00:00",
+      "path": "articles/2026-12-10-author-gemini-transcribe-1-gemini-transcribe-live-1.md",
+      "purposes": [
+        "tts-audio",
+        "agent"
+      ]
+    },
+    {
       "name": "Gemma-4-31B-Persona-Voice-GGUF",
       "genre": "tts-audio",
       "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
@@ -374361,6 +374646,42 @@
       ]
     },
     {
+      "name": "Vellum Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/kylesean/vellum-studio",
+      "repo": "kylesean/vellum-studio",
+      "license": "MIT",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-12-02",
+      "updated": "2026-12-03",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 39852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの字幕キューは en/zh の2言語フィールドで、第三言語には DualSubtitleBar の編集が必要と記載。投稿文の効果説明は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131343265018286106"
+      ],
+      "fetched_at": "2026-12-27T17:49:31.567875+00:00",
+      "path": "entries/video-gen/kylesean-vellum-studio.md",
+      "summary": "縦型のビジュアルエッセイを制作するエンジン。READMEによると、TypeScript中心のCLI、編集イラスト向けのカバー生成、適応型ビジュアルQC、ヘッドレスMCPサーバーを備える。題材とストーリーボードから、タイポグラフィや限定的なアニメーションを含む映像を構成できる。",
+      "purposes": [
+        "video-gen",
+        "mcp-server",
+        "animation"
+      ]
+    },
+    {
       "name": "CaT-Movie",
       "genre": "video-gen",
       "url": "https://github.com/JinPLu/CaT-Movie",
@@ -378388,6 +378709,33 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "MiniMax-H3 People & Vehicle Removal LoRA",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/jialidddh/MiniMax-H3-People-Vehicle-Removal-LoRA",
+      "model": "jialidddh/MiniMax-H3-People-Vehicle-Removal-LoRA",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MiniMax H3 Community Licenseの条件が適用され、標準の地域許諾はMiniMaxから別途許可がない限りEU・英国・韓国・米国を除外すると配布元が記載。地域条件を含む利用可否はライセンス原文で確認が必要。",
+      "downloads": 231,
+      "likes": 13,
+      "created": "2026-11-15",
+      "updated": "2026-11-15",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/wildmindai/status/2124976395776614763"
+      ],
+      "fetched_at": "2026-12-27T17:48:39Z",
+      "path": "models/video-gen/jialidddh-minimax-h3-people-vehicle-removal-lora.md",
+      "summary": "MiniMax-H3 Ref2VA向けのLoRA。作者は、人物・車両を除去した背景動画を、透視投影および360°パノラマのシーンから生成する用途として公開している。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
