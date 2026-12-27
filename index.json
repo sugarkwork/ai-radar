@@ -1,5 +1,5 @@
 {
-  "count": 11124,
+  "count": 11136,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18308,6 +18308,37 @@
       "fetched_at": "2026-12-21T19:51:55.835833+00:00",
       "path": "entries/3d-motion/rightey-posewright.md",
       "summary": "公式READMEによると、ブラウザ上で最大8体の人物モデルを配置し、FK／IKでポーズを編集できる。OpenPose、wireframe、depth、normal、maskなどの画像を出力でき、Export allでは関連ファイルをZIPにまとめられる。READMEは出力画像をComfyUIのControlNet入力に"
+    },
+    {
+      "name": "Radiograph Kit",
+      "genre": "3d-motion",
+      "url": "https://github.com/amirmushichge/radiograph-kit",
+      "repo": "amirmushichge/radiograph-kit",
+      "license": "GPL-3.0",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 25469,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能・レンダー時間は作者の説明で、独立検証は未実施。生成した実在製品の形状や商標の利用条件は個別に確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2132083130697761011"
+      ],
+      "fetched_at": "2026-12-27T00:47:13.830417+00:00",
+      "path": "entries/3d-motion/amirmushichge-radiograph-kit.md",
+      "summary": "Blender上で対象物の内部部品をコードで組み立て、動きやカメラ移動を付けた縦型のX線風動画を制作するテンプレート。映像と同期する音も生成し、MP4、WAV、音のキューシートなどを出力するとREADMEに記載。作者は生成動画を商用利用できると説明している。"
     },
     {
       "name": "open-fusion-mcp",
@@ -89609,6 +89640,24 @@
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
     },
     {
+      "name": "生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/13/genai-lab-193-1tb-local-ai-stock-list-12-of-13-models-run-on-rtx-5060-ti-16gb-x2-ram-64gb-qwen3-8-27b-gemma4-31b-qwen3-coder-next-gpt-oss-120b-qwen-image-2-1-ideogram-4-6-flux-3-klein-ltx-2-5-kokoro-c/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値・出力所見は著者の環境での簡易測定（各1条件・1〜3回）。一般化や独立再現は未確認。音声は無音でないことまでの確認で、聴感評価や認識誤りの原因切り分けは未実施。著者自身が画像3モデルの複数seed比較、LTX-2.5の2枚GPU構成、音声の聴感確認を今後の課題としている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132085276155789675"
+      ],
+      "fetched_at": "2026-12-27T00:45:55.508386+00:00",
+      "path": "articles/2026-12-13-author-ai-193-1tb-13-rtx-5060-ti-16gb-2-ram-64gb.md"
+    },
+    {
       "name": "生成AI研究室(199)：ComfyUI本体の12月9〜13日の変更まとめ",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/14/genai-lab-199-comfyui-master-after-v0-48-0-dec-9-13-25-commits-cuda-graphs-ltxav-qwen-image-2-1-krea2-fast-diffusion-graphs-ace-music-v1-flash-direct3d-v3-1-1-p-h3-image-regression-fix-ideogram-turing/",
@@ -102996,6 +103045,37 @@
       "summary": "インタラクティブなUI部品をモーション付きで作成する「Create」と、既存のモーション設計を監査する「Audit」の2モードを提供する。READMEによると、CreateはReact、Framer Motion、CSS、HTMLでの生成に対応し、Auditはアニメーション不足や一般的な品質上の問題を調べ、HTMLレポ"
     },
     {
+      "name": "Omalauncher",
+      "genre": "coding-agent",
+      "url": "https://github.com/SimonSchubert/omalauncher",
+      "repo": "SimonSchubert/omalauncher",
+      "license": "unknown",
+      "stars": 1759,
+      "language": "Kotlin",
+      "created": "2026-10-02",
+      "updated": "2026-12-26",
+      "forks": 286,
+      "open_issues": 299,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 634436,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはビルド手順の途中で終わっているため、依存関係の全体やビルド条件は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136849523976568907"
+      ],
+      "fetched_at": "2026-12-27T00:43:56.343911+00:00",
+      "path": "entries/coding-agent/simonschubert-omalauncher.md",
+      "summary": "Omarchy風のテーマを適用できるAndroidホーム画面ランチャーです。オプションでproot上のArch Linux ARM環境を動かし、LinuxアプリをAndroidのタスクとして表示できます。ホーム画面の入力欄からClaude Code、Codex、Copilot、opencodeなどを選んで端末上のLin"
+    },
+    {
       "name": "deja-vu",
       "genre": "coding-agent",
       "url": "https://github.com/vshulcz/deja-vu",
@@ -109726,6 +109806,37 @@
       "fetched_at": "2026-12-26T17:36:13.938033+00:00",
       "path": "entries/coding-agent/mattypark-motion-graphics-skill.md",
       "summary": "READMEの説明では、Canvas・SVG・Three.js・GSAPを使ったモーショングラフィックス、素材映像の編集、字幕、ナレーション用台本、音声設計、縦・横・正方形形式のMP4出力を扱います。READMEは、これらをスキルの機能として紹介しています。"
+    },
+    {
+      "name": "dotta-experiments",
+      "genre": "coding-agent",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindowsでテスト済みとされ、macOS/Linuxは動作する見込みとの記述にとどまる。実用・再現性は独立確認していない。",
+      "repo": "aimrdy/dotta-experiments",
+      "stars": 361,
+      "forks": 16,
+      "open_issues": 1,
+      "size_kb": 8660,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136765231913148760"
+      ],
+      "fetched_at": "2026-12-27T00:44:46.658421+00:00",
+      "path": "entries/coding-agent/aimrdy-dotta-experiments.md",
+      "summary": "Claude Codeなどのエージェントに依頼して、実際の3Dモデルを作成し、複数方向から見て修正するためのスキルを提供する。カタナ、ピストル、F-35の作例があり、ブラウザー上で回転・ズームできる。READMEではWebGPUとThree.jsを使用すると説明されている。"
     },
     {
       "name": "Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线",
@@ -170618,6 +170729,37 @@
       "summary": "READMEによると、Aura Components MCPは公開カタログのコンポーネント、スキル、アセット、デザインシステムを検索し、デザイン計画、候補比較、コンポーネント取得やページのスキャフォールド、任意のブラウザー監査を提供する。READMEは機能説明として記載しており、ここでは実行結果を独立に確認していない。"
     },
     {
+      "name": "Enginewright",
+      "genre": "mcp-server",
+      "url": "https://github.com/shanyup/enginewright-unreal-mcp",
+      "repo": "shanyup/enginewright-unreal-mcp",
+      "license": "MIT",
+      "stars": 13,
+      "language": "C++",
+      "created": "2026-11-07",
+      "updated": "2026-11-21",
+      "forks": 0,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 6852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではv0.5をearly previewとし、APIが1.0前に変更される可能性があると説明している。記載された機能・検証結果はREADME上の作者の説明であり、独立した動作確認ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132090662204108933"
+      ],
+      "fetched_at": "2026-12-27T00:48:54.525633+00:00",
+      "path": "entries/mcp-server/shanyup-enginewright-unreal-mcp.md",
+      "summary": "READMEによると、Unreal Engine Editor内でMCPサーバーを動かし、MCPクライアントからプロジェクトの読み書き、Play In Editorでの実行、画面上の状態確認を行える。ウィジェットの描画確認、実行中にプレイヤーが操作できるUIの確認、画面上の入力ヒントと実際の入力バインディングの照合など"
+    },
+    {
       "name": "Material Maker MCP",
       "genre": "mcp-server",
       "url": "https://github.com/graysonchalmers/Tool-MaterialMaker-MCP",
@@ -204105,6 +204247,37 @@
       "summary": "READMEはPaperを、Minecraftサーバーとして、ゲームプレイやメカニクスの不整合の修正を目指すプロジェクトと説明しています。Paperclip jarをサーバー上で実行する方法と、プラグイン開発向けAPIを案内しています。"
     },
     {
+      "name": "Escrcpy",
+      "genre": "other",
+      "url": "https://github.com/viarotel-org/escrcpy",
+      "repo": "viarotel-org/escrcpy",
+      "license": "Apache-2.0",
+      "stars": 12800,
+      "language": "JavaScript",
+      "created": "2023-09-15",
+      "updated": "2026-12-07",
+      "forks": 897,
+      "open_issues": 52,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 412853,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるWindows・macOS・Linux対応、Root不要、USB接続、低遅延、投稿記載の各機能がどの版・プランで利用できるかは、添付READMEでは確認できない。READMEは一部の高度な機能が有料の非公開拡張 EscrcpyX 由来と記載しているため、個別機能の利用条件は要確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136944392061517989"
+      ],
+      "fetched_at": "2026-12-27T00:36:54.515921+00:00",
+      "path": "entries/other/viarotel-org-escrcpy.md",
+      "summary": "公式READMEは、scrcpyを使ったAndroid端末の画面表示・制御、複数端末の同時操作、入力の一斉送信、スクリーンショットとAPKの一括処理、キーマッピング、MCPベースのAIアシスタント、画面認識を使う自動化機能を説明している。一部の高度な機能は有料の非公開拡張 EscrcpyX 由来と記載されている。"
+    },
+    {
       "name": "TypeWords",
       "genre": "other",
       "url": "https://github.com/zyronon/TypeWords",
@@ -219757,6 +219930,37 @@
       "summary": "READMEによると、画像から顔を検出してバウンディングボックス、顔のランドマーク、特徴量埋め込みを取得できます。2つの埋め込みを比較し、0〜100の類似度スコアを返すAPIも説明されています。対応画像形式としてJPG、PNG、BMP、TIFFが挙げられています。"
     },
     {
+      "name": "BlockAds",
+      "genre": "other",
+      "url": "https://github.com/pass-with-high-score/blockads-android",
+      "repo": "pass-with-high-score/blockads-android",
+      "license": "GPL-3.0",
+      "stars": 3151,
+      "language": "Kotlin",
+      "created": "2026-02-10",
+      "updated": "2026-12-20",
+      "forks": 201,
+      "open_issues": 47,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1138844,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132085807687332338"
+      ],
+      "fetched_at": "2026-12-27T00:42:53.859070+00:00",
+      "path": "entries/other/pass-with-high-score-blockads-android.md",
+      "summary": "Android端末で、VPN経由のDNSフィルタリングによりroot権限なしでシステム全体の広告・トラッカー・マルウェアドメインをブロックするとREADMEに記載。root proxy mode、DoH、アプリ別フィルタリング、DNSクエリログ、カスタムブロック／許可ルール、HTTPSフィルタリングにも対応すると説明さ"
+    },
+    {
       "name": "fflate",
       "genre": "other",
       "url": "https://github.com/101arrowz/fflate",
@@ -234651,6 +234855,37 @@
       "summary": "ForecastがLAMEに加えた、ポッドキャスト向けのMP3エンコーダー改変。READMEによると、CBRエンコード時にビットレートなどに応じた設定を適用し、コマンドラインまたはC APIから利用できる。出力は標準的なCBR MP3と説明されている。"
     },
     {
+      "name": "awesome-esp32",
+      "genre": "other",
+      "url": "https://github.com/s0lness/awesome-esp32",
+      "repo": "s0lness/awesome-esp32",
+      "license": "CC0-1.0",
+      "stars": 811,
+      "language": "unknown",
+      "created": "2026-08-19",
+      "updated": "2026-12-25",
+      "forks": 167,
+      "open_issues": 5,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 269,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132085383789793717"
+      ],
+      "fetched_at": "2026-12-27T00:45:49.965830+00:00",
+      "path": "entries/other/s0lness-awesome-esp32.md",
+      "summary": "ESP32を使ったアプリケーションと、それらの作成に使うツール、ユーティリティ、ライブラリを一覧で探せる。掲載プロジェクトには対応デバイス名が付され、デバイス別に検索できる構成。"
+    },
+    {
       "name": "ChipCell",
       "genre": "other",
       "url": "https://github.com/whstudio123/ChipCell",
@@ -237146,6 +237381,37 @@
       "fetched_at": "2026-12-21T08:27:36.785752+00:00",
       "path": "entries/other/aicodedecode-awesome-muse-skills.md",
       "summary": "Muse向けのエージェントスキルをカテゴリ別に探し、SKILL.mdを閲覧・コピーする。輸入スキルは個別の出典とライセンスを確認する。"
+    },
+    {
+      "name": "Claude of Tanks",
+      "genre": "other",
+      "url": "https://github.com/Kevin-Liu-01/Claude-of-Tanks",
+      "repo": "Kevin-Liu-01/Claude-of-Tanks",
+      "license": "MIT",
+      "stars": 593,
+      "language": "TypeScript",
+      "created": "2026-07-29",
+      "updated": "2026-12-23",
+      "forks": 122,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11455559,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は車両311台と主張。READMEの現行概要は325台だが、同じREADMEの「Since 270」欄には12台追加して311台になったとの記述もあるため、版または記載時点の違いは特定できない。 投稿文は車両数を311としていますが、READMEの現行概要は325と記載しています。README内の「Since 270」には311まで増えたとの記述もあり、記載時点や版の違いは確定できません。投稿文にある装甲・内部構造などの機能はREADMEにも記載がありますが、ゲームプレイや実用性は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124465415015313838"
+      ],
+      "fetched_at": "2026-12-27T00:42:26.224282+00:00",
+      "path": "entries/other/kevin-liu-01-claude-of-tanks.md",
+      "summary": "READMEによると、Three.jsとViteで構築されたブラウザー向け装甲戦闘シミュレーターです。車両で戦闘し、Tank Galleryで車両の装甲や内部構造を確認し、Scene Studioで車両・俳優・カメラを配置してアニメーションや静止画・動画の撮影を行う機能が記載されています。READMEの現行概要は車両3"
     },
     {
       "name": "MeshPy",
@@ -244201,6 +244467,37 @@
       "summary": "Heroiconsをアニメーション付きアイコンとして、React、Vue、Svelte、Solid、Angular、React Native、Preact、Astro、Hono、SwiftUI、Jetpack Compose、Flutterなどで利用できます。READMEではWeb向けにCSSとMotion/各プラット"
     },
     {
+      "name": "MacDock",
+      "genre": "other",
+      "url": "https://github.com/GodrezJr2/MacDock",
+      "repo": "GodrezJr2/MacDock",
+      "license": "MIT",
+      "stars": 218,
+      "language": "Rust",
+      "created": "2026-11-01",
+      "updated": "2026-12-19",
+      "forks": 40,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12249,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136735267692179728"
+      ],
+      "fetched_at": "2026-12-27T00:45:34.377646+00:00",
+      "path": "entries/other/godrezjr2-macdock.md",
+      "summary": "Windows 11にmacOS風のドックとメニューバーを追加するアプリ。READMEには、ポインターに追従するアイコン拡大、ウィンドウのジーニー最小化アニメーション、アプリ切り替え、Spotlight風検索、デスクトップウィジェット、バッテリー情報、Wi-Fi・Bluetooth等のコントロールセンターが記載されてい"
+    },
+    {
       "name": "Open-IOV",
       "genre": "other",
       "url": "https://github.com/arthurrasmusson/open-iov",
@@ -245127,6 +245424,37 @@
       "fetched_at": "2026-11-10T09:45:32+00:00",
       "path": "entries/other/scriptedalchemy-grok-bot-cli.md",
       "summary": "ボットとグループの作成・更新・削除、メッセージ送信、スレッド取得を CLI で行う。"
+    },
+    {
+      "name": "Dungeon Design Patterns",
+      "genre": "other",
+      "url": "https://github.com/ChenZhu50/dungeon-design-patterns",
+      "repo": "ChenZhu50/dungeon-design-patterns",
+      "license": "unknown",
+      "stars": 179,
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "forks": 6,
+      "open_issues": 12,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 11312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITバッジを掲示している一方、取得済みのREADME本文はライセンス節の冒頭までで条件を確認できず、API測定でもライセンスは不明。ライセンス条件は未確認。READMEの説明する機能・教材内容は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136796423119147121"
+      ],
+      "fetched_at": "2026-12-27T00:44:41.526419+00:00",
+      "path": "entries/other/chenzhu50-dungeon-design-patterns.md",
+      "summary": "Kotlinの設計パターン学習用に、5週間の進行計画と3D戦棋ダンジョンの教材構成を提供する。READMEでは、簡単な工場、戦略、装飾、責任連鎖など16パターンと5つのオブジェクト指向設計原則を扱うとしている。3DプレビューはThree.jsとKayKit GLBを使用する構成と説明されている。"
     },
     {
       "name": "Earth 64",
@@ -291352,6 +291680,37 @@
       "type": "repo",
       "path": "entries/video-gen/gmpetrov-agent-screenplay.md",
       "summary": "エージェントに「こういうデモ動画を作って」と頼むと、対象サイト（自社でも他人のものでも）やデスクトップアプリを操作し、**演出付きのスクリーンレコーディング**を作る。"
+    },
+    {
+      "name": "Sora Video API sample app",
+      "genre": "video-gen",
+      "url": "https://github.com/openai/openai-sora-sample-app",
+      "repo": "openai/openai-sora-sample-app",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象リポジトリはopenai/openai-sora-sample-appだが、READMEのclone手順はopenai/sora-starter-appを指定しており、取得先が一致しない。 READMEのclone手順は別のリポジトリURL（https://github.com/openai/sora-starter-app）を示している。対象リポジトリとの関係はREADMEだけでは確認できない。Sora Video APIはREADME記載時点で限定提供とされ、利用にはアクセス承認とAPIキーが必要。",
+      "stars": 104,
+      "forks": 54,
+      "open_issues": 2,
+      "size_kb": 761,
+      "language": "TypeScript",
+      "created": "2025-10-09",
+      "updated": "2025-12-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132109543035588649"
+      ],
+      "fetched_at": "2026-12-27T00:40:02.748020+00:00",
+      "path": "entries/video-gen/openai-openai-sora-sample-app.md",
+      "summary": "Sora Video APIを使い、テキストプロンプトや任意の画像入力から動画を生成・リミックスするNext.jsサンプルアプリ。複数バリエーションの投入と進捗の自動確認、プロンプト最適化、gpt-image-1による入力画像の生成、生成結果のプレビュー・ダウンロード・再試行に対応するとREADMEに記載されている。"
     },
     {
       "name": "Cinematic Video Master",
