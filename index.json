@@ -1,5 +1,5 @@
 {
-  "count": 12326,
+  "count": 12342,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5911,6 +5911,41 @@
       ]
     },
     {
+      "name": "ViTPose / ViTPose++",
+      "genre": "3d-motion",
+      "url": "https://github.com/ViTAE-Transformer/ViTPose",
+      "repo": "ViTAE-Transformer/ViTPose",
+      "license": "Apache-2.0",
+      "stars": 2241,
+      "language": "Python",
+      "created": "2022-04-27",
+      "updated": "2025-12-25",
+      "forks": 280,
+      "open_issues": 110,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 11014,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたAPは著者による評価結果で、ここで独立に再現・検証していない。READMEはCOCO人物検出器の結果（person mAP 56）を前提としている。投稿文の「各関節のheatmapで最大応答位置を読む」という説明は、提示されたREADME本文からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137216938438987916"
+      ],
+      "fetched_at": "2026-12-27T16:03:23.252430+00:00",
+      "path": "entries/3d-motion/vitae-transformer-vitpose.md",
+      "summary": "画像内の人物の身体キーポイントを推定するViTPoseおよびViTPose++のPyTorch実装。READMEでは単一タスクおよび複数データセットで学習したモデルの評価設定と結果を掲載している。",
+      "purposes": [
+        "3d-motion",
+        "training"
+      ]
+    },
+    {
       "name": "OpenTimelineIO",
       "genre": "3d-motion",
       "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
@@ -9433,6 +9468,40 @@
       "fetched_at": "2026-12-26T16:23:52.611161+00:00",
       "path": "entries/3d-motion/lhlgithub-threejs-architecture-effects.md",
       "summary": "READMEによると、部材が組み上がる実際に操作可能なThree.js建築物を作成します。組み立て進捗を0〜1のタイムラインで再生・一時停止・スクラブでき、軌道操作、ズーム、細部確認用カメラを備えます。レンガ、木材、漆喰、瓦、石、青銅などのプロシージャル素材を扱います。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "FlexiCubes",
+      "genre": "3d-motion",
+      "url": "https://github.com/nv-tlabs/FlexiCubes",
+      "repo": "nv-tlabs/FlexiCubes",
+      "license": "Apache-2.0",
+      "stars": 874,
+      "language": "Python",
+      "created": "2023-09-14",
+      "updated": "2025-04-04",
+      "forks": 58,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 18199,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137186756134936749"
+      ],
+      "fetched_at": "2026-12-27T16:04:04.187493+00:00",
+      "path": "entries/3d-motion/nv-tlabs-flexicubes.md",
+      "summary": "SDFからメッシュを抽出し、抽出メッシュに対する幾何・画像・物理目的の勾配ベース最適化に利用できる表現と実装。READMEには、ランダム初期化したSDFから参照メッシュへ形状を最適化する例と、既知SDFから最適化なしでメッシュを抽出する例が記載されている。",
       "purposes": [
         "3d-motion"
       ]
@@ -18493,6 +18562,40 @@
       ]
     },
     {
+      "name": "ComfyUI-Cupid3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/Nekodificador/ComfyUI-Cupid3D",
+      "repo": "Nekodificador/ComfyUI-Cupid3D",
+      "license": "GPL-3.0",
+      "stars": 73,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-27",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 1371,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験中で開発途上とREADMEに記載。作者による動作確認はWindows 11、torch 2.10+cu130、RTX 5090の環境。入力画像719×719でピーク約11.5 GB VRAMという値も作者の測定で、他環境での再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2124912611653198129"
+      ],
+      "fetched_at": "2026-12-27T15:51:47.458072+00:00",
+      "path": "entries/3d-motion/nekodificador-comfyui-cupid3d.md",
+      "summary": "ComfyUIの「Cupid3D Reconstruct」ノードは画像と任意のマスクを受け取り、メッシュとカメラ情報を返す。READMEはカメラが入力画像のフレームに対応し、同じ画像を背景にしたPreview3D、Load3DまたはNKD Preview 3Dでレンダリングを重ねられると説明している。メッシュには頂点カ",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Globes",
       "genre": "3d-motion",
       "url": "https://github.com/willwaltz/globes",
@@ -26033,6 +26136,42 @@
         "prompting",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "ModelSheetTo3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/hjyoon02/ModelSheetTo3D",
+      "repo": "hjyoon02/ModelSheetTo3D",
+      "license": "unknown",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-04-30",
+      "updated": "2026-05-02",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行確認環境はPyTorch 2.6.0/CUDA 12.6のDocker、Blender 4.3.2、NVIDIA RTX 4090。GPUなど他環境での実用性・再現性は未確認。リポジトリのライセンスはGitHub API上でunknown。入力画像のライセンスにより、元画像は配布せずURLと前処理コードを提供するとREADMEに記載。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137171650403840157"
+      ],
+      "fetched_at": "2026-12-27T16:03:47.671937+00:00",
+      "path": "entries/3d-motion/hjyoon02-modelsheetto3d.md",
+      "summary": "手描きのキャラクター設定画（複数視点）を入力として、テクスチャ付きベースメッシュを初期形状に使い、形状を調整して色付きメッシュ、デカール用点群、各視点のレンダリング画像を生成する手順を提供する。READMEではベースメッシュ生成にTRELLISを使用し、他の生成ツールの利用例としてTRELLIS.2とMeshyも挙げて",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
+        "assets"
       ]
     },
     {
@@ -48096,6 +48235,41 @@
       ]
     },
     {
+      "name": "Nuwax",
+      "genre": "agent-framework",
+      "url": "https://github.com/nuwax-ai/nuwax",
+      "repo": "nuwax-ai/nuwax",
+      "license": "Apache-2.0",
+      "stars": 933,
+      "language": "TypeScript",
+      "created": "2025-07-09",
+      "updated": "2026-12-26",
+      "forks": 194,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 66581,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるGLM-4.7の無料利用、自動コメント返信、Token消費削減、仮想工位による安全性や「90%節約」は、添付READMEでは確認できない。投稿者の説明として扱い、READMEで確認された機能・効果とは区別する。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131409668329365835"
+      ],
+      "fetched_at": "2026-12-27T15:56:30.038500+00:00",
+      "path": "entries/agent-framework/nuwax-ai-nuwax.md",
+      "summary": "READMEはNuwaxをプライベートなAgentic AIソリューションの構築・デプロイ用として説明し、Model、Knowledge、Data Table、Plugin、Workflow、MCP、Skill等の構成要素を挙げている。メインサービスに加え、任意でAgent Computer（Sandbox）を別サーバ",
+      "purposes": [
+        "agent-framework",
+        "ops"
+      ]
+    },
+    {
       "name": "AntiFox",
       "genre": "agent-framework",
       "url": "https://github.com/AntiFox-AI/antifox",
@@ -56634,6 +56808,43 @@
       ]
     },
     {
+      "name": "qiaomu-deepseek-api",
+      "genre": "agent-framework",
+      "url": "https://github.com/joeseesun/qiaomu-deepseek-api",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはツール利用料が発生する場合があると記載していますが、料金、対象モデル別の条件、利用上限はこの資料から確認できません。音声の実測例は作者がREADMEで述べたもので、独立した動作確認ではありません。",
+      "repo": "joeseesun/qiaomu-deepseek-api",
+      "stars": 28,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 6350,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2124918903134408737"
+      ],
+      "fetched_at": "2026-12-27T15:59:03.256113+00:00",
+      "path": "entries/agent-framework/joeseesun-qiaomu-deepseek-api.md",
+      "summary": "READMEによると、DeepSeek APIを使うAgent SkillとPython CLIで、検索・ウェブページ取得、ファイルへの質問、OCR、音声文字起こし、音声合成を行えます。Flash対話ツールによる深度検索、リンク読取、画像検索も挙げられています。これらはREADMEの説明であり、独立した動作確認はしてい",
+      "purposes": [
+        "agent-framework",
+        "tts-audio",
+        "documents",
+        "web-tools"
+      ]
+    },
+    {
       "name": "Hermes Waltz",
       "genre": "agent-framework",
       "url": "https://github.com/HatsuneMiku3939/hermes-waltz",
@@ -62662,6 +62873,50 @@
       "path": "articles/2026-12-18-author-a-frontier-de-sitter-model-in-m-theory.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.32445",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "40 FPS、メモリ使用量、再訪時の一貫性などは論文著者の実験報告。独立した実機検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131403637121253813"
+      ],
+      "fetched_at": "2026-12-27T16:02:16.211338+00:00",
+      "path": "articles/2026-11-24-author-a-mesh-to-remember-persistent-appearance-for-interactive-video-worlds-b7d0bb44e8524202.md",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
+      "name": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "genre": "article",
+      "url": "https://research.nvidia.com/labs/sil/projects/m2r/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "40 FPS、長時間ロールアウトのGPUメモリ、再訪・複数エージェント間の一貫性に関する数値・効果は著者らの論文・プロジェクトページの報告で、独立実測ではない。一般環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131403637121253813"
+      ],
+      "fetched_at": "2026-12-27T16:02:09.675341+00:00",
+      "path": "articles/2026-11-24-author-a-mesh-to-remember-persistent-appearance-for-interactive-video-worlds.md",
+      "purposes": [
+        "video-gen",
+        "assets",
+        "agent"
       ]
     },
     {
@@ -69151,6 +69406,27 @@
       "path": "articles/2026-10-18-author-bittorrent-ushers-in-next-gen-web3-infrastructure-with-strategic-rebrand-and-ina.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "BitTorrent-Chain Delegator FAQ",
+      "genre": "article",
+      "url": "https://doc.bt.io/docs/faq/delegate-faq",
+      "published": "2023-02-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式FAQの現在の記載では最小額は「minimum amountなし、1 BTTから開始可能」で、投稿文の「minimum of 1 BTT」と表現が異なる。公式FAQには投稿文の承認・Stakeの署名手順、80 checkpoints（約40時間）、validatorのslashingリスクに関する説明は見当たらない。これらは別の公式How To Delegateに記載される手順を含む投稿者の要約であり、このFAQ単体の記載として扱わない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131494717158232205"
+      ],
+      "fetched_at": "2026-12-27T15:57:10.900818+00:00",
+      "path": "articles/2023-02-22-author-bittorrent-chain-delegator-faq.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -93717,6 +93993,27 @@
       "path": "articles/2026-12-23-author-nonlinear-label-budgets-how-geometry-determines-prediction-risk.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.04759",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は論文に記載されたベンチマーク結果であり、独立した再現確認ではない。公式GitHub READMEは論文版とWindows 11量子化アプリでモデル重み・履歴キャッシュ・深度モデルが異なり、アプリの結果で論文結果を再現・判断しないよう記載している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131495507637764328"
+      ],
+      "fetched_at": "2026-12-27T15:53:26.389261+00:00",
+      "path": "articles/2026-12-03-author-nostos-towards-place-permanence-in-interactive-world-generation.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -148912,6 +149209,40 @@
       ]
     },
     {
+      "name": "PixelForge AI",
+      "genre": "coding-agent",
+      "url": "https://github.com/Suturobery/pixelforge-ai",
+      "repo": "Suturobery/pixelforge-ai",
+      "license": "AGPL-3.0",
+      "stars": 54,
+      "language": "TypeScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-18",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 46068,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131403381457535280"
+      ],
+      "fetched_at": "2026-12-27T16:00:08.031390+00:00",
+      "path": "entries/coding-agent/suturobery-pixelforge-ai.md",
+      "summary": "READMEでは、レイヤー・パレット・Undo履歴を共有するピクセルアート制作、アニメーション、タイルセット、VFX、PNG/GIF/WebM等の書き出しを説明しています。Cursor、Claude Code、Codex、Windsurf、AntigravityなどのIDEエージェントをローカルMCP経由で接続し、キャ",
+      "purposes": [
+        "coding-agent",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "Sneo",
       "genre": "coding-agent",
       "url": "https://github.com/oscarsantanaarias/Sneo",
@@ -191644,6 +191975,30 @@
       ]
     },
     {
+      "name": "AI画像生成ツール7種の比較と用途別の選び方（2026年12月版）",
+      "genre": "image-gen",
+      "url": "https://x.com/luoallen/status/2131411813720048054",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "7種を同一条件で比較した実測結果や、記載された効果・用途適合性を独立に確認できる根拠はない。機能や提供条件はモデル・バージョンによって変わり得るため、投稿者の評価として参照すること。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/luoallen/status/2131411813720048054"
+      ],
+      "fetched_at": "2026-12-27T15:53:41.768090+00:00",
+      "path": "articles/2026-12-11-author-ai-7-2026-12.md",
+      "purposes": [
+        "image-gen",
+        "automation",
+        "model-design",
+        "assistant"
+      ]
+    },
+    {
       "name": "AlphaAnything",
       "genre": "image-gen",
       "url": "https://huggingface.co/WLuLi/AlphaAnything",
@@ -202380,6 +202735,41 @@
       ]
     },
     {
+      "name": "Awesome Reliable Self-Evolving Agents",
+      "genre": "link-inspiration",
+      "url": "https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents",
+      "repo": "wkqdzkd/Awesome-Reliable-Self-Evolving-Agents",
+      "stars": 616,
+      "forks": 17,
+      "open_issues": 6,
+      "size_kb": 50401,
+      "language": "HTML",
+      "created": "2026-08-06",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131413728448909797"
+      ],
+      "fetched_at": "2026-12-27T15:54:05.503367+00:00",
+      "path": "entries/link-inspiration/wkqdzkd-awesome-reliable-self-evolving-agents.md",
+      "summary": "自己進化エージェントに関する研究を、L0〜L4の進化対象の深さと信頼性の観点で分類したカタログから参照できる。READMEは576件の研究成果を掲載すると説明している。",
+      "purposes": [
+        "inspiration",
+        "agent"
+      ]
+    },
+    {
       "name": "轻松学理财",
       "genre": "link-inspiration",
       "url": "https://github.com/zhangxiangliang/personal-financial-planning",
@@ -206676,6 +207066,30 @@
       "fetched_at": "2026-11-12T20:11:40Z",
       "path": "links/link-service/bt4gprx.com-bt4g.md",
       "summary": "トレントのメタデータを検索するウェブサービス。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTTCScan Gas Tracker",
+      "genre": "link-service",
+      "url": "https://bttcscan.com/gastracker",
+      "pricing": "unknown",
+      "pricing_detail": "Gas Trackerの閲覧料金は公式ページ上で明記を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "表示値は更新される時点依存の情報。投稿者が記した2026-12-11 21:30 UTCのスナップショット自体は独立に再確認していない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131503735595544864"
+      ],
+      "fetched_at": "2026-12-27T16:03:44Z",
+      "path": "links/link-service/bttcscan.com-bttcscan-gas-tracker.md",
+      "summary": "BTTCの取引に使うGas価格の目安を確認するためのブロックエクスプローラー上のトラッカー。",
       "purposes": [
         "unclassified"
       ]
@@ -352226,6 +352640,34 @@
       ]
     },
     {
+      "name": "Drama-3-Japanese GGUF for speech.cpp",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-v2-speech-cpp-gguf",
+      "license": "other",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページのモデルツリーと本文は量子化元をAratako/Drama-3-Japaneseと記載しており、投稿文・URLのv2表記とは一致しない。v2由来かはこの配布ページから確認できない。ページ記載の速度・VRAM・出力確認は配布者による報告で、独立検証ではない。",
+      "model": "StudioYebisu-ship-it/Drama-3-Japanese-v2-speech-cpp-gguf",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137201751845675253"
+      ],
+      "fetched_at": "2026-12-27T15:55:31Z",
+      "path": "models/tts-audio/studioyebisu-ship-it-drama-3-japanese-v2-speech-cpp-gguf.md",
+      "summary": "配布者は、GGUF量子化モデルをspeech.cppまたはaudio.cppで使う日本語TTS・ゼロショット音声クローン向けとして紹介している。Q4_K、Q5_K、small-IQ3_XXS、audio.cpp用IQ3_XXSの4種類を掲載。",
+      "purposes": [
+        "tts-audio",
+        "model-serving"
+      ]
+    },
+    {
       "name": "Drama-3-Japanese-v2",
       "genre": "tts-audio",
       "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
@@ -360193,6 +360635,43 @@
       "purposes": [
         "video-gen",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "影策（open-ai-canvas）",
+      "genre": "video-gen",
+      "url": "https://github.com/ddcat-ai/open-ai-canvas",
+      "repo": "ddcat-ai/open-ai-canvas",
+      "license": "unknown",
+      "stars": 2394,
+      "language": "TypeScript",
+      "created": "2026-07-22",
+      "updated": "2026-12-27",
+      "forks": 788,
+      "open_issues": 150,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 593888,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスが確認できず、リポジトリのライセンス表示もunknownです。利用・再配布条件は未確認です。READMEはプロジェクトが急速に開発中で、データ構造や外部インターフェースが変わる可能性があると記載しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124942810600136825"
+      ],
+      "fetched_at": "2026-12-27T15:58:27.859133+00:00",
+      "path": "entries/video-gen/ddcat-ai-open-ai-canvas.md",
+      "summary": "READMEによると、脚本の分割、角色・道具・場景の管理、構造化された分鏡の作成、動画生成、タイムライン編集、字幕文字起こし、成片のサーバー側出力を一つの作業環境で扱えます。無限キャンバスでは画像・動画・テキスト・音声・世界エンジンのノードを参照でき、画像・動画・テキスト生成やAgent機能も記載されています。世界エン",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "agent",
+        "language"
       ]
     },
     {
