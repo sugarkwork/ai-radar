@@ -1,5 +1,5 @@
 {
-  "count": 11726,
+  "count": 11757,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7730,6 +7730,40 @@
       ]
     },
     {
+      "name": "FlowHMR-Windows",
+      "genre": "3d-motion",
+      "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
+      "repo": "xiaoerofficial021-collab/FlowHMR-Windows",
+      "license": "Apache-2.0",
+      "stars": 1303,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-12-15",
+      "forks": 121,
+      "open_issues": 6,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 47562,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文ではVRM、PMX、Mixamo/MetaHuman FBXへの対応が説明されているが、READMEで確認できるのはPMX、VRM 0.x/1.0、スキニング済みMixamo/MetaHuman FBX。投稿文の対応内容はREADME記載に合わせて扱う。付属の旧版BlenderプラグインはBlender 3.6以降対応とREADMEにあるが、現行アプリの必須機能ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131758662876057690"
+      ],
+      "fetched_at": "2026-12-27T08:40:17.480378+00:00",
+      "path": "entries/3d-motion/xiaoerofficial021-collab-flowhmr-windows.md",
+      "summary": "普通の動画から1人以上の人物を選んで3D人体動作を再構成し、元動画と同期してプレビューできる。時間軸の再生・スクラブ・ループ、原音再生、スキン表示と骨格表示の切り替え、動作フィルター、足接地補正、床の高さ調整に対応するとREADMEに記載。PMX、VRM 0.x/1.0、スキニング済みMixamo/MetaHuman ",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "three.quarks",
       "genre": "3d-motion",
       "url": "https://github.com/Alchemist0823/three.quarks",
@@ -13397,6 +13431,43 @@
       "summary": "READMEによると、PoseCapはBlender上でウェブカメラや動画からマーカーレスの全身ポーズを取得し、キャラクターに適用するツール。Blender拡張機能でライブストリームの開始・停止、タイムラインへの記録、単一ポーズの取得を行う。MediaPipe LiteはCPU優先のキャプチャー経路として記載されている",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Just Add Z",
+      "genre": "3d-motion",
+      "url": "https://github.com/lurkar/just-add-z",
+      "repo": "lurkar/just-add-z",
+      "license": "MIT",
+      "stars": 289,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-10",
+      "forks": 42,
+      "open_issues": 4,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 9299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131753514305216598"
+      ],
+      "fetched_at": "2026-12-27T08:39:36.068538+00:00",
+      "path": "entries/3d-motion/lurkar-just-add-z.md",
+      "summary": "READMEによると、Claude Codeから操作する3Dスタジオで、画像からのテクスチャ付きモデル作成、Mixamo形式のボーン付け、既存または文章指定のアニメーション、スキルエフェクト作成、GLB・FBX・USDZへの書き出しを行える。メッシュのワイヤーフレーム、UV、統計情報の表示機能も説明されている。これらは",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -20563,6 +20634,41 @@
       ]
     },
     {
+      "name": "OctoRig Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/Octonove/octorig-studio",
+      "repo": "Octonove/octorig-studio",
+      "license": "MIT",
+      "stars": 32,
+      "language": "JavaScript",
+      "created": "2026-11-15",
+      "updated": "2026-12-27",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 122386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はUniRigとの連携を述べているが、READMEには記載がないため確認できない。README記載の音声付きキャラクター生成は英語またはスペイン語、録音最大26秒。READMEは実行環境・機能を説明しているが、独立した実機検証結果は確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131757212649611566"
+      ],
+      "fetched_at": "2026-12-27T08:40:08.518344+00:00",
+      "path": "entries/3d-motion/octonove-octorig-studio.md",
+      "summary": "静的な2脚キャラクターに52ボーンの骨格とidle、wave、run、jump、punch、approachの6クリップを追加する。既存リグ付きキャラクターへの動作追加、別キャラクター間のアニメーション転送、Blenderで編集できる.blendとアクションごとのGLB出力にも対応するとREADMEに記載。キャラクター",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "ComfyUI-SAM3DBody-openpose-editor",
       "genre": "3d-motion",
       "url": "https://github.com/tori29umai0123/ComfyUI-SAM3DBody-openpose-editor",
@@ -22305,6 +22411,38 @@
         "robotics",
         "game",
         "animation"
+      ]
+    },
+    {
+      "name": "Creative Three.js",
+      "genre": "3d-motion",
+      "url": "https://github.com/YildizDikme/creative-threejs",
+      "repo": "YildizDikme/creative-threejs",
+      "license": "MIT",
+      "stars": 21,
+      "language": "JavaScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 7115,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131750931637096590"
+      ],
+      "fetched_at": "2026-12-27T08:41:05.634864+00:00",
+      "path": "entries/3d-motion/yildizdikme-creative-threejs.md",
+      "summary": "READMEでは、箱をクリックするとクレーンが持ち上げて開き、カードを表示するポートフォリオ作品を紹介。箱のドラッグ、投擲、衝突にも対応すると記載されています。別作品では、手元の音楽ファイルをブラウザー内でレコードに刻んで再生し、印刷スタジオではロゴ、寸法、素材を設定して3Dプレビューを確認できます。印刷用展開図をSV",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -30331,6 +30469,31 @@
       ],
       "fetched_at": "2026-12-27T03:42:45.925646+00:00",
       "path": "articles/2026-11-19-author-offbeat-multicoset-sampling-for-4d-capture-beyond-the-camera-frame-rate.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "OmniDiMM",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/EPFL-VILAB/OmniDiMM-model",
+      "model": "EPFL-VILAB/OmniDiMM-model",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-06-18",
+      "updated": "2026-12-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131766024152510705"
+      ],
+      "fetched_at": "2026-12-27T08:48:55Z",
+      "path": "models/3d-motion/epfl-vilab-omnidimm-model.md",
+      "summary": "公式資料では、テキスト、RGB画像、深度、法線、エッジ、マスク、特徴マップ、メッシュ、Gaussian splat、NeRF、ボクセル、UDF、バウンディングボックスなどの間でany-to-any予測を行うモデルと説明されています。画像から3D表現を生成するほか、粗いモダリティを条件にした生成、オブジェクトのパーツ分解",
       "purposes": [
         "3d-motion"
       ]
@@ -44326,6 +44489,42 @@
       ]
     },
     {
+      "name": "SkillNet",
+      "genre": "agent-framework",
+      "url": "https://github.com/zjunlp/SkillNet",
+      "repo": "zjunlp/SkillNet",
+      "license": "MIT",
+      "stars": 1517,
+      "language": "Python",
+      "created": "2026-01-10",
+      "updated": "2026-12-19",
+      "forks": 160,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 161594,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検索結果や品質評価の有効性はREADMEの説明に基づくもので、独立した動作検証はしていません。配布されたSkillの内容・依存関係・ライセンスは個別に確認してください。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131759478315905278"
+      ],
+      "fetched_at": "2026-12-27T08:36:40.452104+00:00",
+      "path": "entries/agent-framework/zjunlp-skillnet.md",
+      "summary": "公開カタログからAgent Skillを検索・ダウンロードし、ローカルのSkillライブラリを分析して、タスクに合うSkillを候補としてルーティングするPython SDK／CLI。Skillの生成と品質評価、ローカルUIでの閲覧にも対応するとREADMEは説明しています。",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "Airhand",
       "genre": "agent-framework",
       "url": "https://github.com/sqlpxc/airhand",
@@ -45287,6 +45486,41 @@
       "summary": "READMEによると、WeChat・iMessageのチャット履歴、スクリーンショット、または貼り付けたテキストと、任意の人物情報から会話用のペルソナSkillを生成する。作成後はスラッグで会話し、メッセージ追加による更新、会話中の修正、版履歴の表示やロールバックを行う機能が説明されている。これらはREADME上の機能",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Phone Calling Agents Course",
+      "genre": "agent-framework",
+      "url": "https://github.com/neural-maze/realtime-phone-agents-course",
+      "repo": "neural-maze/realtime-phone-agents-course",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「production-ready」や各機能の説明はREADME上の作者の記述です。実機での動作、性能、再現性は未確認です。セットアップ詳細はdocs/GETTINGS_STARTED.mdへの案内のみ確認でき、依存バージョンや実行条件は不明です。",
+      "stars": 1129,
+      "forks": 258,
+      "open_issues": 6,
+      "size_kb": 12245,
+      "language": "Python",
+      "created": "2025-11-11",
+      "updated": "2026-01-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/zengxiaomang/status/2131748114243657984"
+      ],
+      "fetched_at": "2026-12-27T08:44:53.973745+00:00",
+      "path": "entries/agent-framework/neural-maze-realtime-phone-agents-course.md",
+      "summary": "READMEでは、Twilioによる着信・発信、Superlinkedを使った物件検索、FastRTCによるリアルタイム会話、MoonshineとFast Whisperによる音声認識、KokoroとOrpheus 3Bによる音声生成、Runpodでのオープンソースモデル実行を扱うと説明しています。これらはREADME",
+      "purposes": [
+        "agent-framework",
+        "tts-audio"
       ]
     },
     {
@@ -55619,6 +55853,41 @@
       ]
     },
     {
+      "name": "Wake: Notes & Journal",
+      "genre": "agent-framework",
+      "url": "https://github.com/tdotlab/wake",
+      "repo": "tdotlab/wake",
+      "license": "MIT",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-23",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "夜間ジャーナルはモデルが要約を作成し、Evidence欄は元記録からスクリプトが作成する。READMEは要約が誤る可能性を明記している。Hermesのジャーナルエージェントはホスト権限と端末を使い、ステージング領域への書き込み制限はOSサンドボックスではなく指示による。資格情報のパターンベースのマスキングは秘密情報を見落とす可能性がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124714583269015935"
+      ],
+      "fetched_at": "2026-12-27T08:39:51.124190+00:00",
+      "path": "entries/agent-framework/tdotlab-wake.md",
+      "summary": "エージェントが共通で参照・更新するObsidian向けMarkdown vaultを作成する。任意で、HermesまたはClaude Codeの前日の会話から日次ジャーナルを生成し、元会話の引用をEvidence欄に記録する。vaultのみ、ジャーナルのみ、または両方を利用できる。",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "lampstand",
       "genre": "agent-framework",
       "url": "https://github.com/vincitamore/lampstand",
@@ -55998,6 +56267,41 @@
       "purposes": [
         "agent-framework",
         "security"
+      ]
+    },
+    {
+      "name": "hermes-harness-clone",
+      "genre": "agent-framework",
+      "url": "https://github.com/acruz6421-bot/hermes-harness-clone",
+      "repo": "acruz6421-bot/hermes-harness-clone",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 37,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude CodeとCodexのアダプターはREADMEでexperimentalかつend-to-end未テストとされている。機能や安全策はREADMEの説明に基づき、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124714583269015935"
+      ],
+      "fetched_at": "2026-12-27T08:39:20.522820+00:00",
+      "path": "entries/agent-framework/acruz6421-bot-hermes-harness-clone.md",
+      "summary": "Hermes AgentをAntigravity、Claude Code、Codexのコーディングハーネス内で利用し、Telegramから会話する構成を提供する。READMEによると、MCPツールでHermesのコアメモリや事実ストア、会話履歴、専門プロフィールを参照し、事実や作業メモを書き込み、Hermesのスケジュ",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
       ]
     },
     {
@@ -56937,6 +57241,40 @@
       "last_release_at": "",
       "path": "entries/agent-framework/terrarium-sh-terrarium_examples.md",
       "summary": "Terrarium向けの設定例を参照できる。READMEでは公式例、第三者が使う非公式例、試した・調査した例の3種類に分類されている。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "hermes-budget-router",
+      "genre": "agent-framework",
+      "url": "https://github.com/RajaMDM/hermes-budget-router",
+      "repo": "RajaMDM/hermes-budget-router",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 16957,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README自身が、Claudeクレジット経路以外のプリセットはエンドツーエンド未検証と説明している。掲載された料金・価格例・各プロバイダーのモデルIDはREADME記載時点の説明であり、現在の条件は未確認。",
+      "stars": 2,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124714583269015935"
+      ],
+      "fetched_at": "2026-12-27T08:40:01.279734+00:00",
+      "path": "entries/agent-framework/rajamdm-hermes-budget-router.md",
+      "summary": "Hermes Agentの新しいセッションを始める前に、タスクをquick／standard／strongに振り分け、設定されたプロバイダーとモデルでHermesを起動する。予算状況に応じてstrong tierの選び方を調整し、各判断を記録する。キーワードルールによる振り分け、設定プリセット、モデルとキーの確認、予算",
       "purposes": [
         "agent-framework"
       ]
@@ -89331,6 +89669,26 @@
       ]
     },
     {
+      "name": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.09231",
+      "published": "2026-12-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131766024152510705"
+      ],
+      "fetched_at": "2026-12-27T08:48:57.696862+00:00",
+      "path": "articles/2026-12-05-author-omnidimm-bridging-1d-2d-and-3d-with-any-to-any-multimodal-modeling.md",
+      "purposes": [
+        "3d-motion",
+        "vision"
+      ]
+    },
+    {
       "name": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.36580",
@@ -107687,6 +108045,29 @@
       "path": "articles/2026-11-07-author-iphone-safari-webkit.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "只花 4.55 CU！我用 Blender + Colab G4 MiniMax-H3 做出超写实《纽约城市全貌》大片（附全链路工作流）",
+      "genre": "article",
+      "url": "https://x.com/i/article/2124740769529692160",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "10/10成功、4.55 CU、ゼロ冻帧などの結果は著者の報告で、独立検証されていない。記載されたモデルやノード等の配布先・利用条件、手順の再現性はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shengtang135754/status/2124746577726382098"
+      ],
+      "fetched_at": "2026-12-27T08:38:50.729876+00:00",
+      "path": "articles/2026-11-23-author-4.55-cu-blender-colab-g4-minimax-h3.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "media"
       ]
     },
     {
@@ -134802,6 +135183,40 @@
       ]
     },
     {
+      "name": "Orbi",
+      "genre": "coding-agent",
+      "url": "https://github.com/orbi-build/orbi",
+      "repo": "orbi-build/orbi",
+      "license": "AGPL-3.0",
+      "stars": 275,
+      "language": "Python",
+      "created": "2026-08-24",
+      "updated": "2026-12-25",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・実績はプロジェクト側の説明であり、独立した実機検証ではない。macOSでの実機動作はREADME上でも未検証。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131767284683386939"
+      ],
+      "fetched_at": "2026-12-27T08:35:57.282272+00:00",
+      "path": "entries/coding-agent/orbi-build-orbi.md",
+      "summary": "GitHub Issueにai-readyラベルを付けると、Issueをタスクとして処理し、隔離worktreeで計画・実装・テスト・検証を行う。RunnerがPRを作成し、独立レビュー、指摘修正、CI通過後のマージまで進める。リリース要求時はリリースゲートを実行し、タグとリリースノートを公開する。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "music-skill",
       "genre": "coding-agent",
       "url": "https://github.com/owoevan-dev/music-skill",
@@ -142421,6 +142836,40 @@
       ]
     },
     {
+      "name": "Kanadeus",
+      "genre": "coding-agent",
+      "url": "https://github.com/Linaqruf/kanadeus",
+      "repo": "Linaqruf/kanadeus",
+      "license": "Apache-2.0",
+      "stars": 42,
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-26",
+      "forks": 6,
+      "open_issues": 5,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 6935,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ版はIki（.iki）形式での書き出しに限られ、Cubism／VTube Studio形式には書き出せない。README記載の生成・リグ作成機能は独立検証されていない。エージェントや画像サービスへのファイル送信、料金、プライバシー設定は利用するサービスに依存する。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/linaqruf_/status/2136855686369959945"
+      ],
+      "fetched_at": "2026-12-27T08:44:53.634210+00:00",
+      "path": "entries/coding-agent/linaqruf-kanadeus.md",
+      "summary": "1枚のイラストを起点に、画像を認識してファイル編集やコマンド実行ができるコーディングエージェントへ依頼し、編集可能なレイヤー画像とIkiリグを作成する制作・レビュー環境。動きの確認、フレーム上への修正メモ、再修正依頼、リグの表情・動作確認、プロジェクト書き出しに対応するとREADMEに記載。配布ベータはIki（.iki",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "grokbot-skills",
       "genre": "coding-agent",
       "url": "https://github.com/jeremybrasher/grokbot-skills",
@@ -146183,6 +146632,41 @@
       "summary": "場所・写真・旅行の記憶をもとに、手で探索できるインタラクティブなジオラマを制作するAgent Skill。READMEによると、連続したルート、日常の動き、触れられる細部、選択によって変化する結末を設計し、平面図とルート根拠のある施設案内にも対応する。オフラインで動く完成例、シーンテンプレート、視覚的な位置合わせツール",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "explorer-of-serial",
+      "genre": "coding-agent",
+      "url": "https://github.com/podstawek/explorer-of-serial",
+      "repo": "podstawek/explorer-of-serial",
+      "license": "MIT",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 4765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある調査結果と所要時間は作者による実験報告で、独立した再現確認はしていない。作者の報告では、実験中に対象機器のCPUが停止したことがある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124718340274896923"
+      ],
+      "fetched_at": "2026-12-27T08:45:24.436569+00:00",
+      "path": "entries/coding-agent/podstawek-explorer-of-serial.md",
+      "summary": "OpenCodeエージェントを使い、シリアルポート経由で未知の機器を調査する実験環境を提供する。READMEによると、調査役がRaspberry PiへSSH接続して機器を調べ、別のモデルサーバー上の批評役が根拠を確認する。ネットワーク隔離用の設定、エージェント定義、実験ログ、結果、引用監査などのスクリプトが含まれる。",
+      "purposes": [
+        "coding-agent",
+        "hardware"
       ]
     },
     {
@@ -193004,6 +193488,29 @@
       ]
     },
     {
+      "name": "Loopback Transformer: Towards a Unified View of Residual Looped Transformers — Papers with Code 論文ページ",
+      "genre": "link-inspiration",
+      "url": "https://paperswithcode.co/paper/2611.07226",
+      "pricing": "unknown",
+      "pricing_detail": "対象ページ内に利用料金の記載を確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124718087458947460"
+      ],
+      "fetched_at": "2026-12-27T08:44:11Z",
+      "path": "links/link-inspiration/paperswithcode.co-loopback-transformer-towards-a-unified-view-of-residual-looped.md",
+      "summary": "Loopback Transformer論文の概要と関連資料を掲載するPapers with Codeページ。",
+      "purposes": [
+        "inspiration",
+        "model-design"
+      ]
+    },
+    {
       "name": "Minimal Gallery",
       "genre": "link-inspiration",
       "url": "https://minimal.gallery/",
@@ -196137,6 +196644,30 @@
       ]
     },
     {
+      "name": "Grok for Builders",
+      "genre": "link-service",
+      "url": "https://grok.com/builders",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページは参加者にUltraを提供すると記載。料金、提供期間、使用上限は明記なし。投稿者は無料と主張。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページはプログラム参加者へのUltra提供を明記するが、無料であること、提供期間、使用上限、採択条件は記載していない。投稿者は無料と述べているが、公式ページでは確認できない。申請にはサインインが必要で、申請後の採否は不明。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Aikenini/status/2131773913239814539"
+      ],
+      "fetched_at": "2026-12-27T08:42:48Z",
+      "path": "links/link-service/grok.com-grok-for-builders.md",
+      "summary": "Grokを使って開発する開発者およびオープンソースメンテナー向けのプログラム。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Heretic",
       "genre": "link-service",
       "url": "https://heretic-project.org/",
@@ -197494,6 +198025,30 @@
       "fetched_at": "2026-12-18T00:00:00Z",
       "path": "links/link-service/twittervideodownloader.com-twittervideodownloader.com.md",
       "summary": "公式サイトが提供する、Twitter/Xの投稿に埋め込まれた動画・GIFを保存するウェブツール。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDD Earn",
+      "genre": "link-service",
+      "url": "https://app.usdd.io/earn",
+      "pricing": "free",
+      "pricing_detail": "ページ閲覧の料金表示は確認できず。掲載される運用商品の費用・報酬条件は提供元ごとに異なり、公式ページ上で要確認。",
+      "signup_required": "商品一覧の閲覧にはウォレット接続不要。個別商品の利用ではウォレット接続や提供元での手続きが必要となる場合がある。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "表示利率は変動し、投稿者も保証されないと記載。個別商品の条件・提供状況は提供元ごとに異なる。公式規約には米国、シンガポール等の居住者・市民に関する利用制限が記載されている。投稿記載の12月12日時点の4%と平均6.44%、Binance Walletの報酬プール額は、この確認では独立に照合できていない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/joejossy_12/status/2131755702876070233"
+      ],
+      "fetched_at": "2026-12-27T08:41:48Z",
+      "path": "links/link-service/app.usdd.io-usdd-earn.md",
+      "summary": "USDD関連のステーキング、レンディング、取引所・ウォレット等の運用機会を一覧し、提供元へ案内するページ。",
       "purposes": [
         "unclassified"
       ]
@@ -203167,6 +203722,42 @@
       "summary": "公式READMEによると、IFCファイルをクライアント側で解析、表示、検索、編集、検証、エクスポートできます。Rust製コアをWASMにコンパイルし、WebGPUレンダラーとnpmパッケージ群を提供すると説明されています。READMEはMCPサーバーについて説明していません。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "eda-agent",
+      "genre": "mcp-server",
+      "url": "https://github.com/salitronic/eda-agent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的なソフトウェアと説明し、全ツールが十分にテストされているわけではなく、一部ツールがAltium DelphiScriptエンジンをクラッシュさせる可能性を挙げています。未バックアップの設計での使用に注意を促しています。添付READMEは途中までのため、後半の依存関係・実行条件・ライセンス詳細は確認できていません。",
+      "repo": "salitronic/eda-agent",
+      "stars": 540,
+      "forks": 126,
+      "open_issues": 4,
+      "size_kb": 14495,
+      "language": "Python",
+      "created": "2026-04-16",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131750375191716311"
+      ],
+      "fetched_at": "2026-12-27T08:42:43.139356+00:00",
+      "path": "entries/mcp-server/salitronic-eda-agent.md",
+      "summary": "MCP互換クライアントから、起動時に選択したAltium Designer、KiCad、EasyEDA Proのバックエンドを操作するMCPサーバー。Altiumでは回路図、PCB、ライブラリ、プロジェクト、設計支援を扱う約650のツールを提供するとREADMEにあります。開いている設計を読み取り、対話中にその場で変更",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "development"
       ]
     },
     {
@@ -223411,6 +224002,36 @@
         "model-serving",
         "eval",
         "integration"
+      ]
+    },
+    {
+      "name": "Einstein-249M",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/breadmaster-labs/Einstein-249M",
+      "model": "breadmaster-labs/Einstein-249M",
+      "license": "apache-2.0",
+      "downloads": 87,
+      "likes": 1,
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値と学習条件は作者の公開資料に記載された報告で、独立した再測定は未実施。モデルカードは事実の信頼性が低く、英語を主に扱うと説明している。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131744881227989059"
+      ],
+      "fetched_at": "2026-12-27T08:46:45.728737+00:00",
+      "path": "models/model-serving/breadmaster-labs-einstein-249m.md",
+      "summary": "249Mパラメータのベース言語モデル。文章の続きを生成でき、作者は小規模モデルの学習を調べるための参照例やファインチューニングの出発点として紹介している。モデル独自の構造のためTransformersでは読み込めず、付属のPythonコードを使う。",
+      "purposes": [
+        "model-serving",
+        "training",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -254633,6 +255254,42 @@
       ]
     },
     {
+      "name": "PDF Craft",
+      "genre": "other",
+      "url": "https://github.com/oomol-lab/pdf-craft",
+      "repo": "oomol-lab/pdf-craft",
+      "license": "MIT",
+      "stars": 6962,
+      "language": "Python",
+      "created": "2025-02-12",
+      "updated": "2026-12-18",
+      "forks": 515,
+      "open_issues": 9,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 83,
+      "size_kb": 39096,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "変換結果はスキャン品質、ページレイアウト、OCRモデルに依存するとREADMEに記載。大量処理の前に代表的な文書で確認するよう案内されている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131773822638461286"
+      ],
+      "fetched_at": "2026-12-27T08:46:12.180765+00:00",
+      "path": "entries/other/oomol-lab-pdf-craft.md",
+      "summary": "スキャンPDFを、編集・検索できるMarkdownまたは目次付きEPUBに変換するPythonライブラリ。READMEでは本文、章、目次、脚注、表、数式、画像の認識を説明している。また、PDFやEPUBの翻訳、二言語EPUBの作成、翻訳文の元PDFページへの書き戻しも案内されている。これらはREADMEに記載された機能",
+      "purposes": [
+        "documents",
+        "translation",
+        "development"
+      ]
+    },
+    {
       "name": "Eglantine",
       "genre": "other",
       "url": "https://github.com/Eglantine-Community/Eglantine",
@@ -277596,6 +278253,40 @@
       ]
     },
     {
+      "name": "Packet",
+      "genre": "other",
+      "url": "https://github.com/nozwock/packet",
+      "repo": "nozwock/packet",
+      "license": "GPL-3.0",
+      "stars": 1216,
+      "language": "Rust",
+      "created": "2025-05-04",
+      "updated": "2026-10-02",
+      "forks": 58,
+      "open_issues": 50,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 2208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2131744126773190994"
+      ],
+      "fetched_at": "2026-12-27T08:47:01.901938+00:00",
+      "path": "entries/other/nozwock-packet.md",
+      "summary": "Android端末のQuick Share、またはPacketを使う別端末との間でファイルを無線送受信できます。READMEではQuick Shareプロトコルの部分実装と説明されています。Nautilusファイルマネージャーの連携プラグインも用意されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Support Fins",
       "genre": "other",
       "url": "https://github.com/gittrahan/support-fins",
@@ -294834,6 +295525,40 @@
       ]
     },
     {
+      "name": "人情世故指南",
+      "genre": "other",
+      "url": "https://github.com/changxueyi/renqing-shigu",
+      "repo": "changxueyi/renqing-shigu",
+      "license": "CC-BY-4.0",
+      "language": "HTML",
+      "created": "2026-10-23",
+      "updated": "2026-11-04",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 1904,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "内容は地域・家庭・状況によって異なるとREADMEが明記している。法律、金銭、人身安全に関する判断は、READMEの案内どおり法令・現地機関・弁護士等の確認が必要。個々の記述の正確性や実用性は独立検証していない。",
+      "stars": 177,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2131753188596359398"
+      ],
+      "fetched_at": "2026-12-27T08:42:03.267249+00:00",
+      "path": "entries/other/changxueyi-renqing-shigu.md",
+      "summary": "READMEによると、面子・人情・人間関係、会話、依頼や断り方、贈答、職場、商取引、権利保護、詐欺や操作的な手口の見分け方などを、31章640項目で検索・参照できる。各項目には規則の説明、対応方法や言い方、注意線・例外、根拠レベルと出典を記載するとされる。オンライン検索ページでは場面・章・期待する結果・費用の有無などで",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "React Slot Counter",
       "genre": "other",
       "url": "https://github.com/almond-bongbong/react-slot-counter",
@@ -296513,6 +297238,41 @@
       "summary": "四柱の基本概念や規則を構造化して説明する書稿を読める。配套の実験コードは、四柱オブジェクトの構造化、日主に基づく十神計算、地支の藏干展開、基本的な規則表現の例を示す。READMEは、これを完全な命理分析システムではなく、書稿を補助する原型と説明している。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Cohere Transcribe in Rust",
+      "genre": "other",
+      "url": "https://github.com/second-state/cohere_transcribe_rs",
+      "repo": "second-state/cohere_transcribe_rs",
+      "stars": 126,
+      "forks": 15,
+      "open_issues": 4,
+      "size_kb": 833,
+      "language": "Rust",
+      "created": "2026-03-26",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/learn_any_subj/status/2131763812483350960"
+      ],
+      "fetched_at": "2026-12-27T08:49:23.727001+00:00",
+      "path": "entries/other/second-state-cohere_transcribe_rs.md",
+      "summary": "Cohere Transcribe 2.0の0.5B・2Bモデルを使って音声を文字起こしするCLIと、OpenAI互換APIサーバーを提供する。READMEではアラビア語、ドイツ語、ギリシャ語、英語、スペイン語、フランス語、イタリア語、日本語、韓国語、オランダ語、ポーランド語、ポルトガル語、ベトナム語、中国語への対応、",
+      "purposes": [
+        "tts-audio",
+        "integration"
       ]
     },
     {
@@ -303463,6 +304223,43 @@
       ]
     },
     {
+      "name": "Live Translate",
+      "genre": "other",
+      "url": "https://github.com/WestWaters/hermes-live-translator",
+      "repo": "WestWaters/hermes-live-translator",
+      "license": "MIT",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの言語数、機能、性能値は配布者またはREADMEが引用する測定者の記述で、独立検証は未確認。クラウドモデルや音声を選ぶと、説明にあるとおりセッションのテキストまたは音声が該当サービスへ送られる。",
+      "stars": 23,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 2898,
+      "created": "2026-11-11",
+      "updated": "2026-11-26",
+      "commits_30d": 0,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124714583269015935"
+      ],
+      "fetched_at": "2026-12-27T08:39:04.688298+00:00",
+      "path": "entries/other/westwaters-hermes-live-translator.md",
+      "summary": "READMEによると、音声を認識して翻訳し、翻訳音声を出力するHermes Agentプラグイン兼デスクトップアプリ。双方向翻訳、字幕表示、話者ごとの音声・言語、Zoom・Google Meet・Teams・Discord・OBSでの利用方法を説明している。音声認識・翻訳・音声合成には、内蔵モデル、ローカルサーバー、設",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "translation",
+        "media"
+      ]
+    },
+    {
       "name": "ZIPP",
       "genre": "other",
       "url": "https://github.com/xth430/zipp",
@@ -305224,6 +306021,41 @@
       "purposes": [
         "video-gen",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Aether",
+      "genre": "other",
+      "url": "https://github.com/abundantbeing/aether",
+      "repo": "abundantbeing/aether",
+      "license": "MIT",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 63421,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力に含まれたREADME本文はシーン一覧の途中までのため、インストール手順・依存関係・実行条件は確認できていません。日本語対応の記載も確認できず、対応言語は不明です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124714583269015935"
+      ],
+      "fetched_at": "2026-12-27T08:39:52.398394+00:00",
+      "path": "entries/other/abundantbeing-aether.md",
+      "summary": "Hermes Desktopのチャット背景にテーマとアニメーションシーンを適用するプラグイン。READMEでは、プリセットテーマ、色編集、ランダム配色、テーマのスケジュール、操作やポインターへの反応、動きや品質の設定などを説明しています。",
+      "purposes": [
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -315343,6 +316175,35 @@
       ]
     },
     {
+      "name": "Qwen4-35B-A3B Multilingual Fix LoRA (Global v3.2)",
+      "genre": "other",
+      "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+      "model": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文はこのLoRAを別のLoRAとマージした新モデルを紹介しているが、確認した配布ページはLPFchanの単体LoRA。マージ後モデルの仕様や投稿にある変更内容は、このページでは確認できない。性能値や改善効果は配布者の説明で、独立検証は未確認。",
+      "downloads": 111989,
+      "likes": 732,
+      "created": "2026-12-04",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/support_huihui/status/2131781420217778478"
+      ],
+      "fetched_at": "2026-12-27T08:40:55.945418+00:00",
+      "path": "models/other/lpfchan-qwen4-35b-a3b-multilingual-fix-lora.md",
+      "summary": "配布者は、Qwen4-35B-A3Bで生じる多言語出力中の簡体字混入、文字体系の混在、意図しない英単語の混入を抑えるLoRAとして説明している。GGUF版はllama.cpp、PEFT版はTransformers/PEFT向けの使用例がある。",
+      "purposes": [
+        "language",
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "Qwen4-35B-A3B Tegiwa-JA uncensored GGUF（手際じゃ君）",
       "genre": "other",
       "url": "https://huggingface.co/rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-GGUF",
@@ -315511,6 +316372,33 @@
         "model-serving",
         "language",
         "eval"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-ZhStyle-LoRA",
+      "genre": "other",
+      "url": "https://huggingface.co/komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA",
+      "model": "komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA",
+      "license": "apache-2.0",
+      "downloads": 289,
+      "likes": 12,
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はLoRA 2種を統合した別モデルを告知している。この掲載対象はkomeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA。カード記載の評価結果・効果は配布者の報告で、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/support_huihui/status/2131781420217778478"
+      ],
+      "fetched_at": "2026-12-27T08:41:23Z",
+      "path": "models/other/komeijishiki-qwen4-35b-a3b-zhstyle-lora.md",
+      "summary": "Qwen/Qwen4-35B-A3B-FP8向けのLoRAアダプター。モデルカードは、中国語の文章スタイルを整える目的として、自然な現代書き言葉、段落形式の切り替え、英語語句の混入や定型的な締めくくりの抑制などを説明している。コード、ツール呼び出し、一般推論のデータも学習に含めたとの記載がある。",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -322867,6 +323755,30 @@
       ]
     },
     {
+      "name": "How to master GPT-6.3 Astra (full course)",
+      "genre": "prompt-design",
+      "url": "https://x.com/i/article/2131664225890414593",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの元記事は直接取得できず、本文と公開日は作者のX記事を示すミラーで確認した。記事内の性能評価、数値、作者や第三者の成果報告は独立検証されていない。掲載内容の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Av1dlive/status/2131763937381364118"
+      ],
+      "fetched_at": "2026-12-27T08:37:38.690826+00:00",
+      "path": "articles/2026-12-12-author-how-to-master-gpt-6.3-astra-full-course.md",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "assistant",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Joe Carnahan drafted Bad Boys 5 in three and a half weeks with Claude as his researcher, never his writer",
       "genre": "prompt-design",
       "url": "https://thegenerated.com/stories/joe-carnahan-claude-bad-boys-5-20261214",
@@ -326510,6 +327422,41 @@
       "purposes": [
         "rag",
         "documents"
+      ]
+    },
+    {
+      "name": "FastEmbed",
+      "genre": "rag",
+      "url": "https://github.com/qdrant/fastembed",
+      "repo": "qdrant/fastembed",
+      "license": "Apache-2.0",
+      "stars": 3402,
+      "language": "Python",
+      "created": "2023-07-14",
+      "updated": "2026-12-23",
+      "forks": 372,
+      "open_issues": 201,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4669,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある200文書を4.4秒で処理した結果、単文の約36ms、検索例の結果は投稿者の報告で、独立した実測としては確認していません。READMEの性能・精度に関する説明も、README記載の主張として扱います。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/EthanLinAI/status/2131746536828842392"
+      ],
+      "fetched_at": "2026-12-27T08:45:23.194408+00:00",
+      "path": "entries/rag/qdrant-fastembed.md",
+      "summary": "テキストの密ベクトル・疎ベクトル埋め込み、ColBERT形式の遅延相互作用埋め込み、画像埋め込み、ColPaliのマルチモーダル埋め込み、クロスエンコーダーによる再ランキングの例がREADMEにあります。Qdrantとの連携例への案内もあります。",
+      "purposes": [
+        "rag",
+        "vision"
       ]
     },
     {
@@ -357532,6 +358479,27 @@
       ],
       "fetched_at": "2026-12-26T23:32:27.439098+00:00",
       "path": "articles/2026-11-22-author-minimax-h3.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "MiniMax H3の参照画像を「物ごと」から「場ごと」にまとめ、空間の役割を文章で指定した制作記録",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/23/genai-lab-121-minimax-h3-after-bath-sofa-5s-phone-and-vegetable-juice-seven-references-stopped-after-memory-warning-merged-living-room-reference-5-refs-00148-curtain-behind-sofa-00149-wall-behind-curt/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。参照7枚でメモリ警告、5枚で警告なし、統合画像と役割指定で空間関係が改善したという記述は著者の今回の制作報告であり、独立した再現確認や一般的な効果の裏付けはない。記事自身もモデル一般の性質とは断定していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124750229694185492"
+      ],
+      "fetched_at": "2026-12-27T08:42:16.119069+00:00",
+      "path": "articles/2026-11-23-author-minimax-h3.md",
       "purposes": [
         "video-gen"
       ]
