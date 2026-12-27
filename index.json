@@ -1,5 +1,5 @@
 {
-  "count": 12708,
+  "count": 12726,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52911,6 +52911,42 @@
       ]
     },
     {
+      "name": "Open Creative Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/GML-FMGroup/open-creative-agent",
+      "repo": "GML-FMGroup/open-creative-agent",
+      "license": "unknown",
+      "stars": 273,
+      "language": "Python",
+      "created": "2026-07-12",
+      "updated": "2026-09-19",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 44982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの作例・効果は作者による説明で、独立した実機検証は未確認です。ライセンス表示はPolyForm Noncommercial 1.0.0ですが、利用条件の詳細はこのREADME抜粋だけでは確認できません。Google AI Studio APIキーが必要で、無料枠の利用条件や上限は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:39.018381+00:00",
+      "path": "entries/agent-framework/gml-fmgroup-open-creative-agent.md",
+      "summary": "READMEによると、チャットで制作 brief を伝え、調査、デザイン知識、画像生成・編集、動画、記事、ポスター、Web/UIページを扱う20の専門エージェントに作業を割り振るローカル中心の制作環境です。結果はチャット横のtldrawキャンバスに表示され、会話で修正してダウンロードできます。作者はポスター、商品画像、",
+      "purposes": [
+        "agent-framework",
+        "image-gen",
+        "web-ui"
+      ]
+    },
+    {
       "name": "OpenAI Guardrails: Python",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-guardrails-python",
@@ -57214,6 +57250,41 @@
       ]
     },
     {
+      "name": "SocialFlow",
+      "genre": "agent-framework",
+      "url": "https://github.com/inbharatai/SocialFlow",
+      "repo": "inbharatai/SocialFlow",
+      "license": "unknown",
+      "stars": 60,
+      "language": "Python",
+      "created": "2026-03-14",
+      "updated": "2026-05-09",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は「6つのGrok Bot」と紹介していますが、READMEは6エージェント構成を説明し、AIプロバイダーとしてOllama、OpenAI、Anthropic、Google Geminiを挙げています。README上でGrokの利用は確認できません。 READMEの機能・安全性・料金に関する記述は開発者の説明であり、独立した実機検証ではありません。投稿の「Grok Bot」表現はREADMEに確認できず、READMEではOllama、OpenAI、Anthropic、Google GeminiがAIプロバイダーとして挙げられています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:46.757056+00:00",
+      "path": "entries/agent-framework/inbharatai-socialflow.md",
+      "summary": "READMEによると、ニュース収集、投稿計画、文章・画像の生成、レビュー、予約・投稿、分析を6つのエージェントで分担します。LinkedIn、X、Facebook、Instagram、Discord、Reddit、Medium、Substack、HeyGen、beehiiv、MailerLite、Brevoを対応先とし",
+      "purposes": [
+        "agent-framework",
+        "image-gen"
+      ]
+    },
+    {
       "name": "Imagination Studio for Hermes",
       "genre": "agent-framework",
       "url": "https://github.com/Keys-Wasserman/hermes-imagination-studio",
@@ -57455,6 +57526,42 @@
       "summary": "名前付きのAIエージェントが会話・メモリ・スケジュールを保持し、共有コンピューター上のブラウザー、シェル、ファイルシステムを使う。ツール実行の承認、エージェント間の引き継ぎ、グループスレッド、ルーチン、ACP対応エディターとの接続機能をREADMEが説明している。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Trend Opportunity Radar",
+      "genre": "agent-framework",
+      "url": "https://github.com/datou202307-design/trend-opportunity-radar",
+      "repo": "datou202307-design/trend-opportunity-radar",
+      "license": "MIT",
+      "stars": 52,
+      "language": "Python",
+      "created": "2026-08-06",
+      "updated": "2026-08-26",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 966,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明は作者による記述。実際のプラットフォーム調査での性能や再現性は独立確認していない。README自身も、初回利用の外部検証と実データでの3日間比較は未完了としている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:20.592499+00:00",
+      "path": "entries/agent-framework/datou202307-design-trend-opportunity-radar.md",
+      "summary": "READMEによると、トピックと対象プラットフォームを指定して、ソーシャルリスニング、市場調査、競合ユーザー調査、コンテンツ調査、製品需要検証を行い、HTML・Markdown・JSONのローカルレポートを作成する。合成データを使うデモも含まれる。これらの機能説明は作者の記述であり、実データでの性能は独立確認していない",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "business"
       ]
     },
     {
@@ -57842,6 +57949,41 @@
       "summary": "音声またはテキストの指示でデスクトップ操作を行うmacOS・Windows向けアシスタント。READMEでは、アプリやタブを開く、スクロール、ウィンドウ整列、音量・再生操作などのローカルコマンドと、画面を読み取って操作する機能を説明している。操作モードは、カーソルやキー入力を使うDrive、ポインターを奪わず対象ウィン",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "PostSider",
+      "genre": "agent-framework",
+      "url": "https://github.com/lumizone/postsider",
+      "repo": "lumizone/postsider",
+      "license": "AGPL-3.0",
+      "stars": 42,
+      "language": "TypeScript",
+      "created": "2026-08-15",
+      "updated": "2026-12-24",
+      "forks": 10,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 69558,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:36:06.968033+00:00",
+      "path": "entries/agent-framework/lumizone-postsider.md",
+      "summary": "READMEでは、投稿の作成・承認・予約・公開を一元管理するカレンダー、33種の連携先、REST API、Node.js SDK、MCPサーバーを案内しています。MCP経由で連携チャンネルの一覧、カレンダー確認、下書き作成、承認依頼、メディアアップロード、予約投稿、分析情報の取得ができます。AI機能は任意で、OpenA",
+      "purposes": [
+        "agent-framework",
+        "mcp-server",
+        "development",
+        "productivity"
       ]
     },
     {
@@ -59946,6 +60088,41 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "AI News Intelligence Digest for n8n",
+      "genre": "agent-framework",
+      "url": "https://github.com/alvintnw/news-intelligence-digest",
+      "repo": "alvintnw/news-intelligence-digest",
+      "stars": 13,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 24,
+      "language": "unknown",
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:18.036760+00:00",
+      "path": "entries/agent-framework/alvintnw-news-intelligence-digest.md",
+      "summary": "READMEによると、RSS/Atomフィードを2時間ごとに取得し、URL正規化で重複を避け、タイトルの語句類似度で同じ話題をまとめ、設定したトピックに基づいてスコアリングする。関連度の高い話題はClaudeで要約し、毎日07:30にTelegramへダイジェストを送る。Telegramコマンドでフィードやトピックを管",
+      "purposes": [
+        "agent-framework",
+        "automation"
       ]
     },
     {
@@ -68613,6 +68790,30 @@
       ]
     },
     {
+      "name": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+      "genre": "article",
+      "url": "https://agentreconarena.github.io/paper/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文ページではコード・データのリンクが「coming soon」と表示されており、この記事だけからベンチマークの手順や成果物を再現できるとは確認できない。評価結果は著者らの報告で、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131210482900210144"
+      ],
+      "fetched_at": "2026-12-27T21:40:49.404812+00:00",
+      "path": "articles/2026-12-09-author-agentreconarena-benchmarking-vlm-agents-on-3d-reconstruction.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "eval",
+        "vision"
+      ]
+    },
+    {
       "name": "AgentSafeEvo: Adversarial Co-Evolution for LLM Agent Safety",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.19422",
@@ -77107,6 +77308,27 @@
       "path": "articles/2024-07-28-author-controllable-neural-style-transfer-for-dynamic-meshes.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Copilot と Claude Code の違い｜Office の中で手伝う AI と、ファイルをまたいで作業を進める AI",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-27-copilot-claude-code-chigai.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windows上のClaude Codeは著者が実機確認していないと明記。記事中の機能・料金は著者が2026-12-27に公式資料を確認した時点の記述で、変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2137278294307586049"
+      ],
+      "fetched_at": "2026-12-27T21:46:39.950175+00:00",
+      "path": "articles/2026-12-27-author-copilot-claude-code-office-ai-ai.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -96408,6 +96630,27 @@
         "3d-motion",
         "assets",
         "graphics"
+      ]
+    },
+    {
+      "name": "New RF-DETR Sizes: Atto, Femto, and Pico",
+      "genre": "article",
+      "url": "https://roboflow.com/blog/rf-detr-atto-femto-pico-edge",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と12カメラ構成での追跡結果はRoboflowの記事内の報告で、ここでは独立に再測定していない。記事の記載条件や自分のデータ・機器での結果と区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tokufxug/status/2131214071601230302"
+      ],
+      "fetched_at": "2026-12-27T21:36:43.236217+00:00",
+      "path": "articles/2026-12-10-author-new-rf-detr-sizes-atto-femto-and-pico.md",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -153570,6 +153813,41 @@
       ]
     },
     {
+      "name": "Roblox DevKit AI",
+      "genre": "coding-agent",
+      "url": "https://github.com/PROROBLOX43/roblox-devkit-ai",
+      "repo": "PROROBLOX43/roblox-devkit-ai",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-10",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 6956,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると0.2.0の初期版。ファイル上で動く機能はテスト済みとの記載がある一方、Roblox Studio MCPとBlender MCPの連携は実機で未確認。記載された機能・効果はREADME上の説明であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131222447248548031"
+      ],
+      "fetched_at": "2026-12-27T21:39:46.287093+00:00",
+      "path": "entries/coding-agent/proroblox43-roblox-devkit-ai.md",
+      "summary": "READMEでは、Claude Code向けに20 skills、15 agents、Luau安全性チェックhook、15 toolsのローカルMCPサーバー、GitHub Actionをまとめたプラグインと説明。Robloxプロジェクトの解析・検証、Luau lint/typecheck、RemoteやDataSto",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "build-live2d",
       "genre": "coding-agent",
       "url": "https://github.com/stvlynn/build-live2d",
@@ -160512,6 +160790,41 @@
       "purposes": [
         "coding-agent",
         "system"
+      ]
+    },
+    {
+      "name": "Stencil",
+      "genre": "coding-agent",
+      "url": "https://github.com/fav-devs/stencil",
+      "repo": "fav-devs/stencil",
+      "license": "MIT",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-10-07",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 330,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは開発初期で一部に粗さがあると作者が述べている。実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:29.689702+00:00",
+      "path": "entries/coding-agent/fav-devs-stencil.md",
+      "summary": "テキスト、画像、SVG、ステッカー、GIF、描画要素の編集、図形や画像フレーム、切り抜き、フィルター、エフェクト、背景除去に対応するとREADMEに記載。複数ページの画像・カルーセル・動画プロジェクト、レイヤー操作、PNG・カルーセルZIP・ブラウザー側MP4の書き出しも挙げられている。",
+      "purposes": [
+        "coding-agent",
+        "graphics"
       ]
     },
     {
@@ -192165,6 +192478,42 @@
       ]
     },
     {
+      "name": "ima2-gen",
+      "genre": "image-gen",
+      "url": "https://github.com/lidge-ai/ima2-gen",
+      "repo": "lidge-ai/ima2-gen",
+      "license": "MIT",
+      "stars": 957,
+      "language": "TypeScript",
+      "created": "2026-04-21",
+      "updated": "2026-12-26",
+      "forks": 153,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 509245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:29.492560+00:00",
+      "path": "entries/image-gen/lidge-ai-ima2-gen.md",
+      "summary": "READMEによると、ima2-genはローカルで動く画像・動画生成ランタイム兼スタジオ。GPT、Grok、Gemini、NovelAI、ComfyUIなどのプロバイダーを接続でき、ブラウザー、Macアプリ、CLI、コーディングエージェントから利用できる。画像の生成、結果からの分岐、注釈、消去、背景切り抜き、透過付きエ",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "DiffSensei",
       "genre": "image-gen",
       "url": "https://github.com/jianzongwu/DiffSensei",
@@ -215529,6 +215878,30 @@
       "fetched_at": "2026-12-26T04:43:52Z",
       "path": "links/link-service/exdirect.net-x-direct-kurage-mind.md",
       "summary": "X-Direct Kurage Mindは、書きかけの電子書籍を下書き版から公開し、読者の購入・応援を受けながら著者が版を重ねていく電子書籍ストア。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "X-Direct Kurage Mindのビジョン",
+      "genre": "link-service",
+      "url": "https://www.exdirect.net/mind/mind-vision",
+      "pricing": "freemium",
+      "pricing_detail": "1,100円（税込）と表示。招待申込みで下書き版を無料で読む案内もある。招待受付は予告なく終了する場合がある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページ上の無料招待は予告なく終了する場合があると記載。AI接続には対応サービスと設定が必要。MCP接続やAI利用の実機確認はしていない。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2137278294307586049"
+      ],
+      "fetched_at": "2026-12-27T21:44:40Z",
+      "path": "links/link-service/exdirect.net-x-direct-kurage-mind-8ed5aea6e5ae675d.md",
+      "summary": "経営者や著者の想いを本にして届け、読者の応援とAIの力を次の挑戦につなげるという、X-Direct Kurage Mindの考え方を紹介する電子書籍。",
       "purposes": [
         "unclassified"
       ]
@@ -243534,6 +243907,36 @@
       "purposes": [
         "model-serving",
         "agent"
+      ]
+    },
+    {
+      "name": "ERNIE 5.5 Flash Preview",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "model": "baidu/ERNIE-5.5-Flash-Preview",
+      "license": "apache-2.0",
+      "downloads": 29022,
+      "likes": 412,
+      "created": "2026-11-23",
+      "updated": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Preview版は後学習中の中間チェックポイントで、能力は今後変わる可能性がある。制作例や性能評価はBaiduによる報告で、独立検証や再現性は未確認。Apache 2.0の適用対象はPreviewのウェイトで、基盤のERNIE 5.5 Flash Baseには別ライセンスが適用される。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125079817754464635"
+      ],
+      "fetched_at": "2026-12-27T21:41:43+00:00",
+      "path": "models/model-serving/baidu-ernie-5.5-flash-preview.md",
+      "summary": "テキスト入出力のMoE言語モデル。Baiduはコーディング、知識作業、コンテンツ制作のほか、テキスト指示からスクリプトを作成してBlenderやCADを操作する3Dモデリングを用途として説明している。公式記事ではBlender Python APIによる空港・旅客機などの制作例を紹介している。効果や制作例はBaiduの",
+      "purposes": [
+        "model-serving",
+        "3d-motion",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -274541,6 +274944,40 @@
       ]
     },
     {
+      "name": "WebToApp",
+      "genre": "other",
+      "url": "https://github.com/shiaho777/web-to-app",
+      "repo": "shiaho777/web-to-app",
+      "license": "Unlicense",
+      "stars": 7694,
+      "language": "Kotlin",
+      "created": "2025-11-26",
+      "updated": "2026-12-27",
+      "forks": 1195,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 190259,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある複数ブラウザーエンジン、28項目の指紋防護、広告フィルター、コード暗号化・逆解析対策、Node.js・PHP・Go・WordPress対応は、添付READMEでは確認できません。READMEにFlaskのPythonプロジェクトの例があることだけでは、これらの主張への明示的な反証にはならないため、相違としては扱っていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131184691344544234"
+      ],
+      "fetched_at": "2026-12-27T21:45:06.451013+00:00",
+      "path": "entries/other/shiaho777-web-to-app.md",
+      "summary": "Android端末でWebサイトやローカルファイルを元にアプリを作成し、プレビュー、署名、APKの共有ができるとREADMEに記載されています。Web、複数サイト、オフラインパック、HTML、フロントエンド、Pythonプロジェクトなどを扱います。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Cheat on Content",
       "genre": "other",
       "url": "https://github.com/XBuilderLAB/cheat-on-content",
@@ -296915,6 +297352,38 @@
       "summary": "requestsのSessionに近い使い方でHTTP応答をキャッシュし、SQLite、Redis、MongoDB、DynamoDBなどの保存先に対応するとREADMEは説明しています。Cache-Controlヘッダーや独自の有効期限を設定できます。キャッシュ済み応答の速度はREADMEで「sub-milliseco",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "NDLOCR-Lite",
+      "genre": "other",
+      "url": "https://github.com/ndl-lab/ndlocr-lite",
+      "repo": "ndl-lab/ndlocr-lite",
+      "license": "CC-BY-4.0",
+      "stars": 1506,
+      "language": "Python",
+      "created": "2026-02-13",
+      "updated": "2026-12-02",
+      "forks": 101,
+      "open_issues": 9,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 31,
+      "size_kb": 369159,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sakai_seven/status/2131221246302199933"
+      ],
+      "fetched_at": "2026-12-27T21:40:01.782752+00:00",
+      "path": "entries/other/ndl-lab-ndlocr-lite.md",
+      "summary": "図書・雑誌などの資料画像をOCR処理し、テキストデータを作成する。レイアウト認識、文字列認識、読み順整序を組み合わせる。READMEには日本語活字・手書き文字の評価結果とOCR出力例が掲載されている。",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -325165,6 +325634,41 @@
       ]
     },
     {
+      "name": "AI News Brief",
+      "genre": "other",
+      "url": "https://github.com/frankzch/ai-news-brief",
+      "repo": "frankzch/ai-news-brief",
+      "license": "MIT",
+      "stars": 61,
+      "language": "Python",
+      "created": "2026-07-12",
+      "updated": "2026-10-12",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 13913,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付本文はQuick startの途中で切れており、残りの設定手順や運用条件は確認できない。370以上の情報源は本番サイトの説明で、リポジトリには空のsource tableが同梱されるとREADMEに記載されている。日本語対応はREADMEの英語・中国語要約の記載からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:35:21.448388+00:00",
+      "path": "entries/other/frankzch-ai-news-brief.md",
+      "summary": "RSS/Atom、Hacker News、Reddit、X、YouTube、GitHub TrendingなどからAI関連コンテンツを収集し、LLMで関連性を判定、英語・中国語の要約、タグ付け、重要度スコア付けを行う。SimHashとpgvectorによる二段階の重複排除を経てPostgreSQLに保存する、と公式RE",
+      "purposes": [
+        "language",
+        "data"
+      ]
+    },
+    {
       "name": "Harken",
       "genre": "other",
       "url": "https://github.com/VladUZH/harken",
@@ -332745,6 +333249,42 @@
       "summary": "X68000向けの小規模なHuman68k互換OS。フロッピーディスクから起動し、FATファイルシステム上のファイル操作、Human68k互換DOSコール（Fライン例外 $FFxx）によるプログラム実行を提供するとREADMEに記載されています。シェルではファイル操作、.X・.Rプログラムの実行、バッチファイルの実行に",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Hype Engine",
+      "genre": "other",
+      "url": "https://github.com/brudex/hype-engine",
+      "repo": "brudex/hype-engine",
+      "license": "AGPL-3.0",
+      "stars": 7,
+      "language": "JavaScript",
+      "created": "2026-01-24",
+      "updated": "2026-10-24",
+      "forks": 1,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとv0.1.0の初期公開版で、ビジュアルワークフロービルダーと追加プロバイダー対応は開発中。README記載の対応先はFacebook、Instagram、LinkedIn、X/Twitter。TikTokはロードマップ上で、現時点の対応とは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:36:10.795464+00:00",
+      "path": "entries/other/brudex-hype-engine.md",
+      "summary": "READMEでは、複数プロジェクトのソーシャルアカウント管理、投稿の下書き・予約・定期投稿、投稿履歴、メディアライブラリ、タグ、カレンダー、投稿データのレポートとAPIを案内している。Facebook、Instagram、LinkedIn、X/Twitterへの投稿に対応すると記載。外部自動化向けのプロジェクト単位AP",
+      "purposes": [
+        "automation",
+        "development",
+        "productivity"
       ]
     },
     {
@@ -355766,6 +356306,40 @@
       "fetched_at": "2026-12-13T06:28:57.997995+00:00",
       "path": "entries/rag/nynxz-comfyui-embeddingquery.md",
       "summary": "ComfyUIのinput/・output/以下のフォルダを索引化し、画像とテキストを検索するEmbedding Searchノードです。READMEでは、テキストから画像、画像から画像、テキスト、画像とテキストを組み合わせた検索に対応すると説明しています。結果をノード出力にしたり、画像結果をLoad Imageノード",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
+      "name": "MediaRAG",
+      "genre": "rag",
+      "url": "https://github.com/NikitaMurasovs/MediaRAG",
+      "repo": "NikitaMurasovs/MediaRAG",
+      "license": "GPL-3.0",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-08-08",
+      "updated": "2026-08-08",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 35895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは個人の研究ワークフローを主目的とし、本番向け製品として保守していないと説明している。バグ修正、サポート、機能要望への対応は限られる可能性がある。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Karloeb0/status/2131234267078550009"
+      ],
+      "fetched_at": "2026-12-27T21:34:45.513271+00:00",
+      "path": "entries/rag/nikitamurasovs-mediarag.md",
+      "summary": "READMEでは、設定したRSSソースから記事を取り込み、本文抽出、解析、クリーニング、チャンク化、重複排除、埋め込み、ストーリーのクラスタリング、イベント要約、トピック順位付けを行う構成と説明されている。抽出的なイベント要約にはタイトル、要点、ソースURL、根拠チャンクキーを含め、順位付けは鮮度、記事数、ソースの多様",
       "purposes": [
         "rag"
       ]
