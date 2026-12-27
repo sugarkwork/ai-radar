@@ -1,5 +1,5 @@
 {
-  "count": 12568,
+  "count": 12586,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -27677,6 +27677,40 @@
       ]
     },
     {
+      "name": "ComfyUI-3D-rocm",
+      "genre": "3d-motion",
+      "url": "https://github.com/TwelveNights/ComfyUI-3D-rocm",
+      "repo": "TwelveNights/ComfyUI-3D-rocm",
+      "license": "Apache-2.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-19",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 33,
+      "size_kb": 1130,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマークは記載されたGPU・ソフトウェア構成での結果で、他の入力や環境への一般化は未確認。物理8 GB GPUでのペインター実行はREADMEでも未検証とされている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131282844928331909"
+      ],
+      "fetched_at": "2026-12-27T19:46:14.955103+00:00",
+      "path": "entries/3d-motion/twelvenights-comfyui-3d-rocm.md",
+      "summary": "ComfyUI上で画像、スケッチとプロンプト、または複数視点画像からメッシュを生成できます。ComfyUIのMESHにbase color・metallic・roughnessを付け、Save 3D ModelノードからGLBとして保存します。既存のメッシュをHunyuan3D-2.1 Paint (ROCm)に渡して",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ComfyUI-FLiTo",
       "genre": "3d-motion",
       "url": "https://github.com/DenisKochetov/ComfyUI-FLiTo",
@@ -49370,6 +49404,40 @@
       ]
     },
     {
+      "name": "GMGN Agent Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/GMGNAI/gmgn-skills",
+      "repo": "GMGNAI/gmgn-skills",
+      "license": "MIT",
+      "stars": 811,
+      "language": "Python",
+      "created": "2026-03-12",
+      "updated": "2026-12-16",
+      "forks": 157,
+      "open_issues": 55,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 49,
+      "size_kb": 3572,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは注文執行の応答時間やデータのリアルタイム性などを主張しているが、独立した実測・性能検証は確認していない。実取引に関する主張や結果は確認しておらず、利益を示すものではない。秘密鍵や資金を扱う場合の具体的な安全条件、API利用条件・料金、対応OSと実行環境の詳細は、提示されたREADME本文から確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/JarvissRadar/status/2131313242773360699"
+      ],
+      "fetched_at": "2026-12-27T19:36:31.304023+00:00",
+      "path": "entries/agent-framework/gmgnai-gmgn-skills.md",
+      "summary": "公式READMEによると、GMGN Agent Skillsは複数チェーンのトークン動向・情報、保有者やウォレットの分析、追跡データをAgentから照会し、市場注文、指値注文、利確・損切り等の注文やウォレット管理を行うツール群。READMEはSOL、BSC、Base、ETHのデータを挙げ、取引機能としてこれらの注文種別",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Mnemon",
       "genre": "agent-framework",
       "url": "https://github.com/mnemon-dev/mnemon",
@@ -53927,6 +53995,42 @@
         "tts-audio",
         "translation",
         "media"
+      ]
+    },
+    {
+      "name": "Tsuki",
+      "genre": "agent-framework",
+      "url": "https://github.com/raspy135/Tsuki",
+      "repo": "raspy135/Tsuki",
+      "license": "unknown",
+      "stars": 152,
+      "language": "Rust",
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "forks": 18,
+      "open_issues": 4,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 46,
+      "size_kb": 1851,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実機検証報告は作者による記載で、独立実測ではない。README記載ではQwen4-35B-A3Bが対応モデル、Inkling-2-Miniは非公式・実験的。NVIDIA GPU 16 GB以上・CUDAが対応条件で、AMD/ROCmおよび16 GB未満は非対応。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rootport/status/2131276861456228528"
+      ],
+      "fetched_at": "2026-12-27T19:49:46.382571+00:00",
+      "path": "entries/agent-framework/raspy135-tsuki.md",
+      "summary": "SmallTideと組み合わせて、日中の会話、ツール実行、修正、利用者からの訂正を使った継続的な強化学習・自己蒸留を行い、重みオーバーレイを作成するRust製エンジン。READMEはQwen4-35B-A3Bを対応モデルとして挙げ、Inkling-2-Miniを非公式・実験的と説明している。機能・性能の説明およびベンチ",
+      "purposes": [
+        "agent-framework",
+        "training",
+        "language"
       ]
     },
     {
@@ -117439,6 +117543,25 @@
       ]
     },
     {
+      "name": "日立とSakana AIのサイバーセキュリティ・ソブリンAI協業",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/itm_aiplus/status/2131282914893779407"
+      ],
+      "fetched_at": "2026-12-27T19:48:18.721163+00:00",
+      "path": "articles/2026-12-11-author-sakana-ai-ai-45090dc53821d429.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "日立製作所とSakana AIのサイバーセキュリティ・ソブリンAI戦略的アライアンス",
       "genre": "article",
       "url": "https://sakana.ai/hitachi-sakanaai/#English",
@@ -132626,6 +132749,42 @@
       "summary": "READMEによると、PARA方式で整理するObsidian vaultをClaude Codeと使うためのスターターキット。思考・調査の支援、ノート検索、アイデア間の関連付け、文章の下書き作成などを想定し、複数のエージェントスキルやコマンド例を同梱する。Gemini Vision MCPによる画像・動画分析、Fire",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Ante",
+      "genre": "coding-agent",
+      "url": "https://github.com/AntigmaLabs/ante",
+      "repo": "AntigmaLabs/ante",
+      "license": "Apache-2.0",
+      "stars": 2589,
+      "language": "Rust",
+      "created": "2025-12-23",
+      "updated": "2026-12-25",
+      "forks": 88,
+      "open_issues": 12,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 110105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは投稿の「ランタイム依存なし」とローカル実行を説明している一方、ローカルモデルや推論エンジンが不足時に自動ダウンロードされるとも記載している。投稿の「約15 MB」はREADME本文でも述べられているが、配布バイナリの実測は未確認。投稿にあるJSONL出力・再開可能なセッションの詳細は、提供されたREADME抜粋では確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131292230140981388"
+      ],
+      "fetched_at": "2026-12-27T19:42:54.625441+00:00",
+      "path": "entries/coding-agent/antigmalabs-ante.md",
+      "summary": "公式READMEによると、Anteはモデルを組み合わせて使うコーディングエージェント用ハーネスで、ターミナルの対話型TUI、headless CI、Zed・JetBrainsのACP、Slack・DiscordのGateway、SDK経由での利用方法がある。Anthropic、OpenAI、Gemini、DeepSee",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "system"
       ]
     },
     {
@@ -148098,6 +148257,42 @@
       ]
     },
     {
+      "name": "spx",
+      "genre": "coding-agent",
+      "url": "https://github.com/goplus/spx",
+      "repo": "goplus/spx",
+      "license": "Apache-2.0",
+      "stars": 127,
+      "language": "Go",
+      "created": "2021-07-26",
+      "updated": "2026-12-24",
+      "forks": 36,
+      "open_issues": 15,
+      "commits_30d": 78,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49345,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順を根拠に登録。動作の独立検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125039196746535099"
+      ],
+      "fetched_at": "2026-12-27T19:37:31.860081+00:00",
+      "path": "entries/coding-agent/goplus-spx.md",
+      "summary": "Scratch互換の2Dゲームエンジン。READMEでは、Go/XGoでのゲーム作成、起動・メッセージイベント、スプライトのクローンと破棄、スプライトごとの変数と全スプライト共有変数、デスクトップおよびWebでの実行例を説明している。",
+      "purposes": [
+        "coding-agent",
+        "game",
+        "graphics"
+      ]
+    },
+    {
       "name": "Anatomy Reveal",
       "genre": "coding-agent",
       "url": "https://github.com/annnguyentt/anatomy-reveal-skill",
@@ -150494,6 +150689,42 @@
         "coding-agent",
         "animation",
         "game"
+      ]
+    },
+    {
+      "name": "Surf Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/asksurf-ai/surf-skills",
+      "repo": "asksurf-ai/surf-skills",
+      "license": "unknown",
+      "stars": 76,
+      "language": "unknown",
+      "created": "2026-02-25",
+      "updated": "2026-12-18",
+      "forks": 9,
+      "open_issues": 4,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 717,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは開始時に1日30クレジットを利用できるとありますが、上限の詳細や追加利用の料金・条件はREADMEに記載されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/JarvissRadar/status/2131313242773360699"
+      ],
+      "fetched_at": "2026-12-27T19:37:10.782687+00:00",
+      "path": "entries/coding-agent/asksurf-ai-surf-skills.md",
+      "summary": "Surf CLIを通じて、エージェントが暗号資産の市場データ、ウォレット情報、予測市場、オンチェーンデータなどを取得するための手順を提供します。READMEは40以上のブロックチェーンと200以上のデータソースを掲げ、価格、取引所データ、ウォレット、トークン、DeFi、予測市場、オンチェーンSQLなどの照会例を掲載して",
+      "purposes": [
+        "coding-agent",
+        "data",
+        "finance-quant"
       ]
     },
     {
@@ -153333,6 +153564,42 @@
       ]
     },
     {
+      "name": "Internet Computer (ICP) Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/dfinity/icskills",
+      "repo": "dfinity/icskills",
+      "license": "Apache-2.0",
+      "stars": 41,
+      "language": "Python",
+      "created": "2026-02-25",
+      "updated": "2026-12-23",
+      "forks": 20,
+      "open_issues": 34,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 65,
+      "size_kb": 3803,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Under active development」とし、スキル内容はDFINITYエンジニアのレビュー・承認中で変更される可能性があると記載。個々のスキルの実用性やREADME記載の効果は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/JarvissRadar/status/2131313242773360699"
+      ],
+      "fetched_at": "2026-12-27T19:37:02.483638+00:00",
+      "path": "entries/coding-agent/dfinity-icskills.md",
+      "summary": "ICP開発向けのエージェント可読なMarkdownスキルを提供する。READMEによると、スキルには通常、ライブラリの前提バージョン、よくある落とし穴、実装コード、ローカルおよびメインネット向けのデプロイ・テスト手順、確認コマンドが含まれる。スキルごとの内容や実行結果は個別に確認が必要。",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "ops"
+      ]
+    },
+    {
       "name": "OpenVorld",
       "genre": "coding-agent",
       "url": "https://github.com/DigitalDreams-Lab/OpenVorld",
@@ -153467,6 +153734,42 @@
       "summary": "キャラクター画像を元に、VTube StudioなどCubism対応ソフト向けの.moc3、編集可能なプロジェクト、レイヤー付きPSD、カメラで動かせるブラウザページを作るツール。READMEでは、頭部の向きや傾き、呼吸、腕の関節、目・眉・口の動き、表情、髪や衣装の物理挙動などを機能として説明している。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "横版像素角色动画 Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/P40-traveler/2Danimation-skill",
+      "repo": "P40-traveler/2Danimation-skill",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではCodex上のGPT-6.2・GPT-6.3系列でテストしたと述べている。他のAgentやモデル環境は未テスト。MITNC-1.0の権利・制限はREADME記載の範囲を確認し、利用時にLICENSE本文も参照すること。 GitHub APIでライセンスを確認できていません。",
+      "stars": 41,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 37568,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131290386786312621"
+      ],
+      "fetched_at": "2026-12-27T19:37:33.269167+00:00",
+      "path": "entries/coding-agent/p40-traveler-2danimation-skill.md",
+      "summary": "キャラクター参照画像、透明ピクセル母版、または分割済み部品から横版ゲーム向けキャラクターアニメーションを作るSkill。READMEによると、髪・衣服・四肢・道具を再利用可能な部品に分け、向きの変更で見える部分を補い、骨格でポーズを付ける。原速プレビュー、透明PNG連番、スプライトシートを出力でき、フレームごとの時間・",
+      "purposes": [
+        "coding-agent",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -208445,6 +208748,31 @@
       ]
     },
     {
+      "name": "Recordmee",
+      "genre": "link-inspiration",
+      "url": "https://recordmee.com/",
+      "pricing": "paid",
+      "pricing_detail": "公式Aboutはプロンプトをクレジット制のサブスクリプションで提供すると説明。プラン別クレジット数は記載されているが、確認したページでは価格額を確認できず。",
+      "signup_required": "プロンプトへのアクセスにはサブスクリプションが必要と公式Aboutに記載。閲覧のみの登録要否は不明。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「600+ 3D landing page references」は、確認した公式ページでは件数も同じ形の3Dランディングページ集であることも確認できなかった。公式Aboutは3Dを含むデザインカテゴリや動画の紹介を説明している。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131306626204283007"
+      ],
+      "fetched_at": "2026-12-27T19:43:10Z",
+      "path": "links/link-inspiration/recordmee.com-recordmee.md",
+      "summary": "Webデザインの参考例やデザイン動画を探し、サイト制作の出発点にするためのリソースサイト。",
+      "purposes": [
+        "inspiration",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Refero Styles",
       "genre": "link-inspiration",
       "url": "https://styles.refero.design",
@@ -212234,6 +212562,30 @@
       "summary": "Nous ResearchのPortalサービス。Hermes Agentからモデルカタログとツール群を利用できる。",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Open Library",
+      "genre": "link-service",
+      "url": "https://openlibrary.org",
+      "pricing": "free",
+      "pricing_detail": "公式FAQはOpen Libraryを無料としている。Internet Archive貸出も無料と記載。OverDrive・WorldCat経由の貸出は利用者の図書館の条件に依存する。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「70,000点超」は公式FAQではOverDrive経由でOpen Libraryに表示する電子書籍タイトル数として説明されており、Open Library自体の貸出点数とは区別が必要。Internet Archive貸出にはOpen Libraryアカウントが必要で、OverDrive・WorldCat経由の利用条件は各図書館にも依存する。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2131314545909973171"
+      ],
+      "fetched_at": "2026-12-27T19:35:28Z",
+      "path": "links/link-service/openlibrary.org-open-library.md",
+      "summary": "書籍の書誌情報を検索・編集し、所蔵元や図書館で読める資料を探すオンラインカタログ。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -221540,6 +221892,39 @@
       ]
     },
     {
+      "name": "Solana Pay Kit",
+      "genre": "mcp-server",
+      "url": "https://github.com/solana-foundation/pay-kit",
+      "repo": "solana-foundation/pay-kit",
+      "license": "MIT",
+      "stars": 82,
+      "language": "Rust",
+      "created": "2026-03-18",
+      "updated": "2026-12-24",
+      "forks": 49,
+      "open_issues": 88,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 34,
+      "size_kb": 68770,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/JarvissRadar/status/2131313242773360699"
+      ],
+      "fetched_at": "2026-12-27T19:36:22.159154+00:00",
+      "path": "entries/mcp-server/solana-foundation-pay-kit.md",
+      "summary": "HTTPサーバーが402 Payment Requiredと決済チャレンジを返し、クライアントが支払い後に同じリクエストを支払い証明付きで再送する仕組みを提供します。READMEによると、x402は単一の受取先向け、MPPは複数受取先への分配やサーバー側の手数料計算、別の手数料支払者に対応します。サーバーSDKはTyp",
+      "purposes": [
+        "mcp-server",
+        "development"
+      ]
+    },
+    {
       "name": "CutVoke",
       "genre": "mcp-server",
       "url": "https://github.com/frankShan001/CutVoke",
@@ -222948,6 +223333,40 @@
       "purposes": [
         "mcp-server",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "AuditHub MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/Veridise/audithub-mcp",
+      "repo": "Veridise/audithub-mcp",
+      "license": "Apache-2.0",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-03-08",
+      "updated": "2026-12-08",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "既定のツールは読み取り専用だが、タスク実行・バージョン作成・カスタム検出器編集は明示的な設定で有効化できる。AuditHubの利用条件や各機能の利用権限はREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/JarvissRadar/status/2131313242773360699"
+      ],
+      "fetched_at": "2026-12-27T19:37:01.181491+00:00",
+      "path": "entries/mcp-server/veridise-audithub-mcp.md",
+      "summary": "AuditHubの組織・プロジェクト情報の取得、ツールタスクの起動と監視、課題や検出結果へのアクセスをMCPツールとして提供する。READMEでは既定機能を読み取り専用・非破壊と説明している。タスク実行、プロジェクト版の作成、カスタム検出器の編集は設定で明示的に有効化できる。",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -248301,6 +248720,40 @@
       "summary": "READMEでは、WiFi Channel State Information (CSI) を使い、在室・移動、呼吸・心拍、活動、睡眠などをセンシングするプラットフォームと説明されています。ESP32センサー、Home Assistant向けMQTT連携、Apple Home向けブリッジなども案内されています。これらは",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "程序员做饭指南（HowToCook）",
+      "genre": "other",
+      "url": "https://github.com/Anduin2017/HowToCook",
+      "repo": "Anduin2017/HowToCook",
+      "license": "Unlicense",
+      "stars": 105098,
+      "language": "unknown",
+      "created": "2020-02-29",
+      "updated": "2026-12-27",
+      "forks": 11257,
+      "open_issues": 470,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 20,
+      "size_kb": 526042,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のローカル起動例には既定のユーザー名・パスワード（admin / Admin@123456!）が含まれる。レシピ件数373は元投稿者の記述で、提示されたREADMEでは確認できない。READMEから日本語対応は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125042467313426471"
+      ],
+      "fetched_at": "2026-12-27T19:46:06.887233+00:00",
+      "path": "entries/other/anduin2017-howtocook.md",
+      "summary": "READMEによると、菜谱をWebサイトで閲覧でき、野菜料理・肉料理などのレシピと、洗い物、食品安全、電子レンジ、下処理などの調理ガイドを掲載しています。元投稿者は、Web版に373件を収録し、食材・料理名・難易度で検索できると紹介していますが、この件数と検索機能は提示されたREADMEでは確認できません。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -305171,6 +305624,40 @@
       ]
     },
     {
+      "name": "crate",
+      "genre": "other",
+      "url": "https://github.com/oneamendez/crate-ios",
+      "repo": "oneamendez/crate-ios",
+      "license": "MPL-2.0",
+      "stars": 591,
+      "language": "Swift",
+      "created": "2026-11-13",
+      "updated": "2026-12-02",
+      "forks": 40,
+      "open_issues": 27,
+      "commits_30d": 52,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7657,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料Appleアカウントでの署名が7日間有効という投稿の条件は、READMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131279313521820030"
+      ],
+      "fetched_at": "2026-12-27T19:47:26.396122+00:00",
+      "path": "entries/other/oneamendez-crate-ios.md",
+      "summary": "READMEによると、iPhone/iPad本体上でUbuntu 26.04 LTS（GNOME）、Debian 13またはArch Linux ARM（KDE PlasmaまたはXfce）を仮想マシンとして実行できる。ゲストのOpenGL描画をiPhone/iPadのGPUで行い、対応環境ではVenus経由のVulk",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "Obsidian Developer Docs",
       "genre": "other",
       "url": "https://github.com/obsidianmd/obsidian-developer-docs",
@@ -310452,6 +310939,40 @@
         "assets",
         "game",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Toaster",
+      "genre": "other",
+      "url": "https://github.com/StopBanning/toaster",
+      "repo": "StopBanning/toaster",
+      "stars": 341,
+      "forks": 23,
+      "open_issues": 1,
+      "size_kb": 423038,
+      "language": "JavaScript",
+      "created": "2026-10-16",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 37,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125031654506868874"
+      ],
+      "fetched_at": "2026-12-27T19:37:47.252101+00:00",
+      "path": "entries/other/stopbanning-toaster.md",
+      "summary": "再生中の音楽からビートやドラム、ベース、コードなどを推定し、演奏・編集できるStrudelコードとして表示する。音楽に反応する複数のビジュアル表示も備える。READMEはライブ解析を「no AI, just signal processing」と説明し、出力は「a live sketch of the song, no",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -327910,6 +328431,40 @@
       ]
     },
     {
+      "name": "nexdesign",
+      "genre": "other",
+      "url": "https://github.com/DerKezorm/nexdesign",
+      "repo": "DerKezorm/nexdesign",
+      "license": "AGPL-3.0",
+      "stars": 10,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 927603,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はテンプレート数を1,000と主張していますが、添付READMEは3,200と記載しています。README記載の数を採用します。 投稿文はテンプレート数を1,000としていますが、添付READMEは3,200と記載しています。READMEの記述を掲載し、投稿との不一致を記録しました。READMEは初回公開版として不具合があり得る旨も記載しています。作者が日常利用しているという説明を独立検証済みの事実としては扱っていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/CY160909/status/2131284592661344729"
+      ],
+      "fetched_at": "2026-12-27T19:45:05.400199+00:00",
+      "path": "entries/other/derkezorm-nexdesign.md",
+      "summary": "セルフホスト型のデザインツール。投稿・ストーリー、チラシ、ポスター、カード、スライド、動画をテンプレートまたは白紙から作成し、画像、PDF、スライドデッキ、動画として書き出せるとREADMEに記載されています。テンプレート数はREADMEでは3,200で、ドイツ語と英語のテンプレートと説明されています。REST API",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "typesafe-jev",
       "genre": "other",
       "url": "https://github.com/gtaras7/typesafe-jev",
@@ -333642,6 +334197,40 @@
       "summary": "公式資料によると、平坦なテクスチャ画像からbase color、normal、height、roughness、ambient occlusion（AO）の5種類のPBRマップを推定する。metalnessはこのリリースでは推定しないため、金属を含む素材では別途作成が必要。作者はトップダウンのマテリアルテクスチャ向けで",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "ComfyUI Waxa Tools",
+      "genre": "other",
+      "url": "https://github.com/kaerozhi/comfyui-waxa-tools",
+      "repo": "kaerozhi/comfyui-waxa-tools",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは「Any client that can re」で途切れているため、その後の記載は確認できていない。READMEに記載された機能・要件は作者による説明で、独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/kaero/status/2131296500546445395"
+      ],
+      "fetched_at": "2026-12-27T19:41:17.057100+00:00",
+      "path": "entries/other/kaerozhi-comfyui-waxa-tools.md",
+      "summary": "READMEの説明では、ComfyUIアクションバーにCPU・RAM・NVIDIA GPU利用率・VRAM・温度・消費電力を表示する。各指標の60サンプル履歴を表示し、2秒間隔で更新する。キャッシュ消去ボタンはキャッシュ済みモデル、実行キャッシュ、CUDA allocatorのメモリを解放する。モニター表示の切り替え、",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
