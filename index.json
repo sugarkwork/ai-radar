@@ -1,5 +1,5 @@
 {
-  "count": 12022,
+  "count": 12039,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25238,6 +25238,42 @@
       ]
     },
     {
+      "name": "DynaMesh: Dynamic 3D Texture Generation",
+      "genre": "3d-motion",
+      "url": "https://github.com/threedle/dynamesh",
+      "repo": "threedle/dynamesh",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-09-09",
+      "updated": "2026-10-06",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 182660,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独自の形状と動画でアダプターを学習するには、README記載のゲート付きモデルへのアクセスが必要です。導入はGPUとCUDAを前提とし、READMEでは学習に21.2 GB、推論に約12.7 GBのGPUメモリを要したとしています（NVIDIA A40での測定）。デモ用キャッシュでゲート付きモデルを避けられるのは同梱デモの実行に限られます。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131652775486398783"
+      ],
+      "fetched_at": "2026-12-27T11:46:47.996152+00:00",
+      "path": "entries/3d-motion/threedle-dynamesh.md",
+      "summary": "テクスチャのない形状と効果を説明するテキストプロンプトから、形状を固定したまま時間変化する外観を生成する手法です。READMEの説明では、メッシュを一度エンコードし、各フレームのテクスチャを出力します。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "media"
+      ]
+    },
+    {
       "name": "GenRA",
       "genre": "3d-motion",
       "url": "https://github.com/MacPaw/GenRA",
@@ -29821,6 +29857,26 @@
       "summary": "SandflowのDustモデルコレクション。画像またはテキストからSand3D形式の編集可能な3Dプログラムを生成するモデル群を掲載する。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "DynaMesh: Dynamic 3D Texture Generation",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2610.05529",
+      "published": "2026-10-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131652775486398783"
+      ],
+      "fetched_at": "2026-12-27T11:46:03.585097+00:00",
+      "path": "articles/2026-10-04-author-dynamesh-dynamic-3d-texture-generation.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -45440,6 +45496,41 @@
       "summary": "ゲーム内エンティティの状態・目標駆動設計、車両モデルと操舵行動、グラフ探索とナビゲーションメッシュによる経路探索、短期記憶と視覚、トリガー、ファジー推論を扱う。JSONによるゲーム状態の保存・読み込みも提供する。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "EvoOntology",
+      "genre": "agent-framework",
+      "url": "https://github.com/ruc-datalab/EvoOntology",
+      "repo": "ruc-datalab/EvoOntology",
+      "license": "MIT",
+      "stars": 1472,
+      "language": "Python",
+      "created": "2026-09-15",
+      "updated": "2026-11-29",
+      "forks": 144,
+      "open_issues": 18,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 43,
+      "size_kb": 15190,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるDDR-Benchの20点上昇、BIRDの8.8点上昇、およびモデル別の結果は、提供されたREADME本文では確認できず、独立検証も未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ruyi3699/status/2124835605259444735"
+      ],
+      "fetched_at": "2026-12-27T11:48:39.364764+00:00",
+      "path": "entries/agent-framework/ruc-datalab-evoontology.md",
+      "summary": "READMEでは、データ上の用語・対応関係・制約などをontology layerとして扱い、MCPツール経由で必要な意味情報を取得する仕組みと説明されている。Claude Code、Codex、その他のAIエージェントとの連携、データからのontology構築、対話履歴に基づく更新を掲げている。これらはREADMEの",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
       ]
     },
     {
@@ -86283,6 +86374,28 @@
       ]
     },
     {
+      "name": "Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26937",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と効果は論文著者による実験報告で、独立再現は未確認。評価は30室・記載された実験条件に基づき、一般の制作環境や別モデルで同じ結果になることは確認されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124838121078722955"
+      ],
+      "fetched_at": "2026-12-27T11:44:34.648985+00:00",
+      "path": "articles/2026-11-20-author-looking-right-is-not-being-right-evaluating-the-geometry-of-agent-built-3d-scene.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
+      ]
+    },
+    {
       "name": "Looking bad: The gaze of a neutral audience during blame receipt increases humiliation (but not other emotional responses) via social image threat",
       "genre": "article",
       "url": "https://doi.org/10.1371/journal.pone.0363969",
@@ -89475,6 +89588,27 @@
       "path": "articles/2026-11-19-author-multibinder-preventing-multi-subject-identity-leakage-in-personalized-video-gene.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Multilingual Emotion Profiling of Large Language Models Through Literary Texts and Persona Conditioning",
+      "genre": "article",
+      "url": "https://www.jstage.jst.go.jp/article/jaciii/30/6/30_1866/_pdf/-char/en",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は論文著者による報告であり、ここでは独立再現していない。言語条件では文学本文だけでなく指示・ペルソナ・題名・著者名も同時に切り替えているため、翻訳のみの効果や文化差を分離した結果ではない。ペルソナと生成設定の効果も個別には特定できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2124812691453644817"
+      ],
+      "fetched_at": "2026-12-27T11:39:01.984601+00:00",
+      "path": "articles/2026-11-20-author-multilingual-emotion-profiling-of-large-language-models-through-literary-texts-a.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -103782,6 +103916,27 @@
       ]
     },
     {
+      "name": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+      "genre": "article",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や提供時期・対象プランはGoogleの告知に基づく。独立した実機検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131645229975453835"
+      ],
+      "fetched_at": "2026-12-27T11:36:55.246652+00:00",
+      "path": "articles/2026-12-09-author-welcome-to-the-agentic-workspace-introducing-the-gemini-agent-and-minis-in-googl.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "What Caused the Microsoft 365 Outage of November 12, 2026",
       "genre": "article",
       "url": "https://controlplane.com/blog/post/microsoft-365-outage-november-2026-cause",
@@ -111670,6 +111825,27 @@
       ]
     },
     {
+      "name": "文学作品とペルソナ条件付けによる大規模言語モデルの多言語感情プロファイリング",
+      "genre": "article",
+      "url": "https://doi.org/10.20965/jaciii.2026.p1866",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の結論は著者らの実験設計と分析に基づく報告。対象は文学作品3件と3言語条件であり、著者らも限界として明記している。独立した再現確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2124812691453644817"
+      ],
+      "fetched_at": "2026-12-27T11:40:25.125111+00:00",
+      "path": "articles/2026-11-20-author-feef5fd9.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "新一代游戏开发方式",
       "genre": "article",
       "url": "https://openai.com/zh-Hans-CN/index/next-generation-game-development/",
@@ -114154,6 +114330,28 @@
       "path": "articles/2026-12-08-author-qr-kurage.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "設定画1枚から3D紹介動画を作る工程の紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2129569550597537889",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の報告では24.6秒のフルHD動画を作成したとしているが、成果物や各工程の詳細設定はこの確認では独立検証していない。投稿本文にある「モデルの形が1ミリも崩れない」などの効果も投稿者の主張として扱う。投稿の公開日は検索で確認できた投稿アーカイブ表示に基づくため、X上の一次表示では確認できていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131645263697838266"
+      ],
+      "fetched_at": "2026-12-27T11:48:43.012780+00:00",
+      "path": "articles/2026-12-06-author-1-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
@@ -147785,6 +147983,43 @@
       ]
     },
     {
+      "name": "OpenPixel",
+      "genre": "coding-agent",
+      "url": "https://github.com/sophne/openpixel",
+      "repo": "sophne/openpixel",
+      "license": "MIT",
+      "stars": 27,
+      "language": "HTML",
+      "created": "2026-11-19",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 30537,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131637677858722265"
+      ],
+      "fetched_at": "2026-12-27T11:39:30.740510+00:00",
+      "path": "entries/coding-agent/sophne-openpixel.md",
+      "summary": "ピクセルアートの2Dキャンバスと3Dボクセル表示を備え、描画ツール、レイヤー、フレーム、オニオンスキンなどを利用できます。スプライトを3D化し、PNG、SVG、HTML、GIF、スプライトシート、MagicaVoxel .vox、OBJ形式へ書き出せます。MCPサーバーを内蔵し、対応するMCPクライアントから描画・レビ",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "mcp-server",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Rulebook",
       "genre": "coding-agent",
       "url": "https://github.com/disinfeqt/rulebook",
@@ -156229,6 +156464,27 @@
       ],
       "fetched_at": "2026-12-25T18:45:39.783181+00:00",
       "path": "articles/2026-08-31-author-grok-bot-for-engineering.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Grok Botで文具店ディレクトリを構築・更新する手順",
+      "genre": "coding-agent",
+      "url": "https://x.com/keywordian/status/2131467404903624739",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "構築時間、店舗・ページ数、データ費用、機能、定期更新、アクセシビリティ・Lighthouse結果はいずれも作者の報告で、独立検証・再現は未確認（unverified）。記事には使用したデータ元や公開許諾の詳細も示されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131675578130370826"
+      ],
+      "fetched_at": "2026-12-27T11:47:08.864743+00:00",
+      "path": "articles/2026-12-11-author-grok-bot.md",
       "purposes": [
         "coding-agent"
       ]
@@ -177208,6 +177464,27 @@
       ]
     },
     {
+      "name": "Bitget Stock ScreenerのAI株式スクリーナー紹介",
+      "genre": "finance-quant",
+      "url": "https://www.bitget.com/support/articles/12560603902764",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容はBitgetによる機能・効果の説明であり、独立した性能検証や投資成果の裏付けは確認していない。スクリーニング結果・類似度・プリセット戦略は情報提供のみで、類似特性は将来の価格やリターンを示さないと記事が明記している。記事は翻訳がAI生成で正確性を保証しないとも記載している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ghassane_tv/status/2131670583272157481"
+      ],
+      "fetched_at": "2026-12-27T11:40:42.406354+00:00",
+      "path": "articles/2026-12-09-author-bitget-stock-screener-ai.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "EA開発再開と、AI注文生成トレードの現在地",
       "genre": "finance-quant",
       "url": "https://note.com/mabo_fx_ai/n/n19b1d1950675",
@@ -182951,6 +183228,41 @@
       ]
     },
     {
+      "name": "RD Flow 64",
+      "genre": "image-gen",
+      "url": "https://github.com/Retro-Diffusion/rd-flow-64",
+      "repo": "Retro-Diffusion/rd-flow-64",
+      "license": "unknown",
+      "stars": 120,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-11-25",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みは非商用利用のみと投稿者が説明。生成画像の商用利用可・AI学習への利用不可という条件も投稿者の説明に基づき、添付READMEの見えている範囲では確認できない。README本文は途中で切れているため、末尾の条件や記載は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131630135245717857"
+      ],
+      "fetched_at": "2026-12-27T11:47:24.016321+00:00",
+      "path": "entries/image-gen/retro-diffusion-rd-flow-64.md",
+      "summary": "READMEによると、64×64ピクセル単位で描画し、画像ごとのパレットと透過を扱うテキスト画像生成モデル。透過スプライトまたは全面画像を生成でき、色パレットの固定にも対応する。リポジトリにはWindows・Linux・macOS向け推論コード、ComfyUIカスタムノード、ワークフローが含まれる。README記載のモ",
+      "purposes": [
+        "image-gen",
+        "graphics"
+      ]
+    },
+    {
       "name": "Gradient Descent for a Face",
       "genre": "image-gen",
       "url": "https://github.com/sirioberati/gradient-descent-for-a-face",
@@ -185548,6 +185860,41 @@
         "image-gen",
         "model-serving",
         "graphics"
+      ]
+    },
+    {
+      "name": "ComfyUI MOSS Ref Fast",
+      "genre": "image-gen",
+      "url": "https://github.com/dawn66668888/ComfyUI-MOSS-Ref-Fast",
+      "repo": "dawn66668888/ComfyUI-MOSS-Ref-Fast",
+      "license": "unknown",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 23555,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは重みの配布先をHugging Faceとして案内していますが、この確認では配布物の利用条件を確認していません。README記載の性能や顔の一貫性に関する説明は独立検証されていません。依存関係、実行環境の詳細、対応言語はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2137123989327908963"
+      ],
+      "fetched_at": "2026-12-27T11:38:03.186552+00:00",
+      "path": "entries/image-gen/dawn66668888-comfyui-moss-ref-fast.md",
+      "summary": "READMEでは、ComfyUIの「MOSS Ref Fast」ノードに参照画像とLoRA形式のadapterを指定し、参照画像を生成に使う手順を案内しています。対象例としてキャラクター、服装、表情、画風を挙げています。作者は写実・アニメ調やテクスチャの再現、8ステップ加速を説明していますが、これらの効果は独立検証され",
+      "purposes": [
+        "image-gen",
+        "assets"
       ]
     },
     {
@@ -289917,6 +290264,40 @@
       ]
     },
     {
+      "name": "MainsailOS",
+      "genre": "other",
+      "url": "https://github.com/mainsail-crew/MainsailOS",
+      "repo": "mainsail-crew/MainsailOS",
+      "license": "GPL-3.0",
+      "stars": 761,
+      "language": "Shell",
+      "created": "2020-08-02",
+      "updated": "2026-11-28",
+      "forks": 379,
+      "open_issues": 6,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 9678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/hsianghui/status/2131636496306520352"
+      ],
+      "fetched_at": "2026-12-27T11:42:21.724337+00:00",
+      "path": "entries/other/mainsail-crew-mainsailos.md",
+      "summary": "Klipper、Moonraker、Mainsail、Crowsnest、Sonar、Nginxを含む、3DプリンターのSBC向け事前設定済みOSイメージを提供する。UARTは既定で有効。KlipperのInput Shaperに必要なPython依存関係と、Katapult経由のファームウェア書き込みに必要なpyth",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "DataCat",
       "genre": "other",
       "url": "https://github.com/replit/datacat",
@@ -292549,6 +292930,40 @@
       "fetched_at": "2026-12-23T22:16:50.353418+00:00",
       "path": "entries/other/maria-korosteleva-garmentcode.md",
       "summary": "PyGarmentのEdge、Panel、Component、Interfaceなどを使った衣服の型紙設計。GUIと設計・体型寸法のプリセットが提供されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "WindowsiOS",
+      "genre": "other",
+      "url": "https://github.com/ammaarreshi/WindowsiOS",
+      "repo": "ammaarreshi/WindowsiOS",
+      "license": "GPL-2.0",
+      "stars": 576,
+      "language": "C",
+      "created": "2026-11-08",
+      "updated": "2026-11-12",
+      "forks": 109,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 1700,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張は独立に検証していない。提示されたREADME本文は途中で切れており、最短手順や必要な実行条件の全容は確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131636416681558469"
+      ],
+      "fetched_at": "2026-12-27T11:42:09.207548+00:00",
+      "path": "entries/other/ammaarreshi-windowsios.md",
+      "summary": "READMEは、非脱獄のiOS端末上でWindows 11 24H2 ARM64を動かし、EdgeやARM64アプリ、Prismによるx86-64アプリの実行、音声、ネットワークを扱う構成だと説明している。これらはREADME上の作者の主張であり、独立した実機検証結果としては確認していない。",
       "purposes": [
         "unclassified"
       ]
@@ -299073,6 +299488,40 @@
       "fetched_at": "2026-12-06T18:42:13.027233+00:00",
       "path": "entries/other/teddy563-realworldmc.md",
       "summary": "Minecraft Java内で実世界の3D景観を飛行・探索し、地名または座標へ移動できます。Street Viewでは矢印に沿った移動、ブロック設置、Mob召喚が可能です。新しいワールドは100か所の地点から開始できます。月・火星の飛行は実験的で、歩ける地表はありません。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "CORO SOLTO: Treta Suprema",
+      "genre": "other",
+      "url": "https://github.com/corosolto/client",
+      "repo": "corosolto/client",
+      "license": "AGPL-3.0",
+      "stars": 265,
+      "language": "JavaScript",
+      "created": "2026-07-17",
+      "updated": "2026-12-27",
+      "forks": 42,
+      "open_issues": 55,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2658212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Unverified: the game and multiplayer/PWA behavior were not independently tested. README identifies multiplayer and the mobile PWA as beta features.",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124835368868659445"
+      ],
+      "fetched_at": "2026-12-27T11:39:15.360530+00:00",
+      "path": "entries/other/corosolto-client.md",
+      "summary": "Three.js製のブラウザFPS。READMEによると、ダウンロードやインストールなしでブラウザからプレイでき、ボット戦とベータ版マルチプレイを提供。モバイル向けにはタッチ操作付きのインストール可能なPWAベータがある。メニューには14マップがあり、1チームあたり1〜8体のボットを設定できる。後半の内容は元投稿に記載",
       "purposes": [
         "3d-motion"
       ]
@@ -324339,6 +324788,35 @@
       "summary": "Swift 1.5をベースにしたQwen3.8-27Bの量子化GGUFテキスト生成モデル。モデルカードにはMTP（multi-token prediction）対応と、8GBのRTX 30シリーズGPUで最大204,800トークンのコンテキストを使う構成が記載されている。カードのLiveCodeBench v6評価では",
       "purposes": [
         "language",
+        "model-serving"
+      ]
+    },
+    {
+      "name": "Swift Qwen4-35B-A3B MLX 4bit",
+      "genre": "other",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit",
+      "model": "ukisai/Swift-Qwen4-35B-A3B-MLX-4bit",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードによると、標準MLX-LMはqwen4_moeをまだ読み込めず、推論にはUkisAIのSwift MLX runtimeが必要。モデルカード記載のベンチマーク値は元のsafetensorsチェックポイントで測定され、このMLX版の測定値ではない。",
+      "downloads": 11445,
+      "likes": 17,
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131667947630514235"
+      ],
+      "fetched_at": "2026-12-27T11:44:24.350070+00:00",
+      "path": "models/other/ukisai-swift-qwen4-35b-a3b-mlx-4bit.md",
+      "summary": "Swift Qwen4-35B-A3BをApple Silicon向けにMLX形式の4bit量子化で配布するモデル。モデルカードは視覚塔の重みも含む構成と説明している。性能に関するカード上のベンチマーク結果は元のsafetensorsチェックポイントでの測定で、この配布版の結果ではない。",
+      "purposes": [
+        "language",
+        "eval",
         "model-serving"
       ]
     },
