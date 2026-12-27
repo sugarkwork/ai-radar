@@ -1,5 +1,5 @@
 {
-  "count": 11606,
+  "count": 11619,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43095,6 +43095,41 @@
       ]
     },
     {
+      "name": "Hermes HUD — Web UI",
+      "genre": "agent-framework",
+      "url": "https://github.com/joeynyc/hermes-hudui",
+      "repo": "joeynyc/hermes-hudui",
+      "license": "MIT",
+      "stars": 1879,
+      "language": "Python",
+      "created": "2026-04-09",
+      "updated": "2026-12-27",
+      "forks": 230,
+      "open_issues": 26,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 5593,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131962346880770110"
+      ],
+      "fetched_at": "2026-12-27T07:11:21.517206+00:00",
+      "path": "entries/agent-framework/joeynyc-hermes-hudui.md",
+      "summary": "Hermes Agentのメモリー、セッション、スキル、cronジョブ、コスト、モデル分析、接続プロバイダー、ゲートウェイ、プラグインなどをブラウザーから確認・管理するWeb UIです。READMEには19のタブ、WebSocketによるリアルタイム更新、ライブチャットが記載されています。Replayでは実行記録の確認",
+      "purposes": [
+        "agent-framework",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Hermes Agent CN Desktop",
       "genre": "agent-framework",
       "url": "https://github.com/Eynzof/Hermes-CN-Desktop",
@@ -46452,6 +46487,40 @@
       ]
     },
     {
+      "name": "Hermes Mobile",
+      "genre": "agent-framework",
+      "url": "https://github.com/Hy4ri/hermes-mobile",
+      "repo": "Hy4ri/hermes-mobile",
+      "license": "Apache-2.0",
+      "stars": 616,
+      "language": "Kotlin",
+      "created": "2026-06-15",
+      "updated": "2026-12-26",
+      "forks": 145,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25569,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "cron完了通知は、選択中のprofileでアプリがバックグラウンド接続を維持している間に利用できます。短時間に連続実行された場合は複数の結果が1件の通知にまとまることがあります。READMEはダッシュボードへ外部ネットワークから接続する場合にHTTPSを使うよう案内しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131962346880770110"
+      ],
+      "fetched_at": "2026-12-27T07:11:11.514447+00:00",
+      "path": "entries/agent-framework/hy4ri-hermes-mobile.md",
+      "summary": "Hermes Agentとのチャット、cronジョブ・skills・plugins・toolsets・モデルやproviderの管理、ライブログの表示、プロセス監視などに使えるAndroidアプリです。通知からの返信にも対応するとREADMEに記載されています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Stardive",
       "genre": "agent-framework",
       "url": "https://github.com/DanielOu1208/stardive",
@@ -46941,6 +47010,41 @@
       "summary": "READMEでは、Slack、Discord、Telegram、Feishu/Lark、WeChatなどのチャットサービスから利用する個人向けエージェントとして紹介されています。TeamsとWhatsAppはプレビューと記載されています。AIはサブスクリプションでのサインイン、APIキー、ローカルモデルから選べると作者",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Hermes-Relay",
+      "genre": "agent-framework",
+      "url": "https://github.com/Codename-11/hermes-relay",
+      "repo": "Codename-11/hermes-relay",
+      "license": "MIT",
+      "stars": 487,
+      "language": "Kotlin",
+      "created": "2026-04-05",
+      "updated": "2026-12-21",
+      "forks": 114,
+      "open_issues": 162,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 101992,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはCLIのセットアップ説明の途中で終わっており、CLIの詳細な実行条件や依存関係は確認できません。投稿の「任意のペア済みマシンで操作」はREADMEにも記載がありますが、同READMEでは操作に同意ゲートがあるとされています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131962346880770110"
+      ],
+      "fetched_at": "2026-12-27T07:11:03.233993+00:00",
+      "path": "entries/agent-framework/codename-11-hermes-relay.md",
+      "summary": "Hermes-Relayは、Hermesエージェントに接続するAndroidアプリとCLIを提供します。READMEによると、Androidアプリはストリーミングチャット、ハンズフリー音声、セッション、モデル・キー・スキル・プロファイルの管理に対応します。CLIはベータ版で、ペア済みのマシン上でファイル、ターミナル、検",
+      "purposes": [
+        "agent-framework",
+        "system"
       ]
     },
     {
@@ -52005,6 +52109,40 @@
       "fetched_at": "2026-12-21T08:09:31.703476+00:00",
       "path": "entries/agent-framework/zhenbai123-muse-skill-manager.md",
       "summary": "READMEによると、Museのシステム技能と自作技能を分類し、呼び出し記録に基づく利用状況、重複候補、健康状態を管理パネルに表示する。呼び出し例のコピーやパネルの刷新にも対応すると説明されている。記録が取得できない場合は未知と表示する。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "muse-skill-scout",
+      "genre": "agent-framework",
+      "url": "https://github.com/HUANG-J-J/muse-skill-scout",
+      "repo": "HUANG-J-J/muse-skill-scout",
+      "license": "MIT",
+      "stars": 67,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 61,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "cookie検索はXの自動化ルールに反し、アカウントがロックされる可能性があるとREADMEに記載。cookieはアカウントへの完全なアクセス権を持つため、使い捨てアカウントを使うよう案内されている。検索元によっては有料で、記載額は実行条件に依存する。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/iskunzhenbai/status/2136542745884021135"
+      ],
+      "fetched_at": "2026-12-27T07:18:09.051196+00:00",
+      "path": "entries/agent-framework/huang-j-j-muse-skill-scout.md",
+      "summary": "Xの検索元からMuse関連の投稿を集め、投稿の反応やリンク先を確認し、GitHub上のスキル候補を順位付けしたMarkdownまたはJSONレポートにまとめる。複数の検索元を併用して結果を統合・重複排除できる。SKILL.md等の危険な記述は候補から除外せず、警告として表示する。",
       "purposes": [
         "agent-framework"
       ]
@@ -89251,6 +89389,27 @@
       ]
     },
     {
+      "name": "OpenFaceのアーカイブを検証：実験ではダウンロード元はHugging Face",
+      "genre": "article",
+      "url": "https://alfw.ai/article/openface-permanent-archive-bytes-still-hugging-face/",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果は記事中で紹介された単一VM・単一リポジトリ・CLI v0.3.0の報告です。独立した再現確認はしていません。記事の試験結果や実用性は、現在のバージョンや別環境にそのまま当てはまるとは限りません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/LKLrai/status/2131897701608399303"
+      ],
+      "fetched_at": "2026-12-27T07:15:23.147095+00:00",
+      "path": "articles/2026-12-12-author-openface-hugging-face.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenPanelのWebhook JavaScriptテンプレートにおけるサンドボックス脱出（GHSA-8vg5-8rxw-wx38）",
       "genre": "article",
       "url": "https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-8vg5-8rxw-wx38",
@@ -92794,6 +92953,28 @@
       ]
     },
     {
+      "name": "Riley Brown: GPT-6.3 Astraで動画の表情変化を追跡するデモ",
+      "genre": "article",
+      "url": "https://x.com/rileybrown/status/2131499580244045836",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "表情の割合は録画内での動きの指標であり、本人の感情を判定するものではない。手順と結果は作者の公開ページに基づき、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131904802624016549"
+      ],
+      "fetched_at": "2026-12-27T07:06:42.410076+00:00",
+      "path": "articles/2026-12-11-author-riley-brown-gpt-6.3-astra.md",
+      "purposes": [
+        "assistant",
+        "data"
+      ]
+    },
+    {
       "name": "Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」",
       "genre": "article",
       "url": "https://x.com/rileybrown/status/2119902109709537708",
@@ -96300,6 +96481,25 @@
       "path": "articles/2026-04-11-author-tessera-unlocking-heterogeneous-gpus-through-kernel-granularity-disaggregation.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Text classification with an RNN",
+      "genre": "article",
+      "url": "https://www.tensorflow.org/text/tutorials/text_classification_rnn",
+      "published": "2026-12-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KavianCoin/status/2136914326732865752"
+      ],
+      "fetched_at": "2026-12-27T07:06:21.934025+00:00",
+      "path": "articles/2026-12-02-author-text-classification-with-an-rnn.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -134652,6 +134852,41 @@
         "tts-audio",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "uberdesigner studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/bogdan239/uberdesigner-studio",
+      "repo": "bogdan239/uberdesigner-studio",
+      "license": "AGPL-3.0",
+      "stars": 184,
+      "language": "JavaScript",
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 980,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン数・所要時間は作者による2026-11-18のOpus 5.5での小規模計測（3サイト、変更15件）で、結果はプロジェクトにより異なる。README記載の数値や手順の独立再現は未確認。READMEにはNode.jsの最低バージョンが記載されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/sumika45379/status/2124652901574557800"
+      ],
+      "fetched_at": "2026-12-27T07:09:01.077955+00:00",
+      "path": "entries/coding-agent/bogdan239-uberdesigner-studio.md",
+      "summary": "サイトの要素をレイヤーとして選び、サイズ・色・フォント・間隔などを調整したり、テキストを編集したり、選択した部品に絞ったコードをClaude Codeへ渡して変更を依頼できる。変更はカードで確認でき、履歴から戻せるとREADMEは説明している。",
+      "purposes": [
+        "coding-agent",
+        "assets"
       ]
     },
     {
@@ -190058,6 +190293,40 @@
       ]
     },
     {
+      "name": "Top-MuseAi-Projects",
+      "genre": "link-inspiration",
+      "url": "https://github.com/MuseAiBot/Top-MuseAi-Projects",
+      "repo": "MuseAiBot/Top-MuseAi-Projects",
+      "stars": 30,
+      "forks": 9,
+      "open_issues": 2,
+      "size_kb": 581,
+      "language": "HTML",
+      "created": "2026-12-01",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/LiamZain43/status/2136657991864844744"
+      ],
+      "fetched_at": "2026-12-27T07:05:14.448616+00:00",
+      "path": "entries/link-inspiration/museaibot-top-museai-projects.md",
+      "summary": "READMEによると、Meta Muse関連の公開GitHubリポジトリを収録した検索可能な静的カタログです。リポジトリ名・説明・言語で検索でき、全件、Git-FED掲載分、alternativesの区分で絞り込めます。READMEは237件の収録と78件のGit-FED掲載を説明しています。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
       "name": "Awesome AI Drama",
       "genre": "link-inspiration",
       "url": "https://github.com/DU8866-nice/awesome-ai-drama",
@@ -193544,6 +193813,30 @@
       "fetched_at": "2026-12-12T00:00:00Z",
       "path": "links/link-service/cal.com-cal.com.md",
       "summary": "個人・チーム向けの予約スケジューリングサービス。投稿者は、複数のツールを組み合わせてリードを取得し、フォローアップして予約へ案内するシステムを提案している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Carbon",
+      "genre": "link-service",
+      "url": "https://carbon.now.sh/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページではFreeを「FREE FOREVER」、Diamondを「$5.00 / month」と表示。保存スニペットはFreeが1,000件、Diamondが無制限。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "エディターの利用にアカウント登録が必須かは公式ページ上で確認できず不明。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/abir35627/status/2124645248274202717"
+      ],
+      "fetched_at": "2026-12-27T07:13:49Z",
+      "path": "links/link-service/carbon.now.sh-carbon.md",
+      "summary": "ソースコードを見栄えのする画像にして共有するWebサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -320420,6 +320713,43 @@
       ]
     },
     {
+      "name": "Awesome Muse AI Skills",
+      "genre": "prompt-other",
+      "url": "https://github.com/AdityaRaj2434/awesome-muse-ai-skills",
+      "repo": "AdityaRaj2434/awesome-muse-ai-skills",
+      "license": "MIT",
+      "stars": 20,
+      "language": "unknown",
+      "created": "2026-10-19",
+      "updated": "2026-12-26",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 269,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの内容はSkill Catalog以降が途中で切れており、投稿文が挙げた3D関連スキルの名称・内容・配布先は確認できない。READMEは掲載項目を「working setupでインストールして使用した」と述べているが、個々のスキルの実用性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/LiamZain43/status/2136657991864844744"
+      ],
+      "fetched_at": "2026-12-27T07:05:10.625768+00:00",
+      "path": "entries/prompt-other/adityaraj2434-awesome-muse-ai-skills.md",
+      "summary": "READMEは、Muse・Claude・ChatGPTなどのAIアシスタント向けに、動画制作、コードレビュー、調査、アプリ管理などの作業を支援する65件のスキルをまとめたコレクションと説明している。投稿文は3Dを含む技能集を紹介しているが、添付READMEの見えている範囲では個別の3D項目は確認できない。",
+      "purposes": [
+        "prompting",
+        "video-gen",
+        "3d-motion",
+        "development"
+      ]
+    },
+    {
       "type": "prompt",
       "name": "ADHD実行機能モード化プロンプト7本（日本語版）",
       "genre": "prompt-other",
@@ -329236,6 +329566,41 @@
       "summary": "READMEによると、HTTPサーバー、ブラウザー内WebGPUビルド、オフラインPython APIを提供するZONOS3-Miniの推論ランタイム。参照音声または登録済み話者の埋め込みを指定して音声を生成するAPIと、音声を段階的に返すストリーミング手順を掲載している。",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Fish Audio for Hermes",
+      "genre": "tts-audio",
+      "url": "https://github.com/fishaudio/fish-audio-hermes",
+      "repo": "fishaudio/fish-audio-hermes",
+      "license": "Apache-2.0",
+      "stars": 366,
+      "language": "Python",
+      "created": "2026-10-05",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 20,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7557,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "新規アカウント向けにs3-pro-freeをfair-use limits内で利用開始できるとの記載がある。具体的な利用上限、継続条件、アカウント登録やAPIキー取得時の追加条件はREADMEに明記されていない。日本語の入出力対応範囲もREADMEからは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131962346880770110"
+      ],
+      "fetched_at": "2026-12-27T07:11:55.361193+00:00",
+      "path": "entries/tts-audio/fishaudio-fish-audio-hermes.md",
+      "summary": "Hermes AgentにFish Audioを接続し、音声合成、音声入力の文字起こし、音声の設計・複製、コミュニティ音声の検索と選択を行うプラグイン。READMEには80以上の言語の音声、感情や話し方の指定、複数話者の会話、音声メモの文字起こし、ライブ音声入力が説明されている。対応言語の個別一覧や日本語対応範囲はRE",
+      "purposes": [
+        "tts-audio",
+        "agent"
       ]
     },
     {
@@ -344884,6 +345249,42 @@
       "purposes": [
         "video-gen",
         "image-gen",
+        "media"
+      ]
+    },
+    {
+      "name": "Muse Video Replica Skill",
+      "genre": "video-gen",
+      "url": "https://github.com/Jasper1277/muse-video-replica",
+      "repo": "Jasper1277/muse-video-replica",
+      "license": "MIT",
+      "stars": 205,
+      "language": "unknown",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 31,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 23,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、対応範囲を10秒前後の少人数動画などに限定し、長い複雑な群舞や大段の普通話口播などを対象外としている。Museの仕様値は変化し得るとREADME自身が述べており、利用前の再確認が必要。README記載の効果・境界・手順は独立実測していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/iskunzhenbai/status/2136542745884021135"
+      ],
+      "fetched_at": "2026-12-27T07:18:34.156992+00:00",
+      "path": "entries/video-gen/jasper1277-muse-video-replica.md",
+      "summary": "参考短動画をffprobe/ffmpegで解析し、画角・長さ・フレームレート・カット点・音声トラックを確認したうえで、構図や座標、動きの指示を整理し、Meta Muse Video向けのI2VまたはT2Vプロンプト案、必要に応じて首帧生成用プロンプト、終検チェックリストを作る手順を提供する。READMEの説明によると、",
+      "purposes": [
+        "video-gen",
+        "prompting",
         "media"
       ]
     },
