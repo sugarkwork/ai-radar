@@ -1,5 +1,5 @@
 {
-  "count": 11238,
+  "count": 11254,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21468,6 +21468,37 @@
       "summary": "READMEによると、AIベースの深度マッピングでPC画面をリアルタイムに3D変換でき、2D動画ファイルの変換にも対応します。出力先としてOpenXR、Half SBS、Full SBS、Top-and-Bottom、アナグリフを挙げています。VR、3Dテレビ、ARグラス、3Dモニター向けの各出力についても説明されてい"
     },
     {
+      "name": "GeomHair",
+      "genre": "3d-motion",
+      "url": "https://github.com/rachmadionl/GeomHair",
+      "repo": "rachmadionl/GeomHair",
+      "license": "unknown",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-06-02",
+      "updated": "2026-06-02",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1033,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、バンドルされたCrestCODEの抽出器は第三者製で、MIT以外の条件が適用される可能性があると記載。実用上の再現性や動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132037824279163309"
+      ],
+      "fetched_at": "2026-12-27T02:17:22.061990+00:00",
+      "path": "entries/3d-motion/rachmadionl-geomhair.md",
+      "summary": "色のない3D頭部スキャンから、ストランド形式の髪型を再構成するパイプラインを提供する。READMEによると、前処理でスキャンの形状・向きの手掛かりを作り、学習済みストランド事前分布と拡散事前分布を使う最適化段階でストランドをフィットする。"
+    },
+    {
       "name": "HY Motion Studio",
       "genre": "3d-motion",
       "url": "https://github.com/wa-ys/HY-Motion-Pipeline",
@@ -23203,6 +23234,37 @@
       "fetched_at": "2026-12-25T22:04:55.693301+00:00",
       "path": "entries/3d-motion/keasyone-nmp.md",
       "summary": "3D関節軌道（motion paths）を操作し、回転を直接指定せずに全身のポーズ列を生成する。READMEによると、Motion Generatorがポーズを合成し、Constraint Imposerが指定した手足などのエンドエフェクターに補正を適用する。README記載の実行環境はRTX 3070とi5-1360"
+    },
+    {
+      "name": "Rigel3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/nchatzis/Rigel3D",
+      "repo": "nchatzis/Rigel3D",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-11-30",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 35680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには詳細なセットアップ手順、サンプル素材、パイプライン説明が未整備と記載されている。README記載の実行条件はLinux、Python 3.10、PyTorch 2.4.0、CUDA 11.8、24 GB以上のNVIDIA GPU。論文・投稿の性能や動作は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132052912331211066"
+      ],
+      "fetched_at": "2026-12-27T02:05:23.669613+00:00",
+      "path": "entries/3d-motion/nchatzis-rigel3d.md",
+      "summary": "単一画像からテクスチャ付きメッシュ、スケルトン、スキニングウェイト、関節ごとの意味ラベルを生成し、リグ付き.glbまたは.fbxに出力する推論コード。関節ラベルを指定リストに置き換える、ラベル付けを省略する、メッシュを簡略化する、テクスチャ解像度を設定するオプションがある。"
     },
     {
       "name": "SOG Gaussian Splat I/O for Blender",
@@ -26106,6 +26168,30 @@
       "fetched_at": "2026-12-26T22:59:52.655750+00:00",
       "path": "entries/3d-motion/niopeng-rigpapr.md",
       "summary": "静的なPAPR点群の再構成と、固定カメラで撮影またはI2Vモデルで生成した動作動画から、スケルトンとスキニングを持つ再ポーズ可能な3Dアセットを推定します。READMEによると、動画と相対単眼深度で各フレームの関節回転を推定し、続いて2D点追跡を使ってスキニングウェイトとポーズ補正を調整します。推定後は新しい視点からレ"
+    },
+    {
+      "name": "Rigel3D",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/nchatzis/Rigel3D",
+      "model": "nchatzis/Rigel3D",
+      "license": "MIT（コード。モデル重みへの適用は不明）",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceのモデルページにはモデルカードがなく、重みの利用ライセンスは確認できない。GitHubのMIT LICENSEが対象とするのはsoftware and associated documentation filesで、モデル重みへの適用は明記されていない。README記載のテスト環境はLinux、Python 3.10、PyTorch 2.4.0、CUDA 11.8、NVIDIA GPU（VRAM 24 GB以上）。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132052912331211066"
+      ],
+      "fetched_at": "2026-12-27T02:05:41Z",
+      "path": "models/3d-motion/nchatzis-rigel3d.md",
+      "summary": "単一画像からテクスチャ付き3Dメッシュ、スケルトン、スキニングウェイト、関節ラベルを生成し、リグ付きGLBまたはFBXとして出力する。--labels で関節名の語彙を指定できる。公式プロジェクトページには生成アセットへのMixamoモーションのリターゲット例がある。"
     },
     {
       "name": "RoMo Hands",
@@ -63343,6 +63429,24 @@
       "path": "articles/2026-12-17-author-gpt-6.3-astra.md"
     },
     {
+      "name": "GPT-6.3 Astraのプラン別タスク単価比較",
+      "genre": "article",
+      "url": "https://x.com/AdamHoltererer/status/2131517223546114160",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "26.69¢から13.35¢への低下や100ドルから200ドルで単価が変わらないという数値は投稿者の推定として記載されており、今回確認した一次資料では計算条件や元データを確認できていない。利用枠を使い切れない場合には単価比較が当てはまらない点も投稿者自身が指摘している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132041591858901326"
+      ],
+      "fetched_at": "2026-12-27T02:06:58.591097+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-c278f6696834fd71.md"
+    },
+    {
       "name": "GPT-6.3 Astraの音声・動画を使った5種のマルチモーダル活用例",
       "genre": "article",
       "url": "https://x.com/i/article/2132994820260159488",
@@ -92385,6 +92489,24 @@
       "path": "articles/2026-12-26-author-c13d3fa1-94b2a17cda.md"
     },
     {
+      "name": "카카오 Kanana-2-o-1.3b 개발기: 온디바이스 옴니モーダルモデルの学習・推論最適化",
+      "genre": "article",
+      "url": "https://tech.kakao.com/posts/853",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的な実行手順の再現性や、記載された効果の独立検証は確認していない。性能・効果の記述は記事著者による報告として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132038731947184598"
+      ],
+      "fetched_at": "2026-12-27T02:07:35.288046+00:00",
+      "path": "articles/2026-12-11-author-kanana-2-o-1.3b.md"
+    },
+    {
       "name": "ＤＮホールディングス株式会社×ちょる子氏対談動画文字起こし（2026年12月25日公開）（3）",
       "genre": "article",
       "url": "https://www.47news.jp/15431344.html",
@@ -103895,6 +104017,37 @@
       "summary": "READMEでは、Claude Codeを自分のLinuxサーバーで動かし、セッションやコンテキストを集約して、Windows・macOS・Linuxの端末を実行先として接続する構成を説明しています。端末側からWSS暗号化トンネルを張り、Claude Codeが端末上のプロジェクトでファイル操作やコマンド実行を行います"
     },
     {
+      "name": "YouTube Research Skills for AI Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/TubeLabHQ/youtube-research-skills",
+      "repo": "TubeLabHQ/youtube-research-skills",
+      "license": "MIT",
+      "stars": 1845,
+      "language": "JavaScript",
+      "created": "2026-11-04",
+      "updated": "2026-12-16",
+      "forks": 220,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 48,
+      "size_kb": 2576,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README says some skills require TubeLab’s paid plan for best results and that searches and niche analyses cost credits. Exact plan requirements and credit costs are not specified here. The stated capabilities and results have not been independently verified.",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124465468299677851"
+      ],
+      "fetched_at": "2026-12-27T02:15:05.656738+00:00",
+      "path": "entries/coding-agent/tubelabhq-youtube-research-skills.md",
+      "summary": "READMEによると、ニッチ調査、トレンド分析、動画構成分析、タイトル・サムネイル案、チャンネル分析、収益化リスク確認、スポンサー候補探しなどのYouTube研究ワークフローをAIエージェントから利用できます。READMEは、数値はツール応答に基づき、調査結果にはチャンネルや動画の情報を付けると説明しています。これらの"
+    },
+    {
       "name": "MEX",
       "genre": "coding-agent",
       "url": "https://github.com/mex-memory/mex",
@@ -104172,6 +104325,37 @@
       "fetched_at": "2026-12-25T06:23:41.306398+00:00",
       "path": "entries/coding-agent/abdiraimov-otabek-dashboard-design-skill.md",
       "summary": "分析・売上・運用・管理画面の指標選定、レイアウト提案、コンポーネントと状態の実装、スクリーンショットによる確認をエージェントに指示する。READMEでは8種類のレイアウトと10種類の用途別手順を紹介している。固定サンプルデータを使ったHTML例も掲載されている。"
+    },
+    {
+      "name": "skill-distill",
+      "genre": "coding-agent",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "repo": "sybil-solutions/skill-distill",
+      "license": "MIT",
+      "stars": 1673,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 171,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 25,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではpiとopencodeのアダプターは未テストとされ、opencodeのJSONログにはextract_session.pyのパーサーがまだないと記載。Claude Codeアダプターは作成済みだが、オープンモデルにはAnthropic互換サーバーのANTHROPIC_BASE_URLが必要とされる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124465468299677851"
+      ],
+      "fetched_at": "2026-12-27T02:15:00.193178+00:00",
+      "path": "entries/coding-agent/sybil-solutions-skill-distill.md",
+      "summary": "READMEによると、Claude CodeまたはCodexを教師役として、良い結果が得られたセッションから学生エージェント向けの再利用可能なスキルを作る。学生を新しい開始状態で実行し、参照結果と比較して最初の誤りを見つけ、スキルを修正する。各バージョンを3回試行し、最終的な採用は利用者が結果を確認して判断する。"
     },
     {
       "name": "Crabbox",
@@ -111530,6 +111714,37 @@
       "summary": "公式READMEによると、自然言語でテストの前提条件・操作・検証を記述し、AIとAppium 2でAndroid/iOSの実機およびHybrid H5、PlaywrightでWeb UIのテストを実行できます。READMEでは、成功した手動の単一ケース実行からpytest用のAppiumまたはPlaywrightスクリ"
     },
     {
+      "name": "gridlines",
+      "genre": "coding-agent",
+      "url": "https://github.com/pritamux/gridlines",
+      "repo": "pritamux/gridlines",
+      "license": "MIT",
+      "stars": 293,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 1969,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124465468299677851"
+      ],
+      "fetched_at": "2026-12-27T02:15:26.151234+00:00",
+      "path": "entries/coding-agent/pritamux-gridlines.md",
+      "summary": "ページ上のテキスト、アイコン、コントロールの端を測定してガイド線を描き、サイドバー、ツールバー、パネル、メニュー、テーブルなどで線から外れた項目を一覧化する。監査スクリプトはヘッドレスChromiumでページを読み込み、ガイド付きの2倍解像度キャプチャとJSONレポートを保存する。READMEでは、検出結果をもとに余白"
+    },
+    {
       "name": "Sculptor",
       "genre": "coding-agent",
       "url": "https://github.com/imbue-ai/sculptor",
@@ -114679,6 +114894,37 @@
       "summary": "AIエージェントがゲーム用効果音をセット全体として設計し、各音をアタック、ボディ、低音、テールなどのレイヤーに分けて編集するためのAgent Skill。合成音、フィールド録音、手持ちの音声ファイルを素材にできる。バリエーションやループを作成し、音量を揃えて書き出す。試聴ページでは各音やバリエーション、ループ、ゲーム音"
     },
     {
+      "name": "SIMULAB",
+      "genre": "coding-agent",
+      "url": "https://github.com/ecapri-dev/simulab-skill",
+      "repo": "ecapri-dev/simulab-skill",
+      "license": "MIT",
+      "stars": 117,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-11-24",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2530,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果や出力品質は作者のREADME上の説明であり、独立した実機検証は確認していない。READMEでは動画出力にffmpegが必要とされるが、その他の出力条件の詳細はここに添付された情報だけでは確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124465468299677851"
+      ],
+      "fetched_at": "2026-12-27T02:15:11.232187+00:00",
+      "path": "entries/coding-agent/ecapri-dev-simulab-skill.md",
+      "summary": "Claude Code向けスキル。アイデアから、章ごとに説明し、利用者がパラメーターを操作できるインタラクティブな3D実験室のHTMLページを作る方法を案内する。READMEには、実際の機械を扱うポスターモード、作例、ビルド例も掲載されている。作者は同じコードから音声付き60 fps動画を出力できると説明しているが、独"
+    },
+    {
       "name": "OpenMemory",
       "genre": "coding-agent",
       "url": "https://github.com/mem0ai/openmemory",
@@ -116260,6 +116506,37 @@
       "fetched_at": "2026-12-21T03:57:24.358944+00:00",
       "path": "entries/coding-agent/proflead-codex-agents-library.md",
       "summary": "READMEによると、ソフトウェア開発、レビュー、計画、デザイン、DevOps、デバッグ、Bufferのコンテンツ運用向けに、36種類のプロジェクト単位のカスタムサブエージェントを提供する。オーケストレーション、各言語の開発、テスト、セキュリティ監査などの役割が掲載されている。"
+    },
+    {
+      "name": "vibe-preflight",
+      "genre": "coding-agent",
+      "url": "https://github.com/globalmpc/vibe-preflight",
+      "repo": "globalmpc/vibe-preflight",
+      "license": "MIT",
+      "stars": 75,
+      "language": "JavaScript",
+      "created": "2026-11-05",
+      "updated": "2026-11-20",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1591,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると監査はファイルの読み取りのみで、アプリや稼働中のサーバー、エンドポイントは検査しない。ホスティング管理画面だけにある設定は質問として扱われる。AIによる指摘には人による確認が必要で、機微情報や金銭を扱うアプリの専門的なセキュリティレビューの代替ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124465468299677851"
+      ],
+      "fetched_at": "2026-12-27T02:15:26.872105+00:00",
+      "path": "entries/coding-agent/globalmpc-vibe-preflight.md",
+      "summary": "アプリのコードを読み、セキュリティ、依存パッケージ、コスト・濫用リスク、未完成コード、デプロイ準備、Docker/Podman、主要ホスティングサービス、Dockerfile/Containerfile、Claude Codeのエージェント設定をチェックする。結果を利用者向けの report.md と修正用の技術詳細 "
     },
     {
       "name": "animated-svg",
@@ -154037,6 +154314,35 @@
       "summary": "分野ごとに整理された公開データセットの情報源を探せる。READMEには各データセットの名称、概要、参照先が掲載されている。"
     },
     {
+      "name": "Google Material Design Icons",
+      "genre": "link-asset",
+      "url": "https://github.com/google/material-design-icons",
+      "repo": "google/material-design-icons",
+      "license": "Apache-2.0",
+      "stars": 54589,
+      "language": "unknown",
+      "created": "2014-10-08",
+      "updated": "2026-10-23",
+      "forks": 9736,
+      "open_issues": 432,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 5170545,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132178640951493102"
+      ],
+      "fetched_at": "2026-12-27T02:13:35.310416+00:00",
+      "path": "entries/link-asset/google-material-design-icons.md",
+      "summary": "GoogleのMaterial Symbols（現行セット）とMaterial Icons（クラシックセット）のアイコン素材を利用できます。READMEによると、SymbolsにはOutlined・Rounded・Sharpの可変フォントがあり、CSSなどで光学サイズ・ウェイト・グレード・塗りつぶしの軸を調整できます。"
+    },
+    {
       "name": "经济学人、纽约客等英语外刊杂志下载",
       "genre": "link-asset",
       "url": "https://github.com/hehonghui/awesome-english-ebooks",
@@ -162684,6 +162990,27 @@
       "fetched_at": "2026-11-26T05:41:17+00:00",
       "path": "links/link-service/alternativeto.net-alternativeto.md",
       "summary": "利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。"
+    },
+    {
+      "name": "Amazon Quick",
+      "genre": "link-service",
+      "url": "https://aws.amazon.com/cn/quick/",
+      "pricing": "freemium",
+      "pricing_detail": "個人・チーム向け無料プランは0 USD/ユーザー/月。Plusは年払い20 USD/月または月払い25 USD/月、Maxは年払い100 USD/月または月払い125 USD/月。公式ページ掲載時点の料金。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AWS公式ページではClaudeモデルの搭載およびMuseとの接続を確認できません。機能として紹介する根拠は未確認です。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2124469594945470554"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/link-service/aws.amazon.com-amazon-quick.md",
+      "summary": "AWS Quickは、仕事向けのAIアシスタント／ワークスペースとして、質問への回答、調査、業務ツールとの連携、作業の自動化を提供するとAWSが説明しています。"
     },
     {
       "name": "Angelo",
@@ -192454,6 +192781,37 @@
       "summary": "READMEでは、WiFi Channel State Information (CSI) を使い、在室・移動、呼吸・心拍、活動、睡眠などをセンシングするプラットフォームと説明されています。ESP32センサー、Home Assistant向けMQTT連携、Apple Home向けブリッジなども案内されています。これらは"
     },
     {
+      "name": "Ant Design",
+      "genre": "other",
+      "url": "https://github.com/ant-design/ant-design",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは国際化を「数十言語」と説明していますが、対応言語の一覧や日本語対応の明記は確認できません。個別コンポーネントの詳細な仕様は公式ドキュメントを参照してください。",
+      "repo": "ant-design/ant-design",
+      "stars": 100783,
+      "forks": 54632,
+      "open_issues": 1227,
+      "size_kb": 283430,
+      "language": "TypeScript",
+      "created": "2015-04-24",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/naka_1717/status/2136756408280654033"
+      ],
+      "fetched_at": "2026-12-27T02:18:19.932634+00:00",
+      "path": "entries/other/ant-design-ant-design.md",
+      "summary": "React向けの高品質なUIコンポーネントを利用できる。READMEは、Webアプリ向けのエンタープライズ級UI、TypeScriptによる型、CSS-in-JSを使ったテーマカスタマイズ、国際化サポートを挙げている。"
+    },
+    {
       "name": "Ghidra",
       "genre": "other",
       "url": "https://github.com/NationalSecurityAgency/ghidra",
@@ -193829,6 +194187,37 @@
       "fetched_at": "2026-12-21T08:07:26.941697+00:00",
       "path": "entries/other/commaai-openpilot.md",
       "summary": "作者によると、325以上の対応車種の運転支援システムを拡張する。自動運転の保証はない。"
+    },
+    {
+      "name": "Scrapy",
+      "genre": "other",
+      "url": "https://github.com/scrapy/scrapy",
+      "repo": "scrapy/scrapy",
+      "license": "BSD-3-Clause",
+      "stars": 66043,
+      "language": "Python",
+      "created": "2010-02-22",
+      "updated": "2026-12-26",
+      "forks": 12256,
+      "open_issues": 180,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 34064,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2136897583884783944"
+      ],
+      "fetched_at": "2026-12-27T02:16:36.691655+00:00",
+      "path": "entries/other/scrapy-scrapy.md",
+      "summary": "Webサイトから構造化データを抽出するためのフレームワーク。"
     },
     {
       "name": "MiniMind",
@@ -200041,6 +200430,35 @@
       "fetched_at": "2026-12-24T15:43:08.112148+00:00",
       "path": "entries/other/beekeeper-studio-beekeeper-studio.md",
       "summary": "SQLクエリエディターとデータベース管理機能を提供。READMEにはSQL補完・シンタックスハイライト、タブ、テーブルデータのソートとフィルター、クエリ保存・実行履歴、インポート／エクスポート、バックアップ／復元、JSON表示が記載されています。対応データベースはREADMEの一覧に記載され、コミュニティ版と有料版で利"
+    },
+    {
+      "name": "Heroicons",
+      "genre": "other",
+      "url": "https://github.com/tailwindlabs/heroicons",
+      "repo": "tailwindlabs/heroicons",
+      "license": "MIT",
+      "stars": 23975,
+      "language": "JavaScript",
+      "created": "2020-02-24",
+      "updated": "2026-05-12",
+      "forks": 1313,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2628,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/naka_1717/status/2136756408280654033"
+      ],
+      "fetched_at": "2026-12-27T02:18:59.451200+00:00",
+      "path": "entries/other/tailwindlabs-heroicons.md",
+      "summary": "Tailwind CSSの作者によるSVGアイコン集。基本のSVG素材に加え、ReactとVueのライブラリが用意されている。"
     },
     {
       "name": "CodexBar",
@@ -247011,6 +247429,37 @@
       "fetched_at": "2026-12-23T03:14:24.213452+00:00",
       "path": "entries/other/morishuz-delaunay32.md",
       "summary": "符号付き32-bit整数座標の2D点群を三角形分割するC++17ライブラリ。制約線分や穴を含むポリゴン領域を扱い、出力三角形には元入力のインデックスが含まれる。READMEは整数入力に対するexact predicates、逐次・共有メモリ並列実行、決定的出力を機能として説明している。浮動小数点入力は別途quantiz"
+    },
+    {
+      "name": "Open NVHS Bridge",
+      "genre": "other",
+      "url": "https://github.com/xrosslink-labs/Open-NVHS-Bridge",
+      "repo": "xrosslink-labs/Open-NVHS-Bridge",
+      "license": "CERN-OHL-S-2.0",
+      "stars": 198,
+      "language": "unknown",
+      "created": "2026-12-10",
+      "updated": "2026-12-26",
+      "forks": 23,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 13163,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADMEに記載されたシミュレーション結果で、独立した実機測定としては確認していない。RTX 3090、RTX A5000、RTX A6000への対応はREADMEでも理論上としている。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2132042886166487363"
+      ],
+      "fetched_at": "2026-12-27T02:16:27.848574+00:00",
+      "path": "entries/other/xrosslink-labs-open-nvhs-bridge.md",
+      "summary": "A100 PCIe向けの2スロットNVLink 3.0ブリッジを自作するための設計ファイルを提供。READMEにはEasyEDA Proプロジェクト、回路図PDF、Gerber、BOM、実装用データ、STEPモデルが挙げられている。A100ではブリッジ1個あたり片方向100 GB/s、3個でカード間片方向600 GB/"
     },
     {
       "name": "Scalable Vector Shapes 2D",
