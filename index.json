@@ -1,5 +1,5 @@
 {
-  "count": 11309,
+  "count": 11329,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1548,6 +1548,41 @@
         "3d-motion",
         "assets",
         "graphics"
+      ]
+    },
+    {
+      "name": "MMPose",
+      "genre": "3d-motion",
+      "url": "https://github.com/open-mmlab/mmpose",
+      "repo": "open-mmlab/mmpose",
+      "license": "Apache-2.0",
+      "stars": 8146,
+      "language": "Python",
+      "created": "2020-07-08",
+      "updated": "2026-12-22",
+      "forks": 1555,
+      "open_issues": 345,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 56136,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは姿勢推定・3D人体メッシュ復元などを説明しているが、投稿にある「motion tracking」や会話型AIとの組み合わせについて、このREADMEでは具体的な手順や検証を確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136850020859080941"
+      ],
+      "fetched_at": "2026-12-27T03:14:03.439697+00:00",
+      "path": "entries/3d-motion/open-mmlab-mmpose.md",
+      "summary": "OpenMMLabのREADMEによると、MMPoseはPyTorchベースの姿勢推定ツールボックスで、2D複数人の人体姿勢推定、手の姿勢推定、顔ランドマーク検出、133キーポイントの全身姿勢推定、3D人体メッシュ復元、ファッションランドマーク検出、動物の姿勢推定などを扱う。複数の学習済みモデルやデータセットに対応する",
+      "purposes": [
+        "3d-motion",
+        "training"
       ]
     },
     {
@@ -7028,6 +7063,41 @@
       "summary": "WebGL2でLivLiv/VRM/PNGtuberを共通APIで再生し、音声リップシンクやMediaPipe顔追従、OBS向けiframeを案内するプレイヤー。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "HumanML3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/EricGuo5513/HumanML3D",
+      "repo": "EricGuo5513/HumanML3D",
+      "license": "MIT",
+      "stars": 1590,
+      "language": "Python",
+      "created": "2022-02-26",
+      "updated": "2024-08-18",
+      "forks": 144,
+      "open_issues": 112,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 136025,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README says AMASS data cannot be redistributed and must be obtained through its own distribution process. It links KIT-ML files but does not state their licensing or reuse terms. The repository's MIT license does not establish the dataset's usage rights.",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136850020859080941"
+      ],
+      "fetched_at": "2026-12-27T03:13:52.974916+00:00",
+      "path": "entries/3d-motion/ericguo5513-humanml3d.md",
+      "summary": "READMEではHumanML3Dを、文章による説明が付いた3D人体動作データセットとして紹介しています。歩行・ジャンプなどの日常動作、スポーツ、アクロバット、ダンスを含むと説明されています。データには22関節のSMPL骨格に沿った動作位置・特徴量・テキスト説明などが含まれます。KIT-MLも関連データとして扱い、同じ",
+      "purposes": [
+        "3d-motion",
+        "training"
       ]
     },
     {
@@ -50821,6 +50891,40 @@
       ]
     },
     {
+      "name": "Pi Bot Roles",
+      "genre": "agent-framework",
+      "url": "https://github.com/pibotspace/pibot-roles",
+      "repo": "pibotspace/pibot-roles",
+      "license": "Apache-2.0",
+      "stars": 65,
+      "language": "TypeScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-16",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 391,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "候補投稿の主な説明対象はPi Bot本体だが、このリポジトリが配布するのは公式の役割とグループテンプレート。Pi Bot本体の機能・対応OS・プライバシーや権限動作は、このREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2124503427212611691"
+      ],
+      "fetched_at": "2026-12-27T03:09:55.256077+00:00",
+      "path": "entries/agent-framework/pibotspace-pibot-roles.md",
+      "summary": "Pi Botで使うBot役割とグループテンプレートを提供する。役割パッケージにはBotの名前、ペルソナ、作業規範、権限、クイックプロンプト、スキルが含まれる。グループテンプレートにはメンバー、コーディネーター、告知設定、各Botとそのスキルが含まれる。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "unstoppable-grokbot",
       "genre": "agent-framework",
       "url": "https://github.com/chuplung/unstoppable-grokbot",
@@ -55985,6 +56089,28 @@
       "purposes": [
         "agent-framework",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Pi Bot",
+      "genre": "agent-framework",
+      "url": "https://pibot.space/",
+      "pricing": "free",
+      "pricing_detail": "アプリはApache-2.0のオープンソースとして公開。モデルプロバイダーの料金・アカウント条件は各プロバイダーに依存。",
+      "signup_required": "不明",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2124503427212611691"
+      ],
+      "fetched_at": "2026-12-27T03:10:31Z",
+      "path": "links/agent-framework/pibot.space-pi-bot.md",
+      "summary": "自分のコンピューター上で複数のAI Botを作成・運用し、個別またはグループの会話でタスクを分担させるデスクトップアプリ。公式資料ではmacOS、Windows、Linuxに対応し、Androidアプリも案内されている。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -72940,6 +73066,27 @@
       ]
     },
     {
+      "name": "GPT-6.3 Astraで音源から練習用譜面を作成した事例",
+      "genre": "article",
+      "url": "https://x.com/vibe_walking/status/2131577170078343563",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "譜面の正確さは独立検証されていない。投稿への返信では、オルガンの採譜は完全には正しくないとの指摘がある。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2132015170721665125"
+      ],
+      "fetched_at": "2026-12-27T03:16:48.412326+00:00",
+      "path": "articles/2026-12-12-author-gpt-6.3-astra.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "GPT-6.3 Astraによる細断書類の再構成デモ",
       "genre": "article",
       "url": "https://x.com/thijs/status/2132926162313920640",
@@ -85252,6 +85399,29 @@
       ]
     },
     {
+      "name": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.37744",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値と手法の効果は論文著者の報告で、ここでは独立に再現・検証していない。Stage 2は決定的検証器に依存し、オープンエンドのプロンプトでは通常の共同蒸留に戻ると論文は説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136773269835440637"
+      ],
+      "fetched_at": "2026-12-27T03:05:04.763627+00:00",
+      "path": "articles/2026-12-22-author-nested-moe-learning-a-model-family-across-memory-budgets-from-one-pretrained-moe.md",
+      "purposes": [
+        "model-design",
+        "training",
+        "hardware"
+      ]
+    },
+    {
       "name": "Network System Forecasting Despite Topology Perturbation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.36648",
@@ -88148,6 +88318,28 @@
       "path": "articles/2026-12-12-dagny-taggart-posthog-s-breach-public-code.md",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Posterior Matching Distillation (PMD)",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26629",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FIDおよび品質指標は論文著者による実験報告であり、独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124489024249221257"
+      ],
+      "fetched_at": "2026-12-27T03:17:12.869899+00:00",
+      "path": "articles/2026-11-19-author-posterior-matching-distillation-pmd.md",
+      "purposes": [
+        "training",
+        "model-design"
       ]
     },
     {
@@ -102421,6 +102613,28 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "ローカル学習向けの高密度な知識データ候補と保存方法の議論",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yu310v/best_compact_highsignal_knowledge_dumps_to/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コメントにあるデータの品質評価、容量見積もり、取得方法や利用条件はこのスレッド内の投稿者による記述であり、独立確認されていない。ABCDの公式READMEは対話データと実行手順を説明しているが、スレッド全体の推奨を裏付ける資料ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136990200169414750"
+      ],
+      "fetched_at": "2026-12-27T03:05:46.897995+00:00",
+      "path": "articles/2026-12-26-author-c1a5a1d6.md",
+      "purposes": [
+        "training",
+        "learning"
       ]
     },
     {
@@ -149446,6 +149660,40 @@
       ]
     },
     {
+      "name": "Grafana k6",
+      "genre": "eval",
+      "url": "https://github.com/grafana/k6",
+      "repo": "grafana/k6",
+      "license": "AGPL-3.0",
+      "stars": 32627,
+      "language": "Go",
+      "created": "2016-03-21",
+      "updated": "2026-12-26",
+      "forks": 1790,
+      "open_issues": 756,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 89830,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136865371554754908"
+      ],
+      "fetched_at": "2026-12-27T03:12:33.832957+00:00",
+      "path": "entries/eval/grafana-k6.md",
+      "summary": "スクリプトで負荷テストを作成・実行できる。READMEではHTTP、WebSockets、gRPC、Browserなどのプロトコル対応、仮想ユーザー数などの負荷設定、しきい値による検査、結果の出力を案内している。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Lighthouse",
       "genre": "eval",
       "url": "https://github.com/GoogleChrome/lighthouse",
@@ -149476,6 +149724,41 @@
       "purposes": [
         "eval",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Locust",
+      "genre": "eval",
+      "url": "https://github.com/locustio/locust",
+      "repo": "locustio/locust",
+      "license": "MIT",
+      "stars": 28376,
+      "language": "Python",
+      "created": "2011-02-17",
+      "updated": "2026-12-26",
+      "forks": 3322,
+      "open_issues": 51,
+      "commits_30d": 76,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 41053,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136865371554754908"
+      ],
+      "fetched_at": "2026-12-27T03:13:08.392361+00:00",
+      "path": "entries/eval/locustio-locust.md",
+      "summary": "PythonコードでHTTPやその他のプロトコル向けの負荷テストを定義・実行できる。コマンドラインまたはWeb UIから実行でき、スループット、応答時間、エラーをリアルタイム表示または後で分析するために出力できる。分散実行にも対応するとREADMEに記載されている。",
+      "purposes": [
+        "eval",
+        "web-ui"
       ]
     },
     {
@@ -150440,6 +150723,41 @@
       ]
     },
     {
+      "name": "Schemathesis",
+      "genre": "eval",
+      "url": "https://github.com/schemathesis/schemathesis",
+      "repo": "schemathesis/schemathesis",
+      "license": "MIT",
+      "stars": 3939,
+      "language": "Python",
+      "created": "2019-08-19",
+      "updated": "2026-12-27",
+      "forks": 253,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 147641,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実リクエストがデータを作成・変更・削除すると記載し、本番環境ではなく開発またはステージング環境を使うよう案内しています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136865371554754908"
+      ],
+      "fetched_at": "2026-12-27T03:19:30.984111+00:00",
+      "path": "entries/eval/schemathesis-schemathesis.md",
+      "summary": "READMEによると、OpenAPI、GraphQL、gRPC、SOAP APIのスキーマからテスト入力を生成し、サーバー応答に適応させ、操作を連鎖させたワークフローをテストできます。CLI、Pythonテスト、CI/CDでの利用例も掲載されています。",
+      "purposes": [
+        "eval",
+        "ops"
+      ]
+    },
+    {
       "name": "LLM-as-a-Verifier",
       "genre": "eval",
       "url": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
@@ -150615,6 +150933,42 @@
       "purposes": [
         "eval",
         "development"
+      ]
+    },
+    {
+      "name": "Testcontainers Python",
+      "genre": "eval",
+      "url": "https://github.com/testcontainers/testcontainers-python",
+      "repo": "testcontainers/testcontainers-python",
+      "license": "Apache-2.0",
+      "stars": 2354,
+      "language": "Python",
+      "created": "2017-03-22",
+      "updated": "2026-12-23",
+      "forks": 414,
+      "open_issues": 210,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 6849,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行にはDocker環境が必要だが、README本文ではDockerの具体的なバージョンや対応OSを確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136865371554754908"
+      ],
+      "fetched_at": "2026-12-27T03:19:18.966638+00:00",
+      "path": "entries/eval/testcontainers-testcontainers-python.md",
+      "summary": "Dockerコンテナを機能テストおよび統合テストで利用する。READMEの例ではPostgreSQL 16コンテナを起動し、SQLAlchemy互換の接続URLを取得してデータベースへ接続する。",
+      "purposes": [
+        "eval",
+        "ops",
+        "data"
       ]
     },
     {
@@ -151863,6 +152217,41 @@
       "purposes": [
         "eval",
         "vision"
+      ]
+    },
+    {
+      "name": "Action-Based Conversations Dataset (ABCD)",
+      "genre": "eval",
+      "url": "https://github.com/asappresearch/abcd",
+      "repo": "asappresearch/abcd",
+      "license": "MIT",
+      "stars": 96,
+      "language": "Python",
+      "created": "2021-03-30",
+      "updated": "2022-01-26",
+      "forks": 32,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 74377,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136990200169414750"
+      ],
+      "fetched_at": "2026-12-27T03:05:49.226478+00:00",
+      "path": "entries/eval/asappresearch-abcd.md",
+      "summary": "ABCDデータセットを使い、Action State Tracking（AST）とCascading Dialogue Success（CDS）の学習・評価を行う手順がREADMEにあります。タスク指向対話のインテント分類、次の行動選択、行動予測、値の補完、発話ランキングに関するデータを含みます。",
+      "purposes": [
+        "eval",
+        "training"
       ]
     },
     {
@@ -203621,6 +204010,43 @@
       ]
     },
     {
+      "name": "MNN",
+      "genre": "model-serving",
+      "url": "https://github.com/alibaba/MNN",
+      "repo": "alibaba/MNN",
+      "license": "Apache-2.0",
+      "stars": 16858,
+      "language": "C++",
+      "created": "2019-04-15",
+      "updated": "2026-12-25",
+      "forks": 2598,
+      "open_issues": 239,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 374826,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル実行時の通信・プライバシー特性は、このREADMEの記載からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136887517425352905"
+      ],
+      "fetched_at": "2026-12-27T03:17:30.266912+00:00",
+      "path": "entries/model-serving/alibaba-mnn.md",
+      "summary": "深層学習モデルの推論と学習に対応する軽量フレームワーク。READMEでは、MNN-LLMをLLMのローカル実行用ランタイム、MNN-DiffusionをStable Diffusionモデルのローカル実行用ランタイムとして案内している。",
+      "purposes": [
+        "model-serving",
+        "image-gen",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Transformers.js",
       "genre": "model-serving",
       "url": "https://github.com/huggingface/transformers.js",
@@ -227457,6 +227883,40 @@
       ]
     },
     {
+      "name": "xyflow",
+      "genre": "other",
+      "url": "https://github.com/xyflow/xyflow",
+      "repo": "xyflow/xyflow",
+      "license": "MIT",
+      "stars": 39499,
+      "language": "TypeScript",
+      "created": "2019-07-15",
+      "updated": "2026-12-23",
+      "forks": 2641,
+      "open_issues": 137,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48010,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136968299900706918"
+      ],
+      "fetched_at": "2026-12-27T03:15:24.850436+00:00",
+      "path": "entries/other/xyflow-xyflow.md",
+      "summary": "React Flow、Svelte Flow、Vue Flowを使い、ノードベースのUIを構築できる。READMEは、ノードとエッジの表示・操作に加え、MiniMap、Controls、Backgroundなどの部品を含む基本例を掲載している。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "LangExtract",
       "genre": "other",
       "url": "https://github.com/google/langextract",
@@ -231448,6 +231908,40 @@
       "summary": "OxcはJavaScriptとTypeScript向けのRust製ツール群です。READMEでは、Oxlintによるlint、Oxfmtによるformatのほか、パース、TypeScript・JSX・現代的なJavaScriptの変換、本番ビルド向けminify、モジュール解決を案内しています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Node-RED",
+      "genre": "other",
+      "url": "https://github.com/node-red/node-red",
+      "repo": "node-red/node-red",
+      "license": "Apache-2.0",
+      "stars": 24033,
+      "language": "JavaScript",
+      "created": "2013-09-05",
+      "updated": "2026-12-23",
+      "forks": 4004,
+      "open_issues": 382,
+      "commits_30d": 56,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 74393,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136953200473256131"
+      ],
+      "fetched_at": "2026-12-27T03:08:28.157706+00:00",
+      "path": "entries/other/node-red-node-red.md",
+      "summary": "イベント駆動アプリケーションをローコードで構築できる。公式READMEはノード、フロー、コレクションのライブラリを案内している。",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -244159,6 +244653,40 @@
       ]
     },
     {
+      "name": "Chaos Mesh",
+      "genre": "other",
+      "url": "https://github.com/chaos-mesh/chaos-mesh",
+      "repo": "chaos-mesh/chaos-mesh",
+      "license": "Apache-2.0",
+      "stars": 8028,
+      "language": "Go",
+      "created": "2019-09-04",
+      "updated": "2026-12-26",
+      "forks": 1072,
+      "open_issues": 383,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 78257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136865371554754908"
+      ],
+      "fetched_at": "2026-12-27T03:19:37.942521+00:00",
+      "path": "entries/other/chaos-mesh-chaos-mesh.md",
+      "summary": "Kubernetesのワークロード、基盤、クラウドサービス、アプリケーションに対して、カスタムリソースで制御された障害注入を定義・実行・観察できる。READMEはPod、network、DNS、HTTP、I/O、time、stress、kernel、block device、JVM、物理マシン、AWS、Azure、GC",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "Stride",
       "genre": "other",
       "url": "https://github.com/stride3d/stride",
@@ -245915,6 +246443,41 @@
       "purposes": [
         "development",
         "ops"
+      ]
+    },
+    {
+      "name": "OpenShot Video Editor",
+      "genre": "other",
+      "url": "https://github.com/OpenShot/openshot-qt",
+      "repo": "OpenShot/openshot-qt",
+      "license": "unknown",
+      "stars": 6985,
+      "language": "Python",
+      "created": "2015-06-01",
+      "updated": "2026-12-27",
+      "forks": 891,
+      "open_issues": 339,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 804450,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136962511790580037"
+      ],
+      "fetched_at": "2026-12-27T03:18:54.348807+00:00",
+      "path": "entries/other/openshot-openshot-qt.md",
+      "summary": "Linux、Mac、Windows向けの動画編集ソフトです。READMEには、複数形式の読み込み・書き出し、トリミングやカット、トラック編集、トランジション、キーフレームアニメーション、タイトル作成、音声編集、エフェクトなどが挙げられています。",
+      "purposes": [
+        "video-gen",
+        "animation"
       ]
     },
     {
@@ -344891,6 +345454,34 @@
       ]
     },
     {
+      "name": "MiniMax H3 MPEG-Diffusion 混合解像度派生重み",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/johndpope/MiniMax-H3-MPEG-Diffusion",
+      "model": "johndpope/MiniMax-H3-MPEG-Diffusion",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載のライセンス条件では、米国・英国・韓国・EU域内での利用・再配布は許可されず、年間売上2,000万米ドル超の商用利用にはMiniMaxの書面承認が必要です。適用条件の詳細は同梱NOTICEとライセンス本文を確認してください。",
+      "downloads": 0,
+      "likes": 19,
+      "created": "2026-11-12",
+      "updated": "2026-11-13",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132023497220145466"
+      ],
+      "fetched_at": "2026-12-27T03:11:23.106653+00:00",
+      "path": "models/video-gen/johndpope-minimax-h3-mpeg-diffusion.md",
+      "summary": "MiniMax H3 DiTで、フレーム全体を低解像度で処理し、選択領域を高解像度トークンで処理する混合解像度動画生成に使う派生重み。モデルカードは、kv_maps/とregion_head_v3/を品質プリセットで使う構成として説明しています。",
+      "purposes": [
+        "video-gen",
+        "model-design"
+      ]
+    },
+    {
       "name": "MiniMax H3 Mixed NVFP4 3-Step Fused",
       "genre": "video-gen",
       "url": "https://huggingface.co/EveX3X/Minimax-H3-mixed-nvfp4-3step-fused",
@@ -346382,6 +346973,34 @@
       "summary": "**AI 動画向けの 2倍 / 4倍アップスケーラ**。ComfyUI で使えるように再パッケージされたモデルファイル一式。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Roblox MPEG Diffusion",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Roblox/mpeg-diffusion",
+      "model": "Roblox/mpeg-diffusion",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 32,
+      "created": "2026-11-09",
+      "updated": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布重みはApache-2.0。READMEは第三者コードと実行時モデルに各自のライセンスが適用されるとしているため、利用前にNOTICEと各モデルの条件も確認すること。生成品質の独立検証は未実施。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132023497220145466"
+      ],
+      "fetched_at": "2026-12-27T03:10:57.998527+00:00",
+      "path": "models/video-gen/roblox-mpeg-diffusion.md",
+      "summary": "高解像度の被写体領域と低解像度の背景領域を組み合わせて動画を生成する、Wan2.1ベースのmixed-resolution方式。モデルカードには14B版（704×1280）と1.3B版（480×832）の重みが掲載されている。これは配布元の説明であり、生成品質を独立に実測した結果ではない。",
+      "purposes": [
+        "video-gen",
+        "model-design"
       ]
     },
     {
