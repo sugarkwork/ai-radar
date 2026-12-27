@@ -1,5 +1,5 @@
 {
-  "count": 12201,
+  "count": 12218,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30535,6 +30535,28 @@
       ]
     },
     {
+      "name": "GPT-6.3 Astraと「きゃらくる」、Tripo Studio MCPを使った3Dキャラクター制作記録",
+      "genre": "3d-motion",
+      "url": "https://x.com/sushinftart/status/2133160269434273989",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作時間や仕上がりに関する記述は投稿者の報告で、独立した実測・再現確認はない。記事中の「きゃらくる」の手順やTripo Studio MCPの利用条件は、この投稿だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2137111326061428804"
+      ],
+      "fetched_at": "2026-12-27T14:11:02.825410+00:00",
+      "path": "articles/2026-12-16-author-gpt-6.3-astra-tripo-studio-mcp-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assistant"
+      ]
+    },
+    {
       "name": "Gaussian Splat Lite 2.0 | スプラットをシェーダーで動かせるThree.js向け3DGSレンダラー",
       "genre": "3d-motion",
       "url": "https://3dnchu.com/archives/gaussian-splat-lite/",
@@ -48371,6 +48393,38 @@
       ]
     },
     {
+      "name": "Hermes Feishu Streaming Card（HFC）",
+      "genre": "agent-framework",
+      "url": "https://github.com/baileyh8/hermes-feishu-streaming-card",
+      "repo": "baileyh8/hermes-feishu-streaming-card",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-04-15",
+      "updated": "2026-12-24",
+      "forks": 97,
+      "open_issues": 24,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29890,
+      "archived": false,
+      "stars": 723,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131600013708980392"
+      ],
+      "fetched_at": "2026-12-27T14:19:55.283233+00:00",
+      "path": "entries/agent-framework/baileyh8-hermes-feishu-streaming-card.md",
+      "summary": "Hermes Agent GatewayのFeishu/Lark返信を、継続更新するインタラクティブカードとして表示します。通常の質問は通常カードで扱い、承認や確認が必要な場合はカード上で操作できます。承認・単一選択・複数選択・テキスト入力後の回执や続きの回答も表示します。モデルとツールの実行はHermesが担当し、H",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "SuperBot",
       "genre": "agent-framework",
       "url": "https://github.com/davidondrej/superbot",
@@ -49419,6 +49473,40 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Hermes Web Search Plus",
+      "genre": "agent-framework",
+      "url": "https://github.com/robbyczgw-cla/hermes-web-search-plus",
+      "repo": "robbyczgw-cla/hermes-web-search-plus",
+      "license": "MIT",
+      "stars": 455,
+      "language": "Python",
+      "created": "2026-03-17",
+      "updated": "2026-12-16",
+      "forks": 41,
+      "open_issues": 6,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 26,
+      "size_kb": 11637,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「回答すべてに出典が付き、幻覚しない」という効果はREADMEで確認できないため、効果としては記載しない。セルフホスト設定でも抽出はKeenableの公開 tier を使い、レート制限がありSLAはないとREADMEに記載。プロバイダーごとの料金・利用条件は個別確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131600013708980392"
+      ],
+      "fetched_at": "2026-12-27T14:19:55.725747+00:00",
+      "path": "entries/agent-framework/robbyczgw-cla-hermes-web-search-plus.md",
+      "summary": "Hermesから web_search_plus でWeb検索し、web_extract_plus で指定URLのページ内容を取得するプラグイン。READMEには複数プロバイダーの設定、検索時の自動切替、SearXNGとKeenableを使うセルフホスト向けプリセットが記載されている。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -66899,6 +66987,25 @@
       ]
     },
     {
+      "name": "Antigravityに、声で操作できるVoice modeが来た",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2119433510733877601",
+      "published": "2026-11-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2131562228667302014"
+      ],
+      "fetched_at": "2026-12-27T14:18:09.595978+00:00",
+      "path": "articles/2026-11-08-author-antigravity-voice-mode.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Antigravityの場面別スラッシュコマンドまとめ",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119007018048704541",
@@ -73455,6 +73562,27 @@
       "path": "articles/2026-12-18-author-comfyui-mie-tela-0.19.4-0.20.1-v2.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ComfyUI-Mie-Tela v0.14.0のModel ResidencyとSpark-H3 2段処理の設定・作者実測",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/12/genai-lab-182-comfyui-mie-tela-v0-14-0-model-residency-keep-tela-worker-between-jobs-and-two-stage-passes-native-replay-tela-v0-5-19-spark-h3-attention-rtx-5080-two-stage-118-0s-to-102-3s-minus-13-pct/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は記事をREADMEと差分に基づく整理で、当方未検証と明記。118.0秒から102.3秒への比較は作者報告であり独立実測ではない。記事記載の精製段条件はTela v0.5.1となっている一方、機能要件はv0.5.19と記載されており、測定に使った正確なTelaバージョンは記事内で整合しない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2131545783241752906"
+      ],
+      "fetched_at": "2026-12-27T14:04:38.597303+00:00",
+      "path": "articles/2026-12-14-author-comfyui-mie-tela-v0.14.0-model-residency-spark-h3-2.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -84113,6 +84241,27 @@
       ]
     },
     {
+      "name": "Insilico Medicine、AI設計の汎TEAD阻害剤ISM6331の第1相初期データをESMO 2026で発表",
+      "genre": "article",
+      "url": "https://insilico.com/news/pr8951ba20602e4375b723-insilico-medicine-reports-40-orr-at-130-mg-for-pan-tead-inhibitor-ism6331-designed-using-generative",
+      "published": "2026-10-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "臨床数値はInsilico Medicineによる企業発表であり、独立検証済みの結果としては扱えない。130 mg群の奏効率は評価可能な5人中2人に基づく初期値で、記事は査読済み論文ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:13:33.714471+00:00",
+      "path": "articles/2026-10-25-author-insilico-medicine-ai-tead-ism6331-1-esmo-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Instagram Trial ReelsとClaude Codeで短尺動画を量産・予約投稿する手順",
       "genre": "article",
       "url": "https://x.com/i/article/2124825141632757760",
@@ -91967,6 +92116,25 @@
       ]
     },
     {
+      "name": "NVIDIA、ジェンスン・フアンを社長兼CEOおよび取締役として復帰",
+      "genre": "article",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "published": "2026-11-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124872153799475608"
+      ],
+      "fetched_at": "2026-12-27T14:14:22.897312+00:00",
+      "path": "articles/2026-11-23-author-nvidia-ceo.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "NVIDIA、企業・産業向けオープンモデルの拡充を発表",
       "genre": "article",
       "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
@@ -95719,6 +95887,27 @@
       "purposes": [
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "Predicting conformational changes induced by biomolecular interactions（K-Fold）",
+      "genre": "article",
+      "url": "https://doi.org/10.64898/2026.10.26.760299",
+      "published": "2026-10-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレプリントで、記載された性能は著者らの計算評価の報告。独立検証や実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:13:21.776257+00:00",
+      "path": "articles/2026-10-28-author-predicting-conformational-changes-induced-by-biomolecular-interactions-k-fold.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -108874,6 +109063,27 @@
       "purposes": [
         "vision",
         "documents"
+      ]
+    },
+    {
+      "name": "〖UE5〗Camera Occlusion | キャラクターがオブジェクトに隠れた時の見せ方について",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/ue5-camera-occlusion-material/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文を直接取得できず、公開ページの検索表示と投稿文で確認できる範囲に限る。8種類それぞれの具体的な手順、およびGumroad配布物の内容・利用条件は未確認。実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yumetengu26/status/2137077583594598639"
+      ],
+      "fetched_at": "2026-12-27T14:08:04.245539+00:00",
+      "path": "articles/2026-12-27-author-ue5-camera-occlusion.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -140791,6 +141001,43 @@
       "summary": "Pi 1.2.0の4つのツールとシステムプロンプトを拡張で置き換える。READMEでは、既定のBashタイムアウトを300秒にする設定、出力を先頭と末尾から残す切り詰め、進捗バーの整理、画像ファイル名の表示、編集後の変更行表示、引数名の別名受け入れなどを説明している。README記載の比較やテスト結果は作者による報告。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "QwenDive",
+      "genre": "coding-agent",
+      "url": "https://github.com/SSS-Sunshine/QwenDive",
+      "repo": "SSS-Sunshine/QwenDive",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 37,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 266,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と性能値はプロジェクト側の記述。独立した動作検証ではない。投稿本文は別の無料API等を紹介しており、このリポジトリとの対応を確認できないため、投稿の主張は採用内容に含めていない。",
+      "stars": 239,
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/q970270495/status/2137152765621305677"
+      ],
+      "fetched_at": "2026-12-27T14:17:46.487963+00:00",
+      "path": "entries/coding-agent/sss-sunshine-qwendive.md",
+      "summary": "Windowsで画面を見ながら音声で操作するコパイロット。Alt+Dで起動し、画面上のボタンを囲んで質問すると、その横に説明を表示する。タスク実行中に対象を修正したり、停止を伝えたり、次の手順を待ち行列に入れたりできる。READMEでは、中国語と英語のオンデバイス音声認識、Windows UI Automationツリ",
+      "purposes": [
+        "coding-agent",
+        "tts-audio",
+        "automation",
+        "web-ui"
       ]
     },
     {
@@ -198254,6 +198501,32 @@
       ]
     },
     {
+      "name": "NVIDIA SimReady Assets",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "pricing": "free",
+      "pricing_detail": "配布ページ上でオープンソースのデータセットとして公開。CC BY 4.0表記。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページにはCC BY 4.0とあるが、個別素材の権利関係や想定用途に関する追加条件はこの確認では照合していない。Blender／Three.jsへの変換手順、変換後の互換性、テクスチャ保持や性能への影響は未確認。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/bei351009016/status/2137103696857031131"
+      ],
+      "fetched_at": "2026-12-27T14:04:39Z",
+      "path": "links/link-asset/huggingface.co-nvidia-simready-assets.md",
+      "summary": "NVIDIAのSimReady 3Dアセットを配布するデータセット。ページではシミュレーション向け素材として案内されている。",
+      "purposes": [
+        "assets",
+        "3d-motion",
+        "training"
+      ]
+    },
+    {
       "type": "link",
       "name": "PLATEAU 5都市GLB 797タイル",
       "genre": "link-asset",
@@ -205348,6 +205621,30 @@
       "fetched_at": "2026-12-22T05:17:21Z",
       "path": "links/link-service/huggingface.co-hugging-face-spaces.md",
       "summary": "Hugging Face上で機械学習を使うデモアプリを作成・公開・利用するためのSpaces一覧。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Inkfold — Manga & Manhwa",
+      "genre": "link-service",
+      "url": "https://mnim.app/manga",
+      "pricing": "unknown",
+      "pricing_detail": "ページ上で料金の記載を確認できず。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載数、作品の収録範囲、無料で読めること、配信権限は確認できていない。ページには閲覧解除のために@Mnilaxの投稿リンク入力とXでのフォローが必要と記載されている。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2136807834780332199"
+      ],
+      "fetched_at": "2026-12-27T14:10:57Z",
+      "path": "links/link-service/mnim.app-inkfold-manga-manhwa.md",
+      "summary": "ブラウザー上で漫画・マンファを探して読むためのサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -225528,6 +225825,43 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "llama.blood",
+      "genre": "model-serving",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "repo": "Heman10x-NGU/llama.blood",
+      "license": "MIT",
+      "stars": 198,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 22,
+      "open_issues": 14,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 8089,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/q970270495/status/2137152765621305677"
+      ],
+      "fetched_at": "2026-12-27T14:17:35.507928+00:00",
+      "path": "entries/model-serving/heman10x-ngu-llama.blood.md",
+      "summary": "公式READMEによると、GGUF形式のモデルを読み込むローカル推論エンジンで、ターミナル用CLIとOpenAI・Anthropic API互換サーバーを提供する。共有プロンプトを使う最大16エージェントの実行にも対応すると説明されている。README記載の対応モデルはLlama 3.2、Llama 3.1、Qwen3",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "language",
+        "system"
       ]
     },
     {
@@ -308792,6 +309126,40 @@
       ]
     },
     {
+      "name": "FreeFirewall",
+      "genre": "other",
+      "url": "https://github.com/isaaclins/freefirewall",
+      "repo": "isaaclins/freefirewall",
+      "license": "MIT",
+      "language": "Swift",
+      "created": "2026-08-12",
+      "updated": "2026-12-26",
+      "forks": 20,
+      "open_issues": 19,
+      "archived": false,
+      "stars": 119,
+      "size_kb": 34077,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ner0__chan/status/2137165074787889403"
+      ],
+      "fetched_at": "2026-12-27T14:07:54.012442+00:00",
+      "path": "entries/other/isaaclins-freefirewall.md",
+      "summary": "macOS上でアプリごとの通信をフィルタリングし、通信先の確認、ルール管理、接続アラートなどを提供するファイアウォールです。READMEでは、配布版はNetwork System Extensionを含む「firewall build」と説明されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "jevmeter",
       "genre": "other",
       "url": "https://github.com/ChetasLua/jevmeter",
@@ -313679,6 +314047,40 @@
       "summary": "オントロジー定義とIntent JSONからCypher 25とパラメータを生成します。READMEによると、LLMまたは人がIntentを作成し、Rustコアがオントロジーに対して検証した後、クエリを出力します。Cypherをモデルに直接書かせる設計ではありません。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "K-Fold",
+      "genre": "other",
+      "url": "https://github.com/kaist-ai-bio/kfold",
+      "repo": "kaist-ai-bio/kfold",
+      "license": "Apache-2.0",
+      "stars": 39,
+      "language": "Python",
+      "created": "2025-10-28",
+      "updated": "2026-12-23",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 8673,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能説明は作者側の主張です。実用時の再現性や独立した性能検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/peter_xie3/status/2124871261297729849"
+      ],
+      "fetched_at": "2026-12-27T14:13:56.079299+00:00",
+      "path": "entries/other/kaist-ai-bio-kfold.md",
+      "summary": "公式READMEによると、K-Foldは非結合状態の生体分子から、結合に伴う構造変化と複合体構造を予測します。抗体–抗原、分子グルー型分解剤、GPCR、キナーゼなどを対象に挙げ、タンパク質–リガンド結合親和性を予測するaffinity headも記載されています。これらの性能説明はREADMEに記された作者側の主張です",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -349726,6 +350128,30 @@
       ]
     },
     {
+      "name": "Inworld Realtime TTS-2 (free) on OpenRouter",
+      "genre": "tts-audio",
+      "url": "https://openrouter.ai/inworld/inworld-tts-2-realtime:free",
+      "pricing": "free",
+      "pricing_detail": "対象のRealtime TTS-2 :freeモデルは生成音声の料金が$0。無料エンドポイントのレート制限あり。OpenRouterページは無料提供期限を2026年12月31日と記載。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenRouterは無料エンドポイントにレート制限があると記載していますが、具体的な上限はこのページにありません。Realtime APIはpublic alphaで、エンドポイント、イベント仕様、利用可能モデル、料金、上限が予告なく変わる可能性があり、アクセスが制限される場合もあります。ページ記載の無料提供期限は2026年12月31日です。",
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/yuanhuizhe/status/2137162931838271892"
+      ],
+      "fetched_at": "2026-12-27T00:00:00Z",
+      "path": "links/tts-audio/openrouter.ai-inworld-realtime-tts-2-free-on-openrouter.md",
+      "summary": "OpenRouterで提供されるInworld Realtime TTS-2の無料モデルページ。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Inworld Voice Isolator v1",
       "genre": "tts-audio",
       "url": "https://huggingface.co/inworld/voice-isolator",
@@ -363563,6 +363989,41 @@
         "tts-audio",
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "launch-video-skill",
+      "genre": "video-gen",
+      "url": "https://github.com/SiddDevZ/launch-video-skill",
+      "repo": "SiddDevZ/launch-video-skill",
+      "license": "MIT",
+      "stars": 119,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画生成の品質や再現性は独立に確認されていない。READMEの記載に基づく。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/q970270495/status/2137152765621305677"
+      ],
+      "fetched_at": "2026-12-27T14:17:44.320512+00:00",
+      "path": "entries/video-gen/sidddevz-launch-video-skill.md",
+      "summary": "製品向けの7秒ローンチ動画を生成するエージェント用スキル。ブランドに合わせた画像・シーンを組み立て、複数案から選んだ動画を音付きMP4で出力する。ロゴは中央に固定し、カットごとに効果音を付ける構成と説明されている。",
+      "purposes": [
+        "video-gen",
+        "agent"
       ]
     },
     {
