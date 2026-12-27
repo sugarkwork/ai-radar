@@ -1,5 +1,5 @@
 {
-  "count": 12267,
+  "count": 12287,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25475,6 +25475,40 @@
         "3d-motion",
         "assets",
         "graphics"
+      ]
+    },
+    {
+      "name": "DONK: Multiplayer World Models with Generative World State",
+      "genre": "3d-motion",
+      "url": "https://github.com/Enderfga/DONK",
+      "repo": "Enderfga/DONK",
+      "license": "Apache-2.0",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 15080,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、Quick Startでは1台をキーボード操作し、残りの席にはMIRA公開Rocket Leagueテスト分割の記録試合を再生します。重みの利用条件はREADMEではなくモデルカード参照とされており、ここでは確認できていません。97% directional compliance、26.7 frames per second per view、60秒ロールアウトの評価などはREADMEの報告で、独立実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/S1MP23503787/status/2131539616188502133"
+      ],
+      "fetched_at": "2026-12-27T15:14:59.168701+00:00",
+      "path": "entries/3d-motion/enderfga-donk.md",
+      "summary": "READMEの説明では、プレイヤー操作を入力として、マルチプレイヤーゲームの各プレイヤー視点と共有されたボール・車両の状態を一緒に生成します。状態は各ステップで読み取り・編集でき、Rocket Leagueではボール状態への変更を4視点へ反映する例が示されています。Rocket LeagueとCounter-Strik",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -61961,6 +61995,27 @@
       ]
     },
     {
+      "name": "220 million autonomous miles: What insurance claims data shows about Waymo's safety",
+      "genre": "article",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と比較結果はSwiss Reが本記事で報告した分析であり、独立に再計算・検証したものではない。Swiss Re自身が、結果を他の自動運転事業者・地域へ一般化するには追加研究が必要としている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:38.442172+00:00",
+      "path": "articles/2026-12-10-author-220-million-autonomous-miles-what-insurance-claims-data-shows-about-waymo-s-safe.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "2D半導体メモリの研究成果と企業の事業計画を紹介する記事",
       "genre": "article",
       "url": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
@@ -63034,6 +63089,25 @@
       ],
       "fetched_at": "2026-12-23T03:12:38.395191+00:00",
       "path": "articles/2026-12-18-author-ai-api-price-changes-dec-18-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI CAD の Sculta を日本語で使う｜STEP の穴を円筒のまま残す決まり・日本語の刻印・AI に頼むときの注意を実測",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2131553184082788846"
+      ],
+      "fetched_at": "2026-12-27T15:05:11.968168+00:00",
+      "path": "articles/2026-12-11-author-ai-cad-sculta-step-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -75113,6 +75187,28 @@
       ]
     },
     {
+      "name": "Dare to Dream, Build in the Open",
+      "genre": "article",
+      "url": "https://www.minimax.io/news/dare-to-dream",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術の効果・性能値・H3の派生モデル数と動画生成の時期は講演者・MiniMaxの説明であり、この記事では独立検証されていない。再現可能な実装手順や設定値は掲載されていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131552340847333627"
+      ],
+      "fetched_at": "2026-12-27T15:09:28.547733+00:00",
+      "path": "articles/2026-12-07-author-dare-to-dream-build-in-the-open.md",
+      "purposes": [
+        "video-gen",
+        "training"
+      ]
+    },
+    {
       "name": "Data Processing Incidents on Inference Providers",
       "genre": "article",
       "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
@@ -75718,6 +75814,27 @@
       "path": "articles/2026-12-11-author-deepseek-4.1-flash-vs-hy4-flash-vs-qwen-3.8-flash-next-vs-glm-5.3-flash.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Demonstrably Safe AI For Autonomous Driving",
+      "genre": "article",
+      "url": "https://waymo.com/blog/2025/12/demonstrably-safe-ai-for-autonomous-driving/",
+      "published": "2025-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "安全性や性能の説明はWaymoによる記述。独立した実機検証や第三者評価として確認したものではなく、記事の適用範囲と主張の妥当性は別途確認が必要。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:57.107361+00:00",
+      "path": "articles/2025-12-09-author-demonstrably-safe-ai-for-autonomous-driving.md",
+      "purposes": [
+        "robotics"
       ]
     },
     {
@@ -80285,6 +80402,28 @@
       "purposes": [
         "coding-agent",
         "policy"
+      ]
+    },
+    {
+      "name": "Genie for Financial Services: 金融業務向けContext Engineの導入と検証手順",
+      "genre": "article",
+      "url": "https://www.databricks.com/blog/genie-for-financial-services",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明はDatabricks公式記事の記載。効果や性能は独立検証されておらず、実用性・再現性も未確認。記事中のベンチマーク数値や導入期間の主張も、ここでは独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:17:20.611833+00:00",
+      "path": "articles/2026-12-10-author-genie-for-financial-services-context-engine.md",
+      "purposes": [
+        "finance-quant",
+        "agent"
       ]
     },
     {
@@ -95156,6 +95295,27 @@
       ]
     },
     {
+      "name": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale",
+      "genre": "article",
+      "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と方法の説明はWaymo公式記事に記載された内容であり、記事本文だけではSwiss Reの独立した検証資料や分析方法の詳細までは確認していない。Waymoに関する調査結果であり、他の自動運転システムや地域へ一般化できるとは確認できない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:48.977705+00:00",
+      "path": "articles/2026-12-10-author-over-220-million-miles-later-new-swiss-re-study-shows-waymo-s-safety-advantage-s.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "P-H3-Image LoRAでキャラクターシートから12種類の画像編集を試した記事",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/06/genai-lab-55-p-h3-image-lora-16gb-character-sheet-twelve-edits-christmas-outfit/",
@@ -97071,6 +97231,27 @@
       "purposes": [
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
+      "genre": "article",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PNAS本文ページは今回取得できず、論文要約を著者所属機関MITの掲載ページで確認。個人の地上曝露や健康影響を示す研究ではなく、推定対象は発電所の排出量。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:33.359825+00:00",
+      "path": "articles/2026-12-08-author-quantifying-ai-data-center-nitrogen-oxide-nox-emissions-from-space.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -101222,6 +101403,28 @@
       "path": "articles/2026-11-11-author-stanford-cs329z-lecture-15-llm-as-judge.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Stargladeの制作工程：Nano Banana 3で画像から作るピクセルアート対戦ゲーム",
+      "genre": "article",
+      "url": "https://x.com/kevin_t_ngo/status/2131041299927339474/video/1",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "工程の詳細と効果は投稿者の説明に基づく。動画本文を独立に再生・検証できていないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/tetumemo/status/2131524500810563753"
+      ],
+      "fetched_at": "2026-12-27T15:11:44.109737+00:00",
+      "path": "articles/2026-12-10-author-starglade-nano-banana-3.md",
+      "purposes": [
+        "image-gen",
+        "graphics"
       ]
     },
     {
@@ -110333,6 +110536,27 @@
       ]
     },
     {
+      "name": "インド政府に国内基盤AIモデルの提案67件、うちLLMが20件",
+      "genre": "article",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/govt-gets-67-proposals-for-domestic-ai-foundational-models-9847588/",
+      "published": "2025-02-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提案数、選定・資金支援の説明、GPU供給数・料金などは記事が政府関係者や大臣の説明として報じた内容であり、この確認では政府の独立した一次発表との照合はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2124897472937910675"
+      ],
+      "fetched_at": "2026-12-27T15:18:44.165397+00:00",
+      "path": "articles/2025-02-21-author-ai-67-llm-20.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-19-influenza-kanki-co2-monitor.html",
@@ -112751,6 +112975,25 @@
       "path": "articles/2026-09-02-jarvis11x-seo-geo.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "共同利用型生成AIサービス「LITRON® Generative Assistant on finposs®」を信用金庫業界に提供",
+      "genre": "article",
+      "url": "https://www.nttdata.com/global/ja/news/release/2026/121100/",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:59.642318+00:00",
+      "path": "articles/2026-12-11-author-ai-litron-generative-assistant-on-finposs.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -116941,6 +117184,28 @@
       "path": "articles/2026-12-24-author-1.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "衛星観測でAIデータセンターの窒素酸化物排出を調べる",
+      "genre": "article",
+      "url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/",
+      "published": "2026-12-11",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "TIMEページ先頭に、対象記事と関係のないPMIスポンサーコンテンツが挿入されている。対象記事本文は同ページ下部に掲載され、引用された研究論文でも主要な手法と推定値を確認できた。 TIMEページの先頭に本記事と無関係なPMIのスポンサー記事・FAQが混在している。対象記事の公開日と内容はページ下部で確認した。記事の数値や解釈は研究者による衛星データからの推定であり、個人の曝露量を示すものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Romka2x/status/2131531491469336668"
+      ],
+      "fetched_at": "2026-12-27T15:16:44.194114+00:00",
+      "path": "articles/2026-12-11-author-ai-2b79b12736081b9f.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -189661,6 +189926,40 @@
       ]
     },
     {
+      "name": "ForceEdit",
+      "genre": "image-gen",
+      "url": "https://github.com/ming053l/ForceEdit",
+      "repo": "ming053l/ForceEdit",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは長期編集での画質維持や速度向上などを報告しているが、この確認では独立再現していない。ライセンスはREADMEのバッジがApache-2.0を示す一方、取得済みGitHub API情報はunknownで、LICENSE本文も未確認。 GitHub APIでライセンスを確認できていません。",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 119783,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-16",
+      "archived": false,
+      "commits_30d": 70,
+      "commits_90d": 70,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/S1MP23503787/status/2131539616188502133"
+      ],
+      "fetched_at": "2026-12-27T15:14:49.465443+00:00",
+      "path": "entries/image-gen/ming053l-forceedit.md",
+      "summary": "公式READMEによると、ForceEditは複数回の画像編集で未編集領域や構造の変化を抑えることを狙う手法。学習を伴うDebiased Self-Forcing（DSF）と、学習不要の推論時アンカー処理Progressive Anchor Blending（PAB）を説明している。READMEにはPython API",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Game UI Smith",
       "genre": "image-gen",
       "url": "https://github.com/Kala9527/GameUISmith",
@@ -205860,6 +206159,28 @@
       "purposes": [
         "ops",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Brilliant",
+      "genre": "link-service",
+      "url": "https://brilliant.org/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは1日の学習量とKoji利用に制限があり、広告が表示される。Premiumは有料で、プラン・地域等により価格が変わる。公式購読ページの表示では個人年額プランが月額換算$15（年一括請求）、Familyが月額換算$30（年一括請求、6席）だが、価格・割引表示は時期や地域で変わる。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Dilesh2004/status/2124886459199242573"
+      ],
+      "fetched_at": "2026-12-27T15:07:59Z",
+      "path": "links/link-service/brilliant.org-brilliant.md",
+      "summary": "数学、コーディングなどのSTEM分野を、対話型の問題演習を通じて学ぶサービス。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -239185,6 +239506,34 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B GGUF by Embedl",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/embedl/Qwen4-35B-A3B-GGUF",
+      "model": "embedl/Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルファイルはHugging Faceでゲートされており、アクセス時にログインまたは登録と条件確認が必要。H200の速度値はレビュー中のllama.cpp CUDA変更を含むため、標準ビルドでの結果と区別が必要。速度・品質の数値は配布者記載の評価で、独立検証ではない。",
+      "downloads": 60790,
+      "likes": 5,
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131527466376183893"
+      ],
+      "fetched_at": "2026-12-27T15:05:47Z",
+      "path": "models/model-serving/embedl-qwen4-35b-a3b-gguf.md",
+      "summary": "Qwen4-35B-A3Bを4-bit Q4_K_XLまたは5-bit Q5_K_XLのGGUFとして利用できる。BF16 logitsとのKLD・top-1一致率や、A40/H200でのdecode速度をモデルカードが比較している。配布者の説明では、MTPを保持したllama.cppで利用でき、vision proj",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -282213,6 +282562,40 @@
       ]
     },
     {
+      "name": "ruptures",
+      "genre": "other",
+      "url": "https://github.com/deepcharles/ruptures",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はチャット活動の急増検出に利用すると紹介していますが、READMEで確認できるのは一般的な非定常信号の変化点検出機能です。チャットデータへの適用手順やクリップ候補の順位付けはREADMEに記載がなく、この用途での実用性・再現性は未確認です。",
+      "repo": "deepcharles/ruptures",
+      "stars": 2146,
+      "forks": 218,
+      "open_issues": 61,
+      "size_kb": 11459,
+      "language": "Python",
+      "created": "2018-01-20",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:10:35.807280+00:00",
+      "path": "entries/other/deepcharles-ruptures.md",
+      "summary": "非定常信号を分析・分割し、変化点を検出するPythonライブラリ。READMEには、カーネル変化点検出を使う基本例があります。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Giada",
       "genre": "other",
       "url": "https://github.com/monocasual/giada",
@@ -284101,6 +284484,40 @@
       "summary": "公式READMEによると、Android TV向けホーム画面として、アプリを並べるドック、壁紙・スクリーンセーバー、時計、設定用コントロールセンター、家族向け制限機能などを提供します。READMEにはスマートフォンからの設定機能も記載されています。これらはREADMEの機能説明であり、独立した動作検証ではありません。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition",
+      "genre": "other",
+      "url": "https://github.com/qiuqiangkong/audioset_tagging_cnn",
+      "repo": "qiuqiangkong/audioset_tagging_cnn",
+      "license": "MIT",
+      "stars": 1806,
+      "language": "Python",
+      "created": "2019-06-05",
+      "updated": "2024-07-25",
+      "forks": 318,
+      "open_issues": 62,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4052,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「笑い声・叫び声等を認識してクリップ候補を順位付けする」構成全体や、このリポジトリ単体でのクリップ抽出用途はREADMEから確認できない。README記載の音響イベント検出を知識記事として登録し、投稿者の構成説明とリポジトリで確認した機能を区別する。再現性・実用性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:11:19.108416+00:00",
+      "path": "entries/other/qiuqiangkong-audioset_tagging_cnn.md",
+      "summary": "AudioSetで学習したPANNsを使い、音声録音の音響タグ推定と、フレーム単位の音響イベント検出を行う。READMEは学習済みモデルを使う推論例を掲載している。投稿文はPANNsについて笑い声、叫び声、銃声、サイレンの認識を挙げるが、このREADMEの引用範囲では個別クラスの検出性能やクリップ候補の順位付けまでは確",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -290285,6 +290702,40 @@
       ]
     },
     {
+      "name": "Chat Downloader",
+      "genre": "other",
+      "url": "https://github.com/xenova/chat-downloader",
+      "repo": "xenova/chat-downloader",
+      "license": "MIT",
+      "stars": 1203,
+      "language": "Python",
+      "created": "2020-07-24",
+      "updated": "2025-11-05",
+      "forks": 166,
+      "open_issues": 80,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4202,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:10:04.465104+00:00",
+      "path": "entries/other/xenova-chat-downloader.md",
+      "summary": "ライブ配信、動画、クリップ、過去の配信からチャットメッセージを取得できます。READMEではYouTube、Twitch、Zoomを対応サイトとして挙げ、Facebookは開発中としています。取得したメッセージはJSONオブジェクトとして扱え、投稿時刻などのフィールドを含む例が掲載されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Web Interface Guidelines",
       "genre": "other",
       "url": "https://github.com/vercel-labs/web-interface-guidelines",
@@ -295041,6 +295492,40 @@
       "summary": "READMEによると、Raspberry Pi PicoのRP2040マイコンでISAサウンドカードとCD-ROMドライブをエミュレートする。Gravis Ultrasound、Sound Blaster 16 / Sound Blaster Pro 2（OPL3）、AdLib（OPL2）、MPU-401（intell",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "pyloudnorm",
+      "genre": "other",
+      "url": "https://github.com/csteinmetz1/pyloudnorm",
+      "repo": "csteinmetz1/pyloudnorm",
+      "license": "MIT",
+      "stars": 805,
+      "language": "Python",
+      "created": "2017-11-12",
+      "updated": "2026-01-04",
+      "forks": 81,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 49396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはラウドネス測定・正規化・ラウドネスレンジ測定を説明していますが、叫び声の検出機能は記載していません。ラウドネスの急上昇を叫び声判定に使う手順や有効性もREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124892344566583475"
+      ],
+      "fetched_at": "2026-12-27T15:11:05.092073+00:00",
+      "path": "entries/other/csteinmetz1-pyloudnorm.md",
+      "summary": "PythonでITU-R BS.1770-4に基づくラウドネス測定を行います。音声のピーク正規化、目標ラウドネスへの正規化、EBU Tech 3342に基づくラウドネスレンジ測定にも対応するとREADMEに記載されています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -350332,6 +350817,33 @@
       "purposes": [
         "tts-audio",
         "model-design"
+      ]
+    },
+    {
+      "name": "ACE Music v1 Flash（ComfyUI版）",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash",
+      "model": "Comfy-Org/ACE-Music-V1-Flash",
+      "license": "other",
+      "downloads": 247276,
+      "likes": 255,
+      "created": "2026-12-10",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ComfyUIの必要バージョンや追加ノード・依存関係はREADMEに記載がなく、確認できない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2131530001157959693"
+      ],
+      "fetched_at": "2026-12-27T15:15:39Z",
+      "path": "models/tts-audio/comfy-org-ace-music-v1-flash.md",
+      "summary": "モデルページはText-to-Audioに分類している。READMEからText to Music、Music Cover、YuE2との組み合わせによるText to Musicのワークフローへ移動できる。",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
