@@ -1,5 +1,5 @@
 {
-  "count": 11187,
+  "count": 11221,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4062,6 +4062,37 @@
       "fetched_at": "2026-12-26T05:09:57.438375+00:00",
       "path": "entries/3d-motion/huangserva-3dcellforge.md",
       "summary": "React Three Fiberを使ったWebGLビューアでGLB/GLTFモデルを表示し、ドラッグ回転・ズーム、部位の分離、モデル情報の確認、現在のシーンの書き出しができるとREADMEに記載。画像を入力してHyper3D Rodin、Tripo、Fal.ai、ローカルHunyuan3D APIなどから生成する経路"
+    },
+    {
+      "name": "Norfair",
+      "genre": "3d-motion",
+      "url": "https://github.com/tryolabs/norfair",
+      "repo": "tryolabs/norfair",
+      "license": "BSD-3-Clause",
+      "stars": 2711,
+      "language": "Python",
+      "created": "2020-07-01",
+      "updated": "2025-04-30",
+      "forks": 280,
+      "open_issues": 31,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 521656,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124457885149049036"
+      ],
+      "fetched_at": "2026-12-27T01:21:47.967342+00:00",
+      "path": "entries/3d-motion/tryolabs-norfair.md",
+      "summary": "検出器が出力する (x, y) 座標を受け取り、物体やキーポイントを追跡する。距離関数を指定して追跡方法を定義でき、移動カメラ、外観埋め込みによる再同定、n次元追跡にも対応するとREADMEに記載されている。"
     },
     {
       "name": "LHM",
@@ -17002,6 +17033,35 @@
       "fetched_at": "2026-12-26T10:28:17.442719+00:00",
       "path": "entries/3d-motion/ivanfioravanti-open-water-webgpu.md",
       "summary": "READMEによると、WebGPUで海や海洋生物をリアルタイム描画する101秒のインタラクティブ映像。単体HTMLをWebGPU対応ブラウザーで開いてオフライン再生でき、操作キーで場面移動・視点変更・音声切り替えなどを行えると説明されている。"
+    },
+    {
+      "name": "L2D Open Workflow",
+      "genre": "3d-motion",
+      "url": "https://github.com/yinxiaosuohun2-code/L2D-Open-Workflow",
+      "repo": "yinxiaosuohun2-code/L2D-Open-Workflow",
+      "license": "MIT",
+      "stars": 46,
+      "language": "TypeScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 47358,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2132052914700955836"
+      ],
+      "fetched_at": "2026-12-27T01:28:58.590313+00:00",
+      "path": "entries/3d-motion/yinxiaosuohun2-code-l2d-open-workflow.md",
+      "summary": "ブラウザー上で立ち絵の表情や頭部連動を調整し、キャラクターの骨格バインド、ウェイト調整、キーフレーム作成ができるとREADMEに記載。分層シーンの視差カメラも扱い、付属の鲸魚娘、木棍哥布林、海崖城堡の寝室サンプルを開いて編集できる。"
     },
     {
       "type": "repo",
@@ -47276,6 +47336,37 @@
       "summary": "X・LinkedIn向けの投稿案を作成するAIエージェント用スキル。READMEでは、フィードの収集と順位付け、調査に基づくアイデア出し、利用者の文体に沿った投稿案作成、承認後のAPI経由での公開、コメント返信案の作成などを説明している。"
     },
     {
+      "name": "Sonsuzdongu Unity AI Agent (BYOK)",
+      "genre": "agent-framework",
+      "url": "https://github.com/sonsuzdongu/unity-ai-agent",
+      "repo": "sonsuzdongu/unity-ai-agent",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "C#",
+      "created": "2026-12-12",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 8101,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応サービスは作者の説明であり、独立した動作確認は未実施。READMEには機能紹介動画が「Video coming soon」とあり、個々の機能の再現性は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132056904604213265"
+      ],
+      "fetched_at": "2026-12-27T01:29:27.646691+00:00",
+      "path": "entries/agent-framework/sonsuzdongu-unity-ai-agent.md",
+      "summary": "READMEによると、Unity Editor内のチャット指示でシーン構築、スクリプト作成・修正、ゲームの実行・テスト、アセット取り込み、3Dモデル・画像・音声の生成を行う。ClaudeやOpenAI互換サービス、Cloudflare、fal.ai、ElevenLabs、Tripo Studio、Blender、Pol"
+    },
+    {
       "name": "hermes-snooze",
       "genre": "agent-framework",
       "url": "https://github.com/AIverflow/hermes-snooze",
@@ -51481,6 +51572,24 @@
       "path": "articles/2026-12-25-author-ai-dd24758b56e1f1a4.md"
     },
     {
+      "name": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
+      "genre": "article",
+      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "29秒のブランチ作成時間、無料枠内の費用、個人情報を含まない構成などは記事著者の説明・測定報告であり、独立検証は未実施。著者はブランチ機能がベータ版で、既定の上限は組織あたり5本と記載している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:23:53.333292+00:00",
+      "path": "articles/2026-12-25-author-ai-ai-tidb.md"
+    },
+    {
       "name": "AIで業務効率化・業務自動化を始める電子書籍『AIシステム基盤の作り方』｜X-Direct Kurage Mind で下書きから応援して読める",
       "genre": "article",
       "url": "https://www.exdirect.net/guide/ai-gyomu-kouritsuka-ebook-kurage-mind",
@@ -51531,6 +51640,24 @@
       ],
       "fetched_at": "2026-12-01T06:39:28.034443+00:00",
       "path": "articles/2026-11-28-author-ai-ai.md"
+    },
+    {
+      "name": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる",
+      "genre": "article",
+      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Herdrの運用は記事著者による報告であり、この構成の実用性や再現性を独立に確認したものではありません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:24:28.935004+00:00",
+      "path": "articles/2026-12-25-author-ai-43b674b0b8ffae4f.md"
     },
     {
       "name": "AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた",
@@ -51728,6 +51855,24 @@
       "path": "articles/2026-12-22-author-ai-macos-04fd571c86.md"
     },
     {
+      "name": "AIエージェントにも使われる前提で運用 CLI を設計する",
+      "genre": "article",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は社内向けCLIの設計方針と開発者の説明をまとめたもので、公開された実装や独立した再現・実測は確認できていない。記載された設計の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:23:46.094517+00:00",
+      "path": "articles/2026-12-25-author-ai-cli.md"
+    },
+    {
       "name": "AIエージェントによるファイル削除を防ぐ対策のまとめ",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2116681661501120541",
@@ -51780,6 +51925,24 @@
       ],
       "fetched_at": "2026-12-24T04:04:59.011001+00:00",
       "path": "articles/2026-11-04-author-ai.md"
+    },
+    {
+      "name": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の事案説明や原因分析はITmediaがOpenAIの報告書に基づいて伝えた内容。独立した検証や、同様の挙動を再現する手順は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:24:07.295313+00:00",
+      "path": "articles/2026-12-25-author-ai-openai-ai.md"
     },
     {
       "name": "AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる",
@@ -52392,6 +52555,24 @@
       ],
       "fetched_at": "2026-12-21T01:35:43.055623+00:00",
       "path": "articles/2026-12-15-author-ai-ai-kurage-ai-mail.md"
+    },
+    {
+      "name": "AI駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す──サンタさん、そのおもちゃ本当に欲しかったものですか？",
+      "genre": "article",
+      "url": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIエージェントの利用状況や効果、紹介された場面は著者の説明・一般化であり、独立した実測や検証として確認されたものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:25:03.261525+00:00",
+      "path": "articles/2026-12-25-author-ai-53160d16193cfa61.md"
     },
     {
       "name": "AI駆動開発実践ガイドブック（DS-930）公表資料",
@@ -66762,6 +66943,24 @@
       "path": "articles/2026-12-16-author-implicit-neural-tokenizers.md"
     },
     {
+      "name": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出来事の詳細や数値は記事が紹介するOpenAIの報告に基づく。記事中の「創作を資本主義への反抗と見る」などは著者の論評であり、独立した検証結果ではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:23:23.287222+00:00",
+      "path": "articles/2026-12-24-author-in-defense-of-openai-s-anti-capitalist-poet-ai-agents.md"
+    },
+    {
       "name": "In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.39155",
@@ -71324,6 +71523,24 @@
       "path": "articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md"
     },
     {
+      "name": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事例や数値はMicrosoftの調査・推計および復元したエージェントの報告に基づく。独立した実測として扱わず、記事が紹介する範囲を超えて一般化しないこと。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:24:36.413345+00:00",
+      "path": "articles/2026-12-25-author-microsoft-ai-ai.md"
+    },
+    {
       "name": "Microsoft、耐量子暗号への移行目標を2027年末に前倒し",
       "genre": "article",
       "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/",
@@ -75629,6 +75846,22 @@
       "path": "articles/2021-04-28-author-podcast-ai-finds-its-voice.md"
     },
     {
+      "name": "Popular to-do app Things now works with ChatGPT and Claude",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:20:38.822494+00:00",
+      "path": "articles/2026-12-24-author-popular-to-do-app-things-now-works-with-chatgpt-and-claude.md"
+    },
+    {
       "name": "Porphyre exégète d’Homère: édition, traduction et commentaire des Quaestiones Homericae transmises dans le Vat. gr. 305",
       "genre": "article",
       "url": "https://theses.hal.science/tel-05918309v1",
@@ -78819,6 +79052,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:24.904783+00:00",
       "path": "articles/2026-11-08-author-shizuku-duplex-full-duplex.md"
+    },
+    {
+      "name": "Sholto Douglas, Anthropic の Opus 5.6 に関する発言",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "引用元のX投稿は今回取得できず、蛋白質配列が削除されたという事例と引用の原文は独立に確認できていない。記事に記された助言の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/TiagerBao/status/2136960824308875356"
+      ],
+      "fetched_at": "2026-12-27T01:26:08.198514+00:00",
+      "path": "articles/2026-12-26-author-sholto-douglas-anthropic-opus-5.6.md"
     },
     {
       "name": "Shotcut「Subtitles > Speech To Text」",
@@ -83891,6 +84142,24 @@
       "path": "articles/2026-12-18-author-windows-sam3d-hmr-sam-3d-body-blender-c4d-daz.md"
     },
     {
+      "name": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や開発上の結果はMicrosoftの公式記事に記載されたチームの報告であり、独立した実測ではない。記事中の「品質向上」「高速化」等の評価もMicrosoft側の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:19:51.630220+00:00",
+      "path": "articles/2026-12-24-author-windows-ai-microsoft.md"
+    },
+    {
       "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-08-wordpress-zeijakusei-ai-jidai-erabu-riyu.html",
@@ -83999,6 +84268,24 @@
       ],
       "fetched_at": "2026-12-26T04:36:09.433629+00:00",
       "path": "articles/2026-11-18-author-worldruler-interactive-world-modeling-under-configurable-rules.md"
+    },
+    {
+      "name": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15307",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アセット再利用の比較は同じ81フレームの3クリップを使った論文内の報告で、独立した再現確認は未実施。結果の一般化や実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132050672178921483"
+      ],
+      "fetched_at": "2026-12-27T01:29:50.245551+00:00",
+      "path": "articles/2026-12-09-author-worldscape-3.0-reality-grounded-agentic-world-models-for-open-ended-interaction.md"
     },
     {
       "name": "Worth Noticing：14人のキャラクターを管理した短編制作ワークフロー",
@@ -84407,6 +84694,24 @@
       ],
       "fetched_at": "2026-12-22T16:54:22.517679+00:00",
       "path": "articles/2026-12-21-author-your-meta-muse-can-now-make-plans-with-your-friend-s-muse.md"
+    },
+    {
+      "name": "Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.25389v1",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの配布や独立した実機検証は、この論文ページでは確認していない。論文中の評価結果は著者らの実験報告であり、再現性や実用上の効果は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124480515495612453"
+      ],
+      "fetched_at": "2026-12-27T01:27:16.234458+00:00",
+      "path": "articles/2026-11-19-author-zero-to-four-views-unified-panorama-generation-and-preference-rl-for-unobserved.md"
     },
     {
       "name": "Zero-Shot Quantization via Weight-Space Arithmetic",
@@ -86353,6 +86658,24 @@
       "path": "articles/2026-12-21-author-176.md"
     },
     {
+      "name": "カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」の構成と実行方法",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル容量・RAM使用量・生成速度は記事と作者READMEに記載された作者側の説明で、独立実測ではない。記事の98.25 KiBはモデルとトークナイザーの合計であり、README記載の配布済み電卓アプリ本体は146.11 KiB。READMEは用途を英語の雑談に絞った実験モデルとし、事実回答・計算・コーディング用ではないと説明している。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:24:18.550616+00:00",
+      "path": "articles/2026-12-25-author-ai-ustm-1.md"
+    },
+    {
       "name": "カスケード型音声対話で宿泊予約の電話応対デモを作る 〜投機的実行で待ち時間を減らす〜",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/cascaded-voice-interaction-demo/",
@@ -86563,6 +86886,24 @@
       "path": "articles/2026-12-16-author-ai-339557f7a4d8009a.md"
     },
     {
+      "name": "グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入",
+      "genre": "article",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の数値はGoogle DeepMindが紹介する評価結果であり、記事中ではGray Swan AIの競技を3回実施した条件に基づく。すべての攻撃を防ぐものではなく、対象サービスへの導入範囲も段階的に拡大中とされる。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:20:10.481541+00:00",
+      "path": "articles/2026-12-24-author-ai-gemini.md"
+    },
+    {
       "name": "ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト",
       "genre": "article",
       "url": "https://x.com/WojakTheDev/status/2119183805969994164",
@@ -86593,6 +86934,24 @@
       ],
       "fetched_at": "2026-12-22T19:29:06.287913+00:00",
       "path": "articles/2026-12-22-author-d6bb03fe.md"
+    },
+    {
+      "name": "コーディングエージェントとライブラリの進化",
+      "genre": "article",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の開発事例、テスト通過、独立したエージェントレビューは著者の報告であり、独立には確認していない。引用された研究の内容・結論も、この記事の記述だけでは個別検証していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:24:10.957612+00:00",
+      "path": "articles/2026-12-24-author-7f798170.md"
     },
     {
       "name": "コーディングエージェントを信頼するための7つの手順",
@@ -87865,6 +88224,24 @@
       "path": "articles/2026-12-21-author-95e4016f.md"
     },
     {
+      "name": "僕もAIも高速なコードを書く",
+      "genre": "article",
+      "url": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "moldの書き換え手順やテスト結果は記事中の著者報告であり、この記事の内容から独立に再現・検証されたものではない。AIとコードレビューに関する記述や将来予測も著者の見解として扱う。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:25:17.295543+00:00",
+      "path": "articles/2026-12-25-author-ai-21cc3024b71c55fb.md"
+    },
+    {
       "name": "免费 GPU 算力资源汇总：魔搭、Kaggle 与 Google Colab",
       "genre": "article",
       "url": "https://x.com/mingzi206/status/2122241968839561432",
@@ -88006,6 +88383,24 @@
       ],
       "fetched_at": "2026-12-04T11:24:12.490967+00:00",
       "path": "articles/2026-11-19-author-ups.md"
+    },
+    {
+      "name": "冬休みにAIを学ぶなら、Claude、OpenAI、Grok、Google、AWS、Microsoftの公式学習サイト6つを比較",
+      "genre": "article",
+      "url": "https://www.techno-edge.net/article/2026/12/25/6162.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較表は記事記載の2026年12月24日時点の情報。講座数や価格などの変動しうる項目は、利用前に各公式サイトで再確認してください。記事内の比較全体を独立に検証したものではありません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:23:52.492143+00:00",
+      "path": "articles/2026-12-25-author-ai-claude-openai-grok-google-aws-microsoft-6.md"
     },
     {
       "name": "出張旅費の精算をシステムにするとき決めたこと｜旅費規程の金額を持たない・上限超えは止めずに知らせる・仮払金の仕訳は2行",
@@ -89452,6 +89847,24 @@
       ],
       "fetched_at": "2026-12-26T22:12:16.329636+00:00",
       "path": "articles/2026-12-24-author-ai-bfa041abe178cfb2.md"
+    },
+    {
+      "name": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261225-most-condescending-model/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ランキングは投稿者がAgent Duelの対戦データと評価用AI Jevで作成した比較。Opus 5.6の評価は71対戦に基づき、著者自身も統計的有意性が確定したとは述べていない。記事は、単独評価では700件中、軽度の上から目線スコアが0.5を超えた回答はなかったとも報告している。独立した再現・実測は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:25:28.144754+00:00",
+      "path": "articles/2026-12-25-author-ai-claude-opus-5.6-1.md"
     },
     {
       "name": "朝の光と、図書館への道順。違う台詞の声を「FURU Voice Lens」で比べてみた",
@@ -91197,6 +91610,24 @@
       ],
       "fetched_at": "2026-12-10T01:20:17.056823+00:00",
       "path": "articles/2026-12-08-author-qr-kurage.md"
+    },
+    {
+      "name": "設計の重要性、むしろ高まっていませんか？",
+      "genre": "article",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に示された設計上の効果は著者の説明であり、独立した実測や効果検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/junya108/status/2136945211083530697"
+      ],
+      "fetched_at": "2026-12-27T01:20:58.931154+00:00",
+      "path": "articles/2026-12-24-author-187451d8.md"
     },
     {
       "name": "請負と準委任の違い・SES契約・ベンダーロックイン｜システム外注の疑問Q&Aの作り方",
@@ -107141,6 +107572,37 @@
       "fetched_at": "2026-12-24T11:49:41.747072+00:00",
       "path": "entries/coding-agent/n8n-io-skills.md",
       "summary": "READMEによると、n8nのインスタンス単位MCPサーバーを介してコーディングエージェントからワークフローの作成・編集、フォルダーやプロジェクトへの整理、n8n Agentsの構築を行える。14個の機能スキル、50以上の参照文書と実例を含む。Antigravity用バンドルには15個のスキルとMCP接続が含まれると説"
+    },
+    {
+      "name": "oh-my-design",
+      "genre": "coding-agent",
+      "url": "https://github.com/kwakseongjae/oh-my-design",
+      "repo": "kwakseongjae/oh-my-design",
+      "license": "MIT",
+      "stars": 684,
+      "language": "JavaScript",
+      "created": "2026-04-13",
+      "updated": "2026-12-21",
+      "forks": 55,
+      "open_issues": 26,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 254556,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アーカイブの各DESIGN.mdは各社に帰属するデザインを教育目的で転載するとREADMEに記載。収録値の正確性や各社による承認は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2124488025388507466"
+      ],
+      "fetched_at": "2026-12-27T01:32:15.063405+00:00",
+      "path": "entries/coding-agent/kwakseongjae-oh-my-design.md",
+      "summary": "実在製品500件以上のDESIGN.mdアーカイブと、CJK画面向けのフロントエンドスキルを提供する。Claude Code、Codex、OpenCode、Cursorで利用でき、エージェントに製品のデザインシステムを参照させて画面を作る手順がREADMEに記載されている。"
     },
     {
       "name": "Virality skills",
@@ -124380,6 +124842,37 @@
       "fetched_at": "2026-12-26T22:54:55.755865+00:00",
       "path": "entries/coding-agent/codegobrrrr9-sidequest-agent.md",
       "summary": "Claude Codeがローカルに保存するセッションログを読み、習慣を5つの指標（Focus、Economy、Precision、Rigor、Delegation）で集計し、クラス、週単位のクエスト、3Dキャラクター、共有用PNGカードを含むHTMLレポートを生成する。レポートは ~/.sidequest-agent/"
+    },
+    {
+      "name": "Summit Trail — Unity AI Agentで作成したデモプロジェクト",
+      "genre": "coding-agent",
+      "url": "https://github.com/yuxel/unity-ai-agent-demo",
+      "repo": "yuxel/unity-ai-agent-demo",
+      "license": "unknown",
+      "language": "C#",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPI上でunknown。READMEでは第三者アセットの利用条件としてStandard Unity Asset Store EULAに言及しているが、リポジトリ自体のライセンスは確認できない。READMEの制作時間やエージェントの動作に関する記述は作者の説明で、独立検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 115086,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132056881354903724"
+      ],
+      "fetched_at": "2026-12-27T01:29:40.569515+00:00",
+      "path": "entries/coding-agent/yuxel-unity-ai-agent-demo.md",
+      "summary": "READMEによると、Unity AI Agentにプロンプトを入力して、地形・登山道・木・三人称操作キャラクター・旗・環境音・音楽・キー表示を含むシーンを作成したデモ。プロンプト9件と、完成したシーンを開いて操作する手順が掲載されている。エージェントがコードを書き、アセットを取り込み・生成し、プレイテストして各手順を"
     },
     {
       "name": "Taaruu",
@@ -158440,6 +158933,37 @@
       "summary": "課金画面の代表画像、利用可能なオンボーディングのプレビュー、価格体系、課金画面の分類を閲覧できる。カテゴリ別の索引や無料体験、月額・年額の比較資料もある。"
     },
     {
+      "name": "Learning English",
+      "genre": "link-inspiration",
+      "url": "https://github.com/interaminense/learning-english",
+      "repo": "interaminense/learning-english",
+      "license": "unknown",
+      "stars": 945,
+      "language": "unknown",
+      "created": "2017-03-22",
+      "updated": "2026-12-19",
+      "forks": 121,
+      "open_issues": 7,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できていません。READMEの提示範囲では、掲載リンク先の現行状態や各サービスの利用条件も確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124486579611902209"
+      ],
+      "fetched_at": "2026-12-27T01:31:20.159118+00:00",
+      "path": "entries/link-inspiration/interaminense-learning-english.md",
+      "summary": "英語学習に使える外部リソースを、ウェブサイト、Chrome拡張機能、講座、電子書籍、ゲーム、ポッドキャスト、ラジオ、翻訳ツール、動画の9カテゴリに整理して探せます。READMEにはBBC Learning English、British Councilなどのリンクも掲載されています。"
+    },
+    {
       "name": "UI Catalogue",
       "genre": "link-inspiration",
       "url": "https://github.com/Danil0v3s/ui-catalogue",
@@ -161500,6 +162024,37 @@
       "fetched_at": "2026-12-24T21:34:22.126986+00:00",
       "path": "entries/link-service/lineagett-cf-workers-nav.md",
       "summary": "Cloudflare Workers上で動作する個人用ナビゲーションページ。リンクの追加・編集・削除、Chrome／EdgeのHTMLブックマーク取り込み、JSONのインポート・エクスポートと自動バックアップに対応するとREADMEに記載。アイコン取得、ドラッグ並べ替え、ログイン後のみ表示するプライベートリンク、検索、"
+    },
+    {
+      "name": "3DStreet",
+      "genre": "link-service",
+      "url": "https://github.com/3DStreet/3dstreet",
+      "repo": "3DStreet/3dstreet",
+      "license": "unknown",
+      "stars": 372,
+      "language": "JavaScript",
+      "created": "2017-06-23",
+      "updated": "2026-12-26",
+      "forks": 58,
+      "open_issues": 267,
+      "commits_30d": 66,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 127160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはGoogle 3D Tiles、OpenStreetMap、WebXR等の機能を説明しているが、実環境での動作や再現性は独立確認していない。READMEに記載された一部Streetmixセグメントは未対応または部分対応。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124480516309373310"
+      ],
+      "fetched_at": "2026-12-27T01:27:52.740211+00:00",
+      "path": "entries/link-service/3dstreet-3dstreet.md",
+      "summary": "街路テンプレートまたはStreetmixの2D街路横断面から、都市計画向けの3Dシーンを作成する。READMEはGoogle 3D Tiles、OpenStreetMapとの連携、WebXRによる現地ARレビューを説明している。コンパニオンのBollard Buddyは、ブラウザ上の計測、位置情報に基づくオブジェクト配"
     },
     {
       "name": "K7",
@@ -220121,6 +220676,35 @@
       "summary": "手引書・PDF、動画、オフライン百科事典（ZIM形式）、オフライン地図、短い実用ガイドを一つのPCで使うデスクトップアプリ。キーワード検索に対応し、Windowsでは意味検索も利用できる。任意のローカルAIを使うチャットは資料のページを出典として示す。ローカルAIなしでも関連ページを探せる。"
     },
     {
+      "name": "PyAV",
+      "genre": "other",
+      "url": "https://github.com/PyAV-Org/PyAV",
+      "repo": "PyAV-Org/PyAV",
+      "license": "BSD-3-Clause",
+      "stars": 3365,
+      "language": "Nim",
+      "created": "2012-11-25",
+      "updated": "2026-12-27",
+      "forks": 479,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19310,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124457885149049036"
+      ],
+      "fetched_at": "2026-12-27T01:21:33.107671+00:00",
+      "path": "entries/other/pyav-org-pyav.md",
+      "summary": "FFmpegライブラリ向けのPythonバインディング。コンテナ、ストリーム、パケット、コーデック、フレームを通じたメディアへのアクセスと、データ変換を提供する。NumPyやPillowなど他のパッケージとのデータ受け渡しにも使える。"
+    },
+    {
       "name": "react-spinners",
       "genre": "other",
       "url": "https://github.com/davidhu2000/react-spinners",
@@ -231074,6 +231658,37 @@
       "summary": "jev()をWHERE句に置いて自然言語条件で行を絞り込む。jev_prob()で確率順に並べ、jev_choice()で指定した選択肢に分類できる。"
     },
     {
+      "name": "personal-edge-proxy",
+      "genre": "other",
+      "url": "https://github.com/yding-git/personal-edge-proxy",
+      "repo": "yding-git/personal-edge-proxy",
+      "license": "MIT",
+      "stars": 1301,
+      "language": "unknown",
+      "created": "2026-08-24",
+      "updated": "2026-09-11",
+      "forks": 146,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 147,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の「現機監査・実際の利用」は作者の報告で、独立した動作検証ではない。サービスの地域可用性やIP評価、アカウントの安全性は保証されず、実用性は利用環境に依存する。VPS事業者と対象サービスの規約を確認すること。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Manorgw/status/2132044857925652653"
+      ],
+      "fetched_at": "2026-12-27T01:31:33.508649+00:00",
+      "path": "entries/other/yding-git-personal-edge-proxy.md",
+      "summary": "Hysteria2を日常用の入口として、Xrayのルーティングで通常通信をVPS直結、指定したOpenAI・ChatGPT・Codex・Gemini等の通信をCloudflare WARP、必要に応じてClaude・Anthropicの通信を固定SOCKS5へ振り分ける構成例を提供する。REALITYやCloudfla"
+    },
+    {
       "name": "3DGS Render for Blender",
       "genre": "other",
       "url": "https://github.com/Kiri-Innovation/3dgs-render-blender-addon",
@@ -231751,6 +232366,37 @@
       "fetched_at": "2026-11-12T18:09:18.512178+00:00",
       "path": "entries/other/zhihui-hu-one-ip.md",
       "summary": "IPv4/IPv6の所在・事業者・ASN・評判スコア・地図表示、DNS/WebRTC漏洩検出、AI・動画配信サービス等への接続診断、Cloudflareエッジネットワークを使った速度測定、WHOIS、Global Ping、ブラウザー指紋・環境検出、サービス状態確認を提供する。中英語、ライト/ダークテーマ、モバイル表示"
+    },
+    {
+      "name": "libass",
+      "genre": "other",
+      "url": "https://github.com/libass/libass",
+      "repo": "libass/libass",
+      "license": "ISC",
+      "stars": 1233,
+      "language": "C",
+      "created": "2013-07-26",
+      "updated": "2026-12-25",
+      "forks": 274,
+      "open_issues": 186,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 3767,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124457885149049036"
+      ],
+      "fetched_at": "2026-12-27T01:22:27.582021+00:00",
+      "path": "entries/other/libass-libass.md",
+      "summary": "ASS/SSA（Advanced Substation Alpha/SubStation Alpha）形式の字幕を描画するポータブルな字幕レンダラー。READMEではVSFilterとのおおむねの互換性を説明している。"
     },
     {
       "name": "Media Downloader",
@@ -240152,6 +240798,37 @@
       "summary": "公式READMEによると、GeoJSはGIS・科学可視化・情報可視化をつなぐJavaScriptライブラリ。GeoJSONファイルおよびWMSサーバーのデータを読み込んで描画し、点・線・ポリゴンのほか、ピクセルマップ、等値線、ヒートマップ、コロプレスを扱う。注釈、凡例、アニメーション遷移、ウィジェットも備える。READ"
     },
     {
+      "name": "pysubs2",
+      "genre": "other",
+      "url": "https://github.com/tkarabela/pysubs2",
+      "repo": "tkarabela/pysubs2",
+      "license": "MIT",
+      "stars": 472,
+      "language": "Python",
+      "created": "2014-08-06",
+      "updated": "2026-11-10",
+      "forks": 71,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 3087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2124457885149049036"
+      ],
+      "fetched_at": "2026-12-27T01:22:21.812487+00:00",
+      "path": "entries/other/tkarabela-pysubs2.md",
+      "summary": "Pythonライブラリとして字幕ファイルを編集し、SubStation Alpha (ASS)、SubRip (SRT)、MicroDVD、MPL2、TMP、WebVTT、TTML、SAMI、およびOpenAI Whisper captionsを扱う。小規模なCLIツールで一括変換と字幕タイミングの調整もできる。"
+    },
+    {
       "name": "EasyConcertKorea",
       "genre": "other",
       "url": "https://github.com/brokenleg13/selfuse-ticket-bot",
@@ -245834,6 +246511,37 @@
       "fetched_at": "2026-11-26T22:13:32.910203+00:00",
       "path": "entries/other/emollick-ai-portals.md",
       "summary": "ブラウザー内で3Dワールドを生成し、カメラが自動で飛行します。各ワールドの終端にあるポータルを通ると次のワールドへ移り、ギャラリーで471のワールドを閲覧・検索できます。音やグラフィックス品質などの設定もあります。"
+    },
+    {
+      "name": "Bldrs Share",
+      "genre": "other",
+      "url": "https://github.com/bldrs-ai/Share",
+      "repo": "bldrs-ai/Share",
+      "stars": 203,
+      "forks": 39,
+      "open_issues": 500,
+      "size_kb": 359322,
+      "language": "JavaScript",
+      "created": "2021-07-14",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2124488076978168214"
+      ],
+      "fetched_at": "2026-12-27T01:33:57.395402+00:00",
+      "path": "entries/other/bldrs-ai-share.md",
+      "summary": "CAD・BIMモデルをブラウザーで表示し、要素の検索や断面表示ができます。READMEでは、モデルをドラッグ＆ドロップして開け、データをアップロードせずに利用でき、オフラインにも対応すると説明されています。GitHubを使ったモデル共有、Gitでの複数ユーザーによるバージョン管理、モデル内の課題マーカーにも対応します。"
     },
     {
       "name": "英语刷题机 Android",
@@ -260890,6 +261598,30 @@
       "fetched_at": "2026-12-22T23:50:34Z",
       "path": "models/other/cbncbn-deepseek-v4.1-flash-1214-oq2.5e-mtp-lessthink.md",
       "summary": "作者は、DeepSeek-V4.1-Flash-1214の2.5-bit MLX量子化モデルの重みを直接編集し、推論時の過剰な自己反省を抑える試みとして公開しています。ベンチマークのトークン削減率や性能への影響は作者の報告であり、独立実測ではありません。"
+    },
+    {
+      "name": "Dense_750M_ja_instruct",
+      "genre": "other",
+      "url": "https://huggingface.co/rsu/Dense_750M_ja_instruct",
+      "model": "rsu/Dense_750M_ja_instruct",
+      "license": "apache-2.0",
+      "downloads": 164,
+      "likes": 1,
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードでは重みをApache 2.0とする一方、同じ記述に「非商用限定」とあり、利用条件が矛盾している。適用される利用条件は要確認。学習工程・GPU条件・品質に関する記述はモデル作者の説明であり、独立検証済みではない。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132046773409698049"
+      ],
+      "fetched_at": "2026-12-27T10:31:00+09:00",
+      "path": "models/other/rsu-dense_750m_ja_instruct.md",
+      "summary": "約7.47億パラメータの日本語対話・指示応答モデル。モデルカードには日本語の質問応答例と、Transformersでチャット生成するコード例が掲載されている。最大系列長は1,024トークンと記載。"
     },
     {
       "name": "Dirtflow v0",
@@ -288182,6 +288914,37 @@
       "summary": "公式READMEは、1枚の画像とユーザー指定のカメラ経路を条件に、世界整合性のある3D点群シーケンスを生成し、カスタム軌道でシーン動画を探索できると説明している。RGB・深度動画を整列して生成し、3D再構成に利用する機能も説明されている。性能表の数値はREADME掲載のWorldScoreベンチマーク結果であり、独立測"
     },
     {
+      "name": "wallstreet-explainer",
+      "genre": "video-gen",
+      "url": "https://github.com/HeyChengC/wallstreet-explainer",
+      "repo": "HeyChengC/wallstreet-explainer",
+      "license": "unknown",
+      "stars": 1616,
+      "language": "JavaScript",
+      "created": "2026-10-18",
+      "updated": "2026-12-12",
+      "forks": 253,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 88222,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は素材検索、証拠画面の切り抜き、音声生成、編集、人物切り抜き、図表等の自動化を述べている。READMEにも対応機能の説明はあるが、成果の品質や再現性は独立確認していない。READMEによればニュース画面等はコメント・解説用途で出典を記載する想定。第三者素材の権利条件は個別確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124478686963601850"
+      ],
+      "fetched_at": "2026-12-27T01:27:07.959587+00:00",
+      "path": "entries/video-gen/heychengc-wallstreet-explainer.md",
+      "summary": "READMEでは、選題または口播動画を入力して財経・テクノロジー解説動画を作るワークフローとして説明されている。横16:9・縦9:16、口播あり・なしの4モードを掲載。素材検索、ニュースページの画面取得、重要箇所の強調、数字や金額の図表化、音声付与、動画出力などを説明している。これらはREADME記載の機能説明であり、"
+    },
+    {
       "name": "Pireel",
       "genre": "video-gen",
       "url": "https://github.com/pireel/pireel",
@@ -290891,6 +291654,37 @@
       "fetched_at": "2026-12-21T03:09:46.282851+00:00",
       "path": "entries/video-gen/faviovazquez-showtime.md",
       "summary": "公式READMEでは、コーディングエージェントに指示して、モーショングラフィックス、ナレーション、音楽、効果音、字幕、映像編集、プラットフォーム向け書き出しを行うローカル動画制作ツールと説明されています。クラウドAIサービスやAPIキーを使わず、アップロードなしで動作するとREADMEは述べています。"
+    },
+    {
+      "name": "VideoRSI",
+      "genre": "video-gen",
+      "url": "https://github.com/Steller-Chen/VideoRSI-code",
+      "repo": "Steller-Chen/VideoRSI-code",
+      "license": "Apache-2.0",
+      "stars": 358,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-02",
+      "forks": 7,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 8716,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文はStep 2の途中で終了しているため、動画生成の後半手順や追加条件は確認できていない。READMEが説明する品質上の効果は独立実測では未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132054173424226808"
+      ],
+      "fetched_at": "2026-12-27T01:29:57.875369+00:00",
+      "path": "entries/video-gen/steller-chen-videorsi-code.md",
+      "summary": "プロンプトからThree.jsの3Dシーンプログラムを作成し、実行可能な4Dセルフチェックでシーンとカメラの動きを検査して、プロキシ動画をレンダリングする。READMEの説明では、その後プロキシ動画を参照として動画モデルが最終動画を生成する。"
     },
     {
       "name": "ID-V2V",
