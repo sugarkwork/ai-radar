@@ -1,5 +1,5 @@
 {
-  "count": 12586,
+  "count": 12608,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10203,6 +10203,41 @@
       "summary": "無料・オープンソースのデジタル彫刻ツール。Linux / macOS / Windows で動作し、アカウント不要・テレメトリなし・アプリ内課金なし。v0.10.11 で README とアプリ内の表記から他社製品名を外し、「Classic sculpting keys」「Classic layout」などの自社名に統",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "AHA-3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/KevinXu02/aha-3d",
+      "repo": "KevinXu02/aha-3d",
+      "license": "Apache-2.0",
+      "stars": 759,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-12-27",
+      "forks": 58,
+      "open_issues": 5,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 74796,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの注意では、形状生成など一部の処理がCodexを `--sandbox danger-full-access` で実行し、作業ディレクトリ外のファイルにもアクセスできる。prepは再構成の検証前にモデル呼び出しやローカルコマンドを実行する場合がある。READMEは信頼できる入力とリポジトリのみを使うよう案内している。結果の正式な受け入れは保留で、品質状態と未解決の品質指摘は別途確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131275067065798889"
+      ],
+      "fetched_at": "2026-12-27T19:50:41.325024+00:00",
+      "path": "entries/3d-motion/kevinxu02-aha-3d.md",
+      "summary": "部屋の動画または写真から、家具・素材・照明を含む編集可能なBlenderシーンを作成する。生成結果はブラウザーで確認でき、ファーストパーソン視点のウォークスルーも構築できる。READMEでは、形状生成、外観処理、異常修復などの一部工程にCodexを使用すると説明している。",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
@@ -23554,6 +23589,40 @@
       ]
     },
     {
+      "name": "STAGES Lens Lab",
+      "genre": "3d-motion",
+      "url": "https://github.com/STAGES-AI/lens-lab",
+      "repo": "STAGES-AI/lens-lab",
+      "license": "GPL-3.0",
+      "stars": 23,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 10479,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2137233799301972183"
+      ],
+      "fetched_at": "2026-12-27T19:54:42.939793+00:00",
+      "path": "entries/3d-motion/stages-ai-lens-lab.md",
+      "summary": "BlenderのNサイドバーで、カメラのDolly・Orbit・Jibリグ、レンズ・絞り・フォーカス、センサー形式、フィルム／プリント／デジタルの色調設定や光学効果を操作する。READMEは69のカメラ形式、441のレンズ選択肢、147のフィルム・プリント・デジタルプロファイルを掲載。カメラ移動と設定をUSD、Afte",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "repo": "alton47/threejs-skills",
       "name": "Three.js AI Skills",
       "genre": "3d-motion",
@@ -23969,6 +24038,41 @@
         "3d-motion",
         "robotics",
         "game",
+        "animation"
+      ]
+    },
+    {
+      "name": "ComfyUI-SHARP-Portrait",
+      "genre": "3d-motion",
+      "url": "https://github.com/lueluelue12138/ComfyUI-SHARP-Portrait",
+      "repo": "lueluelue12138/ComfyUI-SHARP-Portrait",
+      "license": "MIT",
+      "stars": 21,
+      "language": "JavaScript",
+      "created": "2026-11-22",
+      "updated": "2026-12-15",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 5683,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の開発環境はWindows、Python 3.12、NVIDIA CUDA、ComfyUI 0.42.5、フロントエンド1.55.18、12 GB VRAMのノートPC。他環境は未検証。単一画像に写らない領域はモデルが推測し、顔・服・背景が変わる場合がある。高解像度や長い軌跡の負荷、および再構成品質は体系的に検証されていない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2125033407503798299"
+      ],
+      "fetched_at": "2026-12-27T20:00:06.804020+00:00",
+      "path": "entries/3d-motion/lueluelue12138-comfyui-sharp-portrait.md",
+      "summary": "人物写真1枚からGaussian splatを作り、3Dカメラを操作して新しい視点を選べる。新視点画像をQwenとSplat Repairで補修し、原画像やアップロードした特写を参照した局所精修もできる。カメラのキーフレームと補間を使った逐フレームの画像出力にも対応する。",
+      "purposes": [
+        "3d-motion",
         "animation"
       ]
     },
@@ -40757,6 +40861,41 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Bytebot",
+      "genre": "agent-framework",
+      "url": "https://github.com/bytebot-ai/bytebot",
+      "repo": "bytebot-ai/bytebot",
+      "license": "Apache-2.0",
+      "stars": 11084,
+      "language": "TypeScript",
+      "created": "2025-02-03",
+      "updated": "2025-09-12",
+      "forks": 1509,
+      "open_issues": 73,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19011,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は3分で実行できるとする一方、公式READMEのクイックスタート見出しは2分でデプロイと記載。所要時間の主張が一致しない。 ログイン時の2FA対応はパスワードマネージャー経由とREADMEに記載。投稿のCAPTCHA自動入力、日常作業を90%削減という効果はREADMEで確認できず、未確認。READMEは「2分でデプロイ」と説明しており、投稿の「3分で実行」と所要時間が異なる。リポジトリはアーカイブ済みで、直近30日・90日のコミットは0件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131280818412896689"
+      ],
+      "fetched_at": "2026-12-27T19:51:27.163385+00:00",
+      "path": "entries/agent-framework/bytebot-ai-bytebot.md",
+      "summary": "公式READMEによると、BytebotはUbuntuの仮想デスクトップを使うAIエージェント。ブラウザーやIDEなどのデスクトップアプリ操作、ファイルのダウンロードと整理、PDF等の処理、複数アプリにまたがるタスクに対応すると説明されている。パスワードマネージャーを使った認証と2FAにも言及がある。これらはREADM",
+      "purposes": [
+        "agent-framework",
+        "documents"
       ]
     },
     {
@@ -63272,6 +63411,27 @@
       ]
     },
     {
+      "name": "11月24日のドル円・ユーロドル・ゴールド見通しとEA稼働時の注意点",
+      "genre": "article",
+      "url": "https://panding.info/fx/market-2026-11-24/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "相場データや見通しの独立検証はしていない。記事は2026-11-24時点の情報に基づき、価格の先行きやEAの成績を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cha3_1984/status/2125022876436926675"
+      ],
+      "fetched_at": "2026-12-27T19:53:34.764451+00:00",
+      "path": "articles/2026-11-24-author-11-24-ea.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "15 things you can do with Grok Bot while you're busy doing something else",
       "genre": "article",
       "url": "https://x.com/XFreeze/status/2113510936242016555",
@@ -64276,6 +64436,27 @@
       "path": "articles/2026-12-15-author-a-new-kind-of-cyberattack-is-targeting-coding-agents.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "A postmortem of three recent issues",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+      "published": "2025-09-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「2026年4月23日のClaude Code品質報告」と、指定された記事は別資料。指定記事の公開日は2025年9月17日で、2025年8〜9月のClaudeインフラ障害を扱う。投稿文の2026年の主張の根拠としては扱わない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Pa3ck3/status/2131275967679045896"
+      ],
+      "fetched_at": "2026-12-27T19:53:12.020815+00:00",
+      "path": "articles/2025-09-17-author-a-postmortem-of-three-recent-issues.md",
+      "purposes": [
+        "ops"
       ]
     },
     {
@@ -68455,6 +68636,25 @@
       "path": "articles/2026-11-13-author-an-update-on-our-recent-security-incident.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "An update on recent Claude Code quality reports",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/april-23-postmortem",
+      "published": "2026-04-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Pa3ck3/status/2131275967679045896"
+      ],
+      "fetched_at": "2026-12-27T19:53:11.816823+00:00",
+      "path": "articles/2026-04-23-author-an-update-on-recent-claude-code-quality-reports.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -146073,6 +146273,41 @@
       ]
     },
     {
+      "name": "Auto Approve for Muse",
+      "genre": "coding-agent",
+      "url": "https://github.com/homieyangg/muse-auto-approve",
+      "repo": "homieyangg/muse-auto-approve",
+      "license": "MIT",
+      "stars": 202,
+      "language": "JavaScript",
+      "created": "2026-09-29",
+      "updated": "2026-12-27",
+      "forks": 31,
+      "open_issues": 3,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 5021,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "非公式ツールで、READMEは自動承認によりアシスタントのアクセス内容に対する人の確認を省くと説明している。信頼ルールの範囲を確認して利用すること。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137012843136393553"
+      ],
+      "fetched_at": "2026-12-27T20:04:51.124612+00:00",
+      "path": "entries/coding-agent/homieyangg-muse-auto-approve.md",
+      "summary": "muse.aiの承認カードでAllowをクリックし、設定した信頼ルールに合うサイト・操作・チャットのリクエストを自動承認するChrome拡張。カードに「Always allow」がある場合はそれを選択する。購入・チェックアウトのカードは設定にかかわらず自動承認されず、「Just this once」のみ表示される。Gi",
+      "purposes": [
+        "coding-agent",
+        "web-tools"
+      ]
+    },
+    {
       "name": "ELIJAH-1.5M",
       "genre": "coding-agent",
       "url": "https://github.com/veriepicc/Elijah",
@@ -196348,6 +196583,29 @@
       ]
     },
     {
+      "name": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "genre": "image-gen",
+      "url": "https://arxiv.org/abs/2612.12225",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載の処理時間は論文著者による端末上の測定で、独立検証ではない。論文の測定範囲ではモデル読み込み・コンパイル・ウォームアップ・ファイル書き込みを含まない。配布ページではコードとモデルは未公開とされている。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131282842554384771"
+      ],
+      "fetched_at": "2026-12-27T19:50:14.246535+00:00",
+      "path": "articles/2026-12-08-author-dreamlite2-efficient-on-device-image-generation-and-editing-with-hybrid-diffusio.md",
+      "purposes": [
+        "image-gen",
+        "model-design",
+        "training"
+      ]
+    },
+    {
       "name": "Dreamlet 1.0",
       "genre": "image-gen",
       "url": "https://huggingface.co/butterfly-ai-labs/Dreamlet-1.0",
@@ -215955,6 +216213,43 @@
       ]
     },
     {
+      "name": "Zotero MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "repo": "54yyyu/zotero-mcp",
+      "license": "MIT",
+      "stars": 6682,
+      "language": "Python",
+      "created": "2025-03-22",
+      "updated": "2026-12-22",
+      "forks": 548,
+      "open_issues": 118,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17663,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137213415164940543"
+      ],
+      "fetched_at": "2026-12-27T20:01:18.808097+00:00",
+      "path": "entries/mcp-server/54yyyu-zotero-mcp.md",
+      "summary": "Zoteroの研究ライブラリをAIアシスタントに接続し、タイトル・著者・タグ・コレクション・全文・意味検索、メタデータやPDF本文の閲覧、ページ範囲・ページ画像の取得、注釈、論文やファイルの追加、コレクション・タグ管理、重複統合を行う。MCPサーバー、zotero-cliとエージェントスキル、Zotero内のチャットプ",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "documents",
+        "development"
+      ]
+    },
+    {
       "name": "21st MCP compatibility proxy (formerly Magic MCP)",
       "genre": "mcp-server",
       "url": "https://github.com/21st-dev/magic-mcp",
@@ -216705,6 +217000,41 @@
       "purposes": [
         "mcp-server",
         "agent"
+      ]
+    },
+    {
+      "name": "Paper Search MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/openags/paper-search-mcp",
+      "repo": "openags/paper-search-mcp",
+      "license": "MIT",
+      "stars": 3384,
+      "language": "Python",
+      "created": "2025-04-06",
+      "updated": "2026-10-02",
+      "forks": 332,
+      "open_issues": 34,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 46,
+      "size_kb": 1836,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたプラットフォーム別の動作結果はリポジトリ内テストに基づく作者側の報告で、独立検証ではない。検索・全文取得の可否は提供元や個別レコード、API制限により異なる。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137213415164940543"
+      ],
+      "fetched_at": "2026-12-27T20:00:49.890633+00:00",
+      "path": "entries/mcp-server/openags-paper-search-mcp.md",
+      "summary": "arXiv、PubMed、bioRxiv、Semantic Scholar、Crossref、OpenAlex、Europe PMCなど複数の学術情報源を対象に論文検索を行い、結果を標準化・重複排除する。download_with_fallback は提供元のオープンアクセスリンク等を順に試し、利用可能な場合にPDF取",
+      "purposes": [
+        "mcp-server",
+        "documents"
       ]
     },
     {
@@ -218688,6 +219018,41 @@
       "summary": "sing-boxを利用するプロキシクライアント。共有リンクやサブスクリプション、Clash/mihomo設定などを取り込み、アプリやサイトごとに接続先を指定できます。通信状況や、リクエストに適用されるルールとノードを確認できます。CLI、ローカルHTTP API、MCPサーバー、インストール可能なスキルを提供します。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Docling MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/docling-project/docling-mcp",
+      "repo": "docling-project/docling-mcp",
+      "license": "MIT",
+      "stars": 825,
+      "language": "Python",
+      "created": "2025-03-14",
+      "updated": "2026-12-08",
+      "forks": 156,
+      "open_issues": 28,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 13892,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2137213415164940543"
+      ],
+      "fetched_at": "2026-12-27T20:01:10.868290+00:00",
+      "path": "entries/mcp-server/docling-project-docling-mcp.md",
+      "summary": "Doclingライブラリを使い、PDFを構造化形式のDoclingDocument JSONに変換するMCPツールを提供する。READMEには文書生成、ローカルキャッシュ、ローカルファイルとURLを入力元にする機能、メモリ管理、Milvusへのアップロードと検索を使うRAG機能も記載されている。OCRと表構造検出は変換",
+      "purposes": [
+        "mcp-server",
+        "rag",
+        "documents",
+        "development"
       ]
     },
     {
@@ -220680,6 +221045,40 @@
       ]
     },
     {
+      "name": "Anki MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/nailuoGG/anki-mcp-server",
+      "repo": "nailuoGG/anki-mcp-server",
+      "license": "unknown",
+      "stars": 259,
+      "language": "TypeScript",
+      "created": "2025-02-24",
+      "updated": "2026-12-24",
+      "forks": 38,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 30367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではAnki、AnkiConnect、Node.js 20.11以降が前提。Anki同期ツールは同期操作を実行し、ローカルとリモートのコレクションを統合または上書きする可能性があるため、confirm:trueを要求すると説明されている。ライセンス欄はGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137213415164940543"
+      ],
+      "fetched_at": "2026-12-27T20:01:32.044297+00:00",
+      "path": "entries/mcp-server/nailuogg-anki-mcp-server.md",
+      "summary": "AnkiConnectを介し、MCPクライアントからAnkiのデッキやタグ、ノートタイプの一覧取得、ノートの作成・一括作成・検索・更新・削除などを行う。AnkiWeb同期を開始するツールも含む。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Awesome Gaussian Skills",
       "genre": "mcp-server",
       "url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
@@ -221457,6 +221856,42 @@
         "mcp-server",
         "tts-audio",
         "coding-agent",
+        "development"
+      ]
+    },
+    {
+      "name": "Inkscape MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/aravindev/inkscape_mcp",
+      "repo": "aravindev/inkscape_mcp",
+      "license": "MIT",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-05-23",
+      "updated": "2026-12-21",
+      "forks": 24,
+      "open_issues": 8,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 64,
+      "size_kb": 1926,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Museとの互換性およびMuseでの設定手順はREADMEで確認できない。READMEの対応環境・テスト記載は作者による説明で、こちらでは実機検証していない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137162328554516952"
+      ],
+      "fetched_at": "2026-12-27T20:04:46.287390+00:00",
+      "path": "entries/mcp-server/aravindev-inkscape_mcp.md",
+      "summary": "READMEによると、Inkscape MCPはAIエージェントからInkscapeを操作し、パス編集、効果・フィルター適用、LaTeX数式やバーコードの生成、形式変換、文書構造の照会・書き換えなどを行うMCPサーバー。GUI上のライブ操作と、GUIなしのCLI実行を説明している。これらはREADMEに記載された機能で",
+      "purposes": [
+        "mcp-server",
+        "agent",
         "development"
       ]
     },
@@ -224485,6 +224920,42 @@
       ]
     },
     {
+      "name": "aseprite-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/Vollkorn-Games/aseprite-mcp",
+      "repo": "Vollkorn-Games/aseprite-mcp",
+      "license": "MIT",
+      "stars": 4,
+      "language": "TypeScript",
+      "created": "2026-03-01",
+      "updated": "2026-09-02",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 143,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Museとの接続・互換性はREADMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137162328554516952"
+      ],
+      "fetched_at": "2026-12-27T20:03:57.147090+00:00",
+      "path": "entries/mcp-server/vollkorn-games-aseprite-mcp.md",
+      "summary": "AsepriteをMCP経由で操作するサーバー。READMEにはスプライトの作成・編集、ピクセル描画、レイヤーやフレーム、パレットの管理、アニメーション操作、PNG・スプライトシート・GIFの書き出しなどが記載されている。68個のツール、14カテゴリとREADMEは説明している。",
+      "purposes": [
+        "mcp-server",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "pixelduet",
       "genre": "mcp-server",
       "url": "https://github.com/kimjungminn24/pixel-duet",
@@ -224690,6 +225161,41 @@
         "mcp-server",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "krita-art-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/FairCat-GD/krita-art-mcp",
+      "repo": "FairCat-GD/krita-art-mcp",
+      "license": "GPL-3.0",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 7832,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2137162328554516952"
+      ],
+      "fetched_at": "2026-12-27T20:04:49.406114+00:00",
+      "path": "entries/mcp-server/faircat-gd-krita-art-mcp.md",
+      "summary": "READMEによると、Krita MCPサーバーとプラグインが連携してKritaのブラシで描画する。作業コピー上で既存レイヤーを保護し、レイヤーやグループの複製・移動・整理・削除、変形、マスク、比較表示、別のKRAまたはORAへの保存に対応すると説明されている。README記載のv0.32.1は25ツール。描画がペイン",
+      "purposes": [
+        "mcp-server",
+        "graphics"
       ]
     },
     {
@@ -272667,6 +273173,40 @@
       ]
     },
     {
+      "name": "AWAvenue 秋风广告规则",
+      "genre": "other",
+      "url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+      "repo": "TG-Twilight/AWAvenue-Ads-Rule",
+      "license": "GPL-3.0",
+      "stars": 7199,
+      "language": "Adblock Filter List",
+      "created": "2023-03-03",
+      "updated": "2026-12-26",
+      "forks": 188,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 13137,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "広告の遮断効果や誤判定の程度は独立に確認していない。READMEに記載された効果は作者側の説明。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137201587118583813"
+      ],
+      "fetched_at": "2026-12-27T20:02:16.872554+00:00",
+      "path": "entries/other/tg-twilight-awavenue-ads-rule.md",
+      "summary": "作者の説明では、アプリの広告SDKやサーバーとの通信をネットワーク層で遮断する広告ルール集。AdGuard系、Hosts、Mosdns、Dnsmasq、Clash Meta、Quantumult X、Shadowrocket、Surge、Surfboard、RouterOSなど向けの形式を案内している。ルールは広告・プ",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Motion Primitives",
       "genre": "other",
       "url": "https://github.com/ibelick/motion-primitives",
@@ -277555,6 +278095,41 @@
       ]
     },
     {
+      "name": "Search",
+      "genre": "other",
+      "url": "https://github.com/driceroland/Search",
+      "repo": "driceroland/Search",
+      "stars": 4935,
+      "forks": 638,
+      "open_issues": 38,
+      "size_kb": 30196,
+      "language": "Swift",
+      "created": "2026-09-20",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125024162607399166"
+      ],
+      "fetched_at": "2026-12-27T19:58:40.230521+00:00",
+      "path": "entries/other/driceroland-search.md",
+      "summary": "READMEでは、WebKitを使うmacOS向けブラウザーとして、タブの分割表示、リーディングモード、広告・トラッカーのネットワークレベルでのブロック、ピクチャーインピクチャー、パスワード管理、Chrome拡張機能の利用などを説明している。機能とプライバシーの説明はリポジトリ作者による記述。",
+      "purposes": [
+        "security",
+        "web-tools"
+      ]
+    },
+    {
       "name": "Open Duck Mini v2",
       "genre": "other",
       "url": "https://github.com/apirrone/Open_Duck_Mini",
@@ -282028,6 +282603,40 @@
       "summary": "READMEは、Shodanの検索、IP情報の高速・一括照会、リアルタイムのストリーミングAPI、ネットワークアラート管理、Exploit検索API、データの一括ダウンロード、Shodan DNS DBのドメイン情報参照、およびコマンドラインインターフェースを機能として挙げている。これらはREADMEの説明であり、独立",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ZSWatch",
+      "genre": "other",
+      "url": "https://github.com/ZSWatch/ZSWatch",
+      "repo": "ZSWatch/ZSWatch",
+      "license": "GPL-3.0",
+      "stars": 3493,
+      "language": "C",
+      "created": "2022-08-27",
+      "updated": "2026-11-26",
+      "forks": 344,
+      "open_issues": 34,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 262258,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2125054297557938237"
+      ],
+      "fetched_at": "2026-12-27T19:58:48.881425+00:00",
+      "path": "entries/other/zswatch-zswatch.md",
+      "summary": "Zephyr RTOSを基盤とするスマートウォッチのファームウェアとハードウェア設計を提供。READMEでは、ジェスチャー操作、手首を上げた際の画面起動、歩数計測、切り替え可能な文字盤、天気・通知表示などを機能として挙げている。iOSは公式コンパニオンアプリを案内し、Android版は実験的で招待が必要としている。",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -315381,6 +315990,41 @@
       ]
     },
     {
+      "name": "猫窝 Meow",
+      "genre": "other",
+      "url": "https://github.com/upchr/meow",
+      "repo": "upchr/meow",
+      "license": "GPL-3.0",
+      "stars": 208,
+      "language": "Java",
+      "created": "2026-11-09",
+      "updated": "2026-12-27",
+      "forks": 21,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 121867,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの開発声明では、コード・文書・テスト・リリース工程をAI駆動で行い、作者が各版を手作業で検証できないとしています。実用性・各機能の再現性は独立確認していません。投稿の「10家网盘」についてREADMEは10社対応を主張していますが、対象サービス一覧や各社での動作はこの資料から確認できません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137178182763638848"
+      ],
+      "fetched_at": "2026-12-27T20:02:15.896488+00:00",
+      "path": "entries/other/upchr-meow.md",
+      "summary": "READMEの説明によると、動画再生、弾幕・字幕、IPTV/ウェブライブ、TVBox・Fongmi等の外部ソース設定、網盤やWebDAV/SMB/ローカルの片庫、WebDAVによる視聴進捗同期に対応します。Windows、macOS、iOS、Android TV、fnOSのアプリに加え、Dockerで起動するWeb構成",
+      "purposes": [
+        "ops",
+        "media"
+      ]
+    },
+    {
       "name": "Kokoro Engine",
       "genre": "other",
       "url": "https://github.com/chyinan/Kokoro-Engine",
@@ -322876,6 +323520,40 @@
       "summary": "インドの地図で列車を探し、経路、車両、過去の運行状況を確認できます。位置情報または地図上の長押し位置から通過列車の候補を比較でき、自然言語で地図を検索できます。駅を選ぶと発着案内や報告情報を確認できます。READMEによると、列車の位置や速度は時刻表、過去の区間所要時間、利用可能な報告から推定されます。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AASpriteStacker",
+      "genre": "other",
+      "url": "https://github.com/dmsimon1/AASpriteStacker",
+      "repo": "dmsimon1/AASpriteStacker",
+      "license": "MIT",
+      "stars": 47,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-19",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 65,
+      "size_kb": 12787,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2131275287199642031"
+      ],
+      "fetched_at": "2026-12-27T19:50:38.167689+00:00",
+      "path": "entries/other/dmsimon1-aaspritestacker.md",
+      "summary": "READMEでは、WebGL2で動作する2.5Dアイソメトリックおよび6-DOF向けエンジンSDKとして説明されている。ボクセルDDAや3D SDFによる描画、回転時のアンチエイリアス、透明オーバーレイ、物理・ナビゲーション機能などを掲げる。",
+      "purposes": [
+        "3d-motion",
+        "development",
+        "graphics"
       ]
     },
     {
@@ -361706,6 +362384,33 @@
       "fetched_at": "2026-12-26T11:15:09Z",
       "path": "models/tts-audio/software-mansion-reverb-tts.md",
       "summary": "参照音声とその書き起こしを使い、参照話者の声質などを反映した音声を生成するゼロショット音声クローニング対応のTTSモデル。モデルカードでは、英語・ドイツ語・フランス語・スペイン語・イタリア語・ポーランド語・ポルトガル語の7言語に対応し、参照音声は3〜20秒のクリーンな音声を想定すると説明している。日本語は対応言語に含ま",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Robin",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/FixedSeed/Robin",
+      "model": "FixedSeed/Robin",
+      "license": "other",
+      "downloads": 377,
+      "likes": 30,
+      "created": "2026-11-09",
+      "updated": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPUメモリ値、音声変換時に言葉・タイミング・話し方を保つという説明、LoRA学習の品質は配布者の記載であり、独立した実機検証は未確認。ライセンスはFixed Seed Open License。GitHubリポジトリには別途Apache-2.0ライセンスファイルもあるため、コードとモデル重みの利用条件を区別して確認すること。",
+      "type": "model",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/wildmindai/status/2125025605993541864"
+      ],
+      "fetched_at": "2026-12-27T19:54:37Z",
+      "path": "models/tts-audio/fixedseed-robin.md",
+      "summary": "テキストから音声を生成し、文章で声の特徴を指定できる。最大45秒の録音を別の声で再生成する音声変換と、文字起こし付き録音から声のLoRAを学習する機能も案内されている。英語・日本語を個別または同じ文中で指定でき、出力は48 kHzと記載。これらは配布者の説明で、品質や保持効果を独立検証した結果ではない。",
       "purposes": [
         "tts-audio"
       ]
