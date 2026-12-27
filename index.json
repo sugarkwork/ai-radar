@@ -1,5 +1,5 @@
 {
-  "count": 11117,
+  "count": 11124,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -150687,6 +150687,37 @@
       "summary": "画像をアップスケール・精細化するMagnific。原チェックではFreepik傘下のmagnific.comへの転送を確認。"
     },
     {
+      "name": "MangaScreen JP",
+      "genre": "image-gen",
+      "url": "https://github.com/FURUYAN1234/ComfyUI-MangaScreen-JP",
+      "repo": "FURUYAN1234/ComfyUI-MangaScreen-JP",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 7646,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "QwenモデルにはコードのMITライセンスとは別の研究・評価条件があり、READMEは商用利用に別許諾が必要と記載。モデル重みは配布ZIPに含まれず、入力画像や他の重みの利用条件も別途確認が必要。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:32:09.648826+00:00",
+      "path": "entries/image-gen/furuyan1234-comfyui-mangascreen-jp.md",
+      "summary": "ComfyUI向けの漫画スクリーントーン加工ワークフロー。入力画像の幅・高さ・縦横比を保ち、内部の約2MP処理後に網点処理前の原寸へ戻すとREADMEに記載されています。日本語説明、編集可能な指示文とリセット機能、8項目の仕上げ調整があります。READMEはAI画像編集を含むため、画素内容や構図の完全一致は保証しないと"
+    },
+    {
       "name": "Microsoft AI公式記事：MAI Image 2.7とCanvasの紹介",
       "genre": "image-gen",
       "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
@@ -172213,6 +172244,37 @@
       ],
       "fetched_at": "2026-12-20T19:41:44.396725+00:00",
       "path": "articles/2026-12-17-author-justlend-mcp-server-full-read-write.md"
+    },
+    {
+      "name": "Local Handoff MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/FURUYAN1234/local-handoff-mcp",
+      "repo": "FURUYAN1234/local-handoff-mcp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 557,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:32:59.986438+00:00",
+      "path": "entries/mcp-server/furuyan1234-local-handoff-mcp.md",
+      "summary": "同じPC上でAI開発エージェントを切り替える際、作業フォルダーに保存された目的、完了した作業、担当、次の操作を確認して続行できます。チェックポイントはローカルのSQLiteに保存されます。READMEにはCodex、Antigravity、Claude Code、OpenCode、Strata、Muse Codeの接続"
     },
     {
       "name": "McClipFace plugin",
@@ -278900,6 +278962,35 @@
       "summary": "ComfyUIでMiniMax-H3を使い、音声のみのTTS生成、または入力動画をガイドにしたV2A音声生成を行うカスタムノード。READMEによると、V2Aでは動画フレームを出力画像として渡し、生成音声とともに動画保存ノードへ接続できる。長文向けの連鎖コンテキスト窓や参照画像スロットも備えると説明されている。これらの"
     },
     {
+      "name": "ComfyUI-Local-Narration-Japanese",
+      "genre": "tts-audio",
+      "url": "https://github.com/FURUYAN1234/ComfyUI-Local-Narration-Japanese",
+      "repo": "FURUYAN1234/ComfyUI-Local-Narration-Japanese",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-09-14",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 2858,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:31:55.080994+00:00",
+      "path": "entries/tts-audio/furuyan1234-comfyui-local-narration-japanese.md",
+      "summary": "READMEでは、Irodori、Qwen3-TTS、Gemini 3.8 Flash TTS、Flash-Lite TTS、ElevenLabsを切り替えるComfyUIワークフローとして紹介されています。AI相談・手動での台詞や声の設定、生成前の読み確認、音声生成、結果音声の再生・保存に対応すると説明されています。"
+    },
+    {
       "name": "ComfyUI-Reverb-TTS",
       "genre": "tts-audio",
       "url": "https://github.com/Wolfricbr/ComfyUI-Reverb-TTS",
@@ -278929,6 +279020,37 @@
       "fetched_at": "2026-12-26T05:57:24.331258+00:00",
       "path": "entries/tts-audio/wolfricbr-comfyui-reverb-tts.md",
       "summary": "READMEは、ComfyUI上でReverb-TTSのFP32/FP16/INT8/INT4重みをローカル読み込みし、テキストから音声を生成してPCM 24-bit、PCM 16-bitまたはfloatのWAVへ保存できると説明しています。参照音声とその正確な書き起こしを使った音声複製、ローカルのプリセット音声、.n"
+    },
+    {
+      "name": "ComfyUI-YuE2-Japanese",
+      "genre": "tts-audio",
+      "url": "https://github.com/FURUYAN1234/ComfyUI-YuE2-Japanese",
+      "repo": "FURUYAN1234/ComfyUI-YuE2-Japanese",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 12070,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力された投稿抜粋は漫画制作エコシステムの案内で、このリポジトリREADMEが説明する日本語作曲ワークフローとは内容が一致しません。登録内容は指定されたリポジトリのREADMEに基づきます。YuE2-3BおよびYuE2-Vaeの重みはCC BY-NC 4.0とREADMEに記載されています。モデル条件はソフトウェアのApache-2.0ライセンスと別です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:32:02.146710+00:00",
+      "path": "entries/tts-audio/furuyan1234-comfyui-yue2-japanese.md",
+      "summary": "日本語で希望を入力し、LM Studioで日本語の歌詞と曲調を作成してから、YuE2で歌と伴奏を生成するComfyUIワークフロー。READMEでは、生成した音源をMiniMax H3 MVワークフローへ渡す連携例も案内しています。"
     },
     {
       "name": "Confucius4-R2T2",
@@ -280962,6 +281084,37 @@
       "signup_required": false,
       "path": "models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md",
       "summary": "Sophon-Realtimeの32B-Tag重み。共通32B brainと表情豊かな別音声モデルを組み合わせる版。"
+    },
+    {
+      "name": "chibi-runtime-armv7",
+      "genre": "tts-audio",
+      "url": "https://github.com/shige0501/chibi-runtime-armv7",
+      "repo": "shige0501/chibi-runtime-armv7",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "C",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 36,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではIS01での試行とCインターフェースのMacでの試行のみとされています。NEON非対応CPUではクラッシュする可能性があり、近年のAndroidでは古い対象SDKのアプリをインストールできない場合や、Android 10以降でアプリのfilesフォルダーからプログラムを実行できない場合があります。音声モデルと辞書は同梱されず、各配布元のライセンス確認が必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FumiShingai/status/2136947060436091104"
+      ],
+      "fetched_at": "2026-12-27T00:26:47.879367+00:00",
+      "path": "entries/tts-audio/shige0501-chibi-runtime-armv7.md",
+      "summary": "日本語テキストから24 kHz音声を生成するchibi-ttsと読み推定のchibi-yomiを、32ビットARMv7+NEON向けに動かす非公式移植です。README記載の構成はRustライブラリ、Cインターフェース、コマンドラインツール、Android用Javaラッパーとサンプルアプリです。"
     },
     {
       "name": "drama3-expressive-medium-GGUF",
@@ -295172,6 +295325,37 @@
       "summary": "BennyDaBallのHyperFlow INT8重みをロードするComfyUIノード。"
     },
     {
+      "name": "ComfyUI workflows / ComfyUIワークフロー案内",
+      "genre": "video-gen",
+      "url": "https://github.com/FURUYAN1234/comfyui-h3-workflows",
+      "repo": "FURUYAN1234/comfyui-h3-workflows",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-09-08",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 24173,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できていません。READMEはモデル本体と入力素材が別途必要とし、ソースのライセンスがモデルや生成物の権利を追加しないと説明しています。実用性・再現性は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:31:01.545514+00:00",
+      "path": "entries/video-gen/furuyan1234-comfyui-h3-workflows.md",
+      "summary": "READMEの説明では、H3 Videoに文章から動画を作るT2V、開始画像を動かすI2V、参照画像から生成するRef2Vの3方式があります。H3 MVは完成曲・歌詞・キャラクターシートを入力し、映像に元音源、任意の字幕とフェードを合成します。KomaOrbitは一枚絵をもとに構図を動かしてPNGを保存するワークフロー"
+    },
+    {
       "name": "MiniMax-H3-Looped (Looped-H3 v2.1)",
       "genre": "video-gen",
       "url": "https://github.com/ModelsLab/MiniMax-H3-Looped",
@@ -295352,6 +295536,37 @@
       "fetched_at": "2026-12-26T04:45:28.932135+00:00",
       "path": "entries/video-gen/rmncore-voxelogue.md",
       "summary": "会話台本をもとに、キャラクター、カメラカット、音声、字幕、効果音を含む縦型ボクセル動画を生成するパイプラインです。READMEは、コーディングエージェントがショットを計画し、音声を生成して、フレームを確認し、renders/<name>.mp4 に保存すると説明しています。例として3本の動画へのリンクがあります。"
+    },
+    {
+      "name": "ComfyUI 長尺動画AnimeSharpアップスケーラー",
+      "genre": "video-gen",
+      "url": "https://github.com/FURUYAN1234/comfyui-long-video-upscaler",
+      "repo": "FURUYAN1234/comfyui-long-video-upscaler",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 3194,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のメモリ値は作者による開発時の測定例で、他環境での再現性は確認されていません。付属コード・ワークフローはGPL-3.0ですが、使用モデル4x-AnimeSharpはCC BY-NC-SA 4.0で、商用制作にはモデル側の条件確認が必要です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132267674663281104"
+      ],
+      "fetched_at": "2026-12-27T00:32:05.002051+00:00",
+      "path": "entries/video-gen/furuyan1234-comfyui-long-video-upscaler.md",
+      "summary": "完成済み動画を1フレームずつアップスケールし、元の音声を維持してMP4として保存するComfyUIワークフローと専用カスタムノード。READMEではMiniMax H3の完成動画を含む一般的な動画ファイル向けと説明されています。"
     },
     {
       "name": "ComfyUI-VideoToken Budget",

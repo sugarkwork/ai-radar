@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 11117 件 — リポジトリ 7142, リンク集 307, 記事 2912, モデル 736, プロンプト 20 / ⚑ 要確認 9549 件
+収録 11124 件 — リポジトリ 7149, リンク集 307, 記事 2912, モデル 736, プロンプト 20 / ⚑ 要確認 9555 件
 
-## リポジトリ（7142）
+## リポジトリ（7149）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -4792,7 +4792,7 @@
 | [orca-agency-bots](entries/agent-framework/youxufkhan-orca-agency-bots.md) ⚑ | 0 | 0 | 毎日 | 41 | 2026-12-23 | 2026-12-26 | 2026-12-27 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-27 | Apache-2.0 |
 
-### 動画生成パイプライン（458）
+### 動画生成パイプライン（460）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5229,12 +5229,14 @@
 | [Video-Gen](entries/video-gen/altanesmer-video-gen.md) ⚑ | 4 | 0 | 毎日 | 100+ | 2026-12-21 | 2026-12-26 | 2026-12-27 | MIT |
 | [AI Voice Comic Maker](entries/video-gen/furuyan1234-ai-voice-comic-maker.md) ⚑ | 3 | 2 | 毎日 | 21 | 2026-12-25 | 2026-12-26 | 2026-12-27 | MIT |
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-27 | GPL-3.0 |
+| [ComfyUI workflows / ComfyUIワークフロー案内](entries/video-gen/furuyan1234-comfyui-h3-workflows.md) ⚑ | 3 | 0 | 週次 | 5 | 2026-12-25 | 2026-12-27 | 2026-12-27 | unknown |
 | [MiniMax-H3-Looped (Looped-H3 v2.1)](entries/video-gen/modelslab-minimax-h3-looped.md) ⚑ | 3 | 1 | 月次 | 2 | 2026-12-26 | 2026-12-26 | 2026-12-27 | unknown |
 | [mbc2](entries/video-gen/khalil-alturk-mbc2.md) ⚑ | 3 | 1 | 週次 | 5 | 2026-12-19 | 2026-12-23 | 2026-12-27 | MIT |
 | [Blender LTX Layout to Render](entries/video-gen/amirmushichge-blender-ltx-layout-to-render.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-18 | 2026-12-25 | 2026-12-27 | MIT |
 | [OrbitX2V](entries/video-gen/orientluna-orbitx2v.md) ⚑ | 2 | 0 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-27 | unknown |
 | [Qingming Studio · 汴河片场](entries/video-gen/infronai-qingming-studio.md) | 2 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-22 | 2026-12-27 | MIT |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-27 | MIT |
+| [ComfyUI 長尺動画AnimeSharpアップスケーラー](entries/video-gen/furuyan1234-comfyui-long-video-upscaler.md) ⚑ | 1 | 0 | 週次 | 5 | 2026-12-25 | 2026-12-27 | 2026-12-27 | GPL-3.0 |
 | [ComfyUI-VideoToken Budget](entries/video-gen/yubanmayi-comfyui-videotoken.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-12-14 | 2026-12-26 | 2026-12-27 | MIT |
 | [Demo Recorder](entries/video-gen/jethrozz-demo-recorder.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-06-19 | 2026-12-26 | 2026-12-27 | MIT |
 | [H3LiveChat](entries/video-gen/dragonsn-h3livechat.md) ⚑ | 1 | 0 | 週次 | 15 | 2026-12-21 | 2026-12-21 | 2026-12-27 | Apache-2.0 |
@@ -5609,7 +5611,7 @@
 | [oMLX](entries/model-serving/undici77-omlx.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-12-03 | 2026-12-26 | 2026-12-27 | Apache-2.0 |
 | [pich/llama.cpp](entries/model-serving/pich-llama.cpp.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-12-13 | 2026-12-26 | 2026-12-27 | MIT |
 
-### MCPサーバー（287）
+### MCPサーバー（288）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5890,6 +5892,7 @@
 | [Developer Profile MCP server](entries/mcp-server/furkanvijapura-developer-profile-mcp.md) ⚑ | 0 | 1 | 週次 | 5 | 2026-12-18 | 2026-12-26 | 2026-12-27 | MIT |
 | [Freebies MCP](entries/mcp-server/jsh110119526-del-freebies-mcp.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-10 | 2026-12-25 | 2026-12-27 | MIT |
 | [GameAnalytics MCP Server](entries/mcp-server/gameanalytics-ga-mcp.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-01-12 | 2026-12-23 | 2026-12-27 | Apache-2.0 |
+| [Local Handoff MCP](entries/mcp-server/furuyan1234-local-handoff-mcp.md) ⚑ | 0 | 0 | 週次 | 6 | 2026-12-25 | 2026-12-27 | 2026-12-27 | MIT |
 | [McClipFace plugin](entries/mcp-server/velhetica-mcclipface-plugin.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-12-03 | 2026-12-25 | 2026-12-27 | unknown |
 | [MuseCord](entries/mcp-server/lin-jyun-musecord.md) ⚑ | 0 | 0 | 毎日 | 40 | 2026-12-25 | 2026-12-26 | 2026-12-27 | MIT |
 | [SUN MCP Server](entries/mcp-server/sun-protocol-sun-mcp-server.md) ⚑ | 0 | 2 | 毎日 | 23 | 2026-12-11 | 2026-12-23 | 2026-12-27 | MIT |
@@ -6172,7 +6175,7 @@
 | [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-27 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-27 | MIT |
 
-### 画像生成・編集（233）
+### 画像生成・編集（234）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -6404,13 +6407,14 @@
 | [ComfyUI-H3Image-SmallRefs](entries/image-gen/sepiablue-ai-comfyui-h3image-smallrefs.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-17 | 2026-12-24 | 2026-12-27 | GPL-3.0 |
 | [DepthDriver](entries/image-gen/viraxvespa-depthdriver.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-27 | Apache-2.0 |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-27 | MIT |
+| [MangaScreen JP](entries/image-gen/furuyan1234-comfyui-mangascreen-jp.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-12-25 | 2026-12-27 | 2026-12-27 | MIT |
 | [Orime — ComfyUI Canvas](entries/image-gen/aiwithyou-orime.md) ⚑ | 0 | 0 | 週次 | 6 | 2026-12-13 | 2026-12-22 | 2026-12-27 | MIT |
 | [Stable Diffusion WebUI Forge - Neo](entries/image-gen/andyanttle-sd-webui-forge-classic-extended.md) | 0 | 0 | 毎日 | 100+ | 2026-12-16 | 2026-12-20 | 2026-12-27 | AGPL-3.0 |
 | [pipecat-gmicloud-image](entries/image-gen/jayanng-pipecat-gmicloud-image.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-21 | 2026-12-22 | 2026-12-27 | BSD-2-Clause |
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-27 | MIT |
 | [snapgrid](entries/image-gen/raktikoo-snapgrid.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-23 | 2026-12-23 | 2026-12-27 | MIT |
 
-### 音声・TTS（168）
+### 音声・TTS（171）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -6578,9 +6582,12 @@
 | [PobSense](entries/tts-audio/jqlong17-pobsense.md) ⚑ | 1 | 0 | 週次 | 14 | 2026-12-23 | 2026-12-23 | 2026-12-27 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-27 | MIT |
 | [ComfyUI-H3-TTS](entries/tts-audio/javawock7618-comfyui-h3-tts.md) ⚑ | 0 | 1 | 月次 | 1 | 2026-12-24 | 2026-12-24 | 2026-12-27 | MIT |
+| [ComfyUI-Local-Narration-Japanese](entries/tts-audio/furuyan1234-comfyui-local-narration-japanese.md) | 0 | 0 | 週次 | 5 | 2026-12-25 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [ComfyUI-Reverb-TTS](entries/tts-audio/wolfricbr-comfyui-reverb-tts.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-12-09 | 2026-12-26 | 2026-12-27 | Apache-2.0 |
+| [ComfyUI-YuE2-Japanese](entries/tts-audio/furuyan1234-comfyui-yue2-japanese.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-12-25 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [Gove Mac Skill](entries/tts-audio/omnitopia-gove-mac-tts.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-18 | 2026-12-24 | 2026-12-27 | MIT |
 | [VST3-TSE-CPU](entries/tts-audio/agczsz-vst3-tse-cpu.md) ⚑ | 0 | 0 | 週次 | 7 | 2026-12-23 | 2026-12-23 | 2026-12-27 | MIT |
+| [chibi-runtime-armv7](entries/tts-audio/shige0501-chibi-runtime-armv7.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-25 | 2026-12-27 | 2026-12-27 | Apache-2.0 |
 | [on-device-voice](entries/tts-audio/rahulgopathi-on-device-voice.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-13 | 2026-12-26 | 2026-12-27 | Apache-2.0 |
 
 ### 評価・ベンチマーク（143）
@@ -17534,6 +17541,7 @@
 - [MOSS-Image-Baseの二段階ComfyUIワークフロー](articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md) — unverified / 生成は実行しておらず、画質、再現性、必要VRAM、処理時間、配布JSONのライセンスと再配布条件は未確認。作例の枚数、seed、選別の有無は作者の報告。
 - [MOSS-SFT-Distill-4step-LoRA](models/image-gen/lvladikov-moss-sft-distill-4step-lora.md) — unverified / 作者の速度・画質比較は Comfy Cloud 上の報告で、独立検証は未実施。MOSS-Image SFT 専用。Diffusers のカスタムパイプラインではリモートコードの確認が必要。追加の編集用 LoRA や PiD は別ライセンス。
 - [Magnific](links/image-gen/https-www.magnific.com.md) — unverified / Premium月14.50ドル相当の年払い表示は2026-11-08の記録。現行価格、API料金、素材の権利条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [MangaScreen JP](entries/image-gen/furuyan1234-comfyui-mangascreen-jp.md) — unverified / QwenモデルにはコードのMITライセンスとは別の研究・評価条件があり、READMEは商用利用に別許諾が必要と記載。モデル重みは配布ZIPに含まれず、入力画像や他の重みの利用条件も別途確認が必要。
 - [MiniMax H3 Image 360° Equirectangular Panorama LoRA](models/image-gen/mickmumpitz-minimax-h3-image-360-erp-lora.md) — unverified / 作者によれば入力写真部分も再描画され、細部が変わる場合がある。生成される周囲の風景は実在の場所の復元を保証しない。ライセンスはEU・英国・韓国・米国を対象地域から除外しており、別途許諾が必要。
 - [MiniMax H3 Image ComfyUI workflows (vyrekai)](models/image-gen/vyrekai-minimax-h3-image-comfyui-workflows.md) — unverified / 8 GB環境での動作、速度、VRAM使用量、および16 GB環境との画像一致は配布者のREADMEにある報告であり、独立した実機検証は未確認。
 - [MiniMax H3 Image（Comfy-Org再パッケージ）](models/image-gen/comfy-org-minimax-h3-image.md) — unverified / Comfy-Org版READMEはComfyUIへのファイル配置先を示すが、必要なComfyUIのバージョン、ハードウェア要件、実行手順全体は明記していない。独立した動作確認は未実施。利用前にライセンス条件を確認すること。年間売上が100万米ドルを超える場合、または第三者向けホステッドサービスを提供する場合は、MiniMaxの事前の書面許可が必要と記載されている。
@@ -18184,6 +18192,7 @@
 - [Google Search Console MCP: Step by Step Setup Guide (OAuth + 36 Free Tools)](articles/2026-03-22-author-google-search-console-mcp-step-by-step-setup-guide-oauth-36-free-tools.md) — unverified / ツール数、機能、無料・オープンソース、ローカル実行やデータ取扱いに関する説明は記事執筆者の記述で、独立検証していません。記事には実用・再現性未確認の注意を付けてください。
 - [Higgsfield MCP](links/mcp-server/higgsfield.ai-higgsfield-mcp.md) — unverified / Blenderシーン構築やCGI/VFXの機能説明はHiggsfieldの公式記載で、個別の実行結果や品質を独立に検証したものではない。投稿内のデモ説明も投稿者による紹介として扱う。
 - [JustLend MCP Server（full, read + write）](articles/2026-12-17-author-justlend-mcp-server-full-read-write.md) — unverified / 記事記載の手順と機能は公式ドキュメント上の説明であり、こちらでは実用性・再現性を確認していない。説明される機能には資産の供給・借入・送金など書き込み操作が含まれるため、利用時は対象ネットワーク、署名者、操作内容を個別に確認すること。
+- [Local Handoff MCP](entries/mcp-server/furuyan1234-local-handoff-mcp.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [McClipFace plugin](entries/mcp-server/velhetica-mcclipface-plugin.md) — unverified / コードの利用許諾条件は不明。READMEには著作権表示のみがある。クーポンの有効性は保証されず、表示価格には税・送料・手数料が含まれない。 GitHub APIでライセンスを確認できていません。
 - [MuseCord](entries/mcp-server/lin-jyun-musecord.md) — unverified / READMEに記載された機能・安全性・実測内容は作者側の説明で、独立検証は確認できていません。中継モードの利用にはCloudflare Workerの設定とMuse側への最新プロンプト貼り付けが必要な機能があります。
 - [OpenCode Browse](links/mcp-server/opencode.ai-opencode-browse.md) — unverified / エージェントは利用者のログイン済みサイトを使うと公式ページに記載されている。許可サイトを制限し、ログイン・2FA・決済時にタブを利用者へ引き渡す機能も案内されているが、具体的なデータ取扱いや安全性はこのページだけでは確認できない。
@@ -21383,6 +21392,7 @@
 - [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) — unverified / 話者検出にはpyannote.audioとHugging Face上のモデル利用条件への同意、アクセストークンによるモデル取得が必要。READMEに記載された機能説明であり、独立した動作確認はしていない。
 - [ComfyUI-H3-TTS](entries/tts-audio/javawock7618-comfyui-h3-tts.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [ComfyUI-Reverb-TTS](entries/tts-audio/wolfricbr-comfyui-reverb-tts.md) — unverified / README記載の機能・手順は作者による説明で、独立した動作確認や再現性は未確認です。モデル重みとHiggs Audio V2 tokenizer/codecは別途手動で用意する必要があります。Python依存関係が他のComfyUIカスタムノードと競合する可能性がREADMEに記載されています。
+- [ComfyUI-YuE2-Japanese](entries/tts-audio/furuyan1234-comfyui-yue2-japanese.md) — unverified / 入力された投稿抜粋は漫画制作エコシステムの案内で、このリポジトリREADMEが説明する日本語作曲ワークフローとは内容が一致しません。登録内容は指定されたリポジトリのREADMEに基づきます。YuE2-3BおよびYuE2-Vaeの重みはCC BY-NC 4.0とREADMEに記載されています。モデル条件はソフトウェアのApache-2.0ライセンスと別です。
 - [Confucius4-R2T2](models/tts-audio/netease-youdao-confucius4-r2t2.md) — unverified / モデル重みはコードと別のNetEase Model Use License Agreementで提供される。利用条件の詳細はこの確認では精査していない。
 - [DeepSeek API：TTS・ASR公式ガイド](articles/2026-11-13-author-deepseek-api-tts-asr.md) — unverified / 公式文書の機能説明と手順を掲載。実機での動作や出力品質は独立検証していない。APIキーが必要。TTSはテキスト10,000課金文字まで、ASRは音声120秒・8 MiBまでなどの制約がある。
 - [ElevenLabs](links/tts-audio/elevenlabs.io-elevenlabs.md) — unverified / 「任意の声を5秒で模倣」という投稿の表現は確認できない。公式料金ページではInstant Voice CloningはStarter以上、Professional Voice CloningはCreator以上と案内されている。
@@ -21455,6 +21465,7 @@
 - [Zyphra/ZONOS3-Mini](models/tts-audio/zyphra-zonos3-mini.md) — unverified / ライセンス表記に資料間の差がある。Hugging Faceモデルカードはモデル重みをApache 2.0とする一方、公式GitHub READMEはZONOS3をMITと記載している。対象や適用範囲を確定できないため、重みとリポジトリのライセンスを区別して確認すること。
 - [adventists-ai/Sophon-Realtime-32B-Flash](models/tts-audio/adventists-ai-sophon-realtime-32b-flash.md) — unverified / 初音声0.31秒・VoiceBench82.8は配布元の測定。全版が同じ音声品質・遅延ではなく、第三者構成要素の条件も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [adventists-ai/Sophon-Realtime-32B-Tag](models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md) — unverified / 初音声約0.6秒・VoiceBench82.8は配布元の測定。Apache-2.0表記でもNOTICEの第三者構成要素を確認。日本語対応と実機動作は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [chibi-runtime-armv7](entries/tts-audio/shige0501-chibi-runtime-armv7.md) — unverified / READMEではIS01での試行とCインターフェースのMacでの試行のみとされています。NEON非対応CPUではクラッシュする可能性があり、近年のAndroidでは古い対象SDKのアプリをインストールできない場合や、Android 10以降でアプリのfilesフォルダーからプログラムを実行できない場合があります。音声モデルと辞書は同梱されず、各配布元のライセンス確認が必要です。
 - [drama3-expressive-medium-GGUF](models/tts-audio/pentacoxian-dev-drama3-expressive-medium-gguf.md) — unverified / 投稿者はこのモデルで動画ナレーションを生成したと述べているが、その動画での使用実績はモデルカードから確認できない。投稿内のWSPに関する説明・効果も、このモデルカードでは裏付けられていない。
 - [irodori_md / aegigoe-specs v4 成人向け音声演技仕様パック](links/tts-audio/https-note.com-dr1610-n-nb70662a06f7d.md) — unverified / 18+ / NSFW。露骨な本文・音声・プロンプトは転載しない。配布内容・安全性・再配布と商用条件は未確認。声の権利と基底TTSの条件は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [m-a-p/YuE2-3B](models/tts-audio/m-a-p-yue2-3b.md) — unverified / 重みはCC BY-NC4.0で非商用。Suno比較やWildSongBench best-of-8の数値は作者測定。Mac動作は第三者MLXポートの別環境で、公式同条件ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -21845,10 +21856,12 @@
 - [Video-Gen](entries/video-gen/altanesmer-video-gen.md) — unverified / 投稿にあるAstra 6.3のバージョン表記はREADMEで確認できません。READMEは別途、最初の10秒・720p・無音のSwift fixtureと、Astra 6.3によるタイムライン作成を記述していますが、投稿のデモがそのfixtureかは特定できません。README記載の機能・実行結果は独立実測として扱っていません。
 - [AI Voice Comic Maker](entries/video-gen/furuyan1234-ai-voice-comic-maker.md) — unverified / 投稿文は12本のアプリ・プラグインを含むエコシステムとFURU Voice Lensを紹介していますが、このリポジトリのREADMEが説明する対象はAI Voice Comic Makerです。Voice Lensの機能、OpenAIへの音声送信条件、掲載された別アプリやワークフローは、このREADMEだけでは確認できません。投稿文中のそれらの説明を本リポジトリの機能として扱わないでください。
 - [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) — unverified / コードと重みは別ライセンス。速度の比較は特定RTX5090・ステップ/解像度条件で、本調査は導入していない。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [ComfyUI workflows / ComfyUIワークフロー案内](entries/video-gen/furuyan1234-comfyui-h3-workflows.md) — unverified / リポジトリのライセンスは確認できていません。READMEはモデル本体と入力素材が別途必要とし、ソースのライセンスがモデルや生成物の権利を追加しないと説明しています。実用性・再現性は独立確認していません。 GitHub APIでライセンスを確認できていません。
 - [MiniMax-H3-Looped (Looped-H3 v2.1)](entries/video-gen/modelslab-minimax-h3-looped.md) — unverified / READMEの推論時間・音声品質・Whisper評価・画質等の数値は開発者の報告で、独立した再現確認はない。READMEにライセンスの記載がなく、コードおよびモデル重みの利用条件は確認できない。 GitHub APIでライセンスを確認できていません。
 - [mbc2](entries/video-gen/khalil-alturk-mbc2.md) — unverified / READMEの費用目安はモデル・動画条件に依存する作者の報告。TypeSafeは実キーで未テストと明記されている。Geminiが判定を拒否した秒は要確認。
 - [Blender LTX Layout to Render](entries/video-gen/amirmushichge-blender-ltx-layout-to-render.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [OrbitX2V](entries/video-gen/orientluna-orbitx2v.md) — unverified / READMEはv0.9.0を説明。投稿のv0.8固有の保存可能なバッチ実行と統一計時ログの詳細は添付READMEでは確認できない。チェックポイントには個別の上流ライセンスが適用される。 GitHub APIでライセンスを確認できていません。
+- [ComfyUI 長尺動画AnimeSharpアップスケーラー](entries/video-gen/furuyan1234-comfyui-long-video-upscaler.md) — unverified / README記載のメモリ値は作者による開発時の測定例で、他環境での再現性は確認されていません。付属コード・ワークフローはGPL-3.0ですが、使用モデル4x-AnimeSharpはCC BY-NC-SA 4.0で、商用制作にはモデル側の条件確認が必要です。
 - [ComfyUI-VideoToken Budget](entries/video-gen/yubanmayi-comfyui-videotoken.md) — unverified / 見積もり比較はreference videos、token billing、未対応解像度を除外し、READMEもプロバイダーの請求額と異なる可能性を明記している。金額は支出前に最新料金と条件を確認する必要がある。
 - [Demo Recorder](entries/video-gen/jethrozz-demo-recorder.md) — unverified / 提示された元投稿抜粋は年末のAI無料枠告知で、このリポジトリとの関係は抜粋から確認できません。READMEでは日本語ナレーション対応を確認できません（非対応とは断定できません）。
 - [H3LiveChat](entries/video-gen/dragonsn-h3livechat.md) — unverified / READMEによると公開Tela 0.5.19にはanchor・split用バイナリが含まれず、latent handoffには非公開フォークが必要。元投稿の推論エンジンへの短縮URLの転送先は未確認。
