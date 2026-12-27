@@ -1,5 +1,5 @@
 {
-  "count": 12352,
+  "count": 12374,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7344,6 +7344,41 @@
       ]
     },
     {
+      "name": "DeepSDF",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/DeepSDF",
+      "repo": "facebookresearch/DeepSDF",
+      "license": "MIT",
+      "stars": 1560,
+      "language": "Python",
+      "created": "2019-03-05",
+      "updated": "2022-06-20",
+      "forks": 279,
+      "open_issues": 62,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 329,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の部分観測からのshape completionは、README記載の現行リリースには実装されていません。READMEは論文掲載値と公開コードでの再現結果が異なり得ると説明しています。実用上の再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137156540478185547"
+      ],
+      "fetched_at": "2026-12-27T16:32:39.021362+00:00",
+      "path": "entries/3d-motion/facebookresearch-deepsdf.md",
+      "summary": "CVPR 2019論文「DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation」の実装。READMEに記載された公開コードでは、メッシュの前処理、モデル学習、学習済みモデルからのメッシュ再構成、評価を行えます。投稿文",
+      "purposes": [
+        "3d-motion",
+        "training"
+      ]
+    },
+    {
       "name": "INTACT-JEPA",
       "genre": "3d-motion",
       "url": "https://github.com/zju3dv/INTACT-JEPA",
@@ -7730,6 +7765,41 @@
       ]
     },
     {
+      "name": "Segment Anything 3D (SAM3D)",
+      "genre": "3d-motion",
+      "url": "https://github.com/Pointcept/SegmentAnything3D",
+      "repo": "Pointcept/SegmentAnything3D",
+      "license": "MIT",
+      "stars": 1394,
+      "language": "Python",
+      "created": "2023-04-17",
+      "updated": "2024-04-21",
+      "forks": 85,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12785,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではプロジェクトを「still in progress」と説明しています。記載された処理結果の独立検証や実用上の再現性は確認していません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136960260703412613"
+      ],
+      "fetched_at": "2026-12-27T16:30:51.162939+00:00",
+      "path": "entries/3d-motion/pointcept-segmentanything3d.md",
+      "summary": "READMEでは、SAMで2Dフレームのセグメンテーションマスクを生成し、深度情報を使って3D空間へ対応付ける手順を説明しています。隣接点群を統合し、領域統合を行った後、Felzenszwalb–HuttenlocherのGraph Based Image Segmentationによる結果と統合して最終結果を得る構成",
+      "purposes": [
+        "3d-motion",
+        "vision"
+      ]
+    },
+    {
       "name": "Custom Shader Material",
       "genre": "3d-motion",
       "url": "https://github.com/FarazzShaikh/THREE-CustomShaderMaterial",
@@ -7970,6 +8040,41 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Deformable 3D Gaussians",
+      "genre": "3d-motion",
+      "url": "https://github.com/ingra14m/Deformable-3D-Gaussians",
+      "repo": "ingra14m/Deformable-3D-Gaussians",
+      "license": "MIT",
+      "stars": 1285,
+      "language": "Python",
+      "created": "2023-09-21",
+      "updated": "2024-06-25",
+      "forks": 84,
+      "open_issues": 64,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 22068,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの結果・性能値は著者の報告で、独立した実測ではありません。READMEにはGUIビューアの未実装ボタンがある旨も記載されています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137133893006299193"
+      ],
+      "fetched_at": "2026-12-27T16:24:26.210025+00:00",
+      "path": "entries/3d-motion/ingra14m-deformable-3d-gaussians.md",
+      "summary": "動的なシーンを単眼映像から再構成し、時間補間および視点合成のタスク向けにレンダリングできます。READMEではD-NeRF、NeRF-DS、HyperNeRFのデータセットを挙げています。",
+      "purposes": [
+        "3d-motion",
+        "training"
       ]
     },
     {
@@ -10989,6 +11094,40 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "MeTRAbs Absolute 3D Human Pose Estimator",
+      "genre": "3d-motion",
+      "url": "https://github.com/isarandi/metrabs",
+      "repo": "isarandi/metrabs",
+      "license": "MIT",
+      "stars": 603,
+      "language": "Python",
+      "created": "2020-08-22",
+      "updated": "2024-04-22",
+      "forks": 86,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは公開モデルは学習データセットのライセンスにより非商用利用のみとされています。推論コードのMITライセンスとは別の条件です。READMEに記載された実行例の現行環境での再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137148996363727091"
+      ],
+      "fetched_at": "2026-12-27T16:32:49.167237+00:00",
+      "path": "entries/3d-motion/isarandi-metrabs.md",
+      "summary": "RGB画像から人物の2D・3D姿勢を推定するコードと、推論用のTensorFlow SavedModelを提供します。READMEによると、スケルトン形式にCOCO、SMPL、H36Mなどを指定でき、カメラ較正を与えると3Dワールド座標で姿勢を返します。バッチ画像推論、動画デモ、複数バックボーンも記載されています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -18733,6 +18872,41 @@
       ]
     },
     {
+      "name": "3D Character & Mocap Pipeline",
+      "genre": "3d-motion",
+      "url": "https://github.com/henney1000/3d-character-mocap-pipeline",
+      "repo": "henney1000/3d-character-mocap-pipeline",
+      "license": "MIT",
+      "stars": 71,
+      "language": "HTML",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 1255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値、実行環境での動作、無料枠や外部サービスの条件は独立確認していない。Gemini上の手順と機能はREADMEの作者による説明で、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/dextune/status/2131396087252426966"
+      ],
+      "fetched_at": "2026-12-27T16:33:28.281270+00:00",
+      "path": "entries/3d-motion/henney1000-3d-character-mocap-pipeline.md",
+      "summary": "2Dキャラクター案からリグ付きGLBを作るワークフローを掲載。Mixamo FBXのモーションリターゲット、TポーズからAポーズへの腕補正、武器側の自動ミラー設定、任意のVerlet布・尻尾物理ベイク、Meshopt/WebP圧縮、GLBのクリップやボーン等の検査を含む。ブラウザー用の武器ソケット調整器では、アニメーシ",
+      "purposes": [
+        "3d-motion",
+        "web-tools"
+      ]
+    },
+    {
       "repo": "CurioCrafter/CurioMesh",
       "name": "CurioMesh",
       "genre": "3d-motion",
@@ -20656,6 +20830,40 @@
       "fetched_at": "2026-12-27T00:59:30.283321+00:00",
       "path": "entries/3d-motion/flowith-ai-vibe-puppet.md",
       "summary": "1枚のキャラクター画像から、目・眉・唇などを元画像から切り出したレイヤー式パペットを作り、髪や翼などの動き、リップシンク、VTuber映像、ホロカードなどに利用する構成をREADMEが紹介している。READMEではCandelaのイヤリングを髪から切り出し、隠れていた髪を補い、ランタイムで減衰振り子として動かす手順も説",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "ReMemSplat",
+      "genre": "3d-motion",
+      "url": "https://github.com/cvlab-kaist/ReMemSplat",
+      "repo": "cvlab-kaist/ReMemSplat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは配布チェックポイントにDepth Anything 3 Giantの重みが含まれ、CC BY-NC 4.0（非商用）とされています。コードのApache-2.0とは条件が異なります。性能や再現性は独立に確認していません。",
+      "stars": 42,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 300378,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131418740617076851"
+      ],
+      "fetched_at": "2026-12-27T16:33:53.364780+00:00",
+      "path": "entries/3d-motion/cvlab-kaist-rememsplat.md",
+      "summary": "公式READMEによると、長い画像系列をチャンク単位で処理し、3D Gaussian Splattingのマップを構築するフレームワークです。空間メモリで既存マップが不足または不正確な箇所に新しいGaussianを生成し、トークンメモリ検索とストリーミングrefinerを組み合わせる設計を説明しています。READMEに",
       "purposes": [
         "3d-motion"
       ]
@@ -66764,6 +66972,27 @@
       ]
     },
     {
+      "name": "Agentic Video Motion Editing with Point Tracks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.17336",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果は論文の記述に基づく未検証情報。実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131426282713845777"
+      ],
+      "fetched_at": "2026-12-27T16:32:34.232530+00:00",
+      "path": "articles/2026-12-10-author-agentic-video-motion-editing-with-point-tracks.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity",
       "genre": "article",
       "url": "https://epoch.ai/data-insights/agentic-inference-capacity-growth",
@@ -78383,6 +78612,28 @@
       "purposes": [
         "agent",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.17335",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文記載の評価結果であり、独立実測ではありません。投稿本文の「NordicHarbor・1,884枚・79チャンク」のデモ情報は論文ページでは確認できていません。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131418740617076851"
+      ],
+      "fetched_at": "2026-12-27T16:33:27.467684+00:00",
+      "path": "articles/2026-12-10-author-feed-forward-long-sequence-streaming-3d-gaussian-splatting-with-token-memory-ret.md",
+      "purposes": [
+        "3d-motion",
+        "rag"
       ]
     },
     {
@@ -103398,6 +103649,29 @@
       ]
     },
     {
+      "name": "Texture Space Material Diffusion",
+      "genre": "article",
+      "url": "https://nvlabs.github.io/texdiffusion/",
+      "published": "2026-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された手法・性能は著者らの報告。記事から独立した実用性・再現性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137035751141539947"
+      ],
+      "fetched_at": "2026-12-27T16:28:09.098959+00:00",
+      "path": "articles/2026-09-29-author-texture-space-material-diffusion.md",
+      "purposes": [
+        "assets",
+        "model-design",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "TextureDreamer: Image-guided Texture Synthesis through Geometry-aware Diffusion",
       "genre": "article",
       "url": "https://texturedreamer.github.io/",
@@ -105404,6 +105678,27 @@
       "path": "articles/2026-12-18-author-turbocharge-creation-on-comfy-cloud-with-concurrent-runs.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+      "genre": "article",
+      "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AMDはDAGSを研究成果のみで、AMD製品ではないと明記している。記事の評価値はAMDが報告した実験結果であり、独立実測ではない。実装や配布物の案内は記事中で確認できず、一般環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137103695330656710"
+      ],
+      "fetched_at": "2026-12-27T16:24:08.881361+00:00",
+      "path": "articles/2026-12-07-author-turning-a-frozen-diffusion-transformer-into-a-high-fidelity-controllable-rendere.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -134535,6 +134830,43 @@
       "summary": "READMEによると、小型モデルでプロンプトの種類と難易度を判定し、設定したモデルへ振り分けます。Claude Code、OpenAI API互換ツール、コマンドライン、Pythonから利用でき、モデルの固定やルール設定、shadow modeも説明されています。分類や費用削減などの効果はREADME上の作者説明で、独",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Game Dev Agentic Skills (GDAS)",
+      "genre": "coding-agent",
+      "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills",
+      "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+      "license": "LGPL-3.0",
+      "stars": 1110,
+      "language": "GDScript",
+      "created": "2026-02-07",
+      "updated": "2026-10-16",
+      "forks": 69,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 48,
+      "size_kb": 31219,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Godot 99套・Bevy 82套」などの内訳や効果は、確認できたREADME本文では裏付けられない。READMEはスキル数を184と表示しているが、投稿の内訳との対応は不明。README記載のエンジン最低版はGodot 4.7+、Bevy 0.20+。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2131454058032718057"
+      ],
+      "fetched_at": "2026-12-27T16:33:48.583811+00:00",
+      "path": "entries/coding-agent/thedivergentai-game-dev-agentic-skills.md",
+      "summary": "Godot 4.7+とBevy 0.20+向けのエージェント用スキルライブラリ。READMEはGodotとBevyにそれぞれ専用のハブと領域別スキルがあると説明している。v0.1.1では、ソースツリーやアセットフォルダ等から証拠台帳を作り、GodotのスタブプロジェクトまたはBevyのスタブcrateを生成するスキルも",
+      "purposes": [
+        "coding-agent",
+        "game",
+        "assets",
+        "development"
       ]
     },
     {
@@ -184077,6 +184409,40 @@
       ]
     },
     {
+      "name": "CodeFormer",
+      "genre": "image-gen",
+      "url": "https://github.com/sczhou/CodeFormer",
+      "repo": "sczhou/CodeFormer",
+      "license": "unknown",
+      "stars": 18306,
+      "language": "Python",
+      "created": "2022-06-21",
+      "updated": "2025-11-18",
+      "forks": 3733,
+      "open_issues": 285,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 17633,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはモデルの再配布と利用をNTU S-Lab License 1.0に従うよう案内しています。具体的な利用条件の詳細はここでは確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2124936665198137559"
+      ],
+      "fetched_at": "2026-12-27T16:27:27.571570+00:00",
+      "path": "entries/image-gen/sczhou-codeformer.md",
+      "summary": "公式READMEでは、顔画像の修復、白黒・退色写真の着色、顔のインペインティング、画像全体の強調、動画処理を案内しています。README記載の機能説明であり、ここで独立した画質評価はしていません。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Style2Paints",
       "genre": "image-gen",
       "url": "https://github.com/lllyasviel/style2paints",
@@ -217866,6 +218232,42 @@
       ]
     },
     {
+      "name": "Unreal MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/IvanMurzak/Unreal-MCP",
+      "repo": "IvanMurzak/Unreal-MCP",
+      "license": "Apache-2.0",
+      "stars": 74,
+      "language": "C++",
+      "created": "2026-06-10",
+      "updated": "2026-12-27",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18177,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが機能として説明する内容であり、ここで独立した実機検証はしていない。効率に関する数値はREADMEが引用するRQL評価の結果で、Unreal MCP全体の独立評価ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/Dadiefz/status/2131454058032718057"
+      ],
+      "fetched_at": "2026-12-27T16:35:01.361060+00:00",
+      "path": "entries/mcp-server/ivanmurzak-unreal-mcp.md",
+      "summary": "READMEによると、MCP対応AIエージェントからUnreal Editorを操作し、アクターやレベルの編集、BlueprintとC++の作成・コンパイル、エディターPythonの実行、スクリーンショット取得、Fabコンテンツの検索・追加などを行える。RQLによるアクター・アセット・レベルの照会と変更、Control",
+      "purposes": [
+        "mcp-server",
+        "assets",
+        "agent"
+      ]
+    },
+    {
       "name": "Turnpack",
       "genre": "mcp-server",
       "url": "https://github.com/OnlyTerp/turnpack",
@@ -248621,6 +249023,40 @@
       "purposes": [
         "learning",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Folo",
+      "genre": "other",
+      "url": "https://github.com/RSSNext/Folo",
+      "repo": "RSSNext/Folo",
+      "license": "AGPL-3.0",
+      "stars": 39578,
+      "language": "TypeScript",
+      "created": "2024-04-08",
+      "updated": "2026-12-27",
+      "forks": 2173,
+      "open_issues": 116,
+      "commits_30d": 96,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 80147,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/awe0_io/status/2131396352198480003"
+      ],
+      "fetched_at": "2026-12-27T16:32:58.036463+00:00",
+      "path": "entries/other/rssnext-folo.md",
+      "summary": "ブログ、ニュースサイト、ニュースレター、ポッドキャスト、動画チャンネル、ソーシャルフィードを一つのタイムラインにまとめて読める。AIへの質問、日次ダイジェスト、要約、翻訳機能もREADMEに記載されている。",
+      "purposes": [
+        "translation"
       ]
     },
     {
@@ -295392,6 +295828,41 @@
       ]
     },
     {
+      "name": "Convolutional Occupancy Networks",
+      "genre": "other",
+      "url": "https://github.com/autonomousvision/convolutional_occupancy_networks",
+      "repo": "autonomousvision/convolutional_occupancy_networks",
+      "license": "MIT",
+      "stars": 906,
+      "language": "Python",
+      "created": "2020-07-28",
+      "updated": "2023-07-31",
+      "forks": 122,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 11005,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行環境の詳細な対応バージョンや必要な計算資源は、提示されたREADME本文からは確認できません。torch-scatterは手動インストールが必要な場合があると記載されています。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137164090510291333"
+      ],
+      "fetched_at": "2026-12-27T16:30:39.794432+00:00",
+      "path": "entries/other/autonomousvision-convolutional_occupancy_networks.md",
+      "summary": "点群やボクセルを入力として3Dメッシュを生成できます。READMEには、合成室内シーンとMatterport3Dのデモ、事前学習済みモデルによる生成、モデルの学習、メッシュ評価の手順があります。",
+      "purposes": [
+        "3d-motion",
+        "training"
+      ]
+    },
+    {
       "name": "OSM2World",
       "genre": "other",
       "url": "https://github.com/tordanik/OSM2World",
@@ -295975,6 +296446,38 @@
       "summary": "READMEによると、回路図を描きながら電圧・電流を確認でき、同じ回路図で過渡・AC・DC解析を実行できます。マイクロコントローラーを回路内で動かす機能や、EasyEDA Pro回路図の読み込みにも言及されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PointFlow",
+      "genre": "other",
+      "url": "https://github.com/stevenygd/PointFlow",
+      "repo": "stevenygd/PointFlow",
+      "license": "MIT",
+      "stars": 866,
+      "language": "Python",
+      "created": "2019-04-11",
+      "updated": "2024-08-07",
+      "forks": 106,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 73714,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137065952063656152"
+      ],
+      "fetched_at": "2026-12-27T16:25:23.409802+00:00",
+      "path": "entries/other/stevenygd-pointflow.md",
+      "summary": "PointFlowのPyTorch実装。形状の分布と、形状ごとの点の分布をモデル化し、形状の生成や、同じ形状から任意数の点をサンプリングする機能を説明している。事前学習済みモデルの評価と、飛行機カテゴリのデモ手順も掲載。性能や再構成品質に関する記述はREADME内の著者らの説明。",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -308804,6 +309307,41 @@
       ]
     },
     {
+      "name": "FrameBaker",
+      "genre": "other",
+      "url": "https://github.com/taotao7/FrameBaker",
+      "repo": "taotao7/FrameBaker",
+      "license": "MIT",
+      "stars": 224,
+      "language": "TypeScript",
+      "created": "2026-08-05",
+      "updated": "2026-09-02",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20605,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137005545404166190"
+      ],
+      "fetched_at": "2026-12-27T16:28:44.603703+00:00",
+      "path": "entries/other/taotao7-framebaker.md",
+      "summary": "GIF・MP4からのフレーム抽出、PNGの取り込み、背景除去、素材ライブラリでの確認に対応。PixiJSの編集画面ではオニオンスキン表示、フレームごとの位置・拡大縮小・回転・不透明度・クロップ・表示時間を調整でき、タイムライン編集や再生プレビュー、スプライトシート出力もできる。動画フレーム抽出では、フレームを指定するか",
+      "purposes": [
+        "development",
+        "graphics"
+      ]
+    },
+    {
       "name": "svg.filter.js",
       "genre": "other",
       "url": "https://github.com/svgdotjs/svg.filter.js",
@@ -309008,6 +309546,40 @@
       ]
     },
     {
+      "name": "StemStudio",
+      "genre": "other",
+      "url": "https://github.com/Stem-Studio/Engine",
+      "repo": "Stem-Studio/Engine",
+      "license": "MIT",
+      "stars": 217,
+      "language": "TypeScript",
+      "created": "2026-05-20",
+      "updated": "2026-08-09",
+      "forks": 34,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 186287,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには投稿抜粋の「同一プロジェクト形式で編集と実行」「AI NPCを含むBehavior」「群衆処理」など一部の主張を直接確認できる記載がない。投稿本文の残りも未提供のため、これらの詳細は未確認。READMEはWebGPU必須と記載する一方、ブラウザー別の機能対応も説明している。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137096151597998573"
+      ],
+      "fetched_at": "2026-12-27T16:24:34.926518+00:00",
+      "path": "entries/other/stem-studio-engine.md",
+      "summary": "Three.jsベースの3Dシーン編集、JavaScript Behaviorの作成と実行、Behavior上のECS層（Lambdas）、剛体・ジョイント・レイキャストを扱う物理、ローカルマルチプレイに対応するとREADMEに記載。Monacoエディター、AI copilot（BYOK）、プロジェクトの静的サイト出力",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Open-IOV",
       "genre": "other",
       "url": "https://github.com/arthurrasmusson/open-iov",
@@ -309107,6 +309679,41 @@
       "summary": "公式READMEによると、パーツに分けた絵をWebGL2でメッシュ変形し、顔の向き・視線・まばたき・表情・口・髪や飾りの揺れを描画する2Dブラウザアバターです。マウス、Webカメラ、おまかせの3種類で動かせ、マイク音声の母音に合わせた口パクにも対応すると説明されています。カメラ映像とマイク音声はブラウザ内で処理するとR",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "RfD-Net",
+      "genre": "other",
+      "url": "https://github.com/GAP-LAB-CUHK-SZ/RfDNet",
+      "repo": "GAP-LAB-CUHK-SZ/RfDNet",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2021-04-01",
+      "updated": "2024-04-11",
+      "stars": 213,
+      "forks": 25,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載された手順の実用性・再現性は独立に確認していません。デモ用の事前学習済み重みやデータセットの取得条件、環境ごとの動作状況は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137073493737156858"
+      ],
+      "fetched_at": "2026-12-27T16:25:02.919073+00:00",
+      "path": "entries/other/gap-lab-cuhk-sz-rfdnet.md",
+      "summary": "不完全な3Dシーン点群から物体を認識し、インスタンスごとのメッシュを出力します。READMEでは、デモ入力に対する推論、テストセットの生成、生成結果の可視化と評価方法を案内しています。",
+      "purposes": [
+        "3d-motion",
+        "data"
       ]
     },
     {
@@ -325426,6 +326033,43 @@
       "purposes": [
         "assets",
         "game"
+      ]
+    },
+    {
+      "name": "b2ue (blender-to-unreal-pipeline)",
+      "genre": "other",
+      "url": "https://github.com/gofQ/b2ue",
+      "repo": "gofQ/b2ue",
+      "license": "GPL-3.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-10-11",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3760,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値・品質値・テスト結果は作者による報告で、独立した実測ではありません。実用性や再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136990450175140129"
+      ],
+      "fetched_at": "2026-12-27T16:30:41.949824+00:00",
+      "path": "entries/other/gofq-b2ue.md",
+      "summary": "Blenderのアドオンまたはコマンドラインツールとして、3DモデルをUnreal Engine 5向けFBXに整えて出力する。READMEでは、メッシュの削減、形状・シェーディング・色の差のレポート、テクスチャの書き出しと縮小、スケールや回転・法線の調整、人型キャラクターの自動リグ、出力前の検証を機能として説明してい",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game",
+        "development"
       ]
     },
     {
@@ -348816,6 +349460,40 @@
       ]
     },
     {
+      "name": "AuK",
+      "genre": "tts-audio",
+      "url": "https://github.com/Tencent-Hunyuan/AuK",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスの条件を確認できず、measuredでもunknown。投稿にあるAuK-Flashの推論速度「最大4.5倍」は、確認できたREADME本文に比較条件を含む根拠がないため、確認済みの性能として扱わない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Tencent-Hunyuan/AuK",
+      "stars": 1661,
+      "forks": 134,
+      "open_issues": 3,
+      "size_kb": 22163,
+      "language": "Python",
+      "created": "2026-08-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/0xGky/status/2131399858695123335"
+      ],
+      "fetched_at": "2026-12-27T16:31:15.664377+00:00",
+      "path": "entries/tts-audio/tencent-hunyuan-auk.md",
+      "summary": "公式READMEでは、自然言語の指示を使う統一インターフェースで、ゼロショットおよび指示ベースの音声合成、音声内容・音響・パラ言語編集、音声強調、音源分離を提供すると説明。例として、発話内容の置換・挿入・削除、ピッチ・速度・音量の調整、感情や声質の変更、訛りの低減、笑い声など非言語音の追加・削除、通常発話とささやきの変",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Irodori-TTS",
       "genre": "tts-audio",
       "url": "https://github.com/Aratako/Irodori-TTS",
@@ -365078,6 +365756,42 @@
         "video-gen",
         "3d-motion",
         "eval"
+      ]
+    },
+    {
+      "name": "The Anime Scripter",
+      "genre": "video-gen",
+      "url": "https://github.com/NevermindNilas/TheAnimeScripter",
+      "repo": "NevermindNilas/TheAnimeScripter",
+      "license": "AGPL-3.0",
+      "stars": 371,
+      "language": "Python",
+      "created": "2023-11-14",
+      "updated": "2026-12-27",
+      "forks": 19,
+      "open_issues": 6,
+      "commits_30d": 90,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値や機能効果は作者の説明であり、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137088592468193691"
+      ],
+      "fetched_at": "2026-12-27T16:24:57.169513+00:00",
+      "path": "entries/video-gen/nevermindnilas-theanimescripter.md",
+      "summary": "動画の復元、アップスケール、フレーム補間、重複フレーム処理、深度推定、セグメンテーション、シーン検出、手ぶれ補正などをCLI・デスクトップアプリ・After Effectsパネルから実行できるとREADMEに記載。複数処理を一つのパイプラインで連結し、中間動画ファイルを作らず処理する設計とされる。",
+      "purposes": [
+        "video-gen",
+        "vision",
+        "animation"
       ]
     },
     {
