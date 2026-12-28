@@ -1,5 +1,5 @@
 {
-  "count": 13900,
+  "count": 13913,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -83485,6 +83485,48 @@
       ]
     },
     {
+      "name": "ComfyUIでKandinsky SR 2.0を使い画像・動画をアップスケールする解説",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/nf0f49361d04b",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一括処理やRunpodの具体的なワークフロー手順と配布ファイルは記事後半のメンバー限定部分にあり、公開範囲では確認できない。画質比較とRTX 4090での処理時間は記事著者が述べた内容で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130518555158323201"
+      ],
+      "fetched_at": "2026-12-28T20:18:40.007377+00:00",
+      "path": "articles/2026-12-09-author-comfyui-kandinsky-sr-2.0.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "ComfyUIで持ち込み音声に合わせたリップシンク動画を作る方法",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/n935be4129ccc",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声の保持、リップシンク品質、30秒音声への対応、生成時間および必要VRAMは著者の説明・テスト報告で、独立確認はしていない。詳細な手順と配布ファイルは会員限定部分にあり、公開範囲からは確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125551360506495220"
+      ],
+      "fetched_at": "2026-12-28T20:18:12.257374+00:00",
+      "path": "articles/2026-11-25-author-comfyui.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "ComfyUIで複数人物を入れ替える動画ワークフローの紹介",
       "genre": "article",
       "url": "https://www.reddit.com/r/comfyui/comments/1xzrra6/put_yourself_into_any_dance_video_swap_up_to_5/",
@@ -89986,6 +90028,27 @@
       ],
       "fetched_at": "2026-12-25T11:44:32.236059+00:00",
       "path": "articles/2026-12-24-author-gta-6-lucia-6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GTA 6のFocus modeを使い、レベルを上げる方法",
+      "genre": "article",
+      "url": "https://x.com/GODMOTHERfyi/status/2130354250853044403",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Focusの各機能や「1ラウンド+2%・約8分で1レベル」という数値は投稿者の説明で、独立した実機検証は確認できていない。リンク先のガイド本文は取得できず、手順の再現性も未確認。投稿日時は公開ミラーで2026-12-08と確認したが、Xの一次ページは取得できなかった。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130501438077915447"
+      ],
+      "fetched_at": "2026-12-28T19:51:53.770286+00:00",
+      "path": "articles/2026-12-08-author-gta-6-focus-mode.md",
       "purposes": [
         "unclassified"
       ]
@@ -100098,6 +100161,25 @@
       "path": "articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "Lord of the Rigs: One Tokenizer to Drive Them All",
+      "genre": "article",
+      "url": "https://valeoai.github.io/lord/",
+      "published": "2026-12-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2130497803113898403"
+      ],
+      "fetched_at": "2026-12-28T19:54:28.023083+00:00",
+      "path": "articles/2026-12-06-author-lord-of-the-rigs-one-tokenizer-to-drive-them-all.md",
+      "purposes": [
+        "robotics"
       ]
     },
     {
@@ -119170,6 +119252,29 @@
       ]
     },
     {
+      "name": "Unsloth says it can train Qwen4 adapters on roughly 1-bit GGUF files",
+      "genre": "article",
+      "url": "https://maccus.fr/en/unsloth-gguf-training/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・メモリ・精度の数値はUnsloth自身のテストとして報告されたもので、独立実測ではない。記事が挙げる制約として、llama.cppの最低対応版、異なる量子化版間でのアダプター互換性、Ollama/LM Studioでの読み込み可否は不明。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130528629587140798"
+      ],
+      "fetched_at": "2026-12-28T20:02:31.377991+00:00",
+      "path": "articles/2026-12-08-author-unsloth-says-it-can-train-qwen4-adapters-on-roughly-1-bit-gguf-files.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "training"
+      ]
+    },
+    {
       "name": "Unslothで独自のDecision Modelを学習するガイド",
       "genre": "article",
       "url": "https://unsloth.ai/docs/basics/train-your-own-decision-model-with-unsloth",
@@ -124859,6 +124964,27 @@
       ]
     },
     {
+      "name": "さくらのAI Engine：llm-jp-3.1-8x13b-instruct4提供終了とllm-jp-4.1-33b-thinking提供開始予定のお知らせ",
+      "genre": "article",
+      "url": "https://cloud.sakura.ad.jp/news/2026/12/09/lm-jp-3-1-8x13b-fin/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "後継モデルの提供開始日、提供条件、料金は記事時点で未定。モデルは予告なく変更される場合があると記載されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/sakura_AI_pr/status/2130498009184252030"
+      ],
+      "fetched_at": "2026-12-28T19:53:33.714970+00:00",
+      "path": "articles/2026-12-09-author-ai-engine-llm-jp-3.1-8x13b-instruct4-llm-jp-4.1-33b-thinking.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "さようならRails",
       "genre": "article",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
@@ -128137,6 +128263,27 @@
       ]
     },
     {
+      "name": "写真3枚を使った旅行キャンペーンポスターの画像生成比較",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2130494348617986207",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ポスター画像、プロンプト、実行条件は確認できていないため、書体・コピーの正確さや約40秒という時間は投稿者の報告であり、独立確認や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/masahirochaen/status/2130494348617986207"
+      ],
+      "fetched_at": "2026-12-28T20:10:33.632083+00:00",
+      "path": "articles/2026-12-09-author-3.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "写真からBlenderで鍵を再現したという投稿",
       "genre": "article",
       "url": "https://x.com/skalskip92/status/2133621869232160816",
@@ -129585,6 +129732,27 @@
       "purposes": [
         "writing",
         "policy"
+      ]
+    },
+    {
+      "name": "小豆上手指南：我押它会成为国内最火的个人 AI 助理",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125453411449733120",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、利用条件、無料版のタスク枠に関する記述は記事執筆者の報告です。公式資料との照合や独立した動作確認はしていません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/songsong/status/2125560245296697791"
+      ],
+      "fetched_at": "2026-12-28T20:10:34.107328+00:00",
+      "path": "articles/2026-11-25-author-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -215570,6 +215738,43 @@
       ]
     },
     {
+      "name": "Nano Banana 3 Layers, SVG & 8K Starter",
+      "genre": "image-gen",
+      "url": "https://github.com/CodingCatDev/nano-banana-3-layers-starter",
+      "repo": "CodingCatDev/nano-banana-3-layers-starter",
+      "license": "unknown",
+      "stars": 4,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 27,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPI情報上 unknown で、READMEにも利用条件の記載を確認できない。README記載のモデル料金・機能説明・実行例は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130520313104609663"
+      ],
+      "fetched_at": "2026-12-28T20:12:22.854482+00:00",
+      "path": "entries/image-gen/codingcatdev-nano-banana-3-layers-starter.md",
+      "summary": "READMEには、透過画像と会話状態を引き継ぐ例、3〜6層への分解とレイヤー合成、レイヤー付きSVG、ハードマスク編集、複数オブジェクトのセグメンテーション、4K/8Kアップスケール、HEXカラーとフォント指定の例が記載されています。TypeScriptとPythonの例があり、一部の処理にはREST例もあります。",
+      "purposes": [
+        "image-gen",
+        "graphics",
+        "assets",
+        "vision"
+      ]
+    },
+    {
       "name": "Pixel Art Lospec Palettes",
       "genre": "image-gen",
       "url": "https://github.com/thalismind/comfyui-pixel-art-lospec",
@@ -225617,6 +225822,30 @@
       "purposes": [
         "assets",
         "development"
+      ]
+    },
+    {
+      "name": "ManyBooks",
+      "genre": "link-asset",
+      "url": "https://manybooks.net/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは5万冊以上の無料電子書籍を案内。ニュースレターでは無料・割引書籍も紹介。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載数と無料提供はManyBooksの公式案内に基づく。各書籍の利用権・再配布条件は個別に確認が必要。ダウンロードには無料アカウント作成が必要。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125521372998975523"
+      ],
+      "fetched_at": "2026-12-28T20:15:31.693534+00:00",
+      "path": "links/link-asset/manybooks.net-manybooks.md",
+      "summary": "電子書籍を探して、ブラウザで読むか、選択した形式でダウンロードするためのサービス。",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -325318,6 +325547,40 @@
       ]
     },
     {
+      "name": "Lumina Studio 2.0",
+      "genre": "other",
+      "url": "https://github.com/lumina-layer-studio/Lumina-Layers",
+      "repo": "lumina-layer-studio/Lumina-Layers",
+      "license": "AGPL-3.0",
+      "stars": 1329,
+      "language": "Python",
+      "created": "2026-01-15",
+      "updated": "2026-12-28",
+      "forks": 177,
+      "open_issues": 26,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 320121,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果は公式READMEの説明に基づく。独立した動作確認や印刷結果の実測はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125560149238562920"
+      ],
+      "fetched_at": "2026-12-28T20:10:40.184718+00:00",
+      "path": "entries/other/lumina-layer-studio-lumina-layers.md",
+      "summary": "画像の色や階調を、複数フィラメントの積層によるフルカラーFDMプリント向けに変換するツール。素材プロファイルを使った色合わせ、プレビューと元画像の比較、色・領域ごとのレシピやグラデーション調整に対応するとREADMEは説明している。3MFを出力し、スライサーで確認する手順も案内されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "流氓软件克星（RogueCleaner）",
       "genre": "other",
       "url": "https://github.com/aakk007/RogueCleaner",
@@ -355091,6 +355354,40 @@
       "summary": "READMEでは、ブラウザー上でピクセルアートのエフェクトやゲーム画面を編集できると説明されています。現在のフレームをPNGで保存するほか、クリップをスプライトシートとJSON、個別PNGとJSONで書き出せます。PanelsとScreensではレイヤー付きPNGも書き出せます。README記載の収録内容は108プリセ",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "SimpleCar2",
+      "genre": "other",
+      "url": "https://github.com/SimonVutov/SimpleCar2",
+      "repo": "SimonVutov/SimpleCar2",
+      "license": "unknown",
+      "stars": 54,
+      "language": "C#",
+      "created": "2025-01-31",
+      "updated": "2026-10-03",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 1104822,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "車両パラメータはデモ向けに調整され、実車計測値による較正はされていません。READMEはリポジトリ全体へのライセンス付与を示しておらず、取り込まれた車両モデル・コース・音声には個別の利用条件があります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130497411416285487"
+      ],
+      "fetched_at": "2026-12-28T19:50:33.058933+00:00",
+      "path": "entries/other/simonvutov-simplecar2.md",
+      "summary": "UnityのRigidbodiesに適用する車両物理シミュレーションを提供します。READMEによると、サスペンション、タイヤ力、車輪回転、駆動系をC#で計算し、UnityのWheelColliderは使用しません。レイキャスト式サスペンション、縦・横方向のタイヤ力、トラクション制限、制動、転がり抵抗、RPMに応じたエ",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -415420,6 +415717,41 @@
       "summary": "入力動画の片側を固定し、MiniMax H3で同じシーンの別カメラ視点をもう片側に生成するComfyUI用ノードとワークフローです。逆アングル、回り込み、横顔、俯瞰、クローズアップなどを指定でき、出力は新視点のみと両視点の動画です。機能や同期に関する説明はREADMEの記載で、独立実測はありません。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MatAnyone-E Fast Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/filliptm/matanyone-e-fast-studio",
+      "repo": "filliptm/matanyone-e-fast-studio",
+      "license": "unknown",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 18122,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度・VRAM・画質値は作者が記載したベンチマークで、独立検証は未確認。記載条件はNVIDIA RTX PRO 6000 Blackwell Max-Q（96 GB）、Python 3.12、PyTorch 2.11+cu128、triton-windows 3.9.0。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2130506974186147983"
+      ],
+      "fetched_at": "2026-12-28T20:13:09.048122+00:00",
+      "path": "entries/video-gen/filliptm-matanyone-e-fast-studio.md",
+      "summary": "MatAnyone-Eを使った動画マッティング用のWeb UI。動画のドラッグ＆ドロップ、SAM2.1-hiera-smallによる先頭フレームのクリック式マスク指定、処理進捗・FPS表示、3種類の処理プロファイル、RGBAプレビュー、VRAM解放をREADMEで説明している。透過WebM VP9 AlphaまたはPr",
+      "purposes": [
+        "video-gen",
+        "web-ui"
       ]
     },
     {
