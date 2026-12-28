@@ -1,5 +1,5 @@
 {
-  "count": 13508,
+  "count": 13516,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13348,6 +13348,40 @@
       "purposes": [
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "Ajian Motion",
+      "genre": "3d-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "repo": "Ajian-Motion/ajian-motion",
+      "license": "MIT",
+      "stars": 364,
+      "language": "HTML",
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "forks": 53,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 9674,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく紹介で、生成結果の実機検証は未実施。キャラクターAjian AC02はエンジン等のMITライセンスとは別の非商用条件で、商用利用・再配布は禁止。BVHのVRM転送は実験的で、オブジェクト接触には編集が必要な場合がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137458544446464180"
+      ],
+      "fetched_at": "2026-12-28T10:47:16.564974+00:00",
+      "path": "entries/3d-motion/ajian-motion-ajian-motion.md",
+      "summary": "歩行・走行・スプリントを生成し、視線移動、重心移動、手振りなどの時刻指定イベントからジェスチャーを構成できる。7、13、21個のキーポーズから足を接地したモーションを再構成する機能も説明されている。51関節を出力し、JSONは小道具の軌跡を保持できる一方、BVHは身体の動きのみを含む。対応するヒューマノイドリグへのリタ",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -89759,6 +89793,27 @@
       "path": "articles/2026-12-10-author-google-10.md",
       "purposes": [
         "translation"
+      ]
+    },
+    {
+      "name": "Googleの業務向けGeminiエージェントがOpenAI・Anthropicのモデルを利用可能に（Axios）",
+      "genre": "article",
+      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "競合他社モデルを利用できるという点はAxiosがGoogle側の説明として報じた内容。確認したGoogle公式ブログ本文では、この点の詳細な対応モデルや利用条件を確認できなかった。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130691235908317570"
+      ],
+      "fetched_at": "2026-12-28T10:30:33.871975+00:00",
+      "path": "articles/2026-12-09-author-google-gemini-openai-anthropic-axios.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -200444,6 +200499,29 @@
       ]
     },
     {
+      "name": "MQL5 Algo Trading community フォーラム",
+      "genre": "finance-quant",
+      "url": "https://www.mql5.com/en/forum",
+      "pricing": "free",
+      "pricing_detail": "フォーラム閲覧の料金は公式ページに明記なし。フォーラム閲覧ページに購入要件は表示されていない。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sera00111/status/2130969774687449299"
+      ],
+      "fetched_at": "2026-12-28T10:34:22Z",
+      "path": "links/finance-quant/mql5.com-mql5-algo-trading-community.md",
+      "summary": "トレーダーや開発者向けのアルゴリズム取引・ストラテジーテスト関連の議論を閲覧し、量子取引の実装、検証、失敗事例の手がかりを探すフォーラム。",
+      "purposes": [
+        "finance-quant",
+        "development"
+      ]
+    },
+    {
       "name": "Masroufi",
       "genre": "finance-quant",
       "url": "https://github.com/wafaa-alhayek/masroufi",
@@ -200631,6 +200709,27 @@
       ],
       "fetched_at": "2026-12-24T16:23:44.538500+00:00",
       "path": "articles/2026-12-18-author-tron-dao-arabic-bittorrent-2027-1.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "The good, the bad, and latency: exploratory trading on Bybit and Binance",
+      "genre": "finance-quant",
+      "url": "https://doi.org/10.1080/14697688.2025.2515933",
+      "published": "2025-06-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の実験結果はBybitとBinanceで収集した特定期間・市場・注文条件に基づく。投稿文にある別のQuant Failure Library構築案や、24時間モメンタムの数値、MT5 EAの事例はこの論文の検証結果ではない。論文のモデルや結果が他市場・他時点で同様に当てはまるかは未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/sera00111/status/2130969774687449299"
+      ],
+      "fetched_at": "2026-12-28T10:36:07.596323+00:00",
+      "path": "articles/2025-06-24-author-the-good-the-bad-and-latency-exploratory-trading-on-bybit-and-binance.md",
       "purposes": [
         "finance-quant"
       ]
@@ -211683,6 +211782,33 @@
       ],
       "fetched_at": "2026-12-25T07:02:35.110124+00:00",
       "path": "articles/2026-11-19-author-h3-image-edit-vs-qwen-image-2.1-edit.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "H3 Image — Reference Fidelity",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/banyenbkk/H3_Image_Reference_Fidelity",
+      "model": "banyenbkk/H3_Image_Reference_Fidelity",
+      "license": "other",
+      "downloads": 0,
+      "likes": 51,
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の説明は作者による定性的なA/B評価で、正式なベンチマークや独立した再現確認はない。参照忠実度は保証されず、他LoRAとの互換性も保証されない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2130714351162249589"
+      ],
+      "fetched_at": "2026-12-28T10:19:32.187647+00:00",
+      "path": "models/image-gen/banyenbkk-h3_image_reference_fidelity.md",
+      "summary": "MiniMax H3 Image向けの画像編集LoRA。作者は、参照画像の顔立ち、表情、服装、色などを保ちながら、指示した姿勢・向き・構図・環境の変更を行う用途として説明している。人物写真だけで学習した一方、イラスト参照や物体のターンアラウンドにも利用できると作者は述べている。参照忠実度は保証されず、未知の角度では情報",
       "purposes": [
         "image-gen"
       ]
@@ -234742,6 +234868,43 @@
       "purposes": [
         "mcp-server",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Lightswind UI",
+      "genre": "mcp-server",
+      "url": "https://github.com/codingstella/Lightswind-UI-Library",
+      "repo": "codingstella/Lightswind-UI-Library",
+      "license": "MIT",
+      "stars": 1304,
+      "language": "TypeScript",
+      "created": "2023-07-11",
+      "updated": "2026-12-27",
+      "forks": 130,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 265998,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は掲載ツールを「all free」とまとめていますが、READMEには無料コンポーネントに加えてProコンポーネント、Proブロック、テンプレートが記載されています。投稿内で本リポジトリを指している場合、すべての提供物が無料という解釈とは一致しません。 READMEでは無料コンポーネントのほか、Proコンポーネント、Proブロック、テンプレートも案内されています。投稿文の「all free」が本リポジトリにも当てはまるかは確認できず、有料コンテンツの利用条件は別途確認が必要です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:20:22.041397+00:00",
+      "path": "entries/mcp-server/codingstella-lightswind-ui-library.md",
+      "summary": "ReactとTailwind CSS向けのアニメーション付きコンポーネント、ブロック、テンプレートをソースコードとして導入できます。READMEでは、MCPサーバー経由でAIコーディングエージェントからコンポーネントの検索・ドキュメント閲覧・導入ができると説明されています。",
+      "purposes": [
+        "mcp-server",
+        "web-ui",
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -317897,6 +318060,40 @@
       ]
     },
     {
+      "name": "libtcod",
+      "genre": "other",
+      "url": "https://github.com/libtcod/libtcod",
+      "repo": "libtcod/libtcod",
+      "license": "BSD-3-Clause",
+      "stars": 1253,
+      "language": "C",
+      "created": "2016-10-05",
+      "updated": "2026-12-18",
+      "forks": 88,
+      "open_issues": 24,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 95,
+      "size_kb": 41644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125423981335556301"
+      ],
+      "fetched_at": "2026-12-28T10:46:51.166430+00:00",
+      "path": "entries/other/libtcod-libtcod.md",
+      "summary": "ローグライク開発向けのAPIを提供する。READMEにはtrue colorコンソール、経路探索、視界判定、タイルベースの端末エミュレーター、ノイズ生成が挙げられている。サンプルアプリケーションはC、C++、Pythonで提供される。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "vision-demos",
       "genre": "other",
       "url": "https://github.com/jeremyipark/vision-demos",
@@ -345404,6 +345601,41 @@
       "purposes": [
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "platelet",
+      "genre": "other",
+      "url": "https://github.com/corasan/platelet",
+      "repo": "corasan/platelet",
+      "license": "MIT",
+      "stars": 52,
+      "language": "Shell",
+      "created": "2026-12-25",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 63,
+      "size_kb": 8595,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明およびベンチマークは作者による記載で、独立した動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137473631164760086"
+      ],
+      "fetched_at": "2026-12-28T10:45:10.584428+00:00",
+      "path": "entries/other/corasan-platelet.md",
+      "summary": "テキストファイルで形状・ポーズ・スタイルを指定し、複数方向のピクセルアートを生成する。READMEによると、platelet lookで各ビューや欠陥メモを含むシートを作成でき、platelet gifでGIF、platelet export --to godotでGodot向けスプライトを書き出せる。CLIのほかMC",
+      "purposes": [
+        "game",
+        "graphics"
       ]
     },
     {
