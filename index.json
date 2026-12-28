@@ -1,5 +1,5 @@
 {
-  "count": 12936,
+  "count": 12954,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43814,6 +43814,38 @@
       ]
     },
     {
+      "name": "Cloudflare Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/cloudflare/agents",
+      "repo": "cloudflare/agents",
+      "license": "MIT",
+      "stars": 6340,
+      "language": "TypeScript",
+      "created": "2025-01-29",
+      "updated": "2026-12-25",
+      "forks": 926,
+      "open_issues": 203,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 70594,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mingzi206/status/2125162021742374930"
+      ],
+      "fetched_at": "2026-12-28T01:21:33.206350+00:00",
+      "path": "entries/agent-framework/cloudflare-agents.md",
+      "summary": "READMEでは、永続状態、型付きRPC、スケジュール実行、WebSocket、AIチャット、MCPのサーバー・クライアント、ワークフロー、音声、ブラウザーエージェント、Code Mode、隔離Worker内での生成コード実行などを挙げている。これらはREADMEに記載された機能説明で、個別の実機検証結果ではない。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Inngest",
       "genre": "agent-framework",
       "url": "https://github.com/inngest/inngest",
@@ -79479,6 +79511,27 @@
       ]
     },
     {
+      "name": "DeepRSI v1.1：48時間の実課題でAIエージェントを評価する",
+      "genre": "article",
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ランキング、費用、違反率、過学習差などの数値は Artificial Analysis の記事による報告。独立実測として確認したものではない。費用は記事によればトークン費のみでGPU時間を含まない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137135563228774468"
+      ],
+      "fetched_at": "2026-12-28T01:28:40.428598+00:00",
+      "path": "articles/2026-12-24-author-deeprsi-v1.1-48-ai.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "DeepSeek API Docs Change Log: DeepSeek-V4.1-Flash-1214 Update",
       "genre": "article",
       "url": "https://api-docs.deepseek.com/updates/",
@@ -89965,6 +90018,27 @@
       ]
     },
     {
+      "name": "Introducing OCRia-nano-1",
+      "genre": "article",
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "426ms/ページ、ParseBench-2の59.2点、他方式との比較は記事内のLlamaIndexによる報告で、独立実測ではありません。投稿は複雑な表・レイアウトも処理可能と述べていますが、公式記事は日常文書や単純な表を推奨し、複雑な表はOCRia-1を推奨しています。実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125161593608810758"
+      ],
+      "fetched_at": "2026-12-28T01:20:04.933185+00:00",
+      "path": "articles/2026-11-23-author-introducing-ocria-nano-1.md",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Introducing Object Interaction in Real-World Environments",
       "genre": "article",
       "url": "https://nianticspatial.com/blog/introducing-object-interaction",
@@ -91075,6 +91149,27 @@
       ],
       "fetched_at": "2026-12-19T23:05:58.092836+00:00",
       "path": "articles/2026-11-15-author-kaggle-gpu-t4-x2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "KanaWorks AI × Newtake LAB レッスン2：小物の数や位置を参考画像で整える",
+      "genre": "article",
+      "url": "https://x.com/KanaWorks_AI/status/2133024006173573534",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順は講師・提供元の説明に基づく。独立した再現確認や、生成結果が安定する条件・効果の実測は未確認。投稿は有料提携表示付き。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/EMC_official_PR/status/2137125380159050152"
+      ],
+      "fetched_at": "2026-12-28T01:26:40.352771+00:00",
+      "path": "articles/2026-12-16-author-kanaworks-ai-newtake-lab-2.md",
       "purposes": [
         "unclassified"
       ]
@@ -121325,6 +121420,27 @@
       ]
     },
     {
+      "name": "炸了！同时管 7 个 Claude 号的秘密武器，我开源了",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125185792582533120",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文を直接取得できず、手順の全容や記事内の個別主張は未確認。GitHub READMEは配布者自身の説明であり、独立した動作確認ではない。README上ではClaude Codeなしではクォータ表示が利用できないため、投稿文の機能説明にはこの条件を付す。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yangleiocx3/status/2125186680655139008"
+      ],
+      "fetched_at": "2026-12-28T01:34:18.476411+00:00",
+      "path": "articles/2026-11-24-author-7-claude.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "無印良品「21年までクレカ番号で顧客を識別していた」　“全ケタ保有＆漏えい“巡り謝罪　削除漏れなぜ発生",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003144/",
@@ -149572,6 +149688,40 @@
       ]
     },
     {
+      "name": "tsuzuri",
+      "genre": "coding-agent",
+      "url": "https://github.com/MaryCache/tsuzuri",
+      "repo": "MaryCache/tsuzuri",
+      "license": "MIT",
+      "stars": 237,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-08",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1027,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125182945002758396"
+      ],
+      "fetched_at": "2026-12-28T01:27:56.187164+00:00",
+      "path": "entries/coding-agent/marycache-tsuzuri.md",
+      "summary": "Claude Code・Codex・Antigravity などのスキル対応AIコーディングエージェントに、日本語文章を執筆させるためのスキルと閲覧アプリ。各文に執筆意図と文機能を付け、閲覧アプリで確認し、コメントを添えて修正を依頼できる。人や別のAIが書いた文章を読ませ、文機能や推測した執筆意図を確認する使い方もRE",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Graph of Skills (GoS)",
       "genre": "coding-agent",
       "url": "https://github.com/davidliuk/graph-of-skills",
@@ -158348,6 +158498,43 @@
         "3d-motion",
         "assets",
         "media"
+      ]
+    },
+    {
+      "name": "Remotion Agent Plugin",
+      "genre": "coding-agent",
+      "url": "https://github.com/remotion-dev/codex-plugin",
+      "repo": "remotion-dev/codex-plugin",
+      "license": "unknown",
+      "stars": 38,
+      "language": "JavaScript",
+      "created": "2026-04-10",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能を説明していますが、投稿にある「自動化コンテンツに特に適する」という評価や、実用性・再現性は独立に確認していません。README上でライセンスの明記を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125180650118668757"
+      ],
+      "fetched_at": "2026-12-28T01:23:42.309097+00:00",
+      "path": "entries/coding-agent/remotion-dev-codex-plugin.md",
+      "summary": "Remotion公式READMEでは、エージェントを使った動画作成、対話的な編集・アニメーション、Web技術を使ったコードとしての動画制作を案内している。例として、Downloads内の動画をファイル名順にタイムラインへ並べる、レコード店の宣伝動画を作る、動画に字幕を追加するプロンプトが掲載されている。READMEは組",
+      "purposes": [
+        "coding-agent",
+        "video-gen",
+        "media",
+        "animation"
       ]
     },
     {
@@ -178400,6 +178587,28 @@
       ]
     },
     {
+      "name": "DeepRSI v1.1: Agentic Machine Learning Research Benchmark",
+      "genre": "eval",
+      "url": "https://artificialanalysis.ai/evaluations/deeprsi",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果と違反判定はArtificial Analysisによる評価・報告で、ここでは独立再測定していない。費用は記事の説明上トークン費用で、GPU時間を含まない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137135563228774468"
+      ],
+      "fetched_at": "2026-12-28T01:28:34.946190+00:00",
+      "path": "articles/2026-12-24-author-deeprsi-v1.1-agentic-machine-learning-research-benchmark.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
       "name": "DeepSeek V4.1 Flash 1214 の Coding Agent Index 評価",
       "genre": "eval",
       "url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
@@ -193798,6 +194007,41 @@
       ]
     },
     {
+      "name": "SenseNova-U1",
+      "genre": "image-gen",
+      "url": "https://github.com/OpenSenseNova/SenseNova-U1",
+      "repo": "OpenSenseNova/SenseNova-U1",
+      "license": "Apache-2.0",
+      "stars": 7236,
+      "language": "Python",
+      "created": "2026-04-17",
+      "updated": "2026-12-25",
+      "forks": 549,
+      "open_issues": 25,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 60,
+      "size_kb": 747968,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "美的品質10%向上は主観的なユーザー評価、文字精度7%向上はUltraTextBenchの密なインフォグラフィック課題で自己修正を単一生成と比較した相対平均値としてREADMEに記載。独立検証済みの一般的性能とは扱わない。READMEのQuick startはLinux、CUDA GPU、Python 3.11を前提にし、24GB GPUメモリ・64GB RAMはbalanced構成の目安。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125153269240783140"
+      ],
+      "fetched_at": "2026-12-28T01:20:19.744485+00:00",
+      "path": "entries/image-gen/opensensenova-sensenova-u1.md",
+      "summary": "SenseNova-U1.6は画像の生成・編集に対応する画像生成モデル。READMEによると、生成したインフォグラフィックをプロンプトと照合し、文字の誤りを修正する自己修正機能を持つ。4ステップ／8ステップLoRA、FP8・INT8変換、Q4_0・Q6_K・Q8_0のGGUF変換も案内されている。",
+      "purposes": [
+        "image-gen",
+        "model-serving"
+      ]
+    },
+    {
       "name": "InstructPix2Pix",
       "genre": "image-gen",
       "url": "https://github.com/timothybrooks/instruct-pix2pix",
@@ -209126,6 +209370,31 @@
       ]
     },
     {
+      "name": "All Uncensored AI models directory",
+      "genre": "link-asset",
+      "url": "https://0xcodila.com/uncensored-ai/",
+      "pricing": "free",
+      "pricing_detail": "ページは「Free directory」と表示。GitHub READMEはuai、Ollama、モデルのダウンロードについて無料・アカウント不要と説明するが、各モデルのライセンスは個別。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象ページのモデル件数は取得時に189と表示されたが、READMEは別時点のモデル件数を記載しており、一覧件数は変動する。投稿の「無料無制限」「永不拒绝」「ゼロ漏えい」等は独立検証されていない。README自身もモデルごとにライセンスが異なると記載。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131136459726016653"
+      ],
+      "fetched_at": "2026-12-28T01:21:41.521576+00:00",
+      "path": "links/link-asset/0xcodila.com-all-uncensored-ai-models-directory.md",
+      "summary": "端末のメモリ条件などに合わせて、ローカル実行向けのuncensoredモデルを探すディレクトリ。作者はUGI Leaderboardのスコアを使った独自編集の一覧と説明している。",
+      "purposes": [
+        "assets",
+        "model-serving"
+      ]
+    },
+    {
       "name": "Animata",
       "genre": "link-asset",
       "url": "https://animata.design/",
@@ -223907,6 +224176,40 @@
       "summary": "READMEでは、MCPクライアントからファイル読み取り・検索、複数ファイルへのパッチ、コマンド実行、対話型セッション、Git操作を扱えると説明している。既定カタログはsafe/trustedモードで18ツール、dangerousモードで19ツールを公開すると記載。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "RhinoMCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/jingcheng-chen/rhinomcp",
+      "repo": "jingcheng-chen/rhinomcp",
+      "license": "MIT",
+      "stars": 1287,
+      "forks": 117,
+      "open_issues": 4,
+      "size_kb": 14800,
+      "language": "Python",
+      "created": "2025-03-22",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 78,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125190191078064228"
+      ],
+      "fetched_at": "2026-12-28T01:33:39.740266+00:00",
+      "path": "entries/mcp-server/jingcheng-chen-rhinomcp.md",
+      "summary": "MCP経由でAIアシスタントからRhino 3DとGrasshopperを操作するツール。READMEによると、Rhinoでは形状の作成・編集、ドキュメントやオブジェクトの読み取り、ビューポートのキャプチャ、RhinoコマンドやRhinoScript-Python、RhinoCommon C#の実行に対応。Grassh",
+      "purposes": [
+        "mcp-server",
+        "3d-motion",
+        "assistant"
       ]
     },
     {
@@ -271179,6 +271482,42 @@
       ]
     },
     {
+      "name": "Train LLM From Scratch",
+      "genre": "other",
+      "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
+      "repo": "FareedKhan-dev/train-llm-from-scratch",
+      "license": "MIT",
+      "stars": 13926,
+      "language": "Python",
+      "created": "2025-01-12",
+      "updated": "2026-11-16",
+      "forks": 1931,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 9315,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では13MモデルをT4で約1日で学習できると述べているが、READMEの記載は無料Colab/Kaggle T4で13Mモデルを学習可能という目安で、所要時間は確認できない。性能・学習時間の独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2125181131188244741"
+      ],
+      "fetched_at": "2026-12-28T01:24:00.741880+00:00",
+      "path": "entries/other/fareedkhan-dev-train-llm-from-scratch.md",
+      "summary": "PyTorchでTransformerを実装し、テキストのトークン化、事前学習、生成、SFT、報酬モデル、PPO・DPO系手法、GRPO、評価やチャットまで扱う。従来型モデルに加え、RoPE、RMSNorm、SwiGLU、GQAなどを含む現代的な構成もREADMEで紹介している。",
+      "purposes": [
+        "language",
+        "training",
+        "model-design"
+      ]
+    },
+    {
       "name": "Puck",
       "genre": "other",
       "url": "https://github.com/puckeditor/puck",
@@ -277612,6 +277951,40 @@
         "development",
         "ops",
         "data"
+      ]
+    },
+    {
+      "name": "BatteryHub",
+      "genre": "other",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "license": "GPL-3.0",
+      "stars": 8794,
+      "language": "C++",
+      "created": "2026-11-16",
+      "updated": "2026-12-26",
+      "forks": 700,
+      "open_issues": 1230,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3916,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の約350KB・約2MB、30日間の履歴、Windows 10/11対応は、添付READMEの確認範囲では裏付けを確認できません。READMEはアプリを約350KB・約2MBと説明していますが、これは作者の記載で独立測定ではありません。掲載時は実測値として扱わないでください。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130999091492721064"
+      ],
+      "fetched_at": "2026-12-28T01:32:40.661224+00:00",
+      "path": "entries/other/krisgfx9-wireless-device-battery-monitor.md",
+      "summary": "無線マウス、ヘッドセット、キーボード、コントローラーなどのバッテリー残量をWindowsタスクバーに表示するツールです。READMEには充電状態、低残量表示、複数モニターへの表示、表示スタイルや言語の切り替えも記載されています。対応デバイスや一部機能には条件があり、ヘッドセットによっては同梱のHeadsetContro",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -288899,6 +289272,40 @@
       "purposes": [
         "development",
         "data"
+      ]
+    },
+    {
+      "name": "Magpie Experimental",
+      "genre": "other",
+      "url": "https://github.com/SAOG0721/Magpie",
+      "repo": "SAOG0721/Magpie",
+      "license": "GPL-3.0",
+      "stars": 3796,
+      "language": "HLSL",
+      "created": "2026-07-14",
+      "updated": "2026-12-04",
+      "forks": 160,
+      "open_issues": 5,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48634,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・互換性の説明は作者による記載で、独立した実機検証は未実施。利用可能な機能はGPU構成、ドライバー、同梱ランタイム、エフェクトの組み合わせに依存する。投稿にある「3.6K Stars」は取得済みメタデータの3,796 Starsと整合する。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131001716061663640"
+      ],
+      "fetched_at": "2026-12-28T01:31:28.362627+00:00",
+      "path": "entries/other/saog0721-magpie.md",
+      "summary": "READMEでは、ウィンドウまたはディスプレイをキャプチャし、Lanczos・FSR・CAS等の空間アップスケーリング、OKLab色調整、DLSS SR・FSR 2/3/4・XeSS SR、DLSSNR、RTX Video、DLSSFG・XeSSFG・FSR3FG・NVIDIA VFGによるフレーム生成を利用できると説",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -309476,6 +309883,40 @@
       ]
     },
     {
+      "name": "BlendLuxCore",
+      "genre": "other",
+      "url": "https://github.com/LuxCoreRender/BlendLuxCore",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BlendLuxCore v2.11.xが公式対応するのはBlender 4.5 LTSと5.2 LTSです。他の4.xおよび非LTS版は未テストで、対応が保証されていません。",
+      "repo": "LuxCoreRender/BlendLuxCore",
+      "stars": 889,
+      "forks": 110,
+      "open_issues": 125,
+      "size_kb": 358241,
+      "language": "Python",
+      "created": "2017-11-29",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 54,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125182652022202869"
+      ],
+      "fetched_at": "2026-12-28T01:25:10.290145+00:00",
+      "path": "entries/other/luxcorerender-blendluxcore.md",
+      "summary": "LuxCore render engineをBlenderに統合するアドオンです。READMEは、間接光のレンダリング加速やコースティクスの効率的なレンダリングなどの機能を説明しています。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "VoxelNeXt",
       "genre": "other",
       "url": "https://github.com/JIA-Lab-research/VoxelNeXt",
@@ -320365,6 +320806,41 @@
       ]
     },
     {
+      "name": "vPaste",
+      "genre": "other",
+      "url": "https://github.com/Loxonl/vPaste-desktop",
+      "repo": "Loxonl/vPaste-desktop",
+      "stars": 303,
+      "forks": 14,
+      "open_issues": 5,
+      "size_kb": 27568,
+      "language": "Rust",
+      "created": "2026-07-02",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 94,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131002232850252122"
+      ],
+      "fetched_at": "2026-12-28T01:31:19.196293+00:00",
+      "path": "entries/other/loxonl-vpaste-desktop.md",
+      "summary": "テキスト、画像、リンク、色、ファイルなどのクリップボード履歴をカード形式で記録し、検索・プレビュー・貼り付けできる。画像は端末内OCRによる文字認識と検索に対応。お気に入り、タグ、カスタムタブで整理でき、貼り付けキューを使うと複数のコピー内容を順番に貼り付けられる。WindowsはAlt+V、macOSはOption+",
+      "purposes": [
+        "documents",
+        "productivity"
+      ]
+    },
+    {
       "name": "Zipzi 2D",
       "genre": "other",
       "url": "https://github.com/getzipzi/zipzi-2d",
@@ -325529,6 +326005,40 @@
       "summary": "Home Assistantのカード内で家の間取りを描き、家具やデバイスを表す要素を配置して、Home Assistantのエンティティに紐付けられます。READMEでは、照明状態の表示とクリックによる操作、部屋ごとの照明、時間に応じた太陽の移動、3Dビュー横または単独で使えるデバイスウィジェットを紹介しています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "高性价比健身指南（How to Train Better）",
+      "genre": "other",
+      "url": "https://github.com/Bel1eff-0228/How-to-Train-Better",
+      "repo": "Bel1eff-0228/How-to-Train-Better",
+      "license": "unknown",
+      "stars": 163,
+      "language": "JavaScript",
+      "created": "2026-10-08",
+      "updated": "2026-11-05",
+      "forks": 11,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 16221,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文は一般成人向けの編集ガイドで、README自身が医療評価・診断・リハビリ処方の代替ではないと明記。本文中の個別の健康・栄養情報は今回の確認対象として独立検証していない。作品本文とSkill文書はCC BY-NC 4.0、コードはMITとREADMEに記載され、配布物全体を単一ライセンスとして扱えない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130998218842398765"
+      ],
+      "fetched_at": "2026-12-28T01:34:58.630252+00:00",
+      "path": "entries/other/bel1eff-0228-how-to-train-better.md",
+      "summary": "READMEによると、成人の筋力トレーニング、有酸素運動、食事、回復、補助食品、進んだトレーニング、身体の不調などを8章100項目で検索・閲覧できる。オンライン版では検索、項目の保存、読書進捗の保存ができ、PDF・オフライン読者パック・AI問答用Skillへの案内もある。",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -331403,6 +331913,40 @@
       "purposes": [
         "model-design",
         "training"
+      ]
+    },
+    {
+      "name": "KOMOREBI",
+      "genre": "other",
+      "url": "https://github.com/Leonxlnx/komorebi",
+      "repo": "Leonxlnx/komorebi",
+      "license": "MIT",
+      "stars": 50,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 3737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、ゲーム内の見た目や動作について作者が記述した内容。記載された性能値は作者の測定報告で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137162631408689374"
+      ],
+      "fetched_at": "2026-12-28T01:30:19.630457+00:00",
+      "path": "entries/other/leonxlnx-komorebi.md",
+      "summary": "日本の森を走るブラウザ向けドライビングゲーム。フリードライブ、自己ゴーストとのタイムトライアル、ドリフト採点、ガレージ、フォトモードがある。3つのルート、6種類の天候と光、隠された石灯籠12個を収録するとREADMEにある。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
