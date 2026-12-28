@@ -1,5 +1,5 @@
 {
-  "count": 13529,
+  "count": 13547,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16380,6 +16380,40 @@
       ]
     },
     {
+      "name": "Anatomy Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/anaba5is/anatomy-studio",
+      "repo": "anaba5is/anatomy-studio",
+      "license": "MIT",
+      "stars": 176,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-28",
+      "forks": 35,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 245947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "教育用途向け。コースは教員によるレビューを受けておらず、一部構造は再構成または異なる寄贈者由来の要素を組み合わせている場合がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137460050180391120"
+      ],
+      "fetched_at": "2026-12-28T11:27:08.654172+00:00",
+      "path": "entries/3d-motion/anaba5is-anatomy-studio.md",
+      "summary": "ブラウザー上で男性・女性の人体モデルを探索し、解剖系統を分けて表示、構造を単独表示・移動、日常語を含む用語検索ができる。3つの解剖学的平面で断面を動かし、READMEによると男性の体幹は軸位CT、女性の頭部・体幹はCTおよび寄贈人体の写真と対応する。英語版には2段階のコース、他の4言語版にはPreclinicalコース",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ProceduralBuildingsThreeJS",
       "genre": "3d-motion",
       "url": "https://github.com/achrefelouafi/ProceduralBuildingsThreeJS",
@@ -18734,6 +18768,40 @@
       "fetched_at": "2026-12-23T09:18:18.237930+00:00",
       "path": "entries/3d-motion/rms80-trellis2cpp.md",
       "summary": "DINOv3の条件テンソルを入力し、SS-flow DiTで疎構造潜在表現を生成する。デコーダーは64³の占有ロジット格子を出力し、ss_meshは等値面をOBJに書き出す。READMEによるとggmlがGPUを自動選択し、利用できない場合はCPUにフォールバックする。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "LobeHub Live2D Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/lobehub/live2d-editor",
+      "repo": "lobehub/live2d-editor",
+      "license": "MIT",
+      "stars": 101,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-28",
+      "forks": 10,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 96566,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自動分割はREADME記載のローカルヒューリスティックで、正面または少し横向きのアニメ調キャラクター、明瞭な顔、髪色に近すぎない肌色を前提とする。分割結果の品質や各機能の実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137262246354895033"
+      ],
+      "fetched_at": "2026-12-28T11:32:07.828271+00:00",
+      "path": "entries/3d-motion/lobehub-live2d-editor.md",
+      "summary": "イラストをパーツに分割し、各パーツのメッシュ、デフォーマー、物理演算を使ってLive2D風のキャラクターとして表示する。目・口・表情、髪や布の揺れを扱い、PNGレイヤーまたはZIPを読み込み、リグをJSON、パーツをPNGパックで書き出せる。README記載の機能であり、効果は独立検証していない。",
       "purposes": [
         "3d-motion"
       ]
@@ -35680,6 +35748,40 @@
       ]
     },
     {
+      "name": "Roblox Low-Poly 3D Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/Eminolol/roblox-lowpoly-3d-studio",
+      "repo": "Eminolol/roblox-lowpoly-3d-studio",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 10415,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行時間、VRAM要件、作例のポリゴン数やUGC適合性は作者の報告で、独立には検証していない。Hunyuan3D-2 WinPortableの導入には約3.3 GBのダウンロードが記載されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130663759236788630"
+      ],
+      "fetched_at": "2026-12-28T11:48:39.214811+00:00",
+      "path": "entries/3d-motion/eminolol-roblox-lowpoly-3d-studio.md",
+      "summary": "単一の2D参照画像から、パーツ分割・フラットカラーのRoblox Studio向けFBXを作るローカルパイプライン。READMEでは、Hunyuan3D-2mini-turboで形状を生成し、Blenderで浮遊片の除去、向きと接地位置の調整、studスケール化、パーツ分割、低ポリゴン化、FBX出力を行うと説明されてい",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "RoboParty RPO・RP1のマニピュレーション学習の仕組み - ヒューマノイドはどうやって物をつかみ、操作できるようになるのか",
       "genre": "3d-motion",
       "url": "https://note.com/npaka/n/n81728cc55f65",
@@ -47018,6 +47120,40 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "53AI Hub",
+      "genre": "agent-framework",
+      "url": "https://github.com/53AI/53AIHub",
+      "repo": "53AI/53AIHub",
+      "license": "unknown",
+      "stars": 4337,
+      "language": "Go",
+      "created": "2025-04-24",
+      "updated": "2026-12-23",
+      "forks": 502,
+      "open_issues": 17,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 110481,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはREADME上で「Apache 2.0を基に追加制限を加えた53AI Open Source License」とされる。追加制限の具体的な適用条件は、このREADMEの記載だけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137399393900744791"
+      ],
+      "fetched_at": "2026-12-28T11:28:15.443411+00:00",
+      "path": "entries/agent-framework/53ai-53aihub.md",
+      "summary": "AIエージェント、プロンプト、AIツールを掲載・運用するポータルを構築できる。READMEでは、Coze、Dify、FastGPT、RAGFlow、53AI Studioなどとの連携、アプリの公開・分類・並べ替え・権限設定、登録ユーザーや社内ユーザーの運用、カスタムドメイン、クラウドおよびローカルへの導入を挙げている。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -72514,6 +72650,27 @@
       ]
     },
     {
+      "name": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.26966",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「16エージェントで4時間」は一次資料と一致しない。著者ページでは16エージェントの実行時間は6時間で、73.0%・1タスク平均1,472ドルは6時間時点の値。実験結果は著者らの報告であり、独立再現は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TiagerBao/status/2137477593842733262"
+      ],
+      "fetched_at": "2026-12-28T11:45:17.888939+00:00",
+      "path": "articles/2026-12-16-author-agensh-1.5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Agent Arena 論文とデータセットの公開",
       "genre": "article",
       "url": "https://arena.ai/blog/agent-arena-paper",
@@ -87738,6 +87895,27 @@
       "path": "articles/2026-11-05-openai-gpt-6-cyber.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
+      "genre": "article",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenAIの説明では、実験用のアミノ酸配列の提案や候補選別に専門モデルを使用しており、GPTモデル単独で新規ミニバインダーをゼロショットで一貫設計できることは示されていない。結合の確認だけでは特異性・安定性・生物活性や治療上の安全性・有効性は確立しない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125433241469665407"
+      ],
+      "fetched_at": "2026-12-28T11:32:55.952799+00:00",
+      "path": "articles/2026-11-24-author-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -130580,6 +130758,27 @@
       ]
     },
     {
+      "name": "언리얼 엔진 5.9 수채화풍 나무의 셰이딩·그림자·바람·거리별 잎 구성",
+      "genre": "article",
+      "url": "https://x.com/oters1225/status/2136760662130819115",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の手順・仕様は作者の報告であり、実用性と再現性は未確認。投稿中の「オープンソース TreeLab」の一次配布元・ライセンスは特定できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2137435893644603754"
+      ],
+      "fetched_at": "2026-12-28T11:38:54.461587+00:00",
+      "path": "articles/2026-12-26-author-5.9.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道",
       "genre": "article",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
@@ -134996,6 +135195,40 @@
         "coding-agent",
         "model-serving",
         "system"
+      ]
+    },
+    {
+      "name": "DSH Desktop",
+      "genre": "coding-agent",
+      "url": "https://github.com/dataelement/dsh-desktop",
+      "repo": "dataelement/dsh-desktop",
+      "license": "MIT",
+      "stars": 19197,
+      "language": "JavaScript",
+      "created": "2026-08-13",
+      "updated": "2026-12-28",
+      "forks": 683,
+      "open_issues": 209,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 273882,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130666035376271381"
+      ],
+      "fetched_at": "2026-12-28T11:46:26.818338+00:00",
+      "path": "entries/coding-agent/dataelement-dsh-desktop.md",
+      "summary": "DeepSeek Harnessを基盤にしたデスクトップAgentアプリ。モデル提供元の設定補助、Office用テンプレートからのDOCX・XLSX・編集可能なPPTX作成、作業用アプリの導入・利用、Agent Presetの移行、スマートフォンからのセッション接続、プラグイン故障時の安全モードや復旧を提供するとREA",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -146989,6 +147222,40 @@
       ]
     },
     {
+      "name": "Awesome Claude Code Mods",
+      "genre": "coding-agent",
+      "url": "https://github.com/karanb192/awesome-claude-code-mods",
+      "repo": "karanb192/awesome-claude-code-mods",
+      "license": "CC0-1.0",
+      "stars": 1179,
+      "language": "JavaScript",
+      "created": "2026-09-15",
+      "updated": "2026-12-28",
+      "forks": 274,
+      "open_issues": 61,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 324611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独立したコミュニティカタログであり、Anthropic公式ディレクトリではない。スキャナーはソースを実行せずに検証するため、安全性や実行時互換性を保証しない。modの掲載や検証表示は個別modの安全性・動作を独立に確認した結果ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137257238775341371"
+      ],
+      "fetched_at": "2026-12-28T11:35:22.862267+00:00",
+      "path": "entries/coding-agent/karanb192-awesome-claude-code-mods.md",
+      "summary": "READMEでは、Claude Code向けmod 10,514件（2026-12-28の最終スキャン時点）のカタログを提供。各modの説明、アクセス情報、観測イベント、検証結果を一覧でき、名前・用途で検索してアクセス範囲で絞り込める。mod-finderプラグインから会話内で検索する方法や、modの作成・検証・共有に",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Gemini API CLI (gemini-api)",
       "genre": "coding-agent",
       "url": "https://github.com/google-gemini/gemini-api-cli",
@@ -147760,6 +148027,41 @@
       "summary": "対応エージェントをサイドバーで稼働中・入力待ち・完了・待機中として表示し、セッション名、トークン、コスト、コンテキスト使用量を確認できます。複数のエージェントやシェルをペインで並べ、ペイン・タブ・名前付きセッションを操作できます。Claude、Grok、Codex、Pi、OMPのセッションは文脈を保ったフォークに対応す",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "fangxin-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Fangx-AI/fangxin-skills",
+      "repo": "Fangx-AI/fangxin-skills",
+      "license": "unknown",
+      "stars": 1035,
+      "language": "JavaScript",
+      "created": "2026-05-14",
+      "updated": "2026-12-27",
+      "forks": 64,
+      "open_issues": 0,
+      "commits_30d": 83,
+      "commit_cadence": "daily",
+      "commits_90d": 95,
+      "size_kb": 191926,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは個人学習・非商用の個人ワークフローでの利用は無料と説明し、顧客納品・有料サービス・社内導入・再配布などの商用利用には作者の書面許諾が必要としている。個別モジュールや第三者コンポーネントには別ライセンスが適用される場合がある。リポジトリ全体のライセンスは確認できていない。README中の効果・収益に関する説明は作者の主張であり、独立検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Fangxin95399/status/2130674688263438665"
+      ],
+      "fetched_at": "2026-12-28T11:45:28.926479+00:00",
+      "path": "entries/coding-agent/fangx-ai-fangxin-skills.md",
+      "summary": "READMEでは、抖音アカウント診断・データ取得、口播動画向けの編集、GEO関連のサイト診断や記事作成などのAgent Skillsを紹介している。Claude Code、Codex、Antigravityなど、skills規格に対応するAgent向けとして説明されている。",
+      "purposes": [
+        "coding-agent",
+        "writing"
       ]
     },
     {
@@ -227120,6 +227422,30 @@
       ]
     },
     {
+      "name": "Angelo 4.0.0",
+      "genre": "link-service",
+      "url": "https://angelo.studio/whats-new",
+      "pricing": "free",
+      "pricing_detail": "Personalプランは無料。公式サイトはスタジオ向けの有料プランも案内している。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「GPL-2.0」はライセンス範囲を単純化している。公式説明ではAngelo自身のソースはGPL version 2 or later、アプリ配布物はGPL version 3 or later。各機能の記載は公式の説明であり、独立した実機検証結果ではない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/juminoz/status/2137482960945491989"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/angelo.studio-angelo-4.0.0.md",
+      "summary": "Blender 5.3.1ベースの3D制作ソフトAngelo 4.0.0の公式リリース情報。手動での利用に加え、任意でAI連携を使えると公式が説明している。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "AskOpenSource",
       "genre": "link-service",
       "url": "https://askopensource.com/",
@@ -245536,6 +245862,42 @@
       ]
     },
     {
+      "name": "DeepSpeed",
+      "genre": "model-serving",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "repo": "deepspeedai/DeepSpeed",
+      "license": "Apache-2.0",
+      "stars": 43530,
+      "language": "Python",
+      "created": "2020-01-23",
+      "updated": "2026-12-28",
+      "forks": 5168,
+      "open_issues": 1635,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 256186,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには学習方法や各機能の詳細な実行手順が含まれていない。ここに記載した機能説明と利用例は公式READMEの説明であり、独立した実測結果ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137211942661935382"
+      ],
+      "fetched_at": "2026-12-28T11:35:03.561602+00:00",
+      "path": "entries/model-serving/deepspeedai-deepspeed.md",
+      "summary": "公式READMEは、DeepSpeedを大規模な深層学習の学習を効率化・拡張するためのシステムとして紹介し、ZeRO、ZeRO-Infinity、3D parallelism、Ulysses Sequence Parallelism、DeepSpeed-MoEなどを主な技術として挙げている。READMEは複数の大規模モ",
+      "purposes": [
+        "model-serving",
+        "3d-motion",
+        "model-design"
+      ]
+    },
+    {
       "name": "bitnet.cpp",
       "genre": "model-serving",
       "url": "https://github.com/microsoft/BitNet",
@@ -247524,6 +247886,40 @@
       "purposes": [
         "model-serving",
         "data"
+      ]
+    },
+    {
+      "name": "Bonsai Demo（Bonsai 2.5 27B）",
+      "genre": "model-serving",
+      "url": "https://github.com/PrismML-Eng/Bonsai-demo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「8 GB GPUで実行可能」「24 GB GPUではQ4を選ぶべき」という推奨、およびSWE-bench Verifiedの数値は、添付READMEでは確認できない。READMEではsetup.shが通常約7.6 GBのPQ2_0、CUDA系GPUでは約6.4 GBのPTQ1_0を取得すると説明しており、投稿の5.9 GBという数値との対応はREADMEから確定できない。",
+      "repo": "PrismML-Eng/Bonsai-demo",
+      "stars": 3841,
+      "forks": 455,
+      "open_issues": 30,
+      "size_kb": 42177,
+      "language": "Python",
+      "created": "2026-03-25",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 51,
+      "commits_90d": 92,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2125436285909336574"
+      ],
+      "fetched_at": "2026-12-28T11:43:41.582670+00:00",
+      "path": "entries/model-serving/prismml-eng-bonsai-demo.md",
+      "summary": "Bonsai 2.5 27Bをローカルで起動し、チャット、画像入力、ツール呼び出しに利用できる。READMEはMac（Metal）、Linux/Windows（CUDA、Vulkan、ROCm）、CPUを実行先として挙げている。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -250402,6 +250798,43 @@
       "purposes": [
         "model-serving",
         "development"
+      ]
+    },
+    {
+      "name": "Superintelligence 1",
+      "genre": "model-serving",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "repo": "CyberTofue/Superintelligence-1",
+      "license": "Apache-2.0",
+      "stars": 337,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-27",
+      "forks": 25,
+      "open_issues": 3,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 79,
+      "size_kb": 3115,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はモデルがBlock AttnResを備えると述べるが、READMEによると公開済みv1.1.0のHugging Face重みはこの更新前に標準残差で学習されている。Block AttnResは新規scratch runのconfig.pyで既定有効とされる。 README記載のベンチマーク値や性能比較はリポジトリ作者の報告で、独立検証は確認していない。投稿はBlock AttnResをモデルの特徴として述べるが、READMEでは公開済みv1.1.0の重みはBlock AttnRes導入前に標準残差で学習したと説明している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TiagerBao/status/2137428490723135721"
+      ],
+      "fetched_at": "2026-12-28T11:38:21.620540+00:00",
+      "path": "entries/model-serving/cybertofue-superintelligence-1.md",
+      "summary": "READMEでは、72.9Mパラメータ・20Bトークンで学習した言語モデル、事前学習からSFT、SAPO/GRPO等による強化学習までのコード、推論時の推論深度設定を説明している。GSM8Kなどのベンチマーク値も掲載されているが、これらは作者による報告。",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "training",
+        "language"
       ]
     },
     {
@@ -307322,6 +307755,40 @@
       ]
     },
     {
+      "name": "GoFilm",
+      "genre": "other",
+      "url": "https://github.com/ProudMuBai/GoFilm",
+      "repo": "ProudMuBai/GoFilm",
+      "license": "MIT",
+      "stars": 2530,
+      "language": "Go",
+      "created": "2023-04-04",
+      "updated": "2026-04-23",
+      "forks": 532,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 57205,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは管理画面の一部機能は開発中とされている。公開映画リソースの権利・利用条件、収集元の条件、および実際の稼働状況はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130664513888207217"
+      ],
+      "fetched_at": "2026-12-28T11:48:12.537293+00:00",
+      "path": "entries/other/proudmubai-gofilm.md",
+      "summary": "Go製バックエンドとVue製フロントエンドによるオンライン視聴サイトを構築する。READMEによると、gocollyで公開映画リソースを収集し、robfig/cronで定期更新する。新バージョンでは管理画面から収集サイト、定期更新、サイト設定、画像同期、映画分類・情報を管理できると説明されている（管理機能の一部は開発中",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Awesome Telegram",
       "genre": "other",
       "url": "https://github.com/TGrpg/awesome-telegram",
@@ -316521,6 +316988,40 @@
       "purposes": [
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "The Homebrewery",
+      "genre": "other",
+      "url": "https://github.com/naturalcrit/homebrewery",
+      "repo": "naturalcrit/homebrewery",
+      "license": "MIT",
+      "stars": 1377,
+      "language": "JavaScript",
+      "created": "2015-11-14",
+      "updated": "2026-12-28",
+      "forks": 390,
+      "open_issues": 157,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 113369,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル実行にはNode.js v16以上、MongoDB Community、Gitが必要とREADMEに記載。作品に画像や素材を使って販売・収益化する場合は、それらの権利確認が利用者の責任とされている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125431787216347216"
+      ],
+      "fetched_at": "2026-12-28T11:31:59.951579+00:00",
+      "path": "entries/other/naturalcrit-homebrewery.md",
+      "summary": "MarkdownでD&D向けコンテンツを作成し、Player’s Handbook風の見た目に整形できる。単体のスタイルシート phb.standalone.css もリポジトリに含まれる。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -345126,6 +345627,40 @@
       ]
     },
     {
+      "name": "Lithium",
+      "genre": "other",
+      "url": "https://github.com/BerkZerker/Lithium-Voxel-Engine",
+      "repo": "BerkZerker/Lithium-Voxel-Engine",
+      "license": "Apache-2.0",
+      "stars": 64,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 32860,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や性能の説明は公式READMEの記述で、独立した実機検証は未確認。READMEによるとpre-1.0で、API・セーブ形式・コンテンツパック形式は予告なく変更される。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130663772952137971"
+      ],
+      "fetched_at": "2026-12-28T11:48:11.027281+00:00",
+      "path": "entries/other/berkzerker-lithium-voxel-engine.md",
+      "summary": "公式READMEは、GPU上で画素ごとにレイを飛ばしてボクセルを描画するエンジンと説明している。ボクセル幅は6.25 cm、ワールドはプレイヤーの周囲ほぼ2 kmまでストリーミングすると記載。地形生成、編集、破壊、水、火、セーブ、リプレイ、マルチプレイなどもREADMEに挙げられている。これらはREADME上の機能説明",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "IDPFold2",
       "genre": "other",
       "url": "https://github.com/Junjie-Zhu/IDPFold2",
@@ -350668,6 +351203,40 @@
       "purposes": [
         "agent",
         "data"
+      ]
+    },
+    {
+      "name": "Castle editor",
+      "genre": "other",
+      "url": "https://github.com/gokayfem/castle-editor",
+      "repo": "gokayfem/castle-editor",
+      "license": "unknown",
+      "stars": 16,
+      "language": "JavaScript",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 1824,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137232051304534324"
+      ],
+      "fetched_at": "2026-12-28T11:32:55.632972+00:00",
+      "path": "entries/other/gokayfem-castle-editor.md",
+      "summary": "ブラウザー上で城のパーツを配置・削除・移動し、サイズや高さを調整できます。壁、塔、門、橋、窓、建物、控え壁、階段、バルコニー、ドック、地形などを編集でき、同じ城で40種類のスタイルを切り替えられます。クリック前に配置結果をプレビューし、クリックすると確定します。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
