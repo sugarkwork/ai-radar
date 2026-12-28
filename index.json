@@ -1,5 +1,5 @@
 {
-  "count": 14038,
+  "count": 14053,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7940,6 +7940,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "SceneView",
+      "genre": "3d-motion",
+      "url": "https://github.com/sceneview/sceneview",
+      "repo": "sceneview/sceneview",
+      "license": "Apache-2.0",
+      "stars": 1416,
+      "language": "Kotlin",
+      "created": "2021-11-09",
+      "updated": "2026-12-28",
+      "forks": 256,
+      "open_issues": 52,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4260841,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137458196080189518"
+      ],
+      "fetched_at": "2026-12-28T23:42:25.385278+00:00",
+      "path": "entries/3d-motion/sceneview-sceneview.md",
+      "summary": "Jetpack ComposeでglTF/GLBモデルを3D表示し、AndroidではARCoreを使った実空間への配置にも対応する。READMEにはAndroid Views/XML、Compose MultiplatformのAndroid・desktop向けビューア、Web向けの入口も記載されている。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -49964,6 +49998,40 @@
       ]
     },
     {
+      "name": "RPent (Recursive Physical Agent)",
+      "genre": "agent-framework",
+      "url": "https://github.com/RLinf/RPent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は作者側の報告で、独立実測ではありません。添付READMEの範囲では依存関係と実行条件を確認できません。",
+      "repo": "RLinf/RPent",
+      "stars": 1997,
+      "forks": 213,
+      "open_issues": 120,
+      "size_kb": 14787,
+      "language": "Python",
+      "created": "2026-07-07",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 46,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137585075667828749"
+      ],
+      "fetched_at": "2026-12-28T23:37:33.073016+00:00",
+      "path": "entries/agent-framework/rlinf-rpent.md",
+      "summary": "知覚・推論・記憶・実行・自己進化を組み合わせ、物理世界との反復的な相互作用で能力を更新する embodied agent を構築するためのフレームワーク。READMEでは、複数の知能要素を統合し、拡張可能な構成を提供すると説明されています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "OpenAI ChatKit JS",
       "genre": "agent-framework",
       "url": "https://github.com/openai/chatkit-js",
@@ -50456,6 +50524,41 @@
       "summary": "公式READMEは、AIエージェントをSolanaプロトコルに接続するオープンソースのツールキットと説明し、60以上のSolanaアクションを実行できるとしています。例としてトークン取引・発行、資産貸借、ブリッジ、NFT操作、Jupiterスワップ、PumpPortal経由のローンチ、Raydium・Orca・Drif",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "launch-your-agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/anthropics/launch-your-agent",
+      "repo": "anthropics/launch-your-agent",
+      "license": "Apache-2.0",
+      "stars": 1788,
+      "language": "HTML",
+      "created": "2026-06-16",
+      "updated": "2026-09-23",
+      "forks": 367,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 49,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると本リポジトリはメンテナンスされていません。利用にはClaude Codeへのサインインと、利用者自身のAnthropic APIキーが必要です。実行費用はREADMEで「cents」と説明されていますが、具体額や利用条件は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130482556462408116"
+      ],
+      "fetched_at": "2026-12-28T23:20:52.961445+00:00",
+      "path": "entries/agent-framework/anthropics-launch-your-agent.md",
+      "summary": "Claude Code上でClaude Managed Agents（CMA）のエージェントを組み立てる手順を案内するスキルです。要件の聞き取り、初期版の範囲決め、利用者自身のアカウントでの起動、評価と反復、必要に応じたスケジュール実行までを扱います。",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
       ]
     },
     {
@@ -93470,6 +93573,27 @@
       ]
     },
     {
+      "name": "Grok Bot＋Orca＋TailscaleでClaude Codeのリモート環境を構築する手順",
+      "genre": "article",
+      "url": "https://x.com/app_sail/status/2108523630900748335",
+      "published": "2026-10-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「7×24時間オンライン」などの稼働状況や手順の再現性は独立確認していない。著者自身もClaudeの利用可能地域やアカウント停止リスクを確認・評価するよう記している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/app_sail/status/2130484202906993117"
+      ],
+      "fetched_at": "2026-12-28T23:32:00.933952+00:00",
+      "path": "articles/2026-10-09-author-grok-bot-orca-tailscale-claude-code.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Grok for Startups Program Terms",
       "genre": "article",
       "url": "https://spacexsi.com/legal/startup-program-terms",
@@ -131185,6 +131309,27 @@
       ]
     },
     {
+      "name": "招行 Visa と Apple Pay、米国 Apple Gift Card を使ったサブスクリプション手順",
+      "genre": "article",
+      "url": "https://x.com/app_sail/status/2011642544468434981",
+      "published": "2026-01-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はClaude等のサブスクリプション成功やカードの適用範囲を述べていますが、独立した動作確認や各サービスの現行決済条件は確認できていません。Apple Payでの決済失敗例にも触れており、成功・利用可能性は未確認です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/app_sail/status/2130484202906993117"
+      ],
+      "fetched_at": "2026-12-28T23:31:22.472201+00:00",
+      "path": "articles/2026-01-15-author-visa-apple-pay-apple-gift-card.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "拡散モデル超速習 ― 結局はみんな最小二乗法",
       "genre": "article",
       "url": "https://www.bigdata-navi.com/aidrops/11640/",
@@ -132632,6 +132777,27 @@
       ],
       "fetched_at": "2026-12-28T06:29:35.965383+00:00",
       "path": "articles/2026-11-25-author-ai-125-rtx-5060-ti-16gb-3-44-ai-h3-drama-studio-24-281-84.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(172) AnyFlow 2.0を2枚挿しで——34%短く、RAMは減らず、同じseedでも出力は同一でない。それと、basis headが効いていない疑い",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/09/genai-lab-172-anyflow-2-0-4-step-one-gpu-vs-two-gpus-rtx-5060-ti-16gb-x2-h3-multigpu-dual-capacity-488s-to-320s-minus-34-pct-ram-61gib-unchanged-same-seed-not-identical-anyflow2-basis-head-not-applied/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事末尾の2026-12-20追記によると、当初の2枚構成ではGPU0側の200層からAnyFlow2 LoRAが外れており、488秒対320秒の速度比較は無効。修正版の比較は1枚467.9秒、2枚396.7秒と報告されている。いずれも記事著者の環境での報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130432210494947751"
+      ],
+      "fetched_at": "2026-12-28T23:48:52.974565+00:00",
+      "path": "articles/2026-12-09-author-ai-172-anyflow-2.0-2-34-ram-seed-basis-head.md",
       "purposes": [
         "unclassified"
       ]
@@ -145510,6 +145676,43 @@
       "summary": "READMEでは、プロジェクトのコンテキストを設定し、機能追加やバグ修正ごとに仕様と実装計画を作成し、承認後にエージェントが計画に沿って実装する流れを説明しています。進捗確認、作業のrevert、計画との照合レビューもコマンドで行えます。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "KuroCat",
+      "genre": "coding-agent",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "repo": "qianyiai/KuroCat",
+      "license": "MIT",
+      "stars": 3874,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-28",
+      "forks": 480,
+      "open_issues": 89,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45263,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137654235840069811"
+      ],
+      "fetched_at": "2026-12-28T23:41:44.350638+00:00",
+      "path": "entries/coding-agent/qianyiai-kurocat.md",
+      "summary": "公式READMEによると、キー入力とマウス操作をリアルタイム表示する2D/3Dデスクトップペットで、Claude Code・Cursor・Codexからタスク状態を連携する組み込みMCPサーバーを備えます。READMEには、コミュニティのスキン・スキル広場やOBS用透明オーバーレイも記載されています。これらはREADM",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "mcp-server",
+        "hardware"
       ]
     },
     {
@@ -237305,6 +237508,28 @@
       ]
     },
     {
+      "name": "PeaZip",
+      "genre": "link-service",
+      "url": "https://peazip.github.io/",
+      "pricing": "free",
+      "pricing_detail": "公式ページはGNU LGPLv3、個人・業務利用とも無料と説明。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2130483822378766499"
+      ],
+      "fetched_at": "2026-12-28T23:35:44Z",
+      "path": "links/link-service/peazip.github.io-peazip.md",
+      "summary": "複数のアーカイブ形式を扱うファイル・アーカイブ管理ソフト。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Play Visual Novels",
       "genre": "link-service",
       "url": "https://playvisualnovels.com/",
@@ -286000,6 +286225,40 @@
       ]
     },
     {
+      "name": "电子书下载宝库（Ebook Treasure Chest）",
+      "genre": "other",
+      "url": "https://github.com/jbiaojerry/ebook-treasure-chest",
+      "repo": "jbiaojerry/ebook-treasure-chest",
+      "license": "unknown",
+      "stars": 25961,
+      "language": "Python",
+      "created": "2023-09-13",
+      "updated": "2026-01-13",
+      "forks": 3545,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7256,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは各書籍にEPUB・MOBI・AZW3の形式があると説明していますが、個々の配布元や権利許諾は確認できていません。投稿文の「10万冊」という収録数も、提示されたREADMEでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130422669275500836"
+      ],
+      "fetched_at": "2026-12-28T23:47:42.424283+00:00",
+      "path": "entries/other/jbiaojerry-ebook-treasure-chest.md",
+      "summary": "READMEによると、文学・歴史・技術などの分類から電子書籍のダウンロードリンクを探せます。GitHub Pagesでは書名・著者・分類のリアルタイム検索と、空白区切りの複数キーワード検索を案内しています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "D2",
       "genre": "other",
       "url": "https://github.com/d2lang/d2",
@@ -310961,6 +311220,40 @@
       ]
     },
     {
+      "name": "Dora",
+      "genre": "other",
+      "url": "https://github.com/dora-rs/dora",
+      "repo": "dora-rs/dora",
+      "license": "Apache-2.0",
+      "stars": 4153,
+      "language": "Rust",
+      "created": "2022-02-17",
+      "updated": "2026-12-28",
+      "forks": 555,
+      "open_issues": 337,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36667,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137475421742764490"
+      ],
+      "fetched_at": "2026-12-28T23:41:40.969397+00:00",
+      "path": "entries/other/dora-rs-dora.md",
+      "summary": "YAMLで型付きの入出力を持つデータフローを定義し、Rust・Python・C・C++でノードを実装して同じデータフロー内で組み合わせられる。Pythonオペレーターのホットリロード、ROS 2のトピック・サービス・アクション連携、記録・再生、監視機能もREADMEに記載されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Linux on Android: GPU-Accelerated Desktop and Home Assistant, No Root",
       "genre": "other",
       "url": "https://github.com/mayukh4/linux-android",
@@ -312886,6 +313179,40 @@
       ]
     },
     {
+      "name": "Arduino IDE 2.x",
+      "genre": "other",
+      "url": "https://github.com/arduino/arduino-ide",
+      "repo": "arduino/arduino-ide",
+      "license": "AGPL-3.0",
+      "stars": 3545,
+      "language": "TypeScript",
+      "created": "2021-02-08",
+      "updated": "2026-12-24",
+      "forks": 687,
+      "open_issues": 659,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 150517,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はArduino IDE 2.x自体を「一鍵烧进板子（一回の操作でボードへ書き込む）」と紹介しているが、READMEはコンパイルとアップロードを説明するのみで、その操作数や具体的な手順は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2130504463060541667"
+      ],
+      "fetched_at": "2026-12-28T23:27:40.027943+00:00",
+      "path": "entries/other/arduino-arduino-ide.md",
+      "summary": "Arduino IDE 2.xのソースコードを提供する公式リポジトリ。READMEによると、Theia IDE frameworkを基盤にElectronで構築され、コンパイルとアップロードなどのバックエンド処理はdaemon modeで動作するarduino-cliインスタンスに委ねる。",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "揪咪 Jiumi",
       "genre": "other",
       "url": "https://github.com/ybblab/Jiumi",
@@ -313263,6 +313590,40 @@
       "summary": "大規模なテキストデータを処理、フィルタリング、重複排除するPythonライブラリ。読み込み、抽出、フィルタ、統計、トークン処理、重複排除、書き出しなどの処理ブロックを組み合わせ、独自機能も追加できる。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "pySLAM",
+      "genre": "other",
+      "url": "https://github.com/luigifreda/pyslam",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この入力に含まれるREADME本文では、依存関係と具体的な実行条件の詳細を確認できないため不明。実機での動作や各機能の再現性は未確認。",
+      "repo": "luigifreda/pyslam",
+      "stars": 3466,
+      "forks": 555,
+      "open_issues": 1,
+      "size_kb": 693563,
+      "language": "Python",
+      "created": "2019-04-06",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 44,
+      "commits_90d": 74,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137435816121237658"
+      ],
+      "fetched_at": "2026-12-28T23:42:47.953282+00:00",
+      "path": "entries/other/luigifreda-pyslam.md",
+      "summary": "Python/C++のVisual SLAMパイプライン。単眼・ステレオ・RGB-Dカメラに対応し、古典的・学習ベースの特徴とマッチャー、BoW・VLAD等によるループ閉じ込み、TSDFボクセルハッシュおよびインクリメンタルGaussian Splattingによる再構成を備えるとREADMEに記載。ほかに深度推定、セ",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -339647,6 +340008,40 @@
       ]
     },
     {
+      "name": "HomeRacker",
+      "genre": "other",
+      "url": "https://github.com/kellerlabs/homeracker",
+      "repo": "kellerlabs/homeracker",
+      "license": "MIT",
+      "stars": 577,
+      "language": "OpenSCAD",
+      "created": "2025-03-27",
+      "updated": "2026-12-28",
+      "forks": 41,
+      "open_issues": 20,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28390,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "組み立て・印刷上の説明はリポジトリ作者による記載で、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137568499539300509"
+      ],
+      "fetched_at": "2026-12-28T23:40:46.896612+00:00",
+      "path": "entries/other/kellerlabs-homeracker.md",
+      "summary": "HomeRacker Coreは、支柱とコネクタを組み合わせてラック状の構造を作る3Dプリント用システム。READMEでは、サーバーラック、棚、靴ラックなどの構成例を挙げ、15 mmを基本単位とする支柱、1〜3次元方向に支持部をつなぐコネクタ、4 mm角のロックピンを説明している。パラメトリックモデルはリポジトリのmo",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "glash",
       "genre": "other",
       "url": "https://github.com/gangz1o/clash4docker",
@@ -342004,6 +342399,40 @@
       "summary": "Blenderの照明ワークフローを効率化するアドオン。READMEは照明管理ツールとして紹介している。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "µCNC",
+      "genre": "other",
+      "url": "https://github.com/Paciente8159/uCNC",
+      "repo": "Paciente8159/uCNC",
+      "license": "GPL-3.0",
+      "stars": 469,
+      "language": "C",
+      "created": "2019-09-14",
+      "updated": "2026-12-28",
+      "forks": 100,
+      "open_issues": 13,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 63297,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づく登録。実機での動作は独立検証していない。README自身がmasterブランチには中間変更や予期しない不具合があり得るため、最新版リリースの利用を推奨している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137545317813985318"
+      ],
+      "fetched_at": "2026-12-28T23:40:51.373174+00:00",
+      "path": "entries/other/paciente8159-ucnc.md",
+      "summary": "作者のREADMEによると、µCNCはマイコン向けのCNCファームウェアで、Grbl互換プロトコルを使う。MCU、キネマティクス、ツールをHALで分離し、cartesian、coreXY、deltaなどの機械構成に対応する設計で、最大6軸をサポートすると説明されている。READMEは既存のGrbl用ツールやソフトウェア",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -390587,6 +391016,41 @@
       "fetched_at": "2026-12-23T09:30:26.440487+00:00",
       "path": "entries/rag/study8677-repobrain.md",
       "summary": "READMEによると、コードをモジュール単位で分析し、.repobrain/ に知識を保存する。rb-ask は関連する知識へ質問を振り分け、ファイルパスと行番号を伴う回答を返す。Claude Code と Codex CLI はネイティブプラグインに対応する。",
+      "purposes": [
+        "rag",
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "coding-agent-search (cass)",
+      "genre": "rag",
+      "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+      "repo": "Dicklesworthstone/coding_agent_session_search",
+      "license": "unknown",
+      "stars": 1380,
+      "language": "Rust",
+      "created": "2025-11-21",
+      "updated": "2026-12-28",
+      "forks": 163,
+      "open_issues": 27,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 603312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのバッジは「MIT+OpenAI/Anthropic Rider」と記載されていますが、提供されたREADME本文ではライセンス条項の詳細を確認できず、API上のライセンス値もunknownです。利用条件は要確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137417177506709747"
+      ],
+      "fetched_at": "2026-12-28T23:43:20.489682+00:00",
+      "path": "entries/rag/dicklesworthstone-coding_agent_session_search.md",
+      "summary": "複数のコーディングエージェントのローカル履歴を一つの検索可能なタイムラインにまとめ、TUIと検索コマンドから参照できます。READMEは lexical 検索を高速な基本経路、hybrid 検索を既定の検索意図として説明しています。意味検索用モデルは明示的にインストールした場合に使われ、未導入時は lexical のみ",
       "purposes": [
         "rag",
         "coding-agent"
