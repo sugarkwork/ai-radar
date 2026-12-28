@@ -1,5 +1,5 @@
 {
-  "count": 13606,
+  "count": 13633,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9680,6 +9680,41 @@
       "summary": "READMEによると、部材が組み上がる実際に操作可能なThree.js建築物を作成します。組み立て進捗を0〜1のタイムラインで再生・一時停止・スクラブでき、軌道操作、ズーム、細部確認用カメラを備えます。レンガ、木材、漆喰、瓦、石、青銅などのプロシージャル素材を扱います。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "LoopMap",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/loopmap",
+      "repo": "facebookresearch/loopmap",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるデモの動画入力、各パスの表示、再構成の書き出しは、添付READMEでは確認できません。READMEに記載されたGradioデモの案内と、投稿文の個別機能の主張を区別してください。 GitHub APIでライセンスを確認できていません。",
+      "stars": 884,
+      "forks": 51,
+      "open_issues": 7,
+      "size_kb": 449012,
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 22,
+      "commits_90d": 22,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130626015412334796"
+      ],
+      "fetched_at": "2026-12-28T13:40:28.884799+00:00",
+      "path": "entries/3d-motion/facebookresearch-loopmap.md",
+      "summary": "画像からカメラ姿勢、内部パラメータ、深度、点群を推定します。画像を一度エンコードし、潜在トークンを再利用して推定を反復改善します。反復回数を固定する方法と、潜在トークンの収束に応じて停止する方法があります。",
+      "purposes": [
+        "3d-motion",
+        "media"
       ]
     },
     {
@@ -57712,6 +57747,41 @@
       ]
     },
     {
+      "name": "Incalmo",
+      "genre": "agent-framework",
+      "url": "https://github.com/cylabcyberautonomy/Incalmo",
+      "repo": "cylabcyberautonomy/Incalmo",
+      "license": "MIT",
+      "stars": 164,
+      "language": "Python",
+      "created": "2025-05-05",
+      "updated": "2026-11-11",
+      "forks": 53,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 116538,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順は掲載情報に基づくもので、実環境での動作や投稿にある性能・成功回数・費用の主張は独立に確認していない。READMEではDocker Desktop、Python 3.13以上、uvまたはpip、利用するLLMのAPIキーを前提としている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130624769850744923"
+      ],
+      "fetched_at": "2026-12-28T13:45:11.748400+00:00",
+      "path": "entries/agent-framework/cylabcyberautonomy-incalmo.md",
+      "summary": "READMEによると、LLMベースの攻撃戦略と、LLMを使わない状態機械戦略を設定して実行できる。ログで実行状況を確認でき、任意の状態機械戦略を作成するための基本クラス例も掲載されている。任意の戦略が成功することや、投稿にある攻撃性能・成功回数・費用は確認していない。",
+      "purposes": [
+        "agent-framework",
+        "language"
+      ]
+    },
+    {
       "name": "Jev GUI Delegate",
       "genre": "agent-framework",
       "url": "https://github.com/YUTA-fywoo/jev-gui-delegate",
@@ -68657,6 +68727,27 @@
       ]
     },
     {
+      "name": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "genre": "article",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃の調査結果と有効性は記事内でUnit 42の報告として紹介されている。記事自体は独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TiagerBao/status/2130631408876232873"
+      ],
+      "fetched_at": "2026-12-28T13:35:04.060497+00:00",
+      "path": "articles/2026-12-08-author-531-websites-try-to-trick-ai-coding-agents-into-handing-over-entire-git-reposito.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "6つのAIツールを統合して就寝中に$832稼いだというX投稿（動画付き）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2114064355729740136",
@@ -71160,6 +71251,25 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "AIクラウドソーシングのサイトを作りました｜AIを使える在宅の人に、会社が直接頼む「X-Direct Kurage ビジネス」",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-27-ai-crowdsourcing-xdirect-kurage-business.html",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2137298265142157467"
+      ],
+      "fetched_at": "2026-12-28T13:36:03.255673+00:00",
+      "path": "articles/2026-12-27-author-ai-ai-x-direct-kurage.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -74114,6 +74224,27 @@
         "language",
         "training",
         "policy"
+      ]
+    },
+    {
+      "name": "Anthropic、暗号解析に関する利用ポリシーとサイバーセーフガードを更新",
+      "genre": "article",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「Opusへの影響はセッションの0.006%未満」という数値はAnthropicの説明で、独立検証は確認できていない。告知では誤検知の可能性も述べられている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2130627144439189831"
+      ],
+      "fetched_at": "2026-12-28T13:40:41.475062+00:00",
+      "path": "articles/2026-12-08-author-anthropic.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -82634,6 +82765,27 @@
       "path": "articles/2025-07-07-author-critique-of-world-model.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Cross-model Refusal Transfer",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.11053",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の77.7%（AdvBench）・57.5%（HarmBench）はv1–v2の値で、v3本文の値はそれぞれ94.0%・75.0%。著者はv1–v2のMEMITキー抽出バグを修正したと説明している。結果は著者らの4組の実験報告であり、独立実測ではない。著者ら自身も実用的な安全調整手法ではなく機構の実証として位置づけ、非英語入力、複数ターン等は未検証としている。「無検閲化し放題」になることは論文から確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130635068578398292"
+      ],
+      "fetched_at": "2026-12-28T13:30:25.862127+00:00",
+      "path": "articles/2026-12-07-author-cross-model-refusal-transfer.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -93995,6 +94147,28 @@
       ]
     },
     {
+      "name": "Incalmo: An Autonomous LLM-assisted System for Red Teaming Multi-Host Networks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2501.16466",
+      "published": "2025-01-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記載の性能・時間・費用は論文著者によるMHBench上の報告で、独立した再現確認ではない。評価はエミュレートされた40環境（各22〜50ホスト）に関するもので、実ネットワークや実運用での有効性を示すものではない。投稿文の「Haiku 3.5でも完全な攻撃チェーンを実行」「MITRE ATT&CK技術一致度92%以上」「AnthropicのGTG-1002帰属は根拠がない／偽旗」といった主張は、この論文ページで確認した要旨からは裏付けられない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130624769850744923"
+      ],
+      "fetched_at": "2026-12-28T13:44:36.932044+00:00",
+      "path": "articles/2025-01-27-author-incalmo-an-autonomous-llm-assisted-system-for-red-teaming-multi-host-networks.md",
+      "purposes": [
+        "language",
+        "agent"
+      ]
+    },
+    {
       "name": "Incentives Build Robustness in BitTorrent",
       "genre": "article",
       "url": "https://bittorrent.org/bittorrentecon.pdf",
@@ -101694,6 +101868,27 @@
       "path": "articles/2026-11-21-author-muru.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Muse Ember 1.1：エージェント・コーディング向けモデルの機能と料金",
+      "genre": "article",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年12月15日まで無料と告知しているが、現在はその期間後。現行の提供状況・料金条件は各サービスで要確認。投稿にあるVercelの無料期間後の自動課金や、各入口のZDR・プロンプト利用条件はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/atlas_aicode/status/2130626011771318749"
+      ],
+      "fetched_at": "2026-12-28T13:44:25.880567+00:00",
+      "path": "articles/2026-12-08-author-muse-ember-1.1.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -116057,6 +116252,28 @@
       ]
     },
     {
+      "name": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.13701",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装コードはプロジェクトページで「Coming Soon」とされているため、手法の実用性・再現性は未確認。55件での比較結果は著者らの実験報告であり、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130618477069430932"
+      ],
+      "fetched_at": "2026-12-28T13:44:57.827405+00:00",
+      "path": "articles/2026-12-08-author-twin-in-the-loop-digital-twins-as-persistent-shared-state-for-multi-agent-video.md",
+      "purposes": [
+        "agent",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
       "genre": "article",
       "url": "https://arxiv.org/abs/2608.14490",
@@ -116305,6 +116522,27 @@
       "path": "articles/2026-12-25-author-usn-9926-1-anacron-ubuntu-26.10.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "UltraMuse Creator Studio v1.3.70：Character BuilderでのComfyUIワークフロー利用",
+      "genre": "article",
+      "url": "https://ultramuse.art/creator-studio-ai-changelog/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は機能の告知で、ワークフローの導入・設定手順や互換条件は記載されていない。機能説明は作者の記述であり、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/der589405466982/status/2137111475789385888"
+      ],
+      "fetched_at": "2026-12-28T13:29:53.628785+00:00",
+      "path": "articles/2026-12-24-author-ultramuse-creator-studio-v1.3.70-character-builder-comfyui.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -130852,6 +131090,27 @@
       "path": "articles/2026-12-17-author-0dc46a23.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "離脱されない動画編集、中盤の仕掛け",
+      "genre": "article",
+      "url": "https://x.com/midori_tatsuta/status/2130278441610330226/video/1",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画本編の内容や、紹介されている目安の実用性・再現性は独立確認していない。投稿本文にある要約は紹介者による記述であり、投稿者本人の説明と区別する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130641137509839057"
+      ],
+      "fetched_at": "2026-12-28T13:22:19.629709+00:00",
+      "path": "articles/2026-12-08-author-eb4037e3.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -148205,6 +148464,42 @@
       ]
     },
     {
+      "name": "Scrawl",
+      "genre": "coding-agent",
+      "url": "https://github.com/kitlangton/scrawl",
+      "repo": "kitlangton/scrawl",
+      "license": "MIT",
+      "stars": 1083,
+      "language": "Rust",
+      "created": "2026-10-14",
+      "updated": "2026-12-12",
+      "forks": 112,
+      "open_issues": 58,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 15466,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125482617529327793"
+      ],
+      "fetched_at": "2026-12-28T13:48:01.205286+00:00",
+      "path": "entries/coding-agent/kitlangton-scrawl.md",
+      "summary": "画面、音声、画面上の書き込みを記録し、注釈付きキーフレームの一覧画像、各キーフレームの高解像度画像、時刻に対応した文字起こしと操作履歴、JSONマニフェストを含む素材一式にまとめる。Claude Code、OpenCode、Codexなど向けのAgent Skillがあり、録画素材の確認や特定時刻・発言周辺のフレーム抽",
+      "purposes": [
+        "coding-agent",
+        "tts-audio",
+        "animation"
+      ]
+    },
+    {
       "name": "Mainplane",
       "genre": "coding-agent",
       "url": "https://github.com/mainplane-ai/mainplane",
@@ -153826,6 +154121,40 @@
       "purposes": [
         "coding-agent",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Late",
+      "genre": "coding-agent",
+      "url": "https://github.com/mlhher/late-cli",
+      "repo": "mlhher/late-cli",
+      "license": "unknown",
+      "stars": 469,
+      "language": "Go",
+      "created": "2026-02-22",
+      "updated": "2026-12-23",
+      "forks": 50,
+      "open_issues": 5,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 75,
+      "size_kb": 4970,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからライセンス条件を確認できず、APIキー等の利用条件もREADME抜粋では不明。コンテキスト維持や他エージェントとの性能比較などの効果はREADME上の作者の説明で、独立検証は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130635166024450287"
+      ],
+      "fetched_at": "2026-12-28T13:47:31.561810+00:00",
+      "path": "entries/coding-agent/mlhher-late-cli.md",
+      "summary": "READMEでは、ローカルまたはクラウドのモデルを使うコーディングエージェントとして説明されている。オーケストレーターが計画と検証を担い、調査・編集をサブエージェントに割り当てる構成、モデル切り替え、プラグイン、rootless Podmanでの実行などを記載。これらの効果や比較性能はREADMEにある作者の説明であり",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -187955,6 +188284,28 @@
       ]
     },
     {
+      "name": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.13170",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者の評価報告であり、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130633581965840764"
+      ],
+      "fetched_at": "2026-12-28T13:41:24.626467+00:00",
+      "path": "articles/2026-12-08-author-actrefiner-spatially-grounded-action-conditioning-for-precise-action-following-i.md",
+      "purposes": [
+        "eval",
+        "robotics"
+      ]
+    },
+    {
       "type": "link",
       "name": "Add-and-Preserve benchmark dataset",
       "genre": "eval",
@@ -189725,6 +190076,34 @@
       "fetched_at": "2026-12-27T09:31:25.149468+00:00",
       "path": "models/eval/flintglass-prismtool-clean-4b.md",
       "summary": "配布者は、ツール呼び出しと、ツールを使わない判断（abstention）向けに調整した4Bパラメータのテキスト生成モデルと説明しています。カード記載の合成テスト500件では、ベースモデル比でツール呼び出しの完全一致率が95.30%から99.37%、abstentionの完全一致率が65.75%から98.90%、全体完全",
+      "purposes": [
+        "eval",
+        "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-ja-clean",
+      "genre": "eval",
+      "url": "https://huggingface.co/satost112/Qwen4-35B-A3B-ja-clean",
+      "model": "satost112/Qwen4-35B-A3B-ja-clean",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された評価結果はモデル公開者による測定報告であり、独立した再測定ではありません。記載された条件の範囲を超える性能は未確認です。",
+      "downloads": 1086,
+      "likes": 14,
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130614935776322044"
+      ],
+      "fetched_at": "2026-12-28T13:46:56.131543+00:00",
+      "path": "models/eval/satost112-qwen4-35b-a3b-ja-clean.md",
+      "summary": "Qwen4-35B-A3Bを基に、日本語回答中の簡体字などの言語混入を抑える目的で調整されたテキスト生成モデル。モデルカードは、H200上の公開者測定で日本語300問中の簡体字混入を5件（1.7%）、pfgen-benchを0.7613と報告しています。",
       "purposes": [
         "eval",
         "language"
@@ -221082,6 +221461,30 @@
       ]
     },
     {
+      "name": "Iris",
+      "genre": "link-asset",
+      "url": "https://www.framer.com/marketplace/templates/iris/",
+      "pricing": "free",
+      "pricing_detail": "Framer Marketplaceで「Remix for Free」と表示。利用・公開に必要なFramerプラン等の条件は本ページでは不明。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページのライセンス表記は「Limited」だが、利用許諾の具体的条件はこのページで確認できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130879182058197331"
+      ],
+      "fetched_at": "2026-12-28T13:29:01.536052+00:00",
+      "path": "links/link-asset/framer.com-iris.md",
+      "summary": "アプリ、SaaSスタートアップ、デジタル製品向けのFramerサイトを作るためのテンプレート。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "Irodori-TTS Distill",
       "genre": "link-asset",
       "url": "https://huggingface.co/collections/dena-ai/irodori-tts-distill",
@@ -231664,6 +232067,30 @@
       ]
     },
     {
+      "name": "ZenMux Holiday Offer: Spend $1, Get $1 Back",
+      "genre": "link-service",
+      "url": "https://zenmux.ai/christmas-2026",
+      "pricing": "freemium",
+      "pricing_detail": "キャンペーンは有料のPAYG利用を対象とする還元。本人のトップアップ残高を使った通常価格の適格利用について、参加後の利用額$1ごとに$1相当のAI Credits、上限$500。無料利用、割引利用、サブスクリプション料金・枠、バウチャー、ボーナスクレジットによる利用は対象外。獲得期間は2026-12-25から2027-01-07 23:59 UTCまで。獲得クレジットは2027-01-15までに付与され、2027-02-28 UTCまで利用可能。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では「対象の個人アカウント」と説明されているが、公式ページではeligible verified individual PAYG accountsが対象で、組織アカウント等を除外すると記載。対象モデルとプロバイダーの組み合わせが利用時点で有効な場合に限られ、公式ページ本文から完全な対象一覧は確認できない。投稿中の動画生成ワークフローや生成結果の品質は、このページでは裏付けられていない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2137394483998359705"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/zenmux.ai-zenmux-holiday-offer-spend-1-get-1-back.md",
+      "summary": "ZenMuxのHoliday Offerを案内するキャンペーンページ。参加登録後の適格なPAYG利用に対するAI Credits還元を説明する。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "cobalt",
       "genre": "link-service",
       "url": "https://cobalt.tools/",
@@ -234090,6 +234517,43 @@
         "mcp-server",
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "agentgateway",
+      "genre": "mcp-server",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "repo": "agentgateway/agentgateway",
+      "license": "Apache-2.0",
+      "stars": 7090,
+      "language": "Rust",
+      "created": "2025-03-18",
+      "updated": "2026-12-28",
+      "forks": 1266,
+      "open_issues": 504,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 75332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能概要とクイックスタートへのリンクを示すが、具体的な実行条件・依存関係はこの資料内で確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130765679007600745"
+      ],
+      "fetched_at": "2026-12-28T13:33:57.917985+00:00",
+      "path": "entries/mcp-server/agentgateway-agentgateway.md",
+      "summary": "MCPおよびA2A対応のプロキシとして、エージェントとLLM・ツール・他のエージェント間の通信にセキュリティ、可観測性、ガバナンスを提供するとREADMEは説明する。LLMプロバイダーへのルーティング、MCPツール連携、A2A通信、セルフホストモデル向け推論ルーティング、コンテンツフィルタリング、認証・RBAC・レート",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "language",
+        "ops"
       ]
     },
     {
@@ -256026,6 +256490,41 @@
       ]
     },
     {
+      "name": "Earshot",
+      "genre": "model-serving",
+      "url": "https://github.com/rjwittams/earshot",
+      "repo": "rjwittams/earshot",
+      "license": "Apache-2.0",
+      "stars": 28,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-17",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8777,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに対応する自然言語の明記はなく、日本語対応は不明。投稿にある速度・誤り率の数値は、添付READMEでは確認できないため掲載していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130629280346312780"
+      ],
+      "fetched_at": "2026-12-28T13:35:00.684404+00:00",
+      "path": "entries/model-serving/rjwittams-earshot.md",
+      "summary": "READMEによると、Cohere Transcribe 2 NanoをONNX Runtime Webでブラウザ実行し、音声を文字起こしする。WebGPUを使い、利用できない場合はWASMへフォールバックする構成。単語タイムスタンプ、話者ラベル、マイク・別タブ・ファイルからのライブ文字起こしも記載されている。これらは",
+      "purposes": [
+        "model-serving",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "FLACT",
       "genre": "model-serving",
       "url": "https://github.com/fashffffffff/flact",
@@ -275752,6 +276251,40 @@
       ]
     },
     {
+      "name": "Dragonfly",
+      "genre": "other",
+      "url": "https://github.com/dragonflydb/dragonfly",
+      "repo": "dragonflydb/dragonfly",
+      "license": "unknown",
+      "stars": 32109,
+      "language": "C++",
+      "created": "2021-12-11",
+      "updated": "2026-12-28",
+      "forks": 1321,
+      "open_issues": 161,
+      "commits_30d": 93,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 35851,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの互換性・性能に関する記述はプロジェクト側の説明で、独立した検証結果ではありません。README抜粋ではライセンス条件を確認できず、ライセンスは不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137353086054126008"
+      ],
+      "fetched_at": "2026-12-28T13:26:03.533479+00:00",
+      "path": "entries/other/dragonflydb-dragonfly.md",
+      "summary": "RedisおよびMemcached APIと互換性のあるインメモリデータストアとして、アプリケーションのキャッシュやデータストア用途に利用できるとREADMEは説明しています。Redisのport、bind、requirepass、maxmemoryなどの設定引数にも対応すると記載されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Gitleaks",
       "genre": "other",
       "url": "https://github.com/gitleaks/gitleaks",
@@ -279742,6 +280275,40 @@
       "purposes": [
         "documents",
         "web-ui"
+      ]
+    },
+    {
+      "name": "NATS Server",
+      "genre": "other",
+      "url": "https://github.com/nats-io/nats-server",
+      "repo": "nats-io/nats-server",
+      "license": "Apache-2.0",
+      "stars": 21458,
+      "language": "Go",
+      "created": "2012-10-29",
+      "updated": "2026-12-24",
+      "forks": 2157,
+      "open_issues": 538,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137353086054126008"
+      ],
+      "fetched_at": "2026-12-28T13:25:59.680934+00:00",
+      "path": "entries/other/nats-io-nats-server.md",
+      "summary": "公式READMEでは、NATSをデジタルシステム、サービス、デバイス向けのシンプルで安全かつ高性能な通信システムと説明しています。サーバーはオンプレミス、クラウド、エッジ、Raspberry Piで実行できると記載されています。",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -291928,6 +292495,41 @@
       "purposes": [
         "finance-quant",
         "policy"
+      ]
+    },
+    {
+      "name": "Warpgate",
+      "genre": "other",
+      "url": "https://github.com/warp-tech/warpgate",
+      "repo": "warp-tech/warpgate",
+      "license": "Apache-2.0",
+      "stars": 8611,
+      "language": "Rust",
+      "created": "2022-02-05",
+      "updated": "2026-12-28",
+      "forks": 490,
+      "open_issues": 302,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17158,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130765679007600745"
+      ],
+      "fetched_at": "2026-12-28T13:34:30.960101+00:00",
+      "path": "entries/other/warp-tech-warpgate.md",
+      "summary": "SSH、HTTPS、Kubernetes、MySQL、PostgreSQL、RDP、VNCの接続を受け付け、設定した接続先へ仲介する。ユーザーごとに接続先を割り当てられ、ブラウザーからのSSH・RDP・VNC接続や、ネイティブクライアントを使う接続に対応するとREADMEは説明している。セッションのライブ表示・記録・再",
+      "purposes": [
+        "ops",
+        "data"
       ]
     },
     {
@@ -310265,6 +310867,40 @@
       "purposes": [
         "data",
         "hardware"
+      ]
+    },
+    {
+      "name": "Obsidian API",
+      "genre": "other",
+      "url": "https://github.com/obsidianmd/obsidian-api",
+      "repo": "obsidianmd/obsidian-api",
+      "license": "MIT",
+      "stars": 2375,
+      "language": "unknown",
+      "created": "2020-10-26",
+      "updated": "2026-12-03",
+      "forks": 281,
+      "open_issues": 24,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 431,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130640361202548975"
+      ],
+      "fetched_at": "2026-12-28T13:24:17.959146+00:00",
+      "path": "entries/other/obsidianmd-obsidian-api.md",
+      "summary": "Obsidianプラグイン向けのAPI型定義を提供する。READMEでは、Vault、Workspace、MetadataCacheなどの主要インターフェースや、リボンアイコン、コマンド、設定タブ、ビュー、プラグインデータの保存・読み込みに使う機能を紹介している。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -340848,6 +341484,42 @@
       ]
     },
     {
+      "name": "呪い / 祝い (Noroi / Iwai)",
+      "genre": "other",
+      "url": "https://github.com/ChetasLua/noroi-iwai",
+      "repo": "ChetasLua/noroi-iwai",
+      "license": "unknown",
+      "stars": 195,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1421,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは非公式ファン作品と明記し、原作者・権利者の承認を受けていないとしている。リポジトリのライセンスはAPI上unknown。映像・音声を実際に生成した独立確認は行っていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125473824464621705"
+      ],
+      "fetched_at": "2026-12-28T13:33:39.077008+00:00",
+      "path": "entries/other/chetaslua-noroi-iwai.md",
+      "summary": "READMEによると、Pythonで映像を描画・アニメーションし、Node.jsで音楽、合成音声、効果音、ミックスを生成して114秒のファンフィルムを組み立てる。映像は1920×1080、24 fps、37ショット。3D頭部や骨格からの人物表現、手、背景、エフェクトの実装箇所もREADMEに案内されている。",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "Uncensored Models",
       "genre": "other",
       "url": "https://github.com/routerhubSI/uncensored-models",
@@ -362195,6 +362867,33 @@
       "summary": "英語のテキスト生成・分類向けのベース言語モデル。公式説明では、総パラメータ数218.1M、トークンごとに乗算される重み37.0M、コンテキスト長2,048トークン。チャット・指示追従向けの事後学習は未実施とされる。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Huihui Mistral Large 4 1T A52B Abliterated GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF",
+      "license": "mit",
+      "downloads": 10916,
+      "likes": 32,
+      "created": "2026-11-25",
+      "updated": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "abliterationの有効性や出力傾向は独立検証されていない。配布者は安全性フィルタが大幅に低減され、既定の安全保証がないと説明している。UD-Q2_K_XLは2-bit・約374 GBと表示されるが、必要メモリや実行可否は環境依存で未確認。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/support_huihui/status/2125482157615571043"
+      ],
+      "fetched_at": "2026-12-28T13:47:52.751782+00:00",
+      "path": "models/other/huihui-ai-huihui-mistral-large-4-1t-a52b-abliterated-gguf.md",
+      "summary": "配布者の説明では、ベースモデルをabliterationしたGGUFモデルを利用できる。UD-Q2_K_XLについて、最新のllama.cppを使うコマンド例がモデルカードに掲載されている。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -403170,6 +403869,40 @@
       ]
     },
     {
+      "name": "ViewNeXt",
+      "genre": "video-gen",
+      "url": "https://github.com/phai-lab/ViewNext",
+      "repo": "phai-lab/ViewNext",
+      "license": "Apache-2.0",
+      "stars": 147,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-05",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 145205,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "6ステップ生成の速度・品質やベンチマーク結果はREADMEに記載された著者報告で、独立した実測としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130626012795068801"
+      ],
+      "fetched_at": "2026-12-28T13:44:53.849715+00:00",
+      "path": "entries/video-gen/phai-lab-viewnext.md",
+      "summary": "1枚以上のカメラ姿勢付き画像を入力し、指定したカメラ姿勢ごとの画像、またはカメラ軌跡に沿った動画を生成する。画像モードは1回につき最大21視点を指定できる。動画モードは軌跡をフレーム単位で生成し、長い軌跡はクリップに分割する。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "H3 Editor",
       "genre": "video-gen",
       "url": "https://github.com/igorls/comfyui-h3-editor",
@@ -411567,6 +412300,33 @@
       "fetched_at": "2026-12-15T08:18:11Z",
       "path": "models/video-gen/ashmotv-h3-style-transfer-lora.md",
       "summary": "MiniMax H3 Ref2VA向けのスタイル転写LoRA。モデルカードによると、画像または動画のスタイル参照と内容プロンプトを使い、参照の被写体ではなくスタイルを新しい動画へ反映することを目的とする。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "H3 Vanish Anything",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/subash/H3-Vanish-Anything",
+      "model": "subash/H3-Vanish-Anything",
+      "license": "other",
+      "downloads": 1735,
+      "likes": 62,
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者の例と説明に基づく内容で、独立した実機検証は未確認。配布ページによるとライセンス契約はEU、英国、韓国、米国を対象としていないため、利用地域と条件を確認すること。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2137372966224887957"
+      ],
+      "fetched_at": "2026-12-28T13:29:04Z",
+      "path": "models/video-gen/subash-h3-vanish-anything.md",
+      "summary": "MiniMax H3用のLoRAで、動画内で指定した人物、動物、物体、ロープ、煙、粉じん、火花、雪などの除去を想定する。配布ページの例ではマスクを描かず、文章で対象を指定する。生成結果の背景はモデルが補完したもので、実際の背景とは限らない。",
       "purposes": [
         "video-gen"
       ]
