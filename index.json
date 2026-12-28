@@ -1,5 +1,5 @@
 {
-  "count": 13041,
+  "count": 13055,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10882,6 +10882,42 @@
       ]
     },
     {
+      "name": "heerich.js",
+      "genre": "3d-motion",
+      "url": "https://github.com/meodai/heerich",
+      "repo": "meodai/heerich",
+      "license": "MIT",
+      "stars": 644,
+      "language": "JavaScript",
+      "created": "2026-03-28",
+      "updated": "2026-11-07",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 47,
+      "size_kb": 1441,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125220395456561600"
+      ],
+      "fetched_at": "2026-12-28T02:51:48.243698+00:00",
+      "path": "entries/3d-motion/meodai-heerich.md",
+      "summary": "3DボクセルシーンをSVGポリゴンとして描画するJavaScriptエンジン。形状の追加・削除や、union／subtract／intersect／excludeの演算に対応する。面ごとのCSSスタイル設定、DOMイベントの取り付け、oblique／perspective／orthographic／isometric投",
+      "purposes": [
+        "3d-motion",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "AniGen: Unified S³ Fields for Animatable 3D Asset Generation",
       "genre": "3d-motion",
       "url": "https://github.com/VAST-AI-Research/AniGen",
@@ -11474,6 +11510,40 @@
       "fetched_at": "2026-12-25T17:29:49.976857+00:00",
       "path": "entries/3d-motion/phongdaot-mocapanything.md",
       "summary": "READMEでは、単眼動画と参照スケルトンから関節回転を直接予測し、BVH向けの回転を出力するV2モデルとして説明されている。人、動物、物体、独自リグを対象にし、テンプレート固有の人体モデルに依存しないとしている。video2pose2rotが主モデルで、内部のvideo2poseとpose2rotは個別にも実行できる",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "DiffSplat",
+      "genre": "3d-motion",
+      "url": "https://github.com/chenguolin/DiffSplat",
+      "repo": "chenguolin/DiffSplat",
+      "license": "MIT",
+      "stars": 557,
+      "language": "Python",
+      "created": "2025-01-28",
+      "updated": "2026-03-19",
+      "forks": 35,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 106288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成時間「1〜2秒」はREADME上の説明で、独立した実測値ではありません。学習には独自データ読み込み処理の実装が必要です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130958204045848693"
+      ],
+      "fetched_at": "2026-12-28T02:51:52.131677+00:00",
+      "path": "entries/3d-motion/chenguolin-diffsplat.md",
+      "summary": "公式実装は、テキストプロンプトと単一視点画像から3D Gaussian Splatsを生成します。テキスト条件・画像条件のほか、深度・法線・Canny条件のControlNetモデルがREADMEに掲載されています。生成物は投稿者の説明ではPLY形式で保存できますが、この形式の説明は提示されたREADME本文内では確認",
       "purposes": [
         "3d-motion"
       ]
@@ -53701,6 +53771,40 @@
       ]
     },
     {
+      "name": "Restaurant AI Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/heep-ai/restaurant-ai-skills",
+      "repo": "heep-ai/restaurant-ai-skills",
+      "license": "MIT",
+      "stars": 283,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 11,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 115,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125190362742374569"
+      ],
+      "fetched_at": "2026-12-28T02:59:44.511099+00:00",
+      "path": "entries/agent-framework/heep-ai-restaurant-ai-skills.md",
+      "summary": "レストランのメニュー、予約、レビュー、売上データなどを使い、料理の貢献分析、予約枠の検討、グループ予約の提案、販促、SEO監査、食品廃棄の分析、レビュー返信、スタッフ研修などを行うための13個のスキルを提供する。各スキルは必要なものだけ導入できる。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Open Creative Agent",
       "genre": "agent-framework",
       "url": "https://github.com/GML-FMGroup/open-creative-agent",
@@ -56245,6 +56349,41 @@
       "summary": "READMEによると、Markdownノートを蓄積して関連を見つけ、知識の取り込み元と著者を記録し、結論が承認済み知識になる前に人間の明示的な承認を求める。検索・接続発見・定期的な調査や仮説検討などの機能を説明している。これらは配布者の説明であり、独立検証はしていない。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "CupCat",
+      "genre": "agent-framework",
+      "url": "https://github.com/guigulaoshi/cupcat",
+      "repo": "guigulaoshi/cupcat",
+      "license": "MIT",
+      "stars": 120,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-28",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 12420,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明は公式READMEの記載。実機での動作、各配信先・分析機能の利用条件や再現性は独立確認していない。READMEではWindowsは統計ページと動画編集に対応し、ライブ配信はmacOSのみとされている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/qloog/status/2137370451655774614"
+      ],
+      "fetched_at": "2026-12-28T03:02:04.140363+00:00",
+      "path": "entries/agent-framework/guigulaoshi-cupcat.md",
+      "summary": "公式READMEは、チャット指示で実タイムラインを編集し、カットや字幕を調整できること、内蔵テレプロンプターで録画できること、6つの配信先へ同時配信してコメントを統合表示できること、6プラットフォームのフォロワー・再生数・いいねを一覧比較できることを説明している。対応先としてDouyin、Bilibili、Xiaoho",
+      "purposes": [
+        "agent-framework",
+        "media"
       ]
     },
     {
@@ -65366,6 +65505,25 @@
       "path": "articles/2026-11-10-author-21-x.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "21言語に共通する脳の意味表現を多言語AIで調べたMIT研究",
+      "genre": "article",
+      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+      "published": "2026-11-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/N_Archivist/status/2125225754871087473"
+      ],
+      "fetched_at": "2026-12-28T03:03:03.993869+00:00",
+      "path": "articles/2026-11-23-author-21-ai-mit.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -99226,6 +99384,25 @@
       ]
     },
     {
+      "name": "Omni-Agent: Harnessing Agents for Any Modality",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/td_hh/status/2137379889724768321"
+      ],
+      "fetched_at": "2026-12-28T03:02:01.101679+00:00",
+      "path": "articles/2026-12-21-author-omni-agent-harnessing-agents-for-any-modality.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.09231",
@@ -103233,6 +103410,27 @@
       "purposes": [
         "language",
         "eval"
+      ]
+    },
+    {
+      "name": "Qwenの画像エンコーダーとSigLIP2の重みをPCAで比較",
+      "genre": "article",
+      "url": "https://x.com/a_uselis/status/2130845808463372683",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SigLIP2からの初期化や学習系譜は重みの類似だけでは確定できない。投稿には再現に必要なモデル版、比較対象の詳細、コードや数値指標が十分に示されておらず、結果の独立検証と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130951169556246535"
+      ],
+      "fetched_at": "2026-12-28T02:58:12.703168+00:00",
+      "path": "articles/2026-12-10-author-qwen-siglip2-pca.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -108647,6 +108845,29 @@
       "path": "articles/2026-01-29-author-the-complete-guide-to-building-skills-for-claude.md",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "The Developer Habits Report: Fall 2026",
+      "genre": "article",
+      "url": "https://grok.com/data/developer-habits/fall-2026",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と解釈は公開元であるGrokの集計報告。独立した検証結果ではなく、対象範囲や集計条件は記事の方法論を参照。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130958591469453662"
+      ],
+      "fetched_at": "2026-12-28T02:53:45.580413+00:00",
+      "path": "articles/2026-12-07-author-the-developer-habits-report-fall-2026.md",
+      "purposes": [
+        "agent",
+        "development",
+        "data"
       ]
     },
     {
@@ -146334,6 +146555,42 @@
       ]
     },
     {
+      "name": "open-diagram",
+      "genre": "coding-agent",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "repo": "lukendeasy/open-diagram",
+      "license": "MIT",
+      "stars": 492,
+      "language": "Rust",
+      "created": "2026-11-18",
+      "updated": "2026-12-20",
+      "forks": 42,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 79,
+      "size_kb": 10194,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125190362742374569"
+      ],
+      "fetched_at": "2026-12-28T02:59:20.759692+00:00",
+      "path": "entries/coding-agent/lukendeasy-open-diagram.md",
+      "summary": "Pythonスクリプトでパネル、タイル、線、グループを定義し、ラベルの寸法を測って配置した図をSVGとPNGで保存できる。ビルド時にパネルの衝突や線の交差などを検査し、問題箇所を名前付きで示す。Rust CLIも提供され、JSONとMermaidを読み込んで図を描画する。HTML出力にはドラッグ移動、ズーム、要素の強調",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "SeeCut",
       "genre": "coding-agent",
       "url": "https://github.com/YeJe-cpu/SeeCut",
@@ -148231,6 +148488,40 @@
       "last_release_at": "",
       "path": "entries/coding-agent/xai-org-plugin-marketplace.md",
       "summary": "Grok Build 向けプラグインの取得元をカタログで探し、生成済みの索引でスキル、コマンド、サブエージェント、フック、MCP・LSP サーバーなどの同梱機能を導入前に確認できる。 [README](https://raw.githubusercontent.com/xai-org/plugin-marketplac",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "ref2game",
+      "genre": "coding-agent",
+      "url": "https://github.com/studioigor/ref2game",
+      "repo": "studioigor/ref2game",
+      "license": "MIT",
+      "stars": 340,
+      "language": "Python",
+      "created": "2026-10-06",
+      "updated": "2026-10-15",
+      "forks": 51,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 8105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの対応環境はmacOS/Linux、Python 3.9+（Pillow、NumPy、SciPy）、Node.js 18+。Playwright/Chromiumは初回実行時にスキルへ導入、ffmpegは動画参照・動画出力時のみ必要とされています。実用性や再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2125208609889944055"
+      ],
+      "fetched_at": "2026-12-28T02:53:45.160200+00:00",
+      "path": "entries/coding-agent/studioigor-ref2game.md",
+      "summary": "参照画像をもとに、ブラウザーで遊べる2Dゲームのプロトタイプを作るClaude Code/Codex向けスキルです。READMEによると、絵をパーツごとに生成し、WebGL2エンジンでリグ、歩行サイクル、風、光、粒子、カメラ、HUDなどを動かします。ゲームのジャンルや画風は幅広く指定できると作者は説明しています。",
       "purposes": [
         "coding-agent"
       ]
@@ -163663,6 +163954,42 @@
       "summary": "READMEによると、出口チェックを3層で行う。全体向けフックとプロジェクト向けフックは許可国や取得失敗を判定し、セッション開始・メッセージ送信・ツール実行前に確認する。macOSのバックグラウンドスクリプトはClaude Desktop、端末版、任意登録の専用ブラウザー起動中に4つの公開出口照会サイトを順に確認し、断",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Codex Automation Recommender",
+      "genre": "coding-agent",
+      "url": "https://github.com/Fabbio-Boli/codex-automation-recommender",
+      "repo": "Fabbio-Boli/codex-automation-recommender",
+      "license": "Apache-2.0",
+      "stars": 11,
+      "language": "unknown",
+      "created": "2026-11-03",
+      "updated": "2026-11-03",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 21,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プラグインの対応状況やCLIの導入手順はCodexの利用面・バージョンによって変わる場合があります。READMEも手順が変更され得るとしています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130957959878398225"
+      ],
+      "fetched_at": "2026-12-28T02:52:29.638535+00:00",
+      "path": "entries/coding-agent/fabbio-boli-codex-automation-recommender.md",
+      "summary": "対象リポジトリのマニフェスト、ソースのimport、文書、CI設定などを読み、技術構成や作業の流れを整理します。既存のCodex設定、繰り返し作業、手動チェック、外部情報の不足、安全上の制約を確認し、AGENTS.md、再利用可能なskills、custom agents、hooks、MCP servers、plugi",
+      "purposes": [
+        "coding-agent",
+        "automation",
+        "mcp-server"
       ]
     },
     {
@@ -181260,6 +181587,27 @@
         "agent",
         "training",
         "graphics"
+      ]
+    },
+    {
+      "name": "Trojans in Artificial Intelligence (TrojAI) Final Report",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2602.07152",
+      "published": "2026-02-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「約19,000モデル」「ROC-AUC ≥ 0.90–0.99」などの詳細な数値や、モデル規模・ドメインごとの性能説明は、この確認では一次資料の該当箇所まで照合していない。投稿者の要約として扱い、独立に確認済みの結果とは区別する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mariuszolszta/status/2137367867033088277"
+      ],
+      "fetched_at": "2026-12-28T03:02:16.557072+00:00",
+      "path": "articles/2026-02-06-author-trojans-in-artificial-intelligence-trojai-final-report.md",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -242171,6 +242519,41 @@
       "summary": "公式READMEは、テキストと画像を入力として受け付け、テキストを生成するモデルと説明している。最大コンテキスト長は1,048,576トークンと記載。性能表や費用効率に関する記述は作者側の評価・主張であり、ここでは独立に確認していない。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Kaeso",
+      "genre": "model-serving",
+      "url": "https://github.com/logicplanes/kaeso",
+      "repo": "logicplanes/kaeso",
+      "license": "MIT",
+      "stars": 109,
+      "language": "Rust",
+      "created": "2026-10-16",
+      "updated": "2026-12-28",
+      "forks": 8,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 125857,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある性能比較は作者が実施したベンチマークとして紹介されており、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/jaywcjlove/status/2137367977553227995"
+      ],
+      "fetched_at": "2026-12-28T03:04:04.030302+00:00",
+      "path": "entries/model-serving/logicplanes-kaeso.md",
+      "summary": "READMEでは、Kaesoをセルフホスト型AIゲートウェイとして説明し、52のプロバイダーと自前のvLLM、Ollama、LM Studio、llama.cppを単一のAPIから利用できるとしている。OpenAI、Anthropic、Gemini、ElevenLabsのSDKを使い、プロバイダーごとの形式変換を行う。",
+      "purposes": [
+        "model-serving",
+        "development"
       ]
     },
     {
@@ -317260,6 +317643,40 @@
       "fetched_at": "2026-12-05T12:24:27.932781+00:00",
       "path": "entries/other/5151561-trackr.md",
       "summary": "Android向けのリアルタイム公交到着追跡アプリです。READMEでは、线路・站点の検索、到着までの時間と残り停留所数の表示、线路追跡、到着通知、デスクトップウィジェット、收藏、経路計画などを説明しています。高徳公交算路による経路計画は、利用可能なデータソースやKeyの設定に依存します。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AirStats",
+      "genre": "other",
+      "url": "https://github.com/byrencheema/airstats",
+      "repo": "byrencheema/airstats",
+      "license": "MIT",
+      "stars": 544,
+      "language": "Swift",
+      "created": "2026-08-02",
+      "updated": "2026-12-22",
+      "forks": 33,
+      "open_issues": 6,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 1980,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130952409535099097"
+      ],
+      "fetched_at": "2026-12-28T02:57:26.576123+00:00",
+      "path": "entries/other/byrencheema-airstats.md",
+      "summary": "CPU、メモリ、GPU、ネットワーク、ディスク、バッテリー、温度、プロセス、ホストの統計をカーネルから取得し、メニューバー、クリックで開くパネル、デスクトップウィジェットに表示する。",
       "purposes": [
         "unclassified"
       ]
