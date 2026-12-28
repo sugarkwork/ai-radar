@@ -1,5 +1,5 @@
 {
-  "count": 13374,
+  "count": 13400,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4249,6 +4249,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "MLX-Serve",
+      "genre": "3d-motion",
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が示す比較一覧とskillの内容・手順は添付READMEから確認できません。READMEは3D機能としてHunyuan3Dを挙げていますが、対応モデルの詳細や画像からGLBを生成する手順はこの資料内で確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ddalcu/mlx-serve",
+      "stars": 3027,
+      "forks": 341,
+      "open_issues": 77,
+      "size_kb": 192800,
+      "language": "Zig",
+      "created": "2026-02-17",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ddalcu/status/2137005121653620781"
+      ],
+      "fetched_at": "2026-12-28T08:10:57.542777+00:00",
+      "path": "entries/3d-motion/ddalcu-mlx-serve.md",
+      "summary": "公式READMEは、アプリまたはHTTP経由でHunyuan3Dを含む画像・動画・音声・3D機能を利用できると説明しています。投稿者は画像を渡すと3D GLBファイルを得られると述べていますが、添付READMEではGLB出力や具体的な操作手順を確認できません。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -73973,6 +74007,27 @@
       ]
     },
     {
+      "name": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+      "genre": "article",
+      "url": "https://worldlabs.ai/blog/atlas-paper",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果と性能に関する記述はWorld Labsによる報告で、独立した再現確認はしていない。コードとモデル重みは2027年初頭に公開予定と記事に記載されており、現時点の公開状況はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130770481930232009"
+      ],
+      "fetched_at": "2026-12-28T08:00:18.189934+00:00",
+      "path": "articles/2026-12-08-author-atlas-autoregressive-view-synthesis-from-reconstruction-to-generation.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順",
       "genre": "article",
       "url": "https://atomic.chat/blog/guides/how-to-run-qwen-4-35b-uncensored-locally",
@@ -74188,6 +74243,27 @@
         "training",
         "vision",
         "language"
+      ]
+    },
+    {
+      "name": "AutoSim: Agents that write simulators from data",
+      "genre": "article",
+      "url": "https://pub.sakana.ai/autosim/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果と適用例は記事に記載された著者側の報告であり、この確認では独立再現していない。実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130799656636391562"
+      ],
+      "fetched_at": "2026-12-28T08:18:16.973229+00:00",
+      "path": "articles/2026-12-09-author-autosim-agents-that-write-simulators-from-data.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -80301,6 +80377,52 @@
       "path": "articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "CoffeeBench v2: Can LLM agents run a firm honestly in a multi-agent economy?",
+      "genre": "article",
+      "url": "https://pub.sakana.ai/coffeebench/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された結果はシミュレーション上の実験報告であり、現実の企業運営で同様の行動や結果が起きることを示すものではない。独立した再現確認は未実施。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130787611941994582"
+      ],
+      "fetched_at": "2026-12-28T08:03:45.852460+00:00",
+      "path": "articles/2026-11-13-author-coffeebench-v2-can-llm-agents-run-a-firm-honestly-in-a-multi-agent-economy.md",
+      "purposes": [
+        "language",
+        "coding-agent",
+        "eval"
+      ]
+    },
+    {
+      "name": "CoffeeBench v2：マルチエージェント経済環境でのLLMエージェント評価",
+      "genre": "article",
+      "url": "https://sakana.ai/coffee-bench/",
+      "published": "2026-06-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語記事の冒頭にはv2更新があるが、後半の詳細説明はv1の記述が残る。v2のモデル名・成績・循環取引の実験結果は、リンク先の更新版技術記事で確認すること。結果はシミュレーション内の観測であり、現実の企業運営で同様の挙動が起きることを示すものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130787611941994582"
+      ],
+      "fetched_at": "2026-12-28T08:04:06.154127+00:00",
+      "path": "articles/2026-06-26-author-coffeebench-v2-llm.md",
+      "purposes": [
+        "language",
+        "coding-agent",
+        "eval"
       ]
     },
     {
@@ -87868,6 +87990,28 @@
       ]
     },
     {
+      "name": "Give Your SAP ABAP Editor a Google AI Agent: Antigravity + SAP ADT in Eclipse, Step by Step Guide",
+      "genre": "article",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-members/give-your-sap-abap-editor-a-google-ai-agent-antigravity-sap-adt-in-eclipse/ba-p/14532123",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の接続例・編集フローと、作者が述べるテストシステムでの動作例は独立検証されていない。SAP公式資料はADT MCPサーバーのローカルHTTP接続とBearer token認証を説明する一方、この記事固有のAntigravity Eclipse設定や全手順の実用性までは確認できていない。記事に記載されたEclipse版、OS、ライセンス条件は環境や時点に依存するため、導入前に各公式資料で確認が必要。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ttakanas/status/2130810948135051484"
+      ],
+      "fetched_at": "2026-12-28T07:51:38.858829+00:00",
+      "path": "articles/2026-12-08-author-give-your-sap-abap-editor-a-google-ai-agent-antigravity-sap-adt-in-eclipse-step.md",
+      "purposes": [
+        "agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Giving every team a data scientist with Grok Bot",
       "genre": "article",
       "url": "https://x.ai/news/data-bot",
@@ -92738,6 +92882,30 @@
       "path": "articles/2025-07-04-author-inside-india-s-scramble-for-ai-independence.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Inside Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference",
+      "genre": "article",
+      "url": "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや性能数値は記事著者Upstageによる報告で、ここでは独立に再測定していない。記事中のセットアップ手順についても実用・再現性は未確認。投稿のQwen4-35B-A3Bを3.5GB RAMで動かすという主張はこの記事では検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130772108666093667"
+      ],
+      "fetched_at": "2026-12-28T08:10:53.444460+00:00",
+      "path": "articles/2026-12-08-author-inside-solar-mini-4.5-hybrid-attention-for-efficient-long-context-inference.md",
+      "purposes": [
+        "model-serving",
+        "model-design",
+        "coding-agent",
+        "eval"
       ]
     },
     {
@@ -105509,6 +105677,27 @@
       ]
     },
     {
+      "name": "Programmatic Discovery of Physical Dynamics",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.11280",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較結果は論文著者の実験報告。論文は、エージェントが検証用データを探索中に参照できたこと、実行環境で他の実験のファイルを読み取れたため実験間のテスト隔離が厳密には保証されなかったことを記載している。独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130799656636391562"
+      ],
+      "fetched_at": "2026-12-28T08:16:13.456567+00:00",
+      "path": "articles/2026-12-07-author-programmatic-discovery-of-physical-dynamics.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "genre": "article",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -108591,6 +108780,28 @@
       "purposes": [
         "coding-agent",
         "eval"
+      ]
+    },
+    {
+      "name": "Sakana Namazu Small",
+      "genre": "article",
+      "url": "https://sakana.ai/namazu-small/",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果は記事内でSakana AIが報告した評価で、独立した再測定ではない。オンプレミス提供の詳細は記事の2026年12月15日更新で2027年1月以降に延期されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2125389733048291698"
+      ],
+      "fetched_at": "2026-12-28T08:12:11.330323+00:00",
+      "path": "articles/2026-11-25-author-sakana-namazu-small.md",
+      "purposes": [
+        "eval",
+        "language"
       ]
     },
     {
@@ -156527,6 +156738,40 @@
       ]
     },
     {
+      "name": "AutoSim",
+      "genre": "coding-agent",
+      "url": "https://github.com/SakanaAI/AutoSim",
+      "repo": "SakanaAI/AutoSim",
+      "license": "Apache-2.0",
+      "stars": 174,
+      "language": "TypeScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-22",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 35976,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130799656636391562"
+      ],
+      "fetched_at": "2026-12-28T08:17:06.088264+00:00",
+      "path": "entries/coding-agent/sakanaai-autosim.md",
+      "summary": "観測データや軌跡データと問いを与えると、コーディングエージェントが予測プログラムを作成し、AutoSimの評価結果を見ながら改良できます。READMEでは、方程式、境界条件、数値手法、推定パラメータをまとめて探索できると説明されています。プログラム、予測、スコア、各版の分析はローカルのSQLiteナレッジベースに保存さ",
+      "purposes": [
+        "coding-agent",
+        "rag",
+        "data"
+      ]
+    },
+    {
       "name": "jev-pruner",
       "genre": "coding-agent",
       "url": "https://github.com/tamaratran/jev-pruner",
@@ -177176,6 +177421,36 @@
       "purposes": [
         "coding-agent",
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-Cyber",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber",
+      "model": "sergiogmn/Qwen4-35B-A3B-Cyber",
+      "license": "apache-2.0",
+      "downloads": 2553,
+      "likes": 43,
+      "created": "2026-12-07",
+      "updated": "2026-12-18",
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは拒否動作を低減した結果、未信頼のツール出力に含まれる指示への追従が増えると説明し、外部評価で無防御時18.4%と報告。これは作者が記載した評価であり、独立実測ではない。 評価値はモデルカードに記載された作者側の報告で、独立した再現確認はしていない。記載上、技術・攻撃的サイバー系プロンプトへの拒否動作を意図的に低減しており、未信頼のツール出力に対するプロンプトインジェクション追従率の上昇も報告されている。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130846475118584288"
+      ],
+      "fetched_at": "2026-12-28T08:06:42Z",
+      "path": "models/coding-agent/sergiogmn-qwen4-35b-a3b-cyber.md",
+      "summary": "モデルカードでは、認可されたサイバーセキュリティ研究、レッドチーム業務、脆弱性分析、CTIワークフロー向けに調整したモデルと説明されている。技術・攻撃的サイバー系プロンプトへの拒否を意図的に減らしているとも記載。",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "security"
       ]
     },
     {
@@ -204898,6 +205173,41 @@
         "video-gen",
         "tts-audio",
         "development"
+      ]
+    },
+    {
+      "name": "AlphaAnything",
+      "genre": "image-gen",
+      "url": "https://github.com/WLuLi/AlphaAnything",
+      "repo": "WLuLi/AlphaAnything",
+      "license": "Apache-2.0",
+      "stars": 149,
+      "language": "Python",
+      "created": "2026-10-21",
+      "updated": "2026-11-30",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 19211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アダプターはTransformer LoRAとalpha decoder branchを含み、ベースモデルは同梱されずDiffusers経由で読み込まれます。ベースモデルには各モデルのライセンスが適用されます。4-step FLUX.2 Kleinでの推論は、READMEによると通常は動作するものの、Baseモデルより信頼性が下がる場合があります。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125341186168860944"
+      ],
+      "fetched_at": "2026-12-28T08:04:58.063074+00:00",
+      "path": "entries/image-gen/wluli-alphaanything.md",
+      "summary": "既存のRGB画像生成モデルにTransformer LoRAとalpha decoder branchを追加し、テキストからRGBA画像を生成したり、入力画像から指定要素をRGBAとして抽出したりするためのコードとアダプターを提供します。READMEではFLUX.2 Klein 9B、Qwen-Image-2512、Q",
+      "purposes": [
+        "image-gen",
+        "model-design"
       ]
     },
     {
@@ -249528,6 +249838,41 @@
       ]
     },
     {
+      "name": "Tintero",
+      "genre": "model-serving",
+      "url": "https://github.com/GodGMN/tintero",
+      "repo": "GodGMN/tintero",
+      "license": "MIT",
+      "stars": 98,
+      "language": "Cuda",
+      "created": "2026-11-21",
+      "updated": "2026-12-27",
+      "forks": 21,
+      "open_issues": 19,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 56001,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130846475118584288"
+      ],
+      "fetched_at": "2026-12-28T08:07:22.653049+00:00",
+      "path": "entries/model-serving/godgmn-tintero.md",
+      "summary": "Qwen4-35B-A3BとInkling-2-Miniをローカルで実行し、ブラウザーでチャットしたり、OpenAI互換クライアントから接続したりできるとREADMEに記載。画像入力は対応するvision presetとモデルのprojector fileを使う手順が案内されている。",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "UltraFast Embodied",
       "genre": "model-serving",
       "url": "https://github.com/ultrafast-embodied/ultrafast-embodied",
@@ -261361,6 +261706,28 @@
       ]
     },
     {
+      "name": "Qwen4 35B-A3Bの4-bit KVキャッシュに関する投稿とvLLM公式解説",
+      "genre": "model-serving",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はコードのバグ発見に使えたと述べているが、使用した実行環境・評価条件・比較方法は投稿本文に記載されていない。性能や出力品質への一般化は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130802684412260480"
+      ],
+      "fetched_at": "2026-12-28T07:54:56.464515+00:00",
+      "path": "articles/2026-12-28-author-qwen4-35b-a3b-4-bit-kv-vllm.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "Qwen4-28B-A3B-ja-clean-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/satost112/Qwen4-28B-A3B-ja-clean-GGUF",
@@ -261781,6 +262148,36 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-Cyber-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "配布者のモデルカードは、外部Q4_K_M評価952件で、未対策時のプロンプトインジェクション追従率がベースモデルの4.6%から18.4%に上がったと報告している。独立評価としては確認していない。 配布者は、技術セキュリティや攻撃的サイバー関連のプロンプトに対する拒否を意図的に減らし、未信頼のツール出力に含まれる指示へ追従しやすくなると説明している。無防備なエージェント構成での利用には注意が必要。性能・安全性の独立検証は確認していない。必要な実行環境は利用する量子化形式と推論エンジンに依存し、この配布ページから一律の要件は確認できない。",
+      "model": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "downloads": 3150145,
+      "likes": 747,
+      "created": "2026-12-07",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130846475118584288"
+      ],
+      "fetched_at": "2026-12-28T08:06:51.932456+00:00",
+      "path": "models/model-serving/sergiogmn-qwen4-35b-a3b-cyber-gguf.md",
+      "summary": "配布者は、許可を得たサイバーセキュリティ研究、レッドチーム、脆弱性分析、CTI業務を想定したモデルと説明している。GGUF配布ページにはllama.cpp、vLLM、Ollamaなどを使う例がある。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "security"
       ]
     },
     {
@@ -262238,6 +262635,29 @@
         "language",
         "web-ui",
         "assistant"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3BのvLLM対応：KVキャッシュと推論最適化",
+      "genre": "model-serving",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と実装説明は記事の著者による報告であり、独立した再現確認はしていない。記事で示された測定条件は個別のGPU・設定に依存する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130802684412260480"
+      ],
+      "fetched_at": "2026-12-28T07:54:29.599017+00:00",
+      "path": "articles/2026-12-04-author-qwen4-35b-a3b-vllm-kv.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "ops"
       ]
     },
     {
@@ -272892,6 +273312,40 @@
       "summary": "画面の選択領域、Webカメラ映像、スケッチボードの描画を録画できる。録画後に編集し、GIF、APNG、動画、PSD、PNGとして保存できる。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "OpenLogi",
+      "genre": "other",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "repo": "AprilNEA/OpenLogi",
+      "license": "Apache-2.0",
+      "stars": 27841,
+      "language": "Rust",
+      "created": "2026-05-24",
+      "updated": "2026-12-28",
+      "forks": 1148,
+      "open_issues": 908,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31315,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中で安定版ではなく、機能や設定が変更される可能性があると明記。投稿のカメラ・補光灯に関する説明は、提示されたREADME抜粋で確認できる範囲を超えるため掲載しない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130756870901989418"
+      ],
+      "fetched_at": "2026-12-28T08:07:15.945577+00:00",
+      "path": "entries/other/aprilnea-openlogi.md",
+      "summary": "Logitechマウス・キーボード等のボタン割り当て、ジェスチャー、アプリ別プロファイル、DPIプリセット、ポインター速度、レポートレート、SmartShift設定などをGUIとCLIで扱うツール。READMEはLogi Bolt／Unifyingレシーバー、Bluetooth、有線接続を挙げ、設定をTOMLファイルに",
+      "purposes": [
+        "network"
       ]
     },
     {
@@ -294691,6 +295145,40 @@
         "tts-audio",
         "automation",
         "translation",
+        "media"
+      ]
+    },
+    {
+      "name": "幕境（MuJing）",
+      "genre": "other",
+      "url": "https://github.com/tangshimin/MuJing",
+      "repo": "tangshimin/MuJing",
+      "license": "GPL-3.0",
+      "stars": 5007,
+      "language": "Kotlin",
+      "created": "2023-02-10",
+      "updated": "2025-12-02",
+      "forks": 359,
+      "open_issues": 53,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 311596,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWindows/macOS対応と記載していますが、必要なOSバージョン、依存関係、セットアップ手順の詳細はREADME内で確認できません。READMEに学習効率向上の説明がありますが、独立した効果検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130760394272883198"
+      ],
+      "fetched_at": "2026-12-28T08:06:07.142670+00:00",
+      "path": "entries/other/tangshimin-mujing.md",
+      "summary": "映画・ドラマ・文書から語境付きの単語帳を生成し、拼写練習、字幕の書き取り、听写テスト、学習中の単語を動画上に表示する機能を備えるとREADMEに記載されています。字幕ブラウザーでは字幕の選択再生や跟読練習、動画プレーヤーでは字幕間の移動、字幕後の自動一時停止、字幕からの単語追加が案内されています。これらはREADMEの",
+      "purposes": [
         "media"
       ]
     },
@@ -338400,6 +338888,40 @@
       ]
     },
     {
+      "name": "magnet-finder",
+      "genre": "other",
+      "url": "https://github.com/blueslmj/magnet-finder",
+      "repo": "blueslmj/magnet-finder",
+      "license": "unknown",
+      "stars": 110,
+      "language": "JavaScript",
+      "created": "2026-09-10",
+      "updated": "2026-09-11",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 102,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検索元やseeders数は各サイトの公開情報に依存し、READMEも数値が古い・不完全な場合があると説明。READMEの実測値・テスト結果は作者の報告で、独立検証ではない。LANモードは同一ネットワーク上の機器から検索・タスク追加に利用できるため、READMEは信頼できるネットワークでのみ使うよう注意している。ライセンスはREADMEにMITとあるが、添付README以外のLICENSE本文は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125364590192337333"
+      ],
+      "fetched_at": "2026-12-28T07:53:52.174951+00:00",
+      "path": "entries/other/blueslmj-magnet-finder.md",
+      "summary": "TPB、therarbg、knaben、EZTVなどの検索結果をまとめ、infohashで重複排除してseeders数順に表示するWeb UIとCLI。データソースの選択、検索語の照合モード、最低seeders数の絞り込み、CSV・TXT・JSON・磁力リンクの出力を備える。qBittorrentへの送信にも対応すると",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ACCORD",
       "genre": "other",
       "url": "https://github.com/be2rlab/ACCORD",
@@ -365395,6 +365917,43 @@
       ]
     },
     {
+      "name": "Awesome Seedance 2.5 Prompts + Seedance 2.5 Skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "repo": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "license": "unknown",
+      "stars": 308,
+      "language": "TypeScript",
+      "created": "2026-06-15",
+      "updated": "2026-12-28",
+      "forks": 29,
+      "open_issues": 6,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 12116,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは動画モデルの機能やSkillの効果を説明しているが、独立した実機検証結果は提示されていない。README記載のSeedance 2.5は2026年8月の公開予定とされ、実行時は利用可能なモデルを確認し、Seedance 2.0を既定としてSeedance 2.5に対応するプロバイダーでのみ切り替えると説明されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:19:24.039698+00:00",
+      "path": "entries/prompt-design/atlascloudai-awesome-seedance-2.5-prompts-skills.md",
+      "summary": "READMEによると、プロンプト集に加えて、クリエイティブブリーフ、既存プロンプト、参照素材、絵コンテから制作向けプロンプトと必要な中間素材を用意し、動画生成要求と結果レビューを行うAgent Skillを提供する。複数ショット計画や視覚的一貫性が必要な場合にSeedream 5.0 Proで絵コンテを作成し、動画は利",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "agent"
+      ]
+    },
+    {
       "name": "Moyu（摸鱼）",
       "genre": "prompt-design",
       "url": "https://github.com/uucz/moyu",
@@ -367034,6 +367593,42 @@
       ]
     },
     {
+      "name": "realistic-video-prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/xiaoan13joy/realistic-video-prompts",
+      "repo": "xiaoan13joy/realistic-video-prompts",
+      "license": "MIT",
+      "stars": 7,
+      "language": "unknown",
+      "created": "2026-08-21",
+      "updated": "2026-10-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 37,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは効果を説明していますが、記載された効果は独立に検証されていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:18:56.359311+00:00",
+      "path": "entries/prompt-design/xiaoan13joy-realistic-video-prompts.md",
+      "summary": "参照画像に写る人物や環境の説明を繰り返さず、動作、表情、構図、カメラ移動、現場音を含む動画生成プロンプトを設計する。READMEではSeedance 2.0、Kling、MiniMax Hailuo、MiniMax H3向けの書式や注意点を案内し、出力言語はユーザーに合わせるとしている。効果の説明はリポジトリ作者による",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen"
+      ]
+    },
+    {
       "name": "主人公3Dモデル制作の記録：33件の指示と画像",
       "genre": "prompt-design",
       "url": "https://github.com/N-Ritsu/Shared_repository",
@@ -367141,6 +367736,42 @@
         "prompting",
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "ComfyUI LLM++",
+      "genre": "prompt-design",
+      "url": "https://github.com/abzaloff/Comfyui_LLM-plus_plus",
+      "repo": "abzaloff/Comfyui_LLM-plus_plus",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-06-14",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 120,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンス情報の記載がなく、ライセンスは確認できません。記載されたモデル名や対応条件はREADME上の説明であり、実機での動作は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125387836685959421"
+      ],
+      "fetched_at": "2026-12-28T07:52:35.156502+00:00",
+      "path": "entries/prompt-design/abzaloff-comfyui_llm-plus_plus.md",
+      "summary": "ComfyUIに追加する「LLM++ Prompt」ノードで、テキストと任意の画像を選択したモデルに渡し、生成されたプロンプトをSTRINGとして出力します。READMEにはMistral、Gemini、Groq、LM Studio、Unsloth Studioのモデル利用と、対応するComfyUIテキストエンコーダー",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "language"
       ]
     },
     {
@@ -383146,6 +383777,33 @@
       ]
     },
     {
+      "name": "Magenta RealTime 3",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "model": "google/magenta-realtime-3",
+      "license": "cc-by-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードには学習・推論時のハードウェア要件や推論時の具体的な実行環境が記載されていないため、利用環境への適合性は不明。",
+      "downloads": 73139,
+      "likes": 731,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/toyxyz3/status/2130756048231522383"
+      ],
+      "fetched_at": "2026-12-28T08:09:36Z",
+      "path": "models/tts-audio/google-magenta-realtime-3.md",
+      "summary": "ライブ音声入力に応じて、同期した音楽伴奏をリアルタイムに生成する音楽モデル。入力音声、テキストまたは音声のスタイル指定、伴奏パート指定を条件にする。出力はステレオ48 kHz音声として復号される音声フレーム。これらはGoogle DeepMindのモデルカードに記載された機能で、独立した動作検証結果ではない。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Magenta RealTime 3 GGUF",
       "genre": "tts-audio",
       "url": "https://huggingface.co/thepatch/Magenta-RealTime-3-GGUF",
@@ -397680,6 +398338,41 @@
       ]
     },
     {
+      "name": "realistic-portrait-video",
+      "genre": "video-gen",
+      "url": "https://github.com/liangdabiao/realistic-portrait-video",
+      "repo": "liangdabiao/realistic-portrait-video",
+      "license": "unknown",
+      "stars": 96,
+      "language": "unknown",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 95,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の説明とテスト結果はREADME作者の報告で、独立した実測ではない。参照資料4件の本文、実行条件・依存関係の詳細は添付READMEだけでは確認できない。ライセンス欄はMITとの記載があるが、添付README以外の一次資料との照合は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:19:01.305182+00:00",
+      "path": "entries/video-gen/liangdabiao-realistic-portrait-video.md",
+      "summary": "人物写真やストーリーから、動画生成モデル向けの中国語プロンプトと生成パイプラインを組み立てるためのAgent Skill。単一の画像からの動画生成では、顔の特徴描写を抑えて動作や撮影可能な物理現象を記述し、フレームに合わせた時間軸を作る方法を示す。複数ショット短編では、キャラクター・場面・小道具の参照画像を分ける資産作",
+      "purposes": [
+        "video-gen",
+        "agent"
+      ]
+    },
+    {
       "type": "repo",
       "name": "WeVisCut（記事を数分の編集済み動画に変える9Bツールエージェント）",
       "genre": "video-gen",
@@ -397819,6 +398512,40 @@
       "purposes": [
         "video-gen",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "ComfyUI-kukkiri",
+      "genre": "video-gen",
+      "url": "https://github.com/treehog2/ComfyUI-kukkiri",
+      "repo": "treehog2/ComfyUI-kukkiri",
+      "license": "GPL-3.0",
+      "stars": 81,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-12-27",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 52,
+      "size_kb": 44,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の処理内容・性能・GPU要件・検出の限界は作者による説明で、独立した実機検証は未確認。kiyo-ltx重みの利用条件はLTX-2.x Community Licenseとされるが、本READMEだけでは詳細条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125387929728208971"
+      ],
+      "fetched_at": "2026-12-28T07:59:39.662460+00:00",
+      "path": "entries/video-gen/treehog2-comfyui-kukkiri.md",
+      "summary": "READMEによると、動画のモザイクを検出して復元するComfyUIノード、動画にブロック状のモザイクを追加するノードを提供する。復元にはkiyo-v4またはkiyo-ltx系モデルを選択できる。別テンプレートではkukkiriを導入せず、ComfyUI標準ノードでLTX-2.5にkiyo-ltx LoRAを適用する手",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -408928,6 +409655,27 @@
       "purposes": [
         "video-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "生成AI研究室(178) 2枚挿しの冒頭だけ残像が出る——1枚は明瞭、分割を段階的に戻した5本でも残る。原因未確定の途中経過",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/10/genai-lab-178-two-gpu-opening-ghosting-anyflow-2-0-4-step-head-fixed-rtx-5060-ti-16gb-x2-h3vm-dual-capacity-single-gpu-clean-five-run-ablation-official-attention-mlp-only-attention-only-root-block-all/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文の5本比較は各条件1回の投稿者報告で、独立再現は未確認。記事の追記では後日原因が判明したとされるが、その調査結果もこの記事の著者による報告として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130780469247832315"
+      ],
+      "fetched_at": "2026-12-28T07:52:08.374256+00:00",
+      "path": "articles/2026-12-10-author-ai-178-2-1-5.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
