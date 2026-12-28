@@ -1,5 +1,5 @@
 {
-  "count": 13843,
+  "count": 13867,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30184,6 +30184,41 @@
       "summary": "READMEによると、録画した手の映像をBlenderの手のアーマチュアへ変換するプロジェクトです。READMEにはデモGIFが掲載されています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Alight",
+      "genre": "3d-motion",
+      "url": "https://github.com/harslan/alight",
+      "repo": "harslan/alight",
+      "license": "MIT",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 6100,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・描画性能・出力結果は独立に動作確認していない。Gemini API利用時のモデル提供条件や料金、各依存パッケージのバージョンはREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130565611592048762"
+      ],
+      "fetched_at": "2026-12-28T18:29:11.257933+00:00",
+      "path": "entries/3d-motion/harslan-alight.md",
+      "summary": "READMEによると、PNG・JPG・WEBP画像から法線、相対深度、アニメーションや発光に使うRGBマスクを生成し、Three.jsのシェーダーで照明、影、視差、発光を調整できます。照明プリセット、法線・深度・マスクの表示、6秒のWebM書き出し機能も記載されています。",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -71525,6 +71560,27 @@
       ]
     },
     {
+      "name": "AIと10分でつくったゲーム〖制作記録〗",
+      "genre": "article",
+      "url": "https://note.com/mirai_no_zukan/n/nc4b0052578a0",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作時間や自動検証の成績は著者の報告。独立した再現・実測は確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:43:01.307926+00:00",
+      "path": "articles/2026-12-28-author-ai-10.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた",
       "genre": "article",
       "url": "https://zenn.dev/nao_u/articles/92ac9436844a16",
@@ -80493,6 +80549,27 @@
       ]
     },
     {
+      "name": "ChatGPTとGeminiの年末挨拶メール作成を比較｜同じ条件で書かせたら117字と178字、丁寧さが違った",
+      "genre": "article",
+      "url": "https://note.com/ai_easy_docs/n/n974709402075",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較は2026年12月28日に各サービスへ1回ずつ送った結果として著者が報告したものです。モデルやアカウント状態などの条件が変わった場合の再現性、および比較結果の独立検証は確認できていません。記事自身もログイン状態やプランによって出力が変わる場合があると記載しています。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:43:49.674016+00:00",
+      "path": "articles/2026-12-28-author-chatgpt-gemini-117-178.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "ChatGPTにQRコードを作らせたら読み取れる？ 画像生成で3枚、実際に検証してみた",
       "genre": "article",
       "url": "https://note.com/uzaspot/n/n24292b1fba31",
@@ -80738,6 +80815,27 @@
       "path": "articles/2026-12-21-author-claude-3d-builds.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Claude ArtifactsをMac・Windowsアプリとしてインストールする",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ機能。HIPAA-ready組織とhybrid deploymentでは利用不可。Teamでは有効、Enterpriseでは管理者による有効化が必要と公式記事に記載。記事外での実機検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125537482917732810"
+      ],
+      "fetched_at": "2026-12-28T18:44:31.173444+00:00",
+      "path": "articles/2026-11-24-author-claude-artifacts-mac-windows.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -81091,6 +81189,27 @@
       ],
       "fetched_at": "2026-11-10T04:15:56Z",
       "path": "articles/2026-03-22-michael-livshits-claude-code.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude CodeをOTelで観測する：コスト・文脈・失敗の見方と、記録しない設計",
+      "genre": "article",
+      "url": "https://zenn.dev/miyan/articles/claude-code-otel-cost-context-failures",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された実測はClaude Code v2.1.339の隔離した1ターンなどに限られ、実Collector／実バックエンドや複数の新仕様は未検証。記事も最小構成の例を未実測としている。記載内容の実用性・再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:43:29.550735+00:00",
+      "path": "articles/2026-12-28-author-claude-code-otel.md",
       "purposes": [
         "coding-agent"
       ]
@@ -92755,6 +92874,28 @@
       "path": "articles/2026-05-09-author-hairgpt-strand-as-language-autoregressive-modeling-for-realistic-3d-hairstyle-sy.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Handoff Debt: 中断されたコーディング作業の引き継ぎコスト",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.02875v2",
+      "published": "2026-06-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は著者らが選んだSWE-bench Verified 75課題、特定の実行環境と3種類の後任モデルによる実験に基づく。効率指標の改善は報告されているが、解決率への効果は小さくモデル依存と記載されており、他の課題・モデル・運用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:42:40.066490+00:00",
+      "path": "articles/2026-06-01-author-handoff-debt.md",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -128471,6 +128612,27 @@
       ]
     },
     {
+      "name": "士業向けAIエージェント活用と守秘情報の扱い方",
+      "genre": "article",
+      "url": "https://chaen.ai/stories/20261208-honors/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的なCLAUDE.mdの記述例や設定手順は記事本文には掲載されておらず、講演で示したとの著者の説明にとどまる。著者の実践・効果の記述や情報分類の助言は独立検証されていないため、実用性・再現性および各事務所への適用可否は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/masahirochaen/status/2130546411842511054"
+      ],
+      "fetched_at": "2026-12-28T18:48:56.713238+00:00",
+      "path": "articles/2026-12-08-author-ai.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "复旦大学中国研究院发布《AI与公共交通：平台技术赋能行业转型》调研报告",
       "genre": "article",
       "url": "https://cifu.fudan.edu.cn/4d/af/c412a806319/page.htm",
@@ -132388,6 +132550,29 @@
       "path": "articles/2026-12-24-author-1.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "行政向け生成AIガイドライン改定方針案：AIエージェントの権限管理・監視・停止と復旧",
+      "genre": "article",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/583047cd-baad-4e0d-811c-06f6c8f8f71b/76c8a8c3/20261225_meeting_ai-advisory_outline_03.pdf",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "資料は2026年12月25日時点の改定方針案であり、確定したガイドラインではない。記載事項の実用性・再現性は個別環境で未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:43:27.066384+00:00",
+      "path": "articles/2026-12-25-author-ai-ai.md",
+      "purposes": [
+        "agent",
+        "security",
+        "policy"
       ]
     },
     {
@@ -168654,6 +168839,40 @@
       ]
     },
     {
+      "name": "Langfuse Codex Plugin",
+      "genre": "coding-agent",
+      "url": "https://github.com/langfuse/codex-observability-plugin",
+      "repo": "langfuse/codex-observability-plugin",
+      "license": "MIT",
+      "stars": 44,
+      "language": "TypeScript",
+      "created": "2026-06-03",
+      "updated": "2026-12-23",
+      "forks": 48,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "有効化するとプロンプト、ツール入出力、画像などREADME記載のトレース対象がLangfuseへアップロードされます。機密情報を含むセッションでは、記録対象と保存先を確認してください。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125534887231008909"
+      ],
+      "fetched_at": "2026-12-28T18:36:02.509772+00:00",
+      "path": "entries/coding-agent/langfuse-codex-observability-plugin.md",
+      "summary": "CodexのセッションテレメトリーをLangfuseへ送信し、エージェントのターン、モデル生成、reasoning summary、システムプロンプト、ツール呼び出し、画像、サブエージェントのスレッド、Skills、トークン使用量をトレースします。Langfuse Cloudまたはセルフホスト版を利用できます。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "LearnMuse",
       "genre": "coding-agent",
       "url": "https://github.com/reblox01/LearnMuse",
@@ -191060,6 +191279,27 @@
       ]
     },
     {
+      "name": "AIに試合前のプログラムを書かせて対戦させるサッカーリーグの制作記録",
+      "genre": "eval",
+      "url": "https://note.com/beereviewerneko/n/nbb70823c23f6",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装の詳細や各チームの条件を揃えた比較方法は、この記事の記述だけでは確認できない。全勝などの成績は著者による報告で、独立した検証結果ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:43:40.298081+00:00",
+      "path": "articles/2026-12-28-author-ai.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Abliterated Qwen4-35B-A3Bと元モデルの自作クイズ比較",
       "genre": "eval",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yv0117/quiz_results_on_abliterated_qwen435ba3b_vs/",
@@ -193997,6 +194237,28 @@
       "path": "articles/2026-12-25-author-jamc-qa-v2.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "〖2026年12月〗医療AI観測ログ。新モデルが並んだ月に、AIの採用評価「一致は高いが、57.8%に誤り」",
+      "genre": "eval",
+      "url": "https://note.com/nobby_chemist/n/ne0485b7a6d7c",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "紹介された研究は単一施設の過去161件を用いた後ろ向きシミュレーション。論文は元の161件のプロンプトと出力が独立検証できる形で保存されていないと記載しており、他施設への一般化やAI評価の正確性をこの一致度だけで判断できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:42:47.579715+00:00",
+      "path": "articles/2026-12-28-author-2026-12-ai-ai-57.8.md",
+      "purposes": [
+        "eval",
+        "science"
       ]
     },
     {
@@ -225902,6 +226164,30 @@
         "assets",
         "animation",
         "web-ui"
+      ]
+    },
+    {
+      "name": "月蝕綺譚 二次創作ガイドライン・公式素材案内",
+      "genre": "link-asset",
+      "url": "https://www.vibe.co.jp/luna-occulta/fanworks",
+      "pricing": "free",
+      "pricing_detail": "公式ページは、制作資料をガイドラインの範囲で自由に使えると説明。ページ内で案内される個別素材・サービスの条件は各資料ページを参照。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページの案内では、制作資料は正典シート・素材蔵・3Dモデル・設定資料MCPなどに分かれている。投稿にある38人・20動作・22表情の素材構成と、AIがMCP経由で素材を取得してゲームを制作できるという説明は、このURLでは確認できない。素材そのものの条件は各配布ページで確認が必要。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2137481185093620086"
+      ],
+      "fetched_at": "2026-12-28T18:23:00.055057+00:00",
+      "path": "links/link-asset/vibe.co.jp.md",
+      "summary": "『月蝕綺譚』の二次創作ガイドラインと、制作に使える公式資料への入口を案内するページ。",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -290180,6 +290466,40 @@
       ]
     },
     {
+      "name": "FMHY",
+      "genre": "other",
+      "url": "https://github.com/fmhy/edit",
+      "repo": "fmhy/edit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、FMHYのサイトもGitHubもファイル自体はホストしていません。投稿文のカテゴリ網羅性は独立に確認していません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 13460,
+      "forks": 3512,
+      "open_issues": 9,
+      "size_kb": 33476,
+      "language": "JavaScript",
+      "created": "2021-08-09",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2130563457229770753"
+      ],
+      "fetched_at": "2026-12-28T18:29:40.942645+00:00",
+      "path": "entries/other/fmhy-edit.md",
+      "summary": "READMEでは、FMHY Wikiの編集・改善への参加方法を案内しています。投稿文では、映画、アニメ、音楽、書籍、ゲーム、ソフトウェア、各種ツールなどのリンク集として紹介されています。READMEは「Neither the site nor GitHub host any files」と明記しており、サイトやリポジト",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Formbricks",
       "genre": "other",
       "url": "https://github.com/formbricks/formbricks",
@@ -298792,6 +299112,41 @@
       ]
     },
     {
+      "name": "Folium",
+      "genre": "other",
+      "url": "https://github.com/python-visualization/folium",
+      "repo": "python-visualization/folium",
+      "license": "unknown",
+      "stars": 7424,
+      "language": "Python",
+      "created": "2013-05-09",
+      "updated": "2026-12-28",
+      "forks": 2343,
+      "open_issues": 59,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1009436,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が示したFiverrの参考料金や案件の収益性は、公式READMEでは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Karloeb0/status/2137586880313262263"
+      ],
+      "fetched_at": "2026-12-28T18:20:47.380313+00:00",
+      "path": "entries/other/python-visualization-folium.md",
+      "summary": "Pythonで扱うデータをLeaflet.jsの地図上に可視化するライブラリ。公式READMEは地図の作成用途を説明している。",
+      "purposes": [
+        "development",
+        "data"
+      ]
+    },
+    {
       "name": "leak-check",
       "genre": "other",
       "url": "https://github.com/garinasset/leak-check",
@@ -300588,6 +300943,41 @@
         "3d-motion",
         "game",
         "writing",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "PptxGenJS",
+      "genre": "other",
+      "url": "https://github.com/gitbrent/PptxGenJS",
+      "repo": "gitbrent/PptxGenJS",
+      "license": "MIT",
+      "stars": 6517,
+      "language": "TypeScript",
+      "created": "2016-02-23",
+      "updated": "2025-11-28",
+      "forks": 1001,
+      "open_issues": 325,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121380,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「顧客の文書からPPT一式を自動生成する」手順はREADMEで確認できません。READMEの範囲では、JavaScriptでスライドや要素を追加して出力するライブラリです。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Karloeb0/status/2137586880313262263"
+      ],
+      "fetched_at": "2026-12-28T18:21:04.489618+00:00",
+      "path": "entries/other/gitbrent-pptxgenjs.md",
+      "summary": "JavaScriptからPowerPointプレゼンテーションを生成できます。READMEには、テキスト、表、図形、画像、チャート、スライドマスターなどの作成、HTMLテーブルのスライド変換、Node.jsおよびブラウザーでの利用が記載されています。",
+      "purposes": [
+        "documents",
         "web-ui"
       ]
     },
@@ -327866,6 +328256,40 @@
       ]
     },
     {
+      "name": "K3D-jupyter",
+      "genre": "other",
+      "url": "https://github.com/K3D-tools/K3D-jupyter",
+      "repo": "K3D-tools/K3D-jupyter",
+      "license": "MIT",
+      "stars": 1046,
+      "language": "Python",
+      "created": "2015-10-16",
+      "updated": "2026-12-28",
+      "forks": 129,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1256568,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "cinematicレンダラーは実験的で、WebGPUが必要。一部オブジェクトは描画対象外で、APIや出力が変わる可能性がある。READMEのショーケースは作者による説明で、独立した動作検証ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130558062440366131"
+      ],
+      "fetched_at": "2026-12-28T18:32:06.583753+00:00",
+      "path": "entries/other/k3d-tools-k3d-jupyter.md",
+      "summary": "WebGPU（ブラウザーにない場合はWebGL2）を使った3Dプロットを作成できる。高水準APIでサーフェス、等値面、ボクセル、メッシュ、点群、VTKオブジェクト、ボリュームレンダラー、カラーマップなどを扱う。Jupyter Notebook/JupyterLab、Google Colab、VS Codeノートブックの",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "iOS-Location-Spoofer-Web",
       "genre": "other",
       "url": "https://github.com/akudamatata/iOS-Location-Spoofer-Web",
@@ -330033,6 +330457,41 @@
       "summary": "製造現場での生産完了、材料使用、品質、異常、作業時間、フォームの記録を収集し、MESへ検証済みイベントを送るための構成を示す。従業員アクセス申請と承認、勤怠、給与通知の確認、動的フォーム、冪等性を備えたMES出力の例を含む。READMEでは、効率比較は管理者の判断支援とし、配置や雇用の変更には人による確認を求めている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Resium",
+      "genre": "other",
+      "url": "https://github.com/reearth/resium",
+      "repo": "reearth/resium",
+      "license": "MIT",
+      "stars": 896,
+      "language": "TypeScript",
+      "created": "2017-07-20",
+      "updated": "2026-12-23",
+      "forks": 139,
+      "open_issues": 17,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 106449,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130550512856555954"
+      ],
+      "fetched_at": "2026-12-28T18:44:50.381409+00:00",
+      "path": "entries/other/reearth-resium.md",
+      "summary": "Cesium向けのReactコンポーネントライブラリ。READMEには、Viewer内にEntityを配置して位置や表示属性を指定する例がある。開発時のHMRとTypeScript対応もREADMEに記載されている。",
+      "purposes": [
+        "web-ui",
+        "development"
       ]
     },
     {
@@ -351415,6 +351874,41 @@
       ]
     },
     {
+      "name": "SPARROW",
+      "genre": "other",
+      "url": "https://github.com/microsoft/SPARROW",
+      "repo": "microsoft/SPARROW",
+      "license": "MIT",
+      "stars": 83,
+      "language": "Python",
+      "created": "2025-10-16",
+      "updated": "2026-12-22",
+      "forks": 22,
+      "open_issues": 3,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 17982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130542965529751998"
+      ],
+      "fetched_at": "2026-12-28T18:47:38.576156+00:00",
+      "path": "entries/other/microsoft-sparrow.md",
+      "summary": "カメラトラップ、音響モニター、環境センサーから画像・音声・環境データを収集し、Raspberry Pi 5上でONNX Runtimeを使って画像・音響の検出、種の分類、イベント認識を行う構成。オフライン時のデータ記録と接続復旧後の同期、衛星通信を介したクラウドまたはオンプレミスへの送信もREADMEに記載されている。",
+      "purposes": [
+        "tts-audio",
+        "hardware"
+      ]
+    },
+    {
       "name": "dsh-pet-live2d",
       "genre": "other",
       "url": "https://github.com/A8Chann/dsh-pet-live2d",
@@ -361748,6 +362242,41 @@
       "summary": "ComfyUI向けカスタムノードで、メッシュの水密化、リサイズしないマスク付き画像クロップ、テクスチャ色を面ごとの色に変換する実験的なOBJ出力、色なしのバイナリSTL出力などを行う。付属ワークフローは画像からメッシュ生成、修復、UV展開、テクスチャ付与までをつなぐ。",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "Docfai",
+      "genre": "other",
+      "url": "https://github.com/Julienbase/Docfai",
+      "repo": "Julienbase/Docfai",
+      "license": "MIT",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-10-23",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 8895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Claudeが自動で文字起こしと図解を完成させる」という説明はREADMEで確認できない。README記載の機能は画面録画・クリック時のキャプチャ、動画のシーン変化検出による手順抽出、注釈やフローチャートの編集、各形式へのエクスポート。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Karloeb0/status/2137586880313262263"
+      ],
+      "fetched_at": "2026-12-28T18:20:21.759408+00:00",
+      "path": "entries/other/julienbase-docfai.md",
+      "summary": "画面を録画して手順ガイドを作成できる。ホットキーでのキャプチャやクリックごとの自動キャプチャに対応し、既存動画からシーン変化を検出して手順を抽出できる。手順への注釈・ハイライト・ぼかし・フローチャート追加、PDF、DOCX、PPTX、HTML、Markdown、動画へのエクスポートをREADMEが説明している。",
+      "purposes": [
+        "documents",
+        "web-ui"
       ]
     },
     {
@@ -378975,6 +379504,43 @@
       ]
     },
     {
+      "name": "Cine Director",
+      "genre": "prompt-design",
+      "url": "https://github.com/wquguru/cine-director",
+      "repo": "wquguru/cine-director",
+      "license": "MIT",
+      "stars": 52,
+      "language": "unknown",
+      "created": "2026-12-03",
+      "updated": "2026-12-16",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 25,
+      "size_kb": 8584,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・効果や生成例は作者による説明で、独立した再現・実機検証は未確認。投稿の45秒生成という記述もREADMEからは確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/wquguru/status/2130555480032596102"
+      ],
+      "fetched_at": "2026-12-28T18:40:17.904187+00:00",
+      "path": "entries/prompt-design/wquguru-cine-director.md",
+      "summary": "READMEによると、短いアイデアや画像・参考動画から、定妆照、三格角色卡、動画生成向けプロンプトを作るAgent Skill。A〜Kの11テンプレート、人物・道具の状態記述、ショット構成、撮影・照明・音響の指示、プロンプトの問題箇所を直すための診断ルールを収録。対応モデルとしてREADMEはMAGI-2、Seedan",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "deck-dna",
       "genre": "prompt-design",
       "url": "https://github.com/opitaru-sys/deck-dna",
@@ -385904,6 +386470,41 @@
       ]
     },
     {
+      "name": "Karpathy LLM Wiki Plugin for Obsidian",
+      "genre": "rag",
+      "url": "https://github.com/GD4AI/obsidian-llm-wiki",
+      "repo": "GD4AI/obsidian-llm-wiki",
+      "license": "Apache-2.0",
+      "stars": 932,
+      "language": "TypeScript",
+      "created": "2026-04-26",
+      "updated": "2026-12-28",
+      "forks": 109,
+      "open_issues": 26,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18834,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TiagerBao/status/2130569727789703310"
+      ],
+      "fetched_at": "2026-12-28T18:26:57.845531+00:00",
+      "path": "entries/rag/gd4ai-obsidian-llm-wiki.md",
+      "summary": "Obsidian内でノートや文書から、相互にリンクした検索可能な知識ベースを生成するプラグインです。公式READMEは、埋め込みモデルやベクトルデータベースを使わないグラフ検索、PDF・画像・Office文書の取り込み、複数のLLMプロバイダーへの対応を案内しています。投稿者は、知識グラフによる多段階質問応答、出典付き",
+      "purposes": [
+        "rag",
+        "language",
+        "documents",
+        "data"
+      ]
+    },
+    {
       "name": "SkillCorpus",
       "genre": "rag",
       "url": "https://github.com/EverMind-AI/SkillCorpus",
@@ -386576,6 +387177,42 @@
         "rag",
         "tts-audio",
         "translation"
+      ]
+    },
+    {
+      "name": "Tencent OmniEVIE",
+      "genre": "rag",
+      "url": "https://github.com/Tencent/OmniEVIE",
+      "repo": "Tencent/OmniEVIE",
+      "license": "unknown",
+      "stars": 82,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-01",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 12243,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125505345288339852"
+      ],
+      "fetched_at": "2026-12-28T18:24:00.708358+00:00",
+      "path": "entries/rag/tencent-omnievie.md",
+      "summary": "READMEでは、OmniEVIE-4Bを用いたテキスト、画像、視覚文書、動画、Agent／Tool／GUI／Memory向けのマルチモーダル検索を説明しています。Fullモードと圧縮モードを備え、検索結果から文書ページ上の位置や動画の時間範囲を得られるとしています。これらの機能・性能説明はリポジトリ作者による記述で、",
+      "purposes": [
+        "rag",
+        "agent",
+        "vision"
       ]
     },
     {
@@ -388112,6 +388749,27 @@
         "rag",
         "web-tools",
         "model-serving"
+      ]
+    },
+    {
+      "name": "検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性",
+      "genre": "rag",
+      "url": "https://zenn.dev/nyondev/articles/govbot-faq-combined",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のローカルRAG検証は2つの質問を各3回試したものと著者が説明しており、結果を一般化できる規模ではありません。記事に記載された試行結果の独立再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137521909436944506"
+      ],
+      "fetched_at": "2026-12-28T18:42:47.472392+00:00",
+      "path": "articles/2026-12-28-author-faq-rag.md",
+      "purposes": [
+        "rag"
       ]
     },
     {
@@ -405363,6 +406021,43 @@
         "video-gen",
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "LumReels",
+      "genre": "video-gen",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "repo": "lumtekvn/lumreels",
+      "license": "MIT",
+      "stars": 1044,
+      "language": "JavaScript",
+      "created": "2026-11-27",
+      "updated": "2026-12-28",
+      "forks": 312,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認できたREADME本文が途中で切れているため、記載範囲外の機能や条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130569845574177040"
+      ],
+      "fetched_at": "2026-12-28T18:29:11.563582+00:00",
+      "path": "entries/video-gen/lumtekvn-lumreels.md",
+      "summary": "文章とスタイルを指定すると、AIが新しいHTML/SVG/WebGLシーンをコード生成し、プレビューを確認してMP4にレンダリングする。縦型9:16を既定とし、16:9、4:3、3:4にも対応するとREADMEに記載。音楽、効果音、英語またはベトナム語のナレーションを含められる。160以上のスタイル、CLI・REST ",
+      "purposes": [
+        "video-gen",
+        "coding-agent",
+        "web-ui",
+        "graphics"
       ]
     },
     {
