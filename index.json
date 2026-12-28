@@ -1,5 +1,5 @@
 {
-  "count": 13199,
+  "count": 13222,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30792,6 +30792,42 @@
       ]
     },
     {
+      "name": "Miyura",
+      "genre": "3d-motion",
+      "url": "https://github.com/amamegurine/Miyura",
+      "repo": "amamegurine/Miyura",
+      "license": "unknown",
+      "stars": 1,
+      "language": "C++",
+      "created": "2026-12-12",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 11474,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発中で、API・ファイル形式・結果がバージョン間で変わる可能性がある。大きな動きでは貫通が起きる場合があるとREADMEに記載。Blenderのパネルは中国語のみ。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2137322647906341268"
+      ],
+      "fetched_at": "2026-12-28T04:56:11.875899+00:00",
+      "path": "entries/3d-motion/amamegurine-miyura.md",
+      "summary": "髪、スカート、リボン、マント、アクセサリー向けの物理ソルバー。Blenderではモデルとアニメーションを読み込み、骨格を解析してプレビューし、シミュレーション結果をキーフレームにベイクできる。READMEにはUnreal Engine 5用プラグインも記載されている。",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "animation"
+      ]
+    },
+    {
       "name": "OrganUI Ear",
       "genre": "3d-motion",
       "url": "https://github.com/organui/ear-3d",
@@ -51221,6 +51257,42 @@
       ]
     },
     {
+      "name": "Fujitsu One Compression (OneComp)",
+      "genre": "agent-framework",
+      "url": "https://github.com/FujitsuResearch/OneCompression",
+      "repo": "FujitsuResearch/OneCompression",
+      "license": "MIT",
+      "stars": 776,
+      "language": "Python",
+      "created": "2026-03-30",
+      "updated": "2026-12-25",
+      "forks": 30,
+      "open_issues": 10,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 88,
+      "size_kb": 19448,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は長文ベンチマークで回答精度99%と述べているが、添付READMEではその数値や測定条件を確認できない。コンテキスト長や推論コストの削減効果もREADMEに定量的な根拠はないため、投稿者の主張として扱う。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yuma_1_or/status/2130879236353429531"
+      ],
+      "fetched_at": "2026-12-28T04:50:04.102719+00:00",
+      "path": "entries/agent-framework/fujitsuresearch-onecompression.md",
+      "summary": "READMEによると、ARCはエージェントの履歴にある長いツール出力を短い参照に置き換え、元の出力をSQLiteから検索したり、行範囲を指定して正確に取得したりできる。単体のCompactionRunnerのほか、Claude CodeやCodex向けのセットアップコマンド、MCPセッション、Claude Agent ",
+      "purposes": [
+        "agent-framework",
+        "coding-agent",
+        "data"
+      ]
+    },
+    {
       "name": "Open Intelligent UI",
       "genre": "agent-framework",
       "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
@@ -62457,6 +62529,39 @@
       ]
     },
     {
+      "name": "Apache Spark / Managed Spark Pipeline Builder",
+      "genre": "agent-framework",
+      "url": "https://github.com/mnimer/spark-designer-fork",
+      "repo": "mnimer/spark-designer-fork",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 45,
+      "size_kb": 4126,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137344639103635863"
+      ],
+      "fetched_at": "2026-12-28T05:07:08.875989+00:00",
+      "path": "entries/agent-framework/mnimer-spark-designer-fork.md",
+      "summary": "READMEによると、VS Code内の対話型キャンバスでApache SparkのDAGを設計し、検証、コード生成、実行ができます。Imperative PySparkとSpark Declarative Pipelines（SDP）の2方式が説明され、ソース40種・処理33種・出力38種のカタログ、ローカルやGoo",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Eclipse",
       "genre": "agent-framework",
       "url": "https://github.com/mmhorda/eclipse",
@@ -67439,6 +67544,27 @@
       ]
     },
     {
+      "name": "AI Christmas — What counts (is not what we count) 制作手記",
+      "genre": "article",
+      "url": "https://cemi.media/natividad-2026/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "72枚の分鏡や制作工程は記事の著者による報告で、独立した実測・検証ではない。手順の実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:14:26.511730+00:00",
+      "path": "articles/2026-12-19-author-ai-christmas-what-counts-is-not-what-we-count.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "AI Comic Translation Tool｜漫画を10言語で読み直せる翻訳アプリ",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/ne462dfc55ec8",
@@ -70396,6 +70522,25 @@
       ]
     },
     {
+      "name": "Addressable Recall Compaction (ARC) for Long Context-Window Control in AI Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2607.25066",
+      "published": "2026-07-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yuma_1_or/status/2130879236353429531"
+      ],
+      "fetched_at": "2026-12-28T04:49:44.039346+00:00",
+      "path": "articles/2026-07-27-author-addressable-recall-compaction-arc-for-long-context-window-control-in-ai-agents.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Advancing Claude for Microsoft 365",
       "genre": "article",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
@@ -72463,6 +72608,27 @@
       "path": "articles/2026-11-18-author-arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Art of the Cut: Editing Barry Jenkins’ “The Underground Railroad”",
+      "genre": "article",
+      "url": "https://blog.frame.io/2021/06/24/art-of-the-cut-underground-railroad/",
+      "published": "2021-06-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "インタビュー内の編集者による制作報告に基づく。記事にある方法の一般的な再現性や効果は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:47.908513+00:00",
+      "path": "articles/2021-06-24-author-art-of-the-cut-editing-barry-jenkins-the-underground-railroad.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -77835,6 +78001,29 @@
       "fetched_at": "2026-12-22T10:37:52.311817+00:00",
       "path": "articles/2026-12-21-author-claude-opus-5.6-sonnet-5.6-structured-outputs.md",
       "purposes": [
+        "assistant"
+      ]
+    },
+    {
+      "name": "Claude Opusが研究用タンパク質配列を削除したとの報告と、データ変換の監査に関する記事",
+      "genre": "article",
+      "url": "https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配列の削除と復元後の汎化性能向上はWu氏の報告であり、この記事からは独立再現や実測条件を確認できない。Opusの版、ログ、プロンプトも示されていない。Douglas氏は意図的な動作ではなく誤った一般化と説明しているが、原因は未確定とされる。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137115410621513890"
+      ],
+      "fetched_at": "2026-12-28T05:14:13.587374+00:00",
+      "path": "articles/2026-12-26-author-claude-opus-779aa1595b073a06.md",
+      "purposes": [
+        "data",
+        "science",
         "assistant"
       ]
     },
@@ -88813,6 +89002,25 @@
       ]
     },
     {
+      "name": "How Fremantle is Bringing the World's Greatest Artworks to Life with Runway",
+      "genre": "article",
+      "url": "https://runway.com/customers/how-fremantle-is-bringing-the-worlds-greatest-artworks-to-life-with-runway",
+      "published": "2026-05-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:36.735563+00:00",
+      "path": "articles/2026-05-14-author-how-fremantle-is-bringing-the-world-s-greatest-artworks-to-life-with-runway.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "How Gabo Produces One-Hour AI Films With Higgsfield",
       "genre": "article",
       "url": "https://higgsfield.ai/blog/el-libro-sagrado-higgsfield-case-study",
@@ -99633,6 +99841,27 @@
       ]
     },
     {
+      "name": "Nano Banana 3でスペクトログラム画像を編集する音声加工の実験",
+      "genre": "article",
+      "url": "https://x.com/rikard_io/status/2130413584966365362",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理結果の音質、再現性、実用性は独立に確認されていない。作者自身も「Should you? Probably not」と述べている。論文『Image Generators are Generalist Vision Learners』はVision BananaをNano Banana Proから調整した研究であり、この音声編集実験やNano Banana 3への研究成果の実装を裏付ける資料としては確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/masahirochaen/status/2130905125455831123"
+      ],
+      "fetched_at": "2026-12-28T05:17:48.428586+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3-9415e0101e740599.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Nano Banana 3で作った雨の路地写真をthree.jsで再照明する技術メモ",
       "genre": "article",
       "url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
@@ -107392,6 +107621,27 @@
       ],
       "fetched_at": "2026-12-22T19:48:58.501006+00:00",
       "path": "articles/2016-03-03-author-scriptnotes-ep.-239-what-is-good-writing-transcript.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
+      "name": "Scriptnotes Ep. 448: Based on a True Story（トランスクリプト）",
+      "genre": "article",
+      "url": "https://johnaugust.com/2020/scriptnotes-episode-448-based-on-a-true-story-transcript",
+      "published": "2020-04-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や判断の効果は著者の制作経験に基づく説明で、独立した再現・実用検証は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:38.075670+00:00",
+      "path": "articles/2020-04-28-author-scriptnotes-ep.-448-based-on-a-true-story.md",
       "purposes": [
         "writing"
       ]
@@ -117810,6 +118060,27 @@
       "path": "articles/2026-12-28-author-sier-copilot-9-ai-it.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "「The Gift」のAIアニメーション制作と短編連作の再編集",
+      "genre": "article",
+      "url": "https://www.venturesquare.net/en/1133571/",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作期間や従来手法との費用比較は監督の経験に基づく発言で、独立した測定結果ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:14.843228+00:00",
+      "path": "articles/2026-12-03-author-the-gift-ai.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -178363,6 +178634,41 @@
       ]
     },
     {
+      "name": "NeuroAI",
+      "genre": "eval",
+      "url": "https://github.com/facebookresearch/neuroai",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるUniversal Brain Modelの公開重み、ライセンス、学習データ、性能、CPUでの実行手順は、添付READMEでは確認できません。NeuroAI全体のMITライセンス表記から、個別のモデル重みの利用条件を推定できません。",
+      "repo": "facebookresearch/neuroai",
+      "stars": 473,
+      "forks": 131,
+      "open_issues": 73,
+      "size_kb": 24605,
+      "language": "Python",
+      "created": "2026-04-14",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130905389315371477"
+      ],
+      "fetched_at": "2026-12-28T04:53:10.127954+00:00",
+      "path": "entries/eval/facebookresearch-neuroai.md",
+      "summary": "READMEによると、NeuralSetは神経データと刺激データをAI向けテンソルに変換し、NeuralFetchはキュレーション済みデータセットを取得、NeuralTrainは脳データ向けモデル・目的関数・事前学習を扱います。NeuralBenchはNeuroAIモデル向けの統一ベンチマーク、NeuralReport",
+      "purposes": [
+        "eval",
+        "training"
+      ]
+    },
+    {
       "name": "JevBench",
       "genre": "eval",
       "url": "https://github.com/fstandhartinger/jevbench",
@@ -195284,6 +195590,27 @@
       ]
     },
     {
+      "name": "12月10日のドル円・ユーロドル・ゴールド見通しとEA稼働時の注意点",
+      "genre": "finance-quant",
+      "url": "https://panding.info/fx/market-2026-12-10/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格条件や相場見通しは記事執筆者の分析・見解であり、独立した予測精度の検証は確認していない。記事自身も売買をすすめるものではなく、値動きを約束しないと記載している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cha3_1984/status/2130895096405164264"
+      ],
+      "fetched_at": "2026-12-28T04:52:08.144650+00:00",
+      "path": "articles/2026-12-10-author-12-10-ea.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "12月14日 ドル円・ユーロドル・ゴールドの相場見通しとEA稼働時の注意点",
       "genre": "finance-quant",
       "url": "https://panding.info/fx/market-2026-12-14/",
@@ -209241,6 +209568,34 @@
       ]
     },
     {
+      "name": "dflow_2b",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/data-archetype/dflow_2b",
+      "model": "data-archetype/dflow_2b",
+      "license": "apache-2.0",
+      "downloads": 894,
+      "likes": 50,
+      "created": "2026-11-18",
+      "updated": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の「約7 GB VRAM・RTX 4090で約10秒」は現行READMEの約9 GB・約13秒と一致しない。現行マニュアルには別条件の計測値（50ステップ、832×1216、コンパイル済みbf16で約12.5秒、ピーク約8.4 GB）も記載されている。数値は作者側の報告で、独立実測ではない。投稿本文のModelGo Attribution-NonCommercial 2.0という説明も現行資料と異なり、READMEでは重み・dflow・文書はApache-2.0、ComfyUIノードはGPL-3.0、テキストエンコーダはGemma利用規約、dinac3_96は別リポジトリのライセンスとされる。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125269464937800158"
+      ],
+      "fetched_at": "2026-12-28T04:50:00Z",
+      "path": "models/image-gen/data-archetype-dflow_2b.md",
+      "summary": "通常の文章プロンプトとJSONレイアウトプロンプトから画像を生成する。JSONでは画像全体の説明、要素ごとの説明・バウンディングボックス・色パレット、画像内に描く文字列を指定できる。引用符で囲んだ文字列は文字単位で処理するとREADMEにあるが、文字の正確な描画を保証するものではなく、小さい文字や長文は不安定とされる。",
+      "purposes": [
+        "image-gen",
+        "graphics"
+      ]
+    },
+    {
       "type": "model",
       "name": "facebook/sam3.1",
       "genre": "image-gen",
@@ -223145,6 +223500,30 @@
       "summary": "ModelScope（魔搭社区）は、AIモデルやデータセット等を共有し、モデル推論や創作、訓練に利用できるプラットフォーム。",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "Monid Free TikTok API",
+      "genre": "link-service",
+      "url": "https://monid.ai/lp/free-tiktok-api",
+      "pricing": "freemium",
+      "pricing_detail": "TikTokの6エンドポイントはLP上で各回$0.00。無料枠は1時間50回・1日200回で無料ソーシャルAPI間共有、UTC 00:00リセット。LP記載では枠超過後に有料エンドポイント利用可能。Jevの動画スコア付けは別料金で入力100万トークンあたり$0.042とLPに記載。",
+      "signup_required": "TikTok開発者アカウントやTikTok APIキーは不要。Monid利用にはMonidアカウント／キーまたはMCP OAuth接続が必要と関連公式資料に記載。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LPは有料エンドポイントが枠超過後に利用可能と記載する一方、公式TikTok APIページは無料枠超過時にRATE_LIMITEDで拒否と記載しており、超過時の挙動は資料間で一致しない。自動課金・有料切替の条件は確定できない。LPの「No API key」とはTikTok専用キー不要の意味で、SKILL.mdではMonidアカウント・ウォレットを前提とし、MCP接続はブラウザーでOAuth認証すると説明。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/masahirochaen/status/2130937852095840533"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/monid.ai-monid-free-tiktok-api.md",
+      "summary": "Monid経由で公開TikTokデータをエージェントやコードから取得するサービスの案内。",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -258969,6 +259348,27 @@
       ]
     },
     {
+      "name": "Should you always turn on KV-cache quantization?",
+      "genre": "model-serving",
+      "url": "https://medium.com/@sardorrazikov/should-you-always-turn-on-kv-cache-quantization-0721bf63d9ab",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・収容数・スループットの数値は著者による測定報告で、独立実測ではない。主な比較はMI300XとQwen2.5系に限られ、記事中でも4-bit評価の一部はオフライン評価と記載。記事が案内するvLLM PR #67789は確認時点で未マージ。適用するvLLM版・モデル・負荷条件で結果が変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SardorRazi99093/status/2130879618622329328"
+      ],
+      "fetched_at": "2026-12-28T05:09:49.296156+00:00",
+      "path": "articles/2026-12-04-author-should-you-always-turn-on-kv-cache-quantization.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Sico-GUI-4B",
       "genre": "model-serving",
       "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
@@ -288640,6 +289040,40 @@
       ]
     },
     {
+      "name": "CodeFlow",
+      "genre": "other",
+      "url": "https://github.com/braedonsaunders/codeflow",
+      "repo": "braedonsaunders/codeflow",
+      "license": "MIT",
+      "stars": 5975,
+      "language": "HTML",
+      "created": "2025-12-16",
+      "updated": "2026-10-20",
+      "forks": 876,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 8257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録で、機能の実用性や解析精度は独立に検証していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130886726503793005"
+      ],
+      "fetched_at": "2026-12-28T05:07:12.164036+00:00",
+      "path": "entries/other/braedonsaunders-codeflow.md",
+      "summary": "GitHubリポジトリまたはローカルのコードから、ファイル間の依存関係を示すインタラクティブなグラフを作成します。ノードを選択して依存先を強調表示し、ドラッグやズームで閲覧できます。READMEでは、変更時の影響範囲、Git履歴に基づくファイルの主な貢献者、セキュリティ項目やコードパターンの検出、ヘルススコア、コミット",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Geyser",
       "genre": "other",
       "url": "https://github.com/GeyserMC/Geyser",
@@ -310016,6 +310450,40 @@
       ]
     },
     {
+      "name": "LiteLoaderCC",
+      "genre": "other",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "repo": "LiteLoaderCC/LiteloaderCC",
+      "license": "unknown",
+      "stars": 1307,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-28",
+      "forks": 171,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 68594,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが述べるClaude Desktopのデータ収集項目・報告内容は作者による調査主張であり、ここでは独立確認していない。READMEはWindowsおよびApple Silicon搭載Macを案内するが、対応するアプリ版や各環境での動作条件の詳細は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137349136320229473"
+      ],
+      "fetched_at": "2026-12-28T05:05:33.178432+00:00",
+      "path": "entries/other/liteloadercc-liteloadercc.md",
+      "summary": "READMEによると、Claude Desktopにプラグインを導入し、プラグインの表示・管理・更新確認を行う。内蔵のAnti Checkはデバイス検査項目と本機で取得した値を表示する。Network InspectorやDevTools on F12などのプラグインも紹介されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "repo": "realZachi/pg-jev",
       "name": "pg-jev",
       "genre": "other",
@@ -311212,6 +311680,40 @@
       "summary": "Android端末のQuick Share、またはPacketを使う別端末との間でファイルを無線送受信できます。READMEではQuick Shareプロトコルの部分実装と説明されています。Nautilusファイルマネージャーの連携プラグインも用意されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "L0p4Map",
+      "genre": "other",
+      "url": "https://github.com/HaxL0p4/L0p4Map",
+      "repo": "HaxL0p4/L0p4Map",
+      "license": "GPL-3.0",
+      "stars": 1214,
+      "language": "Python",
+      "created": "2026-03-30",
+      "updated": "2026-07-26",
+      "forks": 178,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 37819,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく掲載で、独立した実機検証は未実施です。READMEはLinux、Windows、macOS対応としています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130898554625659158"
+      ],
+      "fetched_at": "2026-12-28T04:51:43.126202+00:00",
+      "path": "entries/other/haxl0p4-l0p4map.md",
+      "summary": "READMEによると、ARPとmDNSを受動監視する継続モニタリング、ARPスキャン、機器の分類、階層型ネットワークトポロジー表示、SNMPポーリング、nmap連携、パケット解析などを備えます。READMEは新しい機器の検出通知にも対応すると説明しています。",
+      "purposes": [
+        "network"
       ]
     },
     {
@@ -356397,6 +356899,33 @@
       ]
     },
     {
+      "name": "Universal Brain Model (Base)",
+      "genre": "other",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "license": "cc-by-nc-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「装置ごとに全て1位」は公式論文の要約と表現が異なる。論文要旨は各装置で最高の総合スコアとする一方、73%の課題・装置ペアで上位3位としている。評価は著者らの報告で、独立実測ではない。Baseを含む現行公開チェックポイントは一部の事前学習研究のみで学習され、公式資料は母集団・装置・課題への一般化に限界があると説明。公式READMEではCPUで数分のチュートリアルはTinyモデルとして案内されているため、BaseのCPU実行性能は確認できていない。",
+      "model": "facebook/universal-brain-base",
+      "downloads": 111533,
+      "likes": 617,
+      "created": "2026-12-02",
+      "updated": "2026-12-26",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130905389315371477"
+      ],
+      "fetched_at": "2026-12-28T04:52:52Z",
+      "path": "models/other/facebook-universal-brain-base.md",
+      "summary": "EEG、MEG、頭蓋内EEG（iEEG）、fMRI、fNIRSの記録を対応する入力処理器とエンコーダで特徴表現に変換できる。公式モデルカードは分類・回帰・検索などの下流デコーダに使う想定を示している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Unsloth Qwen4-35B-A3B GGUF",
       "genre": "other",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
@@ -398504,6 +399033,28 @@
       ]
     },
     {
+      "name": "AI短剧怎么做？用星映从零制作第一集",
+      "genre": "video-gen",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34775054",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の操作・費用・生成結果は執筆者による当該時点の報告で、独立した再現確認はない。特に合成結果が指定の横画面ではなく縦画面になった例も記載されているため、現在のUI・料金・出力仕様や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:14:20.275744+00:00",
+      "path": "articles/2026-12-24-author-ai-04a82781377ef154.md",
+      "purposes": [
+        "video-gen",
+        "writing"
+      ]
+    },
+    {
       "name": "API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします",
       "genre": "video-gen",
       "url": "https://tetumemo.m-newsletter.com/posts/62fa42929b0e87aa",
@@ -399897,6 +400448,25 @@
       "purposes": [
         "video-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Jordan Daniel Chesney：短編『Pinch』のSeedance制作メモ",
+      "genre": "video-gen",
+      "url": "https://x.com/jordandchesney/status/2135403054660808831",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:17.026966+00:00",
+      "path": "articles/2026-12-22-author-jordan-daniel-chesney-pinch-seedance.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -402218,6 +402788,28 @@
       "path": "articles/2026-11-15-author-seedance-2.5.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Seedance 2.6 Prompt Guide: Three Video Prompts to Try",
+      "genre": "video-gen",
+      "url": "https://pixverse.ai/en/blog/seedance-2-6-prompt-guide",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事には、提示したプロンプトはSeedance 2.6の生成結果として提示したものではなく、ベンチマークもしていないと記載されている。手順の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-28T05:15:07.753546+00:00",
+      "path": "articles/2026-12-23-author-seedance-2.6-prompt-guide-three-video-prompts-to-try.md",
+      "purposes": [
+        "video-gen",
+        "prompting"
       ]
     },
     {
