@@ -1,5 +1,5 @@
 {
-  "count": 12995,
+  "count": 13014,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10451,6 +10451,41 @@
       "purposes": [
         "3d-motion",
         "image-gen",
+        "assets"
+      ]
+    },
+    {
+      "name": "MMD Tools Append",
+      "genre": "3d-motion",
+      "url": "https://github.com/MMD-Blender/blender_mmd_tools_append",
+      "repo": "MMD-Blender/blender_mmd_tools_append",
+      "license": "GPL-3.0",
+      "stars": 702,
+      "language": "Python",
+      "created": "2021-01-06",
+      "updated": "2026-11-13",
+      "forks": 43,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 1293,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "剛体物理からクロス物理への変換機能はREADMEによる説明で、独立した実機検証は未実施。README記載ではBlender 4.2–5.3にv4.x、Blender 3.6 LTSにv1.xが対応。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125205294137667610"
+      ],
+      "fetched_at": "2026-12-28T02:30:26.778110+00:00",
+      "path": "entries/3d-motion/mmd-blender-blender_mmd_tools_append.md",
+      "summary": "MMD Toolsと連携してBlenderのシーン、モデル、マテリアルを調整するアドオン。READMEは剛体物理からクロス物理への変換機能も紹介している。",
+      "purposes": [
+        "3d-motion",
         "assets"
       ]
     },
@@ -67118,6 +67153,27 @@
       ]
     },
     {
+      "name": "AI エージェントをもっと賢く、速く、安くするために Microsoft Foundry でできること",
+      "genre": "article",
+      "url": "https://zenn.dev/microsoft/articles/3890b1673ce0de",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の推奨や効果説明は著者の記述であり、独立した性能測定結果ではない。Foundry Memory は Microsoft Learn でプレビュー扱い。自環境での実用性・再現性は未確認で、記事が説明する効果も利用モデル、構成、評価条件によって変わり得る。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137227015791223158"
+      ],
+      "fetched_at": "2026-12-28T02:34:19.702464+00:00",
+      "path": "articles/2026-12-27-author-ai-microsoft-foundry.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AI エージェントをより SAP の身近に: AWS for SAP MCP Server の新機能",
       "genre": "article",
       "url": "https://aws.amazon.com/jp/blogs/news/bringing-ai-agents-closer-to-sap-whats-new-in-aws-for-sap-mcp-server/",
@@ -76915,6 +76971,27 @@
       "path": "articles/2026-11-15-author-claude-ip.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Claudeの非同期ツールを紹介する公式動画",
+      "genre": "article",
+      "url": "https://x.com/ClaudeDevs/status/2130763921577726006/video/1",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿動画そのものはWeb経由で確認できなかったため、動画内の実演の詳細は入力された投稿本文に基づく。公式資料ではMessages APIは一般提供、Claude Managed Agentsはパブリックベータとされ、利用可能なモデル・プラットフォーム等に条件がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130969528779817016"
+      ],
+      "fetched_at": "2026-12-28T02:25:19.000143+00:00",
+      "path": "articles/2026-12-09-author-claude.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -100857,6 +100934,26 @@
       ]
     },
     {
+      "name": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.11037",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130979589279428831"
+      ],
+      "fetched_at": "2026-12-28T02:30:51.564569+00:00",
+      "path": "articles/2026-12-07-author-paperavocado-text-to-svg-generation-for-academic-illustrations.md",
+      "purposes": [
+        "graphics",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）",
       "genre": "article",
       "url": "https://wpscan.com/vulnerability/ff9d3053-be3e-4cb9-903e-cea48be9eb15/",
@@ -107555,6 +107652,27 @@
       ]
     },
     {
+      "name": "T3 Codeのテレメトリーとオプトアウト設定をめぐる議論",
+      "genre": "article",
+      "url": "https://github.com/pingdotgg/t3code/issues/1397",
+      "published": "2026-03-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "issue投稿者は T3CODE_TELEMETRY_ENABLED=false で無効化できたと報告しているが、記載は投稿者による特定バージョンでの確認であり、現行版での有効性は未確認。収集データの範囲についても、メンテナーの説明と他の投稿者の主張が食い違うため、このissueだけでは確定できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125189456466768264"
+      ],
+      "fetched_at": "2026-12-28T02:29:01.033553+00:00",
+      "path": "articles/2026-03-25-author-t3-code.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TAMMのGovIQと政府サービスへのAI導入",
       "genre": "article",
       "url": "https://dge.gov.ae/en/news/govq-12-dec-2026/",
@@ -112250,6 +112368,27 @@
       ]
     },
     {
+      "name": "WeVisDoc: From Coverage to Capability for Robust End-to-End Document Parsing",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.20423",
+      "published": "2026-09-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や性能比較は論文著者の報告であり、独立した再測定ではない。実際の利用環境での再現性・効果は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130971204907634828"
+      ],
+      "fetched_at": "2026-12-28T02:25:07.524995+00:00",
+      "path": "articles/2026-09-17-author-wevisdoc-from-coverage-to-capability-for-robust-end-to-end-document-parsing.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.26861v1",
@@ -112394,6 +112533,27 @@
       "path": "articles/2026-12-09-author-welcome-to-the-agentic-workspace-introducing-the-gemini-agent-and-minis-in-googl.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "What Can We Learn About Post-training From OpenAI’s Loss Curve?",
+      "genre": "article",
+      "url": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の図と比較は著者による分析であり、独立した再現・検証は確認していない。著者自身もlog-perplexityとProgress Indexが非線形に関係し得ると注意している。記事の「o1-previewでの変化」や事前学習の寄与に関する読み取りは著者の観察・見解として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130982029353242951"
+      ],
+      "fetched_at": "2026-12-28T02:25:55.204584+00:00",
+      "path": "articles/2026-12-08-author-what-can-we-learn-about-post-training-from-openai-s-loss-curve.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -115344,6 +115504,27 @@
       "path": "articles/2026-12-23-author-cartes-sur-tables-fran-ois-hollande-d-voile-un-jeu-pour-affronter-les-questions.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "« StravaLeaks »：護衛のStrava公開データからプーチンの移動先を特定",
+      "genre": "article",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が報告する位置情報と要人の滞在先との関連は、Le Mondeによる調査上の主張であり、独立した検証はこの記事内では示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137306989231231045"
+      ],
+      "fetched_at": "2026-12-28T02:34:02.002965+00:00",
+      "path": "articles/2026-12-27-author-stravaleaks-strava.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -144838,6 +145019,41 @@
       ]
     },
     {
+      "name": "OpenFactory",
+      "genre": "coding-agent",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "repo": "AgentlyLabs/OpenFactory",
+      "license": "MIT",
+      "stars": 582,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "forks": 58,
+      "open_issues": 1,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 67,
+      "size_kb": 72900,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではClaude CodeとCodexを開発チームが利用中と説明しています。ほかのツールは各自のドキュメントに従うとし、開発チームはまだサインインしていない旨も記載されています。ほかのツールの連携や記載された効果は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137323054766440612"
+      ],
+      "fetched_at": "2026-12-28T02:33:41.995134+00:00",
+      "path": "entries/coding-agent/agentlylabs-openfactory.md",
+      "summary": "Claude CodeとCodexなどを一つのターミナルで扱い、複数アカウントの利用状況を表示するほか、エージェントの作業状況を一覧できます。プロジェクト内のプレーンテキスト設定で役割、ワークフロー、チェック、制限を定義し、あるエージェントの作業を別のエージェントにレビューさせる構成をREADMEが紹介しています。Gr",
+      "purposes": [
+        "coding-agent",
+        "system"
+      ]
+    },
+    {
       "name": "Brainmaxxing",
       "genre": "coding-agent",
       "url": "https://github.com/poteto/brainmaxxing",
@@ -154578,6 +154794,41 @@
       ]
     },
     {
+      "name": "Bonker",
+      "genre": "coding-agent",
+      "url": "https://github.com/andreaskruszakin/Bonker",
+      "repo": "andreaskruszakin/Bonker",
+      "license": "Apache-2.0",
+      "stars": 101,
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16336,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README benchmark and performance figures are author-reported and were not independently verified. The supplied README text ends partway through the benchmark section, so later README content and the complete limitations section could not be compared with the source post. The post's reported Playwright method coverage, unsupported features, and browser-context behavior therefore remain unconfirmed.",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137231265120317518"
+      ],
+      "fetched_at": "2026-12-28T02:34:41.665160+00:00",
+      "path": "entries/coding-agent/andreaskruszakin-bonker.md",
+      "summary": "公式READMEによると、BonkerはChromium、WebKit、Firefoxで動くブラウザドライバーで、既存のPlaywrightテストを実行できる。CLIでページを操作し、操作セッションをテストとして保存できるほか、MCPサーバーとして10個のツールを提供すると記載されている。また、ページの時計を制御して動",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Walk-In Skill",
       "genre": "coding-agent",
       "url": "https://github.com/Motionsites-AI/walk-in-skill",
@@ -155601,6 +155852,42 @@
         "development",
         "ops",
         "security"
+      ]
+    },
+    {
+      "name": "OpenVideoHarness",
+      "genre": "coding-agent",
+      "url": "https://github.com/ZLHad/OpenVideoHarness",
+      "repo": "ZLHad/OpenVideoHarness",
+      "license": "MIT",
+      "stars": 75,
+      "language": "Python",
+      "created": "2026-09-28",
+      "updated": "2026-12-25",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 114388,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある78個のbin/vhコマンド、80種のショットレシピ、versions audit・bin/vh checkの具体的な機能、M3 Maxでのレンダリング時間は、提供されたREADME本文では確認できません。READMEは13種類の動画タイプ・43種類のスタイル・5エンジン、およびフレームの再描画やチェックについて説明していますが、投稿中の数値や個別コマンドの記述を独立に確認したものではありません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137328866121433493"
+      ],
+      "fetched_at": "2026-12-28T02:30:56.992813+00:00",
+      "path": "entries/coding-agent/zlhad-openvideoharness.md",
+      "summary": "公式READMEは、コーディングエージェントに動画制作コードを書かせてレンダリングするワークフローとして説明しています。HyperFrames、canvas + Three.js、p5.brush、Manim、Blenderの5エンジンを挙げ、Studioではタイムライン上の秒数やショットを指定して変更メモを送り、版を",
+      "purposes": [
+        "coding-agent",
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
@@ -166987,6 +167274,40 @@
       ]
     },
     {
+      "name": "autodecoder",
+      "genre": "coding-agent",
+      "url": "https://github.com/JetBerri/wazuh-autodecoder",
+      "repo": "JetBerri/wazuh-autodecoder",
+      "license": "GPL-2.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 63,
+      "size_kb": 1526,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの公開内容は提示された範囲で確認。評価値はREADME記載の手動テストセットおよびE2E実行結果で、独立した再現確認はしていない。README中のmodel.urlの値は非公開として省略されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131077987386736915"
+      ],
+      "fetched_at": "2026-12-28T02:28:52.889274+00:00",
+      "path": "entries/coding-agent/jetberri-wazuh-autodecoder.md",
+      "summary": "Wazuhが未対応のログ形式について、未解析イベントを形式ごとにまとめ、CPU上で動く1.5Bモデルにデコーダーを生成させます。提案前にwazuh-logtestで検証し、管理者が確認してから手動で適用します。READMEでは、この版が扱うのはsyslogヘッダーの有無を問わないkey=value形式で、自由文形式は未",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "create-logo-motion",
       "genre": "coding-agent",
       "url": "https://github.com/W-Boat/create-logo-motion",
@@ -170636,6 +170957,32 @@
         "coding-agent",
         "language",
         "animation"
+      ]
+    },
+    {
+      "name": "Qwen2.5-Coder-1.5B-Instruct",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "license": "apache-2.0",
+      "downloads": 164085,
+      "likes": 168,
+      "created": "2024-09-18",
+      "updated": "2025-01-12",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131077987386736915"
+      ],
+      "fetched_at": "2026-12-28T02:28:29.681055+00:00",
+      "path": "models/coding-agent/qwen-qwen2.5-coder-1.5b-instruct.md",
+      "summary": "コード生成、コード推論、コード修正を目的とする指示調整済みの1.5Bモデル。Qwenのモデルカードは数学および一般的な能力も維持すると説明している。",
+      "purposes": [
+        "coding-agent",
+        "language"
       ]
     },
     {
@@ -192044,6 +192391,31 @@
       ]
     },
     {
+      "name": "Lavanda (ℒ▲V) 自動取引サービス",
+      "genre": "finance-quant",
+      "url": "https://lavanda.live/",
+      "pricing": "unknown",
+      "pricing_detail": "公式サイトは通常料金を明記していない。登録条件として接続ウォレットとDelulumon 10個を案内。限定トライアル枠について問い合わせ先の記載あり。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引成績や戦略の有効性は独立検証されていない。投稿の「資金は取引所に残る」という説明はホワイトペーパーの記述と一致するが、公式ページは取引APIキー・シークレットを入力するよう案内し、実際の保管・権限管理の詳細は確認できない。公式サイトでは登録に接続ウォレット、BitunixのTrading権限付きAPIキー、指定IP、先物口座の資金、Delulumon 10個を要求している。恒常的な料金やカード要否は明記されていない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Nativ3/status/2130977532841214433"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/finance-quant/lavanda.live-lavanda-v.md",
+      "summary": "Bitunixの取引APIと連携して暗号資産取引を自動化するサービス。公式サイトは価格・出来高、RSI・ATR・MACD、過去データを使った取引判断を説明している。",
+      "purposes": [
+        "finance-quant",
+        "automation"
+      ]
+    },
+    {
       "name": "Masroufi",
       "genre": "finance-quant",
       "url": "https://github.com/wafaa-alhayek/masroufi",
@@ -195412,6 +195784,41 @@
       "summary": "PuLIDは、SDXLおよびFLUXをベースモデルとする画像生成向けのIDカスタマイズ手法・モデルです。READMEのModel Zooでは、PuLID-v1とv1.1をSDXL向け、PuLID-FLUX-v0.9.0とv0.9.1をFLUX向けとして掲載しています。作者はv1.1で互換性・編集性・顔の自然さ・類似度が",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "MOSS-Image",
+      "genre": "image-gen",
+      "url": "https://github.com/OpenMOSS/MOSS-Image",
+      "repo": "OpenMOSS/MOSS-Image",
+      "license": "Apache-2.0",
+      "stars": 3401,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-12-01",
+      "forks": 202,
+      "open_issues": 42,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 85964,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "能力や品質に関する説明は公式READMEの記述であり、独立した実測ではない。ComfyUI利用にはMOSS-Image対応のmaster/nightly版と依存関係が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/LjGFFISRMx15932/status/2131080831821361184"
+      ],
+      "fetched_at": "2026-12-28T02:23:56.177669+00:00",
+      "path": "entries/image-gen/openmoss-moss-image.md",
+      "summary": "公式READMEによると、MOSS-Image-BaseとMOSS-Image-SFTは画像生成モデルで、画像内の文字や視覚要素の配置制御、最大4Kトークンのプロンプト、アニメ・写実系などのスタイルを扱う。READMEは5B backboneと、独自タスク・領域へのfine-tuningにも言及している。これらの能力・",
+      "purposes": [
+        "image-gen",
+        "training"
       ]
     },
     {
@@ -204555,6 +204962,33 @@
       "path": "articles/2026-05-14-author-panoforge-360-ai-panorama-generator-v1.6.0-360.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "PaperAvocado-9B-GGUF",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/mradermacher/PaperAvocado-9B-GGUF",
+      "model": "mradermacher/PaperAvocado-9B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 2588,
+      "likes": 2,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130979589279428831"
+      ],
+      "fetched_at": "2026-12-28T02:31:36Z",
+      "path": "models/image-gen/mradermacher-paperavocado-9b-gguf.md",
+      "summary": "PaperAvocado-9BのGGUF量子化ファイルを配布。上流論文は、手法説明から編集可能な学術図のSVGを生成するモデルとして説明している。",
+      "purposes": [
+        "image-gen",
+        "model-serving",
+        "graphics"
       ]
     },
     {
@@ -253597,6 +254031,35 @@
         "model-serving",
         "language",
         "rag"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B-Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "model": "jesdga/Qwen4-35B-A3B-Basalt",
+      "license": "apache-2.0",
+      "downloads": 5900735,
+      "likes": 1293,
+      "created": "2026-12-04",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・品質の数値は配布者が記載した評価結果で、独立検証ではありません。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130967520664309985"
+      ],
+      "fetched_at": "2026-12-28T02:21:43.997693+00:00",
+      "path": "models/model-serving/jesdga-qwen4-35b-a3b-basalt.md",
+      "summary": "Basaltで実行するQwen4-35B-A3Bの量子化モデルを配布。モデルカードによると、画像・動画入力に対応し、OpenAI互換およびAnthropic互換APIを提供するBasaltエンジンで利用する。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "integration"
       ]
     },
     {
@@ -311440,6 +311903,40 @@
       ]
     },
     {
+      "name": "Theta",
+      "genre": "other",
+      "url": "https://github.com/weightspacelabs/theta",
+      "repo": "weightspacelabs/theta",
+      "license": "MIT",
+      "stars": 844,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-18",
+      "forks": 90,
+      "open_issues": 12,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 1686,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEは末尾で途切れているため、依存関係の完全な一覧、実行条件の全容、ライセンス本文は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130982028048798096"
+      ],
+      "fetched_at": "2026-12-28T02:27:38.753204+00:00",
+      "path": "entries/other/weightspacelabs-theta.md",
+      "summary": "PyTorchモデルの重みを潜在表現へエンコードし、そこからモデルの重みをデコードする。READMEはモデル間の比較・改良・最適化を用途として説明している。README掲載の実験結果は作者報告で、独立実測ではない。",
+      "purposes": [
+        "media"
+      ]
+    },
+    {
       "name": "TrenTorch",
       "genre": "other",
       "url": "https://github.com/TrenTorch/TrenTorch",
@@ -321371,6 +321868,40 @@
       "purposes": [
         "productivity",
         "system"
+      ]
+    },
+    {
+      "name": "Lokii",
+      "genre": "other",
+      "url": "https://github.com/huangy7/lokii",
+      "repo": "huangy7/lokii",
+      "license": "MIT",
+      "stars": 315,
+      "language": "Rust",
+      "created": "2026-10-02",
+      "updated": "2026-12-28",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 13444,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「ネット接続なし・データ収集なし」は提示されたREADMEで確認できない。検索速度とメモリ使用量は作者の説明で、独立した実測ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125205136045904127"
+      ],
+      "fetched_at": "2026-12-28T02:30:55.115183+00:00",
+      "path": "entries/other/huangy7-lokii.md",
+      "summary": "macOS上でファイル名などを即時検索する。READMEには部分一致、ワイルドカード、正規表現、曖昧検索、パス検索、拡張子・サイズ・更新日時フィルター、簡体字・繁体字の相互検索と中国語ピンイン検索が記載されている。グローバルショートカット、Quick Look、Finderでの表示にも対応すると説明されている。",
+      "purposes": [
+        "productivity"
       ]
     },
     {
