@@ -1,5 +1,5 @@
 {
-  "count": 13559,
+  "count": 13582,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -86497,6 +86497,29 @@
       ]
     },
     {
+      "name": "Flint v1.1 が Vercel AI Gateway で無料利用可能に",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Vercel AI Gatewayでの無料提供は確認時点の掲載内容で、将来の提供条件は未確認。記事が述べる性能・ツール呼び出し改善は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2130656055139131641"
+      ],
+      "fetched_at": "2026-12-28T12:44:26.106584+00:00",
+      "path": "articles/2026-12-02-author-flint-v1.1-vercel-ai-gateway.md",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "model-design"
+      ]
+    },
+    {
       "name": "FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.04303",
@@ -87480,6 +87503,28 @@
       "purposes": [
         "assistant",
         "eval"
+      ]
+    },
+    {
+      "name": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "genre": "article",
+      "url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果と性能に関する記述は論文著者による報告であり、独立した再現確認はしていない。OpenAIの公式ブログは、実験室での機能確認が必要な点や、設計工程の一部で専用モデルを使用した点を説明している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125433246813184108"
+      ],
+      "fetched_at": "2026-12-28T12:33:42.402856+00:00",
+      "path": "articles/2026-11-24-author-gpt-6-as-a-universal-foundation-model-for-protein-biology-beyond-specialized-mod.md",
+      "purposes": [
+        "assistant",
+        "science"
       ]
     },
     {
@@ -88687,6 +88732,27 @@
       ]
     },
     {
+      "name": "Gemini Tasksでレイヤー分けからLive2D風アバターを試作した投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2130472724711809204",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文だけでは、プロンプト、生成レイヤーの構成、後続作業の具体的な手順や成果物の再現性は確認できない。投稿者の報告であり、独立した動作確認ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130652719065231519"
+      ],
+      "fetched_at": "2026-12-28T12:45:41.245998+00:00",
+      "path": "articles/2026-12-09-author-gemini-tasks-live2d.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Gemini TasksとNano Banana 3で絵コンテ18カットを生成した事例",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2131675540386091314",
@@ -89580,6 +89646,27 @@
       "path": "articles/2026-12-01-author-google-deepmind-cellgemma.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Google Driveの索引からSkillsを呼び出す小さな始め方と、GitHub・Cloudflare MCP構築手順",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/grok-bot-dots-chatgpt-claude-skills-management",
+      "published": "2026-10-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。ドライブ経由の手順と複数AIでの成功・比較結果は著者による報告で、独立した再現性や一般的な実用性は確認していない。記事内の構築キットは配布物として別途確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130662483874705915"
+      ],
+      "fetched_at": "2026-12-28T12:23:40.551321+00:00",
+      "path": "articles/2026-10-22-author-google-drive-skills-github-cloudflare-mcp.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -95957,6 +96044,27 @@
       ],
       "fetched_at": "2026-12-21T22:36:26.318351+00:00",
       "path": "articles/2026-11-27-author-kandinsky-imagesr-2.0-seedvr2-steppe-comfyui.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "KapitsaでInkling-2-Miniの画像入力を有効化する変更と検証手順",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y3xbap/inkling2mini_can_now_read_images_in_kapitsa_on",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿者はM5 Maxの1台での確認結果を報告しており、複数のMacでの再現性や一般的な利用環境での動作は未確認。GitHubのPR #1419は確認時点でClosedだが、投稿の説明にあるNearloopでのベータ提供状況も含め、利用者側で現状を確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125455193726767322"
+      ],
+      "fetched_at": "2026-12-28T12:40:08.473348+00:00",
+      "path": "articles/2026-11-23-author-kapitsa-inkling-2-mini.md",
       "purposes": [
         "unclassified"
       ]
@@ -102601,6 +102709,25 @@
     {
       "name": "Nano Banana 3 brings precise creative control to your images",
       "genre": "article",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2130656257958879364"
+      ],
+      "fetched_at": "2026-12-28T12:39:38.476602+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3-brings-precise-creative-control-to-your-images-15978f9b79793a31.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Nano Banana 3 brings precise creative control to your images",
+      "genre": "article",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "published": "2026-12-08",
       "flags": [
@@ -102703,6 +102830,27 @@
       "purposes": [
         "image-gen",
         "agent"
+      ]
+    },
+    {
+      "name": "Nano Banana 3とAntigravityで1枚絵からLive2D風アバターを作る試作例",
+      "genre": "article",
+      "url": "https://x.com/de_nier_ai/status/2130450398960091426",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿内の手順は概要のみで、具体的なプロンプト、設定、出力ファイル、再現性は確認できない。作者による作例の紹介であり、独立した動作検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130652713818235279"
+      ],
+      "fetched_at": "2026-12-28T12:41:30.694784+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3-antigravity-1-live2d.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -123312,6 +123460,26 @@
       "purposes": [
         "model-design",
         "model-serving"
+      ]
+    },
+    {
+      "name": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話",
+      "genre": "article",
+      "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GhostBrain/status/2130661813343953311"
+      ],
+      "fetched_at": "2026-12-28T12:32:34.139763+00:00",
+      "path": "articles/2026-12-09-author-110-claude-code.md",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
       ]
     },
     {
@@ -182524,6 +182692,41 @@
       "purposes": [
         "eval",
         "security"
+      ]
+    },
+    {
+      "name": "TorchCode",
+      "genre": "eval",
+      "url": "https://github.com/duoan/TorchCode",
+      "repo": "duoan/TorchCode",
+      "license": "unknown",
+      "stars": 4872,
+      "language": "Jupyter Notebook",
+      "created": "2026-03-04",
+      "updated": "2026-07-31",
+      "forks": 442,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 614,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は課題数を40問と説明していますが、対象リポジトリのREADMEは41問と記載しています。自動判定については、READMEに数値安定性を判定項目から除外する明示的な記載はないため、相違として扱いません。 元投稿は課題数を40問、READMEは41問と記載しています。READMEのMITバッジだけでは実際のLICENSE条件を確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2130642367183278088"
+      ],
+      "fetched_at": "2026-12-28T12:49:04.390254+00:00",
+      "path": "entries/eval/duoan-torchcode.md",
+      "summary": "READMEでは、ReLU、Softmax、LayerNorm、MultiHeadAttention、Transformerブロックなどの実装課題を解く練習環境として紹介されています。自動判定、ヒント、参照実装、進捗表示、ノートブックのリセット機能が記載されています。課題数はREADMEで41問とされています。",
+      "purposes": [
+        "eval",
+        "model-design"
       ]
     },
     {
@@ -258548,6 +258751,42 @@
       ]
     },
     {
+      "name": "m40forge",
+      "genre": "model-serving",
+      "url": "https://github.com/kn0sti/m40forge",
+      "repo": "kn0sti/m40forge",
+      "license": "MIT",
+      "stars": 2,
+      "language": "C++",
+      "created": "2026-12-21",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44145,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質の数値はREADME作者による測定報告で、独立した実測は確認していない。測定条件はREADME記載の構成・設定に限られ、デコード測定はほぼ空のコンテキストで行われている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137369233541804344"
+      ],
+      "fetched_at": "2026-12-28T12:27:01.388352+00:00",
+      "path": "entries/model-serving/kn0sti-m40forge.md",
+      "summary": "Tesla M40 24 GBと、任意でGTX 1080 Tiを使い、Qwen3.6-35B-A3B系またはQwen4-35B-A3BをQ4_0量子化でローカル実行するためのllama.cpp派生プロジェクト。READMEはOpenAI互換APIサーバーの起動方法と、作者による速度測定値を掲載している。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "integration"
+      ]
+    },
+    {
       "name": "routeLLM",
       "genre": "model-serving",
       "url": "https://github.com/ampersandru/routeLLM",
@@ -259733,6 +259972,36 @@
         "model-serving",
         "agent",
         "productivity"
+      ]
+    },
+    {
+      "name": "BroomAI/Gemma-4-26B-A4B-1.58-Bitnet-CPU",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/BroomAI/Gemma-4-26B-A4B-1.58-Bitnet-CPU",
+      "model": "BroomAI/Gemma-4-26B-A4B-1.58-Bitnet-CPU",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークと品質評価はモデルカード上の作者報告で、独立検証は未確認。consumer CPUでの性能予測や品質保持の記述も独立確認されていない。ライセンス表示はページ上で「gemma」だが、適用条件の詳細はNOTICE参照とされているため、利用前に同梱条件を確認すること。",
+      "downloads": 287,
+      "likes": 7,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130651174819037360"
+      ],
+      "fetched_at": "2026-12-28T12:41:40.885958+00:00",
+      "path": "models/model-serving/broomai-gemma-4-26b-a4b-1.58-bitnet-cpu.md",
+      "summary": "モデルカードでは、テキスト生成・コーディング・推論と画像入力を扱うマルチモーダルモデルとして説明されている。作者は26B級MoEモデルの重みを三値量子化した独自.broom形式で配布し、CPUのみで動かすC++17エンジンを同梱すると説明。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "vision",
+        "model-design"
       ]
     },
     {
@@ -290213,6 +290482,38 @@
       ]
     },
     {
+      "name": "BookOrbit",
+      "genre": "other",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "repo": "bookorbit/bookorbit",
+      "license": "AGPL-3.0",
+      "stars": 9092,
+      "language": "TypeScript",
+      "created": "2026-05-09",
+      "updated": "2026-12-28",
+      "forks": 694,
+      "open_issues": 787,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 138756,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130642814447047021"
+      ],
+      "fetched_at": "2026-12-28T12:48:18.035972+00:00",
+      "path": "entries/other/bookorbit-bookorbit.md",
+      "summary": "電子書籍、PDF、オーディオブック、コミックをまとめて管理するセルフホスト型の読書プラットフォーム。READMEでは、ウェブ、iPhone、iPad、Apple Watch、Android、Kobo、KOReader間で読書位置などを同期できると説明されています。OPDS、Send-to-Kindle、複数ユーザー、読",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "tsParticles",
       "genre": "other",
       "url": "https://github.com/tsparticles/tsparticles",
@@ -292118,6 +292419,40 @@
       "purposes": [
         "web-ui",
         "development"
+      ]
+    },
+    {
+      "name": "MinecraftForge",
+      "genre": "other",
+      "url": "https://github.com/MinecraftForge/MinecraftForge",
+      "repo": "MinecraftForge/MinecraftForge",
+      "license": "unknown",
+      "stars": 7919,
+      "language": "Java",
+      "created": "2012-01-30",
+      "updated": "2026-12-24",
+      "forks": 2821,
+      "open_issues": 190,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 127376,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のJava要件はMinecraftのバージョン別。利用するMinecraft版に対応するJavaを確認すること。リポジトリのライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125454440119603293"
+      ],
+      "fetched_at": "2026-12-28T12:31:24.841004+00:00",
+      "path": "entries/other/minecraftforge-minecraftforge.md",
+      "summary": "Minecraft向けのModding APIを提供する。公式READMEはForgeを「all of your favourite mods use」するAPIと説明している。Minecraftのバージョンを選び、Recommended BuildまたはLatest buildのインストーラーを使って、Forgeを標",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -304723,6 +305058,41 @@
       ]
     },
     {
+      "name": "一加平板 2 Pro / OPPO Pad 4 Pro / OnePlus Pad 3 原生运行 macOS",
+      "genre": "other",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "repo": "yzddmr6/onepluspad-2pro-macos",
+      "license": "unknown",
+      "stars": 3250,
+      "language": "C++",
+      "created": "2026-11-29",
+      "updated": "2026-12-27",
+      "forks": 392,
+      "open_issues": 197,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 52073,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張に対する独立検証は未実施です。インストール時に端末内の全データが消去されるとREADMEに記載されています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130644608346669137"
+      ],
+      "fetched_at": "2026-12-28T12:48:09.297891+00:00",
+      "path": "entries/other/yzddmr6-onepluspad-2pro-macos.md",
+      "summary": "READMEによると、一加平板 2 Pro（OPD2413）、OPPO Pad 4 Pro（OPD2409）、OnePlus Pad 3（OPD2415）でmacOSをハードウェア上で直接起動するプロジェクトです。作者は触控、筆圧・傾き対応のペン、キーボードカバー、GPUアクセラレーション、Wi-Fi、Bluetoot",
+      "purposes": [
+        "hardware",
+        "network"
+      ]
+    },
+    {
       "name": "LiberNT",
       "genre": "other",
       "url": "https://github.com/LiberNT/LiberNT",
@@ -304991,6 +305361,42 @@
       "summary": "LinuxやDevOpsの障害対応シナリオを使い、実サーバー上で問題の調査と修正を練習できる。READMEによると、各シナリオには障害の説明と解決確認テストがあり、ブラウザー内のSSHシェルから作業する。",
       "purposes": [
         "ops"
+      ]
+    },
+    {
+      "name": "ToolKnit Desktop",
+      "genre": "other",
+      "url": "https://github.com/ZihangDong/toolknit-desktop",
+      "repo": "ZihangDong/toolknit-desktop",
+      "license": "MIT",
+      "stars": 3182,
+      "language": "JavaScript",
+      "created": "2026-07-30",
+      "updated": "2026-12-23",
+      "forks": 254,
+      "open_issues": 36,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 174592,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「免インストールのWeb版」「多くのファイル操作がローカル」と述べる。READMEにもWeb版の利用、対応タスクのブラウザー内ローカル処理の説明があるが、対象ツールごとの処理場所は個別説明に依存する。添付READMEの末尾が途中で切れているため、後半の全機能・依存関係・実行条件は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130646256724673001"
+      ],
+      "fetched_at": "2026-12-28T12:43:32.507785+00:00",
+      "path": "entries/other/zihangdong-toolknit-desktop.md",
+      "summary": "公式READMEによると、ToolKnit Desktop 3.5はWindows x64向けで、デスクトップツール95項目・12カテゴリ、CLI/MCP機能78項目を掲載。PDF、画像、音声・動画、テキスト、システム、開発者向けなどのツールをまとめ、例としてPDFの結合・分割・変換、画像処理、ローカルOCR、ファイル",
+      "purposes": [
+        "image-gen",
+        "documents",
+        "development"
       ]
     },
     {
@@ -310760,6 +311166,41 @@
       "summary": "非定常信号を分析・分割し、変化点を検出するPythonライブラリ。READMEには、カーネル変化点検出を使う基本例があります。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "BiliFlashDrop（我将如闪电般空降）",
+      "genre": "other",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "repo": "BilibiliSponsorBlock/plugin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は作者側の説明で、独立した動作確認は未実施。投稿が言及する「小电视空降助手」と本リポジトリのBiliFlashDropが同一の名称・プロジェクトかは、提示資料だけでは確認できない。",
+      "stars": 2145,
+      "forks": 123,
+      "open_issues": 7,
+      "size_kb": 16690,
+      "language": "TypeScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130645054146687433"
+      ],
+      "fetched_at": "2026-12-28T12:47:04.635708+00:00",
+      "path": "entries/other/bilibilisponsorblock-plugin.md",
+      "summary": "READMEでは、Bilibili動画のスポンサー広告、オープニング・エンディング、一键三连の案内などの区間を自動スキップし、任意の高能時刻へ移動できると説明されている。コミュニティによる区間の投稿・共有、移植動画のSponsorBlock連携、区間ごとのスキップ規則、ショートカット、貢献統計、WebDAVバックアップ",
+      "purposes": [
+        "ops",
+        "productivity"
       ]
     },
     {
@@ -324796,6 +325237,40 @@
       ]
     },
     {
+      "name": "MIB2Q CarPlay",
+      "genre": "other",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "repo": "luka-dev/mib2q-carplay-rgi",
+      "license": "GPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能はREADMEに記載された作者側の説明で、独立した実機検証は未確認。提供されたREADME本文は途中で切れており、具体的なインストール手順や全ての互換条件は確認できていない。",
+      "stars": 817,
+      "forks": 117,
+      "open_issues": 128,
+      "size_kb": 368533,
+      "language": "C",
+      "created": "2026-03-06",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130642206499500534"
+      ],
+      "fetched_at": "2026-12-28T12:48:36.472068+00:00",
+      "path": "entries/other/luka-dev-mib2q-carplay-rgi.md",
+      "summary": "READMEは、対応するAudi MHI2QシステムにワイヤレスCarPlay、Virtual Cockpitへの地図表示、HUDへの次の案内表示、5.1音声や条件付きの5.1.2 Dolby Atmos、MMIタッチパッド操作などを追加すると説明している。これらはREADME上の機能説明であり、独立した実機検証結果で",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "repo": "Minglink/dsh-jailbreak-workflow",
       "name": "DSH 破甲ワークフロー（dsh-jailbreak-workflow）",
       "genre": "other",
@@ -330042,6 +330517,40 @@
         "tts-audio",
         "documents",
         "media"
+      ]
+    },
+    {
+      "name": "PikPak 增强大师（PikPak Enhancement Master）",
+      "genre": "other",
+      "url": "https://github.com/digbug82/PikPak_Enhancement_Master",
+      "repo": "digbug82/PikPak_Enhancement_Master",
+      "license": "AGPL-3.0",
+      "stars": 525,
+      "language": "JavaScript",
+      "created": "2025-12-13",
+      "updated": "2026-12-13",
+      "forks": 25,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 130954,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "项目README提及多个删除、移动、解压和整理操作，并提醒操作期间避免在其他客户端同时修改同一批文件，以免同步冲突。README末尾内容未提供完整，未据此补充后续说明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130645783753990402"
+      ],
+      "fetched_at": "2026-12-28T12:43:36.447447+00:00",
+      "path": "entries/other/digbug82-pikpak_enhancement_master.md",
+      "summary": "PikPak网页版用户脚本，增强目录导航、搜索、移动端文件管理和批量重命名；提供文件及文件夹分析、查重、目录整理、分享内容预览、磁链内部文件浏览与部分保存、视频和音频播放增强，以及向下载器分发任务等功能。README列出的下载器接口包括Aria2兼容RPC、Gopeed API、ABDM API和IDM清单导出。",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -341255,6 +341764,40 @@
       "summary": "DeepSeek Harness 上でデザイン参考を閲覧し、UI 用語やスタイルを学び、コメントを Markdown に保存できます。README によると、13,561 件のデザイン参考、184 カテゴリ、検索・お気に入り・閲覧履歴、UI 辞典、スタイル図鑑、審美クイズ、評価・タグ・コメント、Markdown エクス",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "AnhePlayer",
+      "genre": "other",
+      "url": "https://github.com/raclen/AnhePlayer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このリポジトリはアーカイブ済みで、デスクトップ版の開発・最新版配布は新しい主リポジトリへ移行したとREADMEに記載。投稿文が述べる音源検査サイトの4時間ごとの自動検査や対応プラットフォーム一覧は、このREADMEでは確認できない。",
+      "repo": "raclen/AnhePlayer",
+      "stars": 145,
+      "forks": 9,
+      "open_issues": 1,
+      "size_kb": 29036,
+      "language": "TypeScript",
+      "created": "2026-03-22",
+      "updated": "2026-12-12",
+      "archived": true,
+      "license": "AGPL-3.0",
+      "commits_30d": 66,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130647226602975685"
+      ],
+      "fetched_at": "2026-12-28T12:45:46.927143+00:00",
+      "path": "entries/other/raclen-anheplayer.md",
+      "summary": "READMEによると、AnhePlayerはWindows向けデスクトップ音楽プレーヤーで、ローカル曲の再生・管理、洛雪歌单の取り込み、洛雪音源プラグインの切り替え、歌詞表示、ダウンロード、オンラインラジオなどに対応する。音源を有効にすると、検索ページでその音源が対応する音楽プラットフォームを検索できる。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -370404,6 +370947,43 @@
       ]
     },
     {
+      "name": "glm-image-skills",
+      "genre": "prompt-design",
+      "url": "https://github.com/liangdabiao/glm-image-skills",
+      "repo": "liangdabiao/glm-image-skills",
+      "license": "unknown",
+      "stars": 293,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-13",
+      "forks": 54,
+      "open_issues": 0,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 24,
+      "size_kb": 52706,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「出版级」「通常2輪内收敛」などの品質・収束に関する記述は作者の説明で、独立した検証結果ではない。リポジトリはコード部分をMITと記載しているが、GitHub API上のlicenseはunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130644235951231025"
+      ],
+      "fetched_at": "2026-12-28T12:48:17.867735+00:00",
+      "path": "entries/prompt-design/liangdabiao-glm-image-skills.md",
+      "summary": "3つのSkillを提供する。写真視覚分析は写真またはイラスト1枚から3840×2160の分析板を作成し、画像風格蒸留は同じ風格の参考画像1〜3枚から4800×3200の蒸留板と風格档案を作成する。風格動画制作は蒸留済みの風格と物語から3:4縦版の短編動画用カット割りを作成する。READMEでは、画像上の注釈、構図・光影",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "training"
+      ]
+    },
+    {
       "name": "Writing Style Skill",
       "genre": "prompt-design",
       "url": "https://github.com/jzOcb/writing-style-skill",
@@ -372590,6 +373170,29 @@
         "prompting",
         "web-ui",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "AGI到来時期を多視点・反論・再構成で検討するプロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/tetumemo/status/2125456845750083871",
+      "prompt_sha1": "044c9a153ebe3c670fc85aae94481543aeb0cb1e",
+      "target": "AGIが訪れる時期",
+      "transcribed_from": "image",
+      "flags": [],
+      "type": "prompt",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2125456845750083871"
+      ],
+      "fetched_at": "2026-12-28T12:36:30.537594+00:00",
+      "path": "prompts/prompt-design/agi-044c9a153e.md",
+      "summary": "AGIが訪れる時期について、異なる立場の専門家の見解を並べ、反論を経て結論を組み立てる。",
+      "purposes": [
+        "prompting",
+        "web-ui"
       ]
     },
     {
@@ -386804,6 +387407,31 @@
       "summary": "作者の公式READMEによると、BlueV3-onnxはONNX Runtimeで動く多言語TTSモデルで、参照音声からのゼロショット音声生成、文単位のチャンク配信、OpenAI互換のPOST /v1/audio/speechサーバーに対応する。作者は参照音声から声質やピッチ水準を取り込み、話し方・表現の再現は不安定と",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Blyth AI",
+      "genre": "tts-audio",
+      "url": "https://blyth.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "公式FAQでは無料で開始できるが、利用できるモデル・クレジット・上限はプランによると説明。料金ページにはStarter $19.99/月、Pro $59.99/月、Studio $169.99/月（年払い時は各$14.99、$46.99、$134.99/月）を掲載。Qwen Audio 3.1 TTSガイド記載の利用料はPlus 1,000文字あたり39 credits、Flash 11 credits。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Qwen Audio 3.1 TTSの個別クレジット数・音声数・対応言語はBlythのガイド記載。変動しうるため利用時に現行表示を確認。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KscYusuf/status/2130657120773107818"
+      ],
+      "fetched_at": "2026-12-28T12:35:05Z",
+      "path": "links/tts-audio/blyth.ai-blyth-ai.md",
+      "summary": "画像・動画・音声・3D生成などをまとめて提供するBlyth AIの紹介。投稿ではQwen Audio 3.1によるテキスト音声合成を案内している。",
+      "purposes": [
+        "tts-audio",
+        "3d-motion"
       ]
     },
     {
@@ -406383,6 +407011,41 @@
       "summary": "ComfyUIにLongCat-Video-Avatar 1.6用ノードを追加し、写真1枚と音声からリップシンクするアバター動画を生成するワークフローを提供。READMEには1.5/1.6、INT8/bf16の読み込み、音声特徴量化、任意のボーカル抽出、ウィンドウ単位の動画生成が記載されている。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "KV-to-Video Director",
+      "genre": "video-gen",
+      "url": "https://github.com/mwddmmde12-del/kv-to-video-director-clean",
+      "repo": "mwddmmde12-del/kv-to-video-director-clean",
+      "license": "MIT",
+      "stars": 16,
+      "language": "unknown",
+      "created": "2026-12-08",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 37,
+      "size_kb": 160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README は実際の制作事例があると制作側の報告として述べる一方、大規模運用の安定性、品目やモデルをまたぐ成功率、平均コスト・時間は未検証としている。Skill単体に外部モデルの実行機能はなく、生成には別途ツールが必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130645604099330545"
+      ],
+      "fetched_at": "2026-12-28T12:43:46.939638+00:00",
+      "path": "entries/video-gen/mwddmmde12-del-kv-to-video-director-clean.md",
+      "summary": "広告KVを起点に、画面情報や人物関係を整理し、必要に応じて角色参考用プロンプトと、時間軸・カメラ・演技・環境音・台詞・制約を含む動画ディレクションプロンプトを構成するAgent Skill。READMEでは最終出力を五段構成の角色抽出プロンプト（必要な場合）と十三段構成の動画プロンプトとしている。",
+      "purposes": [
+        "video-gen",
+        "agent"
       ]
     },
     {
