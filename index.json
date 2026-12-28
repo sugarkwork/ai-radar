@@ -1,5 +1,5 @@
 {
-  "count": 13400,
+  "count": 13438,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47236,6 +47236,41 @@
       ]
     },
     {
+      "name": "Aaron Marketing Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "repo": "aaron-he-zhu/aaron-marketing-skills",
+      "license": "Apache-2.0",
+      "stars": 3327,
+      "language": "Python",
+      "created": "2025-12-18",
+      "updated": "2026-12-28",
+      "forks": 430,
+      "open_issues": 12,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10789,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: The source post describes a five-person content team; the target repository README describes an eight-bot AI Staff roster (seven specialists plus a chief) and says Grok setup is semi-manual with no bulk import. The repository does not substantiate the post's five-person configuration. The repository documents an eight-bot setup, while the source post describes five teammates. The README also says Grok setup is semi-manual and has no bulk import. Practical operation and reproducibility have not been independently verified.",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NikiKovalenko/status/2130812178018054201"
+      ],
+      "fetched_at": "2026-12-28T08:38:28.178198+00:00",
+      "path": "entries/agent-framework/aaron-he-zhu-aaron-marketing-skills.md",
+      "summary": "READMEでは、120のマーケティングスキルを7分野に分け、プラグイン、70以上のホスト向けポータブルスキル、またはGrok Bot・Hermes Bot Mode向けの8ボット構成で利用できると説明されています。領域はナラティブ、SEO/GEO、ソーシャル、メール、有料広告、インフルエンサー、ローンチです。",
+      "purposes": [
+        "agent-framework",
+        "business"
+      ]
+    },
+    {
       "name": "Nod",
       "genre": "agent-framework",
       "url": "https://github.com/n8n-io/nod",
@@ -53254,6 +53289,38 @@
       "fetched_at": "2026-12-22T14:23:03.705458+00:00",
       "path": "entries/agent-framework/corpdock-ai-corpdock.md",
       "summary": "READMEでは、文書検索と出典付き回答、部門別権限、操作前の承認、モデル切り替えを説明している。MCP経由の検索連携や、飛書・钉钉・企業微信との連携も紹介されている。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "Microsoft Agent Framework",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/agent-framework",
+      "repo": "microsoft/agent-framework",
+      "stars": 527,
+      "forks": 2719,
+      "open_issues": 861,
+      "size_kb": 164883,
+      "language": "Python",
+      "created": "2025-04-28",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2137257023712448762"
+      ],
+      "fetched_at": "2026-12-28T08:34:42.057093+00:00",
+      "path": "entries/agent-framework/microsoft-agent-framework.md",
+      "summary": "公式READMEによると、Pythonと.NETでAIエージェントや複数エージェントのワークフローを構築できます。順次実行、並行実行、ハンドオフ、グループ協調のパターン、チェックポイント、ストリーミング、人間による介入、OpenTelemetryによるトレースなどが紹介されています。これらはREADMEに記載された機能",
       "purposes": [
         "agent-framework"
       ]
@@ -61896,6 +61963,41 @@
       "summary": "READMEによると、Hermes Agentで送信者ごとにオーナー用プロフィールと公開用プロフィールを使い分け、公開プロフィールに共有する情報やツールを設定するプラグイン。READMEは、公開側に専用のSOUL.mdと状態領域を用意し、公開対象として選んだ情報だけを投影する構成を説明している。これらはREADMEに記",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/zyy182/OSCP",
+      "repo": "zyy182/OSCP",
+      "license": "Apache-2.0",
+      "stars": 20,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1934,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値・学習効率はREADMEに記載された著者報告であり、独立実測ではない。README入力が途中で切れているため、依存関係、実行条件、最短手順の記載は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130755849706741857"
+      ],
+      "fetched_at": "2026-12-28T08:46:21.167733+00:00",
+      "path": "entries/agent-framework/zyy182-oscp.md",
+      "summary": "OSCPは、強化学習で学習するエージェントに補助的な予測学習を加える手法。READMEによると、成功軌跡からタスクに関係する状態変化を抽出し、時間順に並べた複数ステップの目標を、同じポリシーモデルに教師強制クロスエントロピーで学習させる。テスト時は通常のプロンプトで行動を生成すると説明されている。",
+      "purposes": [
+        "agent-framework",
+        "training"
       ]
     },
     {
@@ -76170,6 +76272,27 @@
       ]
     },
     {
+      "name": "Building verification loops in Claude Code with skills",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills",
+      "published": "2026-07-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順や機能の実用性・再現性は独立検証していない。Code Reviewは記事公開時点でresearch preview、Managed Agentsのrubricはbetaと記事に記載。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137113639777968360"
+      ],
+      "fetched_at": "2026-12-28T08:41:48.966072+00:00",
+      "path": "articles/2026-07-22-author-building-verification-loops-in-claude-code-with-skills.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Building vgpu, a WebGPU library designed by and for agents",
       "genre": "article",
       "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
@@ -77229,6 +77352,28 @@
       ]
     },
     {
+      "name": "CVE-2026-156692：EasyDiscussの未認証SQLインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156692",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE公式ページの本文を直接取得できず、脆弱性の説明はGitHub Advisory Database掲載のCVE/NVD情報で確認。開発元の記事は5.0.21の更新動作と不足ファイルの補完を説明するが、当該CVEの詳細な原因説明は掲載していない。実環境での再現・影響範囲は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073776042873113"
+      ],
+      "fetched_at": "2026-12-28T08:42:06.666309+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-156692-easydiscuss-sql-8ccf220083.md",
+      "purposes": [
+        "security",
+        "data"
+      ]
+    },
+    {
       "name": "CVE-2026-158040: Amazon Deep Java Libraryのモデル読み込みにおけるコード実行",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158040",
@@ -77577,6 +77722,48 @@
       "purposes": [
         "security",
         "integration"
+      ]
+    },
+    {
+      "name": "CVE-2026-160227: PGYER CodeFever のパスワード再設定ブルートフォース脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160227",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE Recordは影響範囲をバージョン番号ではなくコミットで示している。投稿にある「修正を取り込んだ変更以降の版」という表現はCVE記録の範囲と整合するが、具体的なリリース版は記録に示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073576838885714"
+      ],
+      "fetched_at": "2026-12-28T08:41:11.189690+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-160227-pgyer-codefever-899015934b.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160415：Volumioの未認証OSコマンドインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160415",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE公式レコード本文は今回取得できず、日付と脆弱性の説明はNVDの対応レコードで確認。Volumio公式リリースノートは4.264でネットワーク越しの設定・コマンド処理のセキュリティを改善したと記載するが、CVE番号や詳細な影響条件は明記していない。投稿の「実際の悪用確認なし」「CISA KEV未掲載」は今回確認した一次資料では裏付けていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073776042873113"
+      ],
+      "fetched_at": "2026-12-28T08:40:34.080279+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-160415-volumio-os-3ae9deafa0.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -102504,6 +102691,28 @@
       ]
     },
     {
+      "name": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果と推論時コストに関する記述は著者らの報告。独立した再現・実用環境での有効性は未確認。論文の対象実験はALFWorld、WebShop、ScienceWorldのテキスト環境であり、GUIや実ウェブ環境への適用結果は示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130755849706741857"
+      ],
+      "fetched_at": "2026-12-28T08:46:15.930275+00:00",
+      "path": "articles/2026-12-08-author-oscp-ordered-state-change-prediction-for-reinforcement-learning-of-agents.md",
+      "purposes": [
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "OX SecurityのMCPサーバ調査と導入前に確認したい4項目",
       "genre": "article",
       "url": "https://innovatopia.jp/cyber-security/cyber-security-news/121526/",
@@ -123067,6 +123276,27 @@
       ]
     },
     {
+      "name": "中国、米国の半導体輸出法案成立なら対抗措置を表明",
+      "genre": "article",
+      "url": "https://www.tradingview.com/news/seekingalpha:dbc266e57094b:0-china-pledges-retaliatory-measures-if-u-s-enacts-chip-export-bill/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対抗措置の具体的な内容や実施時期は記事に示されていません。供給網への影響は中国商務部の主張として記載されており、独立した実測結果ではありません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073644304273700"
+      ],
+      "fetched_at": "2026-12-28T08:43:35.895008+00:00",
+      "path": "articles/2026-12-26-author-94507691.md",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "中国チームのCD-SAXS X線検査システムに関する報道",
       "genre": "article",
       "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
@@ -127769,6 +127999,27 @@
       ],
       "fetched_at": "2026-12-22T10:04:49.530521+00:00",
       "path": "articles/2026-11-16-author-ai.md",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
+      "name": "米国のAIチップ輸出規制法案と中国の対抗措置に関するReuters記事",
+      "genre": "article",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013750/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/story/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この記事の公開時点ではトランプ大統領が署名する意向を示したと報じているが、GMA Newsは2026-12-28付の後続記事で、署名せず法案を成立させる意向に変わったと報じている。署名状況を確認する際は後続情報も参照すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073644304273700"
+      ],
+      "fetched_at": "2026-12-28T08:43:42.722491+00:00",
+      "path": "articles/2026-12-26-author-ai-reuters.md",
       "purposes": [
         "hardware"
       ]
@@ -149957,6 +150208,40 @@
       ]
     },
     {
+      "name": "busy-clawd",
+      "genre": "coding-agent",
+      "url": "https://github.com/samyin999/busy-clawd",
+      "repo": "samyin999/busy-clawd",
+      "license": "MIT",
+      "stars": 589,
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-28",
+      "forks": 47,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2754,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137424556524507637"
+      ],
+      "fetched_at": "2026-12-28T08:46:26.683096+00:00",
+      "path": "entries/coding-agent/samyin999-busy-clawd.md",
+      "summary": "公式READMEの説明では、Claude Codeのデスクトップアプリとターミナルで動き、作業内容や状態に応じたアニメーションを表示する。サブエージェントごとのミニキャラクター、待機中の動作、利用枠切れ時のスリープ表示などがある。作者は衣装等の品ぞろえを約150点と説明している。",
+      "purposes": [
+        "coding-agent",
+        "animation",
+        "system"
+      ]
+    },
+    {
       "name": "Claude Brain",
       "genre": "coding-agent",
       "url": "https://github.com/memvid/claude-brain",
@@ -156073,6 +156358,38 @@
         "coding-agent",
         "web-ui",
         "learning"
+      ]
+    },
+    {
+      "name": "Firecrawl Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/firecrawl/skills",
+      "repo": "firecrawl/skills",
+      "license": "ISC",
+      "stars": 214,
+      "language": "unknown",
+      "created": "2026-04-08",
+      "updated": "2026-12-28",
+      "forks": 43,
+      "open_issues": 7,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 594,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2130873591017427233"
+      ],
+      "fetched_at": "2026-12-28T08:36:23.666371+00:00",
+      "path": "entries/coding-agent/firecrawl-skills.md",
+      "summary": "Firecrawl CLIを使ったWeb検索・ページ取得・クロール・操作などをエージェントに案内するCore Skills、Firecrawl APIを製品コードへ統合するBuild Skills、リード獲得や調査などの作業レシピ、AlexandriaのデータワークフローSkillsを配布する。Claude Code、",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -172835,6 +173152,41 @@
         "coding-agent",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "DuckDB Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/open-source-on-ai/skill-DuckDB",
+      "repo": "open-source-on-ai/skill-DuckDB",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-08-30",
+      "updated": "2026-08-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 69,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2130873591017427233"
+      ],
+      "fetched_at": "2026-12-28T08:37:19.231043+00:00",
+      "path": "entries/coding-agent/open-source-on-ai-skill-duckdb.md",
+      "summary": "DuckDBの分析機能をコーディングアシスタントから利用する6つのAgent Skillsを提供する。データベース接続とスキーマ確認、SQL実行・自然言語による分析・CSV/Parquet/JSONへの出力、各種データファイルの読み込みとビュー登録、DuckDB/DuckLake公式ドキュメント検索、Claude Co",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -201632,6 +201984,42 @@
       ]
     },
     {
+      "name": "sd-scripts",
+      "genre": "image-gen",
+      "url": "https://github.com/kohya-ss/sd-scripts",
+      "repo": "kohya-ss/sd-scripts",
+      "license": "Apache-2.0",
+      "stars": 7318,
+      "language": "Python",
+      "created": "2022-12-18",
+      "updated": "2026-11-26",
+      "forks": 1244,
+      "open_issues": 937,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 32030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/y_ruo1/status/2137393533124252131"
+      ],
+      "fetched_at": "2026-12-28T08:27:51.959081+00:00",
+      "path": "entries/image-gen/kohya-ss-sd-scripts.md",
+      "summary": "Stable Diffusionなどの画像生成モデル向けに、学習、生成、ユーティリティの各種スクリプトを提供する。READMEにはLoRA学習スクリプトと、学習中の状態確認・操作、サンプル生成、チェックポイント保存などの機能が記載されている。",
+      "purposes": [
+        "image-gen",
+        "training",
+        "model-design"
+      ]
+    },
+    {
       "name": "SenseNova-U1",
       "genre": "image-gen",
       "url": "https://github.com/OpenSenseNova/SenseNova-U1",
@@ -202198,6 +202586,41 @@
       ]
     },
     {
+      "name": "ComfyUI Examples",
+      "genre": "image-gen",
+      "url": "https://github.com/comfyanonymous/ComfyUI_examples",
+      "repo": "comfyanonymous/ComfyUI_examples",
+      "license": "unknown",
+      "stars": 4761,
+      "language": "HTML",
+      "created": "2023-01-30",
+      "updated": "2025-11-26",
+      "forks": 1507,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 359392,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載例やワークフローの実用性・再現性は独立確認していない。リポジトリのライセンスはAPI情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/y_ruo1/status/2137393533124252131"
+      ],
+      "fetched_at": "2026-12-28T08:28:43.653715+00:00",
+      "path": "entries/image-gen/comfyanonymous-comfyui_examples.md",
+      "summary": "ComfyUIの画像生成例を参照できる。READMEにはHires Fix、Img2Img、inpainting、LoRA、アップスケール、ControlNet、SDXL、各種画像・動画・音声モデルなどの例へのリンクがある。READMEによると、リポジトリ内の画像にはメタデータが含まれ、ComfyUIで読み込むと画像生",
+      "purposes": [
+        "image-gen",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Hunyuan3D-2.1",
       "genre": "image-gen",
       "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
@@ -202304,6 +202727,40 @@
         "image-gen",
         "training",
         "media"
+      ]
+    },
+    {
+      "name": "ComfyUI ControlNet Auxiliary Preprocessors",
+      "genre": "image-gen",
+      "url": "https://github.com/Fannovel16/comfyui_controlnet_aux",
+      "repo": "Fannovel16/comfyui_controlnet_aux",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2023-08-17",
+      "updated": "2026-12-17",
+      "forks": 417,
+      "open_issues": 273,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 43783,
+      "archived": false,
+      "stars": 4342,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/y_ruo1/status/2137393533124252131"
+      ],
+      "fetched_at": "2026-12-28T08:28:27.472912+00:00",
+      "path": "entries/image-gen/fannovel16-comfyui_controlnet_aux.md",
+      "summary": "ComfyUI上でControlNet用のヒント画像を作る補助ノード群。READMEには線抽出、深度・法線推定、顔やポーズの推定、オプティカルフローなどが記載されている。多くのプリプロセッサはAIO Aux Preprocessorノードから利用でき、個別ノードでは閾値を設定できる。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -203238,6 +203695,38 @@
       "purposes": [
         "image-gen",
         "graphics"
+      ]
+    },
+    {
+      "name": "ComfyUI-Inpaint-CropAndStitch",
+      "genre": "image-gen",
+      "url": "https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch",
+      "repo": "lquesada/ComfyUI-Inpaint-CropAndStitch",
+      "stars": 1242,
+      "forks": 85,
+      "open_issues": 0,
+      "size_kb": 69747,
+      "language": "Python",
+      "created": "2024-05-11",
+      "updated": "2026-10-21",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/y_ruo1/status/2137393533124252131"
+      ],
+      "fetched_at": "2026-12-28T08:29:14.959289+00:00",
+      "path": "entries/image-gen/lquesada-comfyui-inpaint-cropandstitch.md",
+      "summary": "ComfyUIに「✂️ Inpaint Crop」と「✂️ Inpaint Stitch」ノードを追加し、マスク領域を切り出して標準的なサンプリングワークフローで処理した画像を元画像へ戻す。READMEは、マスク外の部分を変更せず、ブレンドを自動処理すると説明している。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -225317,6 +225806,30 @@
       ]
     },
     {
+      "name": "CVE-2026-160235: Ycode Builder API 認証バイパス",
+      "genre": "link-service",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160235",
+      "pricing": "unknown",
+      "pricing_detail": "該当なし（脆弱性情報）",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録ページはJavaScript依存のため本文を直接取得できず、CVE情報は検索結果に表示された記録内容とYcode公式Advisoryで照合。投稿の「直接接続で設定された環境」という要約は条件を省略しているため、公式Advisoryの条件（SUPABASE_CONNECTION_URLが直接接続形式かつSUPABASE_URL未設定）を参照すること。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073576838885714"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/cve.org-cve-2026-160235-ycode-builder-api-1a5dd9321a.md",
+      "summary": "YcodeのBuilder API認証バイパス脆弱性について、影響条件と修正情報を確認するためのCVE記録。",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Cal.com",
       "genre": "link-service",
       "url": "https://cal.com/",
@@ -228671,6 +229184,30 @@
       ]
     },
     {
+      "name": "treg Reviews API",
+      "genre": "link-service",
+      "url": "https://treg.to/reviews",
+      "pricing": "freemium",
+      "pricing_detail": "tregは前払い残高から従量課金。ページ記載の例ではApp Store検索・レビュー取得が各$0.00015、Google Playレビュー取得が$0.00015/回、Trustpilotが$0.00135/ページ、Jev分類は約$0.00003/レビュー（5質問）。Jev公式料金は入力100万トークンあたり通常$0.042、出力無料。jev-1.16.0のみ2026-12-31 UTCまで入力料金50%引き。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式Jev資料は言語別の精度数値を公表しておらず、言語ごとの評価を勧めている。日本語レビューでの分類精度は未確認。投稿本文にある「16言語を原文のまま判定」「初回$1無料クレジット」は、今回確認した公式資料では裏付けられなかった。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/masahirochaen/status/2130784079943721146"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/treg.to-treg-reviews-api.md",
+      "summary": "複数のレビュー元から公開レビューを取得し、テーマや不満、機能要望などを整理して、製品改善の検討や開発チケット作成につなげる。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "v0 by Vercel",
       "genre": "link-service",
       "url": "https://v0.app/",
@@ -231299,6 +231836,40 @@
       ]
     },
     {
+      "name": "MCP server for Obsidian",
+      "genre": "mcp-server",
+      "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "repo": "MarkusPfundstein/mcp-obsidian",
+      "license": "MIT",
+      "stars": 4592,
+      "language": "Python",
+      "created": "2024-11-29",
+      "updated": "2026-08-31",
+      "forks": 508,
+      "open_issues": 102,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 94,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはClaude Desktopの設定例があるが、Claude Code、Codex、ChatGPT Desktopとの互換性は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ugurunsoz/status/2130814756080488941"
+      ],
+      "fetched_at": "2026-12-28T08:34:26.478768+00:00",
+      "path": "entries/mcp-server/markuspfundstein-mcp-obsidian.md",
+      "summary": "MCP経由でObsidian Vaultのファイル・ディレクトリ一覧、ノート内容の取得、テキスト検索、見出し・ブロック参照・frontmatterを基準にした既存ノートの編集、新規または既存ファイルへの追記、ファイルやディレクトリの削除ができるとREADMEに記載されています。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Cloudflare MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/cloudflare/mcp-server-cloudflare",
@@ -232499,6 +233070,41 @@
         "mcp-server",
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "MCPVault",
+      "genre": "mcp-server",
+      "url": "https://github.com/bitbonsai/mcpvault",
+      "repo": "bitbonsai/mcpvault",
+      "license": "MIT",
+      "stars": 1777,
+      "language": "TypeScript",
+      "created": "2025-09-21",
+      "updated": "2026-12-22",
+      "forks": 140,
+      "open_issues": 10,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6320,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Node.js 22.12.0以降とMCP対応クライアントが必要。README記載の機能・安全制約は作者の説明に基づき、独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ugurunsoz/status/2130814756080488941"
+      ],
+      "fetched_at": "2026-12-28T08:34:20.792745+00:00",
+      "path": "entries/mcp-server/bitbonsai-mcpvault.md",
+      "summary": "ローカルのObsidian vaultをMCP対応クライアントに公開し、ノートやファイルの読み取り・作成・編集・移動・削除、部分読み取り、検索、タグやfrontmatterの操作、wiki link解決など18種のMCPツールを提供するとREADMEに記載。Claude Desktop、Claude Code、Chat",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
       ]
     },
     {
@@ -233703,6 +234309,40 @@
       ]
     },
     {
+      "name": "MCP Tools for Obsidian",
+      "genre": "mcp-server",
+      "url": "https://github.com/jacksteamdev/obsidian-mcp-tools",
+      "repo": "jacksteamdev/obsidian-mcp-tools",
+      "license": "MIT",
+      "stars": 829,
+      "language": "TypeScript",
+      "created": "2024-12-28",
+      "updated": "2026-05-13",
+      "forks": 119,
+      "open_issues": 56,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20091,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アーカイブ済みです。READMEが具体的に案内するクライアントはClaude Desktopです。CodexやChatGPT Desktopとの接続手順・対応はREADMEで確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ugurunsoz/status/2130814756080488941"
+      ],
+      "fetched_at": "2026-12-28T08:34:52.183094+00:00",
+      "path": "entries/mcp-server/jacksteamdev-obsidian-mcp-tools.md",
+      "summary": "Obsidianのvaultにあるノートの参照、意味や文脈に基づく検索、Obsidianテンプレートの実行を、MCP対応クライアントから利用するためのプラグインとローカルMCPサーバーです。READMEに記載された機能説明であり、独立した動作検証はしていません。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Docling MCP",
       "genre": "mcp-server",
       "url": "https://github.com/docling-project/docling-mcp",
@@ -233942,6 +234582,38 @@
       "fetched_at": "2026-12-25T08:38:13.419010+00:00",
       "path": "entries/mcp-server/crawlseo-crawlseo.md",
       "summary": "Search Consoleのクリック数・表示回数・掲載順位、Google AI検索の指標、サイトクロール結果、Core Web Vitalsを集約する。MCP経由でClaudeやCursorからデータを読み取れる。MCPの操作は読み取り専用と説明されている。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "obsidian-mcp-server",
+      "genre": "mcp-server",
+      "url": "https://github.com/cyanheads/obsidian-mcp-server",
+      "repo": "cyanheads/obsidian-mcp-server",
+      "license": "Apache-2.0",
+      "stars": 735,
+      "language": "TypeScript",
+      "created": "2025-01-23",
+      "updated": "2026-12-27",
+      "forks": 111,
+      "open_issues": 13,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 84,
+      "size_kb": 4864,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ugurunsoz/status/2130814756080488941"
+      ],
+      "fetched_at": "2026-12-28T08:34:23.058678+00:00",
+      "path": "entries/mcp-server/cyanheads-obsidian-mcp-server.md",
+      "summary": "公式READMEによると、Obsidian Local REST API plugin経由でvaultのノートを読み取り、検索、作成、移動し、見出し・ブロック・frontmatterの一部を編集できます。タグ管理や、STDIO／Streamable HTTPでのMCP接続にも対応すると説明されています。READMEには",
       "purposes": [
         "mcp-server"
       ]
@@ -234303,6 +234975,41 @@
       "summary": "READMEでは、TouchDesigner WebServer DATとAIモデルをつなぐMCPサーバーと説明されている。ノードの作成・変更・削除、ノードのプロパティやプロジェクト構造の照会、TouchDesigner内でのPythonスクリプトによる制御に対応する。ツールにはノード操作、情報取得、TOPノード出力の",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "YouTube MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+      "repo": "ZubeidHendricks/youtube-mcp-server",
+      "license": "MIT",
+      "stars": 638,
+      "language": "TypeScript",
+      "created": "2024-12-29",
+      "updated": "2026-08-08",
+      "forks": 154,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 409,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「最新動画の取得」や字幕取得を使った冒頭分析は、投稿者の構成説明であり、このリポジトリ単体での実用性は未確認。READMEには字幕取得ツールと言語パラメータの記載があるが、対応言語の一覧は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NikiKovalenko/status/2130812178018054201"
+      ],
+      "fetched_at": "2026-12-28T08:38:54.550299+00:00",
+      "path": "entries/mcp-server/zubeidhendricks-youtube-mcp-server.md",
+      "summary": "READMEではMCPサーバーがYouTube動画の検索・詳細取得・字幕取得、チャンネル検索・情報取得・動画一覧、プレイリスト情報・項目取得の10ツールを提供すると説明している。チャンネル検索には登録者数や最新投稿時期などのフィルターがある。",
+      "purposes": [
+        "mcp-server",
+        "media"
       ]
     },
     {
@@ -238204,6 +238911,41 @@
         "mcp-server",
         "game",
         "hardware"
+      ]
+    },
+    {
+      "name": "LazyReel",
+      "genre": "mcp-server",
+      "url": "https://github.com/dylanpakd-cyber/lazyreel",
+      "repo": "dylanpakd-cyber/lazyreel",
+      "license": "MIT",
+      "stars": 35,
+      "language": "JavaScript",
+      "created": "2026-05-24",
+      "updated": "2026-05-29",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1538,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「21B+ views」「83%」などの規模・検証に関する主張はREADME上の説明で、独立確認していません。入力されたREADMEは末尾が途中で切れているため、記載範囲に基づいています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:23:43.479604+00:00",
+      "path": "entries/mcp-server/dylanpakd-cyber-lazyreel.md",
+      "summary": "READMEによると、MCPサーバーはニッチ別の短尺動画分析、TikTok動画例の検索、動画フォーマットの分析、制作ブリーフやフック案の作成、冒頭3秒の分析、コピーの改善を提供します。加えて6つの動画制作向けskillsを同梱すると説明されています。これらの機能や分析効果はREADMEの説明に基づき、独立には確認してい",
+      "purposes": [
+        "mcp-server",
+        "video-gen"
       ]
     },
     {
@@ -277733,6 +278475,41 @@
       ]
     },
     {
+      "name": "ImageMagick",
+      "genre": "other",
+      "url": "https://github.com/ImageMagick/ImageMagick",
+      "repo": "ImageMagick/ImageMagick",
+      "license": "unknown",
+      "stars": 18169,
+      "language": "C",
+      "created": "2015-05-17",
+      "updated": "2026-12-28",
+      "forks": 1764,
+      "open_issues": 150,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 213757,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではJPEG、PNG、GIF、TIFF、PDFなどの対応形式、Linux・Windows・macOSでの利用、C製であることを確認できます。README記載のセキュリティポリシー案内に従い、利用環境に応じたポリシー設定が推奨されています。個別環境での動作や性能は確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/y_ruo1/status/2137393533124252131"
+      ],
+      "fetched_at": "2026-12-28T08:29:34.881669+00:00",
+      "path": "entries/other/imagemagick-imagemagick.md",
+      "summary": "画像の作成、編集、合成、変換ができるソフトウェアスイートです。コマンドラインからの処理、スクリプトによる自動化、画像形式の変換、リサイズなどをREADMEが紹介しています。JPEG、PNG、GIF、TIFF、PDFなどを含む幅広い形式に対応すると説明されています。",
+      "purposes": [
+        "automation",
+        "documents"
+      ]
+    },
+    {
       "name": "LibreTranslate",
       "genre": "other",
       "url": "https://github.com/LibreTranslate/LibreTranslate",
@@ -289630,6 +290407,41 @@
       "summary": "第三者の動画ソースを接続して利用するクロスプラットフォーム動画クライアント。READMEでは、HGhubX v1動画ソースプラグインとMacCMS/TVBox購読、複数ソースの検索・切替、再生や字幕表示などを案内しています。",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "OpenSign",
+      "genre": "other",
+      "url": "https://github.com/OpenSignLabs/OpenSign",
+      "repo": "OpenSignLabs/OpenSign",
+      "license": "unknown",
+      "stars": 7478,
+      "language": "JavaScript",
+      "created": "2023-10-02",
+      "updated": "2026-12-21",
+      "forks": 889,
+      "open_issues": 210,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 170716,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるCVE-2026-160414の影響範囲や修正版の状況は、添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073776042873113"
+      ],
+      "fetched_at": "2026-12-28T08:42:29.446776+00:00",
+      "path": "entries/other/opensignlabs-opensign.md",
+      "summary": "READMEでは、PDFへの電子署名、手書き・画像・テキスト形式の署名、複数署名者への署名依頼、メールOTPによるゲスト署名者の確認、PDFテンプレート作成、監査ログと完了証明書、API連携などを機能として説明している。これらはREADME上の説明で、独立した動作検証ではない。",
+      "purposes": [
+        "documents",
+        "integration"
       ]
     },
     {
@@ -332488,6 +333300,41 @@
       ]
     },
     {
+      "name": "KONTRA",
+      "genre": "other",
+      "url": "https://github.com/DerpcatMusic/KONTRA",
+      "repo": "DerpcatMusic/KONTRA",
+      "license": "Apache-2.0",
+      "stars": 270,
+      "language": "Rust",
+      "created": "2026-10-01",
+      "updated": "2026-12-28",
+      "forks": 31,
+      "open_issues": 23,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 59983,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、購入したライブラリでも第三者プレーヤーでの再生が許可されるとは限らず、パーサーの再配布権も未解決。利用するライブラリの権利条件を別途確認すること。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137423801126158769"
+      ],
+      "fetched_at": "2026-12-28T08:46:24.582575+00:00",
+      "path": "entries/other/derpcatmusic-kontra.md",
+      "summary": "KontaktおよびUVI/Falconのサンプルライブラリを読み込み、再生するプラグイン。CLAP、VST3に対応し、macOSではAudio Unitにも対応。WindowsとLinuxではスタンドアロン版も利用できる。READMEはAlpha版とし、ライブラリの読み込み・再生や音・操作の再現には未対応部分があると",
+      "purposes": [
+        "tts-audio",
+        "development"
+      ]
+    },
+    {
       "name": "AI 科研入门指南",
       "genre": "other",
       "url": "https://github.com/Takamatsu-Hikaru/AI-Research-Guide",
@@ -364369,6 +365216,43 @@
       ]
     },
     {
+      "name": "Awesome Seedance",
+      "genre": "prompt-design",
+      "url": "https://github.com/LearnPrompt/awesome-seedance",
+      "repo": "LearnPrompt/awesome-seedance",
+      "license": "MIT",
+      "stars": 2942,
+      "language": "JavaScript",
+      "created": "2026-08-26",
+      "updated": "2026-12-27",
+      "forks": 425,
+      "open_issues": 3,
+      "commits_30d": 65,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 74439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:23:34.953238+00:00",
+      "path": "entries/prompt-design/learnprompt-awesome-seedance.md",
+      "summary": "READMEでは、Seedance向けの出典確認済みプロンプト事例、プロンプトテンプレート、クロスモデル再テスト記録、AI動画制作向けSkillsをまとめたライブラリとして紹介している。テンプレートをコピーして内容を差し替え、AIチャットで生成用プロンプトを作る使い方が示されている。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "development"
+      ]
+    },
+    {
       "name": "Nothing Design Skill",
       "genre": "prompt-design",
       "url": "https://github.com/dominikmartn/nothing-design-skill",
@@ -365479,6 +366363,43 @@
       ]
     },
     {
+      "name": "ai-shortfilm-prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/jnMetaCode/ai-shortfilm-prompts",
+      "repo": "jnMetaCode/ai-shortfilm-prompts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLICENSEをMITと案内する一方、NOTICEにMx-ShellのARR詳細とデュアルライセンスがあると記載している。NOTICEとLICENSE本文は今回の資料に含まれないため、収録プロンプトの利用条件は未確認。",
+      "stars": 646,
+      "forks": 115,
+      "open_issues": 1,
+      "size_kb": 2857,
+      "language": "Python",
+      "created": "2026-05-18",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:23:49.765735+00:00",
+      "path": "entries/prompt-design/jnmetacode-ai-shortfilm-prompts.md",
+      "summary": "Sora・Kling・Veo・Seedance向けの動画プロンプトを作るClaude Code Skillと、21ジャンルのテンプレートを提供するとREADMEに記載。プロンプトビルダー、チートシート、失敗例と修正例も案内されている。READMEには、参照画像を使う場合に顔の説明を重ねず動作を中心に書く例や、まばたき・",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "awesome-aiart-pics-prompts",
       "genre": "prompt-design",
       "url": "https://github.com/Jermic/awesome-aiart-pics-prompts",
@@ -365697,6 +366618,43 @@
       ]
     },
     {
+      "name": "lanshu-awesome-ai-video-kit",
+      "genre": "prompt-design",
+      "url": "https://github.com/cclank/lanshu-awesome-ai-video-kit",
+      "repo": "cclank/lanshu-awesome-ai-video-kit",
+      "license": "MIT",
+      "stars": 498,
+      "language": "HTML",
+      "created": "2026-05-25",
+      "updated": "2026-12-26",
+      "forks": 110,
+      "open_issues": 16,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 1821,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内で収録数の表記が一致しません。冒頭は594件、別の箇所は604件としています。また、モデル数も24と15の両方が記載されています。記載内容はREADME上の説明であり、各プロンプトの実用性や再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:23:31.254822+00:00",
+      "path": "entries/prompt-design/cclank-lanshu-awesome-ai-video-kit.md",
+      "summary": "READMEでは、動画生成モデル向けのプロンプト集、モデル別の方法論、7つのClaude Code Skill、Webツールを収録すると説明しています。Skillの例として、モデル選択、プロンプトのモデル間変換、Seedance向けプロンプトやストーリーボード作成が挙げられています。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "ComfyUI MiniMax-H3 / Seedance Prompt Enhancer T8",
       "genre": "prompt-design",
       "url": "https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8",
@@ -365841,6 +366799,42 @@
         "prompting",
         "web-ui",
         "language"
+      ]
+    },
+    {
+      "name": "真实视频提示词.skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/zhouwei713/seedance-prompt",
+      "repo": "zhouwei713/seedance-prompt",
+      "license": "MIT",
+      "language": "unknown",
+      "created": "2026-07-07",
+      "updated": "2026-08-04",
+      "forks": 58,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 33,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの例や「AI感を除く」等の効果は作者の説明であり、生成結果の実用性・再現性は未確認。対応エージェントや動画モデルはREADMEの記載に基づく。",
+      "stars": 357,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:21:55.355365+00:00",
+      "path": "entries/prompt-design/zhouwei713-seedance-prompt.md",
+      "summary": "AI動画生成向けに、実写素材らしい背景設定や撮影上の特徴を含むプロンプトを組み立てる。READMEでは、人物の一貫性、場所、視覚・撮影スタイル、時間軸、音声、目標を含む7要素に分け、機材の特性や撮影時の不完全さ、環境音、負の制約を記述する方法を紹介している。Seedance、Sora、Kling、Runway、Veo向",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen"
       ]
     },
     {
@@ -367370,6 +368364,41 @@
       ]
     },
     {
+      "name": "Seedance 2.5 Prompting — Claude Skill for Seedance prompt design",
+      "genre": "prompt-design",
+      "url": "https://github.com/gbeyrouti/seedance-prompting-claude-skill",
+      "repo": "gbeyrouti/seedance-prompting-claude-skill",
+      "license": "MIT",
+      "stars": 15,
+      "language": "unknown",
+      "created": "2026-08-10",
+      "updated": "2026-08-10",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 735,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・対応機能・モデル仕様の一部はリポジトリ作者による説明であり、独立検証は未確認。README添付文面は末尾が途中で切れているため、README全体の照合はできない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:20:28.991642+00:00",
+      "path": "entries/prompt-design/gbeyrouti-seedance-prompting-claude-skill.md",
+      "summary": "Seedance 2.5および2.0向けのプロンプトを作成するClaude Skill。READMEによると、6ブロック構成、最大50件の参照素材への役割指定、長尺動画の段階構成、リアリズム調整、音声構文、編集・延長・トランジション、症状別の修正表を扱う。",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Viral Video Director · 爆款视频逆向导演 Skill",
       "genre": "prompt-design",
       "url": "https://github.com/ayi-ai/viral-video-director",
@@ -367477,6 +368506,42 @@
       ]
     },
     {
+      "name": "Awesome Reference-to-Video Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/refvid/awesome-reference-to-video-prompts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは各クリップを記載のプロンプトで生成したと述べていますが、独立した再現確認はありません。対応モデルや効果もREADMEの説明に基づく情報です。",
+      "repo": "refvid/awesome-reference-to-video-prompts",
+      "stars": 13,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 6186,
+      "language": "unknown",
+      "created": "2026-11-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "CC-BY-4.0",
+      "commits_30d": 10,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:22:23.831062+00:00",
+      "path": "entries/prompt-design/refvid-awesome-reference-to-video-prompts.md",
+      "summary": "参照画像に写った人物・ペット・製品の一貫性を保つことを目的とした、動画生成用プロンプトを参照できます。READMEは77件を掲載し、各項目にプロンプト、参照写真、完成クリップ、設定があると説明しています。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen"
+      ]
+    },
+    {
       "type": "repo",
       "name": "GUntilB/Anima-Prompt-Generator",
       "genre": "prompt-design",
@@ -367557,6 +368622,43 @@
       ]
     },
     {
+      "name": "Awesome AI Video Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/uniqaiapp/awesome-ai-video-prompts",
+      "repo": "uniqaiapp/awesome-ai-video-prompts",
+      "license": "CC-BY-4.0",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-12-07",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 2511,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は「15 repositories」と「realistic-portrait-video」という個別リポジトリ項目を紹介しているが、対象リポジトリのREADMEは単一リポジトリ内のプロンプト集を説明し、全体52件・portrait用途5件と記載している。元投稿の個別項目がこのリポジトリに含まれることは確認できない。 元投稿が挙げる「15 repositories」や「realistic-portrait-video」という個別項目は、添付READMEでは確認できない。READMEは52件のプロンプトを掲載し、portrait用途は5件と記載。52件中45件はレンダリング報告がないとREADMEに記載されており、各プロンプトの実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:22:14.580519+00:00",
+      "path": "entries/prompt-design/uniqaiapp-awesome-ai-video-prompts.md",
+      "summary": "Kling 3.0、Veo 3、Wan 2.5、Runway Gen-4、Seedance 2.x向けの動画プロンプトと、Flux、Nano Banana、GPT Image向けの画像プロンプトを一覧から検索できます。READMEによると、各項目には対象モデル、モード、長さ、アスペクト比、プロンプト、構成の説明が含まれ",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "image-gen",
+        "video-gen"
+      ]
+    },
+    {
       "name": "ai-video-prompting",
       "genre": "prompt-design",
       "url": "https://github.com/raphaelbgr/ai-video-prompting",
@@ -367590,6 +368692,43 @@
         "prompting",
         "web-ui",
         "writing"
+      ]
+    },
+    {
+      "name": "Seedance 2.5 Prompt Optimizer",
+      "genre": "prompt-design",
+      "url": "https://github.com/gutouy/seedance25-prompt-optimizer",
+      "repo": "gutouy/seedance25-prompt-optimizer",
+      "license": "MIT",
+      "stars": 7,
+      "language": "unknown",
+      "created": "2026-08-10",
+      "updated": "2026-08-10",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 85,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:20:10.533830+00:00",
+      "path": "entries/prompt-design/gutouy-seedance25-prompt-optimizer.md",
+      "summary": "READMEによると、簡単な動画アイデアからSeedance 2.5向けの詳細なプロンプトを作成する。主体・動作・状態・感情の視覚化、カメラ経路、音声の役割、素材の対応関係、長尺動画の段階と終了状態などを整理する設計。対応タスクとして通常の文生動画、複数素材参照、長尺動画、動画編集・延長、キーフレーム、Storyboa",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "animation"
       ]
     },
     {
@@ -367700,6 +368839,43 @@
         "web-ui",
         "assistant",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Awesome Seedance 2.5 Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/velokey-ai/awesome-seedance-2.5-prompts",
+      "repo": "velokey-ai/awesome-seedance-2.5-prompts",
+      "license": "unknown",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-08-03",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 88,
+      "size_kb": 11463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではプロンプトとプレビュー画像を教育目的で公開コミュニティ投稿から収集したとしている。個々の素材の権利状態や利用条件はこのREADMEだけでは確認できない。Seedance 2.5での実用性・再現性は独立確認されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:23:08.848415+00:00",
+      "path": "entries/prompt-design/velokey-ai-awesome-seedance-2.5-prompts.md",
+      "summary": "ByteDance Seedance 2.5動画モデル向けのプロンプト集を、Cinematic、Character & Action、Product & Ads、Anime & Stylized、VFX & Transitionsなどのカテゴリから閲覧できます。README記載の収録数は117件（2026-12-27時",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "video-gen",
+        "animation"
       ]
     },
     {
@@ -399040,6 +400216,40 @@
       "purposes": [
         "video-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "人物表演与视频提示词导演 Skill",
+      "genre": "video-gen",
+      "url": "https://github.com/zhouwei713/facial-expression-prompting",
+      "repo": "zhouwei713/facial-expression-prompting",
+      "license": "MIT",
+      "stars": 62,
+      "language": "unknown",
+      "created": "2026-07-20",
+      "updated": "2026-07-20",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 21,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際の動画モデルでの出力品質や再現性は独立検証されていない。README記載の効果・適用モデルは作者の説明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/beautysheep1/status/2137412728998519048"
+      ],
+      "fetched_at": "2026-12-28T08:20:42.083003+00:00",
+      "path": "entries/video-gen/zhouwei713-facial-expression-prompting.md",
+      "summary": "曖昧な人物演技の説明から、動機、感情の進行、表情・呼吸・姿勢・声、鏡頭、照明、正確な長さ、時間軸、負の制約を含む動画生成プロンプトを組み立てる。既存の場面に挿入する演技部分だけの出力や、既存プロンプトの分析・改稿にも使う。READMEではSeedance、Sora、Kling、Runway、Veoなどを用途例として挙げ",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
