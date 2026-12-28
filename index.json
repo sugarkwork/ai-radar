@@ -1,5 +1,5 @@
 {
-  "count": 13670,
+  "count": 13687,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75968,6 +75968,27 @@
       ]
     },
     {
+      "name": "BasaltでLoRAアダプターとcontrol vectorをモデル別に適用する手順・検証記録",
+      "genre": "article",
+      "url": "https://github.com/jesdga95/basalt/pull/4231",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応範囲や速度・検証結果はPR作者が記載した報告であり、ここでは独立再現していない。作者はWindowsビルドを実行していないと明記している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137448725039501719"
+      ],
+      "fetched_at": "2026-12-28T15:07:02.829679+00:00",
+      "path": "articles/2026-12-24-author-basalt-lora-control-vector.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Basalt：Mistral 5のゼロ重みニューロン検出と圧縮の検討",
       "genre": "article",
       "url": "https://github.com/jesdga95/basalt/issues/3690",
@@ -102229,6 +102250,28 @@
       "path": "articles/2026-12-18-author-muse-glimmer-1.5.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Muse Glimmer is so much easier to „debug“ compared to Qwen4",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yub5g6/muse_glimmer_is_so_much_easier_to_debug_compared/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較や評価は投稿者・コメント投稿者による報告で、条件の揃った独立検証ではない。投稿本文にある推論ログの読みやすさやプロンプト問題の発見しやすさも、投稿者の体験談。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137414245872460267"
+      ],
+      "fetched_at": "2026-12-28T15:08:12.026811+00:00",
+      "path": "articles/2026-12-26-author-muse-glimmer-is-so-much-easier-to-debug-compared-to-qwen4.md",
+      "purposes": [
+        "language",
+        "agent"
       ]
     },
     {
@@ -173107,6 +173150,40 @@
       ]
     },
     {
+      "name": "Quipu",
+      "genre": "coding-agent",
+      "url": "https://github.com/limeflash/quipu",
+      "repo": "limeflash/quipu",
+      "license": "Apache-2.0",
+      "stars": 9,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はMistral VibeとGoogle Antigravityへの対応を述べていますが、READMEの機能説明では両方が挙げられる一方、冒頭の要約はClaude Code、Codex、OpenCode、Mistral Vibeのみを列挙しています。投稿にある「純Rust標準ライブラリのみ」はREADMEでは記憶コアについての説明であり、HTTPSにはシステムのcurlを使うと記載されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137505274558644319"
+      ],
+      "fetched_at": "2026-12-28T15:15:01.592783+00:00",
+      "path": "entries/coding-agent/limeflash-quipu.md",
+      "summary": "会話のプロンプト、ツール呼び出し、ターン終了をフック経由で記録し、選択したモデルで判断・不具合原因・設定・要約などの記録に整理できます。新しいセッションには短い記憶ブロックを渡し、その後はMCPツールで検索します。検索はID完全一致、全単語、いずれかの単語、trigramの順に試し、ヒットした検索段階を表示します。記録",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Stencil",
       "genre": "coding-agent",
       "url": "https://github.com/fav-devs/stencil",
@@ -174633,6 +174710,40 @@
         "coding-agent",
         "training",
         "web-ui"
+      ]
+    },
+    {
+      "name": "t3-importer",
+      "genre": "coding-agent",
+      "url": "https://github.com/mLupine/t3-importer",
+      "repo": "mLupine/t3-importer",
+      "license": "MIT",
+      "stars": 5,
+      "language": "Rust",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 459,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137544955845587216"
+      ],
+      "fetched_at": "2026-12-28T15:12:49.396953+00:00",
+      "path": "entries/coding-agent/mlupine-t3-importer.md",
+      "summary": "公式READMEでは、Claude Code、Codex、OpenCode、Antigravity、Grok Buildの既存セッションをT3 Codeへ取り込むRust CLIと説明されています。プロジェクトやworktree、スレッド情報、タイムライン、サブエージェント、添付、設定などを対象とする取り込み内容が列挙",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -181112,6 +181223,41 @@
         "coding-agent",
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Swarm",
+      "genre": "coding-agent",
+      "url": "https://github.com/lotulisllc/Swarm",
+      "repo": "lotulisllc/Swarm",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 12244,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、複数コンピューター・セッション数に設定上の上限はない一方、数台での使用実績しかなく数十台では試していないと説明している。タスク同時実行数は各コンピューター3件が初期値。投稿文はライセンスを非商用利用無料と説明しているが、添付READMEにライセンス条件の本文がなく、利用条件は確認できない。READMEではWindowsは未試行とされている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137526494671015950"
+      ],
+      "fetched_at": "2026-12-28T15:14:11.861062+00:00",
+      "path": "entries/coding-agent/lotulisllc-swarm.md",
+      "summary": "Claude Code、Codex、Mistral Vibeのセッションファイルを読み取り、複数コンピューターで動くコーディングエージェントの状態と、未コミット・未プッシュ・未マージのGit作業を1つのダッシュボードに表示する。許可した場合はタスクの開始・返信・停止も可能。タスクキュー、別エージェントによるレビュー、作",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -228916,6 +229062,30 @@
       ]
     },
     {
+      "name": "AWS Free Tier",
+      "genre": "link-service",
+      "url": "https://aws.amazon.com/free/",
+      "pricing": "freemium",
+      "pricing_detail": "新規顧客はサインアップ時に$100のクレジットを受け取り、Explore AWSの活動で最大$100を追加取得可能。Free planには6か月またはクレジット消尽までの期限があり、Paid planでは通常の従量課金が適用される。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Free planはクレジットを使い切るか開始から6か月で終了し、終了時はアカウントと関連プロジェクトが停止される。公式FAQは、クレジット対象外サービスの利用や残高を超える利用について課金される場合も説明しているため、「期限・残高到達後は常に無課金で自動停止」とは言えない。Paid planへの自動切替条件もあるため、利用前に公式条件を確認すること。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137383798044336462"
+      ],
+      "fetched_at": "2026-12-28T15:02:18Z",
+      "path": "links/link-service/aws.amazon.com-aws-free-tier.md",
+      "summary": "AWSの新規顧客が、Free Tierのクレジットや無料利用枠を使ってAWSサービスを試すための公式案内。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Accessibility Insights for Windows",
       "genre": "link-service",
       "url": "https://accessibilityinsights.io/docs/windows/overview/",
@@ -230561,6 +230731,28 @@
         "documents",
         "web-ui",
         "web-tools"
+      ]
+    },
+    {
+      "name": "JSON Formatter",
+      "genre": "link-service",
+      "url": "https://jsonformatter.org/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは無料で利用できると記載。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Arina_sharmi/status/2125474211150135702"
+      ],
+      "fetched_at": "2026-12-28T14:58:31Z",
+      "path": "links/link-service/jsonformatter.org-json-formatter.md",
+      "summary": "JSONを見やすく整形し、検証・閲覧・編集するためのオンラインツール。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -246899,6 +247091,41 @@
         "mcp-server",
         "tts-audio",
         "development"
+      ]
+    },
+    {
+      "name": "chatmcp-open",
+      "genre": "mcp-server",
+      "url": "https://github.com/Agilia-srl/chatmcp-open",
+      "repo": "Agilia-srl/chatmcp-open",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 75,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張に基づく登録で、独立した動作検証は未実施。ChatGPTとの接続はREADMEで未試験とされている。Meta料金に関する記載はREADME記載の情報であり、Meta公式料金資料との照合は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137530014841409754"
+      ],
+      "fetched_at": "2026-12-28T15:14:08.416080+00:00",
+      "path": "entries/mcp-server/agilia-srl-chatmcp-open.md",
+      "summary": "Meta公式WhatsApp Business PlatformのCloud APIを通じて、MCP対応エージェントからWhatsApp Businessの会話を扱うサーバーです。READMEには、番号・会話一覧、会話の読み込み、メッセージ検索、メディア取得、送信状況確認、既読化、テンプレートの一覧・取得・作成・削除が",
+      "purposes": [
+        "mcp-server",
+        "agent"
       ]
     },
     {
@@ -347799,6 +348026,43 @@
       ]
     },
     {
+      "name": "ruviz",
+      "genre": "other",
+      "url": "https://github.com/Ameyanagi/ruviz",
+      "repo": "Ameyanagi/ruviz",
+      "license": "unknown",
+      "stars": 77,
+      "language": "Rust",
+      "created": "2025-09-07",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 186224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137533214868774986"
+      ],
+      "fetched_at": "2026-12-28T15:13:57.517310+00:00",
+      "path": "entries/other/ameyanagi-ruviz.md",
+      "summary": "Rustで2D・3Dの科学・技術図表を作成できる。READMEでは、30種類のプロット形式（3d feature有効時は34種類）、PNG・SVG・PDFへの出力、Typst数式、国際文字の描画、アニメーション、PythonおよびWebAssemblyバインディングを紹介している。PDF出力にはpdf feature、",
+      "purposes": [
+        "3d-motion",
+        "documents",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "Emby Companion",
       "genre": "other",
       "url": "https://github.com/ffinly/emby-companion",
@@ -351656,6 +351920,40 @@
         "mcp-server",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "react-native-menus",
+      "genre": "other",
+      "url": "https://github.com/sbaiahmed1/react-native-menus",
+      "repo": "sbaiahmed1/react-native-menus",
+      "license": "MIT",
+      "stars": 36,
+      "language": "TypeScript",
+      "created": "2025-10-13",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 87,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 14984,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はv1.0.0の説明だが、添付READMEには現行ブランチの未リリース機能が含まれると明記されている。v1.0.0固有の仕様として扱わず、対象版の詳細は不明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137541918628130938"
+      ],
+      "fetched_at": "2026-12-28T15:12:56.051777+00:00",
+      "path": "entries/other/sbaiahmed1-react-native-menus.md",
+      "summary": "READMEによると、MenuViewと型付きメニュー項目を使い、iOS・Android・Webでメニューを定義できます。選択状態をReact側で管理する複数選択、サブメニュー、検索、非同期項目などを説明しています。Webではキーボード操作や制御された選択にも対応すると記載されています。",
+      "purposes": [
+        "system"
       ]
     },
     {
@@ -356309,6 +356607,40 @@
       ]
     },
     {
+      "name": "Jade",
+      "genre": "other",
+      "url": "https://github.com/s-orita-dev/jade-md",
+      "repo": "s-orita-dev/jade-md",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Rust",
+      "created": "2026-12-06",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 42704,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137499633920385113"
+      ],
+      "fetched_at": "2026-12-28T15:05:46.227193+00:00",
+      "path": "entries/other/s-orita-dev-jade-md.md",
+      "summary": "開いたフォルダ内のMarkdownファイルをノートとして直接扱う。ライブプレビュー、全文検索（タグ・タイトル・コード・ステータス・正規表現）、ノート間リンクとバックリンク、タグ、ステータスを備える。変数テンプレート付きコピー、パスワード等のマスキング、複数カーソル、分割表示、HTML/PDF出力、印刷にも対応するとRE",
+      "purposes": [
+        "rag",
+        "documents",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Malina",
       "genre": "other",
       "url": "https://github.com/aablinov/malina",
@@ -358470,6 +358802,40 @@
       ]
     },
     {
+      "name": "pod/neha（Neha Sharmaのポートフォリオ）",
+      "genre": "other",
+      "url": "https://github.com/NehaSama4833/NehaSama4833.github.io",
+      "repo": "NehaSama4833/NehaSama4833.github.io",
+      "license": "unknown",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-12-19",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 34082,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の105万パラメーター、重み1.2 MB、CPUでの学習・応答時間、1,145件の評価結果、拒否率96%は添付READMEで確認できず、未検証。READMEはNyxのモデル詳細ページとして案内するが、リンク先の内容は今回確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137489054480670976"
+      ],
+      "fetched_at": "2026-12-28T15:16:39.694421+00:00",
+      "path": "entries/other/nehasama4833-nehasama4833.github.io.md",
+      "summary": "ポートフォリオサイトに、質問に答えたり求人票を確認したりするNyxを搭載。READMEによるとNyxはブラウザー内で動作する小型言語モデルを使う。",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "ship-gen",
       "genre": "other",
       "url": "https://github.com/pradvan/ship-gen",
@@ -359538,6 +359904,40 @@
       ]
     },
     {
+      "name": "ZipSR-MLX",
+      "genre": "other",
+      "url": "https://github.com/a2o-labs/zipsr-mlx",
+      "repo": "a2o-labs/zipsr-mlx",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のv0.2.0に関する性能値は、提示されたREADME中の異なる条件・版の数値と同一条件で照合できないため、投稿者の報告として扱う。README記載のベンチマークも独立検証済みとは扱わない。",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1390,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 51,
+      "commits_90d": 51,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137502953850482943"
+      ],
+      "fetched_at": "2026-12-28T15:15:39.289710+00:00",
+      "path": "entries/other/a2o-labs-zipsr-mlx.md",
+      "summary": "Apple Silicon上のMLXで使う、確率的丸めを用いるBF16と4-bit block-128 NF4/Dyn4 AdamW、およびINT8-RTN・UE8M0を使うZipSRMuonを提供する。READMEは2D/3D/4D trunkの永続フットプリントを3.0625 B/parameterと説明し、大規模",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "borg_nlp",
       "genre": "other",
       "url": "https://github.com/racai-ai/borg-nlp",
@@ -359777,6 +360177,74 @@
       "purposes": [
         "3d-motion",
         "robotics"
+      ]
+    },
+    {
+      "name": "ApplyZen",
+      "genre": "other",
+      "url": "https://github.com/Jyndr/ApplyZen",
+      "repo": "Jyndr/ApplyZen",
+      "license": "MIT",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 11416,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは1.0.0 betaについて、検出・文脈理解・検索・AI回答品質・全体精度に大幅な改善が必要と説明しています。入力や添付ファイルを送信前に確認してください。プロフィールとAPIキーはブラウザープロファイル内に保存されますが、パスワード暗号化はなく、入力後はウェブサイトが値やファイルを読めるとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137553173829366113"
+      ],
+      "fetched_at": "2026-12-28T15:12:08.219650+00:00",
+      "path": "entries/other/jyndr-applyzen.md",
+      "summary": "PDF・DOCX・TXTの履歴書を取り込み、抽出内容を確認・編集できます。元ファイルを保持し、対応するサイトでは添付できます。確認済みプロフィールや承認済み回答を認識済みフォームへ入力し、AIプロバイダーに残りの質問の草案作成を依頼できます。AI回答の自動入力を無効にすると、挿入前に草案を確認できます。",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
+      "name": "Apricus Engine",
+      "genre": "other",
+      "url": "https://github.com/hey-arofia/apricus-engine",
+      "repo": "hey-arofia/apricus-engine",
+      "license": "MPL-2.0",
+      "stars": 2,
+      "language": "Rust",
+      "created": "2026-12-25",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 4,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はv0.3.0と説明するが、添付READMEはv0.4.0。READMEによるとレイアウト系はテストされている一方、描画系へ未接続であり、日常的なウェブ閲覧には使えない段階。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137495689278144548"
+      ],
+      "fetched_at": "2026-12-28T15:16:08.443351+00:00",
+      "path": "entries/other/hey-arofia-apricus-engine.md",
+      "summary": "READMEによると、Arena-backed DOM、WHATWG HTML5 tokenizerとtree builder、CSS tokenizer/parser・selector matching・cascade・computed styles、layout tree構築とボックスモデル計算を備える。Rayon",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -389116,6 +389584,40 @@
       ]
     },
     {
+      "name": "Bayan",
+      "genre": "tts-audio",
+      "url": "https://github.com/Amawawdeh/bayan-arabic-tts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者報告の評価は合成前の音素計画を対象とし、母語話者による音声評価は未実施。隣接文の手掛かりが必要な曖昧語ペアでは16組中1組のみ両方正解とREADMEに記載。実用上の再現性は独立確認していない。",
+      "repo": "Amawawdeh/bayan-arabic-tts",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2178,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137496661194580268"
+      ],
+      "fetched_at": "2026-12-28T15:16:11.649928+00:00",
+      "path": "entries/tts-audio/amawawdeh-bayan-arabic-tts.md",
+      "summary": "無母音記号のアラビア語テキストについて、複数の候補読みと文脈を組み合わせて母音を選び、合成音声で読み上げるローカル実験ツール。READMEによると、現状は現代標準アラビア語向けで、朗誦やタジュウィード用途には不適。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "type": "repo",
       "repo": "kgmkm/muse-irodori-voice",
       "name": "muse-irodori-voice — CPUで固有音声を作るIrodoriキット",
@@ -411723,6 +412225,42 @@
         "video-gen",
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "GPT TimeBack ChronoDesk",
+      "genre": "video-gen",
+      "url": "https://github.com/VictorSimon1/gpt-timeback-chronodesk",
+      "repo": "VictorSimon1/gpt-timeback-chronodesk",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 44909,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順は独立した実行検証を行っていない。Linux/Windowsでは中国語対応フォントの設定が必要。MITはコードに適用され、素材やブランド表示などはNOTICE.mdの別条件を確認する必要がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137484147266568330"
+      ],
+      "fetched_at": "2026-12-28T15:16:58.618188+00:00",
+      "path": "entries/video-gen/victorsimon1-gpt-timeback-chronodesk.md",
+      "summary": "Markdownの表でチャット、AIの返信、ファイル、マウス・キーボード操作、配楽、効果音、台詞を秒単位のタイムラインにまとめ、デスクトップ劇の動画を生成する。画面はXP、Windows 7/10/11とChatGPT、Claude、Geminiの構成を設定でき、READMEでは出力を1280×720、30fps、SR",
+      "purposes": [
+        "video-gen",
+        "assistant",
+        "system"
       ]
     },
     {
