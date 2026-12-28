@@ -1,5 +1,5 @@
 {
-  "count": 12894,
+  "count": 12915,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23034,6 +23034,41 @@
       "fetched_at": "2026-12-23T06:34:01.696632+00:00",
       "path": "entries/3d-motion/sprited-ai-sprute.md",
       "summary": "公式READMEによると、テキストプロンプトまたはキャラクター画像からキャラクターを生成し、8方向の画像とidle・walk・runなどのアニメーションを作成するCLIです。任意のGLBモーションを指定する手順も掲載されています。生成物は方向画像のPNG/WebPや、8方向を横並びにしたアニメーションWebPです。これ",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
+      "name": "BYOMocap",
+      "genre": "3d-motion",
+      "url": "https://github.com/aigengame/BYOMocap",
+      "repo": "aigengame/BYOMocap",
+      "license": "MIT",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-26",
+      "forks": 4,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 57062,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の処理時間、VRAM、精度指標などは作者による実行報告。独立した再現確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131018422255554886"
+      ],
+      "fetched_at": "2026-12-28T01:00:56.171622+00:00",
+      "path": "entries/3d-motion/aigengame-byomocap.md",
+      "summary": "生成動画または実写の人物動画から3Dモーションを抽出し、ゲームキャラクターにリターゲットしてglTF 2.0アニメーションを出力する。READMEはComfyUIのノードグラフと宣言型CLIの2つの実行方式を案内し、FBX/Mixamo向けリターゲッターも記載している。README記載の8 GB RTX 4060 La",
       "purposes": [
         "3d-motion",
         "animation"
@@ -63113,6 +63148,36 @@
       ]
     },
     {
+      "name": "Agent-Venus-125BA6B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+      "model": "inclusionAI/Agent-Venus-125BA6B",
+      "license": "other",
+      "downloads": 3566,
+      "likes": 162,
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "能力・安全性・効率のベンチマーク値は配布者掲載の結果であり、独立検証は未確認。公式例はBF16・4 GPU・256Kコンテキスト設定を示すが、別環境での必要メモリや実用性能は未確認。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kusurichan_/status/2137168110495142128"
+      ],
+      "fetched_at": "2026-12-28T01:03:55.310473+00:00",
+      "path": "models/agent-framework/inclusionai-agent-venus-125ba6b.md",
+      "summary": "公式モデルカードでは、ツール利用、ファイル操作、ブラウザー操作、デスクトップアプリ操作を想定したマルチモーダルMoEエージェントと説明されている。画像とテキストを入力するTransformers例、およびツール呼び出し・CUA向けの設定例も掲載。能力や安全性の数値は配布者が示したベンチマーク結果であり、独立した再現確認",
+      "purposes": [
+        "agent-framework",
+        "eval",
+        "vision",
+        "model-design"
+      ]
+    },
+    {
       "name": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
       "genre": "agent-framework",
       "url": "https://microsoft.github.io/DKI_LLM/boxbox/",
@@ -72632,6 +72697,27 @@
       ]
     },
     {
+      "name": "Blender to Three.js and Back: 10 Tips for a Better Workflow",
+      "genre": "article",
+      "url": "https://tympanus.net/codrops/2026/08/24/blender-to-three-js-and-back-10-tips-for-a-better-workflow/",
+      "published": "2026-08-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載内容はAndrew Woanによる提案・所感を含み、独立した実機検証は確認していない。特に「One Shot Baking」は記事公開時点で開発中と記載されている。Blender 5.2+ LTSのMeshopt圧縮に関する説明は、記事本文では画像見出し以外の詳細を確認できず、具体的な設定手順は不明。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mehmetkirlangc/status/2125177466142728505"
+      ],
+      "fetched_at": "2026-12-28T01:00:51.953980+00:00",
+      "path": "articles/2026-08-24-author-blender-to-three.js-and-back-10-tips-for-a-better-workflow.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blender アドオン Dynamic Fire、火元と広がり方を決めてメッシュを燃やす手順と調整項目",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/dynamic-fire-and-smoke-for-blender-simulation-addon",
@@ -73991,6 +74077,27 @@
       "path": "articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15486",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能向上や細部形状の復元は論文著者らの実験報告に基づく。独立した再現確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131041265357660210"
+      ],
+      "fetched_at": "2026-12-28T01:03:02.942988+00:00",
+      "path": "articles/2026-12-09-author-crossbow-efficient-cross-gated-4d-representation-refinement-built-on-frozen-weig.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -77069,6 +77176,27 @@
       ]
     },
     {
+      "name": "Cloudflare Workers AI 料金・無料枠",
+      "genre": "article",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「毎日10,000 Neurons」は公式記載と一致するが、公式ページでは上限は毎日00:00 UTCにリセットとされており、投稿の「北京時間8時」とは異なる。95枚・214分・687回という換算値は公式料金ページで確認できず、モデル別の入力条件や実際の消費量に依存するため未確認。Museとの接続・操作手順もこのページの対象外。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xuliang198241/status/2137322637458014675"
+      ],
+      "fetched_at": "2026-12-28T00:56:57.967412+00:00",
+      "path": "articles/2026-12-23-author-cloudflare-workers-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Cloudflare開発者ドキュメントをAIエージェント向けに読む方法",
       "author": "Cloudflare",
       "url": "https://blog.cloudflare.com/agent-readiness/",
@@ -79789,6 +79917,48 @@
       "path": "articles/2026-08-01-author-dexmani-human-derived-manipulability-guidance-for-dexterous-rotation.md",
       "purposes": [
         "robotics"
+      ]
+    },
+    {
+      "name": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15485",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードとDistract3Dデータセットはプロジェクトページで「soon」と記載。現時点で公開配布や第三者による再現性は確認していない。性能値は著者らの報告。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131033697956626851"
+      ],
+      "fetched_at": "2026-12-28T01:03:23.063375+00:00",
+      "path": "articles/2026-12-09-author-diff3r-distractor-free-feed-forward-3d-reconstruction-via-cross-view-feature-com.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "DiFF3R：複数視点の特徴補完による一時的な遮蔽物を除いた3D再構成",
+      "genre": "article",
+      "url": "https://cvlab-kaist.github.io/DiFF3R/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードとDistract3Dデータセットはプロジェクトページで「soon」とされ、一般利用者が同じ条件で実行・再現できるかは未確認。速度・精度の数値は著者らのページ上の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131033697956626851"
+      ],
+      "fetched_at": "2026-12-28T01:03:19.187462+00:00",
+      "path": "articles/2026-12-09-author-diff3r-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -90584,6 +90754,27 @@
       ]
     },
     {
+      "name": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
+      "genre": "article",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html?guccounter=1",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SpaceXの2027年チップ購入額やNemotron 4 Superの公開時期などは、記事内でも報道ベースまたは予定として記載されており、確定した実績とは限りません。記事の投資・事業見通しは著者の分析です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/niccolox/status/2137326977212399727"
+      ],
+      "fetched_at": "2026-12-28T00:53:56.400788+00:00",
+      "path": "articles/2026-12-27-author-jensen-huang-nvidia-is-going-to-be-a-frontier-ai-model-company.-its-reported-big-e83d0b5bd6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Jetpack Compose for XR 1.0.0-beta02 リリースノート",
       "genre": "article",
       "url": "https://developer.android.com/jetpack/androidx/releases/xr-compose?hl=ja#1.0.0-beta02",
@@ -101368,6 +101559,27 @@
       ]
     },
     {
+      "name": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "genre": "article",
+      "url": "https://program2video.github.io/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページは今回の取得環境から開けず、対話エディタの挙動は独立確認できていない。論文はコードとベンチマークを採択後に公開すると記載している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131048799803982011"
+      ],
+      "fetched_at": "2026-12-28T00:55:35.162375+00:00",
+      "path": "articles/2026-12-08-author-program2video-visual-programs-as-a-unified-vocabulary-for-controllable-video-gen-e54f85a2edaa7b46.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.33947",
@@ -111572,6 +111784,28 @@
       "purposes": [
         "vision",
         "model-design"
+      ]
+    },
+    {
+      "name": "WePM: Hierarchical Conflict Reconciliation for Unified MLLMs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27365",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中の性能・メモリ比較と、投稿者が述べるM5 Macでのデモは著者側の報告であり、独立した実測ではない。GitHub READMEではApache 2.0はコードのライセンスとされ、重みの条件は各Hugging Faceモデルリポジトリを参照するよう記載されているため、投稿文の「weights and code」双方Apache 2.0という条件は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2125152448218034505"
+      ],
+      "fetched_at": "2026-12-28T00:54:06.346808+00:00",
+      "path": "articles/2026-11-20-author-wepm-hierarchical-conflict-reconciliation-for-unified-mllms.md",
+      "purposes": [
+        "vision",
+        "writing"
       ]
     },
     {
@@ -130731,6 +130965,41 @@
       ]
     },
     {
+      "name": "LinkedIn Marketing Skills for Claude Code and Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "repo": "sergebulaev/linkedin-skills",
+      "license": "MIT",
+      "stars": 8076,
+      "language": "Python",
+      "created": "2026-04-14",
+      "updated": "2026-12-23",
+      "forks": 1152,
+      "open_issues": 26,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 50,
+      "size_kb": 2314,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の効果、アルゴリズム評価、AI検出器への反応に関する記述はREADME上の作者の説明で、独立した効果検証は確認していません。OpenClaw用手順には投稿操作に使うとされるクライアントの説明がありますが、その動作や安全性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/divid_lu49394/status/2137324800087622047"
+      ],
+      "fetched_at": "2026-12-28T00:59:03.035709+00:00",
+      "path": "entries/coding-agent/sergebulaev-linkedin-skills.md",
+      "summary": "READMEによると、LinkedIn向けに投稿、コメント、返信の下書き、投稿文の監査、文章の書き換え、コンテンツ計画、プロフィール改善などを支援する12個のスキルを収録。下書きを提示し、公開前に利用者の承認を待つ設計と説明されています。これらの機能と効果は作者の説明であり、独立検証は未確認です。",
+      "purposes": [
+        "coding-agent",
+        "business"
+      ]
+    },
+    {
       "name": "Copilot for Obsidian",
       "genre": "coding-agent",
       "url": "https://github.com/logancyang/obsidian-copilot",
@@ -137679,6 +137948,41 @@
       "summary": "保存したプロジェクトのルールやレビュー由来のガイダンスを、根拠と現在のコードに照らして確認し、Claude CodeやCodexのセッション開始時・プロンプト時・ツール使用時などに提示する。コードの呼び出し元を調べる mex graph callers や、古くなったガイダンスを確認する mex check もREAD",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "AetherViz Master",
+      "genre": "coding-agent",
+      "url": "https://github.com/andyhuo520/aetherviz-master",
+      "repo": "andyhuo520/aetherviz-master",
+      "license": "MIT",
+      "stars": 1819,
+      "language": "unknown",
+      "created": "2026-02-22",
+      "updated": "2026-04-20",
+      "forks": 295,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 234,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131024383829586092"
+      ],
+      "fetched_at": "2026-12-28T00:52:18.401682+00:00",
+      "path": "entries/coding-agent/andyhuo520-aetherviz-master.md",
+      "summary": "READMEでは、入力したテーマからインタラクティブな教育用HTMLを生成し、Three.jsの3D表示とSVGの2D図表を組み合わせる機能を説明している。学科やキーワードに応じた描画方式の選択、再生・一時停止・ステップ操作、速度調整なども記載されている。これらはREADMEに記載された機能で、生成物の品質や動作を独立",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "web-ui",
+        "learning"
       ]
     },
     {
@@ -148831,6 +149135,41 @@
       "purposes": [
         "coding-agent",
         "animation"
+      ]
+    },
+    {
+      "name": "javdb-cli",
+      "genre": "coding-agent",
+      "url": "https://github.com/FlanChanXwO/javdb-cli",
+      "repo": "FlanChanXwO/javdb-cli",
+      "license": "MIT",
+      "stars": 242,
+      "language": "Go",
+      "created": "2026-07-18",
+      "updated": "2026-12-16",
+      "forks": 34,
+      "open_issues": 1,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 2549,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JavDB検索・画像検索・プレビュー確認などの機能説明は作者による記述。実利用での動作や再現性は未確認。READMEだけではログイン条件や各機能の利用条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2131021615576326211"
+      ],
+      "fetched_at": "2026-12-28T00:53:19.122066+00:00",
+      "path": "entries/coding-agent/flanchanxwo-javdb-cli.md",
+      "summary": "JavDB向けの非公式CLIとGo SDK。READMEでは、作品番号または画像での検索、プレビュー確認、ライブラリ管理、検索結果をコマンドやスクリプト、AIエージェントへ渡す用途を説明している。Agent Skillも案内されている。機能説明は作者による記述で、実動作は未確認。",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -169092,6 +169431,35 @@
       ]
     },
     {
+      "name": "Nanbeige4.3-3B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "model": "Nanbeige/Nanbeige4.3-3B",
+      "license": "apache-2.0",
+      "downloads": 30255,
+      "likes": 1841,
+      "created": "2026-12-08",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるRedmi K70での21.56 tok/s、Adreno 740向け再配置、KV修正、Androidアプリ、出力の逐字バイト一致は、確認した公式モデル資料に記載がなく独立確認もできていない。公式READMEの標準実行例はTransformers、SGLang、vLLM向けで、当該端末向け実装条件は不明。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mingzi206/status/2131021307039170849"
+      ],
+      "fetched_at": "2026-12-28T00:54:51.999114+00:00",
+      "path": "models/coding-agent/nanbeige-nanbeige4.3-3b.md",
+      "summary": "Nanbeige公式資料では、コーディング、ツール利用、オフィス業務、深い調査、推論を扱う3B非埋め込みパラメータのエージェント向けモデルと説明されている。thinkingの有効・無効、複数ターンでのthinking保持、ツール呼び出し形式を設定できる。Transformers、SGLang、vLLMでの実行例がある。",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
@@ -169330,6 +169698,27 @@
       "purposes": [
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "OpenHandsのmicro1買収合意と、交互作用データ共有を条件とするクレジット制度",
+      "genre": "coding-agent",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/micro1-acquires-openhands-coding-agents-data-free-tokens/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式クレジットページは開けたものの、今回の取得結果から申請条件の詳細本文を確認できなかった。記事が挙げるモデル一覧、データの保持期間・機密情報の除去、申請期限・審査条件、クレジット有効期限は独立に確認できていない。記事中の利用者による到着報告やモデル利用報告は独立実測として扱わない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/XY16553/status/2137335217442762925"
+      ],
+      "fetched_at": "2026-12-28T00:49:35.073264+00:00",
+      "path": "articles/2026-12-23-author-openhands-micro1.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -218363,6 +218752,30 @@
       ]
     },
     {
+      "name": "Tinterly: Film & AI Art Filter",
+      "genre": "link-service",
+      "url": "https://apps.apple.com/us/app/tinterly-film-ai-art-filter/id6813559917",
+      "pricing": "freemium",
+      "pricing_detail": "App Store米国ページではアプリ無料、Tinterly Pro Lifetime $0.00、Yearly $29.99、Monthly $4.99。価格は地域・時点で異なる場合がある。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "App Storeの価格・提供内容は地域や時点で異なる場合がある。$0.00表示がいつまで続くかは確認できない。投稿にある「45款滤镜」は現行米国ページの「45 Looks」と一致せず、米国ページでは36種類のfilmと9種類のprint Looksと記載。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/super_builds/status/2137331277338652792"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/apps.apple.com-tinterly-film-ai-art-filter.md",
+      "summary": "iPhone・iPad向けの写真編集アプリ。フィルム／プリント風の見た目の適用と、端末上でのAIアート生成を提供する。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TinyWow",
       "genre": "link-service",
       "url": "https://tinywow.com/",
@@ -218739,6 +219152,28 @@
       "summary": "Web上の動画、音声、写真、GIFを保存するためのサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "dl.new",
+      "genre": "link-service",
+      "url": "https://dl.new/",
+      "pricing": "freemium",
+      "pricing_detail": "無料枠は週あたり約1,000万DeepSeek V4.1 Flashトークン（キャッシュ適用率95.5%を前提）。カード不要。Starterは月額7米ドルなどの有料プランもある。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/super_builds/status/2137331277338652792"
+      ],
+      "fetched_at": "2026-12-28T00:53:21Z",
+      "path": "links/link-service/dl.new-dl.new.md",
+      "summary": "コーディングエージェントから利用できるAIモデルルーター。公式サイトは、エージェントとモデルへの接続をひとつのキーで提供すると説明している。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -250159,6 +250594,33 @@
       ]
     },
     {
+      "name": "Nanbeige4.3-3B-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+      "model": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 317343,
+      "likes": 507,
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Redmi K70上の速度、Adreno 740向け独自ランタイム、帯域値、出力一致、Androidアプリの実装・サイズは配布元資料では確認できず、投稿者の報告。実用・再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mingzi206/status/2131021307039170849"
+      ],
+      "fetched_at": "2026-12-28T00:54:57.339381+00:00",
+      "path": "models/model-serving/nanbeige-nanbeige4.3-3b-gguf.md",
+      "summary": "Nanbeige4.3-3BのGGUF量子化重みをローカル推論で利用できる。配布元はOllama、llama.cpp、LM Studioでの利用を案内し、llama.cppではCLI実行とOpenAI互換サーバー起動の例も掲載している。",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "NemoChonk Nano 95B A7B Preview GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
@@ -253072,6 +253534,36 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "model": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布者が記載したベンチマーク結果で、独立した再現確認はしていない。投稿の「35B architecture with just 3B active parameters」はベース名の35B-A3B表記と整合するが、カード上のモデルサイズ表示は57B parametersのため、総パラメータ数と有効パラメータ数の表現には差がある。",
+      "downloads": 170,
+      "likes": 19,
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/27_bishal/status/2137171704061596111"
+      ],
+      "fetched_at": "2026-12-28T01:03:28Z",
+      "path": "models/model-serving/inclusionai-uni-merge-qwen4-35b-a3b-general-10in1.md",
+      "summary": "配布者は、コーディング、数学・推論、視覚理解、エージェント関連を含む複数分野の能力を1つのチェックポイントに統合したと説明している。モデルカードには22ベンチマークの比較表が掲載されている。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "agent",
+        "eval"
       ]
     },
     {
@@ -343865,6 +344357,34 @@
       ]
     },
     {
+      "name": "Huihui-Qwen4-35B-A3B-abliterated",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+      "model": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+      "license": "apache-2.0",
+      "downloads": 9210,
+      "likes": 259,
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は拒否応答の低減を目的・効果として説明しているが、独立した評価結果は確認できていない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/support_huihui/status/2131013793241288956"
+      ],
+      "fetched_at": "2026-12-28T01:01:24.692064+00:00",
+      "path": "models/other/huihui-ai-huihui-qwen4-35b-a3b-abliterated.md",
+      "summary": "Qwen/Qwen4-35B-A3Bをベースに、作者がabliterationによる拒否応答の低減を目的として作成したモデル。作者によると、公開モデル本体では0-indexedのレイヤー3〜31を処理している。Transformersなどでモデルを利用する例がモデルカードに掲載されている。",
+      "purposes": [
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated",
       "genre": "other",
       "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated",
@@ -393444,6 +393964,27 @@
       "purposes": [
         "video-gen",
         "training"
+      ]
+    },
+    {
+      "name": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2612.13678",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードとベンチマークは採択後に公開予定と記載。実装を用いた独立検証や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131048799803982011"
+      ],
+      "fetched_at": "2026-12-28T00:55:41.219237+00:00",
+      "path": "articles/2026-12-08-author-program2video-visual-programs-as-a-unified-vocabulary-for-controllable-video-gen.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
