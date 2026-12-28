@@ -1,5 +1,5 @@
 {
-  "count": 13172,
+  "count": 13199,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15046,6 +15046,41 @@
       ]
     },
     {
+      "name": "FormFrame",
+      "genre": "3d-motion",
+      "url": "https://github.com/sungkue/FormFrame",
+      "repo": "sungkue/FormFrame",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はJSON interfaceの操作数を40としているが、公式READMEは42 commandsと記載している。 投稿は40操作としていますが、確認したREADMEは42 commandsと記載しています。投稿にある「VRAM 0 bytes」「popping と center of mass drift の検出」「executable patches」はREADMEで確認できません。READMEはCPUレンダラーのbit-identicalな出力を説明していますが、独立した実機検証は未実施です。",
+      "stars": 224,
+      "forks": 20,
+      "open_issues": 106,
+      "size_kb": 61881,
+      "language": "Rust",
+      "created": "2026-12-03",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130882703566553466"
+      ],
+      "fetched_at": "2026-12-28T04:48:10.261023+00:00",
+      "path": "entries/3d-motion/sungkue-formframe.md",
+      "summary": "READMEによると、FormFrameはスクリプトからGLBを作るモデリング、humanoid・quadruped・custom向けの自動リギング、モーション編集、動画モーションキャプチャ、JSONジョブによるレンダリングや編集を提供します。例では make-model でモデルを作成し、shot でレンダリングしま",
+      "purposes": [
+        "3d-motion",
+        "robotics"
+      ]
+    },
+    {
       "name": "charbaby",
       "genre": "3d-motion",
       "url": "https://github.com/directed-games/charbaby",
@@ -19166,6 +19201,40 @@
       ]
     },
     {
+      "name": "Dolly",
+      "genre": "3d-motion",
+      "url": "https://github.com/0xBreadguy/dolly",
+      "repo": "0xBreadguy/dolly",
+      "license": "MIT",
+      "stars": 77,
+      "language": "Zig",
+      "created": "2026-12-06",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 7,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 10633,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は作者の説明であり、実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2130900592877088806"
+      ],
+      "fetched_at": "2026-12-28T04:40:07.450636+00:00",
+      "path": "entries/3d-motion/0xbreadguy-dolly.md",
+      "summary": "アプリのスクリーンショットや短い画面録画を仮想ディスプレイに配置し、マクロ撮影風の静止画・映像を制作する。READMEでは、浅い被写界深度、RGB LCD/OLEDサブピクセル、ガラスの光沢、ブルーム、カメラに同期するサウンドを挙げている。ネイティブのStudioで手動編集するほか、CLIでレンダリングし、MCP経由で",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Estilo Zelva — animacao-cel-3d",
       "genre": "3d-motion",
       "url": "https://github.com/99phx/estilo-zelva",
@@ -20662,6 +20731,41 @@
         "animation",
         "assets",
         "development"
+      ]
+    },
+    {
+      "name": "InfiniDream",
+      "genre": "3d-motion",
+      "url": "https://github.com/yichuanH/InfiniDream",
+      "repo": "yichuanH/InfiniDream",
+      "license": "BSD-3-Clause",
+      "stars": 54,
+      "language": "Python",
+      "created": "2026-10-15",
+      "updated": "2026-10-23",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 56294,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行条件はLinux＋NVIDIA GPU（RTX 4090でテスト）、Python 3.11、Infinigen v1.19.0と独自パッチ、Claude APIキー等を含む。再現性や別環境での動作は独立確認していない。README本文は提示範囲がOptions summaryの途中で終わっており、後続の記述は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130912903100330329"
+      ],
+      "fetched_at": "2026-12-28T04:41:09.334267+00:00",
+      "path": "entries/3d-motion/yichuanh-infinidream.md",
+      "summary": "単一のテキスト指示から手続き型コードを編集し、3Dシーンを生成するパイプライン。READMEによると、オブジェクトを順次計画・生成・配置し、シードを変えて別の世界を生成できる。生成動画・静止画・編集計画・アセットコードを出力する。これらの機能説明はリポジトリ作者による記述で、独立した動作検証ではない。",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -37694,6 +37798,41 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Novu",
+      "genre": "agent-framework",
+      "url": "https://github.com/novuhq/novu",
+      "repo": "novuhq/novu",
+      "license": "unknown",
+      "stars": 40549,
+      "language": "TypeScript",
+      "created": "2021-08-26",
+      "updated": "2026-12-27",
+      "forks": 4607,
+      "open_issues": 97,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 554313,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリAPIでライセンスを確認できず、READMEにもライセンス条件の記載がありません。利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2125233088275820811"
+      ],
+      "fetched_at": "2026-12-28T04:30:06.905556+00:00",
+      "path": "entries/agent-framework/novuhq-novu.md",
+      "summary": "製品や既存のエージェントを、Inbox/In-App、Email、SMS、Push、Chat、Slack、Microsoft Teams、Telegram、WhatsAppなどの通信チャネルにつなぐAPIと会話モデルを提供するとREADMEで説明されています。製品向けには通知ワークフロー、条件分岐、ダイジェスト、埋め込",
+      "purposes": [
+        "agent-framework",
+        "language"
       ]
     },
     {
@@ -63872,6 +64011,25 @@
       ]
     },
     {
+      "name": "BANK OF AI SKILLS Introduction",
+      "genre": "agent-framework",
+      "url": "https://docs.bankofai.io/McpServer-Skills/SKILLS/Intro/",
+      "published": "2026-04-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2130898473436278952"
+      ],
+      "fetched_at": "2026-12-28T04:36:49.167127+00:00",
+      "path": "articles/2026-04-15-author-bank-of-ai-skills-introduction.md",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
       "genre": "agent-framework",
       "url": "https://microsoft.github.io/DKI_LLM/boxbox/",
@@ -66905,6 +67063,27 @@
       "purposes": [
         "agent",
         "security"
+      ]
+    },
+    {
+      "name": "A year of the Claw",
+      "genre": "article",
+      "url": "https://openclaw.ai/blog/a-year-of-the-claw",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "共同セッションによる開発速度向上、利用規模、監査評価などは記事内の著者側の説明であり、独立した実測・検証として確認していない。記載された共同作業フローの実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2125279609478648291"
+      ],
+      "fetched_at": "2026-12-28T04:40:23.092508+00:00",
+      "path": "articles/2026-11-24-author-a-year-of-the-claw.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -71051,6 +71230,27 @@
       "purposes": [
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.10420",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と性能は論文著者の報告。独立した実機での動作確認や再現性は未確認。論文記載の前提は単一の較正画像、可視部・遮蔽物マスク、相手部品の完全なメッシュ形状など。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130890251178836158"
+      ],
+      "fetched_at": "2026-12-28T04:46:12.625916+00:00",
+      "path": "articles/2026-12-07-author-amodalmate-amodal-3d-completion-for-assembly-via-mating-guided-interface-repair.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -75990,6 +76190,50 @@
       ]
     },
     {
+      "name": "CVE-2026-160189：Apinizer API Gatewayの署名検証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160189",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録は2027.01.02より前を影響対象としているが、修正版の明示や修正手順は確認できていない。参照されたトルコの政府機関ページは本文を取得できず、独立した内容確認は未実施。悪用状況もこの記録からは確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:21:47.284163+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-160189-apinizer-api-gateway-bdbc62bec4.md",
+      "purposes": [
+        "security",
+        "integration"
+      ]
+    },
+    {
+      "name": "CVE-2026-160190：Apinizer API Gatewayの認証欠如",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160190",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力投稿のCVSS v3.1評価は9.8ですが、CVEレコードのTR-CERT評価は9.4です。記事ではCVEレコードの値を採用してください。CVEレコードに具体的な修正手順や修正版の記載は確認できません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:21:10.539624+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-160190-apinizer-api-gateway-b18a51b522.md",
+      "purposes": [
+        "security",
+        "integration"
+      ]
+    },
+    {
       "name": "CVE-2026-160417: xmlseclibs の空HMAC鍵による署名検証不備",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-160417",
@@ -76006,6 +76250,27 @@
       ],
       "fetched_at": "2026-12-28T04:14:04.290773+00:00",
       "path": "articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-55802: MinIO AIStor の複数 OIDC プロバイダー間の issuer 検証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-55802",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力された投稿本文は UI-TARS、MongoDB Ops Manager、Volumio など別の脆弱性を扱っており、指定されたCVE-2026-55802の内容とは一致しない。本文の記述を本候補の説明として流用しないこと。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:21:40.672643+00:00",
+      "path": "articles/2026-12-27-author-cve-2026-55802-minio-aistor-oidc-issuer-9aeaf07f34.md",
       "purposes": [
         "security"
       ]
@@ -77064,6 +77329,28 @@
       "path": "articles/2026-12-26-author-claude-code-c2890c0413.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude Codeの.envシークレット露出をハニートークンとフックで調べた小規模実験",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2130904044197540320",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の報告による小規模実験（10タスク、20回の実行）で、一般的なClaude Codeの挙動や秘密情報の安全性を証明するものではない。投稿本文にはフックのコードや再現用の完全な手順は掲載されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130904044197540320"
+      ],
+      "fetched_at": "2026-12-28T04:34:53.042012+00:00",
+      "path": "articles/2026-12-09-author-claude-code-.env.md",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -85457,6 +85744,29 @@
       ]
     },
     {
+      "name": "Gemini 4 Neonを使ったQwen4-35B-A3Bのローカル推論速度報告",
+      "genre": "article",
+      "url": "https://x.com/SuzukuStudio/status/2130904866734371182",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Prefill 1000 tok/s、最大Decode 45 tok/sは投稿者の報告で、独立した実測ではない。投稿者は日本語Decodeでは31 tok/s程度、一部Hydrogenフォールバックが発生すると補足している。独自エンジンのソースや再現手順は確認できず、他環境での実用性・再現性は未確認。元投稿の日付は投稿者本人のXページではなく、同投稿を転載したページで確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SuzukuStudio/status/2130904866734371182"
+      ],
+      "fetched_at": "2026-12-28T04:34:45.391827+00:00",
+      "path": "articles/2026-12-10-author-gemini-4-neon-qwen4-35b-a3b.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "assistant"
+      ]
+    },
+    {
       "name": "Gemini Decision 2: A frontier decision model",
       "genre": "article",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -87999,6 +88309,27 @@
       "path": "articles/2026-05-09-author-hairgpt-strand-as-language-autoregressive-modeling-for-realistic-3d-hairstyle-sy.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "HappyWanを480pで生成し、RenoiseのTopazで1080pにアップスケールする手順",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2130903078731919619",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べた30秒動画の600クレジット消費と節約効果は未確認。公式資料はHappyWanの解像度別料金とTopazのアップスケール機能を説明しているが、この投稿の具体的な処理での実用性・再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2130903078731919619"
+      ],
+      "fetched_at": "2026-12-28T04:35:33.773080+00:00",
+      "path": "articles/2026-12-10-author-happywan-480p-renoise-topaz-1080p.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -90644,6 +90975,29 @@
       "path": "articles/2026-12-12-author-infkey-ai-api-price-changes-dec-12-2026.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "InfiniDream — From Finite Code to Infinite Worlds",
+      "genre": "article",
+      "url": "https://yichuanh.github.io/infinidream-page/",
+      "published": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成品質、再現性、記載された比較・評価値は著者ページ上の説明であり、独立検証していない。実行環境の詳細や実用上の再現性はREADME等の別資料に記載されている場合があるが、本候補の記事自体では確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130912903100330329"
+      ],
+      "fetched_at": "2026-12-28T04:40:38.676920+00:00",
+      "path": "articles/2026-10-20-author-infinidream-from-finite-code-to-infinite-worlds.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "vision"
       ]
     },
     {
@@ -96014,6 +96368,28 @@
       ]
     },
     {
+      "name": "Meshy Agent Review | 日本語の指示で3Dミニゲーム「UFO COW CATCHER」を制作",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/meshy-agent-game-review/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はMeshy AIとのタイアップで、制作結果や使いやすさの評価は著者の報告。記載されたゲーム制作工程の再現性や成果は独立検証されていない。記事内の期間限定割引・イベント情報は掲載時点の告知。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ymt3d/status/2137352727491686631"
+      ],
+      "fetched_at": "2026-12-28T04:42:00.798143+00:00",
+      "path": "articles/2026-12-24-author-meshy-agent-review-3d-ufo-cow-catcher.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
+      ]
+    },
+    {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2115534102267093109",
@@ -99254,6 +99630,28 @@
       "path": "articles/2026-12-08-author-nano-banana-3-brings-precise-creative-control-to-your-images.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "Nano Banana 3で作った雨の路地写真をthree.jsで再照明する技術メモ",
+      "genre": "article",
+      "url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された画質差（元画像との0/255、消灯画像との差±1/255）やOpenCVとの位置ずれ比較、Nano Banana編集時の3〜5%の暗化などは投稿者の説明であり、独立実測としては確認していない。three.js公式資料もWebGPURendererは実験的状態で、アプリやシーンにより未対応機能があり得るとしている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KanaWorks_AI/status/2130907191117062567"
+      ],
+      "fetched_at": "2026-12-28T04:28:26.471195+00:00",
+      "path": "articles/2026-12-10-author-nano-banana-3-three.js.md",
+      "purposes": [
+        "image-gen",
+        "3d-motion"
       ]
     },
     {
@@ -109287,6 +109685,27 @@
       ]
     },
     {
+      "name": "TR-26-1820: Apinizer Gateway製品の重大なセキュリティ脆弱性",
+      "genre": "article",
+      "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定された公式詳細ページは本文を取得できず、具体的な緩和策の本文は公式ページ上で直接照合できなかった。公式通知一覧で公開日とタイトルを確認し、技術的な詳細は同通知の内容を掲載する二次資料で確認した。CVE記録は認証回避の脆弱性と対象製品・版を裏付けるが、通知本文の全手順までは独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:21:43.971263+00:00",
+      "path": "articles/2026-12-25-author-tr-26-1820-apinizer-gateway.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "TRON completed Coin Burn of 1 billion TRX",
       "genre": "article",
       "url": "https://medium.com/tron-foundation/tron-completed-coin-burn-of-1-billion-trx-d64e1317a308",
@@ -110991,6 +111410,28 @@
       "path": "articles/2026-12-21-author-the-next-generation-of-game-development.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "The political economy of multi-agent governance",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果はAnthropicが記事内で報告したもの。独立した再現・実用環境での効果は確認していない。特に、正解となる指示をあらかじめ知っていた実験条件や、未知の場面への一般化には限界がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130897810442878996"
+      ],
+      "fetched_at": "2026-12-28T04:39:54.878782+00:00",
+      "path": "articles/2026-12-09-author-the-political-economy-of-multi-agent-governance.md",
+      "purposes": [
+        "agent",
+        "policy"
       ]
     },
     {
@@ -115743,6 +116184,25 @@
       "path": "articles/2026-12-19-author-x-4.md",
       "purposes": [
         "automation",
+        "language"
+      ]
+    },
+    {
+      "name": "You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger",
+      "genre": "article",
+      "url": "https://kohsukeide.github.io/blog/posts/weight-edit-files/",
+      "published": "2026-12-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130923984547889325"
+      ],
+      "fetched_at": "2026-12-28T04:20:55.958404+00:00",
+      "path": "articles/2026-12-01-author-you-can-move-weight-edits-from-a-tiny-llm-to-models-up-to-64-bigger.md",
+      "purposes": [
         "language"
       ]
     },
@@ -136019,6 +136479,41 @@
       ]
     },
     {
+      "name": "AI Engineer Coach",
+      "genre": "coding-agent",
+      "url": "https://github.com/microsoft/AI-Engineering-Coach",
+      "repo": "microsoft/AI-Engineering-Coach",
+      "license": "MIT",
+      "stars": 4484,
+      "language": "TypeScript",
+      "created": "2026-05-06",
+      "updated": "2026-12-23",
+      "forks": 627,
+      "open_issues": 79,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 10790,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるClaude Codeなど個別ツールの対応状況は、確認できたREADME本文では明記されていません。投稿の「データがクラウドへ送信されない」という説明はREADMEにもありますが、独立した実機検証は未実施です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130908117609136463"
+      ],
+      "fetched_at": "2026-12-28T04:28:12.096402+00:00",
+      "path": "entries/coding-agent/microsoft-ai-engineering-coach.md",
+      "summary": "公式READMEによると、ローカルのAIセッションログを読み取り、週次傾向や日別活動、45ルールによる反パターン検出、言語・ワークスペース・モデル・ハーネス別のAI生成コード量、繰り返しプロンプトの検出、コンテキストの健全性確認などを行うダッシュボードです。READMEはデータが端末外へ出ないと説明しています。",
+      "purposes": [
+        "coding-agent",
+        "data"
+      ]
+    },
+    {
       "name": "Expo Skills",
       "genre": "coding-agent",
       "url": "https://github.com/expo/skills",
@@ -139478,6 +139973,40 @@
       "purposes": [
         "coding-agent",
         "animation"
+      ]
+    },
+    {
+      "name": "Co-op Anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/cranebeaker/coop-anything",
+      "repo": "cranebeaker/coop-anything",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能やゲーム内テストの説明はリポジトリ作者による記述で、独立した実機検証は未確認です。具体的な実行条件や全対応ゲームの範囲もREADMEだけでは確定できません。",
+      "stars": 2376,
+      "forks": 330,
+      "open_issues": 236,
+      "size_kb": 7749,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2137352835977417108"
+      ],
+      "fetched_at": "2026-12-28T04:47:41.234483+00:00",
+      "path": "entries/coding-agent/cranebeaker-coop-anything.md",
+      "summary": "READMEでは、AIコーディングエージェントに既存の協力プレイMODの調査・修正をさせたり、未対応ゲーム向けにMODを作らせたりするための手順とスキルを案内しています。協力プレイの同期テスト用ツール群や、ゲームへの導入・Steam経由の接続に関するガイドも掲載されています。これらの機能説明と実績例は作者の記述です。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -193570,6 +194099,40 @@
       ]
     },
     {
+      "name": "Pine Indicators — Truth System & HA Extreme Radar",
+      "genre": "finance-quant",
+      "url": "https://github.com/cash99696/pine-indicators",
+      "repo": "cash99696/pine-indicators",
+      "license": "MIT",
+      "stars": 10,
+      "language": "unknown",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 20,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は10個の古典的取引戦略のPine Script v6ソースとバックテスト成績を紹介するが、対象リポジトリのREADMEはTruth System V5.1とHA Extreme Radar v1.4の2つのインジケーターを説明している。元投稿の戦略数・バックテスト結果はREADMEで確認できない。 元投稿は10個の取引戦略のソースとバックテスト結果を紹介しているが、対象リポジトリのREADMEは2つのインジケーターを説明しており、記載内容が異なる。元投稿の成績や投稿者による追加検証は、このリポジトリの資料から確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_zheergen/status/2137204972601376770"
+      ],
+      "fetched_at": "2026-12-28T04:29:43.833753+00:00",
+      "path": "entries/finance-quant/cash99696-pine-indicators.md",
+      "summary": "READMEでは、Pine Script v6のTradingViewインジケーター2種を案内。Truth System V5.1は価格アクション、SMC、VSAの要素を組み合わせたチャートオーバーレイで、HA Extreme Radar v1.4はRSI・Stochastic・Williams %Rを使うオシレーター",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "AlgoMaschine Kit",
       "genre": "finance-quant",
       "url": "https://github.com/algomaschine/algomaschine-kit",
@@ -194570,6 +195133,41 @@
       "purposes": [
         "finance-quant",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "pine-strategies-backtested",
+      "genre": "finance-quant",
+      "url": "https://github.com/xozxro/pine-strategies-backtested",
+      "repo": "xozxro/pine-strategies-backtested",
+      "license": "MIT",
+      "stars": 2,
+      "language": "unknown",
+      "created": "2026-12-22",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 5228,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の数値は過去データを使った仮想バックテスト結果。対象期間や条件は表ごとに異なり、TradingViewとは結果が異なる場合がある。将来の成績を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_zheergen/status/2137352043333648600"
+      ],
+      "fetched_at": "2026-12-28T04:23:06.352636+00:00",
+      "path": "entries/finance-quant/xozxro-pine-strategies-backtested.md",
+      "summary": "Pine Script v6のストラテジーとインジケーターを提供。READMEにはトレンド追随、平均回帰、ブレイクアウト、カレンダー、出来高・VWAP、モメンタムなどのルール例と、株式・ETF・先物・FX・暗号資産を含むバックテスト研究が記載されている。",
+      "purposes": [
+        "finance-quant",
+        "productivity"
       ]
     },
     {
@@ -205461,6 +206059,33 @@
       "fetched_at": "2026-12-15T08:04:06.340502+00:00",
       "path": "models/image-gen/studioyebisu-ship-it-ben3-safetensors-comfyui.md",
       "summary": "作者のモデルカードでは、ComfyUI上でBEN3の重みを読み込み、画像バッチや動画フレームを処理し、RGBA前景画像または背景合成画像とMASKを出力できると説明されています。FP32とFP16のsafetensorsを収録し、ノードからの自動ダウンロードにも対応するとしています。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "BiRefNet v2 for ComfyUI",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2",
+      "model": "Comfy-Org/BiRefNet-v2",
+      "license": "other",
+      "downloads": 70821,
+      "likes": 39,
+      "created": "2026-12-05",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルページのライセンス表示はdinov3-license。元モデルの公式カードはMITに加えてDINOv3 Licenseの遵守を案内し、商用利用条件への参照もあるため、利用前に対象ウェイトの条件を確認してください。ワークフローのlite版速度・精度の説明は作者側の記述で、独立した実測結果ではありません。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2130903322878263366"
+      ],
+      "fetched_at": "2026-12-28T04:49:10+00:00",
+      "path": "models/image-gen/comfy-org-birefnet-v2.md",
+      "summary": "ComfyUI上で画像の背景除去やマスク生成に使うモデル。公式カードはDIS5K版を細い構造を保つ一般的な切り抜き、lite版を同用途でより小さく速い選択肢、COD版を背景に紛れる対象、HRSOD版を高解像度写真の主対象切り抜き向けと説明している。",
       "purposes": [
         "image-gen"
       ]
@@ -330613,6 +331238,40 @@
       ]
     },
     {
+      "name": "runout",
+      "genre": "other",
+      "url": "https://github.com/Axial-Compute/runout",
+      "repo": "Axial-Compute/runout",
+      "license": "Apache-2.0",
+      "stars": 183,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-08",
+      "forks": 18,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 582,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能比較・精度値はリポジトリ作者による記載で、独立検証は未確認。README添付が途中で切れているため、末尾の制約事項は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130890258267181122"
+      ],
+      "fetched_at": "2026-12-28T04:43:44.467805+00:00",
+      "path": "entries/other/axial-compute-runout.md",
+      "summary": "PythonパッケージおよびCLIでCAD部品の形状を検査するツール。READMEでは、静的なクリアランス・干渉検査、連続引き抜き経路の検証、剛体姿勢の一括検査、壁厚検査、MuJoCo Warp向け接触コールバックを挙げている。入力形式はSTL・OBJで、STEPはrunout[step]追加時に読み込めると記載。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "repo": "ScriptedAlchemy/grok-bot-cli",
       "name": "grok-bot-cli",
       "genre": "other",
@@ -342830,6 +343489,43 @@
       ]
     },
     {
+      "name": "AI Color Scope（color-scope）",
+      "genre": "other",
+      "url": "https://github.com/moyu12-ae/color-scope",
+      "repo": "moyu12-ae/color-scope",
+      "license": "MIT",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 1149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・数値例・互換性は作者の説明であり、独立した実機検証は未確認。READMEに記載された実用性や再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130903257341964393"
+      ],
+      "fetched_at": "2026-12-28T04:35:37.859669+00:00",
+      "path": "entries/other/moyu12-ae-color-scope.md",
+      "summary": "READMEによると、画像の色彩分析と2画像の比較、ノード配合に沿った調色、画像と.cube 3D LUTの書き出し、HTMLレポートとFFmpeg示波器画像の生成に対応する。CLIとMCP Serverの両形態が説明されている。これらの機能・効果はREADME上の作者の説明で、独立検証は未確認。",
+      "purposes": [
+        "image-gen",
+        "3d-motion",
+        "mcp-server",
+        "web-ui"
+      ]
+    },
+    {
       "name": "AI资源白嫖雷达",
       "genre": "other",
       "url": "https://github.com/haiying-ai/ai-freebie-radar",
@@ -346955,6 +347651,41 @@
       "purposes": [
         "3d-motion",
         "robotics"
+      ]
+    },
+    {
+      "name": "Blender Game Style Skills",
+      "genre": "other",
+      "url": "https://github.com/HaktanSaglam/blender-game-style-skills",
+      "repo": "HaktanSaglam/blender-game-style-skills",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 22259,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130884331690221993"
+      ],
+      "fetched_at": "2026-12-28T04:45:10.760165+00:00",
+      "path": "entries/other/haktansaglam-blender-game-style-skills.md",
+      "summary": "同じ3Dモデルを、toon、halftone、one-bit、sketch、mono accent、clay、plush、knit、paper、cardboard、low-poly、voxel、PS1、hologramの14スタイルでレンダリングするスキル集。READMEではスタイルごとに見た目の特徴と参考ゲームを説明",
+      "purposes": [
+        "3d-motion",
+        "agent-framework"
       ]
     },
     {
