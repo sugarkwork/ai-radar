@@ -1,5 +1,5 @@
 {
-  "count": 12981,
+  "count": 12995,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52751,6 +52751,40 @@
       ]
     },
     {
+      "name": "product-shots",
+      "genre": "agent-framework",
+      "url": "https://github.com/motiful/product-shots",
+      "repo": "motiful/product-shots",
+      "license": "MIT",
+      "stars": 383,
+      "language": "Python",
+      "created": "2026-06-05",
+      "updated": "2026-06-08",
+      "forks": 52,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 51622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README labels the project alpha and describes marketplace compliance and cross-image consistency as project features. Actual platform review compliance and product-detail fidelity are not independently established here; inspect generated images before use. The supplied README excerpt does not establish complete setup requirements or provider-specific conditions.",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137344023212036552"
+      ],
+      "fetched_at": "2026-12-28T02:09:30.021669+00:00",
+      "path": "entries/agent-framework/motiful-product-shots.md",
+      "summary": "READMEによると、商品写真からEC向けの画像一式を作る7つのAgent Skillsを提供する。例として、Amazon向けメイン画像とサブ画像、A+商品ページ用モジュール、ファッション向け複数アングル画像、広告画像、SNS投稿画像を挙げている。READMEはプロジェクトの状態をalphaと記載している。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Unitree RobotSkills",
       "genre": "agent-framework",
       "url": "https://github.com/unitreerobotics/unitree_robotskills",
@@ -80303,6 +80337,27 @@
       ]
     },
     {
+      "name": "Doclingの使い方と実測｜日本語の注文書PDFを表ごとMarkdownにする実装と、スキャンPDFでOCRに回ったときの結果",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一致率・処理時間は著者が示した各1ページの見本と特定環境での報告で、独立検証ではありません。複数ページ、他の書式、Tesseract 5系、GPU等での結果は記事でも未確認です。記事のコードはDocling 2.132.0を対象にしています。現行公式例では全ページOCRを mode=OcrMode.FULL_PAGE と記載しています。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2131123396457218342"
+      ],
+      "fetched_at": "2026-12-28T02:13:00.602776+00:00",
+      "path": "articles/2026-12-09-author-docling-pdf-markdown-pdf-ocr.md",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Docspellへの日本語化PR後にビルドを修正した記録",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-11-oss-contribute-docspell-pr-merge-build.html",
@@ -85070,6 +85125,29 @@
       ]
     },
     {
+      "name": "Google Antigravity Apps：Cloud Runへのデプロイ、Starter Tierの手順と制限",
+      "genre": "article",
+      "url": "https://flaviocopes.com/antigravity-apps/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者はライブアプリをデプロイしていないと明記しているため、記事中の操作結果や所要時間は独立実測ではない。Starter Tierの利用にはアカウント活動状況と対応地域の条件もある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137341129050009866"
+      ],
+      "fetched_at": "2026-12-28T02:09:27.751384+00:00",
+      "path": "articles/2026-12-27-author-google-antigravity-apps-cloud-run-starter-tier.md",
+      "purposes": [
+        "ops",
+        "agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Google Antigravity Comes to Android, iPhone, and iPad",
       "genre": "article",
       "url": "https://www.thurrott.com/a-i/google-gemini-a-i/345205/google-antigravity-comes-to-android-iphone-and-ipad",
@@ -87365,6 +87443,27 @@
       "purposes": [
         "agent",
         "development"
+      ]
+    },
+    {
+      "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "genre": "article",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "改善率や試行回数などの結果はOpenAI記事が報告するシミュレーション結果で、独立検証は未確認。記事の手順の実用性・再現性も未確認。鼻先パネル単体の改善がSTAR-CCM+による全車計算では総抵抗の増加につながったと記事は説明しており、近似モデルの予測には誤差を突く形状を選ぶリスクがあるとOpenAIは記している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2131003526142923086"
+      ],
+      "fetched_at": "2026-12-28T02:12:29.844470+00:00",
+      "path": "articles/2026-12-09-author-how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -114528,6 +114627,27 @@
       ]
     },
     {
+      "name": "explain-before-shortenとyomiyasuを使ったAI日本語の推敲手順",
+      "genre": "article",
+      "url": "https://x.com/AM09_21/status/2115600546308784507",
+      "published": "2026-10-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果は投稿者の報告で、独立した再現確認はない。投稿の文脈全体や返信は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125201546686382562"
+      ],
+      "fetched_at": "2026-12-28T02:11:19.918365+00:00",
+      "path": "articles/2026-10-29-author-explain-before-shorten-yomiyasu-ai.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "fastforks 0.5でComfyUIの画像・映像処理ノードを高速化する手順",
       "genre": "article",
       "url": "https://www.reddit.com/r/comfyui/comments/1yr4050/faster_comfyui_nodes_with_hundreds_of_vision/",
@@ -115372,6 +115492,25 @@
       "path": "articles/2026-11-16-c624ad85-qwen4-max.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "genre": "article",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137332532681089492"
+      ],
+      "fetched_at": "2026-12-28T02:08:30.935781+00:00",
+      "path": "articles/2026-12-28-author-sier-copilot-9-ai-it.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -188704,6 +188843,40 @@
       ]
     },
     {
+      "name": "股票笔记 (Stock Notes)",
+      "genre": "finance-quant",
+      "url": "https://github.com/wscqs/stock_notes",
+      "repo": "wscqs/stock_notes",
+      "license": "GPL-3.0",
+      "stars": 122,
+      "language": "Dart",
+      "created": "2025-05-16",
+      "updated": "2026-12-09",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 77,
+      "size_kb": 5737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには行情のデータ取得元、更新頻度、価格・市価・市盈率の計算条件が記載されていない。README上の「リアルタイム行情」等は作者の説明であり、独立検証済みの性能ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130999501687279695"
+      ],
+      "fetched_at": "2026-12-28T02:06:19.025163+00:00",
+      "path": "entries/finance-quant/wscqs-stock_notes.md",
+      "summary": "READMEによると、株式ごとに価格・市価・市盈率の買い／売り目標と閾値を設定でき、現在値との差や条件状態を表示する。保有コスト、売買などの取引記録、イベント記録、リッチテキストの振り返りノートも記録できる。データのローカル保存、.db形式の入出力、ローカル複数アカウント切り替え、検索・状態・条件・タグによる絞り込みを",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "QOKit (Quantum Optimization Toolkit)",
       "genre": "finance-quant",
       "url": "https://github.com/jpmorganchase/QOKit",
@@ -196742,6 +196915,42 @@
       ]
     },
     {
+      "name": "Nano Banana 2 Skill",
+      "genre": "image-gen",
+      "url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+      "repo": "kingbootoshi/nano-banana-2-skill",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はこのリポジトリが「Nano Banana 3利用者向け」で、ステッカーやロゴを「どこにでも置ける」と紹介する。一方、対象READMEはNano Banana 2 Skillとし、Gemini 3.1 Flash Image Previewを既定モデルとして記載し、対応機能として解像度・縦横比・参照画像編集・スタイル変換・透過モードを挙げている。ステッカーやロゴをどこにでも配置できる機能はREADMEに記載されていない。 投稿の「無料」はREADME記載の生成費用と区別が必要。README記載の生成費用が現行料金と一致するかは未確認。",
+      "stars": 429,
+      "forks": 51,
+      "open_issues": 6,
+      "size_kb": 39,
+      "language": "TypeScript",
+      "created": "2026-02-24",
+      "updated": "2026-10-31",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/flxrnc/status/2131124404356546573"
+      ],
+      "fetched_at": "2026-12-28T02:11:19.457486+00:00",
+      "path": "entries/image-gen/kingbootoshi-nano-banana-2-skill.md",
+      "summary": "READMEによると、Gemini系モデルを使って画像を生成し、解像度・縦横比・出力先を指定できる。参照画像を使った編集やスタイル変換、緑背景を生成してFFmpegで透過処理するモードも案内されている。Claude Code用スキルとしての利用方法も記載されている。",
+      "purposes": [
+        "image-gen",
+        "coding-agent",
+        "media"
+      ]
+    },
+    {
       "repo": "JGRFW/comfyui-aicg3d-PoseSwap",
       "name": "ComfyUI AICG3D PoseSwap",
       "genre": "image-gen",
@@ -196804,6 +197013,40 @@
       "fetched_at": "2026-12-21T11:58:30.397775+00:00",
       "path": "entries/image-gen/kandinskylab-kandinsky-image-sr.md",
       "summary": "画像の等倍補正（×1）と×2・×4の超解像。Flashは2Bの1ステップ・プロンプト不要モデルで、Creativityを0〜8（既定4）で調整できる。TAEF1使用時は質感や色が変わる場合がある。細かな文字や質感は生成されることがある。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "cc-nano-banana",
+      "genre": "image-gen",
+      "url": "https://github.com/kkoppenhaver/cc-nano-banana",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はこのリポジトリを「free」と紹介しているが、READMEは既定モデルの費用を約$0.04/画像と記載。投稿の無料という説明とREADMEの記載が食い違う。 投稿は「無料」と紹介していますが、READMEには既定モデルが約$0.04/画像と記載されています。利用料金や現在のモデル条件はREADMEだけでは確定できません。README記載の機能・効果は作者の説明で、実機での再現性は未確認です。",
+      "repo": "kkoppenhaver/cc-nano-banana",
+      "stars": 393,
+      "forks": 54,
+      "open_issues": 5,
+      "size_kb": 11,
+      "language": "unknown",
+      "created": "2026-01-04",
+      "updated": "2026-05-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/flxrnc/status/2131124404356546573"
+      ],
+      "fetched_at": "2026-12-28T02:10:27.670240+00:00",
+      "path": "entries/image-gen/kkoppenhaver-cc-nano-banana.md",
+      "summary": "READMEは、Gemini CLIのnanobanana拡張を通じたテキストからの画像生成、既存画像の編集、写真修復、アイコン・図・パターン・連続画像の生成を機能として挙げています。これらはREADME上の説明で、個別の出力品質や再現性は未確認です。",
       "purposes": [
         "image-gen"
       ]
@@ -197052,6 +197295,42 @@
       "purposes": [
         "image-gen",
         "training"
+      ]
+    },
+    {
+      "name": "Gemini API Veo 3 & Nano Banana Quickstart",
+      "genre": "image-gen",
+      "url": "https://github.com/google-gemini/veo-3-nano-banana-gemini-api-quickstart",
+      "repo": "google-gemini/veo-3-nano-banana-gemini-api-quickstart",
+      "license": "Apache-2.0",
+      "stars": 340,
+      "language": "TypeScript",
+      "created": "2025-08-15",
+      "updated": "2026-11-06",
+      "forks": 108,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 3018,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリはアーカイブ済みで、README記載の gemini-2.5-flash-image-preview、imagen-4.0-fast-generate-001、veo-3.0-* は提供終了と記載されています。記載された手順で現在も利用できるかは確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/flxrnc/status/2131124404356546573"
+      ],
+      "fetched_at": "2026-12-28T02:11:41.537264+00:00",
+      "path": "entries/image-gen/google-gemini-veo-3-nano-banana-gemini-api-quickstart.md",
+      "summary": "READMEによると、統合UIからテキストによる画像生成、画像の編集・複数画像の合成、テキストまたは初期画像からの動画生成を行う構成です。生成した画像・動画のダウンロードと、ブラウザー上での動画トリミングも記載されています。参照モデルは提供終了とREADMEに明記されています。",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "web-ui"
       ]
     },
     {
@@ -212711,6 +212990,41 @@
       ]
     },
     {
+      "name": "优质TG列表",
+      "genre": "link-inspiration",
+      "url": "https://github.com/Sac-Y/awesome-tg-channel",
+      "repo": "Sac-Y/awesome-tg-channel",
+      "license": "unknown",
+      "stars": 720,
+      "language": "unknown",
+      "created": "2026-04-07",
+      "updated": "2026-04-08",
+      "forks": 42,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各Telegramチャンネルの現況・内容・紹介された情報の品質は未確認です。リポジトリにライセンス情報がなく、一覧の利用・再配布条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Manorgw/status/2130999722081194144"
+      ],
+      "fetched_at": "2026-12-28T02:05:12.649628+00:00",
+      "path": "entries/link-inspiration/sac-y-awesome-tg-channel.md",
+      "summary": "Telegram上の中国語圏・英語圏などの暗号資産関連KOL、Web3・AI関連メディア、その他のチャンネルをカテゴリ別に参照できます。READMEには各チャンネルへのリンクと、作者による短い紹介が掲載されています。",
+      "purposes": [
+        "inspiration",
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Awesome SuperMimic",
       "genre": "link-inspiration",
       "url": "https://github.com/miao-org/awesome-supermimic",
@@ -227720,6 +228034,42 @@
         "mcp-server",
         "agent",
         "integration"
+      ]
+    },
+    {
+      "name": "mcp-image",
+      "genre": "mcp-server",
+      "url": "https://github.com/shinpr/mcp-image",
+      "repo": "shinpr/mcp-image",
+      "license": "MIT",
+      "stars": 214,
+      "language": "TypeScript",
+      "created": "2025-08-27",
+      "updated": "2026-12-25",
+      "forks": 50,
+      "open_issues": 3,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 76,
+      "size_kb": 3265,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは画像プロバイダーとしてGemini、OpenAI、BytePlus Seedreamを記載しているが、投稿にある「Nano Banana 3」のモデル名や無料利用条件は確認できない。各プロバイダーの料金・利用上限はREADMEに記載されていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/flxrnc/status/2131124404356546573"
+      ],
+      "fetched_at": "2026-12-28T02:10:02.596744+00:00",
+      "path": "entries/mcp-server/shinpr-mcp-image.md",
+      "summary": "Codex、Cursor、Claude CodeなどのMCPクライアントから画像を生成・編集するMCPサーバー。短い依頼に用途に応じた視覚的な指示を加えてから画像モデルへ送る機能をREADMEが説明している。生成画像はディスクに保存され、アシスタントへ返される。",
+      "purposes": [
+        "mcp-server",
+        "image-gen",
+        "coding-agent"
       ]
     },
     {
@@ -312275,6 +312625,42 @@
       ]
     },
     {
+      "name": "Modu Reader（默读）",
+      "genre": "other",
+      "url": "https://github.com/sobranie2406/modureader",
+      "repo": "sobranie2406/modureader",
+      "license": "unknown",
+      "stars": 770,
+      "language": "Dart",
+      "created": "2026-09-05",
+      "updated": "2026-12-28",
+      "forks": 74,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 540611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125204884605862183"
+      ],
+      "fetched_at": "2026-12-28T02:08:21.918682+00:00",
+      "path": "entries/other/sobranie2406-modureader.md",
+      "summary": "EPUB、PDF、MOBI、AZW3、FB2、TXT、Markdown、文字版UMDに対応。オフラインOCRでスキャン書籍の文字を認識し、PDFの文字リフローや翻訳、注釈、辞書検索、AIによる質問・章の要点整理・人物関係整理・マインドマップ、AI音声読み上げを利用できるとREADMEに記載。WebDAV、S3、Appl",
+      "purposes": [
+        "tts-audio",
+        "translation",
+        "documents"
+      ]
+    },
+    {
       "name": "Moect",
       "genre": "other",
       "url": "https://github.com/mofan6/Moect",
@@ -343570,6 +343956,40 @@
       "summary": "公式READMEによると、Windows PCの画面をChromeやiPad・iPhoneのSafariなどで表示し、マウス・キーボード・タッチで操作できます。複数モニターの切り替え、PC音声の再生、画質と15/30/60fpsの切り替え、日本語入力、任意の4桁PIN、Tailscale経由のHTTPS接続に対応すると",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "formal-conjectures-lint",
+      "genre": "other",
+      "url": "https://github.com/AIandLabor/formal-conjectures-lint",
+      "repo": "AIandLabor/formal-conjectures-lint",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 20,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはテキスト検査であり、lake build・Leanコンパイラ・CIを置き換えないと説明している。数学的な正しさや引用リンクの有効性も判定しない。投稿の「pre-commitで利用」の具体的な設定例は、提供されたREADME本文の範囲では確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137331629513392504"
+      ],
+      "fetched_at": "2026-12-28T02:08:22.678750+00:00",
+      "path": "entries/other/aiandlabor-formal-conjectures-lint.md",
+      "summary": "Lean 4 ファイルを Formal Conjectures リポジトリの規約に沿ってテキスト検査する。READMEには著作権ヘッダー、category/AMS属性、moduleとpublic section、参照記載、admit・新規axiom、deprecatedなanswer(...)記法などの規則が列挙されて",
+      "purposes": [
+        "policy"
       ]
     },
     {
