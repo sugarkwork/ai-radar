@@ -1,5 +1,5 @@
 {
-  "count": 13438,
+  "count": 13447,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72926,6 +72926,28 @@
       ]
     },
     {
+      "name": "Animates Privacy Policy（Animates App Privacy Notice）",
+      "genre": "article",
+      "url": "https://animates.ai/privacy",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある編集可能な記憶ログの欠如、健康情報などを専用スロットへ抽出する仕組み、料金比較、言語の混線、実際のデータ経路や処理状況は、このポリシーからは確認できない。ポリシーは提供者自身の記述であり、実装や運用の独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Katze_lover/status/2125396712638603691"
+      ],
+      "fetched_at": "2026-12-28T08:54:32.835304+00:00",
+      "path": "articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md",
+      "purposes": [
+        "security",
+        "data"
+      ]
+    },
+    {
       "name": "Animaでポーズとカメラ角度を調整するためのプロンプト例",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1yhe4fc/how_can_i_get_this_angle_and_pose_using_anima/",
@@ -87854,6 +87876,27 @@
         "training",
         "translation",
         "model-design"
+      ]
+    },
+    {
+      "name": "GenSS: Generative supersampling for real-time path tracing",
+      "genre": "article",
+      "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AMDは研究プロトタイプの実験条件で得た結果で、製品の性能や画質を示すものではないと明記。記事では適応サンプリングが未最適化のヒューリスティックで、影に残留フリッカーがあると報告されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130731707490025850"
+      ],
+      "fetched_at": "2026-12-28T09:17:41.075736+00:00",
+      "path": "articles/2026-12-04-author-genss-generative-supersampling-for-real-time-path-tracing.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -120892,6 +120935,27 @@
       ]
     },
     {
+      "name": "ずんだもん等4キャラクターの公式コラボLoRA公開記事",
+      "genre": "article",
+      "url": "https://kai-you.net/article/97231",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事と告知はLoRAの公開・利用方法を説明していますが、生成画像の利用条件全体や各キャラクターの二次創作規約との関係までは確認できません。用途に応じて権利元の規約も確認してください。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125394092083544305"
+      ],
+      "fetched_at": "2026-12-28T08:53:57.071783+00:00",
+      "path": "articles/2026-11-24-author-4-lora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "なぜ正本という表現は好ましくないか",
       "genre": "article",
       "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
@@ -126254,6 +126318,27 @@
       ]
     },
     {
+      "name": "未公開の高性能AIモデルをめぐる安全性と社内利用の議論",
+      "genre": "article",
+      "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の匿名情報源による報告・評価と、企業担当者の発言を含む。各主張の独立検証はこの記事だけでは確認できない。投稿文の「7月11〜13日にモデルがサンドボックスを脱出してHugging Faceを攻撃した」という具体的経緯は、記事本文では確認できず、記事はHugging Faceへのハッキングに未公開モデルが関与したと述べるにとどまる。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2125396615305539787"
+      ],
+      "fetched_at": "2026-12-28T08:50:31.169883+00:00",
+      "path": "articles/2026-11-24-author-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "本番アプリ障害の初動対応と監視の手順",
       "genre": "article",
       "url": "https://x.com/i/article/2124861993274482688",
@@ -127052,6 +127137,27 @@
       ],
       "fetched_at": "2026-12-28T06:29:35.965383+00:00",
       "path": "articles/2026-11-25-author-ai-125-rtx-5060-ti-16gb-3-44-ai-h3-drama-studio-24-281-84.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(174): telaのライセンス変更と利用条件",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/10/genai-lab-174-sfumato-tela-license-changed-apache-2-0-to-busl-1-1-dec-7-v0-5-10-free-for-individuals-and-under-usd-1m-commercial-license-for-1m-plus-production-change-date-2030-12-07-apache-cla-requir/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-10時点の記録。利用時は対象バージョンに適用されるLICENSEと最新の公式案内を確認すること。記事にある一部の金額集計・運用条件の要約は、適用判断前にLICENSE原文を確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130733036123873521"
+      ],
+      "fetched_at": "2026-12-28T09:19:02.117330+00:00",
+      "path": "articles/2026-12-10-author-ai-174-tela.md",
       "purposes": [
         "unclassified"
       ]
@@ -150069,6 +150175,40 @@
       ]
     },
     {
+      "name": "Sleek Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/sleekdotdesign/agent-skills",
+      "repo": "sleekdotdesign/agent-skills",
+      "license": "MIT",
+      "stars": 611,
+      "language": "unknown",
+      "created": "2026-02-25",
+      "updated": "2026-11-30",
+      "forks": 54,
+      "open_issues": 4,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 316,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137236415960539361"
+      ],
+      "fetched_at": "2026-12-28T09:16:32.188980+00:00",
+      "path": "entries/coding-agent/sleekdotdesign-agent-skills.md",
+      "summary": "READMEでは、design-mobile-appsスキルについて、Sleekを使ったモバイルアプリの設計、画面作成、Sleekプロジェクト管理を行うスキルと説明されています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "iCode Dive",
       "genre": "coding-agent",
       "url": "https://github.com/icodehq/icode-dive",
@@ -169709,6 +169849,41 @@
       "purposes": [
         "coding-agent",
         "game"
+      ]
+    },
+    {
+      "name": "Scenario for Photoshop",
+      "genre": "coding-agent",
+      "url": "https://github.com/scenario-labs/photoshop-plugin",
+      "repo": "scenario-labs/photoshop-plugin",
+      "license": "MIT",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-10-06",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 39,
+      "size_kb": 53409,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「verified live」は作者による確認報告であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/flxrnc/status/2131033727882973567"
+      ],
+      "fetched_at": "2026-12-28T08:55:25.545825+00:00",
+      "path": "entries/coding-agent/scenario-labs-photoshop-plugin.md",
+      "summary": "READMEによると、ScenarioのモデルをPhotoshop内で使い、生成、編集、アップスケール、切り抜きなどを行える。選択範囲・レイヤー・画像・生成結果に応じた操作をパネルに表示し、実行結果をレイヤーとして配置する。また、ローカルのScenario MCPサーバーを介してClaude Code、Codex、Cu",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
       ]
     },
     {
@@ -222566,6 +222741,30 @@
       "fetched_at": "2026-12-06T00:00:00Z",
       "path": "links/link-inspiration/fontinlogo.com-font-in-logo.md",
       "summary": "有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
+      "name": "GTA VI PC Race",
+      "genre": "link-inspiration",
+      "url": "https://vuyp.github.io/gta6-pc-race/",
+      "pricing": "free",
+      "pricing_detail": "公開ページ。料金の記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容は最終確認時点で止まっており、現在の状況を反映しない。各プロジェクトの進捗・性能の多くはプロジェクト側の自己申告で、独立検証されていない。ページはビルドやゲームのダウンロードを案内していない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125401586646298869"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-inspiration/vuyp.github.io-gta-vi-pc-race.md",
+      "summary": "GTA VIのXbox版をPC上で動かそうとする非公式プロジェクトの進捗を記録するトラッカー。",
       "purposes": [
         "inspiration"
       ]
@@ -324526,6 +324725,40 @@
       "summary": "READMEによると、グリッドが不均一だったりアーティファクトが混じったりした高解像度のピクセルアート風画像を、ピクセル単位の解像度へ変換する。画像のほか、動画とGIFにも対応すると記載されている。利用方法はブラウザー上のHugging Face Spaces、CLI、Python API。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "LOOPØ",
+      "genre": "other",
+      "url": "https://github.com/Het-Bhavsar/loop0",
+      "repo": "Het-Bhavsar/loop0",
+      "license": "CERN-OHL-S-2.0",
+      "stars": 680,
+      "language": "Dart",
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "forks": 119,
+      "open_issues": 5,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 56925,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには未実証の機能や計算上の推定が含まれます。バッテリー持続時間は計算値で実測ではなく、防水性能は未実証と記載されています。製作・装着前にREADME記載のopen itemsを確認してください。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137235812450504805"
+      ],
+      "fetched_at": "2026-12-28T09:05:21.773811+00:00",
+      "path": "entries/other/het-bhavsar-loop0.md",
+      "summary": "READMEは、脈拍用の光学センサー、ECG、動き、皮膚温度を扱う画面のないリストバンドとして説明しています。回路基板、筐体、ファームウェア、iPhone・Androidアプリ、データ形式を含むとしています。生信号をバンドに保存し、Bluetooth経由で文書化された形式として取り出す設計です。アプリ画面はシミュレータ",
+      "purposes": [
+        "network"
       ]
     },
     {
