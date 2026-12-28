@@ -1,5 +1,5 @@
 {
-  "count": 13069,
+  "count": 13094,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30408,6 +30408,38 @@
       ]
     },
     {
+      "name": "@micropasts/splat-viewer",
+      "genre": "3d-motion",
+      "url": "https://github.com/MicroPasts/splat-viewer",
+      "repo": "MicroPasts/splat-viewer",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 11890,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2130943102571753592"
+      ],
+      "fetched_at": "2026-12-28T03:34:53.714954+00:00",
+      "path": "entries/3d-motion/micropasts-splat-viewer.md",
+      "summary": ".ply、.spz、.splat、.ksplat、.sog形式のGaussian splatを表示し、.rad URLではページ単位のストリーミングに対応するとREADMEに記載。寸法・密度・SH bands・opacity等のテレメトリ、オブジェクト情報・撮影/再構成情報・データ来歴の表示、保存済みカメラ視点、表示設",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Astra Motion Studio",
       "genre": "3d-motion",
       "url": "https://github.com/monkeyteamvip/astra-motion-studio",
@@ -51571,6 +51603,41 @@
       ]
     },
     {
+      "name": "xiaoke.ai",
+      "genre": "agent-framework",
+      "url": "https://github.com/liupig/xiaokeai",
+      "repo": "liupig/xiaokeai",
+      "license": "Apache-2.0",
+      "stars": 598,
+      "language": "Python",
+      "created": "2026-09-05",
+      "updated": "2026-12-26",
+      "forks": 58,
+      "open_issues": 3,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 362951,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "クラウドサービスを設定した場合、そのサービスには対応するリクエストが送信されます。READMEの機能説明を記載しており、独立した実機検証は行っていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125235492320948642"
+      ],
+      "fetched_at": "2026-12-28T03:34:25.371526+00:00",
+      "path": "entries/agent-framework/liupig-xiaokeai.md",
+      "summary": "3Dキャラクターをデスクトップ上に表示し、音声会話、リップシンク、表情・動作・ダンスを組み合わせられるコンパニオンアプリです。VRM、MMD/PMX、GLB、Live2D/Cubism（.model3.json）形式のモデルを読み込めます。SillyTavernのキャラクターカードとlorebookにも対応。会話、長期",
+      "purposes": [
+        "agent-framework",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "GeoAgent",
       "genre": "agent-framework",
       "url": "https://github.com/opengeos/GeoAgent",
@@ -52235,6 +52302,41 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "karpo-browser",
+      "genre": "agent-framework",
+      "url": "https://github.com/machinepulse-ai/karpo-browser",
+      "repo": "machinepulse-ai/karpo-browser",
+      "license": "Apache-2.0",
+      "stars": 457,
+      "language": "TypeScript",
+      "created": "2026-11-20",
+      "updated": "2026-12-23",
+      "forks": 25,
+      "open_issues": 7,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 371,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「1タスクあたり平均$0.096」と「Browserbaseテストで89%成功」は、提供されたREADMEでは確認できず、評価条件も不明です。README記載の機能説明として扱い、独立検証済みの性能値とは扱いません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/LearnWithSubhan/status/2125232362900582468"
+      ],
+      "fetched_at": "2026-12-28T03:31:40.696666+00:00",
+      "path": "entries/agent-framework/machinepulse-ai-karpo-browser.md",
+      "summary": "ページの状態から番号付き要素を読み取り、System 1の判断モデルがクリック・入力・選択・スクロール等の次の操作を選びます。System 2のエージェントが目標を立て、結果を読み、必要なら手動操作します。MCPサーバー、CLI、型付きTypeScript APIを提供するとREADMEに記載されています。",
+      "purposes": [
+        "agent-framework",
+        "mcp-server"
       ]
     },
     {
@@ -63843,6 +63945,34 @@
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: ボットチームの仕事を夜間に振り返り、反復する修正や教訓を再利用可能なskill/記憶へまとめ、各ボットの継続目標を提案すると配布ページに記載。単なる発想用ボットではない。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "ETA-RL-27B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "model": "OpenMOSS-Team/ETA-RL-27B",
+      "license": "apache-2.0",
+      "downloads": 107,
+      "likes": 6,
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/vzcode/status/2137370480835260855"
+      ],
+      "fetched_at": "2026-12-28T03:23:18+00:00",
+      "path": "models/agent-framework/openmoss-team-eta-rl-27b.md",
+      "summary": "多視点のRGB/RGB-D画像とロボットの関節・本体状態を入力として、長時間の操作タスクを扱う27Bのマルチモーダル具身エージェント。Clean MCP制御インターフェースを通じてシミュレーションや実ロボット環境と連携し、pi、Codex、kimi_code、opencode、deepseek_harnessで利用でき",
+      "purposes": [
+        "agent-framework",
+        "coding-agent",
+        "vision",
+        "robotics"
       ]
     },
     {
@@ -106950,6 +107080,26 @@
       ]
     },
     {
+      "name": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "genre": "article",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137180114261545069"
+      ],
+      "fetched_at": "2026-12-28T03:27:16.471257+00:00",
+      "path": "articles/2026-12-27-author-some-claude-code-on-the-web-and-claude-cowork-sessions-unresponsive.md",
+      "purposes": [
+        "coding-agent",
+        "security"
+      ]
+    },
+    {
       "name": "Some Potential Financial Stability Implications of Artificial Intelligence",
       "genre": "article",
       "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
@@ -107892,6 +108042,27 @@
       ],
       "fetched_at": "2026-12-27T11:07:04.926214+00:00",
       "path": "articles/2026-11-17-author-supabase-ai-vectors.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Supabase Customer Login Issues",
+      "genre": "article",
+      "url": "https://status.supabase.com/incidents/01MAW7MQ44VZY83863VYA4Y06N",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿時点の「原因特定・修正中」という状況は更新済み。公式ページでは2026-12-27 11:02（ページ表示時刻）にログインが正常動作しているとして解決済み。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137240628195160503"
+      ],
+      "fetched_at": "2026-12-28T03:30:41.065768+00:00",
+      "path": "articles/2026-12-27-author-supabase-customer-login-issues.md",
       "purposes": [
         "unclassified"
       ]
@@ -111938,6 +112109,25 @@
       "path": "articles/2026-11-20-author-veilgs-solving-darkness-as-a-veil-of-2d-basis-maps-over-retinex-3dgs.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Vercel AI Gateway Auto Routing",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/vzcode/status/2137370480835260855"
+      ],
+      "fetched_at": "2026-12-28T03:23:11.920692+00:00",
+      "path": "articles/2026-12-26-author-vercel-ai-gateway-auto-routing.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -117978,6 +118168,27 @@
       ]
     },
     {
+      "name": "スライドの「AIっぽさ」を極限まで言語化してみた",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2124480536320385289",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の比較・効果の説明は著者の検討と報告に基づくもので、独立した再現確認はしていない。プロンプト全文はメンバーシップ向けと記載されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125232990150406619"
+      ],
+      "fetched_at": "2026-12-28T03:32:20.353117+00:00",
+      "path": "articles/2026-11-22-author-ai.md",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "ソフトウェアエンジニアの仕事を「段」で捉える見取り図",
       "genre": "article",
       "url": "https://x.com/poteto/status/2130810986537885779",
@@ -118442,6 +118653,27 @@
       "path": "articles/2026-12-22-author-14.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "パワポ外科医が教えるスライドデザインのコツ",
+      "genre": "article",
+      "url": "https://www.jstage.jst.go.jp/article/jjpn/37/0/37_op.24-015/_article/-char/ja/",
+      "published": "2024-09-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事中の助言の実用性・再現性は独立に検証していない。本文の例や推奨は著者の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125233002213265450"
+      ],
+      "fetched_at": "2026-12-28T03:34:16.807398+00:00",
+      "path": "articles/2024-09-13-author-27905cbb.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -119496,6 +119728,27 @@
       "path": "articles/2026-12-25-author-claude-20.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "伝わる発信のつくりかた",
+      "genre": "article",
+      "url": "https://yoshiko-pg.github.io/talks/zennfes-2026/",
+      "published": "2026-06-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: 記載内容の実用性・再現性は独立に検証していない。投稿文の要約と、スライド本文を取得して確認できた範囲が一致するかは一部照合できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125232977592619398"
+      ],
+      "fetched_at": "2026-12-28T03:31:36.749722+00:00",
+      "path": "articles/2026-06-19-author-f3824684.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -121594,6 +121847,27 @@
       ],
       "fetched_at": "2026-12-24T04:43:40.323286+00:00",
       "path": "articles/2026-12-23-author-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "日本の専攻医のバーンアウトと働き方改革前後の全国調査",
+      "genre": "article",
+      "url": "https://doi.org/10.1097/MD.0000000000051900",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2024年調査の病院回答率は21.0%。2020年とは別の回答者を対象にした横断調査で、回答者の構成も異なり、未回答による偏りも考えられるため、働き方改革が数値の変化を引き起こしたとは結論できない。投稿中の個別設問の人数・不満項目の割合・勤務時間区分の詳細値は、今回確認した一次資料の取得範囲では照合できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137103188859773138"
+      ],
+      "fetched_at": "2026-12-28T03:27:59.943592+00:00",
+      "path": "articles/2026-12-11-author-359d643b.md",
       "purposes": [
         "unclassified"
       ]
@@ -219946,6 +220220,28 @@
       ]
     },
     {
+      "name": "ImageMagick",
+      "genre": "link-service",
+      "url": "https://imagemagick.org/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは無料のオープンソースソフトウェアと説明。ライセンスページでは個人・内部・商用目的での利用を許可し、再配布時のライセンス添付と帰属表示を求めています。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_0percent/status/2131105680878915946"
+      ],
+      "fetched_at": "2026-12-28T03:24:38Z",
+      "path": "links/link-service/imagemagick.org-imagemagick.md",
+      "summary": "画像の作成、編集、変換、加工を行うソフトウェアの公式サイトです。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Inkfold — Manga & Manhwa",
       "genre": "link-service",
       "url": "https://mnim.app/manga",
@@ -219967,6 +220263,28 @@
       "summary": "ブラウザー上で漫画・マンファを探して読むためのサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Inkscape",
+      "genre": "link-service",
+      "url": "https://inkscape.org/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは無料のデザインツールと説明し、InkscapeをGPLライセンスのFree and Open Source Softwareと記載。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_0percent/status/2131105680878915946"
+      ],
+      "fetched_at": "2026-12-28T03:24:37Z",
+      "path": "links/link-service/inkscape.org-inkscape.md",
+      "summary": "ベクター画像を作成するためのデザインツール。投稿者はMuse VMにインストールした画像・デザイン関連ツールの一つとして挙げています。",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -220051,6 +220369,30 @@
       "summary": "画像、PDF、データ、コード、テキストなどの作業に使えるブラウザー上のツール集。",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "Jeveration（Hugging Faceデモ）",
+      "genre": "link-service",
+      "url": "https://huggingface.co/spaces/linlinlinlinsdada/Jeveration",
+      "pricing": "free",
+      "pricing_detail": "Hugging Face公式資料では既存のZeroGPU Spaceは無料で利用可能。利用には日次GPU枠があり、未認証利用は1日2分、無料アカウントは5分と記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Spaceは確認時に「Running on Zero」と表示。ZeroGPUの利用には日次枠があり、公式資料では未認証利用は1日2分、無料アカウントは5分とされている。枠を超えた場合のこのSpace固有の扱いは確認できていない。H200で78ms・Janus-Pro-7B比最大122倍という数値は作者側の報告で、独立実測ではない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125210163040993704"
+      ],
+      "fetched_at": "2026-12-28T03:21:42Z",
+      "path": "links/link-service/huggingface.co-jeveration-hugging-face.md",
+      "summary": "ブラウザーからJeverationの画像生成・画像変換・画像の稠密予測を試すためのHugging Face Space。作者のモデルカードは、ローカル環境でGradioデモを起動する方法も掲載している。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -220790,6 +221132,30 @@
       ]
     },
     {
+      "name": "Play Visual Novels",
+      "genre": "link-service",
+      "url": "https://playvisualnovels.com/",
+      "pricing": "free",
+      "pricing_detail": "サイトは無料で閲覧できる。掲載作品には無料作品、無料デモ、価格のある作品が含まれるとFAQに記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は全作品に英語版があると述べているが、サイト全体の英語対応を裏付ける公式の言語一覧は確認できていない。公式の編集方針では、作品説明や短評はサイト編集者が執筆し、価格・対応言語などのメタデータは開発者ページを参照するとしている。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125218124794302940"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/playvisualnovels.com-play-visual-novels.md",
+      "summary": "ビジュアルノベルやストーリーゲームを探し、公式配布・販売ページへ移動するためのキュレーションサイト。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Proton VPN",
       "genre": "link-service",
       "url": "https://protonvpn.com",
@@ -221306,6 +221672,28 @@
       "summary": "文章や入力した歌詞から楽曲を生成するサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Supabase Customer Login Issues",
+      "genre": "link-service",
+      "url": "https://status.supabase.com/incidents/01MAW7MQ44VZY83863VYA4Y06N",
+      "pricing": "unknown",
+      "pricing_detail": "このインシデント告知ページの料金情報は記載されていない。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137255109931241741"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/status.supabase.com-supabase-customer-login-issues.md",
+      "summary": "SupabaseのCustomer Login Issuesに関する公式インシデント告知。",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -268568,6 +268956,41 @@
       ]
     },
     {
+      "name": "Hugging Face PEFT",
+      "genre": "other",
+      "url": "https://github.com/huggingface/peft",
+      "repo": "huggingface/peft",
+      "license": "Apache-2.0",
+      "stars": 22079,
+      "language": "Python",
+      "created": "2022-11-25",
+      "updated": "2026-12-23",
+      "forks": 2772,
+      "open_issues": 149,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 34836,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137368436707590615"
+      ],
+      "fetched_at": "2026-12-28T03:27:19.771363+00:00",
+      "path": "entries/other/huggingface-peft.md",
+      "summary": "事前学習済みモデルの全パラメータではなく、一部の追加パラメータを調整するPEFT手法を提供する。READMEはTransformers、Diffusers、Accelerateとの統合を案内し、LoRAを使った学習準備とアダプターの保存・推論時の読み込み例を掲載している。",
+      "purposes": [
+        "training",
+        "model-design"
+      ]
+    },
+    {
       "name": "FileSaver.js",
       "genre": "other",
       "url": "https://github.com/eligrey/FileSaver.js",
@@ -269319,6 +269742,42 @@
       "summary": "SAM 2は、画像と動画を対象とするプロンプト可能な視覚セグメンテーション用モデルです。画像予測、画像の自動マスク生成、動画内の複数オブジェクトのセグメンテーションと追跡に対応するAPIを提供します。READMEは、動画推論でプロンプトを追加し、動画フレームへマスクを伝播できると説明しています。",
       "purposes": [
         "vision"
+      ]
+    },
+    {
+      "name": "TRL",
+      "genre": "other",
+      "url": "https://github.com/huggingface/trl",
+      "repo": "huggingface/trl",
+      "license": "Apache-2.0",
+      "stars": 20108,
+      "language": "Python",
+      "created": "2020-03-27",
+      "updated": "2026-12-27",
+      "forks": 3242,
+      "open_issues": 282,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 58217,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137368436707590615"
+      ],
+      "fetched_at": "2026-12-28T03:27:52.058341+00:00",
+      "path": "entries/other/huggingface-trl.md",
+      "summary": "基盤モデルの事後学習に使うPythonライブラリ。READMEではSFT、GRPO、DPO、KTO、報酬モデル学習などのTrainerと、SFT・DPO・KTO向けCLIを案内している。Transformers上で動作し、DDP、DeepSpeed ZeRO、FSDPなどの分散学習をサポートすると説明されている。",
+      "purposes": [
+        "training",
+        "development",
+        "model-design"
       ]
     },
     {
@@ -274818,6 +275277,43 @@
       "summary": "紙吹雪を表示する。粒子数、発射角度、速度、重力、色、形状、発射位置を設定できる。SVGパスやテキストから独自の形状を作成できる。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "Axolotl",
+      "genre": "other",
+      "url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "repo": "axolotl-ai-cloud/axolotl",
+      "license": "Apache-2.0",
+      "stars": 12828,
+      "language": "Python",
+      "created": "2023-04-14",
+      "updated": "2026-12-25",
+      "forks": 1515,
+      "open_issues": 273,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 80470,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137368436707590615"
+      ],
+      "fetched_at": "2026-12-28T03:26:16.409768+00:00",
+      "path": "entries/other/axolotl-ai-cloud-axolotl.md",
+      "summary": "公式READMEでは、LLMのファインチューニング用フレームワークとして紹介されています。モデル別の設定例や更新履歴にはLoRA、QLoRA、フルファインチューニング、分散MoE学習、GGUFエクスポートなどが挙げられています。利用可能な機能はモデルと設定によって異なります。",
+      "purposes": [
+        "model-serving",
+        "training",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -286031,6 +286527,43 @@
       "summary": "Minecraftクライアント向けの描画エンジン兼最適化mod。READMEでは、フレームレートの改善、マイクロスタッターの低減、複数のグラフィック上の問題の修正を目的としていると説明されています。効果の程度はREADMEでは定量化されていません。",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "torchtune",
+      "genre": "other",
+      "url": "https://github.com/meta-pytorch/torchtune",
+      "repo": "meta-pytorch/torchtune",
+      "license": "BSD-3-Clause",
+      "stars": 5845,
+      "language": "Python",
+      "created": "2023-10-20",
+      "updated": "2026-11-19",
+      "forks": 790,
+      "open_issues": 492,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 65376,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEはtorchtuneの開発が2025年に縮小し、現在は積極的に保守されていないと記載。依存関係と実行環境の詳細は、提供されたREADME本文の範囲では確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137368436707590615"
+      ],
+      "fetched_at": "2026-12-28T03:27:07.166754+00:00",
+      "path": "entries/other/meta-pytorch-torchtune.md",
+      "summary": "LLMのpost-trainingや実験向けPyTorchライブラリ。READMEにはSFT、知識蒸留、DPO、PPO、GRPO、量子化対応学習のレシピ、モデル実装、学習・評価・量子化・推論向けYAML設定が記載されている。",
+      "purposes": [
+        "model-serving",
+        "training",
+        "language",
+        "development"
       ]
     },
     {
@@ -300911,6 +301444,41 @@
         "automation",
         "documents",
         "productivity"
+      ]
+    },
+    {
+      "name": "Stack-chan",
+      "genre": "other",
+      "url": "https://github.com/stack-chan/stack-chan",
+      "repo": "stack-chan/stack-chan",
+      "license": "Apache-2.0",
+      "stars": 1980,
+      "language": "TypeScript",
+      "created": "2021-06-06",
+      "updated": "2026-12-28",
+      "forks": 270,
+      "open_issues": 105,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 795367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137242288422363243"
+      ],
+      "fetched_at": "2026-12-28T03:30:27.776003+00:00",
+      "path": "entries/other/stack-chan-stack-chan.md",
+      "summary": "M5Stack向けのJavaScript駆動ロボット用ファームウェアと、ブラウザー上の設定・MOD作成ツールを提供。MODギャラリーからMODを試してシミュレーターで実行したり、対応デバイスにインストールしたりできる。Blocklyエディター、3Dモデル付きシミュレーター、顔パーツ編集ツール、BLE経由のMediaPi",
+      "purposes": [
+        "3d-motion",
+        "robotics"
       ]
     },
     {
@@ -329345,6 +329913,40 @@
       ]
     },
     {
+      "name": "乔木 UI 学习 · DeepSeek Harness",
+      "genre": "other",
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-dsh",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README では DeepSeek Harness 0.2.2-rc.3 の要件と、0.4.0-rc.1 対応を記載しています。対象環境ごとの互換範囲はリリース版に依存します。macOS での検証範囲は記載されていますが、他 OS は実機未確認です。",
+      "repo": "joeseesun/qiaomu-ui-learn-dsh",
+      "stars": 146,
+      "forks": 17,
+      "open_issues": 0,
+      "size_kb": 12042,
+      "language": "TypeScript",
+      "created": "2026-10-27",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 21,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125233476420993330"
+      ],
+      "fetched_at": "2026-12-28T03:33:18.252552+00:00",
+      "path": "entries/other/joeseesun-qiaomu-ui-learn-dsh.md",
+      "summary": "DeepSeek Harness 上でデザイン参考を閲覧し、UI 用語やスタイルを学び、コメントを Markdown に保存できます。README によると、13,561 件のデザイン参考、184 カテゴリ、検索・お気に入り・閲覧履歴、UI 辞典、スタイル図鑑、審美クイズ、評価・タグ・コメント、Markdown エクス",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ZeroKit",
       "genre": "other",
       "url": "https://github.com/OskarGroth/ZeroKit",
@@ -335543,6 +336145,40 @@
         "agent",
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "CADIO",
+      "genre": "other",
+      "url": "https://github.com/thinksmart-systems/cadio",
+      "repo": "thinksmart-systems/cadio",
+      "license": "Apache-2.0",
+      "stars": 43,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 76182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・検証範囲の記述は作者による説明で、独立した実機評価ではない。デスクトップ配布はmacOS Apple SiliconまたはLinux x86_64（GTK 4.14以上）。ソースビルドにはRust Edition 2024対応ツールチェーン、rustfmt、clippy、just、OpenSpecが必要とされる。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137194315474718736"
+      ],
+      "fetched_at": "2026-12-28T03:31:37.118015+00:00",
+      "path": "entries/other/thinksmart-systems-cadio.md",
+      "summary": "CADIOはRust製の3D CADシステム。READMEは、B-Rep/NURBSジオメトリ、ブーリアン演算、ブレンド、スイープ、ロフト、STEPのインポート・エクスポート、STL・3MF等のメッシュ形式、投影図面生成を機能として挙げている。Rust DSLと設計ドキュメント表現、デスクトップアプリ、ヘッドレスCLI",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -342085,6 +342721,40 @@
       "purposes": [
         "writing",
         "graphics"
+      ]
+    },
+    {
+      "name": "GrokFit",
+      "genre": "other",
+      "url": "https://github.com/Triple-dylan/GrokFit",
+      "repo": "Triple-dylan/GrokFit",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 6,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Botの通知・計画調整や各ウェアラブル連携の動作はREADMEの説明に基づき、独立した実機検証は未確認。ファイルはBot側の/workspaceに保存され、同アカウントの他Botからも読めるとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137073373326758191"
+      ],
+      "fetched_at": "2026-12-28T03:33:40.970182+00:00",
+      "path": "entries/other/triple-dylan-grokfit.md",
+      "summary": "Grok Bot上で動かす30日間のコーチ用キット。Daily 3（運動・栄養・回復）の記録、30日プランの作成、ウェアラブルデータの取り込み、週次レビューなどを含む。READMEではWhoop、Oura、Fitbit、Pixel Watch、Apple Watchに対応すると説明し、それ以外は日次ログまたはエクスポー",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -364813,6 +365483,42 @@
       "purposes": [
         "rag",
         "development"
+      ]
+    },
+    {
+      "name": "Second Brain for AI",
+      "genre": "rag",
+      "url": "https://github.com/rahilp/second-brain-cloudflare",
+      "repo": "rahilp/second-brain-cloudflare",
+      "license": "MIT",
+      "stars": 1050,
+      "language": "TypeScript",
+      "created": "2026-05-09",
+      "updated": "2026-12-27",
+      "forks": 152,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 81624,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは意味検索、対応クライアント、機能上の効果を説明しているが、独立した動作検証は確認していない。README記載の英語向け埋め込みモデルと多言語設定の説明はあるものの、具体的な対応言語一覧は不明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/vzcode/status/2137370480835260855"
+      ],
+      "fetched_at": "2026-12-28T03:23:49.456600+00:00",
+      "path": "entries/rag/rahilp-second-brain-cloudflare.md",
+      "summary": "Cloudflare Workerを共通の永続メモリとして使い、MCPまたはREST経由でClaude、ChatGPT、Cursor、Codex CLIなどから記憶を保存・検索・更新できる。READMEは意味による検索、分類、重複・矛盾検出、記憶間の関連付け、チーム共有、期限リマインダーなどを機能として説明している。ベ",
+      "purposes": [
+        "rag",
+        "coding-agent",
+        "assistant"
       ]
     },
     {
