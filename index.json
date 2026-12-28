@@ -1,5 +1,5 @@
 {
-  "count": 13783,
+  "count": 13807,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -70262,6 +70262,27 @@
       ]
     },
     {
+      "name": "AI News Briefing — December 28",
+      "genre": "article",
+      "url": "https://news-insight-ai.web.app/en/news/20261228_ai-news-daily",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の個別ニュースは報道や当事者の説明をまとめたもの。Apollo 8写真と核実験の関連について、記事はNASAの確認がまだないと記載しており、確定した発見とは扱えない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400194602066093"
+      ],
+      "fetched_at": "2026-12-28T16:59:46.680264+00:00",
+      "path": "articles/2026-12-28-author-ai-news-briefing-december-28.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AI News Today — December 28, 2026",
       "genre": "article",
       "url": "https://aiweekly.co/ai-news-today",
@@ -74374,6 +74395,27 @@
       "path": "articles/2026-12-10-author-anima.md",
       "purposes": [
         "prompting"
+      ]
+    },
+    {
+      "name": "Ant Group's inclusionAI releases Uni-Merge toolkit and merged Qwen checkpoints",
+      "genre": "article",
+      "url": "https://vibecoding.inc/articles/ant-groups-inclusionai-releases-uni-merge-toolkit-and-merged-qwen-checkpoints",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のベンチマーク結果はinclusionAIによる報告で、独立検証済みの実測結果ではない。記事ページの本文を直接取得できず、検索結果に表示された記事情報と公式のGitHub README・Hugging Faceモデルカードを照合した。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400194602066093"
+      ],
+      "fetched_at": "2026-12-28T16:59:06.848352+00:00",
+      "path": "articles/2026-12-28-author-ant-group-s-inclusionai-releases-uni-merge-toolkit-and-merged-qwen-checkpoints.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -78579,6 +78621,27 @@
       ]
     },
     {
+      "name": "CVE-2026-137692: TTSSH2の整数アンダーフロー脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137692",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE.orgの指定レコード本文は今回の取得環境ではJavaScript必須のため直接表示されなかった。公開日と技術内容はJVN、作者のセキュリティアドバイザリ、およびCVE記録の検索結果で確認。CVEレコード単体には修正版の記載が見当たらないが、開発元とJVNはTera Term 5.7.2 / TTSSH2 3.7.2を修正版として案内している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400139971186800"
+      ],
+      "fetched_at": "2026-12-28T17:08:17.560795+00:00",
+      "path": "articles/2026-12-28-author-cve-2026-137692-ttssh2-89dc4cd46d.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CVE-2026-138442: ServiceNow AI Platformの未認証サンドボックス脱出",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
@@ -79424,6 +79487,28 @@
       "fetched_at": "2026-12-28T16:14:04.426074+00:00",
       "path": "articles/2026-12-27-author-cve-2026-160464-gl.inet-ping-traceroute-os-f672620b69.md",
       "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160651：sshpiperのkubernetes・yamlプラグインにおける認証回避",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160651",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEレコードの説明と深刻度はCNAのVulnCheckによる記載。プロジェクトのGitHubアドバイザリにも認証回避の説明があるが、CVEレコードのCVSS 10.0と投稿文が述べる開発元評価9.0の違いは、このレコードだけでは解消できない。実環境での動作や悪用状況は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400139971186800"
+      ],
+      "fetched_at": "2026-12-28T17:09:45.443151+00:00",
+      "path": "articles/2026-12-28-author-cve-2026-160651-sshpiper-kubernetes-yaml-56e137e727.md",
+      "purposes": [
+        "ops",
         "security"
       ]
     },
@@ -103993,6 +104078,25 @@
       ]
     },
     {
+      "name": "NVIDIAのオープンモデル戦略とNemotron 4についてのJensen Huangの発言",
+      "genre": "article",
+      "url": "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400194602066093"
+      ],
+      "fetched_at": "2026-12-28T16:59:18.751160+00:00",
+      "path": "articles/2026-12-27-author-nvidia-nemotron-4-jensen-huang.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "NVIDIA研究者の「You don’t need long context」論文を紹介する記事",
       "genre": "article",
       "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
@@ -116845,6 +116949,28 @@
       "purposes": [
         "language",
         "eval"
+      ]
+    },
+    {
+      "name": "This New Tool Is Like Jarvis For Blender — Stefan 3D AI",
+      "genre": "article",
+      "url": "https://youtu.be/3Ilkck98NuM",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画内で報告された「1日未満でゲーム向け港を制作」という所要時間・成果は独立検証されていない。ChatGPTまたはClaudeの既存サブスクリプションで利用できるという説明について、対象プランや接続条件は公式資料で確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Stefan_3D_AI/status/2137203005464453605"
+      ],
+      "fetched_at": "2026-12-28T16:52:25.635696+00:00",
+      "path": "articles/2026-12-27-author-this-new-tool-is-like-jarvis-for-blender-stefan-3d-ai.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -134555,6 +134681,41 @@
       "summary": "低コストモデル向けのコーディングエージェント。READMEでは、複数のエージェントハーネスの切り替え、ACPクライアントからの起動、Codex exec protocolとの互換性、MCP・skills・hooks・permissions・AGENTS.mdのサポートを説明している。コマンドはmacOS・Linux・W",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Multica",
+      "genre": "coding-agent",
+      "url": "https://github.com/multica-ai/multica",
+      "repo": "multica-ai/multica",
+      "license": "unknown",
+      "stars": 62094,
+      "language": "Go",
+      "created": "2026-01-13",
+      "updated": "2026-12-28",
+      "forks": 8162,
+      "open_issues": 2478,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 544007,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「共有ボードでissueをAIに割り当て」と紹介しているが、投稿本文は途中で切れており、追加の主張は確認できない。READMEはsource-availableと説明している一方、ライセンス欄はunknown。利用条件はリポジトリのライセンス資料で別途確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/naka_1717/status/2130633979137028122"
+      ],
+      "fetched_at": "2026-12-28T16:53:31.457793+00:00",
+      "path": "entries/coding-agent/multica-ai-multica.md",
+      "summary": "Antigravity、Claude Code、Codex、Cursorなどのコーディングエージェントとチームメンバーを共有ワークスペースに接続し、issueをエージェントに割り当てて実行し、コメントや差分をレビューする。READMEには定期実行やwebhookによる作業開始、実行ログの確認、セルフホストの説明もある。",
+      "purposes": [
+        "coding-agent",
+        "integration"
       ]
     },
     {
@@ -161734,6 +161895,43 @@
       "summary": "Pi coding agent向けの拡張、スキル、スクリプトを収録。READMEでは、モデル別の圧縮しきい値、セッションの分岐や移動、セッション内容のMarkdown出力、MCPツールの呼び出しごとの承認、モデル切り替えの通知などを紹介している。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "maneki-vfx",
+      "genre": "coding-agent",
+      "url": "https://github.com/francosae/maneki-vfx",
+      "repo": "francosae/maneki-vfx",
+      "license": "MIT",
+      "stars": 147,
+      "language": "GDScript",
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 19090,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2130942360851026141"
+      ],
+      "fetched_at": "2026-12-28T17:03:44.390092+00:00",
+      "path": "entries/coding-agent/francosae-maneki-vfx.md",
+      "summary": "READMEによると、Godot 4向けに2D・3DのゲームエフェクトをJSONで記述し、GLSLへコンパイルする。コーディングエージェントに自然文で効果を依頼するか、JSON仕様を直接用いて作成できる。例ではタイムライン上のレイヤー、形状・色・発光、時間変化、ヒットストップや画面揺れを指定している。READMEには6",
+      "purposes": [
+        "coding-agent",
+        "animation",
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -226142,6 +226340,42 @@
       ]
     },
     {
+      "name": "img-comparison-slider",
+      "genre": "link-inspiration",
+      "url": "https://github.com/sneas/img-comparison-slider",
+      "repo": "sneas/img-comparison-slider",
+      "license": "MIT",
+      "stars": 886,
+      "language": "TypeScript",
+      "created": "2019-07-31",
+      "updated": "2026-11-04",
+      "forks": 60,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 50759,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:13:18.470732+00:00",
+      "path": "entries/link-inspiration/sneas-img-comparison-slider.md",
+      "summary": "前後の画像をスライダーで比較するWeb Component。水平・垂直方向、初期位置、ホバー時の自動スライド、キーボード操作、ハンドルのみのドラッグを属性で設定でき、位置変更時にslideイベントを発火する。",
+      "purposes": [
+        "inspiration",
+        "documents",
+        "system"
+      ]
+    },
+    {
       "name": "UI Catalogue",
       "genre": "link-inspiration",
       "url": "https://github.com/Danil0v3s/ui-catalogue",
@@ -238912,6 +239146,43 @@
       ]
     },
     {
+      "name": "MiniMax-MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "repo": "MiniMax-AI/MiniMax-MCP",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはツールの利用で費用が発生する可能性を案内していますが、料金や利用上限はこの資料から確認できません。日本語の入出力対応もREADMEでは確認できません。",
+      "stars": 1623,
+      "forks": 295,
+      "open_issues": 42,
+      "size_kb": 186,
+      "language": "Python",
+      "created": "2025-04-10",
+      "updated": "2026-11-10",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/achxvi/status/2137571782639099968"
+      ],
+      "fetched_at": "2026-12-28T17:18:28.984742+00:00",
+      "path": "entries/mcp-server/minimax-ai-minimax-mcp.md",
+      "summary": "MiniMaxのAPIをMCPクライアントから利用し、テキスト音声変換、音声クローニング、音声デザイン、動画生成、画像生成、画像編集などを行うための公式MCPサーバー。READMEにはstdioとSSEの2種類の通信方式が記載されています。",
+      "purposes": [
+        "mcp-server",
+        "image-gen",
+        "video-gen",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "RustXNG",
       "genre": "mcp-server",
       "url": "https://github.com/RustXNG/RustXNG",
@@ -243729,6 +244000,41 @@
         "3d-motion",
         "assets",
         "agent"
+      ]
+    },
+    {
+      "name": "Kokoro Text to Speech MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/mberg/kokoro-tts-mcp",
+      "repo": "mberg/kokoro-tts-mcp",
+      "license": "Apache-2.0",
+      "stars": 83,
+      "language": "Python",
+      "created": "2025-03-23",
+      "updated": "2025-09-12",
+      "forks": 19,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 87,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの例ではTTS_LANGUAGEがen-us。日本語音声の対応はREADMEから確認できない。READMEはkokoro-onnxのモデル重みとvoicesファイル、uv、MP3変換用ffmpegを案内している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/achxvi/status/2137571782639099968"
+      ],
+      "fetched_at": "2026-12-28T17:19:03.688394+00:00",
+      "path": "entries/mcp-server/mberg-kokoro-tts-mcp.md",
+      "summary": "Kokoro Text to Speech MCPサーバー。MP3ファイルを生成し、設定によりS3へアップロードできる。README記載のTTS設定には音声、速度、言語があり、クライアントからテキストまたはファイルを指定して生成を依頼できる。",
+      "purposes": [
+        "mcp-server",
+        "tts-audio"
       ]
     },
     {
@@ -249726,6 +250032,41 @@
       "purposes": [
         "model-serving",
         "agent"
+      ]
+    },
+    {
+      "name": "Grok-1",
+      "genre": "model-serving",
+      "url": "https://github.com/xai-org/grok-1",
+      "repo": "xai-org/grok-1",
+      "license": "Apache-2.0",
+      "stars": 52289,
+      "language": "Python",
+      "created": "2024-03-17",
+      "updated": "2024-08-30",
+      "forks": 8524,
+      "open_issues": 127,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1008,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実行に十分なGPUメモリが必要としていますが、必要なGPU構成や実行時の性能は未記載です。READMEに記載された重みの取得先・方法とライセンス条件を確認して利用してください。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2137553063993082059"
+      ],
+      "fetched_at": "2026-12-28T17:17:18.446637+00:00",
+      "path": "entries/model-serving/xai-org-grok-1.md",
+      "summary": "公式READMEによると、JAXの例コードでGrok-1のチェックポイントを読み込み、テスト入力に対するサンプルを生成できます。モデル仕様として314Bパラメータ、MoE構造、最大コンテキスト長8192トークンを記載しています。",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -280769,6 +281110,40 @@
       ]
     },
     {
+      "name": "React Select",
+      "genre": "other",
+      "url": "https://github.com/JedWatson/react-select",
+      "repo": "JedWatson/react-select",
+      "license": "MIT",
+      "stars": 27999,
+      "language": "TypeScript",
+      "created": "2014-08-26",
+      "updated": "2026-07-16",
+      "forks": 4084,
+      "open_issues": 508,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19377,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文では画像形式選択への利用例として紹介されているが、READMEの例は一般的な選択UIで、画像形式に特化した実装例は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:14:17.687376+00:00",
+      "path": "entries/other/jedwatson-react-select.md",
+      "summary": "Reactアプリに選択コントロールを組み込める。選択肢の指定、単一・複数選択、検索、プレースホルダー、状態の制御に対応するとREADMEに記載。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenLogi",
       "genre": "other",
       "url": "https://github.com/AprilNEA/OpenLogi",
@@ -292259,6 +292634,42 @@
       "purposes": [
         "media",
         "hardware"
+      ]
+    },
+    {
+      "name": "Moveable",
+      "genre": "other",
+      "url": "https://github.com/daybrush/moveable",
+      "repo": "daybrush/moveable",
+      "license": "MIT",
+      "stars": 10759,
+      "language": "TypeScript",
+      "created": "2019-07-05",
+      "updated": "2024-06-03",
+      "forks": 656,
+      "open_issues": 454,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 80957,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はオンライン画像編集UIを構成する10個の部品を紹介していますが、この候補について確認できたのはMoveableの機能と基本導入例です。投稿で述べられたドラッグ回転用途における具体的な組み込み方法や、オンライン編集画面での動作は個別に確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:13:58.647306+00:00",
+      "path": "entries/other/daybrush-moveable.md",
+      "summary": "DOMおよびSVG要素にドラッグ、リサイズ、スケール、回転、ワープ、ピンチ、グループ操作、ガイドラインへのスナップなどを付加するライブラリです。READMEは主要ブラウザー、SVG要素、3D Transformのサポートも記載しています。",
+      "purposes": [
+        "3d-motion",
+        "development",
+        "graphics"
       ]
     },
     {
@@ -311482,6 +311893,40 @@
       ]
     },
     {
+      "name": "react-easy-crop",
+      "genre": "other",
+      "url": "https://github.com/ValentinH/react-easy-crop",
+      "repo": "ValentinH/react-easy-crop",
+      "license": "MIT",
+      "stars": 2802,
+      "language": "TypeScript",
+      "created": "2018-06-18",
+      "updated": "2026-12-23",
+      "forks": 184,
+      "open_issues": 8,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 9773,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:12:49.992072+00:00",
+      "path": "entries/other/valentinh-react-easy-crop.md",
+      "summary": "画像またはHTML5対応動画のクロップUIをReactアプリに追加できる。ドラッグ、ズーム、回転に対応し、クロップ領域の寸法をピクセル値または割合で取得できる。READMEは画像形式についてJPEG、PNG、GIFを例示している。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Liquid AI Cookbook",
       "genre": "other",
       "url": "https://github.com/Liquid4All/cookbook",
@@ -321261,6 +321706,42 @@
       ]
     },
     {
+      "name": "Emoji Picker React",
+      "genre": "other",
+      "url": "https://github.com/ealush/emoji-picker-react",
+      "repo": "ealush/emoji-picker-react",
+      "license": "MIT",
+      "stars": 1482,
+      "language": "TypeScript",
+      "created": "2017-05-19",
+      "updated": "2026-12-27",
+      "forks": 213,
+      "open_issues": 19,
+      "commits_30d": 88,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 177969,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:14:16.852667+00:00",
+      "path": "entries/other/ealush-emoji-picker-react.md",
+      "summary": "React向けの絵文字ピッカーを提供する。完成済みコンポーネントと、検索・カテゴリ移動・一覧などを組み合わせるheadless形式がある。READMEは複数語検索、キーボード操作、最近使った絵文字、28言語の絵文字データセット、画像ベースのカスタム絵文字を機能として記載している。カスタム絵文字をステッカー素材として使う",
+      "purposes": [
+        "training",
+        "web-ui",
+        "system"
+      ]
+    },
+    {
       "name": "Sakuga VFX",
       "genre": "other",
       "url": "https://github.com/finktheartist/sakuga-vfx",
@@ -325501,6 +325982,42 @@
       ]
     },
     {
+      "name": "React Circular Progressbar",
+      "genre": "other",
+      "url": "https://github.com/kevinsqi/react-circular-progressbar",
+      "repo": "kevinsqi/react-circular-progressbar",
+      "license": "MIT",
+      "stars": 1119,
+      "language": "TypeScript",
+      "created": "2016-05-29",
+      "updated": "2025-02-23",
+      "forks": 128,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3697,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137504941988253702"
+      ],
+      "fetched_at": "2026-12-28T17:14:23.146724+00:00",
+      "path": "entries/other/kevinsqi-react-circular-progressbar.md",
+      "summary": "SVGで円形プログレスバーを表示するReactコンポーネント。最小値・最大値、表示テキスト、線幅、背景、時計回り／反時計回り、円弧の割合、各SVG要素のスタイルを設定できる。READMEにはbuildStylesを使った色・回転・線端・文字サイズ・遷移時間の設定例も掲載されている。投稿者は画像編集UIの書き出し進捗表示",
+      "purposes": [
+        "image-gen",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "repo": "Tencent/WeVisOne-VL",
       "name": "WeVisOne-VL",
       "genre": "other",
@@ -329320,6 +329837,40 @@
       ]
     },
     {
+      "name": "Modular Avatar",
+      "genre": "other",
+      "url": "https://github.com/bdunderscore/modular-avatar",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに具体的な導入・操作手順、依存関係、実行条件の記載はありません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "bdunderscore/modular-avatar",
+      "stars": 855,
+      "forks": 119,
+      "open_issues": 297,
+      "size_kb": 62640,
+      "language": "C#",
+      "created": "2022-08-27",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 55,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130595810962481582"
+      ],
+      "fetched_at": "2026-12-28T17:02:22.432242+00:00",
+      "path": "entries/other/bdunderscore-modular-avatar.md",
+      "summary": "アバターに衣装やギミックを追加するため、プレハブのアーマチュアを親アバターへ統合し、可能な場合は既存ボーンを再利用して新規ボーン数を抑える。部分コンポーネントのAnimatorも親アバターへ統合できる。READMEはアバター設定を分割し、コンポーネントを配布するための非破壊的なツールキットと説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "HOPEJr",
       "genre": "other",
       "url": "https://github.com/TheRobotStudio/HOPEJr",
@@ -331231,6 +331782,41 @@
       "purposes": [
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "LLM architecture from scratch",
+      "genre": "other",
+      "url": "https://github.com/YeonwooSung/llm-architecture-from-scratch",
+      "repo": "YeonwooSung/llm-architecture-from-scratch",
+      "license": "BSD-3-Clause",
+      "stars": 737,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 86,
+      "size_kb": 5367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125501251278295216"
+      ],
+      "fetched_at": "2026-12-28T16:49:43.728726+00:00",
+      "path": "entries/other/yeonwoosung-llm-architecture-from-scratch.md",
+      "summary": "GPT-2 XL、Llama 3/3.2、OlMo 2、Phi-4、DeepSeek v3、Gemma 3、xLSTM、Mistral、Llama 4、Qwen3、SmolLM3、Kimi K2、GPT OSS、GLM 4.5、Grok 2.5、MiniMax M2、Qwen3 Next、Ouro Thinking、O",
+      "purposes": [
+        "language",
+        "assistant"
       ]
     },
     {
@@ -348917,6 +349503,40 @@
       "summary": "スポーツのマーカーレス・モーションキャプチャデータを閲覧・分析用に取得できる。READMEのデータ概要には、バスケットボールのフリースロー（参加者5人、試行583件、セッション2件）とホッケーのゴールキーパーセーブ（参加者1人、試行81件、セッション1件）が掲載されている。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Hollowcore",
+      "genre": "other",
+      "url": "https://github.com/kevintngo/hollowcore",
+      "repo": "kevintngo/hollowcore",
+      "license": "MIT",
+      "stars": 99,
+      "language": "TypeScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "forks": 24,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 167031,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2130942360851026141"
+      ],
+      "fetched_at": "2026-12-28T17:04:55.976521+00:00",
+      "path": "entries/other/kevintngo-hollowcore.md",
+      "summary": "READMEでは、ブラウザで遊ぶ見下ろし型の弾幕ダンジョンシューターとして紹介されています。6つのゾーンを進み、敵との戦闘、複数の部屋目標、武器・能力、ゾーンごとの環境要素を扱います。操作はキーボードとマウス、横向きのタッチ画面、ゲームパッドに対応するとREADMEに記載されています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -381400,6 +382020,42 @@
       ]
     },
     {
+      "name": "Supermemory",
+      "genre": "rag",
+      "url": "https://github.com/supermemoryai/supermemory",
+      "repo": "supermemoryai/supermemory",
+      "license": "MIT",
+      "stars": 32338,
+      "language": "TypeScript",
+      "created": "2024-02-27",
+      "updated": "2026-12-28",
+      "forks": 2848,
+      "open_issues": 104,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 216451,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/naka_1717/status/2130633979137028122"
+      ],
+      "fetched_at": "2026-12-28T16:54:38.288785+00:00",
+      "path": "entries/rag/supermemoryai-supermemory.md",
+      "summary": "公式READMEでは、会話から事実や好みを抽出して記憶し、ユーザープロファイルを維持する機能、記憶と文書チャンクを検索する機能、Google Drive・Gmail・Notion・OneDrive・GitHubとの連携、PDF・画像・動画・コードの処理を案内している。Claude Code、Muse Code、Curs",
+      "purposes": [
+        "rag",
+        "coding-agent",
+        "documents"
+      ]
+    },
+    {
       "name": "STORM / Co-STORM",
       "genre": "rag",
       "url": "https://github.com/stanford-oval/storm",
@@ -388885,6 +389541,42 @@
       ]
     },
     {
+      "name": "YoVoice",
+      "genre": "tts-audio",
+      "url": "https://github.com/leemysw/yovoice",
+      "repo": "leemysw/yovoice",
+      "license": "Apache-2.0",
+      "stars": 2663,
+      "language": "TypeScript",
+      "created": "2026-09-15",
+      "updated": "2026-12-28",
+      "forks": 227,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは100%ローカル実行、クラウドAPI不使用などをうたっているが、ここでは実機検証していない。利用可能な自然言語入力は機能やモデルごとに異なる可能性があり、READMEの12言語表記はUI言語の対応を示す。モデル別の言語対応条件はREADME抜粋だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/achxvi/status/2137571782639099968"
+      ],
+      "fetched_at": "2026-12-28T17:18:33.480431+00:00",
+      "path": "entries/tts-audio/leemysw-yovoice.md",
+      "summary": "READMEによると、音声合成、参照音声による音声クローニング、音声デザイン、感情・話し方の調整、台詞単位の動画・字幕吹き替え、音声認識と字幕書き出し、楽曲・インスト生成、ステム分離、MIDI化、General MIDIによるスコア再生と書き出しに対応する。CLIとAgent Skill、CursorおよびClaude",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "media"
+      ]
+    },
+    {
       "repo": "jianfch/stable-ts",
       "name": "stable-ts",
       "genre": "tts-audio",
@@ -390802,6 +391494,40 @@
       "fetched_at": "2026-12-25T11:00:57.383590+00:00",
       "path": "entries/tts-audio/maxwhipw-marmalade-stt-android.md",
       "summary": "READMEによると、Android上で端末内音声認識を行い、音声入力キーボードおよび他アプリ向けのAndroid音声認識サービスとして利用できます。リアルタイム文字表示（多くのエンジン）、フィラー語除去、数字整形、独自置換、音声ファイルの転写に対応すると説明されています。音声認識は端末内で行い、音声を保存・アップロー",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "开口 Kaikou",
+      "genre": "tts-audio",
+      "url": "https://github.com/syydaniel/kaikou",
+      "repo": "syydaniel/kaikou",
+      "license": "unknown",
+      "stars": 135,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-22",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 1295,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明と作者による体験・評価は独立した動作検証ではない。README記載ではApple Silicon搭載Macが必要。利用前に各音声モデルの最新ライセンス条件を確認するよう作者が案内している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/achxvi/status/2137571782639099968"
+      ],
+      "fetched_at": "2026-12-28T17:18:40.382126+00:00",
+      "path": "entries/tts-audio/syydaniel-kaikou.md",
+      "summary": "自分の声をクローンして動画用のナレーションを作成する。READMEでは、録音、読み上げ文の確認、参考音声の選別、音声への効果付けなどの工程を案内すると説明している。空谷の残響、古いラジオ、水中の声のような音響効果もコマンドで適用できるとしている。",
       "purposes": [
         "tts-audio"
       ]
@@ -403414,6 +404140,43 @@
       "summary": "画面録画をiPhone 15/16/17 Pro、iPad Pro 11インチ（横向き）、MacBook Pro 14のフレームで包める。汎用フレームや枠なしも選択可能。背景、トリミング、0.25〜4倍速、ズーム、手動配置のタップ演出を編集できる。背景付きはH.264のMP4、透過はHEVC＋アルファのMOVで書き出す",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Violin",
+      "genre": "video-gen",
+      "url": "https://github.com/shang-zhu/violin",
+      "repo": "shang-zhu/violin",
+      "license": "MIT",
+      "stars": 1099,
+      "language": "Python",
+      "created": "2026-04-07",
+      "updated": "2026-09-04",
+      "forks": 159,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 56185,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "既定構成ではTogether AIのAPIキーが推奨されています。API利用料金や各プロバイダーの利用条件は添付READMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/achxvi/status/2137571782639099968"
+      ],
+      "fetched_at": "2026-12-28T17:18:49.901998+00:00",
+      "path": "entries/video-gen/shang-zhu-violin.md",
+      "summary": "動画から音声を抽出し、音声認識、翻訳、吹き替え音声の合成を行い、動画に再結合します。任意でSRT字幕を出力できます。CLI、FastAPIのWebアプリ、Claude Code skillとして利用できます。READMEには33の翻訳先言語、16言語向けの音声選択肢、動画内Q&A、音声ピッカー、6つのスタイルプロファイ",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "coding-agent",
+        "translation"
       ]
     },
     {
