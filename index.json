@@ -1,5 +1,5 @@
 {
-  "count": 13516,
+  "count": 13529,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31523,6 +31523,42 @@
       ]
     },
     {
+      "name": "zoomin",
+      "genre": "3d-motion",
+      "url": "https://github.com/qualixar/zoomin",
+      "repo": "qualixar/zoomin",
+      "license": "unknown",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 14254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・生成例は作者側の説明であり、独立した動作確認は未実施。リポジトリAPIではライセンスがunknown。READMEのMITバッジとライセンス本文の内容は、この入力資料だけでは照合できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137443438278701285"
+      ],
+      "fetched_at": "2026-12-28T10:54:15.824602+00:00",
+      "path": "entries/3d-motion/qualixar-zoomin.md",
+      "summary": "Claude Code、Codex、Antigravityなどのコーディングエージェントに指示し、回転・再生・分解・ズームができる3D解説モデルを生成するためのskill。READMEは、ソースを調べてコードからモデルを作り、部品の干渉や浮きを測定し、単体のHTMLファイルとして渡すと説明している。",
+      "purposes": [
+        "3d-motion",
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "3d-shorts-skill-aiwithfz",
       "genre": "3d-motion",
       "url": "https://github.com/aiwithfz/3d-shorts-skill-aiwithfz",
@@ -38438,6 +38474,42 @@
       ]
     },
     {
+      "name": "nanobot",
+      "genre": "agent-framework",
+      "url": "https://github.com/HKUDS/nanobot",
+      "repo": "HKUDS/nanobot",
+      "license": "MIT",
+      "stars": 51048,
+      "language": "Python",
+      "created": "2026-02-01",
+      "updated": "2026-12-28",
+      "forks": 8861,
+      "open_issues": 630,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 163810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Mr_Buzzoni/status/2137487722646302866"
+      ],
+      "fetched_at": "2026-12-28T11:11:11.174667+00:00",
+      "path": "entries/agent-framework/hkuds-nanobot.md",
+      "summary": "READMEによると、nanobotはAIモデルをブラウザー、ターミナル、チャットアプリから利用するセルフホスト型ワークスペース。WebUIでは会話を最大4つのペインに分け、会話中に後続メッセージをキューに入れたり、@でセッション間のコンテキストを参照したりできる。TUIと単発実行CLI、15以上のチャットアプリ連携、",
+      "purposes": [
+        "agent-framework",
+        "assistant",
+        "system"
+      ]
+    },
+    {
       "name": "Huginn",
       "genre": "agent-framework",
       "url": "https://github.com/huginn/huginn",
@@ -38992,6 +39064,41 @@
         "agent-framework",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "QwenPaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/agentscope-ai/QwenPaw",
+      "repo": "agentscope-ai/QwenPaw",
+      "license": "Apache-2.0",
+      "stars": 38790,
+      "language": "Python",
+      "created": "2026-02-24",
+      "updated": "2026-12-28",
+      "forks": 3390,
+      "open_issues": 1312,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 175173,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果はプロジェクト作者の説明であり、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Mr_Buzzoni/status/2137487722646302866"
+      ],
+      "fetched_at": "2026-12-28T11:12:17.952219+00:00",
+      "path": "entries/agent-framework/agentscope-ai-qwenpaw.md",
+      "summary": "READMEでは、QwenPawをローカルまたはクラウドに配置でき、Skills・Pluginsで機能を拡張し、DingTalk、Lark、WeChat、Discord、Telegram、iMessage、QQなどのチャネルに接続できると説明している。定期タスク、コードの読み書き・レビュー・テスト、文書処理、情報収集、",
+      "purposes": [
+        "agent-framework",
+        "documents"
       ]
     },
     {
@@ -84623,6 +84730,28 @@
       "path": "articles/2026-12-11-author-elevenlabs-ai-impact-album-volume-1.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ElevenLabsの吹き替えは無料でどこまで？日本語動画→英語を実測",
+      "genre": "article",
+      "url": "https://kaigaisubsc.com/elevenlabs-dubbing-free-test/",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の検証対象は著者による2026年11月のDubbing v2（アルファ表示）の短い動画で、他の動画・条件での再現性は未確認。吹き替え動画の商用利用条件は記事でも未確認とされている。料金・プラン条件は変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ElevenlabsJapan/status/2125424239419466074"
+      ],
+      "fetched_at": "2026-12-28T10:49:31.528377+00:00",
+      "path": "articles/2026-11-15-author-elevenlabs.md",
+      "purposes": [
+        "tts-audio",
+        "translation"
       ]
     },
     {
@@ -145694,6 +145823,40 @@
       ]
     },
     {
+      "name": "Building a Coding Agent From Scratch",
+      "genre": "coding-agent",
+      "url": "https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course",
+      "repo": "itsdecodingai/building-a-coding-agent-from-scratch-course",
+      "license": "Apache-2.0",
+      "stars": 1442,
+      "language": "Python",
+      "created": "2026-06-19",
+      "updated": "2026-10-24",
+      "forks": 331,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 23,
+      "size_kb": 67670,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実行費用を「$0」と表示していますが、セットアップではLLM APIキーの設定を求めています。実際の料金や無料利用条件はREADMEだけでは確認できません。依存パッケージのバージョンや対応OSも明記されていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137353962957283577"
+      ],
+      "fetched_at": "2026-12-28T11:13:45.483156+00:00",
+      "path": "entries/coding-agent/itsdecodingai-building-a-coding-agent-from-scratch-course.md",
+      "summary": "READMEによると、コードエージェントのループを実装し、ツール、スキル、権限、サンドボックス、メモリ、コンテキスト圧縮、セッション記録・再生、遠隔実行、サブエージェント、評価を含むハーネスを学べます。完成版にはTUIとModal上のリモート実行構成が記載されています。これらはREADMEの説明であり、個別の機能を独立",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Unity Skills",
       "genre": "coding-agent",
       "url": "https://github.com/Unity-Technologies/skills",
@@ -148479,6 +148642,41 @@
       "purposes": [
         "coding-agent",
         "network"
+      ]
+    },
+    {
+      "name": "Gentle Shell",
+      "genre": "coding-agent",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
+      "repo": "Gentleman-Programming/gentle-shell-gpui",
+      "license": "MIT",
+      "stars": 860,
+      "language": "Rust",
+      "created": "2026-11-06",
+      "updated": "2026-12-28",
+      "forks": 158,
+      "open_issues": 714,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、接続マシンごとのエージェント間メッセージ送信は初期状態で無効、Windows上のエージェントは他マシンへ送信できる一方で他マシンからの送信を受けられないとされています。投稿抜粋が述べる最新のモバイル操作の実機未テスト状況は、添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/maduraigak/status/2137486572282863658"
+      ],
+      "fetched_at": "2026-12-28T10:50:22.272049+00:00",
+      "path": "entries/coding-agent/gentleman-programming-gentle-shell-gpui.md",
+      "summary": "READMEによると、Gentle Shellのネイティブデスクトップワークスペースとして、ターミナル、ファイル、Git、プレビューを一つのウィンドウで扱えます。Command centerでは、このコンピューターと接続したマシン上のエージェントセッションを一覧し、質問への応答やセッションへのメッセージ送信ができます。",
+      "purposes": [
+        "coding-agent",
+        "system"
       ]
     },
     {
@@ -173398,6 +173596,40 @@
       ]
     },
     {
+      "name": "ANIMARE",
+      "genre": "coding-agent",
+      "url": "https://github.com/hxqqxh1234-alt/ANIMARE",
+      "repo": "hxqqxh1234-alt/ANIMARE",
+      "license": "unknown",
+      "language": "Python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は、未経験者が別の環境で未知の絵を使って全工程を再現できるか未検証と記載。PSD2Liveと任意のネイティブレンダラーは別途インストールが必要だが、READMEだけでは対応版・詳細な環境要件を確認できない。オープンソースライセンスは付与されていないとREADMEに記載。 GitHub APIでライセンスを確認できていません。",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7552,
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137398136519663854"
+      ],
+      "fetched_at": "2026-12-28T10:58:29.954499+00:00",
+      "path": "entries/coding-agent/hxqqxh1234-alt-animare.md",
+      "summary": "READMEによると、1枚のイラストからLive2D用ポートレートを作る会話型ワークフロー。コーディングエージェントが絵をパーツに分け、隠れる領域を補い、その絵に合わせたリグを作成する。改訂ごとの入力を保持し、メッシュと遮蔽を確認して、外部エディターを操作し.psd2liveプロジェクト、.cmo3ファイル、VTube",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "BRAIN",
       "genre": "coding-agent",
       "url": "https://github.com/vinipx/brain",
@@ -176993,6 +177225,28 @@
       ]
     },
     {
+      "name": "Freebuff",
+      "genre": "coding-agent",
+      "url": "https://freebuff.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式Docsでは広告で運営する無料利用と任意の有料プランを案内。月払い表示はStarter $8、Plus $25、Pro $60。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Shalini_tech/status/2137488198989402544"
+      ],
+      "fetched_at": "2026-12-28T10:54:41Z",
+      "path": "links/coding-agent/freebuff.com-freebuff.md",
+      "summary": "プロジェクト内のコードを扱うAIコーディングエージェントを提供するサービス。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "GLM-5.3",
       "genre": "coding-agent",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
@@ -178381,6 +178635,41 @@
       "purposes": [
         "coding-agent",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Pixel Buddy",
+      "genre": "coding-agent",
+      "url": "https://github.com/Changan-Su/pixel-buddy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と手順はREADMEの記述に基づく。個別環境での実用性・再現性は未確認（unverified）。",
+      "repo": "Changan-Su/pixel-buddy",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1335,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137382780832972921"
+      ],
+      "fetched_at": "2026-12-28T10:59:14.935199+00:00",
+      "path": "entries/coding-agent/changan-su-pixel-buddy.md",
+      "summary": "キャラクター画像または短い説明をAgentに渡し、入力欄・カード・ページの端に置くループ式のピクセルキャラクターを作る。READMEによると、プレビュー用HTML、透明GIF、静止PNG、Webサイトに組み込むJavaScriptファイル2つを出力する。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
       ]
     },
     {
@@ -227180,6 +227469,30 @@
       "summary": "ソースコードを見栄えのする画像にして共有するWebサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "genre": "link-service",
+      "url": "https://chatgpt.com/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランあり。有料プランも提供。公式ヘルプではChatGPT Plusを月額20米ドルと記載（確認日 2026-12-28）。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の9カテゴリ比較においてChatGPTがどの項目に対応するか、また他の短縮URLの行き先はこの候補の根拠に含めていない。ChatGPTの無料枠・機能上限は変わる場合がある。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/zara_tech_ai/status/2125399006847324555"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/chatgpt.com-chatgpt.md",
+      "summary": "対話型AIサービス。",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -336700,6 +337013,40 @@
       ]
     },
     {
+      "name": "Paraph",
+      "genre": "other",
+      "url": "https://github.com/mr-karan/paraph",
+      "repo": "mr-karan/paraph",
+      "license": "AGPL-3.0",
+      "stars": 241,
+      "language": "Rust",
+      "created": "2026-12-01",
+      "updated": "2026-12-22",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11544,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2137368716887138391"
+      ],
+      "fetched_at": "2026-12-28T11:13:23.744252+00:00",
+      "path": "entries/other/mr-karan-paraph.md",
+      "summary": "サーバー上でMarkdown文書をリアルタイム共同編集する。リッチテキストとMarkdownソースの両方を扱い、提案モード、コメント、承認、バージョン履歴を提供するとREADMEに記載。MCP経由でエージェントが変更を提案でき、権限設定により提案専用にできる。",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Best Agent Memory MCP",
       "genre": "other",
       "url": "https://github.com/Glen-Web-App/best-agent-memory-mcp",
@@ -352705,6 +353052,40 @@
       "summary": "READMEでは、前方カメラのResNet-34＋FPNとLiDARのPointPillars特徴をBEV上で融合し、車・歩行者・自転車の7自由度3DボックスをCenterPointで推定する構成を説明している。LiDAR点を画像へ投影し、対応する画像特徴をBEVセルに集約する。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Godot ML Upscaler",
+      "genre": "other",
+      "url": "https://github.com/MILES-FAN/godot-ml-upscaler",
+      "repo": "MILES-FAN/godot-ml-upscaler",
+      "license": "MIT",
+      "stars": 8,
+      "language": "C++",
+      "created": "2026-12-25",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 7929,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の画質・速度比較は作者によるデモシーンでの測定値で、独立した実測ではありません。FSR 4は対応カードで未テストと明記されています。Linux/macOSのテスト量はWindowsより少ないとされています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2137413235326464206"
+      ],
+      "fetched_at": "2026-12-28T10:57:38.527808+00:00",
+      "path": "entries/other/miles-fan-godot-ml-upscaler.md",
+      "summary": "GodotのForward+レンダラーにXeSS、FSR 3.1、FSR 4、DLSS、MetalFX Temporalを追加するアップスケーリングアドオンです。利用可能な方式はOS・GPU・ドライバー等に依存し、利用できない方式は代替バックエンドまたはGodot標準のFSR 2に切り替わります。デモオーバーレイでは方",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -407338,6 +407719,38 @@
         "tts-audio",
         "language",
         "media"
+      ]
+    },
+    {
+      "name": "pixel-tag",
+      "genre": "video-gen",
+      "url": "https://github.com/baronbaker/pixel-tag",
+      "repo": "baronbaker/pixel-tag",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1752,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2137428335625932898"
+      ],
+      "fetched_at": "2026-12-28T10:56:22.166241+00:00",
+      "path": "entries/video-gen/baronbaker-pixel-tag.md",
+      "summary": "JSONのストーリーボードに動作を並べ、ピクセルマスコットの動きを作成できる。名前の文字を描かせるほか、録画した署名のストロークを順番とリズムに沿って描き直す手順が記載されている。コンタクトシートで全体を確認してから、透明動画、グリーンスクリーン動画、WebM、GIFに書き出せるとREADMEは説明している。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
