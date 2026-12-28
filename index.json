@@ -1,5 +1,5 @@
 {
-  "count": 13950,
+  "count": 13977,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7692,6 +7692,43 @@
         "3d-motion",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "MathBox",
+      "genre": "3d-motion",
+      "url": "https://github.com/unconed/mathbox",
+      "repo": "unconed/mathbox",
+      "license": "MIT",
+      "stars": 1518,
+      "language": "JavaScript",
+      "created": "2015-09-28",
+      "updated": "2023-05-05",
+      "forks": 126,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16989,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録。実行環境での動作は独立検証していない。リポジトリの最終更新は2023-05-05で、直近30日・90日のコミットは0件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137546506076905903"
+      ],
+      "fetched_at": "2026-12-28T21:42:13.056751+00:00",
+      "path": "entries/3d-motion/unconed-mathbox.md",
+      "summary": "ブラウザー上でWebGLを使い、プレゼンテーション品質の数式図を描画する。Three.jsとShaderGraphを基盤とし、数式関係の可視化や宣言的なアニメーションに使える。READMEには音声ビジュアライザー、形状マッピング、ラベル表示、頂点変形などのデモが案内されている。",
+      "purposes": [
+        "3d-motion",
+        "documents",
+        "data",
+        "graphics"
       ]
     },
     {
@@ -15533,6 +15570,40 @@
         "3d-motion",
         "image-gen",
         "agent"
+      ]
+    },
+    {
+      "name": "Construct",
+      "genre": "3d-motion",
+      "url": "https://github.com/rtmandreyev/construct",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "寸法や組立関係の正確さ、再構築結果、Blenderでの実用性は独立に検証していない。READMEに記された機能・効果は作者の説明。",
+      "repo": "rtmandreyev/construct",
+      "stars": 230,
+      "forks": 22,
+      "open_issues": 1,
+      "size_kb": 629007,
+      "language": "Python",
+      "created": "2026-10-24",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130459985901404422"
+      ],
+      "fetched_at": "2026-12-28T21:36:21.346443+00:00",
+      "path": "entries/3d-motion/rtmandreyev-construct.md",
+      "summary": "部品名、実寸、部品同士の接続や動きを含む構造記述から、名前付き部品と可動接続を持つ3Dモデルを構築する。部品データを変更して再構築でき、READMEはBlenderへの出力にも触れている。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -30859,6 +30930,41 @@
       "summary": "写真、地図上の地点、周辺半径を入力に、OpenStreetMapデータ上でBlenderのシーンを作成する。READMEでは、Blender Cyclesの静止画・映像と、Three.jsのインタラクティブページを出力例として挙げている。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "three-pop-up-book-demo",
+      "genre": "3d-motion",
+      "url": "https://github.com/objectifthunes/three-pop-up-book-demo",
+      "repo": "objectifthunes/three-pop-up-book-demo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存する@objectifthunes/* npmパッケージはprivateで、ローカル開発には読み取り権限とnpm認証トークンが必要。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 6,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 154,
+      "language": "TypeScript",
+      "created": "2026-06-20",
+      "updated": "2026-06-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130452616765182141"
+      ],
+      "fetched_at": "2026-12-28T21:47:07.954141+00:00",
+      "path": "entries/3d-motion/objectifthunes-three-pop-up-book-demo.md",
+      "summary": "Three.js上でthree-bookのページから立ち上がる3Dポップアップ要素を扱うライブラリのドキュメントとライブデモを提供。exportごとのソース例、ブラウザーで動作するフルスタジオ（ブックエディターとPop-Upsタブ）、最小ポップアップ例がREADMEに案内されている。",
+      "purposes": [
+        "3d-motion",
+        "development"
       ]
     },
     {
@@ -60001,6 +60107,40 @@
       ]
     },
     {
+      "name": "Pi Subagent",
+      "genre": "agent-framework",
+      "url": "https://github.com/mjakl/pi-subagent",
+      "repo": "mjakl/pi-subagent",
+      "license": "MIT",
+      "stars": 85,
+      "language": "JavaScript",
+      "created": "2026-02-14",
+      "updated": "2026-12-14",
+      "forks": 23,
+      "open_issues": 3,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 625,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとPi 1.x（1.0以降）が必要。READMEにはPi 0.x向けの案内もありますが、提供された抜粋が途中で終わっているため、その対応範囲や手順は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130558279302496634"
+      ],
+      "fetched_at": "2026-12-28T21:27:42.574796+00:00",
+      "path": "entries/agent-framework/mjakl-pi-subagent.md",
+      "summary": "エージェントを別々のヘッドレスPiプロセスで実行し、調査やレビューの要約をメインの会話に返す。1回の呼び出しで1〜8件を割り当て、最大4件を同時実行できるとREADMEに記載。エージェントごとにモデル、thinking、toolsまたはnoTools、作業ディレクトリ、タイムアウトを設定できる。名前付きセッションを指定",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "ArtRL",
       "genre": "agent-framework",
       "url": "https://github.com/facebookresearch/ArtRL",
@@ -68727,6 +68867,28 @@
       "path": "articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "100万Wishlistのゲームから学ぶ、AI時代を生き残るマーケティング戦略",
+      "genre": "article",
+      "url": "https://note.com/shichiha78/n/n6ec425729c8f",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Steamの露出アルゴリズムと価格・販売本数の関係、および売上見込みは著者の推論・概算で、記事内では独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kakowara24/status/2130453450907672782"
+      ],
+      "fetched_at": "2026-12-28T21:45:11.610892+00:00",
+      "path": "articles/2026-12-08-author-100-wishlist-ai.md",
+      "purposes": [
+        "business",
+        "game"
       ]
     },
     {
@@ -88849,6 +89011,28 @@
       ]
     },
     {
+      "name": "Fujitsu Kozuchi PHOTON：Transformer変換による長文推論高速化と35Bモデル",
+      "genre": "article",
+      "url": "https://knowledge.iic.hokudai.ac.jp/ai-related/fujitsu-kozuchi-photon-10x-inference.html",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論速度、精度、GPUサーバー削減効果は富士通の発表・測定に基づく報告で、記事外の独立検証ではない。記事と公式発表にはモデル変換の具体的な実行手順や公開実装は記載されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2130470763136462929"
+      ],
+      "fetched_at": "2026-12-28T21:37:16.886275+00:00",
+      "path": "articles/2026-12-09-author-fujitsu-kozuchi-photon-transformer-35b.md",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.37709",
@@ -94059,6 +94243,27 @@
       ]
     },
     {
+      "name": "How People Will Make Money with AI in 2027 (10 Proven Ways)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2132911480496689152",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "収益額、開始までの期間、必要資金、継続率に関する記述は著者の見積もり・主張であり、独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2137418394257567880"
+      ],
+      "fetched_at": "2026-12-28T21:29:20.540336+00:00",
+      "path": "articles/2026-12-26-author-how-people-will-make-money-with-ai-in-2027-10-proven-ways.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "How Security Teams Are Getting Hours Back With the GitGuardian MCP Server",
       "genre": "article",
       "url": "https://dev.to/gitguardian/how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server-13pc",
@@ -96914,6 +97119,28 @@
       "path": "articles/2026-12-17-author-introducing-inkling-interaction.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Introducing LingSante-3.1-air-VL: A Native Multimodal Model for Real-World Healthcare Tasks",
+      "genre": "article",
+      "url": "https://developer.ant-ling.com/en/blogs/lingsante-3.1-air-vl",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "能力・評価・DGX SparkおよびRTX Sparkへの適応は開発元の記事での説明で、独立検証や臨床有効性を示すものではない。記事は画像レポート機能を研究用途としており、臨床利用の準備状況には限界があると述べている。投稿にあるベンチマーク数値や推奨GPU構成は、確認した記事本文では裏付けられなかったため記載していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125545033734479885"
+      ],
+      "fetched_at": "2026-12-28T21:23:31.268897+00:00",
+      "path": "articles/2026-11-22-author-introducing-lingsante-3.1-air-vl-a-native-multimodal-model-for-real-world-health.md",
+      "purposes": [
+        "vision",
+        "science"
       ]
     },
     {
@@ -100245,6 +100472,27 @@
       "path": "articles/2026-08-22-author-loop-engineering-building-blocks-adoption-and-impact.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.11533",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上の数値は著者らの報告であり、独立実測ではない。評価はOuro-1.4B、Ouro-2.6B、Huginn-3.5BをNVIDIA H200上で測定した条件に基づくため、他のモデル・ハードウェア・運用条件での結果は不明。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130499187649188196"
+      ],
+      "fetched_at": "2026-12-28T21:20:03.135464+00:00",
+      "path": "articles/2026-12-07-author-loopmax-aggressive-speculative-decoding-for-looped-transformers.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -161611,6 +161859,40 @@
       ]
     },
     {
+      "name": "pi-commandcode-provider",
+      "genre": "coding-agent",
+      "url": "https://github.com/patlux/pi-commandcode-provider",
+      "repo": "patlux/pi-commandcode-provider",
+      "license": "MIT",
+      "stars": 223,
+      "language": "TypeScript",
+      "created": "2026-05-05",
+      "updated": "2026-12-28",
+      "forks": 75,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 1828,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「18モデル」という数は、提示されたREADME本文では確認できない。モデル一覧は変動するとREADMEに記載されている。利用にはCommand Codeアカウント、APIキー、およびProvider APIアクセス権のあるプランが必要で、料金の具体額は提示READMEにない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130558279302496634"
+      ],
+      "fetched_at": "2026-12-28T21:27:32.366714+00:00",
+      "path": "entries/coding-agent/patlux-pi-commandcode-provider.md",
+      "summary": "PiとOh My PiからCommand Code Provider APIを利用し、モデル一覧の取得とモデル選択、チャット推論を行う。モデルのカタログ情報に応じてClaudeはAnthropic Messages、Responses対応モデルはResponses、それ以外はChat Completionsの経路を選択",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "open-source-hands",
       "genre": "coding-agent",
       "url": "https://github.com/abouchedidxcode/open-source-hands",
@@ -162443,6 +162725,40 @@
         "coding-agent",
         "rag",
         "data"
+      ]
+    },
+    {
+      "name": "pi-extensions",
+      "genre": "coding-agent",
+      "url": "https://github.com/luongnv89/pi-extensions",
+      "repo": "luongnv89/pi-extensions",
+      "license": "MIT",
+      "stars": 173,
+      "language": "TypeScript",
+      "created": "2026-05-19",
+      "updated": "2026-12-21",
+      "forks": 36,
+      "open_issues": 7,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 4910,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130558279302496634"
+      ],
+      "fetched_at": "2026-12-28T21:27:28.539382+00:00",
+      "path": "entries/coding-agent/luongnv89-pi-extensions.md",
+      "summary": "READMEによると、Pi Coding Agent向けに13個の拡張、1個のスキル、8個のテーマを収録。外部モデル用provider、ステータス表示、メッセージ時刻表示、subagentパネル、advisorやdelegateツール、モデル要求・応答のログ機能などを含む。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -166884,6 +167200,42 @@
         "coding-agent",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "LoopMax",
+      "genre": "coding-agent",
+      "url": "https://github.com/haiquanlu/LoopMax",
+      "repo": "haiquanlu/LoopMax",
+      "license": "Apache-2.0",
+      "stars": 78,
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-11",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 4908,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上の数値はREADME記載の論文著者による報告であり、ここでは独立に再現していない。利用する基盤モデルやデータセットの条件・利用規約は各配布元で別途確認が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130499187649188196"
+      ],
+      "fetched_at": "2026-12-28T21:19:35.477359+00:00",
+      "path": "entries/coding-agent/haiquanlu-loopmax.md",
+      "summary": "ループ型Transformer向けに、ターゲットモデルの重みとKVキャッシュを利用するドラフターで複数トークンを提案し、浅い検証パスを使ってデコードする仕組みを提供する。READMEはTransformersでの生成、SGLang経由のサービング、ドラフター学習・エクスポート、ベンチマーク手順を掲載している。",
+      "purposes": [
+        "coding-agent",
+        "eval",
+        "model-design"
       ]
     },
     {
@@ -172702,6 +173054,41 @@
       ]
     },
     {
+      "name": "pi-gauntlet",
+      "genre": "coding-agent",
+      "url": "https://github.com/jjuraszek/pi-gauntlet",
+      "repo": "jjuraszek/pi-gauntlet",
+      "license": "unknown",
+      "stars": 25,
+      "language": "JavaScript",
+      "created": "2026-05-28",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 72324,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README添付本文は途中で切れており、各段階の詳細設定や実行条件の全容は確認できない。READMEの機能・効果の説明は作者による記述で、独立した動作検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130558279302496634"
+      ],
+      "fetched_at": "2026-12-28T21:27:52.384167+00:00",
+      "path": "entries/coding-agent/jjuraszek-pi-gauntlet.md",
+      "summary": "pi coding agent向けに、brainstorm → plan → implement → verify → ship のゲート式ワークフローを提供する。READMEによると、段階間に自動チェックを設け、複数モデルによる仕様批評、敵対的コードレビュー、完成した差分と文書を元の依頼文に照らす適合性チェックを行う",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Godot Development Plugin for Claude Code",
       "genre": "coding-agent",
       "url": "https://github.com/Zate/cc-godot",
@@ -174341,6 +174728,38 @@
       "fetched_at": "2026-12-16T15:32:55.929485+00:00",
       "path": "entries/coding-agent/harshwasan-jev-sentinel.md",
       "summary": "READMEによると、Jevの判定を使い、エージェントのツール実行前に意図・リスク・引数中の事実主張を確認し、ツール出力に含まれるAI向け指示や返信中の有害内容・注入指示を検査する。PiとClaude Codeは必要に応じて承認を求め、Codex CLIはレビューが必要な呼び出しを拒否する。READMEは、判定が表示中",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "pi-honcho",
+      "genre": "coding-agent",
+      "url": "https://github.com/plastic-labs/pi-honcho",
+      "repo": "plastic-labs/pi-honcho",
+      "license": "MIT",
+      "stars": 15,
+      "language": "TypeScript",
+      "created": "2026-08-28",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 602,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130558279302496634"
+      ],
+      "fetched_at": "2026-12-28T21:27:58.346762+00:00",
+      "path": "entries/coding-agent/plastic-labs-pi-honcho.md",
+      "summary": "piの会話をHonchoに保存し、過去の会話やHonchoが導いた結論を検索・参照する機能を追加する。起動時にはメモリ指示とpeer cardをシステムプロンプトに加え、各ターンでプロンプトに関連する情報をHonchoに問い合わせる。",
       "purposes": [
         "coding-agent"
       ]
@@ -219954,6 +220373,34 @@
       ]
     },
     {
+      "name": "Pixel32 Bilingual",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/dlwj/pixel32-bilingual",
+      "model": "dlwj/pixel32-bilingual",
+      "license": "apache-2.0",
+      "downloads": 342,
+      "likes": 3,
+      "created": "2026-11-23",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質比較やONNXの一致度はモデルカードに記載された作者側の評価値で、独立した検証結果ではありません。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130459917693645171"
+      ],
+      "fetched_at": "2026-12-28T21:36:46Z",
+      "path": "models/image-gen/dlwj-pixel32-bilingual.md",
+      "summary": "英語または簡体字中国語のテキストから、32×32の透過RGBAピクセルアートを生成する画像生成モデル。モデルカードでは、v3 Reflow版を既定として案内し、INT8 ONNXモデルと、英語・中国語向けに枝刈りしたSigLIP-2テキストエンコーダーを掲載しています。",
+      "purposes": [
+        "image-gen",
+        "graphics"
+      ]
+    },
+    {
       "name": "Quality LoRA and ID LoRA for Qwen-Image 2.1",
       "genre": "image-gen",
       "url": "https://huggingface.co/Mayradai/Qwen2.1_quality_lora",
@@ -228326,6 +228773,43 @@
       "purposes": [
         "inspiration",
         "web-ui"
+      ]
+    },
+    {
+      "name": "中国独立开发者项目精选",
+      "genre": "link-inspiration",
+      "url": "https://github.com/XiaomingX/1000-chinese-independent-developer-plus",
+      "repo": "XiaomingX/1000-chinese-independent-developer-plus",
+      "license": "Apache-2.0",
+      "stars": 1981,
+      "language": "unknown",
+      "created": "2024-11-13",
+      "updated": "2026-12-28",
+      "forks": 144,
+      "open_issues": 256,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 90,
+      "size_kb": 3910,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載先の現行機能、料金、事業性やREADME内の評価・効果は独立確認していない。READMEの一覧・評価は作者による記述として扱う。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125570903941824818"
+      ],
+      "fetched_at": "2026-12-28T21:29:02.686213+00:00",
+      "path": "entries/link-inspiration/xiaomingx-1000-chinese-independent-developer-plus.md",
+      "summary": "READMEでは、中国の独立開発者によるプロジェクトをカテゴリ別に一覧化し、プロジェクト名、リンク、作者による短い紹介・商業面の見立てを掲載している。インフラ、開発ツール、AI、財税、海外向け集客などのカテゴリがある。掲載内容や評価の正確性・現状は独立確認していない。",
+      "purposes": [
+        "inspiration",
+        "development",
+        "ops",
+        "business"
       ]
     },
     {
@@ -262574,6 +263058,43 @@
       ]
     },
     {
+      "name": "mlx-serve",
+      "genre": "model-serving",
+      "url": "https://github.com/raspoli/mlx-serve",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは日本語を含む対応言語の範囲は確認できません。Ollamaより高いスループットやメモリ効率を得るという比較主張はREADMEの記述であり、独立した測定結果は確認していません。",
+      "repo": "raspoli/mlx-serve",
+      "stars": 24,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 346,
+      "language": "Python",
+      "created": "2026-03-31",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 9,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130457819962888477"
+      ],
+      "fetched_at": "2026-12-28T21:39:50.381141+00:00",
+      "path": "entries/model-serving/raspoli-mlx-serve.md",
+      "summary": "Apple Silicon上でMLXモデルをオンデマンドに切り替えるローカル推論サーバーです。READMEによると、text、vision、embedding、TTS、STT、decisionの6種類を扱い、OpenAI互換APIを提供します。設定したモデルへリクエストすると、前のモデルをアンロードして切り替える構成で",
+      "purposes": [
+        "model-serving",
+        "tts-audio",
+        "rag",
+        "integration"
+      ]
+    },
+    {
       "name": "Qwen4-35B-A3B MTP",
       "genre": "model-serving",
       "url": "https://github.com/sudoingX/qwen4-35b-mtp",
@@ -264969,6 +265490,42 @@
       ]
     },
     {
+      "name": "ik_llama.cpp-mcniiby",
+      "genre": "model-serving",
+      "url": "https://github.com/Mcniiby/ik_llama.cpp-mcniiby",
+      "repo": "Mcniiby/ik_llama.cpp-mcniiby",
+      "license": "MIT",
+      "stars": 3,
+      "language": "C++",
+      "created": "2026-10-28",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 101290,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は未保守の実験スナップショットと明記しています。速度・品質の数値はREADME記載の作者測定で、独立検証ではありません。実機測定はRTX 5070 Ti 1台のみで、RTX 30/40向けビルドは実機未検証です。日本語を含む任意言語の入力に対応するとREADMEにありますが、非ラテン文字の出力ヘッドは一部トークンを落とし、短いトークンに分割される場合があります。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125546107409137937"
+      ],
+      "fetched_at": "2026-12-28T21:27:08.541402+00:00",
+      "path": "entries/model-serving/mcniiby-ik_llama.cpp-mcniiby.md",
+      "summary": "IQ3_QTの量子化形式とCPU/CUDAカーネル、Inkling 2 Miniのモデル対応、MoEやattention等のCUDAデコード処理を含むフォークです。READMEにはInkling 2 Mini用GGUFの利用、llama-serverの起動例、ベンチマーク結果が記載されています。速度・品質の数値はREA",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "model-design"
+      ]
+    },
+    {
       "name": "octoling",
       "genre": "model-serving",
       "url": "https://github.com/mikan-919/octoling",
@@ -265666,6 +266223,42 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "Ready-Art/tabbyAPI-Fork",
+      "genre": "model-serving",
+      "url": "https://github.com/Ready-Art/tabbyAPI-Fork",
+      "repo": "Ready-Art/tabbyAPI-Fork",
+      "license": "AGPL-3.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README添付は uv のセットアップ手順途中で切れており、以降の手順は確認できません。README記載の機能・対応状況・実機検証の記述はリポジトリ作者の説明で、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125576721382436869"
+      ],
+      "fetched_at": "2026-12-28T21:40:13.950543+00:00",
+      "path": "entries/model-serving/ready-art-tabbyapi-fork.md",
+      "summary": "FastAPIベースのアプリケーションとして、ExLlamaV2およびExLlamaV3バックエンドを使ったLLMテキスト生成を提供するAPIサーバーです。READMEはReadyArt ExLlamaV2 forkとの組み合わせで、SP/MP tensor parallelism、MTP speculative de",
+      "purposes": [
+        "model-serving",
+        "language",
+        "integration"
       ]
     },
     {
@@ -268568,6 +269161,27 @@
       ]
     },
     {
+      "name": "Kimi K3.1 Pro EXL3のTP8/DCP8構成を追跡するGitHub Issue",
+      "genre": "model-serving",
+      "url": "https://github.com/local-inference-lab/hyperflare-recipes/issues/13",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値、精度保持、テスト合格の記述はIssueの作者による報告であり、この確認では独立検証していない。再現に必要な完全な実行手順や環境構築手順はIssue本文に揃っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125576721445384676"
+      ],
+      "fetched_at": "2026-12-28T21:40:05.873208+00:00",
+      "path": "articles/2026-11-23-author-kimi-k3.1-pro-exl3-tp8-dcp8-github-issue.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Kintsugi-27B",
       "genre": "model-serving",
       "url": "https://huggingface.co/CaryPalmer/Kintsugi-27B",
@@ -269290,6 +269904,33 @@
         "coding-agent",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "McNiiby/Inkling-2-Mini-IQ3_QT-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/McNiiby/Inkling-2-Mini-IQ3_QT-GGUF",
+      "model": "McNiiby/Inkling-2-Mini-IQ3_QT-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1183,
+      "likes": 0,
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象のHugging Faceページは取得できず、配布ファイル一覧や当該リポジトリのライセンス表記を直接確認できていない。フォークREADME記載の性能値は作者の報告で、独立実測ではない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125546107409137937"
+      ],
+      "fetched_at": "2026-12-28T21:26:49Z",
+      "path": "models/model-serving/mcniiby-inkling-2-mini-iq3_qt-gguf.md",
+      "summary": "Inkling 2 Mini向けのIQ3_QT量子化GGUFを配布するモデルページ。作者のフォークREADMEによると、このGGUFは同フォークを必要とし、mainline llama.cppおよびstock ik_llama.cppでは読み込めない。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -278879,6 +279520,40 @@
       "fetched_at": "2026-11-23T18:19:50.658017+00:00",
       "path": "entries/other/imputnet-cobalt.md",
       "summary": "公開コンテンツのリンクからメディアファイルを取得するダウンローダー。READMEは、取得したコンテンツをキャッシュせず、プロキシのように動作すると説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GKD",
+      "genre": "other",
+      "url": "https://github.com/gkd-kit/gkd",
+      "repo": "gkd-kit/gkd",
+      "license": "GPL-3.0",
+      "stars": 46959,
+      "language": "Kotlin",
+      "created": "2023-07-04",
+      "updated": "2026-11-13",
+      "forks": 2204,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 9034,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとアプリにはルールが初期収録されず、ローカルルールを追加するか購読リンクから取得する必要がある。投稿の「広告を自動で閉じる」「画面消灯・再起動後も自動復帰する」という説明は、提示されたREADMEでは確認できないため、機能として確定できない。作者は学習・交流目的とし、商用または違法な用途を禁止している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2130455384452141349"
+      ],
+      "fetched_at": "2026-12-28T21:45:39.980293+00:00",
+      "path": "entries/other/gkd-kit-gkd.md",
+      "summary": "高度なセレクターとルールを使い、指定画面で条件（画面上の特定の文字など）を満たしたとき、特定のノードや画面位置をタップしたり、ほかの操作を実行したりできる。READMEでは、反復操作の簡略化やアプリ起動時のフローをスキップする例を挙げている。",
       "purposes": [
         "unclassified"
       ]
@@ -302775,6 +303450,40 @@
       "summary": "ブラウザー上で動画を編集するオープンソースのエディター。READMEでは、複数トラックのタイムライン、カット・トリム、トランジション、映像・音声エフェクト、字幕、カラー調整、画面録画、プロジェクトの入出力、MP4/WebMなどへの書き出しを案内している。",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "Telegram Drive",
+      "genre": "other",
+      "url": "https://github.com/caamer20/Telegram-Drive",
+      "repo": "caamer20/Telegram-Drive",
+      "license": "GPL-3.0",
+      "stars": 6356,
+      "language": "Rust",
+      "created": "2026-01-23",
+      "updated": "2026-12-22",
+      "forks": 938,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 159740,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は単一ファイルの最大サイズを2GBとしている。READMEでは、Telegram Driveのオブジェクト上限は2,000,000,000 bytesとしつつ、Desktop 4.6.0以降はTDMP1分割により大きな手動アップロードが可能で、以前のビルドとFolder Syncにはファイルごとの上限が残ると説明している。 投稿文の単一ファイル2GB上限は現行READMEの説明と異なるため訂正。現行デスクトップのTDMP1分割は手動アップロード向けで、Folder Sync等には個別ファイル上限が残る。投稿文にある「第三者サーバーを経由しない」はREADMEの「独立したファイル保存・中継サービスを運営しない」と整合するが、通信経路全般についての独立検証はない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130468471293325577"
+      ],
+      "fetched_at": "2026-12-28T21:32:45.578529+00:00",
+      "path": "entries/other/caamer20-telegram-drive.md",
+      "summary": "READMEでは、TelegramのSaved Messagesを個人用の保存場所として表示し、選択したTelegramチャンネルをフォルダーとして扱う。ファイルやフォルダーの転送、整理、検索、プレビュー、音声再生、動画ストリーミングに加え、デスクトップ版にはFolder Sync、ローカルREST API、WebDA",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -372065,6 +372774,34 @@
       ]
     },
     {
+      "name": "LingSante-3.1-air-VL-MXFP4",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL-MXFP4",
+      "model": "inclusionAI/LingSante-3.1-air-VL-MXFP4",
+      "license": "mit",
+      "downloads": 1016,
+      "likes": 11,
+      "created": "2026-11-18",
+      "updated": "2026-11-23",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125545033734479885"
+      ],
+      "fetched_at": "2026-12-28T21:22:55Z",
+      "path": "models/other/inclusionai-lingsante-3.1-air-vl-mxfp4.md",
+      "summary": "配布者は、テキストと画像を入力でき、医療画像レポート、皮膚・食事・検査レポートを含むマルチモーダルな健康評価、医療情報検索・根拠統合、医療GUIエージェントを主な用途として説明している。検索・ツール利用・GUI操作には、状態管理や操作検証を行う外部環境が必要。医療用途では出力に誤りや欠落があり得て、専門家の助言・診断・",
+      "purposes": [
+        "agent",
+        "rag",
+        "vision",
+        "science"
+      ]
+    },
+    {
       "name": "LingSante-3.1-flash",
       "genre": "other",
       "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
@@ -401085,6 +401822,40 @@
       ]
     },
     {
+      "name": "tsubu-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/852wa/tsubu-tts",
+      "repo": "852wa/tsubu-tts",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 51,
+      "language": "HTML",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/8co28/status/2137516109259805027"
+      ],
+      "fetched_at": "2026-12-28T21:22:46.265032+00:00",
+      "path": "entries/tts-audio/852wa-tsubu-tts.md",
+      "summary": "READMEによると、505バイトの声データで日本語を読み上げます。ブラウザ内で動作し、入力した文章は外部に送られないと説明されています。速度と高さを変え、WAV形式で保存できます。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "v6.1 and v6.1-wild: crisper vocals and more control",
       "genre": "tts-audio",
       "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
@@ -406130,6 +406901,43 @@
       "purposes": [
         "video-gen",
         "learning"
+      ]
+    },
+    {
+      "name": "FreeCut",
+      "genre": "video-gen",
+      "url": "https://github.com/walterlow/freecut",
+      "repo": "walterlow/freecut",
+      "license": "MIT",
+      "stars": 2429,
+      "language": "TypeScript",
+      "created": "2025-11-16",
+      "updated": "2026-10-29",
+      "forks": 390,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 31721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには末尾のTech Stack以降が含まれていないため、依存関係の全容は確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125575229799866549"
+      ],
+      "fetched_at": "2026-12-28T21:31:23.274320+00:00",
+      "path": "entries/video-gen/walterlow-freecut.md",
+      "summary": "READMEによると、動画・音声・テキスト・画像・図形・マスク・Lottie素材を複数トラックで編集し、トリミング、トランジション、エフェクト、キーフレーム、音声調整などを行えます。プレビューと書き出しはブラウザー内で実行されます。字幕生成、文字起こし、音声合成、音楽生成などのローカルAI機能も記載されています。",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "media",
+        "animation"
       ]
     },
     {
@@ -417905,6 +418713,40 @@
       "purposes": [
         "video-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "ComfyUI-H3-LongVideo",
+      "genre": "video-gen",
+      "url": "https://github.com/official-imvoiid/ComfyUI-H3-LongVideo",
+      "repo": "official-imvoiid/ComfyUI-H3-LongVideo",
+      "license": "GPL-3.0",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 169,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・制限はREADMEの記載に基づき、独立した実機検証はありません。長尺化でパート間の人物の変化やジャンプが生じる場合があるとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2130466094221783101"
+      ],
+      "fetched_at": "2026-12-28T21:39:29.570732+00:00",
+      "path": "entries/video-gen/official-imvoiid-comfyui-h3-longvideo.md",
+      "summary": "READMEによると、MiniMax H3で2〜15秒のパートを生成して結合し、任意の長さの動画を作るComfyUIノードです。横長・縦長・正方形・カスタムサイズに対応し、参照画像0〜9枚、動画0〜3本、音声0〜3本、またはテキストのみを入力できます。先頭・末尾フレームの指定、保存先の選択、中断した実行で完成済みパート",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
