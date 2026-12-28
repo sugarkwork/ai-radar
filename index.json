@@ -1,5 +1,5 @@
 {
-  "count": 13311,
+  "count": 13344,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10416,6 +10416,41 @@
       "purposes": [
         "3d-motion",
         "training"
+      ]
+    },
+    {
+      "name": "Anime Pilot",
+      "genre": "3d-motion",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "repo": "andrewtdiz/anime-pilot",
+      "license": "MIT",
+      "stars": 710,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 82,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 2524,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の生成時間、三角形数、出力サイズ、表示・動作や編集結果は作者の説明で、独立した実機検証は未実施。READMEでは参照画像はMITライセンスの例外とされている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ibrahim_ceutics/status/2137413618492686525"
+      ],
+      "fetched_at": "2026-12-28T07:04:46.143721+00:00",
+      "path": "entries/3d-motion/andrewtdiz-anime-pilot.md",
+      "summary": "Clay Engineで、身体・顔・髪・衣服の形状、骨格とウェイト、歩行動作をTypeScriptのコードと数値テーブルから構成する。目はカーブと色を使うシェーダーで描画し、髪とコートはスプリングで揺らす。READMEはモデルが約253,000三角形であること、6種類の歩行ペースがあること、初回実行で15 MBのGLB",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -22204,6 +22239,41 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Plan4D",
+      "genre": "3d-motion",
+      "url": "https://github.com/AMAP-ML/plan4d",
+      "repo": "AMAP-ML/plan4d",
+      "stars": 39,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 1003,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2125352006906937438"
+      ],
+      "fetched_at": "2026-12-28T07:18:35.528784+00:00",
+      "path": "entries/3d-motion/amap-ml-plan4d.md",
+      "summary": "READMEの説明では、観測したシーンとテキストで指定した動作から、将来の動画と動的3D表現を生成する。動画生成器と形状デコーダーが同じ潜在軌道を共有し、RGB、深度、カメラパラメーター、点群、シーンフローを同期して出力する構成。これはREADMEに記載された機能説明で、独立した実機検証ではない。",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -64901,6 +64971,36 @@
       ]
     },
     {
+      "name": "Agent-Venus-35BA3B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "model": "inclusionAI/Agent-Venus-35BA3B",
+      "license": "apache-2.0",
+      "downloads": 5713,
+      "likes": 206,
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者報告の52.66秒・65.56秒は各モデル1回の比較で、モデルカード上の独立した再現確認はない。モデルカードの実行例は単一GPU・BF16・256Kコンテキストを示すが、必要なGPUメモリ量は掲載ページで特定できない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:14:42.221748+00:00",
+      "path": "models/agent-framework/inclusionai-agent-venus-35ba3b.md",
+      "summary": "inclusionAIはAgent-Venus-35BA3Bを、ツール、ファイル、ブラウザー、デスクトップアプリを扱うマルチモーダルMoEエージェントとして説明している。モデルカードにはベンチマーク表とデスクトップ操作用CUA Skillの案内がある。投稿者はMac上のエージェント環境で、ツール操作を含む9ターンの課題",
+      "purposes": [
+        "agent-framework",
+        "eval",
+        "vision",
+        "model-design"
+      ]
+    },
+    {
       "name": "BANK OF AI SKILLS Introduction",
       "genre": "agent-framework",
       "url": "https://docs.bankofai.io/McpServer-Skills/SKILLS/Intro/",
@@ -77906,6 +78006,26 @@
       ]
     },
     {
+      "name": "ChatGPTにQRコードを作らせたら読み取れる？ 画像生成で3枚、実際に検証してみた",
+      "genre": "article",
+      "url": "https://note.com/uzaspot/n/n24292b1fba31",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:16:04.348873+00:00",
+      "path": "articles/2026-12-26-author-chatgpt-qr-3.md",
+      "purposes": [
+        "image-gen",
+        "assistant"
+      ]
+    },
+    {
       "name": "ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/pcuser/spv/2612/21/news074.html",
@@ -88941,6 +89061,28 @@
       "path": "articles/2026-10-31-author-grok-bot-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Grok Botの一時フォルダ整理でホームフォルダを削除した事例と、AIエージェントの削除・実行権限を制限する対策",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2116311704053428728",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事故の発生、原因、被害範囲、復旧状況、対策の効果は投稿者の自己報告で、独立した再現・検証は確認できていない。記事に埋め込まれた返信・引用の全体も未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130818557885960544"
+      ],
+      "fetched_at": "2026-12-28T06:57:14.181350+00:00",
+      "path": "articles/2026-10-30-author-grok-bot-ai.md",
+      "purposes": [
+        "agent",
+        "ops"
       ]
     },
     {
@@ -101284,6 +101426,27 @@
       ]
     },
     {
+      "name": "Neural Network of Transformers",
+      "genre": "article",
+      "url": "https://www.alphaxiv.org/abs/2612.nnt",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値は著者らの論文内実験の報告で、独立再現を確認したものではない。sorting・加算・反転の結果はテストしたモデルと入力長に限られ、全般的な優位性を示すものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137127851543683081"
+      ],
+      "fetched_at": "2026-12-28T07:17:42.646301+00:00",
+      "path": "articles/2026-12-24-author-neural-network-of-transformers.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "Neurons as an Interpretable Basis",
       "genre": "article",
       "url": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis",
@@ -109994,6 +110157,25 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130829856669946306"
+      ],
+      "fetched_at": "2026-12-28T06:55:52.664253+00:00",
+      "path": "articles/2026-12-08-author-speak-early-commit-late-an-anchor-producer-architecture-for-thinking-while-speak.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -119854,6 +120036,28 @@
       ]
     },
     {
+      "name": "〖画像生成AI〗家のPC 8台で、4つのAIに同じ絵を頼んで試してみた｜あなたのPCならどれ？",
+      "genre": "article",
+      "url": "https://note.com/happy_hound3166/n/nfc6b11e5786b",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "測定結果は記事著者による各構成での試行で、独立した再現確認はない。記事では日本語プロンプト、人の画像、文字入り画像、画像編集などは試していないと明記されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:12:47.924679+00:00",
+      "path": "articles/2026-12-27-author-ai-pc-8-4-ai-pc.md",
+      "purposes": [
+        "image-gen",
+        "model-design"
+      ]
+    },
+    {
       "name": "あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-16-assun-taiho-fueiho-ihan-mukyoka-eigyo.html",
@@ -121808,6 +122012,27 @@
       "path": "articles/2026-11-19-author-14d98ddb.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ブログのトップ画像を、毎回AIに描かせない。絵5枚を使い回す39行のスクリプト",
+      "genre": "article",
+      "url": "https://note.com/yorugataman/n/nef05364a7d69",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：手順と機能の記述は著者本人の記事に基づく。スクリプト本体は記事に掲載されておらず、第三者による実用性・再現性の確認はできていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:13:20.965868+00:00",
+      "path": "articles/2026-12-27-author-ai-5-39.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -128634,6 +128859,28 @@
       "purposes": [
         "agent",
         "video-gen"
+      ]
+    },
+    {
+      "name": "骨組みから、映像が生まれる夜 ― 12月27日 夜版 ローカルAIニュース｜PixRenderer・EverWorld Omni・MeRiTA",
+      "genre": "article",
+      "url": "https://note.com/ashibi_note/n/n1fbb8957a3d6",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された機能・VRAM目安・性能比較は記事および研究チームの公開資料に基づく。この記事や独立した実機検証による再現性・実用性の確認はない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:14:37.875942+00:00",
+      "path": "articles/2026-12-27-author-12-27-ai-pixrenderer-everworld-omni-merita.md",
+      "purposes": [
+        "3d-motion",
+        "model-serving"
       ]
     },
     {
@@ -167136,6 +167383,42 @@
       ]
     },
     {
+      "name": "Blender Design Anchor (BDA)",
+      "genre": "coding-agent",
+      "url": "https://github.com/fy1375/Blender-Design-Anchor",
+      "repo": "fy1375/Blender-Design-Anchor",
+      "license": "GPL-3.0",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-13",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 10324,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の比較値はBridgeBot Alpha 0.2での単一のペア観測であり、一般的な効果を示すものではない。実用・再現性は独立に確認していない。README添付文面は末尾が途中で切れているため、取得できた記載に限定した。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130821286414651882"
+      ],
+      "fetched_at": "2026-12-28T06:52:54.478811+00:00",
+      "path": "entries/coding-agent/fy1375-blender-design-anchor.md",
+      "summary": "Blenderでオブジェクト、面、表面上の点、3Dカーソル位置を選んで変更内容を記述し、接続したローカルAIエージェントへタスクを送信する。READMEによると、エージェントは編集後の新しい.blendをBlenderへ返す。画像、PDF、置き換え用3Dファイルの添付にも対応するとREADMEは説明している。",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "documents"
+      ]
+    },
+    {
       "name": "Codex Design Skills",
       "genre": "coding-agent",
       "url": "https://github.com/jaxxchen003/awesome-codex-skills",
@@ -175979,6 +176262,25 @@
       ]
     },
     {
+      "name": "Perplexity for Engineering：Computerでローカル・リモート・クラウドのコード作業を行う",
+      "genre": "coding-agent",
+      "url": "https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137127851543683081"
+      ],
+      "fetched_at": "2026-12-28T07:18:00.506398+00:00",
+      "path": "articles/2026-12-18-author-perplexity-for-engineering-computer.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Pet Stones",
       "genre": "coding-agent",
       "url": "https://github.com/priyupadhyay/pet-stones",
@@ -184231,6 +184533,28 @@
       ]
     },
     {
+      "name": "5.5GBの国産LLMをMacで検証。実務16問ではMediumが10問クリア",
+      "genre": "eval",
+      "url": "https://note.com/yayuyo7351/n/n855c42cba20f",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Mediumが実務16問で最多の10問に合格したという数値は著者の報告。M6 32GB・公式Q4_K_M・各条件1回の固定問題での結果であり、独立実測や他環境での再現性は未確認。記事は一般の実務でMediumが最適とは結論づけていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:15:49.776676+00:00",
+      "path": "articles/2026-12-26-author-5.5gb-llm-mac-16-medium-10.md",
+      "purposes": [
+        "eval",
+        "language"
+      ]
+    },
+    {
       "name": "AA-InboxBenchでオープンウェイトとクローズドモデルのハードフェイルを比較した投稿",
       "genre": "eval",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1yr9ulv/openweight_didnt_flop_alone_on_aainboxbench",
@@ -184247,6 +184571,27 @@
       ],
       "fetched_at": "2026-12-24T14:48:05.025365+00:00",
       "path": "articles/2026-12-22-author-aa-inboxbench.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
+      "name": "AIどうしのレビューで不具合はどこまで減るか：ブラウザゲーム7条件の比較で17件→2件",
+      "genre": "eval",
+      "url": "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各条件1回（n=1）の著者報告。再実行で結果が変わりうると記事にも記載されており、他のゲームや条件で同様の結果になるかは未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:12:18.866292+00:00",
+      "path": "articles/2026-12-27-author-ai-7-17-2.md",
       "purposes": [
         "eval"
       ]
@@ -184586,6 +184931,29 @@
       "purposes": [
         "eval",
         "language"
+      ]
+    },
+    {
+      "name": "ChatGPT・Claudeの上位推薦とAIエージェントによるB2Bアプリ評価の比較",
+      "genre": "eval",
+      "url": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "812アプリの比較結果と10Kの採点基準はSaaStr側の調査・評価に基づく。著者も、別の企業のエージェントなら異なる評価になり得ると説明しており、数値や提案の一般化は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137127851543683081"
+      ],
+      "fetched_at": "2026-12-28T07:13:33.669437+00:00",
+      "path": "articles/2026-12-26-author-chatgpt-claude-ai-b2b.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "assistant"
       ]
     },
     {
@@ -185903,6 +186271,30 @@
       "path": "articles/2026-12-26-author-opus-5.6-sonnet-5.6-terminal-bench-4.1.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "OrcaでAgent-VenusとQwen4を実測。両者9/9、所要時間はVenusが約20%短い",
+      "genre": "eval",
+      "url": "https://note.com/yayuyo7351/n/na2f2e7da6daf",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者による各モデル1回の測定で、Agent-Venusを先に実行。順序の影響や測定ばらつきは未確認で、他のタスクや設定で同じ傾向が出るかも不明。本文の数値と手順は記事中の著者報告であり、独立した再現確認はない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:15:34.047832+00:00",
+      "path": "articles/2026-12-26-author-orca-agent-venus-qwen4-9-9-venus-20.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -211915,6 +212307,27 @@
       ]
     },
     {
+      "name": "「ここだけ直したい」を赤丸で伝える。Nano Banana 3で画像の部分編集を試してみた",
+      "genre": "image-gen",
+      "url": "https://note.com/haru_ai_numa/n/n6070993a6c00",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の試行は各条件1枚ずつで、結果の再現性や他の画像・設定での挙動は未確認。右側への移動は印を使う方法のみ試しており、文章だけの比較はない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:13:47.436678+00:00",
+      "path": "articles/2026-12-27-author-nano-banana-3.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "我用 17 张生活照，做了一套可复用的真人 IP 母版",
       "genre": "image-gen",
       "url": "https://x.com/cellinlab/status/2098403015334220251",
@@ -221999,6 +222412,28 @@
       ]
     },
     {
+      "name": "内閣府「国民の祝日」について",
+      "genre": "link-inspiration",
+      "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "pricing": "free",
+      "pricing_detail": "公開ページを無料で閲覧可能",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:15:23Z",
+      "path": "links/link-inspiration/www8.cao.go.jp.md",
+      "summary": "内閣府が国民の祝日と休日の日付を案内する公式ページ。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
       "name": "投胎模拟器「中国版」",
       "genre": "link-inspiration",
       "url": "https://toutai.cc/",
@@ -224185,6 +224620,28 @@
       ]
     },
     {
+      "name": "Claude Design is now built into Claude",
+      "genre": "link-service",
+      "url": "https://claude.com/changelog/claude-design-built-into-claude",
+      "pricing": "freemium",
+      "pricing_detail": "公式ChangelogによるとFree、Pro、Max、Ultra、Team、Enterprise各プランで利用可能。各プランの価格や利用上限はこのページに記載なし。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137127851543683081"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/claude.com-claude-design-is-now-built-into-claude.md",
+      "summary": "Claudeの会話内でアイデアからデザインを作成する機能の提供形態変更を案内するAnthropic公式Changelog。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Claude Duet",
       "genre": "link-service",
       "url": "https://claude.com/product/claude-duet",
@@ -225128,6 +225585,30 @@
       "summary": "データセンター向けAI推論GPUの仕様を参照する。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Ironfang Render",
+      "genre": "link-service",
+      "url": "https://ironfang.com/render",
+      "pricing": "freemium",
+      "pricing_detail": "毎月500枚のスクリーンショットなど各出力に無料枠あり。従量課金を有効にすると無料枠超過分に料金が発生し、設定した月間利用上限内で課金。カード不要。価格はVAT別。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2137202617789055135"
+      ],
+      "fetched_at": "2026-12-28T06:51:06Z",
+      "path": "links/link-service/ironfang.com-ironfang-render.md",
+      "summary": "WebページやHTMLからスクリーンショット、PDF、テンプレート画像などを生成するAPIサービス。",
+      "purposes": [
+        "documents",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
@@ -227226,6 +227707,28 @@
       "fetched_at": "2026-12-26T03:04:33Z",
       "path": "links/link-service/i8k.tv-i8k.md",
       "summary": "映画・ドラマ・アニメなどの外部サイトを分類して探せる影视ナビゲーションサイト。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "jaydb",
+      "genre": "link-service",
+      "url": "https://jaydb.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式ページ記載の無料枠は毎月1 GB保存、100,000 reads、10,000 writes。無料枠の上限に達すると利用が停止し、超過分は課金されないと説明されている。従量料金は保存 $0.05/GB-month、reads $0.20/百万回、writes $0.50/百万回。$5と$10のusage prepayパックも記載。",
+      "signup_required": "公式ページのブラウザーデモは登録なしでPUT、GET、ETag競合を試せる。実際の無料ワークスペース利用には登録が必要と案内されている。公式ページは無料開始時にカード不要と説明。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2137202617789055135"
+      ],
+      "fetched_at": "2026-12-28T06:54:19Z",
+      "path": "links/link-service/jaydb.com-jaydb.md",
+      "summary": "自前のバックエンドサーバーを運用せず、静的アプリにユーザー認証とJSONドキュメント保存を加えるサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -234821,6 +235324,40 @@
       ]
     },
     {
+      "name": "fcp-mcp-server",
+      "genre": "mcp-server",
+      "url": "https://github.com/DareDev256/fcp-mcp-server",
+      "repo": "DareDev256/fcp-mcp-server",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはClaudeとFinal Cut Pro向けの説明で、投稿文にあるMuseでの導入・実行をこのリポジトリで確認したものではない。",
+      "stars": 199,
+      "forks": 36,
+      "open_issues": 0,
+      "size_kb": 123162,
+      "language": "Python",
+      "created": "2026-01-18",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 91,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SenorEmperor/status/2130825951386931595"
+      ],
+      "fetched_at": "2026-12-28T07:09:50.775390+00:00",
+      "path": "entries/mcp-server/daredev256-fcp-mcp-server.md",
+      "summary": "READMEによると、MCPツール経由でFinal Cut Proのタイムラインを表示し、カット、マーカー追加、ラフカット作成などを行う。編集内容はジャーナルに記録され、取り消し可能と説明されている。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "qc-meteo",
       "genre": "mcp-server",
       "url": "https://github.com/xiaoguo123456/qc-meteo",
@@ -240116,6 +240653,32 @@
       ]
     },
     {
+      "name": "Higgsfield MCP — Anime Studio",
+      "genre": "mcp-server",
+      "url": "https://higgsfield.ai/mcp?skill=anime-studio",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金資料は無料プランと有料プランを案内。無料枠・クレジットはモデルやプランで異なり、Anime Studio固有の価格は確認できない。2026-12-28確認。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式料金資料にはHiggsfieldの無料生成・有料プランが記載されているが、Anime Studio固有の利用料金・クレジット条件は確認できない。投稿にある約3時間半の作品、約6,000ドルの費用、ClaudeからMCP操作した具体的な制作結果は、この公式ページでは裏付けられていない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137324889833136275"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/mcp-server/higgsfield.ai-higgsfield-mcp-anime-studio-16a2256902.md",
+      "summary": "HiggsfieldのAnime StudioをAIエージェントから利用し、アイデア・脚本・漫画パネルを短いアニメシーンにするための公式MCP案内。",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "writing"
+      ]
+    },
+    {
       "name": "JustLend MCP Server（full, read + write）",
       "genre": "mcp-server",
       "url": "https://docs.justlend.org/ai_support/mcp_server/",
@@ -244031,6 +244594,41 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Apple Core AI Models",
+      "genre": "model-serving",
+      "url": "https://github.com/apple/coreai-models",
+      "repo": "apple/coreai-models",
+      "license": "BSD-3-Clause",
+      "language": "Swift",
+      "created": "2026-06-08",
+      "updated": "2026-12-28",
+      "archived": false,
+      "stars": 2456,
+      "forks": 297,
+      "open_issues": 127,
+      "size_kb": 11167,
+      "commits_30d": 90,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137127851543683081"
+      ],
+      "fetched_at": "2026-12-28T07:17:08.332399+00:00",
+      "path": "entries/model-serving/apple-coreai-models.md",
+      "summary": "Hugging FaceなどのオープンソースモデルをCore AI形式へエクスポートするレシピ、PyTorchでカスタムモデルを作成するためのPythonプリミティブ、Core AIモデルをアプリで実行するSwiftユーティリティ、コーディングエージェント向けスキルを提供する。エクスポートしたモデルは.aimodelフ",
+      "purposes": [
+        "model-serving",
+        "coding-agent"
       ]
     },
     {
@@ -301266,6 +301864,40 @@
       ]
     },
     {
+      "name": "Pluely v1",
+      "genre": "other",
+      "url": "https://github.com/iamsrikanthnani/pluely",
+      "repo": "iamsrikanthnani/pluely",
+      "license": "GPL-3.0",
+      "stars": 2847,
+      "language": "TypeScript",
+      "created": "2025-08-16",
+      "updated": "2026-10-26",
+      "forks": 544,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 323966,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はPluelyをオープンソースとするが、READMEはv1をclosed sourceと説明している。GitHub APIのlicense欄はGPL-3.0で、READMEの説明と食い違う。 READMEはPluely v1をclosed sourceと説明している一方、GitHub APIのlicense欄はGPL-3.0。対象版の実際のライセンス条件は確定できないため、READMEの説明とAPIの値を併記する。README記載の機能・効果は作者の説明であり、独立した実機検証ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130815507678826677"
+      ],
+      "fetched_at": "2026-12-28T06:56:22.829177+00:00",
+      "path": "entries/other/iamsrikanthnani-pluely.md",
+      "summary": "READMEの説明では、Askモードで質問、画面キャプチャ、範囲選択、ファイル添付ができ、Listenモードでマイクとシステム音声を文字起こしし、話者ラベルや自動応答候補を表示する。チャットや会議の記録はローカル保存され、検索・エクスポート・削除に対応するとしている。作者による機能説明で、独立した実機検証はしていない。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Crisp",
       "genre": "other",
       "url": "https://github.com/didriksg/Crisp",
@@ -303266,6 +303898,41 @@
       "summary": "Epic Games Store、Steam、GOG、IndieGala、Prime Gamingの無料ゲームをスケジュールに沿って確認し、ログイン済みアカウントで取得します。Fabの期間限定無料アセットにも対応します。取得せず一覧だけ表示するモードや、ストア別の表示・絞り込みもあります。",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "Removing refusals with HF Transformers",
+      "genre": "other",
+      "url": "https://github.com/Sumandora/remove-refusals-with-transformers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは粗い概念実証と説明しており、対応モデルには例外がある。RTX 2060 6GBでのテストはREADME記載の作者報告で、独立検証ではない。投稿者が主張する効果や「永久・無料」の条件は、このリポジトリのREADMEから確認できない。",
+      "repo": "Sumandora/remove-refusals-with-transformers",
+      "stars": 2499,
+      "forks": 375,
+      "open_issues": 1,
+      "size_kb": 232,
+      "language": "Python",
+      "created": "2024-05-16",
+      "updated": "2025-11-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/N01ennn/status/2125309113244499986"
+      ],
+      "fetched_at": "2026-12-28T07:17:24.243961+00:00",
+      "path": "entries/other/sumandora-remove-refusals-with-transformers.md",
+      "summary": "Hugging Face Transformersを使って、LLMの拒否に関わる方向を除去する概念実証コード。READMEは、TransformerLensを使わない実装と説明している。",
+      "purposes": [
+        "model-design",
+        "language"
       ]
     },
     {
@@ -318186,6 +318853,40 @@
       ]
     },
     {
+      "name": "101Movies",
+      "genre": "other",
+      "url": "https://github.com/dexterchock/101movies",
+      "repo": "dexterchock/101movies",
+      "license": "AGPL-3.0",
+      "stars": 888,
+      "language": "TypeScript",
+      "created": "2026-07-04",
+      "updated": "2026-12-27",
+      "forks": 73,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14520,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるHLS対応とSamsung Tizen 4.0での動作は、提供されたREADMEでは確認できない。READMEは旧型スマートTV全般への対応をうたうが、機種別の検証条件は記載されていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2130825573689598293"
+      ],
+      "fetched_at": "2026-12-28T06:50:05.458792+00:00",
+      "path": "entries/other/dexterchock-101movies.md",
+      "summary": "READMEでは、映画・TV・アニメの閲覧、TMDBのトレンド・ランキング・検索、複数シーズンの統合、再生位置の記録、端末間同期、視聴パーティー、広告フィルタリングを機能として説明している。プレイヤー機能としてデスクトップでのシーク時プレビュー、サラウンド音声のアップミックス、リアルタイムの映像補正も記載されている。こ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "VoxelNeXt",
       "genre": "other",
       "url": "https://github.com/JIA-Lab-research/VoxelNeXt",
@@ -322162,6 +322863,40 @@
       "purposes": [
         "documents",
         "graphics"
+      ]
+    },
+    {
+      "name": "Glass",
+      "genre": "other",
+      "url": "https://github.com/aurora-silicon/Glass",
+      "repo": "aurora-silicon/Glass",
+      "license": "unknown",
+      "stars": 653,
+      "language": "C",
+      "created": "2026-08-03",
+      "updated": "2026-12-27",
+      "forks": 41,
+      "open_issues": 47,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 24580,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはGlassを実験的研究ソフトウェアと説明し、macOS 27.2/27.3のファームウェア基準、Windows Test Signingの必要性を記載しています。Windowsのクラッシュ、データ破損、復旧が必要になる可能性も警告しています。提供されたREADME本文では機種別対応表のM1/M4に関する部分を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130820037259022766"
+      ],
+      "fetched_at": "2026-12-28T06:54:46.984120+00:00",
+      "path": "entries/other/aurora-silicon-glass.md",
+      "summary": "READMEは、Apple Silicon Mac向けWindows 11 ARM64カーネルドライバー、AicHal、Borealis GPUスタック、関連ツールをプロジェクトの構成として説明しています。GPUスタックとしてVulkan 1.4、D3D12、D3D11、OpenGLを挙げています。機能やベンチマークは",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -365817,6 +366552,30 @@
       ]
     },
     {
+      "name": "2027年カレンダーをAIで作る方法｜日付は全部正解、でも「元日」が平日だった",
+      "genre": "prompt-design",
+      "url": "https://note.com/system_harami/n/n5855e22d5043",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果の枚数別の正誤や再現性は独立確認していない。記事では2026年12月26日の試行結果として報告されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137159727448572293"
+      ],
+      "fetched_at": "2026-12-28T07:14:56.133247+00:00",
+      "path": "articles/2026-12-27-author-2027-ai.md",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "productivity",
+        "image-gen"
+      ]
+    },
+    {
       "name": "ADA MODE for GPT-6.3 Astra",
       "genre": "prompt-design",
       "url": "https://x.com/NFT_Chen/status/2135179359254364539",
@@ -366994,6 +367753,43 @@
       ]
     },
     {
+      "name": "prompt-builder-8gb",
+      "genre": "prompt-design",
+      "url": "https://github.com/ksc0000/prompt-builder-8gb",
+      "repo": "ksc0000/prompt-builder-8gb",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 3947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実行確認環境はWindows 11で、Linuxは未確認。VRAM 8 GBでの動作や生成結果の記述はREADME上の説明であり、独立した実測としては確認していない。README記載の依存モデル・カスタムノードは別途入手が必要で、それぞれの利用条件を確認する必要がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/chrysant_assets/status/2137436785538126150"
+      ],
+      "fetched_at": "2026-12-28T07:19:36.975931+00:00",
+      "path": "entries/prompt-design/ksc0000-prompt-builder-8gb.md",
+      "summary": "ローカルのWeb画面で、ボタンや自由入力からComfyUI用プロンプトを組み立てて生成できます。READMEにはAnimagine XL 4.0、FLUX.2 klein 4B、Wan2.2 TI2V-5B GGUF Q5_K_Mの各モード、組み込みテンプレート166種、生成プロンプトのコピー、履歴・プリセット、画像や",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "model-serving",
+        "hardware"
+      ]
+    },
+    {
       "name": "shadcn 公式スキル（shadcn/ui agent skill）",
       "genre": "prompt-design",
       "url": "https://skills.sh/shadcn/ui",
@@ -367322,6 +368118,28 @@
       ],
       "fetched_at": "2026-12-23T07:47:41.521542+00:00",
       "path": "articles/2026-11-16-5f0eee2a-ai.md",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "跨平台爆款选题工作台の手順とプロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/i/article/2131228700972920832",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文はX上で取得できず、公開説明ページの記載で内容を照合。記事公開日は作者の2026-12-11の告知投稿に基づく。記事自体の公開日表示は確認できていない。手順の実用性・再現性、収集データの正確性は独立検証していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/chaohaha6/status/2137422035731284378"
+      ],
+      "fetched_at": "2026-12-28T07:11:05.955635+00:00",
+      "path": "articles/2026-12-11-author-e5de383e.md",
       "purposes": [
         "prompting",
         "web-ui"
@@ -376527,6 +377345,40 @@
       "purposes": [
         "tts-audio",
         "graphics"
+      ]
+    },
+    {
+      "name": "Stable Audio 3",
+      "genre": "tts-audio",
+      "url": "https://github.com/Stability-AI/stable-audio-3",
+      "repo": "Stability-AI/stable-audio-3",
+      "license": "MIT",
+      "stars": 970,
+      "language": "Python",
+      "created": "2026-03-19",
+      "updated": "2026-11-25",
+      "forks": 126,
+      "open_issues": 36,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 32155,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SenorEmperor/status/2130825951386931595"
+      ],
+      "fetched_at": "2026-12-28T07:06:54.959962+00:00",
+      "path": "entries/tts-audio/stability-ai-stable-audio-3.md",
+      "summary": "Stable Audio 3の推論とLoRA微調整を扱うリポジトリ。READMEではテキストからの音声生成、既存音声の編集、音声の一部の再生成・続きを生成する方法を掲載。モデル表ではSmall系をCPU、MediumをCUDA GPU向けとして案内し、LargeはAPI専用でこのリポジトリでは非対応としている。",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -394015,6 +394867,42 @@
         "video-gen",
         "coding-agent",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "koubou-video-edit",
+      "genre": "video-gen",
+      "url": "https://github.com/lishanglong90/koubou-video-edit",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、Ubuntu 24.04 x86_64以外では未検証です。また、サムネイル用ISNet重みの個別ライセンスは明記されておらず、商用利用可否は不明とされています。作者が報告したテスト結果は独立実測ではありません。",
+      "repo": "lishanglong90/koubou-video-edit",
+      "stars": 215,
+      "forks": 43,
+      "open_issues": 0,
+      "size_kb": 221,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137202617789055135"
+      ],
+      "fetched_at": "2026-12-28T06:51:57.482617+00:00",
+      "path": "entries/video-gen/lishanglong90-koubou-video-edit.md",
+      "summary": "録画済みの一人語り動画を、文字起こし、無音区間の検出、指定区間の連結、字幕、画面合成、音楽、カバー画像の作成を経て縦型動画に編集するPythonスクリプトとClaude skill。READMEでは1080×1920出力、SRT字幕、横型出力、自動チェック機能も説明されています。これらはREADMEに記載された機能で、",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "media"
       ]
     },
     {
