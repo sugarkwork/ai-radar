@@ -1,5 +1,5 @@
 {
-  "count": 13547,
+  "count": 13559,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -66862,6 +66862,36 @@
       ]
     },
     {
+      "name": "OfficeRL-9B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/baidu-frontier-research/OfficeRL-9B",
+      "model": "baidu-frontier-research/OfficeRL-9B",
+      "license": "apache-2.0",
+      "downloads": 140,
+      "likes": 1,
+      "created": "2026-12-07",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の評価値は配布者によるDocker sandbox内の報告で、独立した実測ではありません。Apache-2.0の公開表記にはベースモデルQwen/Qwen3.5-9Bの利用条件が適用されると記載されています。ベースモデル側の具体的な条件はここでは確認していません。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130668287902036464"
+      ],
+      "fetched_at": "2026-12-28T12:16:04.380699+00:00",
+      "path": "models/agent-framework/baidu-frontier-research-officerl-9b.md",
+      "summary": "配布元は、Excel・Word・PowerPointの編集を行うマルチモーダルなOffice編集エージェントとして説明しています。モデルカード掲載の評価では、OfficeRL-9BについてSpreadsheetBench Verif. 60.8%、PPT-Eval成功率52.5%・平均70.3、WordEval 19.",
+      "purposes": [
+        "agent-framework",
+        "vision",
+        "documents",
+        "data"
+      ]
+    },
+    {
       "name": "Open banking is for agents: the moment open banking has been waiting for",
       "genre": "agent-framework",
       "url": "https://truelayer.com/resources/blog/open-banking-is-for-agents/",
@@ -67746,6 +67776,42 @@
       "summary": "READMEは、Classic ASP.NETの脆弱性に関する技術分析と、防御側の検知・修復・インシデント対応の確認項目を案内している。",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Inside an AI model",
+      "genre": "article",
+      "url": "https://github.com/karankulshrestha/-Inside-an-ai-model",
+      "repo": "karankulshrestha/-Inside-an-ai-model",
+      "license": "unknown",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 29729,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137419108388053420"
+      ],
+      "fetched_at": "2026-12-28T12:02:01.588046+00:00",
+      "path": "entries/article/karankulshrestha-inside-an-ai-model.md",
+      "summary": "LLMの構築工程を、データ収集から継続的改善まで14のステーションで学べる。各ステーションに3Dシーン、段階的な説明、用語集、短い演習がある。自分の文のトークン分割、簡単なモデルへの単語学習、モデルのメモリ必要量の確認を試せる。画面操作はマウスで視点移動、ドラッグで回転、スクロールまたはピンチでズーム。クリックでオブジ",
+      "purposes": [
+        "3d-motion",
+        "language",
+        "learning"
       ]
     },
     {
@@ -70458,6 +70524,27 @@
       ],
       "fetched_at": "2026-12-25T22:28:06.311613+00:00",
       "path": "articles/2026-12-25-author-ai-20-1-ai-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AIでCloudflare Pagesと独自ドメインを設定した事例と、作業後の学び方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2092393948828590290",
+      "published": "2026-08-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIのみで完了したという記述と、ELI5 Skillsの日本語での使い勝手は投稿者の報告であり、独立した動作確認はない。Cloudflare公式資料ではGit連携と独自ドメイン設定の手順・要件を確認できるが、投稿の個別環境や操作結果までは裏付けない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130662495954284847"
+      ],
+      "fetched_at": "2026-12-28T11:54:39.622800+00:00",
+      "path": "articles/2026-08-25-author-ai-cloudflare-pages.md",
       "purposes": [
         "unclassified"
       ]
@@ -88363,6 +88450,27 @@
         "image-gen",
         "assistant",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Gemini 4 NeonによるSwiftコード削減の報告",
+      "genre": "article",
+      "url": "https://x.com/nft_chen/status/2128875537464717441",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "40〜48%（約5.8万〜7万行）はモデルの見積もりで、削除差分やテスト結果など独立に確認できる資料は見つからなかった。機能が維持されたか、削減量が実際に達成されたかはこの投稿だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130676660148297877"
+      ],
+      "fetched_at": "2026-12-28T11:53:06.073111+00:00",
+      "path": "articles/2026-12-08-author-gemini-4-neon-swift.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -165105,6 +165213,43 @@
       ]
     },
     {
+      "name": "AnviLLM",
+      "genre": "coding-agent",
+      "url": "https://github.com/r00tw00t/AnviLLM",
+      "repo": "r00tw00t/AnviLLM",
+      "license": "unknown",
+      "stars": 48,
+      "language": "Rust",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 3,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 9861,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は作者による記載で、独立した実測ではない。Linuxはテスト版とされ、一部機能はWindows限定。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137377942435201199"
+      ],
+      "fetched_at": "2026-12-28T12:06:47.358543+00:00",
+      "path": "entries/coding-agent/r00tw00t-anvillm.md",
+      "summary": "ローカルモデルを使ったチャットと、指定フォルダー内のファイルの検索・編集を行える。ファイル編集は既定モードで承認を求め、変更の取り消し・やり直しに対応。PDF・DOCX・DOCMのテキスト読み込み、画像入力、チャット履歴を使うローカルRAG、MCPサーバー接続もREADMEに記載されている。",
+      "purposes": [
+        "coding-agent",
+        "mcp-server",
+        "rag",
+        "documents"
+      ]
+    },
+    {
       "name": "Game Assets Maker Skills",
       "genre": "coding-agent",
       "url": "https://github.com/hyhy111/gam-skills",
@@ -180358,6 +180503,43 @@
       "summary": "agents、skills、CLAUDE.md、statusline-command.shをClaude Code設定先へシンボリックリンクで配置し、リポジトリのgit pull後に内容を更新できます。settings.json全体はリンクせず、statusLineキーをリンク済みスクリプトの実行に設定します。stat",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "awesome-agent-tools",
+      "genre": "coding-agent",
+      "url": "https://github.com/bytedd/awesome-agent-tools",
+      "repo": "bytedd/awesome-agent-tools",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 97,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある tech-guide-html の「109行」「ビルド不要・実行環境不要」「~/.codex/skills/ へコピーするだけ」という説明は、添付READMEでは確認できない。READMEの導入例はリポジトリ内のSkillディレクトリへのシンボリックリンクで、GitHubインストーラーを使う場合はコピー方式と説明されている。個別Skillの内容や投稿記載の行数・実行条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/qingbaibaibai/status/2130663766455177591"
+      ],
+      "fetched_at": "2026-12-28T12:17:56.785825+00:00",
+      "path": "entries/coding-agent/bytedd-awesome-agent-tools.md",
+      "summary": "READMEでは、CodexやClaude CodeなどのAgent向けSkill、MCP Tool（計画中）、全体プロンプト、Macの設定・開発環境ガイド、開発ツールのキャッシュ整理資料を収録すると説明している。Skillの例として、技術チュートリアルHTMLの生成、概念や原理の解説、macOS版微信のチャット記録エ",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "development",
+        "learning"
       ]
     },
     {
@@ -227213,6 +227395,30 @@
       "summary": "READMEによると、動画・音声ファイルの再生、音声／字幕トラックの切り替え、タイムライン上でのライブサムネイルプレビュー、フル解像度でのフレーム保存に対応。macOSではFFmpeg経由の再生、DVD-Video／Blu-rayの復号済みISOのタイトル・チャプター選択なども記載。iOS/iPadOS版はローカルファ",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "88查",
+      "genre": "link-service",
+      "url": "https://88cha.com/",
+      "pricing": "free",
+      "pricing_detail": "阿里云市场のサービス商掲載では企業情報照会・AI企業背調などを無料サービスと説明。別途、同市場には年額0.01元の掲載商品表示もあるため、利用経路や個別条件は要確認。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体查询功能的可用范围、免费额度及是否必须注册登录，官网可读取内容未说明。阿里云市场服务商协议称注册并登录后可使用免费信息查询服务；服务方同时声明信息来自网络公开数据，可能受来源更新差异及生成式 AI 影响，真实性、准确性、完整性和时效性不作保证。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Manorgw/status/2137352581638914255"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/88cha.com-88.md",
+      "summary": "中国企業の企業情報や事業リスクなどを検索するウェブサービス。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -290251,6 +290457,40 @@
       ]
     },
     {
+      "name": "RapidOCR",
+      "genre": "other",
+      "url": "https://github.com/RapidAI/RapidOCR",
+      "repo": "RapidAI/RapidOCR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「日本語の精度」や、MarkItDownと組み合わせてPDF・Excel内の表やスクリーンショットを漏れなくMarkdown化できるという説明は、添付READMEでは確認できない。日本語の対応範囲もREADMEの記載だけでは不明。",
+      "stars": 8941,
+      "forks": 816,
+      "open_issues": 49,
+      "size_kb": 22355,
+      "language": "Python",
+      "created": "2021-01-04",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 30,
+      "commits_90d": 52,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137219271197667779"
+      ],
+      "fetched_at": "2026-12-28T12:14:58.840941+00:00",
+      "path": "entries/other/rapidai-rapidocr.md",
+      "summary": "画像内の文字を認識するOCRツール。READMEは中国語・英語を標準で認識すると説明し、他の対応言語はModel Listを参照するよう案内している。",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "GPUI",
       "genre": "other",
       "url": "https://github.com/zed-industries/gpui",
@@ -337139,6 +337379,41 @@
       ]
     },
     {
+      "name": "Open-Neon",
+      "genre": "other",
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "repo": "kyegomez/Open-Neon",
+      "license": "unknown",
+      "stars": 249,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-17",
+      "forks": 26,
+      "open_issues": 1,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 643,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・アーキテクチャとGemini 4 Neonとの対応は未検証。ライセンスは確認できず、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137352525930197503"
+      ],
+      "fetched_at": "2026-12-28T12:08:11.755083+00:00",
+      "path": "entries/other/kyegomez-open-neon.md",
+      "summary": "READMEでは、Sparse Mixture-of-Experts、Gemma 4由来と説明するハイブリッド注意機構、Attention Residuals、Multi-Token Predictionを組み合わせたPyTorch実装として紹介されている。学習損失の計算、画像・音声を含む任意のマルチモーダル入力、投機",
+      "purposes": [
+        "vision",
+        "model-design"
+      ]
+    },
+    {
       "name": "Anthropic SDK for Rust",
       "genre": "other",
       "url": "https://github.com/anthropics/anthropic-sdk-rust",
@@ -346275,6 +346550,40 @@
       "summary": "実際のサッカー映像に、ボール保持、ピッチコントロール、チーム形状、モメンタムを同期表示します。選手をクリックすると、距離・パス・プレス等の累計、ヒートマップ、パスマップを表示します。ボールアクション後10秒以内にシュートが起きる確率を推定し、その確率の変化をxTとして算出します。READMEによると画面表示に試合の未来",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "pyconformal",
+      "genre": "other",
+      "url": "https://github.com/valeman/pyconformal",
+      "repo": "valeman/pyconformal",
+      "license": "MIT",
+      "stars": 55,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-12-25",
+      "forks": 8,
+      "open_issues": 3,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文では、投稿にあるAI Agent Skillの対応エージェント、80クラスのルーティング、手順や設定を確認できない。ライブラリ本体の掲載として扱い、Skillの機能は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/predict_addict/status/2130663759781748940"
+      ],
+      "fetched_at": "2026-12-28T11:53:09.231372+00:00",
+      "path": "entries/other/valeman-pyconformal.md",
+      "summary": "READMEは、予測区間・予測集合・予測分布・確率較正・リスク制御・較正済み説明を提供すると説明し、回帰、分類、パネルデータ、時系列、コンピュータビジョンなどの手法を列挙している。各手法の保証には限界があるとREADME内で案内されている。",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -357517,6 +357826,40 @@
       "summary": "READMEの説明では、PyTorchでGPT形式の文字単位Transformer、LoRA、GAN、REINFORCE、WGAN-GP、DDPM・DDIM、小規模画像向け拡散モデル、DPO、Classifier-Free Guidanceを実装。各項目にテスト、実行済みノートブック、結果が用意されていると記載されてい",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "My-Coding-Notes",
+      "genre": "other",
+      "url": "https://github.com/SachinyadavAug20/My-Coding-Notes",
+      "repo": "SachinyadavAug20/My-Coding-Notes",
+      "license": "unknown",
+      "stars": 1,
+      "language": "C++",
+      "created": "2026-02-19",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 62,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 118516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿内の短縮URLが指すコード片と、対象リポジトリの資料との関係は未確認。README本文はリポジトリ名と学習用ノートである旨のみ確認でき、各ノートの具体的な内容・実行条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/samtagon38824/status/2130664704943309103"
+      ],
+      "fetched_at": "2026-12-28T12:11:09.790340+00:00",
+      "path": "entries/other/sachinyadavaug20-my-coding-notes.md",
+      "summary": "競技プログラミングを含むコード学習ノートを公開している。GitHubの一覧では「Competative programming」ディレクトリを確認できる。",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -412777,6 +413120,35 @@
       "path": "articles/2026-12-16-christopher-wieduwilt-suno-adds-kling-4.5-happywan-and-seedance-2.5-to-its-mcp.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "SuperSAM",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Alissonerdx/SuperSAM",
+      "model": "Alissonerdx/SuperSAM",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 9,
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や改善効果は作者による評価・説明で、独立した実測ではありません。モデルカードの表示とREADMEの版・機能説明には差があるため、利用する重みとコードの版を確認してください。モデルカードはbridge等をApache-2.0とし、SAM 3.1重みにはMeta SAM Licenseが適用されると記載しています。個別ファイルの利用条件を確認してください。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2130663550159143203"
+      ],
+      "fetched_at": "2026-12-28T11:52:53Z",
+      "path": "models/video-gen/alissonerdx-supersam.md",
+      "summary": "作者の説明では、Molmo-3 4Bの内部表現をSAM 3.1へ接続し、テキスト指定や参照画像で画像・動画内の対象をセグメンテーションします。参照画像のみの指定、複数参照画像、除外用参照画像、動画処理向けのキーフレーム間隔やシーンカット検出も案内されています。性能・改善の記載は作者による評価です。",
+      "purposes": [
+        "video-gen",
+        "vision",
+        "animation"
       ]
     },
     {
