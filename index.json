@@ -1,5 +1,5 @@
 {
-  "count": 13094,
+  "count": 13125,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12824,6 +12824,42 @@
       ]
     },
     {
+      "name": "WebGIS Demo",
+      "genre": "3d-motion",
+      "url": "https://github.com/zhengjie9510/webgis-demo",
+      "repo": "zhengjie9510/webgis-demo",
+      "license": "unknown",
+      "stars": 389,
+      "language": "Vue",
+      "created": "2020-05-10",
+      "updated": "2026-11-13",
+      "forks": 91,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 276193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはライセンスの記載がなく、API上のライセンス情報も不明。掲載されたサンプル素材・データの利用条件も確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125250591366447349"
+      ],
+      "fetched_at": "2026-12-28T03:45:12.319640+00:00",
+      "path": "entries/3d-motion/zhengjie9510-webgis-demo.md",
+      "summary": "READMEによると、CesiumJSの3D Tiles・GeoJSON・Primitive・I3S・天空盒・環境マッピング、点・線・円・多角形の描画、高亮表示や情報ウィンドウ、レーダー走査・移動線・動的壁・水面・雨雪霧などの例を収録。Three.jsの地球表現、PBR材質、法線マップ、花火、軌跡アニメーションも掲載。",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "MeshLine",
       "genre": "3d-motion",
       "url": "https://github.com/pmndrs/meshline",
@@ -16130,6 +16166,42 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Paper Vinyl",
+      "genre": "3d-motion",
+      "url": "https://github.com/Rain-dust/paper-vinyl",
+      "repo": "Rain-dust/paper-vinyl",
+      "license": "MIT",
+      "stars": 168,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-12-04",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 14798,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者のBlenderでの生成・レンダリングに関する説明は、確認したREADMEのThree.js制作手順では裏付けられない。README記載の機能・手順は独立した実行確認をしていないため、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Feljoy_ix/status/2130941674931343503"
+      ],
+      "fetched_at": "2026-12-28T03:35:20.098142+00:00",
+      "path": "entries/3d-motion/rain-dust-paper-vinyl.md",
+      "summary": "Three.jsで回転するレコード上のミニチュアアニメーションを制作するAgent Skill。盤面の地形・建築・小道具を回転に合わせて展開し、側面や背面を通る際の遮蔽、反射、光の変化を扱う。READMEには水面表現の制作・確認ガイド、ブラウザでの音声再生・シーク、フレーム抽出、動画書き出しの手順も記載されている。",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "animation"
       ]
     },
     {
@@ -29284,6 +29356,40 @@
       "fetched_at": "2026-12-25T05:00:31.988029+00:00",
       "path": "entries/3d-motion/deadinternetstudios-three-js-claude-splatting-demo.md",
       "summary": "Three.jsとSparkを使ったブラウザー上の手続き型3D世界。5種類の環境を移動・飛行でき、地形を惑星状に丸める、ねじる、折り返す、波紋を送る操作がある。写真モードと位置共有リンクにも対応する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "placeforge-landmark",
+      "genre": "3d-motion",
+      "url": "https://github.com/bishrulhaq/placeforge-landmark",
+      "repo": "bishrulhaq/placeforge-landmark",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 90024,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130935560953090184"
+      ],
+      "fetched_at": "2026-12-28T03:43:07.162542+00:00",
+      "path": "entries/3d-motion/bishrulhaq-placeforge-landmark.md",
+      "summary": "写真、地図上の地点、周辺半径を入力に、OpenStreetMapデータ上でBlenderのシーンを作成する。READMEでは、Blender Cyclesの静止画・映像と、Three.jsのインタラクティブページを出力例として挙げている。",
       "purposes": [
         "3d-motion"
       ]
@@ -66897,6 +67003,27 @@
       ]
     },
     {
+      "name": "AI Buildout Reshapes the Electronics Supply Chain: Hyperscaler Capex Crowds Out Standard Production",
+      "genre": "article",
+      "url": "https://www.emsnow.com/ai-buildout-reshapes-the-electronics-supply-chain-hyperscaler-capex-crowds-out-standard-production/",
+      "published": "2026-07-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "設備投資額や供給制約に関する数値・見通しは記事が紹介するガイダンス、調査、報道に基づく。独立実測ではなく、実際の調達条件や価格は個別に確認が必要。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:39:45.003276+00:00",
+      "path": "articles/2026-07-30-author-ai-buildout-reshapes-the-electronics-supply-chain-hyperscaler-capex-crowds-out-s.md",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "AI CAD の Sculta を日本語で使う｜STEP の穴を円筒のまま残す決まり・日本語の刻印・AI に頼むときの注意を実測",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html",
@@ -67103,6 +67230,27 @@
       ],
       "fetched_at": "2026-12-21T16:11:23.443514+00:00",
       "path": "articles/2026-12-02-author-ai-model-releases-december-2026-live-tracker.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI News Today — December 28, 2026",
+      "genre": "article",
+      "url": "https://aiweekly.co/ai-news-today",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は複数ニュースの編集要約で、個々の項目の裏取り状況は一様ではありません。Gemini暗号解析 safeguards の記述はGoogle DeepMindの発表と照合しましたが、効果は同社の説明であり独立実測ではありません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:42:05.412002+00:00",
+      "path": "articles/2026-12-28-author-ai-news-today-december-28-2026.md",
       "purposes": [
         "unclassified"
       ]
@@ -68199,6 +68347,27 @@
       "path": "articles/2026-10-23-jarvis11x-ai-seo.md",
       "purposes": [
         "business"
+      ]
+    },
+    {
+      "name": "AIを使った攻撃が中国の決済事業者50社超に及んだとの報道",
+      "genre": "article",
+      "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃件数や手口はCaixinが業界関係者などを引用して報じた内容をReutersが伝えたもの。Reutersは関係企業にコメントを得られなかったとしており、独立検証済みの事実としては扱わない。記事には具体的な防御手順や技術的な検証方法は示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:41:08.631360+00:00",
+      "path": "articles/2026-12-27-author-ai-50.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -74531,6 +74700,27 @@
       ]
     },
     {
+      "name": "CISO Daily Briefing – 2026-12-26",
+      "genre": "article",
+      "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の脆弱性情報、製品リリース予定、インシデント内容は複数の二次資料を含むブリーフィングの記述。参照先の一次資料との個別照合は未実施のため、記載された状況や推奨の適用可否はリンク先資料と自組織の環境で確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:40:18.733634+00:00",
+      "path": "articles/2026-12-26-author-ciso-daily-briefing-2026-12-26.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CLO Virtual Fashion releases Marvelous Designer 2026.2",
       "genre": "article",
       "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/",
@@ -75558,6 +75748,27 @@
       "path": "articles/2026-12-24-author-cve-2026-159651-anacron-beec49f4b9.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "CadenceのChipStack AI Super AgentとNVIDIA OpenShellによる自律型チップ設計エンジニアの発表",
+      "genre": "article",
+      "url": "https://www.emsnow.com/cadence-unveils-industrys-first-fully-autonomous-virtual-engineer-for-chip-design-powered-by-nvidia/",
+      "published": "2026-06-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "40倍超のRTL検証高速化と5週間から1日未満への短縮はCadenceが発表した値で、独立測定として確認されたものではない。レベル5自律性もCadence側の説明。レベル5機能の早期アクセス提供予定は2026年下半期と発表されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:39:07.955548+00:00",
+      "path": "articles/2026-06-02-author-cadence-chipstack-ai-super-agent-nvidia-openshell.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -78223,6 +78434,27 @@
       "path": "articles/2026-10-20-author-collective-variable-stein-variational-gradient-descent-for-free-energy-surface-e.md",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "Colorado AI Rules Take Effect January 14, 2027, Amid AG Concerns",
+      "genre": "article",
+      "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "規則の施行日、執行延期、適用範囲に関する記述は記事が報じる内容。掲載された州司法長官の公式ページでは最終規則・延期の内容を確認できなかったため、対象事業者は最新の州公式資料で確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:40:04.131394+00:00",
+      "path": "articles/2026-12-18-author-colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -85768,6 +86000,27 @@
       ]
     },
     {
+      "name": "Google DeepMind、Geminiに暗号解析向け safeguards を導入",
+      "genre": "article",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CarbonとNeonへの展開開始はGoogle DeepMindの説明。個別の利用環境での適用状況や拒否判定の範囲は記事から確認できず、誤拒否が起こり得ると同社も述べている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:38:40.853687+00:00",
+      "path": "articles/2026-12-27-author-google-deepmind-gemini-safeguards.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
       "genre": "article",
       "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
@@ -91540,6 +91793,30 @@
       "purposes": [
         "assistant",
         "training"
+      ]
+    },
+    {
+      "name": "Jensen Huang says Nvidia will be a “frontier AI model company”",
+      "genre": "article",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの分野別状況、協業内容、今後のNemotronに関する記述はTechSpotが報じた内容であり、独立した性能評価ではない。記事内で紹介される発言や計画の実現状況は、この確認では独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:38:57.937094+00:00",
+      "path": "articles/2026-12-27-author-jensen-huang-says-nvidia-will-be-a-frontier-ai-model-company.md",
+      "purposes": [
+        "training",
+        "language",
+        "security",
+        "robotics"
       ]
     },
     {
@@ -100927,6 +101204,27 @@
       ]
     },
     {
+      "name": "Orlando Healthのサイバー攻撃封じ込めと復旧計画",
+      "genre": "article",
+      "url": "https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術的な侵入経路、影響範囲、データ流出の有無、復旧完了時期はこの記事では確認できない。封じ込めや業務状況の記述はOrlando Healthの発表をWFTVが伝えたもので、独立した技術検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:42:09.882034+00:00",
+      "path": "articles/2026-12-26-author-orlando-health.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OstrisによるMiniMax H3 Image VAEのround-trip比較",
       "genre": "article",
       "url": "https://x.com/ostrisai/status/2120564773150711825",
@@ -101411,6 +101709,29 @@
       "purposes": [
         "graphics",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Paribu says AI-assisted hacker took $13.58M via a security tool",
+      "genre": "article",
+      "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Paribuの資料は予備報告で、調査継続中・一部所見が変更される可能性がある。AI利用はParibuが「合理的な疑い」として述べたもので、独立に確認された事実ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:41:28.269223+00:00",
+      "path": "articles/2026-12-26-author-paribu-says-ai-assisted-hacker-took-13.58m-via-a-security-tool.md",
+      "purposes": [
+        "security",
+        "data",
+        "finance-quant"
       ]
     },
     {
@@ -102780,6 +103101,27 @@
         "3d-motion",
         "assets",
         "image-gen"
+      ]
+    },
+    {
+      "name": "PyMilvus 3.0.6／3.1.0rc122 サプライチェーンインシデントのセキュリティ勧告",
+      "genre": "article",
+      "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響版が読み込み時に認証情報等を読み取ろうとしたが、送信には失敗したという説明はMilvusの調査結果であり、独立サンドボックス試験も同じ結論と記事は報告している。個々の利用環境への影響は記事だけでは判定できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:41:23.923934+00:00",
+      "path": "articles/2026-12-24-author-pymilvus-3.0.6-3.1.0rc122.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -105252,6 +105594,27 @@
       ],
       "fetched_at": "2026-12-21T17:26:01.214048+00:00",
       "path": "articles/2026-10-14-author-serag-semantical-and-relational-approach-for-anomaly-detection-on-knowledge-grap.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SK hynix、HBM4Eの開発完了と量産開始を発表",
+      "genre": "article",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はSK hynix自身の発表で、独立検証を経ていないと明記されている。16Gbps超、電力効率20%超、顧客認定での評価などは会社の主張として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:39:05.789161+00:00",
+      "path": "articles/2026-12-27-author-sk-hynix-hbm4e.md",
       "purposes": [
         "unclassified"
       ]
@@ -108109,6 +108472,27 @@
       "path": "articles/2026-12-11-author-swift-qwen4-35b-a3b.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "SyncJack: SysboxコンテナからDaytonaホストへ至るエスケープの技術解説",
+      "genre": "article",
+      "url": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Daytona本番環境での侵害範囲や影響、研究者が行った検証は記事の著者による報告であり、独立した実測として確認したものではない。記事はSysbox CE 0.7.2、Sysbox EE 0.7.10、Docker Desktop 4.101.0を修正版として挙げている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:41:24.470314+00:00",
+      "path": "articles/2026-12-20-author-syncjack-sysbox-daytona.md",
+      "purposes": [
+        "ops"
       ]
     },
     {
@@ -111293,6 +111677,27 @@
       "path": "articles/2026-12-21-author-usdd-psm-officially-integrates-with-uniswap-expanding-dual-chain-liquidity-and-t.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "USN-9926-1: Anacronの脆弱性とUbuntu 26.10向け修正",
+      "genre": "article",
+      "url": "https://ubuntu.com/security/notices/USN-9926-1",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "通知が対象として挙げるのはUbuntu 26.10。Debian testing・unstableが対象外であることは、このUbuntu通知では確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:40:54.737366+00:00",
+      "path": "articles/2026-12-25-author-usn-9926-1-anacron-ubuntu-26.10.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -114631,6 +115036,27 @@
       ]
     },
     {
+      "name": "Xのトレンドを起点にSaaS向けコンテンツを作る方法",
+      "genre": "article",
+      "url": "https://x.com/thegreatest_sv/status/2125244190401372641",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ARRの増加額や投稿施策の効果は投稿者側の主張であり、独立検証されていない。投稿にリンクされた動画の全内容は今回確認できていないため、記載は取得済みの投稿本文と表示された動画目次の範囲に限る。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2125244190401372641"
+      ],
+      "fetched_at": "2026-12-28T03:37:06.192737+00:00",
+      "path": "articles/2026-11-24-author-x-saas.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "X推薦アルゴリズムの閲覧履歴送信設定とランカー側の条件を公開コードから読む",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/16/genai-lab-98-x-algorithm-follow-up-dpp-history-flag-on-50-items-10-minute-window-receiver-switch-default-0-nov-13-2026-what-code-says-and-does-not/",
@@ -116108,6 +116534,27 @@
       ],
       "fetched_at": "2026-12-26T12:19:49.568643+00:00",
       "path": "articles/2026-12-14-author-dunkerque-le-scribe-ia-soigne-la-paperasse-sans-gu-rir-le-d-sert-m-dical.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "“PartyLine” — PaperCut に関連するカードスキミング活動の技術調査",
+      "genre": "article",
+      "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の被害範囲・観測値・脅威帰属はGuardioの調査報告に基づく。本文記載の検出方法や対処手順について、独立した再現・実機検証は確認していない。記事は2026-12-23時点の状況を記載しており、その後の状態は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:40:23.309026+00:00",
+      "path": "articles/2026-12-24-author-partyline-papercut.md",
       "purposes": [
         "unclassified"
       ]
@@ -119336,6 +119783,27 @@
       ]
     },
     {
+      "name": "中国チームのCD-SAXS X線検査システムに関する報道",
+      "genre": "article",
+      "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "0.1 nmは記事が伝える研究所の受入試験での最大測定精度であり、あらゆる試料での精度を示すものではない。チップ全体や個々のトランジスタを再構成できるとは記事も述べておらず、研究論文・装置の独立検証はこの確認では行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130940953330675983"
+      ],
+      "fetched_at": "2026-12-28T03:44:24.822960+00:00",
+      "path": "articles/2026-12-10-author-cd-saxs-x.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "中国フィジカルAI、1〜11月の調達額4.5兆円　半数近くが25年以降に創業",
       "genre": "article",
       "url": "https://36kr.jp/505289/",
@@ -121531,6 +121999,28 @@
       ],
       "fetched_at": "2026-12-26T03:24:01.789166+00:00",
       "path": "articles/2026-12-24-author-ai.md",
+      "purposes": [
+        "language",
+        "science"
+      ]
+    },
+    {
+      "name": "患者の抵抗に直面した大規模言語モデルによる安全な医療助言の撤回",
+      "genre": "article",
+      "url": "https://doi.org/10.1126/science.ael6556",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "管理された模擬会話での評価結果であり、実際の患者との会話や臨床転帰を測定したものではない。投稿本文の「9開発元・13モデル」は論文抄録と一致するが、一次資料では主要な医師評価対象3モデルと、追加10モデルの評価方法が異なる点に留意。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ueo0j/status/2137362850893255060"
+      ],
+      "fetched_at": "2026-12-28T03:39:09.025084+00:00",
+      "path": "articles/2026-12-24-author-053dd999.md",
       "purposes": [
         "language",
         "science"
@@ -123955,6 +124445,27 @@
       ],
       "fetched_at": "2026-12-10T01:24:12.681880+00:00",
       "path": "articles/2026-12-07-author-ai-ai-4-40.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で紹介される開発計画、データ収集量、将来の成果公開予定は、記事の取材時点での説明・見通しとして記載されている。実現状況や効果を独立に確認したものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/itm_business/status/2130940635872166287"
+      ],
+      "fetched_at": "2026-12-28T03:45:40.133610+00:00",
+      "path": "articles/2026-12-10-author-ai-geniac.md",
       "purposes": [
         "unclassified"
       ]
@@ -138720,6 +139231,43 @@
       ]
     },
     {
+      "name": "/awwwards",
+      "genre": "coding-agent",
+      "url": "https://github.com/juliobsz/skills",
+      "repo": "juliobsz/skills",
+      "license": "MIT",
+      "stars": 2108,
+      "language": "JavaScript",
+      "created": "2026-10-12",
+      "updated": "2026-12-23",
+      "forks": 109,
+      "open_issues": 2,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 1264,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125245304110997817"
+      ],
+      "fetched_at": "2026-12-28T03:42:56.903227+00:00",
+      "path": "entries/coding-agent/juliobsz-skills.md",
+      "summary": "READMEによると、/awwwardsは短い依頼からWebサイトを制作するエージェントスキル。複数のコンセプト案を評価し、配色・フォント・グリッド・動きの方針をDESIGN.mdにまとめてから制作する。READMEは、偽の受賞歴や指標を作らず、実在情報がない箇所をプレースホルダーとして明示すると説明している。",
+      "purposes": [
+        "coding-agent",
+        "assets",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "Product Engineer Skills",
       "genre": "coding-agent",
       "url": "https://github.com/Trystan-SA/product-engineer-skills",
@@ -139935,6 +140483,40 @@
       "fetched_at": "2026-12-27T02:15:00.193178+00:00",
       "path": "entries/coding-agent/sybil-solutions-skill-distill.md",
       "summary": "READMEによると、Claude CodeまたはCodexを教師役として、良い結果が得られたセッションから学生エージェント向けの再利用可能なスキルを作る。学生を新しい開始状態で実行し、参照結果と比較して最初の誤りを見つけ、スキルを修正する。各バージョンを3回試行し、最終的な採用は利用者が結果を確認して判断する。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "SkillKit",
+      "genre": "coding-agent",
+      "url": "https://github.com/rohitg00/skillkit",
+      "repo": "rohitg00/skillkit",
+      "license": "Apache-2.0",
+      "stars": 1605,
+      "language": "TypeScript",
+      "created": "2026-01-20",
+      "updated": "2026-06-02",
+      "forks": 153,
+      "open_issues": 53,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 188524,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応エージェント数や機能を説明しているが、実用性・再現性は独立確認していない。投稿の「31ソース」「46エージェント」はREADMEの記載と一致する。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125245941385253170"
+      ],
+      "fetched_at": "2026-12-28T03:44:10.191389+00:00",
+      "path": "entries/coding-agent/rohitg00-skillkit.md",
+      "summary": "AIエージェント用スキルを複数のソースから追加し、エージェント設定先へ同期できる。スキル形式の変換、スタックに応じた候補提示、スキル検索・記憶機能などもREADMEに記載されている。READMEは46エージェントと31ソースを掲げている。",
       "purposes": [
         "coding-agent"
       ]
@@ -160502,6 +161084,43 @@
       ]
     },
     {
+      "name": "SPA — Aseprite Automation for AI Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/aigengame/aseprite-automation",
+      "repo": "aigengame/aseprite-automation",
+      "license": "MIT",
+      "stars": 35,
+      "forks": 4,
+      "open_issues": 7,
+      "size_kb": 30519,
+      "language": "Python",
+      "created": "2026-09-10",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 3,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130935557228319195"
+      ],
+      "fetched_at": "2026-12-28T03:43:51.202872+00:00",
+      "path": "entries/coding-agent/aigengame-aseprite-automation.md",
+      "summary": "AsepriteをCLI、Agent Skill、MCPサーバー経由で操作し、レイヤー、フレーム、セル、タグ、スライス、パレット、タイルセット、タイルマップを作成・編集できる。フレーム時間やセル位置の調整、PNG・GIF・PNG連番・JSONメタデータ付きスプライトシート等の書き出しにも対応。対応する編集をプランにまと",
+      "purposes": [
+        "coding-agent",
+        "automation",
+        "mcp-server",
+        "graphics"
+      ]
+    },
+    {
       "name": "PixelForge — 2D Pixel Art & Game Asset Agent Skill",
       "genre": "coding-agent",
       "url": "https://github.com/ervareza/agent-skill-pixel-art",
@@ -163683,6 +164302,40 @@
       "fetched_at": "2026-12-27T13:32:34.919689+00:00",
       "path": "entries/coding-agent/ismaildasci-claude-referee.md",
       "summary": "Claude Codeのdone、decide、judge、claims（旧名verify）コマンドからJevへ小さな判断を送り、確率に基づく短い回答を表示します。判定に問題がなければ何も表示せず、見つかった場合は最大300文字の注記を出すとREADMEにあります。セッション開始時にはコマンドの使い方を最大800文字で",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "convert-anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/justjavac/convert-anything",
+      "repo": "justjavac/convert-anything",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 65,
+      "commit_cadence": "daily",
+      "commits_90d": 65,
+      "size_kb": 1905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の認識形式数・変換器数・変換可能範囲は作者の説明で、独立した動作確認や実測は未確認です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130930413908414681"
+      ],
+      "fetched_at": "2026-12-28T03:49:41.301141+00:00",
+      "path": "entries/coding-agent/justjavac-convert-anything.md",
+      "summary": "READMEによると、自然言語の依頼から入力形式を認識し、必要に応じて中間形式を経由して変換を実行し、結果を確認するエージェント向けSkillです。画像・音声・動画・文書・データ・アーカイブなどを扱うと説明されています。例として、画像のWebP化、動画からの音声抽出、CSVからJSONへの一括変換が示されています。RE",
       "purposes": [
         "coding-agent"
       ]
@@ -167531,6 +168184,41 @@
       "purposes": [
         "coding-agent",
         "agent-framework"
+      ]
+    },
+    {
+      "name": "grok-build skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/pedroknigge/grok-build-skill",
+      "repo": "pedroknigge/grok-build-skill",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Shell",
+      "created": "2026-05-30",
+      "updated": "2026-10-02",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のCLI 1.0.48との互換性や画像・動画生成機能は、README上の説明として扱う。独立した実行確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2130934538960503098"
+      ],
+      "fetched_at": "2026-12-28T03:47:09.417227+00:00",
+      "path": "entries/coding-agent/pedroknigge-grok-build-skill.md",
+      "summary": "Grok Build CLIをヘッドレスモードで使うためのエージェントスキルを提供する。READMEでは、CLI経由の画像・動画生成、コーディング委譲、JSON出力、利用量表示、セッション再開、ストリーミング出力などを案内している。Claude Code、Grok Build、Antigravity、Codex CLI",
+      "purposes": [
+        "coding-agent",
+        "video-gen"
       ]
     },
     {
@@ -194092,6 +194780,30 @@
       ],
       "fetched_at": "2026-12-22T11:01:06.948729+00:00",
       "path": "articles/2026-11-17-panding-11-17-1.10.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "くりっく365でトルコリラ円を買うメリット・デメリットは？店頭FXと比較",
+      "genre": "finance-quant",
+      "url": "https://youtu.be/M9IHRokWP2o",
+      "pricing": "free",
+      "pricing_detail": "YouTube動画。視聴料金の詳細・有料部分の有無は確認できていません。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画本体と投稿者の説明欄を直接取得できず、比較の具体的な数値・条件や結論は未確認です。紹介された比較を現在の取引条件として扱わないでください。くりっく365公式資料はトルコリラ円を含む取引条件を掲載し、高金利通貨には価格変動、スプレッド拡大、スワップ変動等のリスクがあると説明しています。動画で予測・シミュレーション・実取引のどれを扱うか、バックテスト等の条件、口座登録要否は確認できていません。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/snowkey_ameba/status/2130952879863394586"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/finance-quant/youtu.be-365-fx.md",
+      "summary": "くりっく365でトルコリラ円を買う場合について、店頭FXと比較する動画として紹介されています。",
       "purposes": [
         "finance-quant"
       ]
@@ -221367,6 +222079,30 @@
       "summary": "一時電話番号でSMSを受信し、実際の電話番号を入力せずに確認コードなどを受け取る用途として案内されている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "SUN.io",
+      "genre": "link-service",
+      "url": "https://sun.io/",
+      "pricing": "unknown",
+      "pricing_detail": "公式資料でサービス全体の料金体系は確認できず。プールごとの取引手数料やオンチェーンのEnergy/Bandwidth費用は別途発生し得る。",
+      "signup_required": "アカウント登録の要否は公式資料で確認できず。利用ガイドはTRON互換ウォレットの接続を案内している。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるSUN価格、個別farmのAPR・預入額、上位50プールの状態は投稿時点の変動値で、現在値として確認していない。APRは報酬やトークン価格、預入額の変化で変動するため、投稿の数値例を現行値として扱わないこと。公式APIのサンプル応答は例示データであり、現在のプール実績を示すものではない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/joejossy_12/status/2130932962950631702"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/sun.io-sun.io.md",
+      "summary": "TRON上でトークン交換、流動性提供、流動性マイニング、SUN DAOガバナンスを提供するサービス。",
+      "purposes": [
+        "policy"
       ]
     },
     {
@@ -321351,6 +322087,40 @@
       ]
     },
     {
+      "name": "MachineLearningDemos",
+      "genre": "other",
+      "url": "https://github.com/GeostatsGuy/MachineLearningDemos",
+      "repo": "GeostatsGuy/MachineLearningDemos",
+      "license": "CC-BY-SA-4.0",
+      "stars": 415,
+      "language": "Jupyter Notebook",
+      "created": "2024-09-24",
+      "updated": "2024-09-30",
+      "forks": 56,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24326,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は各アルゴリズムに純Pythonの手書き実装があると主張する一方、対象リポジトリのREADMEは機械学習モデルの多くにscikit-learnを挙げている。書籍としての説明はREADMEで確認できないため、明示的な食い違いとしては扱わない。 投稿文の書籍としての紹介は、このREADMEでは確認できません。個別ノートブックの実行結果や再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130937058596475358"
+      ],
+      "fetched_at": "2026-12-28T03:38:33.645008+00:00",
+      "path": "entries/other/geostatsguy-machinelearningdemos.md",
+      "summary": "READMEによると、Pythonで一般的な機械学習ワークフローを扱う20超のデモがあります。線形・リッジ・LASSO・ベイズ線形回帰、ナイーブベイズ、k近傍法、決定木、ランダムフォレスト、勾配ブースティング、SVM、クラスタリング、主成分分析などが挙げられています。READMEは機械学習モデルの多くにscikit-l",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "FewChat",
       "genre": "other",
       "url": "https://github.com/jasonc00person/fewchat",
@@ -332765,6 +333535,40 @@
       "fetched_at": "2026-12-21T18:58:49.879114+00:00",
       "path": "entries/other/takwolf-aseprite-universal-pixel-theme.md",
       "summary": "Asepriteの既定テーマの外観をできるだけ保ちながら、多言語文字の表示に対応するテーマです。READMEでは英語、簡体字中国語、繁体字中国語、日本語、韓国語、ロシア語、フランス語、ドイツ語、イタリア語をテスト済みとしてプレビュー掲載しています。作者の説明による機能であり、独立した動作検証ではありません。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Crater",
+      "genre": "other",
+      "url": "https://github.com/UverseLabs/crater",
+      "repo": "UverseLabs/crater",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-28",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 57449,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値と機能説明はリポジトリREADMEの記載。投稿文の性能・機能主張を独立に検証したものではない。",
+      "stars": 84,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137225682279362746"
+      ],
+      "fetched_at": "2026-12-28T03:46:23.834283+00:00",
+      "path": "entries/other/uverselabs-crater.md",
+      "summary": "三角形メッシュのブーリアン演算（union、difference、intersection）、クエリ（レイ、最近傍点、符号付き距離、衝突ペア等）、修復・クリーンアップ、平滑化、細分化、簡略化、リメッシュ、スライス、レベルセット、ICP等を提供するとREADMEに記載。OBJ、PLY、STLおよび独自のチェックサム付きバ",
       "purposes": [
         "unclassified"
       ]
