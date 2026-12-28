@@ -1,5 +1,5 @@
 {
-  "count": 13642,
+  "count": 13670,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4214,6 +4214,42 @@
         "3d-motion",
         "image-gen",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Microduck RL",
+      "genre": "3d-motion",
+      "url": "https://github.com/pollen-robotics/microduck_rl",
+      "repo": "pollen-robotics/microduck_rl",
+      "license": "Apache-2.0",
+      "stars": 3110,
+      "language": "Python",
+      "created": "2025-12-06",
+      "updated": "2026-12-16",
+      "forks": 779,
+      "open_issues": 70,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 71079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はコードをRustと述べるが、候補リポジトリの検出言語はPython。投稿文のサーボ数15に対し、READMEは14 servo jointsと記載。 READMEの機能説明と手順は作者側の記載で、実機での動作や再現性は独立確認していない。投稿文はコードをRustと説明しているが、リポジトリの検出言語はPython。READMEでは各サーボ関節を14と記載しており、投稿文の「15個のサーボ」と一致しない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130619969398608131"
+      ],
+      "fetched_at": "2026-12-28T14:40:35.308168+00:00",
+      "path": "entries/3d-motion/pollen-robotics-microduck_rl.md",
+      "summary": "MicroDuck用のMuJoCo Warpベースの強化学習環境で、PPOによる歩行、転倒からの復帰、起立・着座、地面への接触、ボールキック、前転、ローラー移動などのポリシーを学習する手順を提供。学習済みポリシーをONNXに書き出し、CPU版MuJoCoでキーボード操作による推論を行う手順もREADMEに記載されている",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "system"
       ]
     },
     {
@@ -63639,6 +63675,40 @@
       ]
     },
     {
+      "name": "String Web Access skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/usestring/skills",
+      "repo": "usestring/skills",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-10-05",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:35:34.043015+00:00",
+      "path": "entries/agent-framework/usestring-skills.md",
+      "summary": "String Web Access向けのAgent Skillsを提供するリポジトリ。READMEでは、Web検索、任意URLの取得、サイト内URLの列挙、取得結果のMarkdown化を用途として説明している。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "repo": "oxylabs/web-api-skills",
       "name": "web-api-skills",
       "genre": "agent-framework",
@@ -65000,6 +65070,42 @@
       "purposes": [
         "agent-framework",
         "model-design"
+      ]
+    },
+    {
+      "name": "AI-Lamp",
+      "genre": "agent-framework",
+      "url": "https://github.com/shakhor-shual/ai-lamp",
+      "repo": "shakhor-shual/ai-lamp",
+      "license": "GPL-3.0",
+      "stars": 3,
+      "language": "Kotlin",
+      "created": "2026-11-23",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 166218,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Linux AppImageとWindowsインストーラーはREADME上でテストビルドとされている。音声会話などの機能はREADMEの説明に基づき、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130619684038774880"
+      ],
+      "fetched_at": "2026-12-28T14:32:19.597679+00:00",
+      "path": "entries/agent-framework/shakhor-shual-ai-lamp.md",
+      "summary": "NanoBotのチャットUI、ローカルまたはクラウドモデルへの接続設定、エージェントのプロフィール・プロンプト・メモリ・チャット履歴の管理に対応するとREADMEに記載。Androidでは音声会話と外部接続も説明されている。AndroidとPC間ではアーカイブまたはローカルネットワーク経由でエージェントを移行できるとさ",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "assistant"
       ]
     },
     {
@@ -66795,6 +66901,30 @@
       "signup_required": "unknown",
       "path": "links/agent-framework/https-x.ai-bot-zqcy7u_vocpgnszowpfnz.md",
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: 接続したGmail/OutlookやX/Slack等から新規営業リードを拾い、分類して追跡連絡の下書きを渡すと配布ページに記載。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "LightVela",
+      "genre": "agent-framework",
+      "url": "https://lightvela.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "公式Plans資料の標準月額料金はLaunch $6.5、Cruise $14、Launch AI $10、Cruise AI $23。新規利用者はLaunchまたはLaunch AIを初回注文で1か月無料で試せるとの案内がある。価格・割引・在庫・購入可能性はSubscribeページと決済画面の表示が優先。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式資料では現行価格・在庫・割引・購入可能性はSubscribeページの表示が優先される。新規利用者向けにLaunchまたはLaunch AIを初回注文で1か月無料とする案内はあるが、今回Subscribeページの現行表示・適用条件までは確認していない。投稿記載の「首月免费」が現在適用されるかは未確認。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2125466045192585231"
+      ],
+      "fetched_at": "2026-12-28T14:27:44Z",
+      "path": "links/agent-framework/lightvela.ai-lightvela.md",
+      "summary": "LightVelaは、Hermes Agentをクラウド環境で動かすAI Agentサービス。",
       "purposes": [
         "agent-framework"
       ]
@@ -73066,6 +73196,27 @@
       ]
     },
     {
+      "name": "Agent 沙箱横向实测：进程沙箱、gVisor 与 microVM 的性能对比",
+      "genre": "article",
+      "url": "https://www.agentconnect.md/zh/blog/agent-sandbox-microvm-benchmarks/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数值来自作者在单台嵌套虚拟化机器上的测试；除启动测试20次外，其余项目每项仅测2至3次并取中位数，未计算p99，也未在裸金属上验证。作者说明发布后只对脚本做了冒烟测试并复测部分项目，没有重跑完整实验。结果不一定适用于其他硬件与工作负载。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137524757549682911"
+      ],
+      "fetched_at": "2026-12-28T14:40:51.531464+00:00",
+      "path": "articles/2026-12-20-author-agent-gvisor-microvm.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.39625",
@@ -76229,6 +76380,27 @@
       ],
       "fetched_at": "2026-12-24T08:48:37.140336+00:00",
       "path": "articles/2026-12-18-author-bit-face.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BitTorrent (BTT) White Paper",
+      "genre": "article",
+      "url": "https://www.bittorrent.com/btt/btt-docs/BitTorrent_(BTT)_White_Paper_Oct_2026_EN.pdf",
+      "published": "2026-10-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載内容はBitTorrent公式ホワイトペーパーによる設計・計画・機能の説明であり、BTTInferGridを含む各機能の実稼働や性能を独立に確認したものではない。ロードマップでは段階的な開発計画も示されているため、個別機能の提供状況は資料から確定できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/MR_0FFICIALL/status/2125486157286842471"
+      ],
+      "fetched_at": "2026-12-28T14:42:53.652143+00:00",
+      "path": "articles/2026-10-01-author-bittorrent-btt-white-paper.md",
       "purposes": [
         "unclassified"
       ]
@@ -84920,6 +85092,27 @@
       "path": "articles/2026-12-21-author-earendil.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Earshot: speech to text that stays on your device",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ONNXへの移植、4bit量子化、約290MBというサイズ、Mobile Safariでのリアルタイム動作は記事著者による紹介・報告であり、この精査では独立検証していない。リンク先の作者記事本文は取得できず、手順や再現条件は確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130629280618995884"
+      ],
+      "fetched_at": "2026-12-28T14:30:28.525360+00:00",
+      "path": "articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device-87a65869a6235791.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -100283,6 +100476,27 @@
       ]
     },
     {
+      "name": "Meta、OpenAI、スタートアップ…2027年に激化するAIエージェント競争",
+      "genre": "article",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/meta-openai-start-up-la-grande-bataille-des-agents-ia-va-faire-rage-en-2027-20261227",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "購読者限定のため、確認できた本文は冒頭部分のみ。記事の予測や個別サービスに関する詳しい主張は確認できず、独立した裏取りも行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137537646809231777"
+      ],
+      "fetched_at": "2026-12-28T14:43:38.587132+00:00",
+      "path": "articles/2026-12-27-author-meta-openai-2027-ai.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Meta、WhatsApp Business APIで競合AIアシスタントを制限",
       "genre": "article",
       "url": "https://www.dawan.africa/news/meta-blocks-rival-ai-assistants-from-whatsapp-from-14-december",
@@ -108443,6 +108657,28 @@
       "path": "articles/2026-12-12-author-qwen4-35b-a3b-q8-deepseek-harness.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Qwen4 35B A3B Voice-Chat（音声チャット実験）",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfzddi/qwen4_35b_a3b_voicechat_just_a_fun_experiment/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文ではQwen4の具体的なモデル版、実行環境、接続方法、設定、遅延などは確認できず、再現性や実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130619684038774880"
+      ],
+      "fetched_at": "2026-12-28T14:31:51.146241+00:00",
+      "path": "articles/2026-12-08-author-qwen4-35b-a3b-voice-chat.md",
+      "purposes": [
+        "language",
+        "tts-audio"
       ]
     },
     {
@@ -118991,6 +119227,27 @@
         "learning",
         "automation",
         "productivity"
+      ]
+    },
+    {
+      "name": "When “A Helpful Assistant” Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models",
+      "genre": "article",
+      "url": "https://aclanthology.org/2024.findings-emnlp.888/",
+      "published": "2024-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検証対象は客観的な事実質問であり、文章作成や教育など他の用途へ結果をそのまま一般化できない。投稿文にある「初期のモデル」という時期の説明は、確認したACL Anthologyページの要約では特定できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/whoknowskaemi/status/2125487921008640204"
+      ],
+      "fetched_at": "2026-12-28T14:49:29.606883+00:00",
+      "path": "articles/2024-11-12-author-when-a-helpful-assistant-is-not-really-helpful-personas-in-system-prompts-do-not.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -159871,6 +160128,40 @@
       ]
     },
     {
+      "name": "HyperFX Marketing Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/hyperfx-ai/marketing-skills",
+      "repo": "hyperfx-ai/marketing-skills",
+      "license": "MIT",
+      "stars": 152,
+      "language": "Python",
+      "created": "2026-04-27",
+      "updated": "2026-12-24",
+      "forks": 29,
+      "open_issues": 2,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 1443,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130626128930902525"
+      ],
+      "fetched_at": "2026-12-28T14:45:08.563309+00:00",
+      "path": "entries/coding-agent/hyperfx-ai-marketing-skills.md",
+      "summary": "READMEは、広告運用、SNS、SEO、AI検索、競合調査、広告クリエイティブ生成、メール施策、分析などのマーケティング向けAgent Skillsを案内している。各SkillはMarkdownのSKILL.mdでワークフロー、判断ルール、ツール呼び出し例を提供し、実際のツールはHyper MCPから利用すると説明さ",
+      "purposes": [
+        "coding-agent",
+        "business",
+        "agent-framework"
+      ]
+    },
+    {
       "name": "improve",
       "genre": "coding-agent",
       "url": "https://github.com/danielwh2/improve",
@@ -188390,6 +188681,28 @@
       "path": "articles/2026-12-27-author-ai-7-17-2.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Abliterated Qwen4-35B-A3Bと元モデルの自作クイズ比較",
+      "genre": "eval",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yv0117/quiz_results_on_abliterated_qwen435ba3b_vs/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "標準ベンチマークではなく投稿者作成のクイズによる結果。投稿者はQwen4の2モデルが同じ合計点だったと報告しているが、両者の量子化ファイルは異なり、投稿者自身も質問の選定や採点の限界を記載している。結果は投稿者の報告であり、独立した再現確認はない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137520962857779470"
+      ],
+      "fetched_at": "2026-12-28T14:45:30.943137+00:00",
+      "path": "articles/2026-12-27-author-abliterated-qwen4-35b-a3b.md",
+      "purposes": [
+        "eval",
+        "language"
       ]
     },
     {
@@ -217228,6 +217541,41 @@
       ]
     },
     {
+      "name": "Google Fonts Files",
+      "genre": "link-asset",
+      "url": "https://github.com/google/fonts",
+      "repo": "google/fonts",
+      "license": "unknown",
+      "stars": 20977,
+      "language": "HTML",
+      "created": "2015-02-11",
+      "updated": "2026-12-28",
+      "forks": 3005,
+      "open_issues": 1684,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3370781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ファミリーごとにライセンスが異なるため、利用するフォントの個別ライセンスを確認してください。日本語を含む対応言語はファミリーごとに異なり、このリポジトリ全体については特定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/naka_1717/status/2137503841952174193"
+      ],
+      "fetched_at": "2026-12-28T14:37:28.772453+00:00",
+      "path": "entries/link-asset/google-fonts.md",
+      "summary": "Google Fontsで提供されるフォントファイルを収録。各ファミリーのディレクトリには.ttfファイル、METADATA.pb、DESCRIPTION.en_us.htmlが含まれます。",
+      "purposes": [
+        "assets",
+        "web-ui"
+      ]
+    },
+    {
       "name": "SpinKit",
       "genre": "link-asset",
       "url": "https://github.com/tobiasahlin/SpinKit",
@@ -238624,6 +238972,42 @@
       ]
     },
     {
+      "name": "LocalMCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "repo": "ssesweb/local-mcp",
+      "license": "Apache-2.0",
+      "stars": 606,
+      "language": "JavaScript",
+      "created": "2026-12-03",
+      "updated": "2026-12-28",
+      "forks": 77,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 61944,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、secret-key付き接続URLで許可フォルダにアクセスできると説明し、URLを非公開にするよう案内しています。接続URLの管理が必要です。README記載の機能・対応環境は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:33.239871+00:00",
+      "path": "entries/mcp-server/ssesweb-local-mcp.md",
+      "summary": "公式READMEによると、MCP経由で許可されたローカルフォルダのファイル検索・読み書き、コマンド実行、アプリ操作などを行えます。Gemini、ChatGPT、Muse、Grok Botとの接続を案内しています。これらはREADMEに記載された機能で、独立した動作確認はしていません。",
+      "purposes": [
+        "mcp-server",
+        "assistant",
+        "system"
+      ]
+    },
+    {
       "name": "MCP SuperAssistant G",
       "genre": "mcp-server",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
@@ -242837,6 +243221,40 @@
       ]
     },
     {
+      "name": "Muse Custom Connectors",
+      "genre": "mcp-server",
+      "url": "https://github.com/JaiminBrahmbhatt/muse-custom-connectors",
+      "repo": "JaiminBrahmbhatt/muse-custom-connectors",
+      "license": "MIT",
+      "stars": 26,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-28",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10170,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独立したコミュニティプロジェクトで、Metaの審査・承認を受けたものではない。各レシピの成熟度や検証状況は個別に異なり、READMEのカタログでは多くが未検証と記載されている。利用前に各レシピと参照元を確認すること。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:36.524512+00:00",
+      "path": "entries/mcp-server/jaiminbrahmbhatt-muse-custom-connectors.md",
+      "summary": "Museのカスタムコネクターを作るためのセットアップ用レシピを一覧・配布する。レシピのプロンプトをMuseに貼り付け、必要な値を入力し、認証情報はMuseのセキュアフォームに入力する流れを案内している。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "iosmux",
       "genre": "mcp-server",
       "url": "https://github.com/minpeter/iosmux",
@@ -243909,6 +244327,40 @@
       ]
     },
     {
+      "name": "naver-mail-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/CapyKkuing/naver-mail-mcp",
+      "repo": "CapyKkuing/naver-mail-mcp",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-10-25",
+      "updated": "2026-12-11",
+      "archived": false,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開サーバーの運用状況と、READMEに記載された実アカウントでの確認内容は独立確認していない。作者は一部操作を実アカウントで確認したと記載する一方、返信・転送・下書き・ラベル移動・ゴミ箱操作は実アカウント確認が進行中としている。",
+      "stars": 8,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 450,
+      "commits_30d": 2,
+      "commits_90d": 27,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:45.297573+00:00",
+      "path": "entries/mcp-server/capykkuing-naver-mail-mcp.md",
+      "summary": "Naver MailをIMAP/SMTP経由でMCPクライアントに接続し、検索、閲覧、添付取得、返信・転送、下書き管理、ラベル操作などを行う。Gmail MCPと同名のツール群を掲げ、Gmail検索構文の一部にも対応するとREADMEに記載。IMAPの制約として、メールは一度に一つのメールボックスに属し、移動でIDが変",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "youtube-kit",
       "genre": "mcp-server",
       "url": "https://github.com/eukosh/youtube-kit",
@@ -244236,6 +244688,40 @@
       ]
     },
     {
+      "name": "Muse 连接助手",
+      "genre": "mcp-server",
+      "url": "https://github.com/xy-studio/muse-connector",
+      "repo": "xy-studio/muse-connector",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-11-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作は独立確認していない。READMEでは、実行スクリプトは起動ユーザーの権限を持ち、システムレベルのサンドボックスではないと説明されている。Cloudflare転送時はIP制限を本機相当として扱うため、公開利用ではToken管理に注意が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:35:19.369351+00:00",
+      "path": "entries/mcp-server/xy-studio-muse-connector.md",
+      "summary": "MuseからHTTP経由でWindows本機へ接続し、設定したディレクトリ内のファイルを一覧・読み取り・書き込みできます。許可形式のコマンドやスクリプト（git、Python、PowerShell）の実行にも対応するとREADMEに記載されています。APIは /api/health、/api/ls、/api/cat、/",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "ae-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/ptewalk/ae-mcp",
@@ -244509,6 +244995,40 @@
       "fetched_at": "2026-12-21T11:44:16.681226+00:00",
       "path": "entries/mcp-server/come25136-loutrejs.md",
       "summary": "READMEによると、HTTP・Tasks・Triggers・QueuesをApplication GraphにまとめるTypeScriptフレームワーク。hello-mcpはStreamable HTTPで挨拶Toolを呼び出す例、mcp-counterはOAuthスコープを使う例。実用・再現性は未確認。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "Muse China Shopping",
+      "genre": "mcp-server",
+      "url": "https://github.com/uuuuuuu33/muse-china-shopping",
+      "repo": "uuuuuuu33/muse-china-shopping",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 26,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "海纳 API の無料枠・1日あたりの呼び出し上限・審査条件、およびREADME記載の実呼び出し結果は、添付README内の記述として確認したもので、公式資料や独立した実測では未確認。超過後の料金はREADMEでも未公開とされている。商品データの再配布条件もREADMEによれば公開ページで確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:39.623067+00:00",
+      "path": "entries/mcp-server/uuuuuuu33-muse-china-shopping.md",
+      "summary": "READMEによると、Museから海纳 MCP Serverを通じて淘宝・京东・拼多多の商品を検索し、価格比較、商品パラメーター・レビュー・SKU情報の取得などを行う構成です。リポジトリにはMuseカスタムコネクター、買い物アシスタントSkill、MCP設定テンプレートが含まれます。",
       "purposes": [
         "mcp-server"
       ]
@@ -244968,6 +245488,41 @@
       ]
     },
     {
+      "name": "MuseNeon",
+      "genre": "mcp-server",
+      "url": "https://github.com/reblox01/MuseNeon",
+      "repo": "reblox01/MuseNeon",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-11-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commit_cadence": "monthly",
+      "size_kb": 1789,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「verified live」および実プロジェクト作成は作者の報告で、独立した動作確認ではない。手元での導入・再現性は未確認。",
+      "stars": 1,
+      "commits_30d": 0,
+      "commits_90d": 25,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:18.325174+00:00",
+      "path": "entries/mcp-server/reblox01-museneon.md",
+      "summary": "Neonアカウントのプロジェクト、ブランチ、データベース、ロールを一覧・作成・削除し、Postgresクライアント用の接続文字列を取得する。SQL実行機能はなく、DB内のSQLは通常のPostgresドライバー等で実行する。READMEによると、読み取りは承認不要で、作成・削除は対象を明示した都度の承認が必要。",
+      "purposes": [
+        "mcp-server",
+        "data"
+      ]
+    },
+    {
       "name": "Open CRM",
       "genre": "mcp-server",
       "url": "https://github.com/housewithbricks/open-crm",
@@ -245038,6 +245593,40 @@
       ]
     },
     {
+      "name": "amap-for-muse",
+      "genre": "mcp-server",
+      "url": "https://github.com/tan000tan/amap-for-muse",
+      "repo": "tan000tan/amap-for-muse",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 24,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "15ツールの接続や各機能の実測状況はREADMEにある作者の報告で、独立確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:38.742204+00:00",
+      "path": "entries/mcp-server/tan000tan-amap-for-muse.md",
+      "summary": "READMEによると、高徳地図の公式MCP Serverの15ツールをMuseに接続するカスタムコネクター。地点検索・詳細検索、徒歩／自転車／自動車／公共交通のルート計画、天気・地理座標変換・距離計算、専用地図・ナビ・タクシー呼び出しリンク生成を案内している。作者は地点検索、地理座標変換、周辺検索、天気、徒歩・自動車・",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "deployment-harness",
       "genre": "mcp-server",
       "url": "https://github.com/dhruvdumra/deployment-harness",
@@ -245105,6 +245694,41 @@
       "summary": "Jevモデルに対し、yes/no確率を返す質問、定義した選択肢から選ぶ質問、基準に沿ったスコア付けを行えます。複数候補に同じyes/no質問を行い、確率順に並べるrank機能もあります。READMEはJevが文章を生成せず、送信された内容について型付きの回答を返すと説明しています。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "muse-icloud-calendar",
+      "genre": "mcp-server",
+      "url": "https://github.com/zubivan/muse-icloud-calendar",
+      "repo": "zubivan/muse-icloud-calendar",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-10-24",
+      "updated": "2026-11-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 99,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:37.402036+00:00",
+      "path": "entries/mcp-server/zubivan-muse-icloud-calendar.md",
+      "summary": "MuseからiCloud CalendarをCalDAV経由で操作するコネクター。カレンダー一覧、予定の取得・検索・作成・更新・削除に対応するとREADMEに記載。出力はJSON。繰り返し予定は一部ルールを指定期間内に展開する。",
+      "purposes": [
+        "mcp-server",
+        "productivity"
       ]
     },
     {
@@ -245886,6 +246510,40 @@
       ]
     },
     {
+      "name": "Muse YouTube Connector",
+      "genre": "mcp-server",
+      "url": "https://github.com/amir-usman/muse-youtube-connector",
+      "repo": "amir-usman/muse-youtube-connector",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 37,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された機能・安全設計・APIクォータはREADME上の説明で、独立した実機検証は未実施。Google CloudのOAuth設定とMuseの安全な接続フローが必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:12.330428+00:00",
+      "path": "entries/mcp-server/amir-usman-muse-youtube-connector.md",
+      "summary": "READMEによると、YouTube Data API v3、YouTube Analytics API、YouTube Reporting APIを通じて、自分のチャンネルの情報・統計、動画のアップロードと予約、サムネイル、コメント、プレイリスト、チャンネルセクション、ブランディング用透かし、チャンネル設定、分析レポ",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "MuseCord",
       "genre": "mcp-server",
       "url": "https://github.com/Lin-Jyun/MuseCord",
@@ -246273,6 +246931,40 @@
       "fetched_at": "2026-12-25T03:27:57.111347+00:00",
       "path": "entries/mcp-server/ppppppppairi-freebie-radar-mcp.md",
       "summary": "list_dealsで最近の福利情報を日数・カテゴリ・種類・最低スコアなどで絞り込める。search_dealsで全体をキーワード検索でき、preset=\"verified\"やmin_scoreも指定できる。list_categories、list_sources、daily_digestで分類、収集元、編集者による日",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "ga4-muse-connector",
+      "genre": "mcp-server",
+      "url": "https://github.com/keikyufun/ga4-muse-connector",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの無料枠に関する説明は作者の記述であり、API利用料金や無料枠の適用条件は独立確認していない。記載された手順の実用性・再現性も未確認。",
+      "repo": "keikyufun/ga4-muse-connector",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 12,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JasperDai999/status/2137521941821235318"
+      ],
+      "fetched_at": "2026-12-28T14:34:46.298182+00:00",
+      "path": "entries/mcp-server/keikyufun-ga4-muse-connector.md",
+      "summary": "READMEによると、GA4プロパティから日別セッション数、ユーザー数、ページビュー数などのレポートを読み取る。analytics.readonly スコープのみを使い、GAの設定変更や編集は行わない。",
       "purposes": [
         "mcp-server"
       ]
@@ -261084,6 +261776,41 @@
       ]
     },
     {
+      "name": "CDNA4_llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/jebchowDCGPU/CDNA4_llama.cpp",
+      "repo": "jebchowDCGPU/CDNA4_llama.cpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや品質ゲートの数値はREADMEに記載された作者側の報告で、独立した実測としては確認していない。記載のビルド要件はROCm 7.2以上、hipcc、hipblaslt、rocblas、CMake。対応ハードウェアとしてREADMEが明記するのはAMD Instinct MI350P（gfx950）。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 484486,
+      "language": "C++",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137535963496669238"
+      ],
+      "fetched_at": "2026-12-28T14:44:24.377145+00:00",
+      "path": "entries/model-serving/jebchowdcgpu-cdna4_llama.cpp.md",
+      "summary": "READMEによると、CDNA4（gfx950）向けのカスタムカーネルとllama-serverの変更を含むllama.cpp fork。MI350Pでの大規模MoEモデル利用を対象に、ビルド、サーバー起動、設定変更の例を掲載している。Prometheus metricsやHIP graph cacheなどの機能もRE",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "Clairvoyance-2b-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/mradermacher/Clairvoyance-2b-GGUF",
@@ -261520,6 +262247,28 @@
       "summary": "DeepSeek-V4.1-Flash-1214のGGUF量子化モデルを配布。モデルカードにはUD-IQ1_M（約250 GB）を含む複数の量子化版が掲載されている。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214 on one GB10: benchmarks and recipe",
+      "genre": "model-serving",
+      "url": "https://runtimenotes.com/blog/deepseek-v4-1-flash-1214-on-one-gb10-benchmarks-and-recipe/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値は記事著者による測定報告で、独立した実測ではない。著者は4ユーザー超、120,000トークン超などを未テストとしている。記載されたハードウェア・ソフトウェア条件での実用性や再現性は独立確認されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137528625914331615"
+      ],
+      "fetched_at": "2026-12-28T14:40:36.904406+00:00",
+      "path": "articles/2026-12-19-author-deepseek-v4.1-flash-1214-on-one-gb10-benchmarks-and-recipe.md",
+      "purposes": [
+        "model-serving",
+        "eval"
       ]
     },
     {
@@ -285091,6 +285840,41 @@
       "purposes": [
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "Microduck",
+      "genre": "other",
+      "url": "https://github.com/pollen-robotics/microduck",
+      "repo": "pollen-robotics/microduck",
+      "license": "Apache-2.0",
+      "stars": 14749,
+      "language": "Rust",
+      "created": "2026-07-29",
+      "updated": "2026-12-27",
+      "forks": 1920,
+      "open_issues": 122,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43501,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130619969398608131"
+      ],
+      "fetched_at": "2026-12-28T14:39:47.396540+00:00",
+      "path": "entries/other/pollen-robotics-microduck.md",
+      "summary": "公式READMEによると、Microduckは強化学習ポリシーで動く小型二足ロボットの制御ソフトウェア。ゲームパッドで歩行操作し、車輪を付けてローラーモードに切り替え、くちばしで物を拾い、倒れた状態から自力で起き上がる。座る、ボールを蹴る、前転、鳴き声の再生にも対応するとREADMEは説明している。",
+      "purposes": [
+        "training",
+        "robotics"
       ]
     },
     {
@@ -333118,6 +333902,40 @@
       ]
     },
     {
+      "name": "Gaffer",
+      "genre": "other",
+      "url": "https://github.com/gregzaal/Gaffer",
+      "repo": "gregzaal/Gaffer",
+      "license": "unknown",
+      "stars": 470,
+      "language": "Python",
+      "created": "2014-08-01",
+      "updated": "2026-03-19",
+      "forks": 37,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 844,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応Blender版、依存関係、手動インストール先の具体的なパス、リポジトリのライセンスは確認できない。試用版は有料版と同一で一部にTrial表記があると作者が説明している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ethanviann/status/2137522400854225341"
+      ],
+      "fetched_at": "2026-12-28T14:30:14.078099+00:00",
+      "path": "entries/other/gregzaal-gaffer.md",
+      "summary": "Blenderの照明ワークフローを効率化するアドオン。READMEは照明管理ツールとして紹介している。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Bield",
       "genre": "other",
       "url": "https://github.com/manasseh-fikadu/bield",
@@ -344054,6 +344872,40 @@
       "summary": "公式READMEによると、OpenWrt 25.12以降（fw4 / nftables / APKv3）のLuCIアプリで、10.7.0.1宛ての通信をルーター上で送信元端末へ反射する。SideStoreやLocusの利用時にiPhone上でlocaldevVPNを動かさず、iOSのVPNスロットをWireGuardな",
       "purposes": [
         "network"
+      ]
+    },
+    {
+      "name": "MapNG",
+      "genre": "other",
+      "url": "https://github.com/nikkiluzader/mapng",
+      "repo": "nikkiluzader/mapng",
+      "license": "MIT",
+      "stars": 133,
+      "language": "JavaScript",
+      "created": "2025-11-25",
+      "updated": "2026-12-20",
+      "forks": 28,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 533681,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能説明は作者の説明であり、独立した実機検証ではない。地形の精度は標高データとOpenStreetMapの網羅状況に依存し、測量用途向けではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125477081517805633"
+      ],
+      "fetched_at": "2026-12-28T14:47:56.631488+00:00",
+      "path": "entries/other/nikkiluzader-mapng.md",
+      "summary": "実在の場所を選び、標高データから地形を生成して2D・3Dプレビューで確認し、BeamNG.drive向けのレベルZIPとして出力できる。READMEによると、建物、道路、歩道、橋、地域に応じた樹木、AI交通を含むレベルを作成でき、GeoTIFF・GeoJSONの出力にも対応する。ブラウザー版はアカウント不要、デスクトッ",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
