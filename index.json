@@ -1,5 +1,5 @@
 {
-  "count": 13285,
+  "count": 13311,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13470,6 +13470,40 @@
       ]
     },
     {
+      "name": "NeDO Neural Physics for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/Ni-zav/nedo-blender",
+      "repo": "Ni-zav/nedo-blender",
+      "license": "unknown",
+      "stars": 345,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-20",
+      "forks": 27,
+      "open_issues": 1,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 79,
+      "size_kb": 5854,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独立した実機検証は未確認。READMEではBlender 4.2以降を対象とし、4.2、4.5、5.2 LTS、5.3でテストしたと記載。配布物のGPL-3.0-or-later表記を確認したが、個別リリースの内容や利用条件は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130859799365734438"
+      ],
+      "fetched_at": "2026-12-28T06:23:15.955034+00:00",
+      "path": "entries/3d-motion/ni-zav-nedo-blender.md",
+      "summary": "NeDOを統合したBlenderアドオンとして、布とソフトボディの連成シミュレーション、自己衝突、ピンターゲット、ソフトアタッチメントスプリング、頂点グループによる剛性・密度・曲げマップ、ビジュアル tearing を提供するとREADMEに記載。Nパネルから素材・品質プリセットを選び、ビューポートで再生できる。作者は",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "nijigenerate",
       "genre": "3d-motion",
       "url": "https://github.com/nijigenerate/nijigenerate",
@@ -14553,6 +14587,43 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "BoneDry",
+      "genre": "3d-motion",
+      "url": "https://github.com/wrong-nebula/bonedry",
+      "repo": "wrong-nebula/bonedry",
+      "license": "MIT",
+      "stars": 252,
+      "language": "Rust",
+      "created": "2026-12-04",
+      "updated": "2026-12-14",
+      "forks": 37,
+      "open_issues": 6,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 16758,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能比較・LLM評価・精度に関する数値は作者側の報告で、ここでは独立に検証していない。提示されたREADME範囲からは、対応OSや依存関係の全容を確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130837403749486720"
+      ],
+      "fetched_at": "2026-12-28T06:41:25.210253+00:00",
+      "path": "entries/3d-motion/wrong-nebula-bonedry.md",
+      "summary": "READMEでは、リギング、運動学、布・髪のシミュレーション、プロシージャルアニメーションを扱うヘッドレスのRustエンジンと説明されている。CLI、WebAssembly、4ツールのMCPサーバーを提供し、関節制約、IK、スキニング、布と髪の処理、glTF・OpenUSD・Spine・Godot・SMIL SVGへの",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "mcp-server",
+        "graphics"
       ]
     },
     {
@@ -16938,6 +17009,41 @@
       ]
     },
     {
+      "name": "Paper Terrain",
+      "genre": "3d-motion",
+      "url": "https://github.com/alexanderchen/paper-terrain",
+      "repo": "alexanderchen/paper-terrain",
+      "license": "MIT",
+      "stars": 150,
+      "language": "JavaScript",
+      "created": "2026-12-02",
+      "updated": "2026-12-10",
+      "forks": 18,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 386936,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの末尾が入力資料で途切れており、依存ライブラリやライセンスの説明全体は確認できない。記載された手順・機能の実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130829863728951670"
+      ],
+      "fetched_at": "2026-12-28T06:47:53.860380+00:00",
+      "path": "entries/3d-motion/alexanderchen-paper-terrain.md",
+      "summary": "歴史地図と地形データを使った3D地形を閲覧できる。READMEによると、28地点を列または俯瞰グリッドで表示し、歴史地図の版を切り替え、ガイド付きフライトを再生できる。ブラウザーからランドマークやアスペクト比を選び、MP4を書き出せる。付属Agent Skillで新しい地点を生成する手順も案内されている。",
+      "purposes": [
+        "3d-motion",
+        "agent"
+      ]
+    },
+    {
       "name": "Mazat",
       "genre": "3d-motion",
       "url": "https://github.com/maravillalabs/mazat",
@@ -19305,6 +19411,38 @@
       ]
     },
     {
+      "name": "GenSfM",
+      "genre": "3d-motion",
+      "url": "https://github.com/dotb1ue/GenSfm",
+      "repo": "dotb1ue/GenSfm",
+      "license": "MIT",
+      "stars": 79,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 99545,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-11-05",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125295890164514874"
+      ],
+      "fetched_at": "2026-12-28T06:35:14.749254+00:00",
+      "path": "entries/3d-motion/dotb1ue-gensfm.md",
+      "summary": "同一物体を写した少数の未キャリブレーション画像から、3D形状、外観、カメラ姿勢をまとめて推定します。READMEでは、メッシュ、3D Gaussians、予測カメラを出力すると説明しています。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "PixelArtistry UltraTex for ComfyUI",
       "genre": "3d-motion",
       "url": "https://github.com/pixelartistry/PixelArtistry-UltraTex",
@@ -20177,6 +20315,39 @@
       "purposes": [
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "Stick Man",
+      "genre": "3d-motion",
+      "url": "https://github.com/LynnColeArt/stickman",
+      "repo": "LynnColeArt/stickman",
+      "license": "MIT",
+      "stars": 66,
+      "language": "Zig",
+      "created": "2026-12-05",
+      "updated": "2026-12-28",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 69,
+      "size_kb": 3266,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2130828409903444065"
+      ],
+      "fetched_at": "2026-12-28T06:48:43.735633+00:00",
+      "path": "entries/3d-motion/lynncoleart-stickman.md",
+      "summary": "点と枝から3Dモデルを作成し、ポーズやタイムライン上のアニメーションを編集して、アニメーション付きGLBを書き出せる。READMEでは、MCP経由でモデル作成・編集する機能や、B-splineパッチの作成・編集も説明されている。",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -33376,6 +33547,34 @@
       "summary": "疎な複数視点画像から、シーンの3D形状とカメラ情報を一度の推論で再構成する研究プロジェクト。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "GenSfM",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/dotblue/GenSfm",
+      "model": "dotblue/GenSfm",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-10-23",
+      "updated": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度に関する数値は著者らのベンチマーク報告で、独立評価は未確認。隠れた形状は画像から直接復元されず、3D事前分布に基づいて生成される。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125295890164514874"
+      ],
+      "fetched_at": "2026-12-28T06:35:34Z",
+      "path": "models/3d-motion/dotblue-gensfm.md",
+      "summary": "同一の剛体オブジェクトを写した2〜4枚の未較正画像から、共有3D形状、外観、各画像のカメラ姿勢を推定する。前景マスク付きRGBA画像を入力し、4方向の画像が推奨される。出力としてテクスチャ付きGLBメッシュ、Gaussian表現のPLY、カメラ行列、入力画像と再投影画像を得られる。",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -87170,6 +87369,28 @@
       ]
     },
     {
+      "name": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "genre": "article",
+      "url": "https://tanushreebanerjee.github.io/geofix/",
+      "published": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事と論文に示された手法・評価結果について、独立した再現や実機での動作確認は未確認。プロジェクトページではコードは「coming soon」とされている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tokufxug/status/2130838639227834811"
+      ],
+      "fetched_at": "2026-12-28T06:39:20.830392+00:00",
+      "path": "articles/2026-12-05-author-geofix-repairing-sparse-view-3dgs-renders-with-multi-view-geometric-diffusion.md",
+      "purposes": [
+        "model-design",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.28819",
@@ -91540,6 +91761,28 @@
       ]
     },
     {
+      "name": "Ideogram 4.6 First Impressions (It's Good)",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ygv5tj/ideogram_46_first_impressions_its_good/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や生成結果、対処法の効果は投稿者の利用報告であり、独立した実測や再現確認はしていない。連続編集のsnapback挙動は本人が未テストと明記している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2130832748466336209"
+      ],
+      "fetched_at": "2026-12-28T06:45:55.000799+00:00",
+      "path": "articles/2026-12-09-author-ideogram-4.6-first-impressions-it-s-good.md",
+      "purposes": [
+        "image-gen",
+        "prompting"
+      ]
+    },
+    {
       "name": "Ideogram 4.6: a good model hampered by MagicPrompt?",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1yt1r8m/ideogram_46_a_good_model_hampered_by_magicprompt/",
@@ -95743,6 +95986,27 @@
       "path": "articles/2026-12-27-author-lora-dataset-studio.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "LoRAを使わずパノラマ・キャラクターシート・ポーズ参照でシーンを構成する手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ygjkau/use_panorama_character_sheet_pose_instead_of_loras/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の説明と作例に基づく内容で、再現性や実用上の効果は独立に確認されていない。投稿者自身も、複雑な編集ではポーズの保持が弱かったと述べている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2130832918675337716"
+      ],
+      "fetched_at": "2026-12-28T06:45:04.254536+00:00",
+      "path": "articles/2026-12-09-author-lora.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -124972,6 +125236,27 @@
       ]
     },
     {
+      "name": "有料の自動翻訳ツールおすすめ12選！無料版との違いや選び方を徹底比較",
+      "genre": "article",
+      "url": "https://www.crosslanguage.co.jp/blog/paid-translation-tools/",
+      "published": "2025-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Myサイト翻訳の技術構成を含む各サービスの仕様・料金・性能は、記事内の記述として掲載。現行の提供状況や記事中の比較・効果の独立確認はしていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2130844348871012781"
+      ],
+      "fetched_at": "2026-12-28T06:39:55.037554+00:00",
+      "path": "articles/2025-11-11-author-12.md",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "朝の光と、図書館への道順。違う台詞の声を「FURU Voice Lens」で比べてみた",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/n500688eb2cb5",
@@ -125772,6 +126057,25 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(125) RTX 5060 Ti 16GB一枚で3分44秒のAIドラマ——h3-drama-studio、24カット・281回生成・84時間の帳簿",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/25/genai-lab-125-h3-drama-studio-rtx-5060-ti-16gb-3min44s-ai-short-drama-24-shots-281-takes-84-gpu-hours-1536x864-two-pass-22-frame-continuation-story-prompt-workflow-model-claude-code-skills-nov-24-2026/",
+      "published": "2026-11-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2125336197761581510"
+      ],
+      "fetched_at": "2026-12-28T06:29:35.965383+00:00",
+      "path": "articles/2026-11-25-author-ai-125-rtx-5060-ti-16gb-3-44-ai-h3-drama-studio-24-281-84.md",
       "purposes": [
         "unclassified"
       ]
@@ -142525,6 +142829,40 @@
       ]
     },
     {
+      "name": "Claude Code Thinking Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/tjboudreaux/cc-thinking-skills",
+      "repo": "tjboudreaux/cc-thinking-skills",
+      "license": "MIT",
+      "stars": 1841,
+      "language": "JavaScript",
+      "created": "2026-01-28",
+      "updated": "2026-08-07",
+      "forks": 202,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの監査説明では、全28 Skillが手動起動のみで、自動保持判定はなく、科学的方法Skillの暫定結果は+4.0ポイント（有用性の基準+5ポイント未満）かつ証拠に不足がある。効果は未確認で、精度向上の保証はない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130846461432930631"
+      ],
+      "fetched_at": "2026-12-28T06:32:57.118356+00:00",
+      "path": "entries/coding-agent/tjboudreaux-cc-thinking-skills.md",
+      "summary": "診断・意思決定・創造・リスク・実行・製品・戦略に関する28個のAgent Skillsを収録。各Skillは明確な手順を持つ。問題に合う枠組みが不明な場合はthinking-model-routerを使い、NONE、1つ、または補完的な最大3つのSkillを選べる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "MEX",
       "genre": "coding-agent",
       "url": "https://github.com/mex-memory/mex",
@@ -147181,6 +147519,42 @@
         "coding-agent",
         "ops",
         "hardware"
+      ]
+    },
+    {
+      "name": "HiveDock",
+      "genre": "coding-agent",
+      "url": "https://github.com/Zafer-Liu/hivedock",
+      "repo": "Zafer-Liu/hivedock",
+      "license": "Apache-2.0",
+      "stars": 762,
+      "language": "Rust",
+      "created": "2026-06-05",
+      "updated": "2026-12-27",
+      "forks": 52,
+      "open_issues": 2,
+      "commits_30d": 56,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49939,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130845650895995356"
+      ],
+      "fetched_at": "2026-12-28T06:38:02.027501+00:00",
+      "path": "entries/coding-agent/zafer-liu-hivedock.md",
+      "summary": "READMEによると、Claude Code、Codex、DeepSeek、Kimi、Copilot、Gemini CLIなど複数のAIコーディングエージェント間で、Memory、Skills、MCPサーバー設定を共有・管理するデスクトップアプリ。Memoryの取り込み・整理・注入、SKILL.mdの管理、複数クライア",
+      "purposes": [
+        "coding-agent",
+        "agent-framework",
+        "mcp-server"
       ]
     },
     {
@@ -152791,6 +153165,41 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "GameAnything",
+      "genre": "coding-agent",
+      "url": "https://github.com/AetherLabsAI/GameAnything",
+      "repo": "AetherLabsAI/GameAnything",
+      "license": "Apache-2.0",
+      "stars": 307,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-06",
+      "forks": 29,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 10446,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と効果はREADMEに記載されたプロジェクト側の説明。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2125314258028089608"
+      ],
+      "fetched_at": "2026-12-28T06:32:38.337390+00:00",
+      "path": "entries/coding-agent/aetherlabsai-gameanything.md",
+      "summary": "写真・動画・小説・映画などを入力し、すでに所有しているゲーム向けのMODをコーディングエージェントに作らせ、プレイテストと修正を繰り返すためのツール。READMEは、素材の投入、生成された人物・場所・場面の候補選択、MODの作成とプレイテスト、動画の確認と修正指示という流れを説明している。",
+      "purposes": [
+        "coding-agent",
+        "writing"
       ]
     },
     {
@@ -202314,6 +202723,42 @@
       ]
     },
     {
+      "name": "Patchmind",
+      "genre": "image-gen",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "license": "GPL-3.0",
+      "stars": 720,
+      "language": "unknown",
+      "created": "2026-12-07",
+      "updated": "2026-12-11",
+      "forks": 9,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5704,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、無料サービス、送信範囲に関する記述はリポジトリ作者の説明。実用性、再現性、サービスの提供条件は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130858083027234832"
+      ],
+      "fetched_at": "2026-12-28T06:28:34.947673+00:00",
+      "path": "entries/image-gen/onuncapca1973-patchmind-free-api-for-blender.md",
+      "summary": "READMEでは、Blender上で領域・面・オブジェクトを選び、選択箇所にテクスチャやマテリアルの変更、凹凸ディテールの追加・除去などを行うアドオンとして説明されている。編集レイヤー、マスク、複数案の生成なども作者が機能として挙げている。",
+      "purposes": [
+        "image-gen",
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "ComfyArt",
       "genre": "image-gen",
       "url": "https://github.com/jtydhr88/ComfyArt",
@@ -204488,6 +204933,40 @@
       ]
     },
     {
+      "name": "Winky",
+      "genre": "image-gen",
+      "url": "https://github.com/zyromay/Winky",
+      "repo": "zyromay/Winky",
+      "license": "MIT",
+      "stars": 52,
+      "language": "C#",
+      "created": "2026-12-06",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 51,
+      "commit_cadence": "daily",
+      "commits_90d": 51,
+      "size_kb": 217645,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・画質や機能は作者の説明であり、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2137362831926611990"
+      ],
+      "fetched_at": "2026-12-28T06:29:45.277833+00:00",
+      "path": "entries/image-gen/zyromay-winky.md",
+      "summary": "Windows向けの画像・動画ユーティリティ。画像の圧縮、形式変換、背景除去、2倍/4倍拡大、リンクからの動画・音声保存を提供するとREADMEに記載。拡大はWinkyUpscaler 2のFast/Detailedモデルを使い、GPUまたはCPUで動作すると説明されている。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Ideogram 4.6 Character Sheet Designer",
       "genre": "image-gen",
       "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-Ideogram-46-Character-Sheet-Designer",
@@ -204657,6 +205136,40 @@
         "image-gen",
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "WinkyUpscaler 2",
+      "genre": "image-gen",
+      "url": "https://github.com/zyromay/WinkyUpscaler-2",
+      "repo": "zyromay/WinkyUpscaler-2",
+      "license": "Apache-2.0",
+      "stars": 42,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 51543,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値と品質評価はREADME・投稿者の報告で、独立実測ではありません。READMEによれば、ランキングの優位はクリーン画像を縮小したテストに基づき、実写では優位がなく、DRealSRではReal-ESRGAN x4plusが勝つとされています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2137362831926611990"
+      ],
+      "fetched_at": "2026-12-28T06:29:30.775985+00:00",
+      "path": "entries/image-gen/zyromay-winkyupscaler-2.md",
+      "summary": "独自のWinkyNetを使って画像を4倍に拡大するFastおよびDetailedモデルを提供。README記載ではDetailedは10.21M、Fastは1.62Mパラメータ。GPUまたはCPUで利用でき、Pythonスクリプト、またはWindowsアプリWinkyに組み込まれたモデルから使う手順が案内されています。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -208666,6 +209179,33 @@
       "fetched_at": "2026-12-21T06:58:24Z",
       "path": "models/image-gen/mayradai-id4.6_upscale_lora.md",
       "summary": "Ideogram 4.6 dev向けの画像編集LoRA。作者によると、小さい画像のぼけ、ノイズ、JPEG圧縮跡を抑え、輪郭や質感を生成し直す。写真とイラストを対象としている。失われた細部は推測生成されるため、証拠保全や本人識別には使用しない。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Ideogram 4.6 Schematic LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora",
+      "model": "MatatabiAI/ideogram-4.6-schematic-lora",
+      "license": "other",
+      "downloads": 55,
+      "likes": 13,
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはIdeogram 4.6と同じ非商用モデル契約。RTX 4090での処理時間と解像度別の品質は作者の記載で、独立した実測ではない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2137322140856947039"
+      ],
+      "fetched_at": "2026-12-28T06:19:54Z",
+      "path": "models/image-gen/matatabiai-ideogram-4.6-schematic-lora.md",
+      "summary": "Ideogram 4.6向けのLoRA群。入力画像から相対深度、表面法線、Albedo、全身・手・顔のPose、指定対象のSegmentation、隠れた部分を含むAmodal Segmentationを画像として生成する。SegmentationとAmodal Segmentationは同じLoRAファイルを使う。モ",
       "purposes": [
         "image-gen"
       ]
@@ -221184,6 +221724,31 @@
       "summary": "無料のローカルモデルやAPI利用可能なモデルを探すための一覧サイト。",
       "purposes": [
         "inspiration"
+      ]
+    },
+    {
+      "name": "Universal Brain Model | Meta FAIR",
+      "genre": "link-inspiration",
+      "url": "https://aidemos.atmeta.com/universal-brain/",
+      "pricing": "unknown",
+      "pricing_detail": "ページに料金情報の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク順位や性能値はページ上のMeta FAIRによる報告で、ここでは独立に検証していない。料金の記載は確認できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tokufxug/status/2130837154838569094"
+      ],
+      "fetched_at": "2026-12-28T06:44:22Z",
+      "path": "links/link-inspiration/aidemos.atmeta.com-universal-brain-model-meta-fair.md",
+      "summary": "異なる脳計測機器や条件にまたがる脳活動をモデル化するUniversal Brain Modelと、評価ベンチマークNeuralBenchを紹介するMeta FAIRの研究ページ。",
+      "purposes": [
+        "inspiration",
+        "eval"
       ]
     },
     {
@@ -288727,6 +289292,41 @@
       ]
     },
     {
+      "name": "Remove AI Watermarks",
+      "genre": "other",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+      "repo": "wiltodelta/remove-ai-watermarks",
+      "license": "Apache-2.0",
+      "stars": 6879,
+      "language": "Python",
+      "created": "2026-03-25",
+      "updated": "2026-12-27",
+      "forks": 654,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 698743,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは合法的に自分が所有するコンテンツ向けの研究プロジェクトと説明し、保証なし・利用者責任としています。また、中国など一部地域ではAIラベルの除去や関連ツールの提供が制限される場合があると記載されています。各検出・除去機能の実用性や再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130830858877861902"
+      ],
+      "fetched_at": "2026-12-28T06:43:46.598119+00:00",
+      "path": "entries/other/wiltodelta-remove-ai-watermarks.md",
+      "summary": "READMEは、画像・動画・音声・テキストについてAI由来の手がかりを調べ、対応するAIメタデータや可視マーク等を処理するCLIを案内しています。画像には来歴確認（identify）、メタデータ確認・除去、既知の可視AIマーク処理があり、音声や動画にも識別・メタデータ処理等のコマンドがあります。不可視マークの画像処理は",
+      "purposes": [
+        "image-gen",
+        "data"
+      ]
+    },
+    {
       "name": "torlink",
       "genre": "other",
       "url": "https://github.com/baairon/torlink",
@@ -312519,6 +313119,40 @@
       ]
     },
     {
+      "name": "EasyRPG Player",
+      "genre": "other",
+      "url": "https://github.com/EasyRPG/Player",
+      "repo": "EasyRPG/Player",
+      "license": "GPL-3.0",
+      "stars": 1286,
+      "language": "C++",
+      "created": "2012-01-29",
+      "updated": "2026-12-23",
+      "forks": 277,
+      "open_issues": 459,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43964,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125341186445681039"
+      ],
+      "fetched_at": "2026-12-28T06:34:07.025915+00:00",
+      "path": "entries/other/easyrpg-player.md",
+      "summary": "RPGツクール2000/2003およびEasyRPGのゲームを実行するゲームインタプリタです。liblcfを使ってRPGツクールのゲームデータを読み込みます。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "poline",
       "genre": "other",
       "url": "https://github.com/meodai/poline",
@@ -328024,6 +328658,41 @@
       ]
     },
     {
+      "name": "Jolteon",
+      "genre": "other",
+      "url": "https://github.com/wrong-nebula/jolteon",
+      "repo": "wrong-nebula/jolteon",
+      "license": "MIT",
+      "stars": 332,
+      "language": "Rust",
+      "created": "2026-12-04",
+      "updated": "2026-12-25",
+      "forks": 38,
+      "open_issues": 24,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 18546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるOBJ・STL・USDAの読み込み対応と、framing・clipping・occlusion・exposure・numerical validity・convergenceの各チェックは、添付READMEで確認できません。READMEで確認できる形式はglTF/GLB、.blend、.hdr、PNG、OpenEXRです。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130852502937493943"
+      ],
+      "fetched_at": "2026-12-28T06:26:09.455224+00:00",
+      "path": "entries/other/wrong-nebula-jolteon.md",
+      "summary": "READMEによると、JolteonはRust製のヘッドレス3Dレンダラーで、realtime、fast、ptの3エンジンを備えます。宣言的なJolteon-Pipe、CLI、WASM、MCPサーバーを提供し、MetalとVulkanのGPUバックエンドは任意です。READMEの例では、glTF/GLB、Blender",
+      "purposes": [
+        "3d-motion",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Live2D Studio",
       "genre": "other",
       "url": "https://github.com/dijia9723/live2d-studio",
@@ -333222,6 +333891,40 @@
       "purposes": [
         "language",
         "hardware"
+      ]
+    },
+    {
+      "name": "Capsule Club UI",
+      "genre": "other",
+      "url": "https://github.com/finktheartist/capsule-club-ui",
+      "repo": "finktheartist/capsule-club-ui",
+      "license": "unknown",
+      "stars": 192,
+      "language": "HTML",
+      "created": "2026-12-06",
+      "updated": "2026-12-07",
+      "forks": 21,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 7231,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITライセンスがソースコード、シェーダー、ステッカー、音声に適用されると述べていますが、ライセンスファイル本文は今回の入力に含まれていないため未確認です。性能値も作者のREADME記載で、独立検証はありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130844956122120328"
+      ],
+      "fetched_at": "2026-12-28T06:34:27.839573+00:00",
+      "path": "entries/other/finktheartist-capsule-club-ui.md",
+      "summary": "READMEによると、<capsule-*>形式のWeb Componentsとして、レーティング抽選、トグル、ファイルドロップ、選択UI、進捗表示、アクション起動の6種類をHTMLページに追加できます。各コンポーネントのDOMイベント、イベント詳細、メソッド、サイズや表示制御用属性も説明されています。透明または単色背",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -395817,6 +396520,42 @@
       ]
     },
     {
+      "name": "SpheRoPE",
+      "genre": "video-gen",
+      "url": "https://github.com/orhir/SpheRoPE",
+      "repo": "orhir/SpheRoPE",
+      "license": "unknown",
+      "stars": 67,
+      "language": "Python",
+      "created": "2026-05-07",
+      "updated": "2026-07-01",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 65309,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された生成品質やVRAM・速度は作者の説明・報告であり、独立した実機検証は未確認。リポジトリはCC BY-NC 4.0。利用するFLUX/LTXモデル重みには各モデル固有のライセンスが適用される。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2137309876565282923"
+      ],
+      "fetched_at": "2026-12-28T06:46:37.052011+00:00",
+      "path": "entries/video-gen/orhir-spherope.md",
+      "summary": "事前学習済みのFLUX.1-dev、FLUX.2-devを使う360°正距円筒図法（ERP）画像生成と、LTX-2.3を使うERP動画生成のためのPyTorch実装。READMEは継ぎ目のないパノラマ生成を目的として記載し、SFC spherical RoPEとsemantic-distortion CFGをサンプリン",
+      "purposes": [
+        "video-gen",
+        "image-gen",
+        "training"
+      ]
+    },
+    {
       "name": "ReDiverse",
       "genre": "video-gen",
       "url": "https://github.com/H-furkan/rediverse",
@@ -402625,6 +403364,33 @@
       ]
     },
     {
+      "name": "LightX2V MiniMax-H3 Turbo LoRA",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo",
+      "model": "lightx2v/Minimax-h3-Turbo",
+      "license": "other",
+      "downloads": 2260592,
+      "likes": 1226,
+      "created": "2026-08-07",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある4ステップv1.3の追加とComfyUI版1.96GB・v1.0との差し替え可否は、今回確認した配布元の一次資料では確認できなかった。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2125341689615442101"
+      ],
+      "fetched_at": "2026-12-28T06:37:47.146233+00:00",
+      "path": "models/video-gen/lightx2v-minimax-h3-turbo.md",
+      "summary": "MiniMax-H3向けの動画生成用Turbo LoRA。配布元モデルカードは、8ステップのv1.2を29ステップのベースモデルなどと並べた比較例を示し、選定した例ではv1.2のプロンプト追従と視覚的明瞭さがv1.1やPika LoRAより良く、ベースモデルに近いと説明している。これは配布者による比較説明であり、一般的",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "LightX2VのMiniMax H3動画編集：動きの転写・人物差し替え手順",
       "genre": "video-gen",
       "url": "https://make-profit.net/2026/12/17/genai-lab-218-lightx2v-minimax-h3-video-editing-dec-16-motion-transfer-animate-character-replacement-replace-fl2va-ref2va-hybrid-int8-pika-flex-1-0-character-swap-v1-5-six-lcm-steps-124-frame-windows/",
@@ -406103,6 +406869,27 @@
       "purposes": [
         "video-gen",
         "graphics"
+      ]
+    },
+    {
+      "name": "把 8 位真朋友做成数字人拍 AI 短剧：从 Seedance 2.5 切到 HappyWan，成本直降 22%（附防崩脸心法）",
+      "genre": "video-gen",
+      "url": "https://x.com/i/article/2130644329592922112",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "HappyWan 单次最长 45 秒及 Renoise 上的 250/320 Credits 计费、约 22% 差額は著者の記述。記事は同一条件での比較検証をしていないと明記しており、料金は変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/wquguru/status/2130841158071030072"
+      ],
+      "fetched_at": "2026-12-28T06:39:13.116494+00:00",
+      "path": "articles/2026-12-10-author-8-ai-seedance-2.5-happywan-22.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
