@@ -1,5 +1,5 @@
 {
-  "count": 13055,
+  "count": 13069,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -63457,6 +63457,41 @@
       ]
     },
     {
+      "name": "Agent-Friendly App Guidelines",
+      "genre": "agent-framework",
+      "url": "https://github.com/magicismight/agent-friendly-app-guidelines",
+      "repo": "magicismight/agent-friendly-app-guidelines",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 268,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は指針を6項目としているが、対象リポジトリのREADMEはSeven guidelinesとして7項目を列挙している。 独立提案として公開された指針で、READMEから実用性や再現性の独立検証は確認できない。元投稿は指針を6項目としているが、公式READMEは7項目を列挙している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137152668493566301"
+      ],
+      "fetched_at": "2026-12-28T03:11:19.120516+00:00",
+      "path": "entries/agent-framework/magicismight-agent-friendly-app-guidelines.md",
+      "summary": "アプリで人とエージェントが対象オブジェクトと版を特定し、操作を段階的に開示し、変更内容を確認できるreceiptを返し、新しい作業との競合を防ぎ、権限を守り、復旧や設定変更に対応するための指針を示す。READMEにはPython 3で実行するカレンダーCLIの例もある。",
+      "purposes": [
+        "agent-framework",
+        "productivity"
+      ]
+    },
+    {
       "name": "Agent-Venus-125BA6B",
       "genre": "agent-framework",
       "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
@@ -71076,6 +71111,25 @@
       "path": "articles/2026-12-24-author-anthropic-claude-222-zcash.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "AnthropicによるClaude憲法の更新と長時間自律作業での人間承認ガイダンス",
+      "genre": "article",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/huanxiongai/status/2137366616262512754"
+      ],
+      "fetched_at": "2026-12-28T03:04:58.562670+00:00",
+      "path": "articles/2026-12-21-author-anthropic-claude.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -86330,6 +86384,29 @@
       "path": "articles/2026-12-10-author-grafana-labs-o11y-1-flash-gavel-1.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.28248",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文に記載された処理性能や下流モデルの評価値は著者らの報告であり、独立に再測定した結果ではない。公開データは処理済みコレクション全体の一部と記載されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ArxivSound/status/2125226663701274649"
+      ],
+      "fetched_at": "2026-12-28T03:08:39.285415+00:00",
+      "path": "articles/2026-11-20-author-granary-v2-scalable-multilingual-speech-data-curation-for-predictable-and-contro.md",
+      "purposes": [
+        "tts-audio",
+        "translation",
+        "media"
       ]
     },
     {
@@ -142945,6 +143022,41 @@
       ]
     },
     {
+      "name": "Coi (Code on Incus)",
+      "genre": "coding-agent",
+      "url": "https://github.com/coipond/coi",
+      "repo": "coipond/coi",
+      "license": "MIT",
+      "stars": 826,
+      "language": "Go",
+      "created": "2026-01-07",
+      "updated": "2026-12-28",
+      "forks": 72,
+      "open_issues": 43,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17602,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOS時にLima VMがホームフォルダを読み書き共有し、VM自体は追加のセキュリティ境界ではないと説明されている。ホストや認証情報へのアクセス制限、監視・検知の実効性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137282861766242765"
+      ],
+      "fetched_at": "2026-12-28T03:10:00.035654+00:00",
+      "path": "entries/coding-agent/coipond-coi.md",
+      "summary": "Claude Code、Codex CLI、opencode、opencode2、pi、omp、gooseなどのAIコーディングツールを、root権限・systemd・Dockerを使えるIncusのLinuxシステムコンテナ内で動かす。プロジェクトをコンテナの/workspaceにマウントし、ワークスペースの変更をホ",
+      "purposes": [
+        "coding-agent",
+        "ops"
+      ]
+    },
+    {
       "name": "yuwen-publish-precheck｜发布前审",
       "genre": "coding-agent",
       "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
@@ -163572,6 +163684,40 @@
       ]
     },
     {
+      "name": "Structured Steering",
+      "genre": "coding-agent",
+      "url": "https://github.com/pirate/codex-structured-steering",
+      "repo": "pirate/codex-structured-steering",
+      "license": "unknown",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-08-11",
+      "updated": "2026-08-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5610,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEと取得済みリポジトリ情報からライセンスを確認できないため、利用・改変の条件は不明。機能説明は作者による記述で、独立した実機検証や効果測定は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137169199848149279"
+      ],
+      "fetched_at": "2026-12-28T03:11:11.227573+00:00",
+      "path": "entries/coding-agent/pirate-codex-structured-steering.md",
+      "summary": "作者の説明では、Codexのセッション履歴から暗黙の前提や繰り返し反転した希望を拾い、画面上のトグルや選択式コントロールとして表示する。ユーザーは値の編集や固定ができ、変更されたコントロールはCodexのフック経由で追加コンテキストに反映される。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "explorer-of-serial",
       "genre": "coding-agent",
       "url": "https://github.com/podstawek/explorer-of-serial",
@@ -170241,6 +170387,29 @@
       ]
     },
     {
+      "name": "Google Antigravity",
+      "genre": "coding-agent",
+      "url": "https://antigravity.google/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページでは個人向けプランを$0/月とし、アプリ、CLI、IDE拡張、Python SDKへのアクセスと週次更新の基本利用枠を案内。有料のGoogle AIプランと、GeminiまたはGoogle Cloud経由の従量課金も案内している。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_0percent/status/2131105680878915946"
+      ],
+      "fetched_at": "2026-12-28T03:15:20Z",
+      "path": "links/coding-agent/antigravity.google-google-antigravity.md",
+      "summary": "Google Antigravityは、AIエージェントを使ったソフトウェア開発プラットフォーム。公式サイトはアプリやCLIなど複数の利用面を案内している。",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Google Antigravity Ships Dynamic Workflows to Run Parallel AI Coding Agents",
       "genre": "coding-agent",
       "url": "https://alphasignal.ai/news/google-antigravity-ships-dynamic-workflows-to-run-parallel-ai-coding-agents",
@@ -170715,6 +170884,40 @@
       "purposes": [
         "coding-agent",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Kiri",
+      "genre": "coding-agent",
+      "url": "https://github.com/magicismight/Kiri",
+      "repo": "magicismight/Kiri",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Swift",
+      "created": "2026-12-25",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 1364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137152668493566301"
+      ],
+      "fetched_at": "2026-12-28T03:11:13.108473+00:00",
+      "path": "entries/coding-agent/magicismight-kiri.md",
+      "summary": "macOSでスクリーンショットを撮影し、範囲を切り取って注釈を付けられます。注釈をPNGに保存し、エージェントが同じ画像に追加の注釈を行った後、その画像をKiriで開いて編集を続ける使い方がREADMEに記載されています。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -180916,6 +181119,42 @@
         "language",
         "vision",
         "translation"
+      ]
+    },
+    {
+      "name": "MLX TTS Local Benchmark",
+      "genre": "eval",
+      "url": "https://github.com/vanch007/mlx-tts-benchmarks",
+      "repo": "vanch007/mlx-tts-benchmarks",
+      "license": "unknown",
+      "stars": 0,
+      "language": "HTML",
+      "created": "2026-07-05",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 75,
+      "size_kb": 1591330,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある個別モデルのCI値やRTFなどの数値は、提供されたREADME本文では確認できない。README冒頭はv3.1について34モデル、7,331/7,332音声、3種のseed、17競技と記載する一方、保存されたv2説明には開発セット上の探索的代理スコアで正式ランキングではなく、独立テストセット・反復サンプリング・全面的なブラインド聴取がないと記載されている。評価版・数値の詳細はリンク先の方法論資料で未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137160011000467891"
+      ],
+      "fetched_at": "2026-12-28T03:12:44.064087+00:00",
+      "path": "entries/eval/vanch007-mlx-tts-benchmarks.md",
+      "summary": "Apple Silicon上でMLXを使ってローカル実行したTTSモデルの比較情報を閲覧できる。概要・選定、モデル比較、音声試聴、能力別レポート、評価方法を掲載。READMEではv3.1を34モデル、7,331/7,332件の実測音声、3種のseed、17競技として説明している。",
+      "purposes": [
+        "eval",
+        "tts-audio",
+        "model-serving"
       ]
     },
     {
@@ -230097,6 +230336,43 @@
       ]
     },
     {
+      "name": "Oxylabs MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/oxylabs/oxylabs-mcp",
+      "repo": "oxylabs/oxylabs-mcp",
+      "license": "MIT",
+      "stars": 107,
+      "language": "Python",
+      "created": "2025-01-17",
+      "updated": "2026-12-17",
+      "forks": 29,
+      "open_issues": 2,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 1061,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、このリポジトリのWeb Scraper APIツールは既存顧客向け。新規連携には別のOxylabs Web API MCPサーバーを案内している。利用にはOxylabs Web Scraper APIのアカウントと認証情報が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/stretchcloud/status/2137236315968258316"
+      ],
+      "fetched_at": "2026-12-28T03:13:33.183324+00:00",
+      "path": "entries/mcp-server/oxylabs-oxylabs-mcp.md",
+      "summary": "Oxylabs Web Scraper APIをMCP経由で利用し、URLのスクレイピング、JavaScript描画、地域指定、Markdown・HTML・リンク形式での出力、Google検索結果やAmazonの検索・商品ページの取得を行うツールを提供する。READMEではWeb Scraper APIの既存顧客向けと",
+      "purposes": [
+        "mcp-server",
+        "automation",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "log",
       "genre": "mcp-server",
       "url": "https://github.com/matthewdonsemail-lab/log",
@@ -248050,6 +248326,41 @@
       "summary": "READMEによると、ローカルで動作するC++/CUDA製の推論サーバーで、OpenAI互換のチャット・コーディング・推論APIと、画面・音声を扱う全二重制御を提供するとしている。画面制御では非同期ツール呼び出しや音声による割り込み・承認を説明している。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Flash",
+      "genre": "model-serving",
+      "url": "https://github.com/freesolo-co/flash",
+      "repo": "freesolo-co/flash",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-06-19",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 46243,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は自己ホストのGPU backendをModalとNebiusの2種としているが、現行SELF_HOSTING.mdの自己ホスト要件はRunPod、Lambda、Vastのいずれか1つ。READMEはCLIのPythonを3.11〜3.12に限定していない。版差の可能性は未確認。 投稿の「自托管はModalまたはNebiusのみ」という説明は現行SELF_HOSTING.mdと不一致。同書はRunPod、Lambda、Vastのいずれか1社のGPUアカウントを要件としており、Nebius Spotの説明は別項目にある。READMEはクライアントにPython 3.11〜3.12限定とは記載していない。投稿記載のv1.5.102と閲覧したmainブランチ資料の版対応は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137211953076670785"
+      ],
+      "fetched_at": "2026-12-28T03:08:06+00:00",
+      "path": "entries/model-serving/freesolo-co-flash.md",
+      "summary": "READMEによると、TOMLで学習runを記述し、オープンウェイトモデルのLoRA post-trainingとしてSFT、GRPO、on-policy distillationを実行する。FlashはGPUを割り当て、学習、checkpointのストリーミング、学習済みadapterのserveを行うと説明されてい",
+      "purposes": [
+        "model-serving",
+        "training"
       ]
     },
     {
@@ -313507,6 +313818,38 @@
       ]
     },
     {
+      "name": "Open BIM Components",
+      "genre": "other",
+      "url": "https://github.com/ThatOpen/engine_components",
+      "repo": "ThatOpen/engine_components",
+      "license": "MIT",
+      "stars": 796,
+      "language": "TypeScript",
+      "created": "2022-07-01",
+      "updated": "2026-12-21",
+      "forks": 237,
+      "open_issues": 28,
+      "commits_30d": 80,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 264234,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125227946399142064"
+      ],
+      "fetched_at": "2026-12-28T03:06:20.119645+00:00",
+      "path": "entries/other/thatopen-engine_components.md",
+      "summary": "Three.jsを基盤にしたBIMツール群。ブラウザー向け3D BIMアプリに、後処理、寸法表示、平面図ナビゲーション、DXF出力などの機能を組み込めます。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "use-stick-to-bottom",
       "genre": "other",
       "url": "https://github.com/stackblitz-labs/use-stick-to-bottom",
@@ -334994,6 +335337,40 @@
       ]
     },
     {
+      "name": "Oficina CAM",
+      "genre": "other",
+      "url": "https://github.com/gitalexcampos/oficina-cam",
+      "repo": "gitalexcampos/oficina-cam",
+      "license": "MIT",
+      "stars": 46,
+      "language": "JavaScript",
+      "created": "2026-11-30",
+      "updated": "2026-12-28",
+      "forks": 9,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 158935,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4軸加工はREADMEでexperimentalとされ、連続回転にはG93逆時間送りが必要。切削前にコントローラー、治具寸法、ワークオフセット、工具クリアランスの確認が必要とREADMEに記載。投稿文のG-code対応は一部のみで、READMEには追加の対応コントローラーも記載されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hsianghui/status/2137362604578504865"
+      ],
+      "fetched_at": "2026-12-28T03:09:02.965169+00:00",
+      "path": "entries/other/gitalexcampos-oficina-cam.md",
+      "summary": "3軸CNCミリングで複数部品の配置、面出し、ポケット荒加工、穴あけ、曲面仕上げに対応。インデックス式4軸（3+1）と連続4軸加工は実験的機能。彫刻・レリーフ、加工シミュレーション、治具や工具の干渉確認もREADMEに記載されている。STL、OBJ、STEP、IGES、DXF、SVG、PNG、JPEGを読み込み、編集可能",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "Pokémon Survivors",
       "genre": "other",
       "url": "https://github.com/pedrobarretto/pokemon-survivors",
@@ -341470,6 +341847,40 @@
       "purposes": [
         "tts-audio",
         "translation"
+      ]
+    },
+    {
+      "name": "blood-use-gpu",
+      "genre": "other",
+      "url": "https://github.com/anusheel/blood-use-gpu",
+      "repo": "anusheel/blood-use-gpu",
+      "license": "MIT",
+      "stars": 8,
+      "language": "Objective-C",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 66,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度向上、ゼロmalloc、DMA性能などは作者の報告で、独立した実測は未確認。GPUバックエンドの利用にはOS・GPU・SDKやドライバー等の条件があるため、READMEの対象マトリクスとビルド条件を確認すること。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137209071476588871"
+      ],
+      "fetched_at": "2026-12-28T03:14:17.935055+00:00",
+      "path": "entries/other/anusheel-blood-use-gpu.md",
+      "summary": "READMEによると、標準のBlood 0.0.24プロジェクトから利用できるGPUカーネルとPGO-Allocメモリスラブを提供する。対応バックエンドとしてApple Metal 4、NVIDIA CUDA、Vulkan 1.2 Computeを記載し、GPUが使えない場合のC99 CPUフォールバックも案内している",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -360298,6 +360709,29 @@
         "prompting",
         "web-ui",
         "video-gen"
+      ]
+    },
+    {
+      "name": "写真を一日の光の縦スライスで表現する画像生成プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/daaihq/status/2125227612931084624",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロンプトの生成結果や実用性・再現性は独立に確認していない。投稿者の作例・指定内容と、確認済みの効果を区別して読むこと。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/daaihq/status/2125227612931084624"
+      ],
+      "fetched_at": "2026-12-28T03:05:19.472569+00:00",
+      "path": "articles/2026-11-24-author-fc815aaf.md",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "image-gen"
       ]
     },
     {
