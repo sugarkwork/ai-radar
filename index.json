@@ -1,5 +1,5 @@
 {
-  "count": 13937,
+  "count": 13950,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -92260,6 +92260,25 @@
       ]
     },
     {
+      "name": "Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2163089.html",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/pc_watch/status/2130487367190610250"
+      ],
+      "fetched_at": "2026-12-28T21:19:17.115939+00:00",
+      "path": "articles/2026-12-09-author-google-ai-nano-banana-3.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Googleの音声文字起こしモデル Gemini Transcribe 1 / Gemini Transcribe Live 1 の紹介",
       "genre": "article",
       "url": "https://novaist.jp/articles/gemini-transcribe-launch/",
@@ -94123,6 +94142,27 @@
       "path": "articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "How Video Could Replace Every App Interface",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=7K5iguP0wC8",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画内の将来像や具体例は登壇者の説明・見解。Runway自身もSolarisを初期段階の研究として説明し、生成テキストの安定性、長時間の一貫性、信頼性、アクセシビリティ等を課題として挙げている。商用環境での実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130482580437008706"
+      ],
+      "fetched_at": "2026-12-28T20:57:49.975204+00:00",
+      "path": "articles/2026-12-07-author-how-video-could-replace-every-app-interface-0f23c614a0.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -97959,6 +97999,27 @@
       "path": "articles/2026-12-15-author-juggernaut-moss-turbo-comfyui.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Juice-1で歩数・睡眠ダッシュボードを再デザインした検証記録",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2129553974248497153",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成時間・費用・数値照合・画面幅の結果は著者による単一事例の報告で、独立確認はしていない。記事の実行に使った具体的なAPIリクエストやプロンプト全文は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130475065313780084"
+      ],
+      "fetched_at": "2026-12-28T21:13:43.001497+00:00",
+      "path": "articles/2026-12-06-author-juice-1.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -126033,6 +126094,25 @@
       ]
     },
     {
+      "name": "グーグル、Geminiの暗号解読利用を制限",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168507.html",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/impress_watch/status/2137391363494961293"
+      ],
+      "fetched_at": "2026-12-28T21:13:55.665216+00:00",
+      "path": "articles/2026-12-28-author-gemini.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ゲーム UI と Web UI 両方の開発経験を通じて感じた設計思想・要件の本質的な違い",
       "genre": "article",
       "url": "https://dev.classmethod.jp/articles/game-ui-vs-web-ui/",
@@ -129208,6 +129288,27 @@
         "3d-motion",
         "game",
         "writing"
+      ]
+    },
+    {
+      "name": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較スコアはLLMCによる評価として記事と公式資料に記載されている。独立した再現結果ではなく、記事だけでは評価条件の詳細を確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/pc_watch/status/2137425838744469896"
+      ],
+      "fetched_at": "2026-12-28T21:13:34.089398+00:00",
+      "path": "articles/2026-12-28-author-llm-llm-jp-4.2-8b-33b.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -152262,6 +152363,42 @@
       "summary": "READMEは、Claude Code Skills / Agents / Pluginsを場面別にまとめた中国語向けのコレクションと説明している。README掲載の導入例では、zh-code-reviewer、zh-anti-overengineering、zh-concise-modeなどのスキルを案内している。掲",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Spine Animation AI",
+      "genre": "coding-agent",
+      "url": "https://github.com/GenielabsOpenSource/spine-animation-ai",
+      "repo": "GenielabsOpenSource/spine-animation-ai",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude Projectsでの手順はREADMEの説明であり、実用性や再現性は未確認。ライセンス欄はGitHub取得値がunknownだが、READMEにはPolyForm NC 1.0バッジがあるため、LICENSE本文の条件はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 948,
+      "forks": 129,
+      "open_issues": 2,
+      "size_kb": 32689,
+      "language": "Python",
+      "created": "2026-02-24",
+      "updated": "2026-08-26",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125567678152872165"
+      ],
+      "fetched_at": "2026-12-28T20:59:14.994130+00:00",
+      "path": "entries/coding-agent/genielabsopensource-spine-animation-ai.md",
+      "summary": "READMEによると、Spine 2D用に画像からパーツ位置を推定し、ボーン階層とdraw orderを含むskeleton JSONを構築し、idle・walk・run・attack・wave・jumpのアニメーション生成を支援するClaude agent skill。Spine Web Playerを使ったHTML",
+      "purposes": [
+        "coding-agent",
+        "animation",
+        "web-ui"
       ]
     },
     {
@@ -264620,6 +264757,40 @@
       ]
     },
     {
+      "name": "Intel Arc Pro B70 上で Inkling 2 Mini を動かす vLLM アダプターと最適化カーネル",
+      "genre": "model-serving",
+      "url": "https://github.com/Danmoreng/intel-b70-inkling2-mini-vllm",
+      "repo": "Danmoreng/intel-b70-inkling2-mini-vllm",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-30",
+      "forks": 3,
+      "open_issues": 4,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 66,
+      "size_kb": 4842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値はREADME上の作者側の測定報告であり、ここでは独立に再測定していない。添付READMEの末尾が途中で切れているため、記載範囲外の機能・依存関係・利用条件は不明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125561652661633085"
+      ],
+      "fetched_at": "2026-12-28T21:15:25.097318+00:00",
+      "path": "entries/model-serving/danmoreng-intel-b70-inkling2-mini-vllm.md",
+      "summary": "READMEでは、32 GBのIntel Arc Pro B70 1基でInkling 2 Miniを動かし、vLLMベースのOpenAI互換サーバーとして提供する構成を説明している。画像入力、ツール呼び出し、ストリーミングにも対応すると記載。長文脈の処理やトークン毎秒などの数値はREADMEに掲載された作者側の測定報",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "LeanSonic",
       "genre": "model-serving",
       "url": "https://github.com/tjm8874/LeanSonic",
@@ -301746,6 +301917,41 @@
       ]
     },
     {
+      "name": "Website Downloader",
+      "genre": "other",
+      "url": "https://github.com/AhmadIbrahiim/Website-downloader",
+      "repo": "AhmadIbrahiim/Website-downloader",
+      "license": "MIT",
+      "stars": 6726,
+      "language": "HTML",
+      "created": "2019-10-26",
+      "updated": "2026-08-12",
+      "forks": 1488,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4251,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではNode.js 16以降とPATH上のwgetが必要とされる。READMEの任意設定にはダウンロード容量上限とタイムアウトが記載されているが、対象サイトでの取得範囲やオフライン表示の再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125567085355118877"
+      ],
+      "fetched_at": "2026-12-28T20:57:57.281618+00:00",
+      "path": "entries/other/ahmadibrahiim-website-downloader.md",
+      "summary": "READMEの説明では、wgetとarchiverを使ってWebサイトのソースとアセットを取得・圧縮し、socket channel経由で利用者に返す。記載されたwgetオプションは再帰取得、リンクの相対パス化、拡張子調整、表示に必要なCSSや画像の取得、親ディレクトリへの遡上制限。",
+      "purposes": [
+        "assets",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Anything → NotebookLM",
       "genre": "other",
       "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
@@ -338603,6 +338809,40 @@
       ]
     },
     {
+      "name": "MySpotify",
+      "genre": "other",
+      "url": "https://github.com/margbug01/MySpotify",
+      "repo": "margbug01/MySpotify",
+      "license": "AGPL-3.0",
+      "stars": 516,
+      "language": "Go",
+      "created": "2026-10-26",
+      "updated": "2026-12-26",
+      "forks": 42,
+      "open_issues": 4,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17481,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Linux版は実験版です。Intel Mac版はクロスコンパイルとパッケージ確認済みですが、サインイン、音楽・MV再生、アプリ内更新は実機未確認とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125567549270380629"
+      ],
+      "fetched_at": "2026-12-28T20:58:44.746309+00:00",
+      "path": "entries/other/margbug01-myspotify.md",
+      "summary": "公式READMEでは、Spotifyのデスクトップクライアントとして、歌詞表示、MV・動画ポッドキャスト再生、検索やプレイリスト等の利用、スマートフォンとの再生引き継ぎ（実験機能）を紹介しています。無料アカウントでの全曲再生や追跡なし等もREADMEの説明です。これらは独立した動作確認ではありません。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "PureHub",
       "genre": "other",
       "url": "https://github.com/shoyrulove-dev/PureHub",
@@ -344423,6 +344663,42 @@
       ]
     },
     {
+      "name": "英语之道 · CETPath",
+      "genre": "other",
+      "url": "https://github.com/luohui1/CETPath",
+      "repo": "luohui1/CETPath",
+      "license": "MIT",
+      "stars": 284,
+      "language": "TypeScript",
+      "created": "2026-11-18",
+      "updated": "2026-12-25",
+      "forks": 27,
+      "open_issues": 3,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11567,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は137セットの試験問題、解答・解説、訳文、音声を収録すると述べるが、READMEは著作権保護対象の試験問題、問題集、公式音声、第三者解説資料を提供・内蔵・ホストしないと明記している。 READMEは試験問題・音声資料を内蔵、配布、ホストしないと明記。投稿の「137套完整试卷」および答案・訳文・音声の収録は確認できず、READMEの説明と矛盾するため、このリポジトリがそれらを配布するとは扱わない。日本語UI対応はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125566809457979483"
+      ],
+      "fetched_at": "2026-12-28T21:13:18.787663+00:00",
+      "path": "entries/other/luohui1-cetpath.md",
+      "summary": "READMEによると、個人で用意したPDFや練習資料をブラウザー上で読み、手書き注釈、単語検索、文の翻訳、計時練習に使う学習ワークスペース。OpenAI互換APIを設定すると、文書の文脈に基づくAI助教機能を利用できると説明されている。語彙学習にはFSRSによる間隔反復、語根・関連語の表示、音声練習なども記載。これらは",
+      "purposes": [
+        "translation",
+        "documents",
+        "integration"
+      ]
+    },
+    {
       "name": "Hydra",
       "genre": "other",
       "url": "https://github.com/ojack/hydra",
@@ -346658,6 +346934,40 @@
       "summary": "READMEによると、階層ファイルを構造化されたゲームデータとして扱い、エンジンで読み込める。README掲載時点の説明では、ブラウザーで遊べる40階層（3D WebGL/WebGPU 39、2D 1）、全塔共通の開発者入口／試験場6件、テキスト潜行エンジン1件を用意。各デモの記載はプロジェクト側の説明であり、個別の動",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "智析单词书（GPT Wordbook）",
+      "genre": "other",
+      "url": "https://github.com/nicejade/gpt-wordbook",
+      "repo": "nicejade/gpt-wordbook",
+      "license": "MIT",
+      "stars": 238,
+      "language": "MDX",
+      "created": "2025-12-31",
+      "updated": "2026-12-26",
+      "forks": 54,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 47819,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "語彙データはGPT生成で、READMEは人手で確認・改善したと述べていますが、内容の正確性や学習効果は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125564733743063418"
+      ],
+      "fetched_at": "2026-12-28T21:09:32.596451+00:00",
+      "path": "entries/other/nicejade-gpt-wordbook.md",
+      "summary": "英単語の定義、発音記号、品詞、例文、語根・接辞、文化背景、関連語などを閲覧・検索できます。READMEは核心語彙11,960語以上を収録すると説明しています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -399241,6 +399551,33 @@
       ]
     },
     {
+      "name": "Peel Listen 1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+      "model": "BananaPeelLabs/peel-listen-1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルページとREADMEの本文を取得できず、モデルの具体的な使い方、対応言語、実行条件、依存関係、ライセンス本文はこの確認では照合できていない。性能に関する投稿者の主張も独立確認していない。",
+      "downloads": 33,
+      "likes": 29,
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137609293260091488"
+      ],
+      "fetched_at": "2026-12-28T21:10:58.405080+00:00",
+      "path": "models/tts-audio/bananapeellabs-peel-listen-1.md",
+      "summary": "Hugging Faceのモデル一覧ではAutomatic Speech Recognition（音声認識）として掲載されている。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "genre": "tts-audio",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -412576,6 +412913,41 @@
       "summary": "ComfyUI上で.char形式のキャラクターを読み込み、顔・体・衣装の参照画像、説明文、任意のLoRAをノードに接続できる。Encode Characterでキャラクターを作成し、Save Characterで保存できる。READMEはFLUX.2、MiniMax H3、Krea 2などの対応を掲げ、MiniMax ",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MiniMax H3 Experiments",
+      "genre": "video-gen",
+      "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "repo": "Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+      "license": "MIT",
+      "stars": 138,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-12-27",
+      "forks": 16,
+      "open_issues": 1,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 2191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の説明に基づく登録で、実機での動作は未確認です。ネイティブのMiniMax H3対応が必要で、モデルは同梱されません。Gemini自動プロンプト機能は任意で、Gemini利用時はAPIキーが必要です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2130475218800152700"
+      ],
+      "fetched_at": "2026-12-28T21:10:51.501611+00:00",
+      "path": "entries/video-gen/kentskooking-comfyui-minimaxh3-experiment.md",
+      "summary": "ComfyUI用の実験ノード集。READMEはmasked conditioning、latent blending、マスクプレビュー、アニメーション付き参照画像ミキシングを挙げています。8画像の連続フローループ、複数動画フロー、Anim2D motion、AnimateDiff V2、同心円キャンバスの各ワークフロー",
+      "purposes": [
+        "video-gen",
+        "animation"
       ]
     },
     {
