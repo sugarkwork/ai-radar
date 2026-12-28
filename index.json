@@ -1,5 +1,5 @@
 {
-  "count": 13807,
+  "count": 13821,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13709,6 +13709,41 @@
         "3d-motion",
         "game",
         "graphics",
+        "animation"
+      ]
+    },
+    {
+      "name": "Character DNA Addon",
+      "genre": "3d-motion",
+      "url": "https://github.com/poly-hammer/character-dna-addon",
+      "repo": "poly-hammer/character-dna-addon",
+      "license": "GPL-3.0",
+      "stars": 347,
+      "language": "Python",
+      "created": "2024-12-09",
+      "updated": "2026-12-21",
+      "forks": 58,
+      "open_issues": 25,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 237667,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載の対応環境はBlender 5.2/5.3（Windows x64、Linux x64、macOS arm64）およびUnreal Engine 5.6〜5.9で作成されたMetaHuman .dnaファイル。投稿文の「Unrealプロジェクトへ変更を戻す」はREADMEにも記載があるが、個別環境での動作は未検証。Pro版の価格・詳細な利用条件はこのREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130588264025518181"
+      ],
+      "fetched_at": "2026-12-28T17:47:19.775255+00:00",
+      "path": "entries/3d-motion/poly-hammer-character-dna-addon.md",
+      "summary": "MetaHumanの.dnaファイルをBlenderにインポートし、編集後にDNA経由でUnrealプロジェクトへ変更を戻せるとREADMEに記載。OpenRigLogicによるMetaHumanの頭部・身体コンポーネント評価に対応し、MetaHuman Animatorなどでリグ上の顔アニメーションを駆動できると説明",
+      "purposes": [
+        "3d-motion",
         "animation"
       ]
     },
@@ -64758,6 +64793,40 @@
       ]
     },
     {
+      "name": "微信桥 · WeChat Bridge for Muse",
+      "genre": "agent-framework",
+      "url": "https://github.com/yuankong-H/muse-wechat-bridge",
+      "repo": "yuankong-H/muse-wechat-bridge",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 848,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と実測値は作者の記述で、独立検証は未確認。WeChat側の利用制限やプラットフォーム挙動は変更される可能性があるとREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137566716410692070"
+      ],
+      "fetched_at": "2026-12-28T17:41:13.587617+00:00",
+      "path": "entries/agent-framework/yuankong-h-muse-wechat-bridge.md",
+      "summary": "READMEによると、WeChatのメッセージをMuseの専用セッションへ転送し、返信をWeChatへ返すブリッジ。テキストの集約と分割、画像・ファイル・動画の送受信、長時間タスクの完了通知、承認待ち通知、プロセスの監視と再起動機能を説明している。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Apache Spark / Managed Spark Pipeline Builder",
       "genre": "agent-framework",
       "url": "https://github.com/mnimer/spark-designer-fork",
@@ -81899,6 +81968,27 @@
       "path": "articles/2026-12-24-author-cloudbase-ai.md",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "Cloudflare AI Gatewayのマルチプロバイダールーティング",
+      "genre": "article",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "cf-aig-allowed-providersによる単一リクエストの指定は、公式記事ではマルチプロバイダールーティングが無効の場合の説明。cf-aig-provider-orderは優先指定であり、優先先が不健全な場合などに別プロバイダーが選ばれる可能性があるため、投稿の「固定」表現は条件付き。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryan11233883/status/2130589741301346763"
+      ],
+      "fetched_at": "2026-12-28T17:48:36.841982+00:00",
+      "path": "articles/2026-12-02-author-cloudflare-ai-gateway.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -128986,6 +129076,25 @@
       ]
     },
     {
+      "name": "情報メディア白書2026｜出版",
+      "genre": "article",
+      "url": "https://www.dentsu.co.jp/knowledge/infomedia/2026/index2.html",
+      "published": "2026-05-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rootport/status/2130587632417784306"
+      ],
+      "fetched_at": "2026-12-28T17:48:53.783336+00:00",
+      "path": "articles/2026-05-21-author-2026.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "情報処理の促進に関する法律施行規則の一部を改正する省令等について（意見公募結果）",
       "genre": "article",
       "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320040",
@@ -170722,6 +170831,41 @@
       ]
     },
     {
+      "name": "uni-slides",
+      "genre": "coding-agent",
+      "url": "https://github.com/lalalalulu2/uni-slides",
+      "repo": "lalalalulu2/uni-slides",
+      "license": "unknown",
+      "stars": 28,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-28",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 7534,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿抜粋は152校の実テンプレートを主張するが、提示READMEは公開PPTX/POTXテンプレートを146/213校と記載。投稿の152という数はREADMEで確認できない。 投稿は152校のテンプレートをうたうが、提示されたREADMEでは公開テンプレートは146校分と記載されている。README記載の校数や圧測結果は作者の説明であり、独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137566716410692070"
+      ],
+      "fetched_at": "2026-12-28T17:41:31.813107+00:00",
+      "path": "entries/coding-agent/lalalalulu2-uni-slides.md",
+      "summary": "READMEによると、学校・組織名、出力形式、内容を指定して、該当するテンプレートに内容を組み込むAgent Skill。PPTX、オフラインHTML、LaTeX Beamerを出力できると説明されている。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Gentle Emote",
       "genre": "coding-agent",
       "url": "https://github.com/efolchmontiel/gentle-emote",
@@ -192175,6 +192319,35 @@
       "purposes": [
         "eval",
         "agent"
+      ]
+    },
+    {
+      "name": "OCRia-1",
+      "genre": "eval",
+      "url": "https://huggingface.co/llamaindex/OCRia-1",
+      "model": "llamaindex/OCRia-1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ParseBench等の順位・スコアおよび推論速度は配布者の記載で、独立実測ではありません。投稿にある「ParseBench 1で84.65、ParseBench 2で85.24」は公式ページの数値表記（ParseBench 1で84.7、ParseBench 2で85.2）と丸め方が異なります。商用利用は年間売上・資金調達額の閾値や競合サービスへの利用条件により追加ライセンスが必要な場合があります。",
+      "downloads": 266135,
+      "likes": 152,
+      "created": "2026-11-13",
+      "updated": "2026-11-25",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2125494738086453733"
+      ],
+      "fetched_at": "2026-12-28T17:45:17Z",
+      "path": "models/eval/llamaindex-ocria-1.md",
+      "summary": "文書ページの画像を入力し、ページ内容をMarkdownとして出力する。表はHTML形式で、複雑な表、グラフのデータ、数式、手書き文字、複数段組などを扱うことを想定している。モデル単体の処理はページ画像からの認識で、レイアウト検出器や従来型OCR、PDFテキスト層を前提としない。機能・ベンチマーク性能の説明は配布者による",
+      "purposes": [
+        "eval",
+        "documents",
+        "web-ui"
       ]
     },
     {
@@ -214395,6 +214568,40 @@
       ]
     },
     {
+      "name": "ComfyUI-MOSS-Lite",
+      "genre": "image-gen",
+      "url": "https://github.com/k3scat/ComfyUI-MOSS-Lite",
+      "repo": "k3scat/ComfyUI-MOSS-Lite",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 3048,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質・VRAM値はREADMEに記載された作者側の評価結果で、独立検証ではない。VRAM測定はRTX 5090を10 GBに制限した環境で、実際の10 GB GPUでは未試験。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137324604859601357"
+      ],
+      "fetched_at": "2026-12-28T17:49:23.836949+00:00",
+      "path": "entries/image-gen/k3scat-comfyui-moss-lite.md",
+      "summary": "MOSS-Imageで元の9Bテキストエンコーダーの代わりにLite 2Bまたは4Bを使うComfyUIノード。READMEでは、1,007件のプロンプト評価でLite 2Bの詳細正解率を87.5%、元の9B（全精度）を87.7%と報告。一方、英語テキスト正解率はLite 2Bが83.3%、9Bが89.5%。これらはR",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Multi LoRA Regional Node",
       "genre": "image-gen",
       "url": "https://github.com/Generation3dX/Multi-LoRA-Regional-Node",
@@ -215021,6 +215228,33 @@
       "fetched_at": "2026-12-27T18:03:31+00:00",
       "path": "models/image-gen/circlestone-labs-anima.md",
       "summary": "アニメ・イラストを中心とした非写実的な画像を生成する2Bパラメータのテキスト画像モデル。公式カードは写実表現を得意としないと説明している。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Anima Native 2K",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Mike832/anima-native-2k-dpo",
+      "model": "Mike832/anima-native-2k-dpo",
+      "license": "other",
+      "downloads": 323,
+      "likes": 3,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "高解像度での生成結果や記載された制限は配布者の報告であり、独立した実機検証は未確認。利用には基盤モデル側の条件も関係するため、配布者記載のライセンス説明とリンク先条件を確認すること。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2137362343621497296"
+      ],
+      "fetched_at": "2026-12-28T17:47:34Z",
+      "path": "models/image-gen/mike832-anima-native-2k-dpo.md",
+      "summary": "作者は、Anima向けLoRAを使い、Hires Fixや追加アップスケーリングなしで1パスの2.0〜4.82MP生成を狙うモデルとして説明している。作者記載の推奨上限は約5.5MPで、6.29MPでは破綻すると報告されている。これらの効果・制限は作者の報告であり、独立検証は未確認。",
       "purposes": [
         "image-gen"
       ]
@@ -223594,6 +223828,31 @@
       ]
     },
     {
+      "name": "CSS Loaders: 3D CSSローダー集",
+      "genre": "link-asset",
+      "url": "https://css-loaders.com/3d/",
+      "pricing": "free",
+      "pricing_detail": "ページ閲覧とCSSコピーに料金表示なし。素材の利用許諾・再配布条件はページ上で確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2137478514144399743"
+      ],
+      "fetched_at": "2026-12-28T17:24:25.177202+00:00",
+      "path": "links/link-asset/css-loaders.com-css-loaders-3d-css.md",
+      "summary": "3D風のCSSローディングアニメーションを探し、実装に取り入れるための素材集。",
+      "purposes": [
+        "assets",
+        "3d-motion",
+        "web-ui",
+        "animation"
+      ]
+    },
+    {
       "name": "Canvas UI",
       "genre": "link-asset",
       "url": "https://canvasui.dev/",
@@ -227634,6 +227893,30 @@
       ]
     },
     {
+      "name": "404s",
+      "genre": "link-inspiration",
+      "url": "https://404s.design/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページで料金情報を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載画像・デザインは各権利者に帰属し、サイトはインスピレーション用途として紹介している。掲載物の再利用・再配布が許諾されているとは確認できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137478514144399743"
+      ],
+      "fetched_at": "2026-12-28T17:22:48Z",
+      "path": "links/link-inspiration/404s.design-404s.md",
+      "summary": "創造的な404エラーページのデザイン事例を集め、ページが見つからない状態の表現を探すためのギャラリー。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
       "name": "60fps",
       "genre": "link-inspiration",
       "url": "https://60fps.design/",
@@ -230869,6 +231152,30 @@
       "fetched_at": "2026-12-28T00:00:00Z",
       "path": "links/link-service/88cha.com-88.md",
       "summary": "中国企業の企業情報や事業リスクなどを検索するウェブサービス。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI CLUB 比价网",
+      "genre": "link-service",
+      "url": "https://aiclub.center/",
+      "pricing": "free",
+      "pricing_detail": "閲覧・価格比較サービスの利用料金は公式ページで確認できず。掲載ショップ等の購入費用は別途。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較対象や掲載数はページ・プランにより異なり、実際の購入資格、最終価格、第三者ショップの履行・サポートはサイトでは保証されない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137566716410692070"
+      ],
+      "fetched_at": "2026-12-29T00:00:00+09:00",
+      "path": "links/link-service/aiclub.center-ai-club.md",
+      "summary": "AIサービスの地域別App Store価格、第三者ショップの公開価格、API中継料金を比較する情報サイト。",
       "purposes": [
         "unclassified"
       ]
@@ -338626,6 +338933,40 @@
       ]
     },
     {
+      "name": "Pico.Lab",
+      "genre": "other",
+      "url": "https://github.com/CoretechR/PicoLab",
+      "repo": "CoretechR/PicoLab",
+      "license": "GPL-3.0",
+      "stars": 393,
+      "language": "C",
+      "created": "2026-10-18",
+      "updated": "2026-11-02",
+      "forks": 44,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 88497,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は調整可能な電源とライブ監視を一般機能として記載しているが、公式READMEでは電源コントローラーはPico.Lab基板使用時のみ利用可能と明記。 投稿では調整可能な電源機能が一般機能のように記載されていますが、公式READMEではPico.Lab基板使用時のみ利用可能とされています。測定性能などの実機での独立確認はしていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125514838994800728"
+      ],
+      "fetched_at": "2026-12-28T17:32:28.631441+00:00",
+      "path": "entries/other/coretechr-picolab.md",
+      "summary": "READMEによると、4チャンネルのオシロスコープ、8チャンネルのロジックアナライザー、GPIO制御、データロガー、UART端末、I2C・SPIマスターを備える。調整可能な電源とリアルタイム監視はPico.Lab基板使用時に利用できる。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "NijiGPen",
       "genre": "other",
       "url": "https://github.com/chsh2/nijiGPen",
@@ -346683,6 +347024,40 @@
       "summary": "READMEによると、25以上のGoogle検索演算子を使って、入力したユーザー名に関する検索URLを生成します。演算子を選択でき、生成したURLをテキストファイルに保存したり、任意でブラウザーのタブに開いたりできます。実際の検索結果や情報収集の網羅性は確認していません。",
       "purposes": [
         "web-tools"
+      ]
+    },
+    {
+      "name": "WinAppMigrator",
+      "genre": "other",
+      "url": "https://github.com/RandyNorthrup/WinAppMigrator",
+      "repo": "RandyNorthrup/WinAppMigrator",
+      "license": "MIT",
+      "stars": 156,
+      "language": "Rust",
+      "created": "2026-06-12",
+      "updated": "2026-12-27",
+      "forks": 15,
+      "open_issues": 1,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは移行機能や対応条件を説明していますが、個々のアプリの移行成功や、投稿にある「一部アプリは再認証が必要」という条件は独立に確認できていません。READMEにも、移行先PCで実行できないアプリは処理前に拒否するとあります。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137366171209138411"
+      ],
+      "fetched_at": "2026-12-28T17:43:31.164741+00:00",
+      "path": "entries/other/randynorthrup-winappmigrator.md",
+      "summary": "公式READMEによると、Windowsにインストール済みのアプリを別PCで実行するためのインストーラーとしてまとめられます。ローカルPC、接続した旧PCのドライブ、VHD/VHDXイメージ、ネットワーク上のPCからアプリを選べます。パッケージが大きい場合はEXEとデータファイルの2ファイルになります。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -412445,6 +412820,41 @@
         "3d-motion",
         "coding-agent",
         "writing"
+      ]
+    },
+    {
+      "name": "ComfyUI-Qwen3.5-H3",
+      "genre": "video-gen",
+      "url": "https://github.com/alisson-anjos/ComfyUI-Qwen3.5-H3",
+      "repo": "alisson-anjos/ComfyUI-Qwen3.5-H3",
+      "license": "GPL-3.0",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-11-25",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 23,
+      "size_kb": 27640,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と比較結果はREADMEに掲載された作者側の報告で、独立検証は確認していない。READMEが示す evidence ファイルの内容や、実行に必要なハードウェア条件もこの資料からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/toyxyz3/status/2125516099131457711"
+      ],
+      "fetched_at": "2026-12-28T17:48:17.755092+00:00",
+      "path": "entries/video-gen/alisson-anjos-comfyui-qwen3.5-h3.md",
+      "summary": "READMEによると、Qwen/Qwen3.5-9Bの中間層表現を取り出し、学習済みの4096→5120射影と任意のLoRAを適用して、MiniMax-H3 Ref2VA向けのComfyUI CONDITIONINGを出力する。静止画参照とテキストを使う構成として説明されている。",
+      "purposes": [
+        "video-gen",
+        "language"
       ]
     },
     {
