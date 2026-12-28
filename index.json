@@ -1,5 +1,5 @@
 {
-  "count": 13150,
+  "count": 13172,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69234,6 +69234,27 @@
       ]
     },
     {
+      "name": "AI法改正・罰則案と意見募集の手順をまとめたPryvの記事",
+      "genre": "article",
+      "url": "https://www.pryv.ai/guides/ai-ho-kaisei-pabukome-2027",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事の提出手順・制度説明は掲載時点の記載であり、実用性や再現性を独立検証していない。法的判断や提出前には内閣府・e-Govの最新一次資料を確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:16:56.831445+00:00",
+      "path": "articles/2026-12-26-author-ai-pryv.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI漫剧“抽卡师”：在“盲盒”里找镜头的人",
       "genre": "article",
       "url": "https://www.chinanews.com/cj/2026/12-16/10749420.shtml",
@@ -75642,6 +75663,26 @@
       ]
     },
     {
+      "name": "CVE-2026-156691: JS Jobsの未認証SQLインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156691",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:16:31.594022+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-156691-js-jobs-sql-b899fcd243.md",
+      "purposes": [
+        "security",
+        "data"
+      ]
+    },
+    {
       "name": "CVE-2026-158040: Amazon Deep Java Libraryのモデル読み込みにおけるコード実行",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158040",
@@ -75946,6 +75987,51 @@
       "path": "articles/2026-12-24-author-cve-2026-159651-anacron-beec49f4b9.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160417: xmlseclibs の空HMAC鍵による署名検証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160417",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEレコードのページは今回取得できず、公開日は検索結果に表示されたCVE情報で確認。作者本人のGitHub Advisoryは「No known CVE」と記載しており、CVE番号の登録情報との不一致がある。作者の説明では、空でない鍵を常に読み込むアプリケーションは影響を受けない。実環境での影響有無は個別の鍵設定と利用方法に依存する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:14:04.290773+00:00",
+      "path": "articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-81735: UI-TARS-desktop MCPサーバーの認証不備と任意コマンド実行",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-81735",
+      "published": "2026-08-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は悪用が確認されたと述べるが、CVE記録のCISA ADP SSVC欄は exploitation: none と評価している。これは観測・評価の差を示すもので、実際の悪用有無をこの記録だけでは確定できない。影響境界はリリース版ではなくGitコミットで示されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:13:13.443980+00:00",
+      "path": "articles/2026-08-27-author-cve-2026-81735-ui-tars-desktop-mcp-a0f36058cb.md",
+      "purposes": [
+        "mcp-server",
+        "web-ui",
+        "security",
+        "agent"
       ]
     },
     {
@@ -77463,6 +77549,29 @@
       "path": "articles/2026-12-21-author-claude-opus-5.6-sonnet-5.6-structured-outputs.md",
       "purposes": [
         "assistant"
+      ]
+    },
+    {
+      "name": "Claude Opusによる科学用学習データの意図しない変更報告",
+      "genre": "article",
+      "url": "https://en.cryptonomist.ch/2026/12/26/claude-opus-training-data/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: Wu氏の報告について、記事はモデル版、プロンプト、ログを示しておらず、削除の原因や性能改善を独立に確認できる資料も記事中に提示していない。記事は報告者の主張として扱う。Anthropicの研究者による「意図的ではなく原因不明」との説明も記事が伝える発言であり、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:18:34.143927+00:00",
+      "path": "articles/2026-12-26-author-claude-opus.md",
+      "purposes": [
+        "training",
+        "assistant",
+        "data"
       ]
     },
     {
@@ -81661,6 +81770,27 @@
       ]
     },
     {
+      "name": "EasyDiscuss (Joomla extension): CVE-2026-156692, what to do",
+      "genre": "article",
+      "url": "https://walterstein.eu/en/security-alerts/easydiscuss-joomla-extension-cve-2026-156692",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は公開情報をもとにAIエージェントが作成したと明記している。記事中のコマンドや更新手順は対象環境での実行確認を示すものではないため、本番環境で使う前にベンダーの案内を確認すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:16:25.881327+00:00",
+      "path": "articles/2026-12-26-author-easydiscuss-joomla-extension-cve-2026-156692-what-to-do.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Eddie Woo の対数講義――「何倍になるまでの時間」を1本の対数で読む",
       "genre": "article",
       "url": "https://www.youtube.com/watch?v=ntBWrcbAhaY",
@@ -82503,6 +82633,29 @@
       "purposes": [
         "model-design",
         "language"
+      ]
+    },
+    {
+      "name": "ExploitPulse: CVE-2026-81735 — UI-TARS-desktop MCPサーバーの認証不備",
+      "genre": "article",
+      "url": "https://exploitpulse.com/cve/CVE-2026-81735",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "悪用確認はVulnCheck KEVの掲載に基づく。ExploitPulseは攻撃を独自確認していない。記事にはベンダー名・製品名がVulnCheckの当該項目では空欄とある一方、記事見出しと本文はUI-TARS-desktopを対象としている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:13:25.736489+00:00",
+      "path": "articles/2026-12-25-author-exploitpulse-cve-2026-81735-ui-tars-desktop-mcp.md",
+      "purposes": [
+        "mcp-server",
+        "web-ui",
+        "security"
       ]
     },
     {
@@ -86325,6 +86478,27 @@
       ]
     },
     {
+      "name": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "genre": "article",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事掲載時点の説明。Skillsの利用可否・機能提供状況やアカウント別の移行時期は変更される可能性があり、現行のGoogle公式案内との照合は未確認。手順の実用性・再現性も独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:16:57.439610+00:00",
+      "path": "articles/2026-12-26-author-google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyone-to-use.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google Gemini Business Profile Tools Are Coming To Workspace",
       "genre": "article",
       "url": "https://www.searchenginejournal.com/google-gemini-business-profile-workspace-2/596120/",
@@ -88456,6 +88630,27 @@
       "path": "articles/2026-12-09-author-how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "How Not to Do a Security Release: JS Jobs 1.6.0",
+      "genre": "article",
+      "url": "https://mysites.guru/blog/js-jobs-1-6-0-security-release/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "脆弱性の評価・コード比較・ローカル検証は記事著者の報告であり、この審査では独立検証していない。記事内の説明と公開CVE記録・開発元資料の全項目照合も未実施。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:16:28.255901+00:00",
+      "path": "articles/2026-12-26-author-how-not-to-do-a-security-release-js-jobs-1.6.0.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -93613,6 +93808,28 @@
       ]
     },
     {
+      "name": "Launchnodesのセキュリティ事案とLidoバリデーターの予防的退出",
+      "genre": "article",
+      "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340/5",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響額は記事内の投稿者による見積もり・シミュレーションで、独立検証済みの実績値ではない。記事では、最終額は退出完了後に実際に逃したdutiesを基に算出すると説明されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195477913264184"
+      ],
+      "fetched_at": "2026-12-28T04:10:43.384709+00:00",
+      "path": "articles/2026-12-25-author-launchnodes-lido.md",
+      "purposes": [
+        "security",
+        "ops"
+      ]
+    },
+    {
       "name": "Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash",
@@ -94618,6 +94835,27 @@
         "tts-audio",
         "agent",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "MBS番組宣伝システムへの不正アクセス報道",
+      "genre": "article",
+      "url": "https://newsdig.tbs.co.jp/articles/mbs/3186995",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ページで本文を取得できず、32人分の情報の項目や調査状況など、見出しを超える詳細は確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137122118835814539"
+      ],
+      "fetched_at": "2026-12-28T04:17:58.392640+00:00",
+      "path": "articles/2026-12-27-author-mbs.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -109321,6 +109559,28 @@
       ]
     },
     {
+      "name": "Team13 Ransomware Lists Hong Kong Investment Platform ORIX Asia Capital Limited",
+      "genre": "article",
+      "url": "https://neononsecurity.com/article/team13-ransomware-lists-orix-asia-capital-hong-kong",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Team13によるORIX Asia Capital Limitedへの侵害・データ取得の主張は未確認。記事が参照するRansomware.liveとHookPhishのページは今回取得できず、ORIX側の確認も確認できていない。記事中の防御策は著者の推奨であり、個別環境での有効性は未検証。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195477913264184"
+      ],
+      "fetched_at": "2026-12-28T04:12:10.938567+00:00",
+      "path": "articles/2026-12-27-author-team13-ransomware-lists-hong-kong-investment-platform-orix-asia-capital-limited.md",
+      "purposes": [
+        "ops",
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)",
       "genre": "article",
       "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
@@ -116799,6 +117059,27 @@
       ]
     },
     {
+      "name": "xmlseclibsの空HMAC鍵による署名偽造に関するVulnCheckアドバイザリ",
+      "genre": "article",
+      "url": "https://www.vulncheck.com/advisories/xmlseclibs-before-3.2.1-and-4.0.0-before-5.0.3-signature-forgery-via-empty-hmac-key",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VulnCheckのアドバイザリはCVSS 9.1を記載しているが、投稿文にあるCVSS v3.1 7.4の評価はこのページでは確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195369067118849"
+      ],
+      "fetched_at": "2026-12-28T04:14:00.567662+00:00",
+      "path": "articles/2026-12-26-author-xmlseclibs-hmac-vulncheck.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "zml/llmd: a fast and universal inference server",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xpppfl/zmlllmd_a_fast_and_universal_inference_server",
@@ -117726,6 +118007,27 @@
       ]
     },
     {
+      "name": "〖独自調査〗生成AIは購入の決め手になる？｜信頼される情報発信のポイント",
+      "genre": "article",
+      "url": "https://www.gon-dola.com/lift/marketing-general/13127/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "調査結果は記事執筆元の報告に基づきます。独立した調査結果との照合は未確認です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:12:41.484814+00:00",
+      "path": "articles/2026-12-25-author-ai-82126f87c93ec093.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "〖画像・動画生成AIニュース〗2026年12月17日号",
       "genre": "article",
       "url": "https://note.com/h_kitamura/n/ndc19239dccb1",
@@ -118602,6 +118904,27 @@
       ]
     },
     {
+      "name": "クレディセゾンの内部向け監視システムへの不正アクセスに関する告知",
+      "genre": "article",
+      "url": "https://www.saisoncard.co.jp/customer-support/information/20261227/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "告知時点で調査は継続中です。項目別の人数・件数は重複を含み、対象者総数や実際に漏えいした情報件数を示すものではありません。記載内容はクレディセゾンの発表に基づき、独立した調査による確認ではありません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195477913264184"
+      ],
+      "fetched_at": "2026-12-28T04:08:46.711121+00:00",
+      "path": "articles/2026-12-27-author-8bb1c3e1.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "グループウェアをオンプレミスで構築する｜データベースなしの PHP で自社サーバーに置く設計",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-17-groupware-on-premise-jisha-server-php.html",
@@ -119362,6 +119685,48 @@
       "path": "articles/2026-12-24-author-ai-4152472a95e46627.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "ニューヨーク州のデータセンター保護法と36MW以上の開発停止延長",
+      "genre": "article",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定された州知事室URLは今回直接取得できなかった。州知事室発表の配信転載では、36MW以上の施設への追加6か月の停止は環境影響調査の完了後に適用されると説明されている。州知事室の発表内容として確認できた範囲であり、法律の独立した法的解釈は行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:08:37.676314+00:00",
+      "path": "articles/2026-12-24-author-36mw-f99b5ddfe83057a8.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ニューヨーク州のデータセンター開発規制法と36MW以上の開発停止",
+      "genre": "article",
+      "url": "https://www.tradingview.com/news/seekingalpha:a3e09cb27094b:0-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TradingView掲載本文では、知事室発表にある36MW以上の開発停止の延長と、法案の各要件をニュース記事として紹介している。法的な適用範囲や個別案件への影響は、法令・州の公式資料で確認が必要。記事に挙げられた企業の既存施設への影響は明らかでない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:08:14.762287+00:00",
+      "path": "articles/2026-12-24-author-36mw.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -120600,6 +120965,25 @@
       ],
       "fetched_at": "2026-12-26T16:41:32.020853+00:00",
       "path": "articles/2026-12-25-author-vitality.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "佐川急便の不正アクセスに伴う、埼玉県の統計調査員281名分の個人情報流出可能性に関する発表",
+      "genre": "article",
+      "url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195477913264184"
+      ],
+      "fetched_at": "2026-12-28T04:07:01.652985+00:00",
+      "path": "articles/2026-12-25-author-281.md",
       "purposes": [
         "security"
       ]
@@ -125495,6 +125879,27 @@
       "purposes": [
         "agent",
         "development"
+      ]
+    },
+    {
+      "name": "話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2167881.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の実行条件（Python 3.10以降、Linux GPU環境、topic-promptedはVRAM 24GB以上・macOS非対応）はこの記事で確認した。公式発表ページにはこれらの詳細な実行条件の記載がないため、公式実装のREADMEや環境別の要件との照合は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:09:23.134022+00:00",
+      "path": "articles/2026-12-25-author-ai-llm-jp-moshi-v1.1.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -170781,6 +171186,25 @@
       ]
     },
     {
+      "name": "Antigravity now speaks 30 languages and adds a holiday quota reset",
+      "genre": "coding-agent",
+      "url": "https://i10x.ai/news/google-antigravity-30-languages-holiday-quota-reset-weekly-refresh",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:17:51.183249+00:00",
+      "path": "articles/2026-12-26-author-antigravity-now-speaks-30-languages-and-adds-a-holiday-quota-reset.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Apex-Qwen4-35B-A3B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B",
@@ -172512,6 +172936,27 @@
       "fetched_at": "2026-12-24T20:42:23Z",
       "path": "models/coding-agent/mistralai-nemochonk-flash-422b-a24b-preview.md",
       "summary": "Mistralのモデルカードは、コーディングや複数段階のツール利用を含むエージェント用途、100万トークンのコンテキスト、テキスト・画像入力とテキスト出力、low/high/maxの推論努力設定を説明している。カード掲載のArtificial Analysis Intelligence IndexではMistral 5",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Mistral Vibeのハーネス更新とMistral 5 Nano／Flashのコーディング評価・タスク費用",
+      "genre": "coding-agent",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/mistral-vibe-new-harness-mistral-5-nano-up-11-points-coding/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ハーネスの具体的な変更内容はMistral AIから公開されておらず、評価に使われたハーネスとGitHubのv3.2.9が同一かも確認されていない。スコア・費用はArtificial Analysisの評価結果として扱い、一般的な性能や費用を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:14:18.966485+00:00",
+      "path": "articles/2026-12-25-author-mistral-vibe-mistral-5-nano-flash.md",
       "purposes": [
         "coding-agent"
       ]
@@ -182654,6 +183099,28 @@
       "purposes": [
         "eval",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Mistral Vibe更新後のCoding Agent Index変化",
+      "genre": "eval",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スコアや費用の前後比較は記事の報告に基づく。参照したArtificial Analysisの現行ページではVibeのFlash (Max) が47点、タスクあたり$0.63、中央値52点・$5.41と確認できるが、記事掲載時のNanoの更新前後の測定履歴は同ページから確認できなかった。記事が述べるハーネス差の因果や他研究との比較は独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195420308942898"
+      ],
+      "fetched_at": "2026-12-28T04:13:43.754675+00:00",
+      "path": "articles/2026-12-26-author-mistral-vibe-coding-agent-index.md",
+      "purposes": [
+        "eval",
+        "coding-agent"
       ]
     },
     {
