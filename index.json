@@ -1,5 +1,5 @@
 {
-  "count": 13748,
+  "count": 13783,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74252,6 +74252,27 @@
       ]
     },
     {
+      "name": "Andrew Bovell: Screenwriters’ Lecture",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/andrew-bovell-screenwriters-lecture/",
+      "published": "2015-09-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「鍵はどこ？」の例と、相手が手を引く動作の説明は、確認したBAFTA記事では確認できなかった。記事が裏付けるのは、台詞が場面を枠づけ、俳優の演技の余地を作るという一般的な考えであり、例の出典は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:26.846158+00:00",
+      "path": "articles/2015-09-28-author-andrew-bovell-screenwriters-lecture.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "Android XR Extensions for Unity のパフォーマンス設定ガイド",
       "genre": "article",
       "url": "https://developer.android.com/develop/xr/unity/performance/androidxr-extension-settings?hl=ja",
@@ -75491,6 +75512,27 @@
       "path": "articles/2026-11-06-author-asia-stocks-crumble-after-ai-rout-hits-us-markets.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Asia-Pacific ends 2026 on high cyber alert",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "中国の決済企業への攻撃内容は記事内でもCaixin報道に基づく伝聞として記述されている。記事から参照されるCaixinのリンクは今回404となり、報道の詳細を一次資料で照合できなかった。記事はソフトウェアの脆弱性が関与したか、使用されたAIツールが何かは不明としている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400254714786169"
+      ],
+      "fetched_at": "2026-12-28T16:30:59.466294+00:00",
+      "path": "articles/2026-12-27-author-asia-pacific-ends-2026-on-high-cyber-alert.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -78970,6 +79012,27 @@
       ]
     },
     {
+      "name": "CVE-2026-158844：GROWIの認可不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158844",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE公式レコードには修正版の記載がなく、投稿にある8.0.12への更新案内と悪用が疑われる事例の報告は、このレコード単独では確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137477530810540515"
+      ],
+      "fetched_at": "2026-12-28T16:28:53.745813+00:00",
+      "path": "articles/2026-12-28-author-cve-2026-158844-growi-7cabb3d6c2.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CVE-2026-158846：Sleipnir Mobile for iPhone / iPad のUI偽装脆弱性",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158846",
@@ -79721,6 +79784,27 @@
       "path": "articles/2026-12-14-author-charaspowerai-builds-a-christmas-short-with-firefly-boards-and-seedance-2.5.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Charlie Kaufman: Screenwriters’ Lecture",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/charlie-kaufman-screenwriters-lecture/",
+      "published": "2011-09-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「その人物だけが気にする小さなことを探す」という具体的な手順は、確認した講演記事では裏付けられない。記事で確認できるのは、自分の声を探して真正な形で自分を表現するという助言。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:48:01.508006+00:00",
+      "path": "articles/2011-09-30-author-charlie-kaufman-screenwriters-lecture.md",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -83458,6 +83542,27 @@
       "path": "articles/2026-12-18-author-cytonucs-hierarchical-instance-segmentation-in-2d-and-3d-with-stardist-guided-ma.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Céline Sciamma による脚本の「望む場面」と「必要な場面」の整理",
+      "genre": "article",
+      "url": "https://www.bafta.org/media-centre/press-releases/screenwriters-lecture-series-2019-celine-sciamma-2/",
+      "published": "2019-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は独立検証していない。記載した方法と考え方は講演者本人の説明に基づく。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:14.460428+00:00",
+      "path": "articles/2019-12-03-author-c-line-sciamma.md",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -87879,6 +87984,27 @@
       ],
       "fetched_at": "2026-12-25T06:01:10.692337+00:00",
       "path": "articles/2026-08-17-author-frozen-memory-is-not-enough-rethinking-external-memory-as-extraction.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
+      "name": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2305.05176",
+      "published": "2023-05-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はCopilot Fusionや複数モデルの動的編成と結び付けて紹介しているが、この対象論文はFrugalGPTのLLM cascadeに関する研究であり、Copilot Fusionの仕様や実装を裏付ける資料ではない。最大98%のコスト削減等は論文著者の実験報告で、利用環境一般での再現を示すものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/htGGOtRE3586939/status/2130605477117788641"
+      ],
+      "fetched_at": "2026-12-28T16:27:22.838298+00:00",
+      "path": "articles/2023-05-09-author-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-improving-per.md",
       "purposes": [
         "language"
       ]
@@ -92593,6 +92719,27 @@
       ]
     },
     {
+      "name": "Hossein Amini：Screenwriters’ Lecture",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/hossein-amini-screenwriters-lecture/",
+      "published": "2013-09-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が紹介する「聞かせる音・反応・説明台詞の順で設計する」という具体的手順は、確認したBAFTA記事では確認できない。記事が紹介するAminiの考えと実践例の有効性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:28.466048+00:00",
+      "path": "articles/2013-09-25-author-hossein-amini-screenwriters-lecture.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "Houdiniで3Dマンデルブロ-マンデルバルブ",
       "genre": "article",
       "url": "https://qiita.com/jyouryuusui/items/94272d7b6e204a9e98c5",
@@ -96637,6 +96784,25 @@
       ]
     },
     {
+      "name": "JVNVU#91629745: GROWIにおける権限チェックの欠如の脆弱性",
+      "genre": "article",
+      "url": "https://jvn.jp/en/vu/JVNVU91629745/index.html",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137477530810540515"
+      ],
+      "fetched_at": "2026-12-28T16:29:40+00:00",
+      "path": "articles/2026-12-28-author-jvnvu-91629745-growi.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "JabRefのISO 690著者フォーマッターで名前・団体名が崩れる問題と修正",
       "genre": "article",
       "url": "https://github.com/JabRef/jabref/issues/17782",
@@ -97126,6 +97292,27 @@
       ],
       "fetched_at": "2026-12-27T10:15:53.824550+00:00",
       "path": "articles/2026-12-11-author-karman-co-series-b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Kenneth Lonergan: Screenwriters’ Lecture",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/kenneth-lonergan-screenwriters-lecture/",
+      "published": "2016-10-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は助言の考え方を紹介するもので、具体的な手順や有効性の検証は示していない。元投稿にある「今守りたいもの、知られたくないこと」という問いかけは、この記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:39.234777+00:00",
+      "path": "articles/2016-10-07-author-kenneth-lonergan-screenwriters-lecture.md",
       "purposes": [
         "unclassified"
       ]
@@ -103849,6 +104036,25 @@
       ]
     },
     {
+      "name": "Nancy Meyers: Screenwriters’ Lecture",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/nancy-meyers-screenwriters-lecture/",
+      "published": "2015-09-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:48:16+00:00",
+      "path": "articles/2015-09-28-author-nancy-meyers-screenwriters-lecture.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "Nano Banana 3 brings precise creative control to your images",
       "genre": "article",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
@@ -108389,6 +108595,27 @@
       ]
     },
     {
+      "name": "Prompt, Context, Harness & Loop Engineering",
+      "genre": "article",
+      "url": "https://x.com/_avichawla/status/2124453031559491672",
+      "published": "2026-07-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "内容は著者による解説・提案。各手法の実用性や再現性を独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/naka_1717/status/2125499929103634830"
+      ],
+      "fetched_at": "2026-12-28T16:49:01.496239+00:00",
+      "path": "articles/2026-07-03-author-prompt-context-harness-loop-engineering.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30937",
@@ -110781,6 +111008,27 @@
       ]
     },
     {
+      "name": "RouteLLM: Learning to Route LLMs with Preference Data",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2406.18665",
+      "published": "2024-06-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の費用削減・応答品質に関する結果は著者らが評価したベンチマーク上の報告であり、ここでは独立再現していない。実運用での効果は利用モデルや条件に依存する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/htGGOtRE3586939/status/2130605477117788641"
+      ],
+      "fetched_at": "2026-12-28T16:27:23.047488+00:00",
+      "path": "articles/2024-06-26-author-routellm-learning-to-route-llms-with-preference-data.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "RubyMineからClaude Codeが快適に使えるようになっていた — ACPという仕組みのおかげ",
       "genre": "article",
       "url": "https://zenn.dev/masaki_murano/articles/c18a4e366abe80",
@@ -110864,6 +111112,27 @@
       "path": "articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Running Cohere Transcribe 2.0 at 137× on a Laptop NPU, 115× on Zen 5, and 742× on an RTX 5090 (With Zero Word Loss)",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/Abdelkareem/running-cohere-transcribe-20-at-137-on-a-laptop-np",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理速度、トークン一致、精度に関する数値は著者が記事内で報告した結果で、独立検証は未確認。記事の手順・技術説明と著者のベンチマーク主張を区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130605135139065974"
+      ],
+      "fetched_at": "2026-12-28T16:22:54.981323+00:00",
+      "path": "articles/2026-12-08-author-running-cohere-transcribe-2.0-at-137-on-a-laptop-npu-115-on-zen-5-and-742-on-an.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -111641,6 +111910,27 @@
       ]
     },
     {
+      "name": "Samsung取引先への攻撃を起点とする個人情報流出の経路と調査状況",
+      "genre": "article",
+      "url": "https://www.khan.co.kr/en/article/202612271759017",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAI翻訳版。個人情報保護委員会の調査は継続中で、流出の全容やSamsungの安全管理義務への適合性は確定していない。記事は委員会資料を議員事務所が取得した情報に基づいている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137481933806330110"
+      ],
+      "fetched_at": "2026-12-28T16:35:07.439436+00:00",
+      "path": "articles/2026-12-27-author-samsung.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Saranagati teaser: ISKCON founder’s life to be presented on screen in a hybrid AI format",
       "genre": "article",
       "url": "https://indianexpress.com/article/entertainment/saranagati-teaser-film-on-iskcon-founder-swami-prabhupada-life-hybrid-ai-format-10957673/",
@@ -111935,6 +112225,27 @@
       ]
     },
     {
+      "name": "Screenwriters’ Lecture: Brian Helgeland",
+      "genre": "article",
+      "url": "https://www.bafta.org/media-centre/press-releases/screenwriters-lecture-brian-helgeland/",
+      "published": "2012-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事の講演記録に手順と例が記載されていることを確認したが、実用性・再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:11.193210+00:00",
+      "path": "articles/2012-10-26-author-screenwriters-lecture-brian-helgeland.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "Scriptnotes 269 transcript: Mystery Vs. Confusion",
       "genre": "article",
       "url": "https://johnaugust.com/2016/scriptnotes-ep-269-mystery-vs-confusion-transcript",
@@ -112128,6 +112439,25 @@
       ],
       "fetched_at": "2026-12-22T19:36:35.786466+00:00",
       "path": "articles/2019-07-19-author-scriptnotes-ep-408-rolling-dice-transcript.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
+      "name": "Scriptnotes, Ep 446: Back to Basics, Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2020/scriptnotes-ep-446-back-to-basics-transcript",
+      "published": "2020-04-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:47.790015+00:00",
+      "path": "articles/2020-04-21-author-scriptnotes-ep-446-back-to-basics-transcript.md",
       "purposes": [
         "writing"
       ]
@@ -118745,6 +119075,27 @@
       ]
     },
     {
+      "name": "Vodafoneの英国顧客情報への不正アクセスを報じた記事",
+      "genre": "article",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "銀行口座番号、sort code、一部のカード情報などの詳細は、記事によるとRedditで共有された顧客向け通知に記載された内容です。今回確認したVodafone公式ページは不正利用防止案内であり、この事案の詳細やデータ項目を独立に確認できる公式発表ではありません。記事は侵入経路や顧客データの持ち出し有無も未公表としています。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400076758831376"
+      ],
+      "fetched_at": "2026-12-28T16:39:56.391107+00:00",
+      "path": "articles/2026-12-27-author-vodafone.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2506.04225",
@@ -123816,6 +124167,27 @@
       ]
     },
     {
+      "name": "イオンのネットスーパーで注文できず　不正アクセスで障害、復旧未定",
+      "genre": "article",
+      "url": "https://www.asahi.com/articles/ASVDX23Q8VDXULFA00ZM.html?iref=ogimage_rek",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は有料公開で、今回確認できた本文は冒頭部分に限られる。会員情報への影響などの詳細は、入力に含まれた投稿本文の記述であり、今回開いた記事ページでは確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137481933806330110"
+      ],
+      "fetched_at": "2026-12-28T16:34:41.438117+00:00",
+      "path": "articles/2026-12-28-author-907e7cdb-a22ef2b1f6.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "イラストからの3Dキャラクター制作で、参照資料を準備する手順",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2136080711828508833",
@@ -126055,6 +126427,27 @@
       ]
     },
     {
+      "name": "中国の決済関連企業を狙ったAI利用サイバー攻撃の報道",
+      "genre": "article",
+      "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は攻撃件数、被害額、侵入手口、各社の注意喚起をCaixinの報道に帰属させている。今回確認できたのはBusiness Standardの記事本文であり、Caixinの元報道や各社・当局の発表による独立確認はできていない。被害企業名や悪用された具体的な製品・脆弱性、AIツールの詳細も記事には示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400254714786169"
+      ],
+      "fetched_at": "2026-12-28T16:31:32.376281+00:00",
+      "path": "articles/2026-12-27-author-ai-cd74166c1c281964.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "中国チームのCD-SAXS X線検査システムに関する報道",
       "genre": "article",
       "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
@@ -126344,6 +126737,27 @@
       "purposes": [
         "web-ui",
         "documents"
+      ]
+    },
+    {
+      "name": "从一人剧组到院线长片：AI视频重新定义“拍电影”｜年终特稿",
+      "genre": "article",
+      "url": "https://www.chinastarmarket.cn/detail/2572653",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPT-6.3 Astraの制作工程は記事中の説明であり、手順の詳細や独立した動作検証は確認できていない。記事が述べるモデルの性能・業界動向も、記事の報道内容として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:13.667208+00:00",
+      "path": "articles/2026-12-25-author-ai-b2f60c7018e2969d.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -128313,6 +128727,27 @@
       ],
       "fetched_at": "2026-12-26T09:43:05.232473+00:00",
       "path": "articles/2026-11-21-author-1-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "微短剧冬季点评会：题材跨度拉大，AI剧与真人剧同步做深",
+      "genre": "article",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34797530",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作方法とAIの効果は記事中の監督・制作者による説明で、独立検証や再現性は確認されていない。記事は「AIが実現した」とする効果を報告しているが、使用ツールや具体的な操作手順は記載していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137430348514697568"
+      ],
+      "fetched_at": "2026-12-28T16:47:04.470637+00:00",
+      "path": "articles/2026-12-27-author-ai-ad6d1cb059ea2056.md",
       "purposes": [
         "unclassified"
       ]
@@ -191141,6 +191576,28 @@
       ]
     },
     {
+      "name": "Introducing ShellBench, the benchmark for real-world tasks",
+      "genre": "eval",
+      "url": "https://openclaw.ai/blog/shellbench",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された成功率と費用は記事が報告する評価結果・推定値であり、一般的な実利用性能や現在のAPI料金を示すものではない。費用推定は評価時のトークン使用量と研究時点の価格に基づき、採点費用を除外している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125500406596071610"
+      ],
+      "fetched_at": "2026-12-28T16:45:20.050264+00:00",
+      "path": "articles/2026-11-24-author-introducing-shellbench-the-benchmark-for-real-world-tasks.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
       "name": "Kotoba音声モデルの性能を「グッドアンサー」で比較した投稿",
       "genre": "eval",
       "url": "https://x.com/hirok10ka/status/2123665461619605855",
@@ -200737,6 +201194,40 @@
       ]
     },
     {
+      "name": "robcarver17/reports — 先物トレーダー向けレポートと診断資料",
+      "genre": "finance-quant",
+      "url": "https://github.com/robcarver17/reports",
+      "repo": "robcarver17/reports",
+      "license": "unknown",
+      "stars": 75,
+      "language": "unknown",
+      "created": "2021-10-04",
+      "updated": "2026-12-25",
+      "forks": 21,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 66,
+      "size_kb": 612707,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある口座曲線の成績、ポジション数、リスク比率、証拠金比率、小口資金の品目数などの具体的な数値は、確認したリポジトリ概要とREADMEだけでは照合できていない。投稿者の説明として扱い、独立検証済みの実績とはみなさない。READMEにはリポジトリ名以外の依存関係・実行条件の記載を確認できず、ライセンスも確認できないため、再利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_zheergen/status/2137564245269344654"
+      ],
+      "fetched_at": "2026-12-28T16:43:09Z",
+      "path": "entries/finance-quant/robcarver17-reports.md",
+      "summary": "先物トレーダー向けの自動生成レポートと診断資料を公開。公式リポジトリには口座曲線、取引コスト、流動性、銘柄別リスク、最低資金、損益、取引記録などの項目が掲載されている。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "IFVG Ultimate+",
       "genre": "finance-quant",
       "url": "https://github.com/cantolab/IFVG-Ultimate-Dodgy",
@@ -202402,6 +202893,40 @@
       ]
     },
     {
+      "name": "Squeeze Pro TradingView Versions",
+      "genre": "finance-quant",
+      "url": "https://github.com/SailleshPawar/squeeze-pro-tradingview-versions",
+      "repo": "SailleshPawar/squeeze-pro-tradingview-versions",
+      "license": "unknown",
+      "stars": 6,
+      "language": "unknown",
+      "created": "2026-03-21",
+      "updated": "2026-03-21",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は15種類の指標を紹介していますが、このリポジトリのREADMEに記載されているのはスクイーズ関連のPineファイル3点とノート1点です。元投稿の他の機能はこのリポジトリの内容として確認できません。READMEは独自の再現コードと説明しており、正確なプロプライエタリ移植ではないとしています。ライセンスは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_zheergen/status/2137502947429040315"
+      ],
+      "fetched_at": "2026-12-28T16:48:34.094002+00:00",
+      "path": "entries/finance-quant/sailleshpawar-squeeze-pro-tradingview-versions.md",
+      "summary": "READMEには、スクイーズ表示用の下部パネル指標、ライブ取引セッションを参考にした価格チャート用オーバーレイ、クラシックな単一状態のTTM Squeeze風指標が挙げられています。オーバーレイには8/21/34 EMA、2 ATR/3 ATRのコンテキストバンド、LONG READY・SHORT READY・WAIT",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Standard Deviation + Vol-Scaled Reclaim Engine",
       "genre": "finance-quant",
       "url": "https://github.com/NQ-stats-MX/standard-deviation-and-vol-scaled-engine",
@@ -202504,6 +203029,40 @@
       "purposes": [
         "finance-quant",
         "integration"
+      ]
+    },
+    {
+      "name": "AlblanzTrading indicators for MetaTrader 5 and TradingView",
+      "genre": "finance-quant",
+      "url": "https://github.com/AlblanzA/alblanztrading-indicators",
+      "repo": "AlblanzA/alblanztrading-indicators",
+      "license": "unknown",
+      "stars": 4,
+      "language": "unknown",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 39,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではTradingViewスクリプトの説明を確認できるが、指標の有効性や収益性を示す独立検証は確認していない。MT5製品のソースコードはこのリポジトリに含まれず、README記載の価格・デモ条件は各製品ページでの現状を確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_zheergen/status/2137564245269344654"
+      ],
+      "fetched_at": "2026-12-28T16:41:23.196811+00:00",
+      "path": "entries/finance-quant/alblanza-alblanztrading-indicators.md",
+      "summary": "READMEには、TradingView向けのPine Script v6として、ADRレンジ、セッション、Fair Value Gaps、マーケット構造、ポジションサイズ計算、ハーモニックパターン、相関、季節性などのスクリプトが掲載されています。作者の説明では、確定足のみを使い、確定済みシグナルはリペイントしないとさ",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -282961,6 +283520,40 @@
       ]
     },
     {
+      "name": "QMK Firmware",
+      "genre": "other",
+      "url": "https://github.com/qmk/qmk_firmware",
+      "repo": "qmk/qmk_firmware",
+      "license": "GPL-2.0",
+      "stars": 20893,
+      "language": "C",
+      "created": "2014-12-08",
+      "updated": "2026-12-26",
+      "forks": 44448,
+      "open_issues": 599,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 50,
+      "size_kb": 551527,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125499734248853900"
+      ],
+      "fetched_at": "2026-12-28T16:44:38.382618+00:00",
+      "path": "entries/other/qmk-qmk_firmware.md",
+      "summary": "Atmel AVRおよびARMコントローラー向けのキーボードファームウェアを提供します。READMEにはPlanck、Preonic、ErgoDox EZ、Clueboard、Cluepad、Atreus、およびコミュニティ対応の多数のキーボードが記載されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Filament",
       "genre": "other",
       "url": "https://github.com/google/filament",
@@ -306819,6 +307412,40 @@
       ]
     },
     {
+      "name": "ascii-image-converter",
+      "genre": "other",
+      "url": "https://github.com/TheZoraiz/ascii-image-converter",
+      "repo": "TheZoraiz/ascii-image-converter",
+      "license": "Apache-2.0",
+      "stars": 3625,
+      "language": "Go",
+      "created": "2021-05-11",
+      "updated": "2024-04-14",
+      "forks": 197,
+      "open_issues": 23,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 32447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに依存パッケージ一覧は含まれていないため、追加依存関係は不明。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137028971581804583"
+      ],
+      "fetched_at": "2026-12-28T16:33:29.385261+00:00",
+      "path": "entries/other/thezoraiz-ascii-image-converter.md",
+      "summary": "画像をコンソール上のASCIIアートまたは点字アートに変換する。README記載の入力形式はJPEG/JPG、PNG、BMP、WEBP、TIFF/TIF、GIF。色表示、幅・高さの指定、文字マップの指定、点字用のしきい値やディザリングにも対応すると説明されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ManiSkill 3",
       "genre": "other",
       "url": "https://github.com/mani-skill/ManiSkill",
@@ -308612,6 +309239,40 @@
         "documents",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "Goxel",
+      "genre": "other",
+      "url": "https://github.com/guillaumechereau/goxel",
+      "repo": "guillaumechereau/goxel",
+      "license": "GPL-3.0",
+      "stars": 3296,
+      "language": "C++",
+      "created": "2015-10-05",
+      "updated": "2026-07-26",
+      "forks": 291,
+      "open_issues": 133,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 54204,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137028971581804583"
+      ],
+      "fetched_at": "2026-12-28T16:33:17.487653+00:00",
+      "path": "entries/other/guillaumechereau-goxel.md",
+      "summary": "キューブで構成される3D画像を作成できます。READMEにはレイヤー、Marching Cubeレンダリング、プロシージャルレンダリング、レイトレーシング、OBJ・PYL・PNG・MagicaVoxel・Qubicle形式へのエクスポートが挙げられています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -334178,6 +334839,41 @@
       ]
     },
     {
+      "name": "AgentSkillsHub",
+      "genre": "other",
+      "url": "https://github.com/zhuyansen/agent-skills-hub",
+      "repo": "zhuyansen/agent-skills-hub",
+      "license": "MIT",
+      "stars": 539,
+      "language": "HTML",
+      "created": "2026-03-06",
+      "updated": "2026-12-28",
+      "forks": 58,
+      "open_issues": 78,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 165627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "267,000+件の掲載、8時間ごとの更新、評価・セキュリティ判定の品質はREADME上の説明であり、この確認では独立検証していない。投稿にある文章作成スキルの比較結果も未検証。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GoSailGlobal/status/2125489775650246691"
+      ],
+      "fetched_at": "2026-12-28T16:38:12.253815+00:00",
+      "path": "entries/other/zhuyansen-agent-skills-hub.md",
+      "summary": "READMEによると、GitHub上のClaude Skills、MCPサーバー、Codex Skills、AIエージェントツール等を収集・分類し、品質スコア、比較機能、用途別ページ、検索、APIで探せるディレクトリを提供する。READMEは8時間ごとの自動更新も説明している。これらの掲載規模や評価品質は独立確認してい",
+      "purposes": [
+        "coding-agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "FreeSubsCheck",
       "genre": "other",
       "url": "https://github.com/kooker/FreeSubsCheck",
@@ -342477,6 +343173,40 @@
       "summary": "3Dラリーゲーム。内蔵トラックエディターでトラックを作成・変更し、保存後にゲーム内でテストできる。READMEは3.3の内容として232トラック、40のsceneries、33車両を記載。マルチプレイと画面分割は最大6人で、公式サーバーはない。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Leed",
+      "genre": "other",
+      "url": "https://github.com/LeedRSS/Leed",
+      "repo": "LeedRSS/Leed",
+      "license": "unknown",
+      "stars": 239,
+      "language": "PHP",
+      "created": "2013-03-15",
+      "updated": "2026-12-11",
+      "forks": 40,
+      "open_issues": 33,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 3114,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはCVE-2026-160697や修正版1.16.1に触れておらず、この脆弱性情報や現行版での状態はREADMEから確認できません。READMEにはApache推奨、PHP対応版、MySQLが前提とありますが、Nginx等は未テストとの記載です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137477530810540515"
+      ],
+      "fetched_at": "2026-12-28T16:29:46.871257+00:00",
+      "path": "entries/other/leedrss-leed.md",
+      "summary": "自己ホストしてRSS/Atomフィードを購読する軽量リーダー。OPMLのインポート・エクスポートに対応するとREADMEに記載されています。フィード処理はcronでバックグラウンド実行できます。これらはREADMEの説明であり、独立した動作確認はしていません。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -353738,6 +354468,40 @@
       ]
     },
     {
+      "name": "Geode Server",
+      "genre": "other",
+      "url": "https://github.com/geode-sdk/server",
+      "repo": "geode-sdk/server",
+      "license": "BSL-1.0",
+      "stars": 33,
+      "language": "Rust",
+      "created": "2024-01-02",
+      "updated": "2026-12-28",
+      "forks": 17,
+      "open_issues": 6,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2131,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文はGROWIとLeedの脆弱性ニュースで、このリポジトリの説明ではありません。投稿とリポジトリの関連性は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137477530810540515"
+      ],
+      "fetched_at": "2026-12-28T16:30:09.783359+00:00",
+      "path": "entries/other/geode-sdk-server.md",
+      "summary": "Geode SDKがmod情報を取得するGeode Index APIのサーバーです。READMEにはAPIドキュメントとOpenAPI仕様へのリンクがあります。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "AstrobotanyJS",
       "genre": "other",
       "url": "https://github.com/AdamJSturrock/AstrobotanyJS",
@@ -364681,6 +365445,33 @@
       ]
     },
     {
+      "name": "Cohere Transcribe 2.0 Nano — Outlier-Aware & Asymmetric GGUFs",
+      "genre": "other",
+      "url": "https://huggingface.co/Abdelkareem/cohere-transcribe-2.0-nano-gguf",
+      "model": "Abdelkareem/cohere-transcribe-2.0-nano-gguf",
+      "license": "apache-2.0",
+      "downloads": 842,
+      "likes": 0,
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値は配布者が特定環境・10.02秒のテスト音声で報告した値で、独立検証は未確認。Hex 3.7.0では記載のテンソル形式を読み込めないと配布者が説明している。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130605135139065974"
+      ],
+      "fetched_at": "2026-12-28T16:23:40Z",
+      "path": "models/other/abdelkareem-cohere-transcribe-2.0-nano-gguf.md",
+      "summary": "Cohere Transcribe 2.0 Nanoを基にした、transcribe.cpp向けの混合精度GGUF。配布ページには、エンコーダーをBF16に保ちデコーダーをQ4_K_Mにした830 MB版と、指定された外れ値テンソルをBF16にした367 MB版の2ファイルが掲載されている。配布者は両版の速度とgree",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Comfy Tatami",
       "genre": "other",
       "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
@@ -367696,6 +368487,32 @@
       "summary": "READMEでは、480×270のピクセル画面を4倍整数拡大し、6レイヤー構成のブラウザー向けリアルタイム照明・影ラボを提供すると説明している。5種類の表示モード、レイヤー別の表示切替、提灯のマウス操作、ディザスライダーの操作を挙げている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Minico M2.1 (1.7B)",
+      "genre": "other",
+      "url": "https://huggingface.co/Mincofficial/Minico-M2.1-1.7B",
+      "model": "Mincofficial/Minico-M2.1-1.7B",
+      "license": "other",
+      "downloads": 82,
+      "likes": 15,
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137517807877111852"
+      ],
+      "fetched_at": "2026-12-28T16:25:44Z",
+      "path": "models/other/mincofficial-minico-m2.1-1.7b.md",
+      "summary": "Minico M2.1は、推論時の思考量をlow、medium（既定）、highから指定できる1.7Bモデル。作者の説明では、思考中にトークン数を自己推定し、設定に応じて回答をまとめるよう学習されている。Hugging FaceのモデルカードにはTransformersでの利用例と、GGUF、Apple silicon",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -372673,6 +373490,41 @@
         "web-ui",
         "image-gen",
         "rag"
+      ]
+    },
+    {
+      "name": "MidJourney Styles and Keywords Reference",
+      "genre": "prompt-design",
+      "url": "https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference",
+      "repo": "willwulfken/MidJourney-Styles-and-Keywords-Reference",
+      "license": "unknown",
+      "stars": 12357,
+      "language": "unknown",
+      "created": "2022-07-03",
+      "updated": "2025-04-11",
+      "forks": 1598,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24044518,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137028971581804583"
+      ],
+      "fetched_at": "2026-12-28T16:32:22.177295+00:00",
+      "path": "entries/prompt-design/willwulfken-midjourney-styles-and-keywords-reference.md",
+      "summary": "Midjourneyのスタイルやキーワードを、色、テーマ、デザイン様式、デジタル表現、アーティスト、画材などの分類から参照できる。READMEから各スタイル別ページへ移動できる。",
+      "purposes": [
+        "prompting",
+        "web-ui"
       ]
     },
     {
@@ -415624,6 +416476,32 @@
       "summary": "MiniMax H3用のLoRAで、動画内で指定した人物、動物、物体、ロープ、煙、粉じん、火花、雪などの除去を想定する。配布ページの例ではマスクを描かず、文章で対象を指定する。生成結果の背景はモデルが補完したもので、実際の背景とは限らない。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "H3-VAE-MT",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/lovartai/H3-VAE-MT",
+      "model": "lovartai/H3-VAE-MT",
+      "license": "other",
+      "downloads": 0,
+      "likes": 94,
+      "created": "2026-11-20",
+      "updated": "2026-12-19",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/toyxyz3/status/2125498033140122082"
+      ],
+      "fetched_at": "2026-12-28T16:42:44Z",
+      "path": "models/video-gen/lovartai-h3-vae-mt.md",
+      "summary": "MiniMax-H3を基にした動画・音声VAEです。モデルカードによると、元のlatent空間とモデルインターフェースとの互換性を保つため、エンコーダーを固定し、デコーダーとその入力射影をファインチューニングしています。",
+      "purposes": [
+        "video-gen",
+        "training"
       ]
     },
     {
