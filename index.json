@@ -1,5 +1,5 @@
 {
-  "count": 13582,
+  "count": 13606,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47936,6 +47936,41 @@
       ]
     },
     {
+      "name": "Habitat-Lab",
+      "genre": "agent-framework",
+      "url": "https://github.com/facebookresearch/habitat-lab",
+      "repo": "facebookresearch/habitat-lab",
+      "license": "MIT",
+      "stars": 3217,
+      "language": "Python",
+      "created": "2019-02-04",
+      "updated": "2026-05-07",
+      "forks": 694,
+      "open_issues": 390,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 284318,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、v0.3.4より後はMeta内部チームによる公式の積極的な開発・保守を終了。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137345288264176101"
+      ],
+      "fetched_at": "2026-12-28T13:18:36.143561+00:00",
+      "path": "entries/agent-framework/facebookresearch-habitat-lab.md",
+      "summary": "屋内環境でのembodied AIタスクを定義し、エージェントを構成して学習・評価するための高水準ライブラリ。READMEではナビゲーション、物体の再配置、指示追従、質問応答、人間追従などのタスク例を挙げている。人がシミュレーターと対話し、データ収集や学習済みエージェントとの対話を行う枠組みも提供すると説明されている。",
+      "purposes": [
+        "agent-framework",
+        "development"
+      ]
+    },
+    {
       "name": "RSL-RL",
       "genre": "agent-framework",
       "url": "https://github.com/leggedrobotics/rsl_rl",
@@ -52730,6 +52765,40 @@
       "purposes": [
         "agent-framework",
         "web-ui"
+      ]
+    },
+    {
+      "name": "FishAgent",
+      "genre": "agent-framework",
+      "url": "https://github.com/chemmhi/FishAgent",
+      "repo": "chemmhi/FishAgent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各機能と運用上の効果はREADMEに記載された作者側の説明で、独立した動作確認は未実施です。README記載の環境要件はNode.js 24.12以上25未満、npm 11.6以上12未満、Docker Compose、Google Chrome正式版です。",
+      "stars": 800,
+      "forks": 267,
+      "open_issues": 1,
+      "size_kb": 64794,
+      "language": "TypeScript",
+      "created": "2026-09-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130641467597295961"
+      ],
+      "fetched_at": "2026-12-28T13:00:12.160773+00:00",
+      "path": "entries/agent-framework/chemmhi-fishagent.md",
+      "summary": "公式READMEによると、閑魚の買い手との会話、商品情報、注文情報などを使うAI客服Agent、商品文案のAI最適化、Workspaceでの運営支援、複数アカウント管理、注文管理と自動納品をまとめた自ホスト型プラットフォームです。自動納品はテキスト、カードキー、画像、外部APIに対応すると説明されています。これらはRE",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -68889,6 +68958,27 @@
       "path": "articles/2026-12-14-author-a-potent-lariat-peptide-that-selectively-inhibits-the-sars-cov-2-papain-like-pro.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "A US-China Net Assessment in AI Compute",
+      "genre": "article",
+      "url": "https://techstatecraft.org/compute/",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者らによる推計・将来シナリオで、独立した実測値ではない。記事自身が、AI向けデータセンター容量の推定困難さや、2026年の建設見通しなどを主な限界として挙げている。結論の妥当性は読者が方法と前提を踏まえて評価する必要がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130652853132042253"
+      ],
+      "fetched_at": "2026-12-28T13:17:28.416718+00:00",
+      "path": "articles/2026-12-03-author-a-us-china-net-assessment-in-ai-compute.md",
+      "purposes": [
+        "policy"
       ]
     },
     {
@@ -88498,6 +88588,28 @@
       ]
     },
     {
+      "name": "Gemini 4 Neon Agent Engineering: Build Your Own AI Development Team. Full Course",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120277236112670720",
+      "published": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内で紹介される機能・アカウント条件・手順の実用性と再現性は独立に確認していない。利用可能なモデルや機能はアカウント・プラン等に依存すると記事に記載されている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aethertrace_/status/2130664472062607716"
+      ],
+      "fetched_at": "2026-12-28T12:49:27.939833+00:00",
+      "path": "articles/2026-11-28-author-gemini-4-neon-agent-engineering-build-your-own-ai-development-team.-full-course.md",
+      "purposes": [
+        "agent",
+        "assistant"
+      ]
+    },
+    {
       "name": "Gemini 4 NeonによるSwiftコード削減の報告",
       "genre": "article",
       "url": "https://x.com/nft_chen/status/2128875537464717441",
@@ -89326,6 +89438,28 @@
       "purposes": [
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Google AI ProのColab GPUと「工場長Skill」で3D空撮動画を作る手順・事例",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/b7f7a3eef22801df",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のGPU利用枠、消費量、制作結果は著者の記述。Googleの現行公式条件および第三者環境での動作・再現性はこの記事の確認範囲では未検証。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130652493659156654"
+      ],
+      "fetched_at": "2026-12-28T13:04:44.369264+00:00",
+      "path": "articles/2026-12-03-author-google-ai-pro-colab-gpu-skill-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
@@ -110432,6 +110566,27 @@
       ]
     },
     {
+      "name": "Sarvam says its 105B open model now runs offline on one 96 GB GPU",
+      "genre": "article",
+      "url": "https://maccus.fr/en/sarvam-105b-single-gpu/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・ベンチマーク値はSarvam自身の測定として記事に記載されている。記事公開時点ではvLLMの修正が未統合とされるが、Sarvamの後日の公式発表ではvLLM 0.33.0での対応を説明しているため、記事中の統合状況は公開時点の情報として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125443145026412741"
+      ],
+      "fetched_at": "2026-12-28T13:16:13.131218+00:00",
+      "path": "articles/2026-11-23-author-sarvam-says-its-105b-open-model-now-runs-offline-on-one-96-gb-gpu.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Scaling Git at OpenAI",
       "genre": "article",
       "url": "https://openai.com/index/scaling-git-at-openai/",
@@ -127944,6 +128099,28 @@
       "purposes": [
         "video-gen",
         "writing"
+      ]
+    },
+    {
+      "name": "法令チェックシートをAIのインタビューで作る「Kurage 法令チェックシートAI」を作りました｜ISO 27001・プライバシーマーク・HACCP",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-25-horei-check-sheet-ai-interview.html",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "法令項目の網羅性・現行法への適合性や、記事に記載された照合・データ取扱いの説明は独立確認していない。記事も完成したチェックシートを審査提出用の確定版ではなく、たたき台として使うよう説明している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2125430500651413532"
+      ],
+      "fetched_at": "2026-12-28T13:04:51.073647+00:00",
+      "path": "articles/2026-11-25-author-ai-kurage-ai-iso-27001-haccp.md",
+      "purposes": [
+        "security",
+        "policy"
       ]
     },
     {
@@ -172653,6 +172830,41 @@
       ]
     },
     {
+      "name": "小红书 Skill for Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/chang-zy/xiaohongshu-skill",
+      "repo": "chang-zy/xiaohongshu-skill",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-08-23",
+      "updated": "2026-10-04",
+      "archived": true,
+      "open_issues": 0,
+      "commit_cadence": "stale",
+      "size_kb": 338,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿紹介はClaude Code向けの導入コマンドを示すが、対象リポジトリのREADMEはCodexを主な利用環境として説明し、具体的な導入手順もCodex向け。READMEは他Agentとの互換性に触れるものの、Claude Codeでの導入手順を確認できない。 投稿の紹介はClaude Code向けだが、READMEはCodexを主な利用環境として説明し、他の互換Agentについては具体的な導入手順を示していない。Windows対応はREADMEで確認できない。READMEの一例では検索・詳細取得・画像取得・投稿画面入力を検証したと作者が記載する一方、公開ボタンの操作はその検証に含まれない。独立した実機検証ではない。",
+      "stars": 8,
+      "forks": 3,
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/LuckyVerse7/status/2130658950190346452"
+      ],
+      "fetched_at": "2026-12-28T13:18:29.751115+00:00",
+      "path": "entries/coding-agent/chang-zy-xiaohongshu-skill.md",
+      "summary": "READMEによると、Codexから小紅書の投稿検索、本文・画像・コメントの閲覧、アカウント調査、投稿内容の準備、画像・動画・長文の投稿画面入力、明示的な確認後の公開または下書き保存を行うブラウザー自動化Skill。日常的な「いいね」「收藏」、指定したコメントや返信の送信も記載されている。作者は、伝播効果を保証せず、ア",
+      "purposes": [
+        "coding-agent",
+        "automation"
+      ]
+    },
+    {
       "name": "Design Slop",
       "genre": "coding-agent",
       "url": "https://github.com/wpgaurav/design-slop",
@@ -181988,6 +182200,41 @@
       ]
     },
     {
+      "name": "FiftyOne",
+      "genre": "eval",
+      "url": "https://github.com/voxel51/fiftyone",
+      "repo": "voxel51/fiftyone",
+      "license": "Apache-2.0",
+      "stars": 11444,
+      "language": "TypeScript",
+      "created": "2020-04-22",
+      "updated": "2026-12-27",
+      "forks": 872,
+      "open_issues": 739,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 2425235,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137337737070186827"
+      ],
+      "fetched_at": "2026-12-28T13:19:04.983822+00:00",
+      "path": "entries/eval/voxel51-fiftyone.md",
+      "summary": "データの可視化とラベル付け、モデル評価を支援し、データとモデルの品質向上を目指すツール。これらは公式READMEに記載された機能説明であり、効果の独立検証はしていない。",
+      "purposes": [
+        "eval",
+        "data"
+      ]
+    },
+    {
       "name": "Prompt flow",
       "genre": "eval",
       "url": "https://github.com/microsoft/promptflow",
@@ -182507,6 +182754,43 @@
       "purposes": [
         "eval",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Argilla",
+      "genre": "eval",
+      "url": "https://github.com/argilla-io/argilla",
+      "repo": "argilla-io/argilla",
+      "license": "Apache-2.0",
+      "stars": 5252,
+      "language": "Python",
+      "created": "2021-04-28",
+      "updated": "2026-12-21",
+      "forks": 524,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 809279,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137337737070186827"
+      ],
+      "fetched_at": "2026-12-28T13:18:58.857095+00:00",
+      "path": "entries/eval/argilla-io-argilla.md",
+      "summary": "AIプロジェクトのデータセットを作成・管理する協業ツール。READMEでは、テキスト分類やNER、LLMのRAG・選好チューニング、マルチモーダルモデルなどのデータに対する人間のフィードバック収集、フィルター・AIフィードバック候補・セマンティック検索を使ったラベル付け、継続的な評価とモデル改善のワークフローを挙げてい",
+      "purposes": [
+        "eval",
+        "rag",
+        "training",
+        "language"
       ]
     },
     {
@@ -194971,6 +195255,40 @@
         "agent",
         "eval",
         "training"
+      ]
+    },
+    {
+      "name": "Indicator Go v2",
+      "genre": "finance-quant",
+      "url": "https://github.com/cinar/indicator",
+      "repo": "cinar/indicator",
+      "license": "AGPL-3.0",
+      "stars": 1960,
+      "language": "Go",
+      "created": "2021-06-11",
+      "updated": "2026-12-26",
+      "forks": 298,
+      "open_issues": 63,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 2752,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックテストは実取引の実績ではなく、流動性・約定遅延・市場インパクト・手数料・スリッページ等を反映しない場合があるとREADMEが説明している。戦略の収益性や実運用での成果は確認されていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130635572230140169"
+      ],
+      "fetched_at": "2026-12-28T12:58:29.159593+00:00",
+      "path": "entries/finance-quant/cinar-indicator.md",
+      "summary": "Go向けのテクニカル分析指標、戦略、バックテストのフレームワークを提供する。READMEにはMACD、KDJを含む80種類以上の指標が掲載され、指標・戦略は設定可能と説明されている。Go channelによるデータストリーム入出力に対応し、sliceとの変換ヘルパーも案内されている。",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -230422,6 +230740,30 @@
       ]
     },
     {
+      "name": "SRQuiz 性压抑指数自评问卷",
+      "genre": "link-service",
+      "url": "https://srquiz.com/zh",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは評価を無料と説明。簡易版と詳細版を掲載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式サイト自身が心理尺度に基づくと説明しているが、SRI全体の独立した妥当性検証は確認できていない。結果は自己理解向けで、診断には使えないと公式ページに記載。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125458961679724600"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/srquiz.com-srquiz.md",
+      "summary": "性に関する自己理解のためのセルフレポート評価。公式サイトは診断や治療の代替ではないと説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "SUN.io",
       "genre": "link-service",
       "url": "https://sun.io/",
@@ -249546,6 +249888,42 @@
       "summary": "READMEは、国家反诈AIをOpenAI互換の /v1/chat/completions と /v1/models を提供するプロキシとして説明し、SSEストリーミング、非ストリーミング応答、Authorizationヘッダーまたは環境変数による認証設定、Access TokenとRefresh Tokenの更新機能",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "EdgeRock",
+      "genre": "model-serving",
+      "url": "https://github.com/rockmatrix-ai/EdgeRock",
+      "repo": "rockmatrix-ai/EdgeRock",
+      "license": "Apache-2.0",
+      "stars": 1278,
+      "language": "Python",
+      "created": "2026-10-07",
+      "updated": "2026-12-27",
+      "forks": 59,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 31650,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値は作者側の報告で、独立検証は確認していません。量子化版などの精度・速度は元モデルのベンチマークから確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137373023816868132"
+      ],
+      "fetched_at": "2026-12-28T13:15:30.164751+00:00",
+      "path": "entries/model-serving/rockmatrix-ai-edgerock.md",
+      "summary": "READMEによると、EdgeRock-4Bはテキストと画像を入力として理解し、推論・コーディング・エージェント用途向けのテキストを生成するモデルです。READMEは、履歴を固定容量で保持する設計や、数学ベンチマーク、KVメモリ、推論スループットの結果も報告しています。これらの数値はリポジトリ側の説明です。",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "eval"
       ]
     },
     {
@@ -270552,6 +270930,40 @@
       ]
     },
     {
+      "name": "Plane",
+      "genre": "other",
+      "url": "https://github.com/makeplane/plane",
+      "repo": "makeplane/plane",
+      "license": "AGPL-3.0",
+      "stars": 64759,
+      "language": "TypeScript",
+      "created": "2022-11-19",
+      "updated": "2026-12-28",
+      "forks": 6843,
+      "open_issues": 1406,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 223974,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137489988577026487"
+      ],
+      "fetched_at": "2026-12-28T13:03:25.168200+00:00",
+      "path": "entries/other/makeplane-plane.md",
+      "summary": "課題の作成・管理、Cyclesによる進捗管理、Modulesによるプロジェクト分割、フィルターを使ったビューの作成・共有、Pagesでのアイデア整理、Analyticsによるデータの可視化をうたっています。これらの機能説明はREADMEの記載に基づきます。",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "TrendRadar",
       "genre": "other",
       "url": "https://github.com/sansan0/TrendRadar",
@@ -272727,6 +273139,40 @@
       "purposes": [
         "image-gen",
         "documents"
+      ]
+    },
+    {
+      "name": "ERPNext",
+      "genre": "other",
+      "url": "https://github.com/frappe/erpnext",
+      "repo": "frappe/erpnext",
+      "license": "GPL-3.0",
+      "stars": 42572,
+      "language": "Python",
+      "created": "2011-06-08",
+      "updated": "2026-12-28",
+      "forks": 13936,
+      "open_issues": 1744,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2217350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137506093479899398"
+      ],
+      "fetched_at": "2026-12-28T12:51:56.969233+00:00",
+      "path": "entries/other/frappe-erpnext.md",
+      "summary": "READMEでは、会計、在庫・受注管理、製造、資産管理、プロジェクト管理を備えるERPとして紹介されています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -282677,6 +283123,40 @@
       "summary": "READMEによると、Minecraft Java Editionのサバイバル、クリエイティブ、ハードコア、マルチプレイに対応し、既存ワールドを開ける。Horizon独自のmodシステム、シェーダーパック、専用サーバーも案内されている。HDR、コントローラー対応、動的ライトなどの機能もREADMEに記載されている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "DVC (Data Version Control)",
+      "genre": "other",
+      "url": "https://github.com/treeverse/dvc",
+      "repo": "treeverse/dvc",
+      "license": "Apache-2.0",
+      "stars": 16066,
+      "language": "Python",
+      "created": "2017-03-04",
+      "updated": "2026-12-25",
+      "forks": 1372,
+      "open_issues": 268,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 21050,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137337737070186827"
+      ],
+      "fetched_at": "2026-12-28T13:19:24.677368+00:00",
+      "path": "entries/other/treeverse-dvc.md",
+      "summary": "Gitリポジトリにデータやモデルのバージョン情報を置き、実体はキャッシュやクラウド等のリモートストレージで管理する。データ処理パイプラインを定義して変更の影響を受ける工程を実行し、実験結果を追跡・比較できる。VS Code拡張は実験追跡とデータ管理に対応するとREADMEに記載されている。",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -294901,6 +295381,41 @@
       ]
     },
     {
+      "name": "Baserow",
+      "genre": "other",
+      "url": "https://github.com/baserow/baserow",
+      "repo": "baserow/baserow",
+      "license": "unknown",
+      "stars": 6616,
+      "language": "Python",
+      "created": "2020-07-20",
+      "updated": "2026-12-28",
+      "forks": 813,
+      "open_issues": 1240,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 308766,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137506093479899398"
+      ],
+      "fetched_at": "2026-12-28T12:52:11.362477+00:00",
+      "path": "entries/other/baserow-baserow.md",
+      "summary": "公式READMEでは、共有データベース上でAIエージェント、オートメーション、アプリやポータル、ダッシュボードを構築できると説明されている。Cloud利用またはセルフホストに対応すると記載。",
+      "purposes": [
+        "agent",
+        "data"
+      ]
+    },
+    {
       "name": "FunClip",
       "genre": "other",
       "url": "https://github.com/modelscope/FunClip",
@@ -303640,6 +304155,41 @@
       ]
     },
     {
+      "name": "Distilabel",
+      "genre": "other",
+      "url": "https://github.com/argilla-io/distilabel",
+      "repo": "argilla-io/distilabel",
+      "license": "Apache-2.0",
+      "stars": 3503,
+      "language": "Python",
+      "created": "2023-10-16",
+      "updated": "2026-12-21",
+      "forks": 275,
+      "open_issues": 136,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 612420,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、当初の作者は別プロジェクトへ移り、コミュニティメンバーが次のリリースに向けて保守中。READMEはdevelopブランチを最新修正の参照先として案内している。品質向上、スケーラビリティ、耐障害性などはREADME上の説明であり、独立した実測は確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137337737070186827"
+      ],
+      "fetched_at": "2026-12-28T13:19:04.477487+00:00",
+      "path": "entries/other/argilla-io-distilabel.md",
+      "summary": "合成データの生成とAIフィードバックのためのパイプラインを構築できる。READMEは、分類・情報抽出などの予測NLPや、指示追従・対話生成・評価などの生成AI/LLM用途を挙げている。各種LLMプロバイダーとの統一API連携も説明されている。",
+      "purposes": [
+        "language",
+        "integration"
+      ]
+    },
+    {
       "name": "wBlock",
       "genre": "other",
       "url": "https://github.com/0xCUB3/wBlock",
@@ -303809,6 +304359,40 @@
       "summary": "公式 README は、章ごとのブループリント、人物や関係の章別状態、期限付き伏線を使い、各章に必要な情報を組み立てて長篇小説の執筆を支援すると説明しています。AI の草稿を原稿と比較して採用する版を作者が決める設計とも説明されています。これらは README に記載された機能・設計の説明です。",
       "purposes": [
         "writing"
+      ]
+    },
+    {
+      "name": "DataTrove",
+      "genre": "other",
+      "url": "https://github.com/huggingface/datatrove",
+      "repo": "huggingface/datatrove",
+      "license": "Apache-2.0",
+      "stars": 3484,
+      "language": "Python",
+      "created": "2023-06-14",
+      "updated": "2026-12-14",
+      "forks": 337,
+      "open_issues": 55,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 32,
+      "size_kb": 36419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137337737070186827"
+      ],
+      "fetched_at": "2026-12-28T13:18:46.234743+00:00",
+      "path": "entries/other/huggingface-datatrove.md",
+      "summary": "大規模なテキストデータを処理、フィルタリング、重複排除するPythonライブラリ。読み込み、抽出、フィルタ、統計、トークン処理、重複排除、書き出しなどの処理ブロックを組み合わせ、独自機能も追加できる。",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -306359,6 +306943,42 @@
       "purposes": [
         "graphics",
         "hardware"
+      ]
+    },
+    {
+      "name": "Lume Desktop",
+      "genre": "other",
+      "url": "https://github.com/HloongDev/Lumedesktop",
+      "repo": "HloongDev/Lumedesktop",
+      "license": "AGPL-3.0",
+      "stars": 2961,
+      "language": "C++",
+      "created": "2026-10-29",
+      "updated": "2026-12-27",
+      "forks": 217,
+      "open_issues": 247,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 38,
+      "size_kb": 160498,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開範囲は部分的なローカル機能ソースで、完全なクライアント、オンラインサービス、アカウント機能、会員機能、インストーラーは含まれない。README は展示画像が以前の版の参考用と説明しており、投稿にある機能一式や現行クライアントの動作はこの公開ソースから確認できない。個性化材質は Windows 11 25H2 以降のみ対応と記載。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2130646556143710405"
+      ],
+      "fetched_at": "2026-12-28T12:55:13.959631+00:00",
+      "path": "entries/other/hloongdev-lumedesktop.md",
+      "summary": "README によると、Dock・ランチャー・トップメニューバー、デスクトップアイコン整理、ウィンドウ吸着、カレンダー・ToDo・リマインダー、ローカル壁紙、画面キャプチャ編集などの機能モジュールの一部ソースを公開。単独ビルドや Windows アプリへの組み込みが可能と説明されています。",
+      "purposes": [
+        "productivity",
+        "hardware",
+        "system"
       ]
     },
     {
@@ -313094,6 +313714,42 @@
       "summary": "Orbitは、小さなタスクを時間を置いて繰り返し公開・実行するための実験的プラットフォーム。短期的には、文章に記憶を助ける仕組みを加える「mnemonic medium」を支援し、より一般的な間隔反復システムを目指す。Web上のAPIや埋め込みiframe、ローカルコンピューター上の各種サービスからタスクを取り込み、ス",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "RAVE: Realtime Audio Variational autoEncoder",
+      "genre": "other",
+      "url": "https://github.com/acids-ircam/RAVE",
+      "repo": "acids-ircam/RAVE",
+      "license": "unknown",
+      "stars": 1846,
+      "language": "Python",
+      "created": "2021-06-25",
+      "updated": "2026-12-16",
+      "forks": 228,
+      "open_issues": 11,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 77,
+      "size_kb": 11381,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはRAVE v2.4をbeta版とし、機能やAPIが安定版前に変更される可能性を明記しています。提供されたREADME本文ではライセンス条件を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137330185964077449"
+      ],
+      "fetched_at": "2026-12-28T13:19:56.390016+00:00",
+      "path": "entries/other/acids-ircam-rave.md",
+      "summary": "公式READMEでは、音声ファイルの前処理、RAVEモデルの学習・追加学習、学習済みモデルの書き出し、複数モデルによるオフライン音声処理を案内しています。ほかに潜在空間の投影操作、latent space上のautoregressive priorやAFTER diffusion modelの学習、書き出したモデルの再",
+      "purposes": [
+        "tts-audio",
+        "training",
+        "model-design"
       ]
     },
     {
@@ -321517,6 +322173,40 @@
       "purposes": [
         "science",
         "graphics"
+      ]
+    },
+    {
+      "name": "Frappe Insights",
+      "genre": "other",
+      "url": "https://github.com/frappe/insights",
+      "repo": "frappe/insights",
+      "license": "AGPL-3.0",
+      "stars": 1071,
+      "language": "Python",
+      "created": "2022-06-29",
+      "updated": "2026-12-26",
+      "forks": 564,
+      "open_issues": 160,
+      "commits_30d": 98,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137506093479899398"
+      ],
+      "fetched_at": "2026-12-28T12:52:16.482049+00:00",
+      "path": "entries/other/frappe-insights.md",
+      "summary": "複数のデータベース、ファイル、スプレッドシートを接続し、SQLを書かずにテーブル選択、結合、フィルター、計算を組み合わせてクエリを作成できます。クエリ結果をチャートやグラフで可視化し、ドラッグ＆ドロップでダッシュボードを作成できます。READMEはMySQL、PostgreSQL、DuckDB、BigQueryを現時点",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -341322,6 +342012,40 @@
       ]
     },
     {
+      "name": "PerfectFit — Filament Calibration Wizard",
+      "genre": "other",
+      "url": "https://github.com/Django1982/Filament_Calibration_Wizard",
+      "repo": "Django1982/Filament_Calibration_Wizard",
+      "license": "AGPL-3.0",
+      "stars": 153,
+      "language": "TypeScript",
+      "created": "2026-07-18",
+      "updated": "2026-12-26",
+      "forks": 6,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 3690,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130635839042453881"
+      ],
+      "fetched_at": "2026-12-28T12:59:47.224990+00:00",
+      "path": "entries/other/django1982-filament_calibration_wizard.md",
+      "summary": "Orca Slicer（既定）またはBambu Studio向けのフィラメントプロファイル調整を、温度、フロー比の2段階調整、pressure advance、リトラクション、最大体積速度、最終確認プリントの順に案内する。Coach ModeとExpert Modeがあり、計算の入力値・式・代入・丸めを表示するとREA",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "anime-body",
       "genre": "other",
       "url": "https://github.com/aigamedev916/anime-body",
@@ -360892,6 +361616,33 @@
       "summary": "配布者は日本語ロールプレイ向けモデルのGGUF配布物として案内しています。対象リポジトリのREADMEを取得できず、具体的な機能説明は確認できていません。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "EdgeRock-4B",
+      "genre": "other",
+      "url": "https://huggingface.co/rockmatrix-ai/EdgeRock",
+      "model": "rockmatrix-ai/EdgeRock",
+      "license": "other",
+      "downloads": 362,
+      "likes": 29,
+      "created": "2026-10-07",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・ベンチマーク値は作者の報告であり、独立した再現確認はしていない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137373023816868132"
+      ],
+      "fetched_at": "2026-12-28T13:15:21Z",
+      "path": "models/other/rockmatrix-ai-edgerock.md",
+      "summary": "テキストと画像を入力し、推論・コーディング・エージェント作業向けのテキストを生成する4Bモデル。公式モデルカードは、再帰状態、ローカル注意、Rock Memory Anchors (RMA) を組み合わせ、履歴容量を固定する設計を説明している。性能値は作者による報告。",
+      "purposes": [
+        "agent"
       ]
     },
     {
