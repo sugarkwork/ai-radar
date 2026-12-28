@@ -1,5 +1,5 @@
 {
-  "count": 13687,
+  "count": 13718,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52791,6 +52791,40 @@
       ]
     },
     {
+      "name": "Diel Cloud",
+      "genre": "agent-framework",
+      "url": "https://github.com/aeonfun/diel-cloud",
+      "repo": "aeonfun/diel-cloud",
+      "license": "MIT",
+      "stars": 808,
+      "language": "JavaScript",
+      "created": "2026-03-04",
+      "updated": "2026-12-27",
+      "forks": 342,
+      "open_issues": 0,
+      "commits_30d": 82,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 70860,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は対応CLIを11種とするが、READMEの端末セットアップ節には「ten harnesses」とあり、別のREADME見出しには「eleven harnesses」とあるため、対応数を確定できない。 投稿は対応するプログラミングCLIを11種とする一方、READMEの端末セットアップ節は「any of ten harnesses」、別の見出しは「Support eleven harnesses」と記載しており、数え方を確定できない。投稿にあるSOUL.md・STRATEGY.mdの読み込みや、連続失敗後の自動診断・修復の具体的な条件は、提供されたREADME抜粋だけでは確認できない。実用性・再現性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137474051815944565"
+      ],
+      "fetched_at": "2026-12-28T15:34:40.467637+00:00",
+      "path": "entries/agent-framework/aeonfun-diel-cloud.md",
+      "summary": "スキルをMarkdownファイルとして定義し、GitHub Actionsで無人実行する仕組み。READMEは、実行ごとの評価やスキルの自己修復機能も説明している。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Mnemon",
       "genre": "agent-framework",
       "url": "https://github.com/mnemon-dev/mnemon",
@@ -57982,6 +58016,42 @@
         "agent-framework",
         "coding-agent",
         "rag"
+      ]
+    },
+    {
+      "name": "Frame",
+      "genre": "agent-framework",
+      "url": "https://github.com/lambdasec/frame",
+      "repo": "lambdasec/frame",
+      "license": "Apache-2.0",
+      "stars": 150,
+      "language": "Python",
+      "created": "2025-11-16",
+      "updated": "2026-12-25",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 24787,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿およびREADMEにある検出数・比較性能・誤検知抑制・修正検証等の効果は、ここでは独立に実測していない。README末尾以降の記載は入力に含まれず、依存関係や実行条件の詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/latent_node/status/2125493155395182793"
+      ],
+      "fetched_at": "2026-12-28T15:40:06.392976+00:00",
+      "path": "entries/agent-framework/lambdasec-frame.md",
+      "summary": "READMEによると、Frameはコード、依存関係、シークレット、IaC、コンテナ、AIアプリ、稼働中アプリを検査するセキュリティエージェント。コードではPython、JavaScript/TypeScript、Java、C#、C/C++を対象とし、taint/dataflowやsolverによる到達性検証を掲げている",
+      "purposes": [
+        "agent-framework",
+        "ops",
+        "security"
       ]
     },
     {
@@ -68497,6 +68567,27 @@
       ]
     },
     {
+      "name": "2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研",
+      "genre": "article",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "集計は2026年12月25日までに公開された事案を対象とし、漏えいの可能性を含む。件数は企業等が公表した人数・件数・アカウント数の最大値を合算し、同一人物の重複を含むため、実人数や確定した漏えい件数とは限らない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:26:29.609723+00:00",
+      "path": "articles/2026-12-28-author-2026-8.7-18-3.7.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "21 篇 X 运营好文推荐：从起号、内容创作到增长复盘",
       "genre": "article",
       "url": "https://x.com/i/article/2120091731236630528",
@@ -69409,6 +69500,27 @@
       "path": "articles/2025-09-17-author-a-postmortem-of-three-recent-issues.md",
       "purposes": [
         "ops"
+      ]
+    },
+    {
+      "name": "A practical guide to shipping with Claude Code",
+      "genre": "article",
+      "url": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の手順と機能説明を掲載。記事記載の内容について、別環境での実用性・再現性は未確認。著者はClaude Codeがバグやセキュリティ問題を見逃す可能性を明記しており、既存のテスト、スキャナー、レビューを継続するよう述べている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/snwiki238337/status/2125494949001265173"
+      ],
+      "fetched_at": "2026-12-28T15:43:44.281534+00:00",
+      "path": "articles/2026-11-24-author-a-practical-guide-to-shipping-with-claude-code.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -76531,6 +76643,27 @@
       ]
     },
     {
+      "name": "Blackboard LMSのSSO設定に関するセキュリティインシデントと管理者向け対応",
+      "genre": "article",
+      "url": "https://kyberkit.com/en/articles/blackboard-lms-offline-security-incident-universities",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はBlackboardの公式発表に基づく状況説明と独自の管理者向け助言を含む。個別環境での有効性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:27:31.253002+00:00",
+      "path": "articles/2026-12-26-author-blackboard-lms-sso.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks",
       "genre": "article",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/",
@@ -83131,6 +83264,27 @@
       ]
     },
     {
+      "name": "CyberSIXT: 延世大学へのサイバー攻撃と個人情報流出",
+      "genre": "article",
+      "url": "https://cybersixt.com/originals/yonsei-university-cyberattack",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "大学は影響を受けた人数を公表していない。攻撃グループが主張する約360万件の記録と420GBのデータは独立に確認されておらず、12月24日の攻撃との関連も確認されていない。記事は12月25日公開後に28日更新されているため、個別の状況は大学の公式告知を参照。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:27:19.299935+00:00",
+      "path": "articles/2026-12-25-author-cybersixt.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Cygamesの作品内AI利用方針とAI研究開発についての株主総会報道",
       "genre": "article",
       "url": "https://0115765.com/archives/218912",
@@ -86109,6 +86263,27 @@
       "path": "articles/2026-12-16-author-exploring-decision-models-part-2-testing-gemini-decision-2.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Eストアー運営サービスへの不正アクセスと緊急停止に関するお知らせ",
+      "genre": "article",
+      "url": "https://estore.jp/press/20261228/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "会社発表時点では影響範囲と原因の調査中で、流出した情報の具体的な範囲や件数は確定していない。記事の記述は発表時点の情報。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:25:58.865213+00:00",
+      "path": "articles/2026-12-28-author-e.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -99621,6 +99796,25 @@
       ]
     },
     {
+      "name": "Maybank Singaporeのサイバーセキュリティ事案と不正送金への対応",
+      "genre": "article",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:29:07.010527+00:00",
+      "path": "articles/2026-12-27-author-maybank-singapore.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Measuring how AI agents handle everyday wet-lab science",
       "genre": "article",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
@@ -103063,6 +103257,25 @@
       ]
     },
     {
+      "name": "NHK学園に不正アクセス　生徒・教員計5114人の個人情報流出か",
+      "genre": "article",
+      "url": "https://www.asahi.com/articles/ASVDW45H0VDWUCVL007M.html",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:24:45.854801+00:00",
+      "path": "articles/2026-12-27-author-nhk-5114.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "NII・Sakana AI、LLM-jpモデルとSakana Fuguを組み合わせるAIシステム開発の協定を締結",
       "genre": "article",
       "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
@@ -103717,6 +103930,30 @@
       "purposes": [
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.31358",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の性能値は著者らの評価結果であり、独立した実測ではない。配布モデルの利用条件は論文ではなく配布ページのライセンスが適用される。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125481017477931116"
+      ],
+      "fetched_at": "2026-12-28T15:24:46.375741+00:00",
+      "path": "articles/2026-11-23-author-nemotron-labs-visualcreation-pixel-as-code-for-agentic-visual-creation-74f7ba0f82537f36.md",
+      "purposes": [
+        "agent",
+        "web-ui",
+        "graphics",
+        "web-tools"
       ]
     },
     {
@@ -109465,6 +109702,27 @@
       "path": "articles/2026-11-04-author-rebuilding-the-global-town-square-from-scratch.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: police, CSA",
+      "genre": "article",
+      "url": "https://www.businesstimes.com.sg/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "シンガポールの侵害事案でのツール利用や海外の容疑者に関する記述は警察・CSAの発表を記事が伝えたもの。個別事案の技術的詳細や各対策の効果を独立に検証した記事ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:29:21.073980+00:00",
+      "path": "articles/2026-12-27-author-recent-data-breaches-involved-use-of-ai-tools-such-as-artex-by-suspects-overseas.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -115704,6 +115962,27 @@
       ]
     },
     {
+      "name": "TheGentlemen Launches Ransomware Attack on Sagrada Família",
+      "genre": "article",
+      "url": "https://malware.news/t/thegentlemen-launches-ransomware-attack-on-sagrada-familia/128744",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力された投稿本文は国内の複数事案のまとめで、このURLの記事が扱うSagrada Famíliaへの攻撃とは内容が一致しない。記事は攻撃グループの主張を報じているが、侵入やデータ流出を独立に確認した根拠は記事中に示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:29:01.537020+00:00",
+      "path": "articles/2026-12-28-author-thegentlemen-launches-ransomware-attack-on-sagrada-fam-lia.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "TheMailerのAIフィッシングキットと組織向け対策",
       "genre": "article",
       "url": "https://www.techradar.com/pro/security/while-attackers-use-ai-to-create-better-phishing-lures-todays-cybercrime-tools-do-much-more-experts-warn-themailer-ai-phishing-kit-runs-on-claude-and-chatgpt-and-constantly-evolves-until-it-gets-past-your-spam-filter",
@@ -117682,6 +117961,27 @@
       "path": "articles/2026-11-12-author-vs-code-four-mcp-and-agent-flaws-let-a-hostile-server-run-code.md",
       "purposes": [
         "agent",
+        "security"
+      ]
+    },
+    {
+      "name": "Vagaroの情報漏えいで暗号鍵取得が明らかに：ワシントン州法と通知内容の分析",
+      "genre": "article",
+      "url": "https://complexdiscovery.com/vagaro-told-washington-the-attacker-took-the-key-to-its-stored-passwords/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する侵入・データ取得・AI利用の経緯はVagaro自身の規制当局提出書面等に基づく当事者報告で、独立したフォレンジック検証ではない。記事記載のデラウェア州の影響件数は人かアカウントか不明と記事自身が指摘している。Vagaroサポートページは記事執筆者の取得時にボット検査で直接確認できなかったと記事に記載。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:27:32.992376+00:00",
+      "path": "articles/2026-12-27-author-vagaro.md",
+      "purposes": [
         "security"
       ]
     },
@@ -123595,6 +123895,27 @@
       ]
     },
     {
+      "name": "ガバメントソリューションサービスのファイル共有サービスにおけるファイル漏えいの可能性（続報）",
+      "genre": "article",
+      "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個人情報約6.1万件は重複を含む件数で、対象者数とは限りません。記事は一部ファイルの漏えいの可能性と個人情報の含有を確認したとしていますが、悪用等の二次被害は公表時点で確認されていません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:26:25.996747+00:00",
+      "path": "articles/2026-12-28-author-81f667b3.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "クマムシの生存能力になぞらえたAIスキル紹介投稿",
       "genre": "article",
       "url": "https://x.com/thegreatest_sv/status/2120580063561216141",
@@ -127193,6 +127514,27 @@
       ]
     },
     {
+      "name": "孤独感と日本の就業者の欠勤・プレゼンティーズムに関する縦断研究",
+      "genre": "article",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.12.011",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "観察研究で、孤独感や仕事上の問題は自己申告による。関連は示されているが、孤独感が仕事上の問題を直接引き起こしたとは確定できない。出版社の論文ページ本文は今回取得できず、結果の照合はPubMed掲載の抄録に基づく。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137428834857472454"
+      ],
+      "fetched_at": "2026-12-28T15:33:00.208827+00:00",
+      "path": "articles/2026-12-04-author-63126a2e.md",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "宝玉：主会话与多个 Session 的任务管理方式",
       "genre": "article",
       "url": "https://x.com/dotey/status/2121434782433190063",
@@ -128387,6 +128729,27 @@
       ],
       "fetched_at": "2026-12-26T16:42:04.104594+00:00",
       "path": "articles/2026-12-25-author-e841604f.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "東京大学 mdx I 不正アクセスによる情報漏洩の公表",
+      "genre": "article",
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "発表は12月22日時点の調査内容であり、情報の一部は漏洩した可能性として記載されている。外部公開・流通や具体的な二次被害は確認されていないと東京大学は説明している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:25:11.961514+00:00",
+      "path": "articles/2026-12-25-author-mdx-i.md",
       "purposes": [
         "security"
       ]
@@ -175814,6 +176177,41 @@
       ]
     },
     {
+      "name": "muse-notify-relay",
+      "genre": "coding-agent",
+      "url": "https://github.com/nyanko3141592/muse-notify-relay",
+      "repo": "nyanko3141592/muse-notify-relay",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 147,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、外出先からの実機接続とプッシュ通知の一連のテストは未完了。READMEに記載された設計・機能説明と、実機で確認された動作は区別して扱う。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137454371718021511"
+      ],
+      "fetched_at": "2026-12-28T15:35:47.538191+00:00",
+      "path": "entries/coding-agent/nyanko3141592-muse-notify-relay.md",
+      "summary": "READMEでは、T3 Code、Codex、Claudeなどの実行レーンからMuseへ、完了・入力待ち・失敗の状態を固定テンプレートの通知として返すmacOSリレーと説明されている。レーンにSDKトークンや自由形式の通知権限を渡さず、ローカルでタスク情報と進捗ファイル・成果物を確認してから通知する設計。初回のBLEペ",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "opencode-compaction-anchor",
       "genre": "coding-agent",
       "url": "https://github.com/kylebakerio/opencode-compaction-anchor",
@@ -176384,6 +176782,40 @@
       ]
     },
     {
+      "name": "agent-maturity",
+      "genre": "coding-agent",
+      "url": "https://github.com/togishima/agent-maturity",
+      "repo": "togishima/agent-maturity",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 7,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「既定で直近30日・最大10件」「2回の適格事例で反復認定」などの説明はREADMEにも記載されているが、評価の実用性や再現性は独立に確認していない。READMEは静的構造チェックと合成ケースの評価手順を案内しており、実モデルでの性能保証ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137421872212082793"
+      ],
+      "fetched_at": "2026-12-28T15:39:21.445523+00:00",
+      "path": "entries/coding-agent/togishima-agent-maturity.md",
+      "summary": "ワークフローごとのAIエージェント運用を、証拠に基づいて独自の7段階モデルと6つの評価軸で点検し、手戻り・時間・品質の改善に向けた実験を1つ選ぶ。READMEの例では、独立して障害を選び、修正を計画・実装してPRを検証する作業が2回確認できれば、承認待ちでもLv6の反復実績とみなす。一方、教訓を保存しただけではLv7を",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "anti-ai-slop-ui",
       "genre": "coding-agent",
       "url": "https://github.com/rwcod/anti-ai-slop-ui",
@@ -176729,6 +177161,42 @@
       "purposes": [
         "coding-agent",
         "agent-framework"
+      ]
+    },
+    {
+      "name": "AstraCollab agent stack（NAH）",
+      "genre": "coding-agent",
+      "url": "https://github.com/AstraCollab/astracollab",
+      "repo": "AstraCollab/astracollab",
+      "license": "unknown",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2025-09-01",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 7700,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のv0.0.1-beta.15およびMITライセンスは、提供されたREADMEでは確認できない。READMEに記載されたnpm公開版はnah-ai 0.0.1-beta.9。投稿のOpenRouter無料モデル、APIキーのシステムキーチェーン保存、web_fetchのMarkdown変換、SQLite記憶、Studioの機能詳細も、このREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137469680784900370"
+      ],
+      "fetched_at": "2026-12-28T15:35:14.841339+00:00",
+      "path": "entries/coding-agent/astracollab-astracollab.md",
+      "summary": "READMEでは、nah-aiをターミナルコーディングエージェントとして紹介し、権限モード、実行中の指示変更、実行ごとのセッションを挙げている。not-another-harnessはエージェントSDKで、ストリーミングイベント、ツール実行、ステップ・トークン予算、実行中のコンテキスト圧縮などを備えると説明されている。",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "system"
       ]
     },
     {
@@ -179818,6 +180286,34 @@
       "fetched_at": "2026-12-22T12:12:45Z",
       "path": "models/coding-agent/meta-models-muse-glimmer-1.5-30b-gguf.md",
       "summary": "Metaのモデルカードでは、Muse Glimmer 1.5をエージェント作業やコーディング向けのモデルと説明している。テキスト・画像・動画を入力し、テキストを出力する。複数段階の計画やツール呼び出し、画像・文書等の理解も用途として挙げられている。これらは配布元の説明であり、この候補を独立に評価した結果ではない。",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
+      ]
+    },
+    {
+      "name": "Muse Glimmer 1.5 30B Hermes Agent-LoRA v5",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA",
+      "model": "AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA",
+      "license": "apache-2.0",
+      "downloads": 60530,
+      "likes": 33,
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceページに「adapter_config.json: peft.task_type must be a string」というConfiguration Parsing Warningと、PEFTの利用例に「Task type is invalid.」が表示される。PEFT利用への具体的な影響はページ上で説明されていない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137421782319837346"
+      ],
+      "fetched_at": "2026-12-28T15:47:04Z",
+      "path": "models/coding-agent/atomicchat-muse-glimmer-1.5-30b-hermes-agent-lora.md",
+      "summary": "Hermes Agentでのコード修正、失敗したテストからの修正再開、修正確認後の終了を意図したLoRAとGGUFを配布。ページにはAtomic ChatのLocal API Server経由でHermes Agentへ接続する手順と、llama.cppでの実行例がある。",
       "purposes": [
         "coding-agent",
         "model-serving"
@@ -190375,6 +190871,26 @@
       "summary": "Airflowによる月次解約予測パイプラインを題材に、11項目のデータ品質ゲート、PSIによる特徴量ドリフト確認、再学習判断、MLflowへのモデル登録とchampion alias更新、FastAPIによるalias追従配信、カナリア評価とロールバックを扱う。Feastのpoint-in-time学習特徴量とオンライ",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Measuring and mitigating agent sandbox escape with Siren",
+      "genre": "eval",
+      "url": "https://safeguards.anthropic.com/2026/siren/",
+      "published": "2026-11-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2125492204005404945"
+      ],
+      "fetched_at": "2026-12-28T15:32:37.741449+00:00",
+      "path": "articles/2026-11-24-author-measuring-and-mitigating-agent-sandbox-escape-with-siren.md",
+      "purposes": [
+        "eval",
+        "agent"
       ]
     },
     {
@@ -244660,6 +245176,43 @@
       ]
     },
     {
+      "name": "blender-mcp-rs",
+      "genre": "mcp-server",
+      "url": "https://github.com/ssoj13/blender-mcp-rs",
+      "repo": "ssoj13/blender-mcp-rs",
+      "license": "unknown",
+      "stars": 6,
+      "language": "Rust",
+      "created": "2026-10-06",
+      "updated": "2026-10-30",
+      "forks": 0,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 3303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: X投稿はツール数を26とする一方、提示された公式READMEは241（シーン233、プロセス管理5、知識検索3）と記載。資料間の版・時点の差は不明。 X投稿は26 toolsと述べていますが、提示されたREADMEは241 tools（シーン操作233、プロセス管理5、知識検索3）と記載しています。投稿とREADMEの版・時点の差は確認できていません。READMEではBlender 5.2 LTSを対象としています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130607134966727106"
+      ],
+      "fetched_at": "2026-12-28T15:45:15.761896+00:00",
+      "path": "entries/mcp-server/ssoj13-blender-mcp-rs.md",
+      "summary": "MCPクライアントからBlenderを操作するサーバー。READMEでは241 toolsと説明し、シーン操作233、Blenderプロセス管理5、組み込み知識ベース検索3に分類しています。オブジェクト、メッシュ、マテリアル、ノード、アニメーション、リグ、物理、レンダー等の操作を挙げています。ノード機能はBlender",
+      "purposes": [
+        "mcp-server",
+        "3d-motion",
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "name": "trident-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/mordor-forge/trident-mcp",
@@ -245086,6 +245639,43 @@
         "mcp-server",
         "tts-audio",
         "animation"
+      ]
+    },
+    {
+      "name": "FluxClip",
+      "genre": "mcp-server",
+      "url": "https://github.com/shahid2866/fluxclip",
+      "repo": "shahid2866/fluxclip",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある「90+ languages」「much better」などの性能表現はプロジェクト側の説明で、独立した検証結果は確認していない。READMEに記載された機能・手順の実用性や再現性も未確認。",
+      "stars": 3,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 182,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-10-11",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137424877208703068"
+      ],
+      "fetched_at": "2026-12-28T15:38:29.289670+00:00",
+      "path": "entries/mcp-server/shahid2866-fluxclip.md",
+      "summary": "長尺動画から縦型などの短尺クリップを作るCLIツール。READMEでは、faster-whisperまたはOpenAI Whisper APIによる文字起こし、文単位の区切り、AIまたはオフラインヒューリスティックによる候補選定、話者追跡、字幕、見出し、結果一覧HTMLの出力を案内している。MP4、SRT、サムネイル、",
+      "purposes": [
+        "mcp-server",
+        "tts-audio",
+        "web-ui",
+        "media"
       ]
     },
     {
@@ -284902,6 +285492,40 @@
       "summary": "Gitリポジトリにデータやモデルのバージョン情報を置き、実体はキャッシュやクラウド等のリモートストレージで管理する。データ処理パイプラインを定義して変更の影響を受ける工程を実行し、実験結果を追跡・比較できる。VS Code拡張は実験追跡とデータ管理に対応するとREADMEに記載されている。",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "File Converter",
+      "genre": "other",
+      "url": "https://github.com/Tichau/FileConverter",
+      "repo": "Tichau/FileConverter",
+      "license": "GPL-3.0",
+      "stars": 16021,
+      "language": "C#",
+      "created": "2015-04-06",
+      "updated": "2026-10-22",
+      "forks": 985,
+      "open_issues": 427,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 238859,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2137446598074613787"
+      ],
+      "fetched_at": "2026-12-28T15:35:57.279553+00:00",
+      "path": "entries/other/tichau-fileconverter.md",
+      "summary": "Windows Explorerのコンテキストメニューから、1つまたは複数のファイルを変換・圧縮できる。投稿者は、複数ファイルを一括処理でき、変換のために別のソフトやオンラインサイトを開かずに済むと説明している。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -326436,6 +327060,38 @@
       ]
     },
     {
+      "name": "Looseleaf",
+      "genre": "other",
+      "url": "https://github.com/kevintngo/looseleaf",
+      "repo": "kevintngo/looseleaf",
+      "license": "MIT",
+      "stars": 904,
+      "language": "TypeScript",
+      "created": "2026-11-01",
+      "updated": "2026-11-01",
+      "forks": 52,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 31524,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125492183046160669"
+      ],
+      "fetched_at": "2026-12-28T15:32:53.249234+00:00",
+      "path": "entries/other/kevintngo-looseleaf.md",
+      "summary": "手描き風のReact + Tailwind v4 + Radixコンポーネントを利用できる。READMEには123コンポーネント、61ブロック、アイコンやステッカー等の素材が記載されている。shadcn/uiのparts、props、data-slot名を維持し、コンポーネントのソースを利用者のリポジトリへ追加する方式",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "All-In-One Music Structure Analyzer",
       "genre": "other",
       "url": "https://github.com/mir-aidj/all-in-one",
@@ -334198,6 +334854,40 @@
       ]
     },
     {
+      "name": "Battery Hub",
+      "genre": "other",
+      "url": "https://github.com/battery-hub/battery-hub",
+      "repo": "battery-hub/battery-hub",
+      "license": "MIT",
+      "stars": 466,
+      "language": "JavaScript",
+      "created": "2026-07-04",
+      "updated": "2026-12-24",
+      "forks": 34,
+      "open_issues": 217,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12408,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEはWindows 10/11対応と記載していますが、個別デバイスの対応範囲は機種・接続方法に依存します。README内でも一部機種は未確認とされています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137309800023327123"
+      ],
+      "fetched_at": "2026-12-28T15:33:54.391114+00:00",
+      "path": "entries/other/battery-hub-battery-hub.md",
+      "summary": "公式READMEによると、対応するマウス、キーボード、ヘッドセット、コントローラーの電池残量をまとめて表示し、デバイスごとのトレイアイコン、24時間・7日間の履歴、消耗率と残り時間の推定、設定可能な低電量通知を提供します。未認識デバイス向けに30秒スキャンで電池レベルを設定する手順もあります。これらはREADMEに記載",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MeshGPT",
       "genre": "other",
       "url": "https://github.com/audi/MeshGPT",
@@ -336603,6 +337293,42 @@
       ]
     },
     {
+      "name": "PiPixiv",
+      "genre": "other",
+      "url": "https://github.com/darriousliu/PiPixiv",
+      "repo": "darriousliu/PiPixiv",
+      "license": "Apache-2.0",
+      "stars": 373,
+      "language": "Kotlin",
+      "created": "2023-06-20",
+      "updated": "2026-12-28",
+      "forks": 16,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 35787,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応プラットフォーム別の必要条件はREADME記載の範囲。AI翻訳の利用料金や各外部APIのアカウント・キー条件、翻訳品質はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137429841024627077"
+      ],
+      "fetched_at": "2026-12-28T15:33:30.786085+00:00",
+      "path": "entries/other/darriousliu-pipixiv.md",
+      "summary": "公式READMEは、Pixivのイラスト・漫画・UGOIRAの閲覧、ランキングやフォロー動向の確認、原画像・複数画像の一括ダウンロード、小説閲覧とTXT出力、複数アカウント管理、ネットワーク設定を機能として記載。OpenAI、Claude、Geminiおよび互換インターフェースを使った小説翻訳も記載されている。翻訳の料",
+      "purposes": [
+        "translation",
+        "writing",
+        "network"
+      ]
+    },
+    {
       "name": "Qwen-Audio-Jev",
       "genre": "other",
       "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
@@ -336634,6 +337360,42 @@
       "summary": "音声と質問を入力し、候補選択（Choice）、音声間の話者一致確率（Noul）、録音品質の5段階評価（Score）などを返す音声判断モデル。READMEには、単一の推論で1〜2件の録音に関する質問へ回答するとある。Tinyは公開Hugging Face Spaceで試せるほか、ローカルCPU実行、GPU推論、FunAS",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "AI Boot Animations",
+      "genre": "other",
+      "url": "https://github.com/wynneceles/ai-boot-animations",
+      "repo": "wynneceles/ai-boot-animations",
+      "license": "GPL-3.0",
+      "stars": 367,
+      "language": "C#",
+      "created": "2026-11-17",
+      "updated": "2026-12-28",
+      "forks": 33,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 477711,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キャラクターと衣装には別途権利説明があり、各フォルダーの assets/LICENSE.md を確認するようREADMEに記載されています。Linuxはベータ扱いで、README上ではAntigravity版のみ提供されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137549882894479395"
+      ],
+      "fetched_at": "2026-12-28T15:44:33.617757+00:00",
+      "path": "entries/other/wynneceles-ai-boot-animations.md",
+      "summary": "Claude、ChatGPT/Codex、Antigravity、DeepSeek Harness向けに、アプリ起動時のアニメーションと半透明のループ背景を追加します。READMEではアニメーションの再生や背景の有効化、背景不透明度、音量などを設定できると説明されています。",
+      "purposes": [
+        "animation",
+        "coding-agent",
+        "assistant"
       ]
     },
     {
@@ -349983,6 +350745,40 @@
       ]
     },
     {
+      "name": "MyGo Store",
+      "genre": "other",
+      "url": "https://github.com/tk103331/mygo-store",
+      "repo": "tk103331/mygo-store",
+      "license": "MIT",
+      "stars": 52,
+      "language": "Go",
+      "created": "2026-11-09",
+      "updated": "2026-12-28",
+      "forks": 4,
+      "open_issues": 4,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 66,
+      "size_kb": 33260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137463984026701846"
+      ],
+      "fetched_at": "2026-12-28T15:35:32.153718+00:00",
+      "path": "entries/other/tk103331-mygo-store.md",
+      "summary": "MyGoのアプリ一覧をカテゴリやプラットフォームで検索でき、インストール済みアプリも一覧に表示します。アプリの詳細表示、取得、ダウンロード履歴やお気に入りの管理、アプリ本体の自動更新、カタログ同期に対応します。取得時はOSとCPUアーキテクチャに合うGitHub Releasesのインストーラーを選び、インストーラーを",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Summer Harbor — 6-Layer Pixel Water & Cozywater Wake Lab",
       "genre": "other",
       "url": "https://github.com/dominonotesexpert/pixel-summer-harbor",
@@ -361872,6 +362668,40 @@
       ]
     },
     {
+      "name": "dji-vibe-mic",
+      "genre": "other",
+      "url": "https://github.com/Misakago/dji-vibe-mic",
+      "repo": "Misakago/dji-vibe-mic",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Swift",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 7905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは初代送信機とUSBレシーバーの動作確認が未完了とされ、三回押しの誤認識について追加の実機テストが必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137559208438735244"
+      ],
+      "fetched_at": "2026-12-28T15:37:52.879482+00:00",
+      "path": "entries/other/misakago-dji-vibe-mic.md",
+      "summary": "初代DJI Mic Mini送信機のペアリングボタンを、macOSの仮想入力デバイスとショートカットに接続するメニューバーアプリ。既定の割り当ては、1回押しでディクテーション開始・停止、2回押しでReturn、3回押しでCommand+Z。Returnの動作はアプリにより送信・改行・確定などに変わる。READMEによる",
+      "purposes": [
+        "productivity"
+      ]
+    },
+    {
       "name": "formal-conjectures-lint",
       "genre": "other",
       "url": "https://github.com/AIandLabor/formal-conjectures-lint",
@@ -370208,6 +371038,31 @@
       "purposes": [
         "training",
         "robotics"
+      ]
+    },
+    {
+      "name": "ミンカブ・ジ・インフォノイド「当社システムへの不正アクセスによる個人情報等の漏洩に関するお知らせ」",
+      "genre": "other",
+      "url": "https://www.release.tdnet.info/inbs/140120261228504603.pdf",
+      "pricing": "unknown",
+      "pricing_detail": "該当なし（適時開示資料）",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "漏えい件数は情報項目ごとの件数で、合計は利用者数を示さないと同社が説明しています。複数項目が漏えいした可能性のあるケースは精査中で、影響範囲の確定状況はこの資料時点のものです。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137560056623407314"
+      ],
+      "fetched_at": "2026-12-28T15:25:52Z",
+      "path": "links/other/release.tdnet.info.md",
+      "summary": "ミンカブ・ジ・インフォノイドによる、法人向け金融情報ソリューションサービスの一部システムへの不正アクセスと、利用者情報の漏えいに関する公表資料です。",
+      "purposes": [
+        "security",
+        "finance-quant"
       ]
     },
     {
