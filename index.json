@@ -1,5 +1,5 @@
 {
-  "count": 12915,
+  "count": 12936,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69843,6 +69843,27 @@
       ]
     },
     {
+      "name": "Alex MichaelによるGrok Botの週間アップデート紹介",
+      "genre": "article",
+      "url": "https://x.com/alexmichael/status/2124285487603187982",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるObsidian、Superhuman Mail、FactSet、SAPの掲載状況と各機能の詳細は、確認できた公式資料では個別に確認できていない。旅行予約などの記述も、投稿時点の対象地域・提供条件までは確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125152674861498873"
+      ],
+      "fetched_at": "2026-12-28T01:17:24.058700+00:00",
+      "path": "articles/2026-11-21-author-alex-michael-grok-bot.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Alexa will soon be able to read the news just like a professional",
       "genre": "article",
       "url": "https://www.theverge.com/2018/11/20/18104413/amazon-alexa-speaking-style-machine-learning-neural-ntts-newscaster",
@@ -71409,6 +71430,28 @@
       "path": "articles/2026-12-22-author-artificial-influence-comparing-the-effects-of-ai-and-human-source-cues-in-reduci.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Artisan3D：エージェントによる屋内3Dシーン再構成",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.14445",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較や編集結果は論文著者による報告で、独立した再現・実機検証は未確認。論文はコード公開予定と記載しているが、今回確認した資料から公開済みコードや実用条件は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131018596323094854"
+      ],
+      "fetched_at": "2026-12-28T01:10:11.934592+00:00",
+      "path": "articles/2026-12-09-author-artisan3d-3d.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -123588,6 +123631,48 @@
       ]
     },
     {
+      "name": "阿里云优惠活动合集：轻量应用服务器、ECS、GPU 算力与百炼平台权益、试用指引",
+      "genre": "article",
+      "url": "https://developer.aliyun.com/article/1793629",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の価格、割引、GPU試用在庫、百炼の参加モデル数・総トークン数などの活動情報は変動し得る。今回確認した公式ヘルプは百炼の一般的な無料枠ルールを裏付けるが、記事にある個々の活動価格や掲載時点の対象モデル一覧、特典総量は確認できていない。申請資格と実際の適用内容は公式活動ページ・コンソール表示で要確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/XY16553/status/2137315086008287490"
+      ],
+      "fetched_at": "2026-12-28T01:12:47.072299+00:00",
+      "path": "articles/2026-12-04-author-ecs-gpu.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "阿里云年末活动参与全流程：新老身份分池、五类券种适用边界与结算抵扣实操",
+      "genre": "article",
+      "url": "https://developer.aliyun.com/article/1801204",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が自発的に寄稿した記事で、記載された価格・クーポン条件・割引率など年末キャンペーンの詳細は公式ルールとして独立確認できていない。記事の百炼無料枠説明には公式ヘルプとの相違がある。公式ヘルプでは初回開通時に自動付与、対象は華北2（北京）の対象モデル、期限は原則90日で、無料枠終了後の呼び出しは課金されるとしている。個別モデルの無料枠有無は公式コンソール等で確認が必要。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/XY16553/status/2137315086008287490"
+      ],
+      "fetched_at": "2026-12-28T01:12:27.162196+00:00",
+      "path": "articles/2026-12-18-author-18d44c6b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "陸自「私的訓練」死亡事件と特別防衛監察｜何が起き、なぜ報告は遅れ、国会は何を問うてきたか",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/rikuji-kunren",
@@ -147340,6 +147425,40 @@
       "fetched_at": "2026-12-01T11:47:37.715824+00:00",
       "path": "entries/coding-agent/lcoutodemos-chums.md",
       "summary": "Apple WatchとiPhoneから、Mac上のClaude CodeまたはCodexを操作する。Watchでは音声で指示し、エージェントの状態やツール呼び出しを見たり、権限要求を承認・拒否したりできる。短い音声応答、スクリーンショット等の画像受信、複数エージェントの切り替えにも対応するとREADMEに記載。iPh",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "OrchestKit",
+      "genre": "coding-agent",
+      "url": "https://github.com/yonatangross/orchestkit",
+      "repo": "yonatangross/orchestkit",
+      "license": "MIT",
+      "stars": 327,
+      "language": "Shell",
+      "created": "2025-12-31",
+      "updated": "2026-12-27",
+      "forks": 44,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 449679,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xuliang198241/status/2137247138266399129"
+      ],
+      "fetched_at": "2026-12-28T01:16:20.051264+00:00",
+      "path": "entries/coding-agent/yonatangross-orchestkit.md",
+      "summary": "READMEによると、Claude Code、Cursor、Codex、Devin、OpenCode、Muse Code、Pi、Antigravity向けのスキルやエージェントを提供し、Claude Codeではフックも利用できる。記載の対応数はホストごとに異なる。Claude Codeは35スキル・30エージェント・",
       "purposes": [
         "coding-agent"
       ]
@@ -171572,6 +171691,41 @@
       "summary": "Rexの再起動後にコーディングエージェントのセッションを復元するためのプラグイン。READMEではCodex、Pi、Antigravity CLI（agy）の復元ルール追加、Rex内蔵6エージェントへのプロキシ・環境変数の引き継ぎ、権限設定の維持、再起動時のプロキシ接続待機、agyのOSC 7577フックを説明している",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "riglint",
+      "genre": "coding-agent",
+      "url": "https://github.com/tony-sha/riglint",
+      "repo": "tony-sha/riglint",
+      "license": "MIT",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 1435,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。実機での動作、監査結果の有効性、トークン削減効果は独立確認していない。READMEの提示範囲ではNode.jsの必要バージョン、対応OS、対応言語の範囲を確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xuliang198241/status/2137247138266399129"
+      ],
+      "fetched_at": "2026-12-28T01:16:34.686977+00:00",
+      "path": "entries/coding-agent/tony-sha-riglint.md",
+      "summary": "READMEでは、CLAUDE.md、AGENTS.md、.cursorrules、GEMINI.md、Windsurf、Pi、OpenCode、Copilot、MCP設定、複数エージェントのSKILL.mdを対象に、コンテキスト量、Skillの起動条件の衝突、指示の矛盾、参照切れ、エージェント間の設定差分を静的監査す",
+      "purposes": [
+        "coding-agent",
+        "agent-framework"
       ]
     },
     {
@@ -209057,6 +209211,30 @@
       ]
     },
     {
+      "name": "Automatic YT to 𝕏 Video Poster",
+      "genre": "link-asset",
+      "url": "https://x.ai/bot/ISUHg4z4SLsFcLw4Lw2j7",
+      "pricing": "paid",
+      "pricing_detail": "テンプレートの追加料金は公式ページに記載なし。公式料金ページではGrok Botを有料プランに掲載（Premium $30/月、Super $100/月、Ultra $200/月）。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "テンプレート個別の利用条件や投稿前承認の有無は、確認できた公式ページに明記されていない。公式料金ページではGrok Botは有料プランに含まれる。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125152674861498873"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-asset/x.ai-automatic-yt-to-video-poster.md",
+      "summary": "YouTubeチャンネルの新しい動画をXにも投稿するための、ALX作成のGrok Botテンプレート。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "Awesome Grok Bot",
       "genre": "link-asset",
       "url": "https://github.com/dimpurr/awesome-grok-bot-zeropoint",
@@ -216814,6 +216992,30 @@
       ]
     },
     {
+      "name": "Depth Anything 3",
+      "genre": "link-service",
+      "url": "https://depth-anything-3.github.io/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金情報の記載を確認できず不明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金情報は公式ページで確認できず不明。公式READMEではモデル系列ごとにライセンスが異なり、DA3-GIANT/LARGE系はCC BY-NC 4.0、DA3-BASE/SMALLおよびDA3METRIC-LARGE/DA3MONO-LARGEはApache 2.0と記載。利用するモデルの条件を個別に確認すること。ページ閲覧に登録は不要だが、ソフトウェアやモデル実行時のアカウント条件は不明。投稿文の「街景を対話可能な3Dシーンにする」用途と撮影角度の助言は、確認した公式資料では裏付けられなかった。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2131026356305547556"
+      ],
+      "fetched_at": "2026-12-28T01:17:17Z",
+      "path": "links/link-service/depth-anything-3.github.io-depth-anything-3.md",
+      "summary": "ByteDance SeedによるDepth Anything 3（DA3）の公式プロジェクトページ。DA3の研究内容、機能、デモ、関連プロジェクトを紹介する。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ElevenAI",
       "genre": "link-service",
       "url": "https://elevenlabs.io/elevenai",
@@ -217099,6 +217301,30 @@
       ]
     },
     {
+      "name": "Google Cloud Free Tier and Free Trial",
+      "genre": "link-service",
+      "url": "https://cloud.google.com/free",
+      "pricing": "freemium",
+      "pricing_detail": "新規対象者向けFree Trialは$300のWelcome creditを90日間利用可能。Free Tierは対象製品ごとの月間上限まで無料。無料枠超過や対象外利用は、有料アカウントへの切り替え後に請求対象となる場合がある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の記載は取得時点の条件を保証しません。公式資料では、90日経過または$300消費でFree Trialアカウントが閉じ、リソースが停止すると説明されています。有料アカウントへ手動で切り替えた後は、クレジット対象外の利用や残額超過分が請求対象です。対象サービスにも制限があります。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2137245073888932240"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/cloud.google.com-google-cloud-free-tier-and-free-trial.md",
+      "summary": "Google CloudのFree Tier、Free Trial、および無料利用条件を公式に案内するページ。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google Colab",
       "genre": "link-service",
       "url": "https://colab.research.google.com/",
@@ -217339,6 +217565,30 @@
       ]
     },
     {
+      "name": "IBM LinuxONE Community Cloud",
+      "genre": "link-service",
+      "url": "https://community.ibm.com/zsystems/l1cc/",
+      "pricing": "free",
+      "pricing_detail": "IBM Communityの案内では仮想サーバーを最大120日間無料で利用可能。OpenShift Container Platformには追加登録が必要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "IBM Communityの案内には、登録時の審査や提供までの所要時間について記載がないため不明。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ShuaiMilo/status/2137319755728183778"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/community.ibm.com-ibm-linuxone-community-cloud.md",
+      "summary": "IBM LinuxONE上でLinux仮想サーバーを利用し、オープンソースアプリケーションの開発・テスト・実行などを行うためのクラウド環境。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Inkfold — Manga & Manhwa",
       "genre": "link-service",
       "url": "https://mnim.app/manga",
@@ -217491,6 +217741,30 @@
       "fetched_at": "2026-12-26T21:27:05Z",
       "path": "links/link-service/kaisar.io-kaisar.md",
       "summary": "Kaisarは、公式説明によると、取引シグナル用の計算を参加者のマシンで実行し、他のマシンによるサンプル再計算などで結果を検証するネットワーク。公式サイトでは、Kaisar NodeのProviderが計算を実行し、Checkerが結果の一部を再確認すると説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "KuKuTool（動画・画像の透かし除去ダウンロード）",
+      "genre": "link-service",
+      "url": "https://dy.kukutool.com/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは登録なしで完全無料と説明。日次の無料解析回数には上限があり、ログイン利用者はより多く試せるとしている。上限数・追加条件は不明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページは日次の無料解析回数に上限があり、ログイン利用者はより多く試せると説明しているが、具体的な上限や条件は不明。広告表示あり。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2131043761245552990"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/dy.kukutool.com-kukutool.md",
+      "summary": "動画・画像のリンクを解析し、透かし除去済みコンテンツをダウンロードするWebサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -217683,6 +217957,30 @@
       "purposes": [
         "tts-audio",
         "documents"
+      ]
+    },
+    {
+      "name": "Microsoft 365 家庭版免费试用",
+      "genre": "link-service",
+      "url": "https://www.microsoft.com/zh-cn/microsoft-365/try",
+      "pricing": "freemium",
+      "pricing_detail": "Microsoft 365 家庭版は1か月無料試用後に有料更新。試用後の価格は申込地域・画面で確認が必要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "試用の利用資格や表示される更新価格はアカウント・地域・申込時の条件によるため、申込画面で要確認。中国語ページ上では価格表示が取得できず、具体額は未確認。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2137245073888932240"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/microsoft.com-microsoft-365.md",
+      "summary": "Microsoft 365 家庭版の1か月無料試用を案内するMicrosoft公式ページ。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -218506,6 +218804,30 @@
       "summary": "PDFや関連文書のオンライン処理を行うサービス。",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "Spotify Premium（米国・Individual）",
+      "genre": "link-service",
+      "url": "https://www.spotify.com/us/premium/",
+      "pricing": "freemium",
+      "pricing_detail": "米国Premium Individualは対象者に3か月$0、その後$12.99/月。公式ページ記載の終了日は2026年12月31日。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用資格、地域条件、支払い方法などの詳細はオファー規約を確認。投稿者が述べた「無料期間後に自動更新」の細部は今回確認したページ本文だけでは確定できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2137245073888932240"
+      ],
+      "fetched_at": "2026-12-28T01:19:04Z",
+      "path": "links/link-service/spotify.com-spotify-premium-individual.md",
+      "summary": "Spotify Premium Individualの米国向けプラン・期間限定トライアル案内。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -228442,6 +228764,41 @@
       ]
     },
     {
+      "name": "codex-mcp-bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/buidangminh23/codex-mcp-bridge",
+      "repo": "buidangminh23/codex-mcp-bridge",
+      "license": "MIT",
+      "stars": 48,
+      "language": "JavaScript",
+      "created": "2026-08-17",
+      "updated": "2026-12-28",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xuliang198241/status/2137247138266399129"
+      ],
+      "fetched_at": "2026-12-28T01:16:29.869059+00:00",
+      "path": "entries/mcp-server/buidangminh23-codex-mcp-bridge.md",
+      "summary": "READMEでは、MCPを通じてClaude、Codex、Antigravity間で作業を送受信できると説明されています。各アプリを介した連携に加え、独立したCLIバックグラウンドワーカーや、複数コンピューター間のジョブ管理機能も記載されています。プロバイダーの利用枠やツール権限は引き続き適用されます。",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Aseprite MCP",
       "genre": "mcp-server",
       "url": "https://github.com/MalloyTheDev/aseprite-mcp",
@@ -230443,6 +230800,43 @@
       ]
     },
     {
+      "name": "Holm",
+      "genre": "mcp-server",
+      "url": "https://github.com/tony-sha/holm",
+      "repo": "tony-sha/holm",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15424,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xuliang198241/status/2137247138266399129"
+      ],
+      "fetched_at": "2026-12-28T01:16:25.941626+00:00",
+      "path": "entries/mcp-server/tony-sha-holm.md",
+      "summary": "SwiftUIとRustで構成された、Claude Code、Codex、Cursor、Claude Desktop向けのローカルMCP UIシェル。READMEは、ローカルstdio MCPサーバー経由でネイティブSwiftUIパネルや永続ワークスペースを提供し、A2UI描画、構造化された承認、コード差分表示などに使",
+      "purposes": [
+        "mcp-server",
+        "coding-agent",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "ae-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/ptewalk/ae-mcp",
@@ -230511,6 +230905,41 @@
         "mcp-server",
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "grokbot-bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/hetaoBackend/grokbot-bridge",
+      "repo": "hetaoBackend/grokbot-bridge",
+      "license": "MIT",
+      "stars": 4,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された動作・制約は作者による説明で、独立した実機検証は未実施。ローカルキャッシュ形式は非公開で、Grok Botの更新により変わる可能性がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125152674861498873"
+      ],
+      "fetched_at": "2026-12-28T01:17:26.909553+00:00",
+      "path": "entries/mcp-server/hetaobackend-grokbot-bridge.md",
+      "summary": "READMEによると、MCPサーバーが4つのツール（Bot一覧、キャッシュ済みメッセージの読み取り、Routine webhook経由のタスク送信と返信待機、既存リクエストの返信待機）を提供する。タスク送信後は、Botの返信に付けたrequest_idタグをローカルキャッシュから探して応答を返す。",
+      "purposes": [
+        "mcp-server",
+        "integration"
       ]
     },
     {
@@ -234588,6 +235017,41 @@
         "training",
         "language",
         "development"
+      ]
+    },
+    {
+      "name": "Text Generation Inference (TGI)",
+      "genre": "model-serving",
+      "url": "https://github.com/huggingface/text-generation-inference",
+      "repo": "huggingface/text-generation-inference",
+      "license": "Apache-2.0",
+      "stars": 10861,
+      "language": "Python",
+      "created": "2022-10-08",
+      "updated": "2026-03-21",
+      "forks": 1293,
+      "open_issues": 324,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 14170,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 候補投稿はTGIをAIシステムの監視・評価・改善に役立つプロジェクト群の一つとして並べているが、READMEはLLMのテキスト生成を配信するツールキットと説明している。監視・評価ツールとしての位置付けはREADMEで確認できない。 READMEによると現在はメンテナンスモードで、今後受け付けるのは軽微なバグ修正、ドキュメント改善、軽量な保守作業。CPU実行は意図された環境ではなく、性能が低い可能性がある。機能・性能の記述はREADMEに基づき、独立した実機検証ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137040022314324077"
+      ],
+      "fetched_at": "2026-12-28T01:17:56.359499+00:00",
+      "path": "entries/model-serving/huggingface-text-generation-inference.md",
+      "summary": "オープンソースの大規模言語モデルを配信するサーバー。READMEにはトークンのストリーミング、継続的バッチ処理、複数GPUでのTensor Parallelism、量子化、Safetensors読み込み、JSON形式の出力指定などが記載されている。READMEはプロジェクトがメンテナンスモードに入ったと案内している。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -311053,6 +311517,40 @@
       ]
     },
     {
+      "name": "Median Browser",
+      "genre": "other",
+      "url": "https://github.com/bi-box/Median",
+      "repo": "bi-box/Median",
+      "license": "GPL-3.0",
+      "stars": 755,
+      "language": "Java",
+      "created": "2026-07-14",
+      "updated": "2026-12-18",
+      "forks": 51,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2242,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は約300 KBと述べていますが、公式READMEはAPK約510 KBと記載しています。容量の主張はREADMEに合わせて訂正しました。広告フィルタの実効性は選択したルールとサイト実装に依存し、すべてのユーザースクリプトとの互換性も保証されません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131010823841824818"
+      ],
+      "fetched_at": "2026-12-28T01:06:15.545920+00:00",
+      "path": "entries/other/bi-box-median.md",
+      "summary": "Android System WebViewを使った軽量ブラウザーです。公式READMEによると、ABP/hosts広告フィルタ、サイト別制御、ページ要素の非表示、ユーザースクリプトと一般的なGM/GM4 API、ローカルの暗号化パスワード庫、ダウンロードの一時停止・再開・レジューム、オフライン保存、リーダーモード、シ",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "MapMap",
       "genre": "other",
       "url": "https://github.com/mapmapteam/mapmap",
@@ -334977,6 +335475,40 @@
       ]
     },
     {
+      "name": "ComfyUI-GGUF-Next",
+      "genre": "other",
+      "url": "https://github.com/Zrn59/ComfyUI-GGUF-Next",
+      "repo": "Zrn59/ComfyUI-GGUF-Next",
+      "license": "Apache-2.0",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-23",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 62,
+      "commit_cadence": "daily",
+      "commits_90d": 67,
+      "size_kb": 11774,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは新機能・高速化の一部をmain（nightly）限定と明記している。掲載時は0.2のリリース版とmainの記述を区別する。性能値はREADME記載の作者測定であり、独立検証済みではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125179789275435057"
+      ],
+      "fetched_at": "2026-12-28T01:10:15.711555+00:00",
+      "path": "entries/other/zrn59-comfyui-gguf-next.md",
+      "summary": "ComfyUIでGGUFモデルを読み込むノード群を提供する。READMEによると、35種のggmlストレージ形式（うち26種は量子化形式）をPyTorchで処理し、LoRA、モデル保存・マージ、テキストエンコーダー、VRAMが足りない場合の処理などに対応する。README記載の速度・メモリ比較は作者による測定値。",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "NootedYellow",
       "genre": "other",
       "url": "https://github.com/umeow0716/NootedYellow",
@@ -345110,6 +345642,33 @@
         "3d-motion",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "KLab-ASR v1.0",
+      "genre": "other",
+      "url": "https://huggingface.co/TUT-SLP-lab/KLab-ASR-v1.0",
+      "model": "TUT-SLP-lab/KLab-ASR-v1.0",
+      "license": "cc-by-nc-4.0",
+      "downloads": 319,
+      "likes": 4,
+      "created": "2026-11-28",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度はモデルカード記載の評価結果で、独立実測ではない。ライセンスはCC BY-NC 4.0で、カードには非商用の研究目的に限ると記載。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Muramasa_2/status/2131009138167869932"
+      ],
+      "fetched_at": "2026-12-28T01:06:31Z",
+      "path": "models/other/tut-slp-lab-klab-asr-v1.0.md",
+      "summary": "日本語音声を漢字かな交じり文に書き起こす音声認識モデル。モデルカードにはFastConformer-CTC、約0.6Bパラメータと記載されています。",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -361838,6 +362397,34 @@
       "path": "articles/2026-12-23-author-bayesianrag-community-grounded-belief-propagation-for-adaptive-multi-hop-retriev.md",
       "purposes": [
         "rag"
+      ]
+    },
+    {
+      "name": "Bienenelfe-1.1-Grounded",
+      "genre": "rag",
+      "url": "https://huggingface.co/Quantinine/Bienenelfe-1.1-Grounded",
+      "model": "Quantinine/Bienenelfe-1.1-Grounded",
+      "license": "apache-2.0",
+      "downloads": 122,
+      "likes": 1,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はQuantinineのモデルカードに掲載された評価結果であり、独立した再現確認は未実施。基盤モデルの公式カードでは公式評価は非量子化モデルをvLLMで提供した場合に限るとされており、このファインチューンの評価条件や結果を同一条件で独立確認したものではない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/quantinine/status/2131008614680969675"
+      ],
+      "fetched_at": "2026-12-28T01:18:28Z",
+      "path": "models/rag/quantinine-bienenelfe-1.1-grounded.md",
+      "summary": "ドイツ語・英語向けの75BパラメータMoEモデルをベースに、RAGで誤った文書を検出することや、根拠に応じて回答を控えることを狙ったファインチューン。モデルカード掲載のRGB high評価では、誤文書検出率を36.0%から57.7%、正しい文書に対する誤警報率を0.0%から0.7%と報告している。これらは配布者の評価報",
+      "purposes": [
+        "rag",
+        "model-design"
       ]
     },
     {
