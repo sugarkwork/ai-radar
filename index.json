@@ -1,5 +1,5 @@
 {
-  "count": 13014,
+  "count": 13041,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50413,6 +50413,41 @@
       ]
     },
     {
+      "name": "Foreman",
+      "genre": "agent-framework",
+      "url": "https://github.com/thruwire/foreman",
+      "repo": "thruwire/foreman",
+      "license": "MIT",
+      "stars": 871,
+      "language": "Python",
+      "created": "2026-09-17",
+      "updated": "2026-10-15",
+      "forks": 73,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 1433,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131018797427417270"
+      ],
+      "fetched_at": "2026-12-28T02:41:51.704876+00:00",
+      "path": "entries/agent-framework/thruwire-foreman.md",
+      "summary": "Foremanは、Codex、OpenCode、Hermes、Deep Agents Codeをワーカーとして実行でき、対応するコーディングエージェントのセッションにも監督機能を接続できます。作業状況、変更差分、テスト結果などを意思決定モデルに渡し、完了度、要件充足、テスト証拠の十分さ、検証や人の介入の必要性などを評価",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Pirate Context Protocol (PCP)",
       "genre": "agent-framework",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
@@ -88684,6 +88719,26 @@
       ]
     },
     {
+      "name": "Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27673",
+      "published": "2026-11-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2125177755943960580"
+      ],
+      "fetched_at": "2026-12-28T02:37:00.811063+00:00",
+      "path": "articles/2026-11-20-author-hy-mt3-more-accurate-robust-and-practical-multilingual-translation-models-in-the.md",
+      "purposes": [
+        "translation",
+        "documents"
+      ]
+    },
+    {
       "name": "HyScale：学習型スパース注意の長文脈学習をスケールする",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.32057",
@@ -100506,6 +100561,27 @@
       "path": "articles/2026-11-11-author-ostris-minimax-h3-image-vae-round-trip.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "genre": "article",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と成果は記事中のAnthropicによる社内報告で、独立した実測ではない。評価データ、分類器、社内ポリシーの詳細は記事だけでは再現できず、他組織での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130965807882723558"
+      ],
+      "fetched_at": "2026-12-28T02:45:02.982221+00:00",
+      "path": "articles/2026-12-08-author-our-prs-doubled-every-45-days.-here-s-how-code-review-kept-up.md",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -118513,6 +118589,29 @@
       ]
     },
     {
+      "name": "ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順",
+      "genre": "article",
+      "url": "https://zenn.dev/exapolicy/articles/4adcf0bf86130e",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・推奨と、参照先の調査結果は記事中の記述として確認したもので、独立した実機検証は未実施。引用された約17万5千台の観測などの数値・説明も、この記事内の記載を確認した範囲であり、各原報告との個別照合はしていない。記事は2026-12-27公開と表示される。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137155562500669605"
+      ],
+      "fetched_at": "2026-12-28T02:42:40.234771+00:00",
+      "path": "articles/2026-12-27-author-llm-ollama-lan.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "security"
+      ]
+    },
+    {
       "name": "ローカルAIをデスクトップのアイコン3つから使う構成例：ComfyUI・Open WebUI・音声ツール",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/14/genai-lab-197-local-ai-daily-use-three-desktop-icons-comfyui-e-5-workflows-open-webui-0-14-0-ollama-14-models-gradio-audio-tools-kokoro-chatterbox-cohere-transcribe-resident-workers-vram-release-butto/",
@@ -123750,6 +123849,27 @@
       "path": "articles/2026-11-18-author-ai-7.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "複数のコーディングエージェントで発生した設定・コンテキストの重複コストと整理案",
+      "genre": "article",
+      "url": "https://x.com/iliakarpenkoai/status/2137167937014239704",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の取得結果はPhase 1手順の途中で途切れており、返信・スレッド全体も確認できていない。監査の数値と設定整理による削減幅は投稿者の報告で、独立した実測・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/stretchcloud/status/2137211905186070635"
+      ],
+      "fetched_at": "2026-12-28T02:45:55.498170+00:00",
+      "path": "articles/2026-12-27-author-2929aabf.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -145051,6 +145171,40 @@
       "purposes": [
         "coding-agent",
         "system"
+      ]
+    },
+    {
+      "name": "ohmyrust",
+      "genre": "coding-agent",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "repo": "agnogad/ohmyrust",
+      "license": "MIT",
+      "stars": 581,
+      "language": "Rust",
+      "created": "2026-12-05",
+      "updated": "2026-12-18",
+      "forks": 45,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1034,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・ベンチマーク等は作者による記述で、独立した実機検証ではない。READMEに列挙された言語はREADMEの翻訳言語であり、ツールの入力・出力言語対応を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130988487167865211"
+      ],
+      "fetched_at": "2026-12-28T02:49:09.603517+00:00",
+      "path": "entries/coding-agent/agnogad-ohmyrust.md",
+      "summary": "READMEによると、ohmyrustはRustプロジェクト向けの監査・雛形作成・ビルドゲートを行うCLIで、コーディングエージェントに導入するスキルも含む。doctorはRustツールチェーン、任意のエコシステムツール、RUSTC_WRAPPERの競合、edition、設定ファイルを確認する。newは複数種類のRus",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -172501,6 +172655,41 @@
       ]
     },
     {
+      "name": "memory-kernel-kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/jasonfly075/memory-kernel-kit",
+      "repo": "jasonfly075/memory-kernel-kit",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 51,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能や効果は独立に検証していない。複数エージェントがポインタに従うか、運用時の効果・再現性は未確認。READMEは英語と中国語の文書へのリンクを示すが、本文の後半は入力に含まれていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137158502749798818"
+      ],
+      "fetched_at": "2026-12-28T02:42:53.816807+00:00",
+      "path": "entries/coding-agent/jasonfly075-memory-kernel-kit.md",
+      "summary": "READMEによると、ローカルのGit管理Markdownを複数のAIコーディングエージェントで共有する記憶の正本として扱い、Claude Code、Codex CLI、Gemini/Antigravity、Cursor向けに最大8192バイトのポインタを生成する。mk proposeは記憶候補をinbox/pendi",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "minimal-persistent-agent",
       "genre": "coding-agent",
       "url": "https://github.com/DonTizi/minimal-persistent-agent",
@@ -175428,6 +175617,43 @@
       ]
     },
     {
+      "name": "Jev Review",
+      "genre": "eval",
+      "url": "https://github.com/NiazMorshed2007/jev-review",
+      "repo": "NiazMorshed2007/jev-review",
+      "license": "MIT",
+      "stars": 265,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-09-17",
+      "forks": 27,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2867,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Jev APIのトークン上限はREADMEでも未公開情報に基づく概算とされ、変更される可能性があります。料金、無料枠、APIキー取得条件は添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131018797427417270"
+      ],
+      "fetched_at": "2026-12-28T02:42:05.031673+00:00",
+      "path": "entries/eval/niazmorshed2007-jev-review.md",
+      "summary": "Claude Code、Codex、Cursor、OpenCode向けのローカルMCPサーバー。Jev APIにタスクや差分などのコンテキストを送り、正確性、複雑さ、可読性、保守性、テスト品質、セキュリティなどの品質指標ごとにスコアと信頼度を受け取る。前回評価を渡すと指標ごとの差分も返す。原因の説明やコード変更は行わず",
+      "purposes": [
+        "eval",
+        "coding-agent",
+        "mcp-server",
+        "security"
+      ]
+    },
+    {
       "name": "NoPeWorld",
       "genre": "eval",
       "url": "https://github.com/yuhangdai427/NoPeWorld",
@@ -175494,6 +175720,42 @@
       "purposes": [
         "eval",
         "agent"
+      ]
+    },
+    {
+      "name": "persona-loop",
+      "genre": "eval",
+      "url": "https://github.com/Eas00000n/persona-loop",
+      "repo": "Eas00000n/persona-loop",
+      "license": "MIT",
+      "stars": 196,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-07",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 1121,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価例は作者がREADMEで報告した結果で、モデル reviewer による判定を含み、README記載の実行では真人による評価はありません。例は一つのモデル・役割・言語に限られ、汎化や実用上の効果は独立確認されていません。Claude CodeとCodex以外の対応環境は実測されていないとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130961882559439317"
+      ],
+      "fetched_at": "2026-12-28T02:49:35.337193+00:00",
+      "path": "entries/eval/eas00000n-persona-loop.md",
+      "summary": "人設を使った応答を多数生成し、人設を見ない reviewer agent に盲検評価させ、評価結果をもとに人設を反復修正する。新規シナリオを各ラウンドに含め、途中と最終段階で人による盲検比較を行う手順もREADMEに記載。Python標準ライブラリだけで動かす個別スクリプトも掲載されている。",
+      "purposes": [
+        "eval",
+        "agent",
+        "development"
       ]
     },
     {
@@ -177079,6 +177341,41 @@
       "summary": "Jevを使った分類実験、A/B入力比較、会話ルーティング、文書フィールド抽出、コードポリシー判定、ゲームやシミュレーションを試せる。各ワークスペースの例を編集し、モックまたはLive Jevで評価できる。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "agent-evals",
+      "genre": "eval",
+      "url": "https://github.com/sermakarevich/agent-evals",
+      "repo": "sermakarevich/agent-evals",
+      "license": "MIT",
+      "stars": 27,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LangChain・LangGraphを前提とする参照構成。READMEでは他フレームワーク向けの対応範囲は確認できない。LLMを使う評価にはモデル設定とAPIキーが必要で、モデル利用料は別途発生し得る。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137176726941925689"
+      ],
+      "fetched_at": "2026-12-28T02:41:56.530038+00:00",
+      "path": "entries/eval/sermakarevich-agent-evals.md",
+      "summary": "LangChain・LangGraph Agentを one_tool、one_node、full_turn、multi_turn、saved_trajectory の5段階で評価する。graderには回答照合、ツール呼び出し規則、ツール列、実行結果、ステップ予算、ATIF形式の検証などがあり、suite checkで",
+      "purposes": [
+        "eval",
+        "agent"
       ]
     },
     {
@@ -180175,6 +180472,27 @@
         "eval",
         "language",
         "science"
+      ]
+    },
+    {
+      "name": "Leanで検証した関数を使ってRustの実装を差分テストする",
+      "genre": "eval",
+      "url": "https://zenn.dev/rikitoro/articles/1b19247ec3899a",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の例と実行手順は著者による記述。今回、実環境での実行や独立した再現確認はしていない。著者自身も差分テストで一致を確認できるのは実際に試した入力に限ると説明している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137218036994331039"
+      ],
+      "fetched_at": "2026-12-28T02:35:00.989410+00:00",
+      "path": "articles/2026-12-25-author-lean-rust.md",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -213669,6 +213987,42 @@
       ]
     },
     {
+      "name": "DesignTaste",
+      "genre": "link-inspiration",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "repo": "ethanplusai/designtaste",
+      "license": "MIT",
+      "stars": 401,
+      "language": "JavaScript",
+      "created": "2026-12-03",
+      "updated": "2026-12-17",
+      "forks": 45,
+      "open_issues": 5,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 161509,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「千篇一律なデザインを防ぐ」などの効果はREADME上の作者の説明で、独立した実測結果ではない。MCPの利用にはGitHubサインインで発行するトークンが必要。利用者の端末での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130988487167865211"
+      ],
+      "fetched_at": "2026-12-28T02:48:54.219728+00:00",
+      "path": "entries/link-inspiration/ethanplusai-designtaste.md",
+      "summary": "READMEによると、274以上の厳選サイトを掲載する公開インスピレーションライブラリと、実サイトを参考にデザインするエージェント向けスキルを提供する。スキルは参考候補の提示、文字・余白・色などの調査、参考技法を使った制作、デスクトップとスマートフォンでの初期画面確認、BRAND.mdとブランドページの作成を行う手順を",
+      "purposes": [
+        "inspiration",
+        "agent",
+        "development"
+      ]
+    },
+    {
       "name": "awesome-claude-certifications",
       "genre": "link-inspiration",
       "url": "https://github.com/RitOnchain/awesome-claude-certifications",
@@ -239988,6 +240342,39 @@
       ]
     },
     {
+      "name": "vLLM Backport",
+      "genre": "model-serving",
+      "url": "https://github.com/wtdcode/vllm-backport",
+      "repo": "wtdcode/vllm-backport",
+      "license": "Apache-2.0",
+      "stars": 398,
+      "language": "Python",
+      "created": "2026-08-04",
+      "updated": "2026-12-25",
+      "forks": 65,
+      "open_issues": 53,
+      "commits_30d": 87,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 254254,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125199044230209834"
+      ],
+      "fetched_at": "2026-12-28T02:49:49.604379+00:00",
+      "path": "entries/model-serving/wtdcode-vllm-backport.md",
+      "summary": "READMEでは、A6000、RTX 3090、A100などの旧世代GPUで複数のモデルを動かすことに重点を置いたvLLM forkと説明している。対応表にはDeepSeek、Qwen、GLMなどのモデルと量子化・KV cache構成が掲載され、RTX 4090を含むAda sm89向けDockerイメージも案内されて",
+      "purposes": [
+        "model-serving",
+        "ops"
+      ]
+    },
+    {
       "name": "TensorFold for iPhone",
       "genre": "model-serving",
       "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
@@ -240695,6 +241082,40 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "vllm-deepseek-v4-sm89",
+      "genre": "model-serving",
+      "url": "https://github.com/yhfgyyf/vllm-deepseek-v4-sm89",
+      "repo": "yhfgyyf/vllm-deepseek-v4-sm89",
+      "license": "Apache-2.0",
+      "stars": 216,
+      "language": "Python",
+      "created": "2026-06-16",
+      "updated": "2026-12-22",
+      "forks": 33,
+      "open_issues": 48,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 268037,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは8×RTX 4090の記載は歴史的な対応表・過去の起動例にあり、現行vision12の4090でのモデル全体検証は明記されていない。README中の性能・動作検証は作者の報告であり、独立確認ではない。対象GPU・モデル・リリース版ごとの実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125199044230209834"
+      ],
+      "fetched_at": "2026-12-28T02:49:51.738180+00:00",
+      "path": "entries/model-serving/yhfgyyf-vllm-deepseek-v4-sm89.md",
+      "summary": "READMEによると、このvLLM forkはSM89/AdaおよびSM120/RTX Blackwell上でDeepSeek-V4.1-Flash、DeepSeek-V4-Flash、DeepSeek-V4-Flash-Vision-Exp、GLM-5.3-Flashを実行するための適応を含む。READMEにはwhe",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -242346,6 +242767,41 @@
         "language",
         "eval",
         "integration"
+      ]
+    },
+    {
+      "name": "KVBits",
+      "genre": "model-serving",
+      "url": "https://github.com/hashgrid-labs/kvbits",
+      "repo": "hashgrid-labs/kvbits",
+      "license": "unknown",
+      "stars": 77,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 3253,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率、精度、速度、同時実行数はREADMEに記載された作者側のベンチマーク結果で、独立した再現確認はしていない。READMEは同時prefillで追加メモリが必要になる場合があると記載している。LICENSE本文の条件は提示されたREADME抜粋では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137182382856012094"
+      ],
+      "fetched_at": "2026-12-28T02:41:06.817364+00:00",
+      "path": "entries/model-serving/hashgrid-labs-kvbits.md",
+      "summary": "READMEによると、全レイヤーのKeyとValueをトークンごとに共有int4コードへ圧縮し、融合CUDA online-softmax kernelでコード空間のまま注意計算する。READMEは、Hugging Face Transformersのmodel.generate()にkvbits.KVBitsCach",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -330162,6 +330618,43 @@
       ]
     },
     {
+      "name": "Everything Muse",
+      "genre": "other",
+      "url": "https://github.com/iamaanahmad/everything-muse",
+      "repo": "iamaanahmad/everything-muse",
+      "license": "MIT",
+      "stars": 100,
+      "language": "unknown",
+      "created": "2026-12-08",
+      "updated": "2026-12-27",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは製品情報の変化を明記し、料金・提供地域・利用上限は再確認を促している。投稿にあるMuse Image APIの1枚0.01ドルという料金は、今回提供されたREADME本文では確認できない。記載された手順や機能の独立した実動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137170643187880371"
+      ],
+      "fetched_at": "2026-12-28T02:41:53.909241+00:00",
+      "path": "entries/other/iamaanahmad-everything-muse.md",
+      "summary": "Meta Muse、Muse Code、Meta Model API、Connector Platform、Chrome拡張、Personal Agent Protocol（Poppy）について、使い方、設定、開発者向けコード例、セキュリティ上の注意を参照できる。READMEには17本のガイドと10件のプロンプトが記載",
+      "purposes": [
+        "agent",
+        "development",
+        "security",
+        "web-tools"
+      ]
+    },
+    {
       "name": "SPL Open Data",
       "genre": "other",
       "url": "https://github.com/Sport-Performance-Lab/SPL-Open-Data",
@@ -335531,6 +336024,40 @@
       "summary": "macOSで音声からアプリ起動、新規ノート作成、ウェブサイトを開く、検索、テキスト入力を行う。READMEによると、発話途中の部分書き起こしをJevに送り、アプリ名が明確になった場合は発話途中に起動し、検索や入力などは発話の間を待つ。複数の指示を続けて話すこともできる。これらはREADME記載の説明であり、独立した実機",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "KouRoute",
+      "genre": "other",
+      "url": "https://github.com/kouhei1970/KouRoute",
+      "repo": "kouhei1970/KouRoute",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 1519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある複雑基板での他ツールとの比較結果は、提供されたREADME本文の範囲では確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137188424402739421"
+      ],
+      "fetched_at": "2026-12-28T02:37:17.198216+00:00",
+      "path": "entries/other/kouhei1970-kouroute.md",
+      "summary": "KiCadの.kicad_pcbを入力して自動配線し、KiCadのDRCを実行して違反した配線を引き直す。GNDなどの面への接続、既存配線を残して不足分を引く--keep-tracksにも対応。部品配置機能では小さな部品や設定したIC・FETなどを配置できる。元の基板ファイルは変更せず、別ファイルに結果を出力する。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -342795,6 +343322,40 @@
       ]
     },
     {
+      "name": "evoeditor",
+      "genre": "other",
+      "url": "https://github.com/hiromimie/evoeditor",
+      "repo": "hiromimie/evoeditor",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "Rust",
+      "created": "2026-12-13",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9214,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はLSPなしで定義ジャンプ・参照検索が使えるとするが、READMEではこれらはLSP機能で、PCにインストールされた言語サーバーを使用すると説明している。 投稿は定義ジャンプと参照検索がLSPなしで使えると述べるが、READMEではこれらはLanguage servers (LSP)機能として記載され、PCにインストールされた言語サーバーを使用するとある。READMEが説明する対応言語数は12ではなく、構文ハイライト対象には複数の言語が列挙されている。投稿にあるISO-2022-JP等の個別機能はREADMEで確認できるが、投稿記載の最新バージョンv0.6.22、Apple Silicon以外の対応条件、Windows conhostの警告は添付READMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137197425056264358"
+      ],
+      "fetched_at": "2026-12-28T02:40:37.000600+00:00",
+      "path": "entries/other/hiromimie-evoeditor.md",
+      "summary": "公式READMEによると、日本語IME入力や幅広文字・結合文字の表示、UTF-8、UTF-16、Shift_JIS、EUC-JP、ISO-2022-JPなどの検出と編集に対応する。変更せず保存した場合は元と同じバイト列に戻り、書き戻せない文字を含むファイルは読み取り専用で開く。サイドバイサイドおよびインラインの差分表示",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "skillrex",
       "genre": "other",
       "url": "https://github.com/carteakey/skillrex",
@@ -343211,6 +343772,40 @@
       "summary": "中央の4層を2周するLooped Transformerと、各トークンを42個のexpertから上位2個へ振り分けるMoEの構成を、図とコードで読めます。READMEは実験でのモデル構成と学習結果も報告しています。",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "Mixtape",
+      "genre": "other",
+      "url": "https://github.com/iSweat-exe/mixtape",
+      "repo": "iSweat-exe/mixtape",
+      "license": "GPL-3.0",
+      "stars": 2,
+      "language": "Rust",
+      "created": "2026-11-29",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 10,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 75,
+      "size_kb": 18151,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はDeezerも再生サービスとして扱うように読めますが、READMEではDeezerは検索のみと記載されています。本文ではREADMEに合わせてください。READMEによるとmacOSとLinuxはWindowsよりテストが少なく、Windows/macOSの配布物は署名・公証されていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137203224763674693"
+      ],
+      "fetched_at": "2026-12-28T02:36:19.290359+00:00",
+      "path": "entries/other/isweat-exe-mixtape.md",
+      "summary": "Spotify、YouTube Music、SoundCloudをひとつのアプリで検索し、ライブラリと再生キューをまとめて扱えます。SpotifyプレイリストはリンクまたはSpotifyのデータエクスポートから取り込めます。友人とプレイリストを共有し、所有者・編集者・閲覧者の権限を設定できます。同じ曲を各自のアカウント",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -346575,6 +347170,33 @@
       ]
     },
     {
+      "name": "Firworks Gemma 4 E2B Pro 40L",
+      "genre": "other",
+      "url": "https://huggingface.co/Firworks/gemma-4-E2B-pro-40L",
+      "model": "Firworks/gemma-4-E2B-pro-40L",
+      "license": "gemma",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク、学習条件、KVキャッシュ値は配布者の報告であり、独立に再現・検証されていない。モデルカードにはより新しい45層版への案内もある。",
+      "downloads": 137,
+      "likes": 1,
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131055338061205506"
+      ],
+      "fetched_at": "2026-12-28T02:37:28.115262+00:00",
+      "path": "models/other/firworks-gemma-4-e2b-pro-40l.md",
+      "summary": "Gemma 4 E2B-itを基にした40層の画像・テキスト対応モデル。モデルカードは推論・コーディング用途などを挙げ、Transformersでの読み込み例を掲載している。音声・画像タワーは保持したと配布者が説明している。",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "FreeSkills",
       "genre": "other",
       "url": "https://github.com/ashugh12/freeskills",
@@ -346693,6 +347315,36 @@
         "coding-agent",
         "vision",
         "writing"
+      ]
+    },
+    {
+      "name": "Gemma 4 E2B-it",
+      "genre": "other",
+      "url": "https://huggingface.co/google/gemma-4-E2B-it",
+      "model": "google/gemma-4-E2B-it",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは多言語対応を35以上の言語と説明しているが、対応言語の完全な一覧や日本語の明示は確認できない。実行時の必要メモリや対応ハードウェアの具体的条件は記載を確認できず。",
+      "downloads": 2211803,
+      "likes": 1250,
+      "created": "2026-03-02",
+      "updated": "2026-11-03",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131055338061205506"
+      ],
+      "fetched_at": "2026-12-28T02:39:08Z",
+      "path": "models/other/google-gemma-4-e2b-it.md",
+      "summary": "Googleのモデルカードでは、テキスト・画像・音声の入力を扱い、テキストを生成するモデルと説明されている。文章生成、コード生成、推論、画像理解、音声認識、音声から別言語へのテキスト翻訳などの用途が挙げられている。これらはモデル提供者による説明であり、個別環境での性能を独立に確認したものではない。",
+      "purposes": [
+        "tts-audio",
+        "coding-agent",
+        "vision",
+        "translation"
       ]
     },
     {
@@ -352042,6 +352694,61 @@
       ]
     },
     {
+      "name": "gemma-4-E2B-pro-40L-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/gemma-4-E2B-pro-40L-GGUF",
+      "model": "mradermacher/gemma-4-E2B-pro-40L-GGUF",
+      "license": "gemma",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含む対応言語の範囲は対象リポジトリの資料で確認できない。量子化ファイルの必要メモリや実行環境ごとの互換性も一律には示されていない。",
+      "downloads": 3530,
+      "likes": 3,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131055338061205506"
+      ],
+      "fetched_at": "2026-12-28T02:37:43.686527+00:00",
+      "path": "models/other/mradermacher-gemma-4-e2b-pro-40l-gguf.md",
+      "summary": "Gemma 4 E2B-pro-40LをGGUF形式で量子化したモデル群。配布ページにはQ2_KからF16までの複数形式があり、llama.cpp、Ollama、Transformersなどでの利用例が記載されている。",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
+      "name": "gemma-4-E2B-pro-40L-i1-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/gemma-4-E2B-pro-40L-i1-GGUF",
+      "model": "mradermacher/gemma-4-E2B-pro-40L-i1-GGUF",
+      "license": "gemma",
+      "downloads": 7275,
+      "likes": 1,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2131055338061205506"
+      ],
+      "fetched_at": "2026-12-28T02:38:36Z",
+      "path": "models/other/mradermacher-gemma-4-e2b-pro-40l-i1-gguf.md",
+      "summary": "Firworksのgemma-4-E2B-pro-40LをGGUF形式で量子化したモデルを取得し、対応するローカル推論ソフトで利用できる。配布ページには複数のi1量子化ファイルがあり、例としてQ4_K_Mは約4.0 GBと記載されている。配布者はQ4_K_Mを「fast, recommended」と説明しているが、速度",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "gpt-oss-120b",
       "genre": "other",
       "url": "https://huggingface.co/openai/gpt-oss-120b",
@@ -352397,6 +353104,40 @@
       "summary": "Notionの読み取り結果から重複したラッパーを除き、指定列をTSV・Markdown・JSONLに変換するCLI。notion-cliの出力、rows／SQL結果、fetch形式、REST APIのページオブジェクトに対応する。ページ本文の取得、自動ページ送り、RESTの25件超の省略通知には対応しない。",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "rubima-editor（るびまエディタ）",
+      "genre": "other",
+      "url": "https://github.com/rubima/rubima-editor",
+      "repo": "rubima/rubima-editor",
+      "license": "unknown",
+      "stars": 0,
+      "language": "CSS",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 6,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 116,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では「バックエンド不要」と説明されていますが、添付READMEだけでは依存関係や実行条件の詳細を確認できません。ライセンスは取得済みメタデータで unknown です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137194479945921005"
+      ],
+      "fetched_at": "2026-12-28T02:40:49.359079+00:00",
+      "path": "entries/other/rubima-rubima-editor.md",
+      "summary": "Rubyist Magazine（るびま）の記事を、本番と同じ見た目でプレビューしながら執筆する静的Webエディタです。通常記事・地域Ruby会議レポート・インタビュー・書評の4種類のテンプレートと、安全なYAML frontmatter生成を備えます。リアルタイムのルールチェックとワンクリック自動修正、PC・タブレッ",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -363438,6 +364179,42 @@
       ]
     },
     {
+      "name": "Jev-Mem",
+      "genre": "rag",
+      "url": "https://github.com/libingzheren/Jev-Mem",
+      "repo": "libingzheren/Jev-Mem",
+      "license": "MIT",
+      "stars": 302,
+      "language": "Python",
+      "created": "2026-09-20",
+      "updated": "2026-09-28",
+      "forks": 28,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3018,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LoCoMoの品質・速度の数値はREADMEが論文の報告として引用している値で、独立検証ではない。デモは決定論的なモック判断・埋め込みを使い、品質測定を行わない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2131018797427417270"
+      ],
+      "fetched_at": "2026-12-28T02:42:52.923813+00:00",
+      "path": "entries/rag/libingzheren-jev-mem.md",
+      "summary": "観察データを保持し、意味・時間・因果・エンティティの関係グラフを使ってエージェントの記憶を構築・検索する。System-Oneコントローラーが記憶の分類、検索経路、探索予算、候補評価、証拠の充足度を制御し、System-Twoの言語モデルが選択された証拠から回答を生成する。判断のトレースを確認できる。",
+      "purposes": [
+        "rag",
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "Tangentry",
       "genre": "rag",
       "url": "https://github.com/mu-zi-lee/Tangentry",
@@ -370914,6 +371691,41 @@
       "summary": "録音やライブ音声を話者ごとの時間区間に分割する。ストリーミングと非ストリーミングに対応し、複数録音間の話者の紐付けも作者が説明している。公開デモは事前計算済みの5会話の再生。ライブ推論は自身のGPU環境で実行する。",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Yuzu-TTS Mini",
+      "genre": "tts-audio",
+      "url": "https://github.com/skins-777/Yuzu-TTS-Mini",
+      "repo": "skins-777/Yuzu-TTS-Mini",
+      "license": "Apache-2.0",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 14042,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・認識誤り率・UTMOS値・盲聴結果は作者による報告で、独立実測ではない。盲聴は作者1人によるもの。学習一式と元音声はこのリリースに含まれない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137162915010711664"
+      ],
+      "fetched_at": "2026-12-28T02:42:13.165278+00:00",
+      "path": "entries/tts-audio/skins-777-yuzu-tts-mini.md",
+      "summary": "英語の単一話者音声をローカルで合成できる。READMEでは、Python 3.12環境で依存関係を導入後、テキストから24 kHzモノラルWAVを生成する手順を案内している。依存関係の導入後は合成にGPU、APIキー、ネットワーク接続を必要としないと記載。",
+      "purposes": [
+        "tts-audio",
+        "network"
       ]
     },
     {
@@ -384419,6 +385231,41 @@
       "summary": "LynnReal-Handは、初期画像とテキストで場面を設定し、手の動きとカメラ軌道で物体をつかむ、離す、両手で操作する動きを制御する。READMEには7つの例への案内があり、入力記録とBase/Fastの出力例が掲載されている。",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Wrap Anything",
+      "genre": "video-gen",
+      "url": "https://github.com/Butter-Creatives/wrap-anything",
+      "repo": "Butter-Creatives/wrap-anything",
+      "license": "MIT",
+      "stars": 421,
+      "language": "HTML",
+      "created": "2026-11-30",
+      "updated": "2026-12-09",
+      "forks": 147,
+      "open_issues": 0,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 62078,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130988487167865211"
+      ],
+      "fetched_at": "2026-12-28T02:48:32.710610+00:00",
+      "path": "entries/video-gen/butter-creatives-wrap-anything.md",
+      "summary": "エージェントにCSV・JSONのエクスポート、好きなもののリスト、写真や動画クリップなどを渡し、縦型のアニメーション付き振り返り動画を作るためのスキルとプロジェクトテンプレート。READMEによると、スタイル選択、シーン構成、編集可能な色・フォント・テキスト定数を含む単一のp5.jsスケッチの作成、プレビューと動画書き",
+      "purposes": [
+        "video-gen",
+        "assets",
+        "agent",
+        "animation"
       ]
     },
     {
