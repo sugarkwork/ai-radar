@@ -1,5 +1,5 @@
 {
-  "count": 12954,
+  "count": 12969,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -88892,6 +88892,27 @@
       ]
     },
     {
+      "name": "Ideogram 4.6のバウンディングボックスによる文字編集の作例とプロンプト",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ygvr9w/ideogram_46_bbox_text_editing_impressions_very/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はIdeogram 4.6への早期アクセスで試したと述べている。現在の利用条件や同じ結果の再現性はこの記事から確認できず、「非常に優れている」という評価も投稿者の所感であり独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2130978382452302121"
+      ],
+      "fetched_at": "2026-12-28T01:49:19.835417+00:00",
+      "path": "articles/2026-12-09-author-ideogram-4.6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Ideogram 4.6・H3 Image・Qwen Image 2.1 の画像編集比較",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1ylefzd/ideogram_46_edit_vs_h3_image_edit_vs_qwen_image/",
@@ -97835,6 +97856,25 @@
       ]
     },
     {
+      "name": "Nano Banana 3を発表：Geminiの画像作成・編集体験を一新",
+      "genre": "article",
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3-gemini-app/",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2130996279073542614"
+      ],
+      "fetched_at": "2026-12-28T01:35:36.223161+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3-gemini.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.26157",
@@ -97896,6 +97936,27 @@
       "purposes": [
         "security",
         "ops"
+      ]
+    },
+    {
+      "name": "NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.14469",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用時の再現性や動作は未確認。論文の性能・一貫性に関する記述は著者らの報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131011060782027019"
+      ],
+      "fetched_at": "2026-12-28T01:44:33.543730+00:00",
+      "path": "articles/2026-12-09-author-navicraft-scaling-generalizable-3d-scene-editing-in-native-3d-latent-space.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -102478,6 +102539,28 @@
       ]
     },
     {
+      "name": "Qwen-Audio-3.1-Captioner Technical Report",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.14740",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は論文著者による報告であり、独立した再現・実用検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SoundPapers/status/2131013149880914313"
+      ],
+      "fetched_at": "2026-12-28T01:45:07.994708+00:00",
+      "path": "articles/2026-12-09-author-qwen-audio-3.1-captioner-technical-report.md",
+      "purposes": [
+        "tts-audio",
+        "language"
+      ]
+    },
+    {
       "name": "Qwen-Image-2.1の参照画像編集でKVキャッシュを再利用する仕組み",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.18943",
@@ -104989,6 +105072,27 @@
       ]
     },
     {
+      "name": "Scaling a coordinated response to critical vulnerabilities",
+      "genre": "article",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響範囲の調査、ラボでの検証、一時的な防御策の設計・試験はOpenAIによる報告であり、この記事だけでは手順や結果を独立に再現・確認できない。記事はMicrosoftの更新情報にも触れているが、対象バージョンや適用条件はMicrosoftの案内で確認する必要がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130981104689766679"
+      ],
+      "fetched_at": "2026-12-28T01:48:09.874534+00:00",
+      "path": "articles/2026-12-08-author-scaling-a-coordinated-response-to-critical-vulnerabilities.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Scaling agentic discovery reveals anomalous biological phenomena",
       "genre": "article",
       "url": "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf",
@@ -106762,6 +106866,30 @@
       "path": "articles/2026-12-21-author-steppe-2.0-ayvae-2d-rgba.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27915",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるStereoVLM-2Bの94.51%、単眼80.82%、無関係な右画像70.16%の比較、およびGPT-6 Astraとの比較の詳細条件は、今回確認したarXiv要約だけでは照合できていない。論文著者の報告値として扱い、独立実測とはみなさない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125195979141845231"
+      ],
+      "fetched_at": "2026-12-28T01:45:43.433562+00:00",
+      "path": "articles/2026-11-20-author-stereovlm-binocular-vision-language-models-for-metric-3d-spatial-reasoning.md",
+      "purposes": [
+        "3d-motion",
+        "language",
+        "vision",
+        "eval"
       ]
     },
     {
@@ -120386,6 +120514,27 @@
       ]
     },
     {
+      "name": "拡散モデル超速習 ― 結局はみんな最小二乗法",
+      "genre": "article",
+      "url": "https://www.bigdata-navi.com/aidrops/11640/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は概説で、著者が説明の大幅な省略とサンプリング手法の省略を明記しています。本文の手法説明や生成品質・計算回数に関する記述は著者の説明であり、本確認では独立検証していません。実装手順を再現するには各手法の論文等で補う必要があります。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIcia_Solid/status/2130988537143349623"
+      ],
+      "fetched_at": "2026-12-28T01:43:38.723013+00:00",
+      "path": "articles/2026-12-09-author-4a383599.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "推特被封的50天，我给一家年营收千万的教育公司做AI化转型",
       "genre": "article",
       "url": "https://x.com/i/article/2121928810828283905",
@@ -123317,6 +123466,27 @@
       "purposes": [
         "agent",
         "development"
+      ]
+    },
+    {
+      "name": "認知負荷の減らし方 ～開発にも日常業務にも活かせるノウハウ～",
+      "genre": "article",
+      "url": "https://speakerdeck.com/minorun365/2026-11-lab-datsubotorunekku-ningen",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順とHTML共有くんの利用実績・機能は著者の講演資料に記載された内容であり、独立した動作確認や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2125190235252478178"
+      ],
+      "fetched_at": "2026-12-28T01:36:33.444714+00:00",
+      "path": "articles/2026-11-18-author-7463dd39.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -140825,6 +140995,40 @@
       ]
     },
     {
+      "name": "Luvus",
+      "genre": "coding-agent",
+      "url": "https://github.com/RizRiyz/luvus",
+      "repo": "RizRiyz/luvus",
+      "license": "Apache-2.0",
+      "stars": 1039,
+      "language": "Rust",
+      "created": "2026-06-22",
+      "updated": "2026-12-28",
+      "forks": 70,
+      "open_issues": 50,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 97,
+      "size_kb": 56506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130983112180191403"
+      ],
+      "fetched_at": "2026-12-28T01:41:09.311026+00:00",
+      "path": "entries/coding-agent/rizriyz-luvus.md",
+      "summary": "対応エージェントをサイドバーで稼働中・入力待ち・完了・待機中として表示し、セッション名、トークン、コスト、コンテキスト使用量を確認できます。複数のエージェントやシェルをペインで並べ、ペイン・タブ・名前付きセッションを操作できます。Claude、Grok、Codex、Pi、OMPのセッションは文脈を保ったフォークに対応す",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Codex Slides",
       "genre": "coding-agent",
       "url": "https://github.com/nexu-io/codex-slides",
@@ -151114,6 +151318,42 @@
       "summary": "Right Brainが目的・設計・全体への影響を、Left Brainが契約・境界条件・実コードを検査し、主エージェントが統合・修正・検証する。単純な編集はローカルの短いレビューに留める設計。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Iki",
+      "genre": "coding-agent",
+      "url": "https://github.com/zeikar/iki",
+      "repo": "zeikar/iki",
+      "license": "MIT",
+      "stars": 155,
+      "language": "TypeScript",
+      "created": "2026-06-04",
+      "updated": "2026-12-28",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 201318,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2130978973090013587"
+      ],
+      "fetched_at": "2026-12-28T01:48:10.961694+00:00",
+      "path": "entries/coding-agent/zeikar-iki.md",
+      "summary": ".ikiファイル形式の2DキャラクターをWebページ上で再生し、まばたき、視線移動、呼吸、髪の揺れなどのモーションを扱う。READMEでは、完成画像からレイヤーを作成して自動リギングする方法、画像とAIエージェントを使ってリギングする方法、文章からキャラクターを作る方法、既存のPNGレイヤーまたはPSDをブラウザー上で",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
@@ -203497,6 +203737,25 @@
       ],
       "fetched_at": "2026-12-21T10:07:05.327174+00:00",
       "path": "articles/2026-12-19-u-asaghon-multi-character-lora-moss.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Nano Banana 3で画像制作に緻密なクリエイティブコントロールを",
+      "genre": "image-gen",
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3/",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2130996255145009533"
+      ],
+      "fetched_at": "2026-12-28T01:37:17.008408+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3.md",
       "purposes": [
         "image-gen"
       ]
@@ -318227,6 +318486,40 @@
       ]
     },
     {
+      "name": "lxask",
+      "genre": "other",
+      "url": "https://github.com/arxhr007/lxask",
+      "repo": "arxhr007/lxask",
+      "license": "MIT",
+      "stars": 406,
+      "language": "Rust",
+      "created": "2026-10-24",
+      "updated": "2026-12-26",
+      "forks": 28,
+      "open_issues": 0,
+      "commits_30d": 85,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・ベンチマーク値は作者側の報告で、独立検証は確認できていません。提供されたREADME本文は途中で切れているため、後半の記載は評価していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125169315544527185"
+      ],
+      "fetched_at": "2026-12-28T01:46:12.041222+00:00",
+      "path": "entries/other/arxhr007-lxask.md",
+      "summary": "自然言語の依頼からLinuxコマンドを提案します。READMEによると、提案コマンドをmanページとtldrで照合し、シェル構文も解析して既知の誤りや文書化されていない部分を検出します。確認を通過しても、コマンドが実行できることや意図どおりに動くことの証明にはならないと説明されています。対話はローカルで行う設計です。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Valkyrien Skies 2",
       "genre": "other",
       "url": "https://github.com/ValkyrienSkies/Valkyrien-Skies-2",
@@ -328411,6 +328704,39 @@
       "summary": "MuseからGrok Buildの組み込みx_searchを呼び出し、Xの公開投稿を検索する。READMEでは、日付・アカウント・URLとともにトレンド投稿、返信、引用を取得すると説明している。検索結果はGrokが生成する要約であり、重要な判断では元投稿をURLから確認するよう記載されている。",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "Pixel",
+      "genre": "other",
+      "url": "https://github.com/Summer110622/Pixel",
+      "repo": "Summer110622/Pixel",
+      "license": "MIT",
+      "stars": 107,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-24",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 1096,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2130980859197227182"
+      ],
+      "fetched_at": "2026-12-28T01:46:19.927157+00:00",
+      "path": "entries/other/summer110622-pixel.md",
+      "summary": "UTF-8バイト列をRGB tripletに可逆変換し、[batch, sequence, 3]のpixel tensorを入力に因果モデルを学習・評価・生成します。学習済みBPEやWordPiece語彙、tokenizer、input_idsは使いません。Transformersの設定・モデルインターフェースに対応し",
+      "purposes": [
+        "training",
+        "model-design"
       ]
     },
     {
@@ -344522,6 +344848,33 @@
       "purposes": [
         "language",
         "training"
+      ]
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+      "genre": "other",
+      "url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+      "model": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は拒否動作を除去したモデルと説明し、危険な要求を含む独自ベンチマークの結果も掲載しているが、いずれも作者による記述で独立検証は未確認。利用には18歳以上などのゲート条件が記載されている。",
+      "downloads": 6755,
+      "likes": 834,
+      "created": "2026-10-18",
+      "updated": "2026-10-18",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mingzi206/status/2125192798945374241"
+      ],
+      "fetched_at": "2026-12-28T01:43:08.907426+00:00",
+      "path": "models/other/dealignai-deepseek-v4.1-flash-1017-uncensored-fp8.md",
+      "summary": "モデルカードでは、画像・動画入力、ツール呼び出し、推論強度の指定に対応し、拒否動作を除去したモデルと説明されています。これらの機能説明は配布者による記載です。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -389161,6 +389514,41 @@
         "video-gen",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "AI UGC Ad Kit",
+      "genre": "video-gen",
+      "url": "https://github.com/flowith-ai/ai-ugc-ad-kit",
+      "repo": "flowith-ai/ai-ugc-ad-kit",
+      "license": "unknown",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-18",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 91811,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130994729156235401"
+      ],
+      "fetched_at": "2026-12-28T01:38:31.381189+00:00",
+      "path": "entries/video-gen/flowith-ai-ai-ugc-ad-kit.md",
+      "summary": "キャラクター200人分の設定画像・人物情報・生成プロンプトと、商品カテゴリ20種などを含む広告用プロンプト1,000件を提供。プロンプトには首フレーム用、画像から動画を生成する用、口播の各要素がある。サンプル広告の字幕、AIラベル、カット、クロスフェード、音量調整、QCをコードで処理する構成もREADMEに記載。",
+      "purposes": [
+        "video-gen",
+        "media"
       ]
     },
     {
