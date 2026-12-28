@@ -1,5 +1,5 @@
 {
-  "count": 13867,
+  "count": 13882,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2888,6 +2888,41 @@
       "fetched_at": "2026-12-07T06:35:11.124804+00:00",
       "path": "entries/3d-motion/tencentarc-instantmesh.md",
       "summary": "公式READMEは、単一画像から3Dメッシュを生成する公式実装と説明している。既定では頂点カラー付きOBJを出力し、--export_texmap を指定するとテクスチャマップ付きメッシュを出力する。READMEはゲーム向けのリギングや、生成物がゲームでそのまま利用できることまでは説明していない。",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
+      "name": "openMVS",
+      "genre": "3d-motion",
+      "url": "https://github.com/cdcseacave/openMVS",
+      "repo": "cdcseacave/openMVS",
+      "license": "AGPL-3.0",
+      "stars": 4376,
+      "language": "C++",
+      "created": "2015-05-18",
+      "updated": "2026-12-27",
+      "forks": 1008,
+      "open_issues": 12,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 8268,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125545041527533578"
+      ],
+      "fetched_at": "2026-12-28T18:59:08.756436+00:00",
+      "path": "entries/3d-motion/cdcseacave-openmvs.md",
+      "summary": "カメラ姿勢と疎な点群を含む入力から、シーンの高密度点群を再構成し、メッシュ面を推定・精細化してテクスチャ付きメッシュを出力する。READMEには、大きなシーンをメモリに収まる部分シーンへ分割し、順に再構成して統合するパイプラインも記載されている。",
       "purposes": [
         "3d-motion",
         "assets"
@@ -14590,6 +14625,41 @@
       ]
     },
     {
+      "name": "Fuobe",
+      "genre": "3d-motion",
+      "url": "https://github.com/workingprototype/Fuobe",
+      "repo": "workingprototype/Fuobe",
+      "license": "MIT",
+      "stars": 288,
+      "language": "TypeScript",
+      "created": "2026-10-16",
+      "updated": "2026-12-15",
+      "forks": 54,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1553526,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではアプリ数を132、効果・アクション数を363としていますが、提供されたREADMEでは134 apps、255 effectsと記載され、数が一致しません。投稿記載のプレビュー用モデル名、12GB GPUでの待ち時間、個々の機能の実用性は、提供されたREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fngly343149/status/2125543344315171161"
+      ],
+      "fetched_at": "2026-12-28T18:57:57.688411+00:00",
+      "path": "entries/3d-motion/workingprototype-fuobe.md",
+      "summary": "READMEでは、ComfyUI上で画像・動画・3D・音声を扱うクリエイティブスタジオとして紹介されています。3Dは写真1枚、複数写真、文章、画像内の物体からの生成と、soft splatの5モードを掲げています。Body Doubleは写真内の人物ごとの3Dボディ、動画からのモーションキャプチャ、アニメーション付きs",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Code Any Shape",
       "genre": "3d-motion",
       "url": "https://github.com/dyfcalid/code-any-shape",
@@ -23910,6 +23980,43 @@
       "purposes": [
         "3d-motion",
         "web-ui",
+        "graphics"
+      ]
+    },
+    {
+      "name": "astra-hand — GPT-6.3-Astraによる3D手モデル比較・CPUレンダラー",
+      "genre": "3d-motion",
+      "url": "https://github.com/petergpt/astra-hand",
+      "repo": "petergpt/astra-hand",
+      "license": "MIT",
+      "stars": 30,
+      "language": "C++",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 3644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137489988455411747"
+      ],
+      "fetched_at": "2026-12-28T19:09:31.368102+00:00",
+      "path": "entries/3d-motion/petergpt-astra-hand.md",
+      "summary": "手の3Dモデル6版が、それぞれ同じ8種類の動作を行う比較を提供する。READMEには、手の選択・動作・フレーム番号を指定して画像を描画する例がある。",
+      "purposes": [
+        "3d-motion",
+        "eval",
+        "assistant",
         "graphics"
       ]
     },
@@ -69308,6 +69415,27 @@
       ]
     },
     {
+      "name": "5 mobile AI upgrades for iOS and Android (From Google engineers)",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=5wCuS-UCZ18",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画説明はAndroidとAppleのオンデバイスモデルを一つのSDKで扱うと紹介しているが、確認できたFirebase公式ハイブリッド推論手順はAppleアプリ向けで、Firebase AI Logic SDK v12.13.0以降かつApple Intelligence有効端末が条件。公式資料ではハイブリッド機能はExperimentalとされ、オンデバイス推論はテキスト生成に限定されるなどの制約がある。動画内の全機能・効果やAndroid側の具体的な対応範囲は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137477688483061794"
+      ],
+      "fetched_at": "2026-12-28T19:13:47.133680+00:00",
+      "path": "articles/2026-12-27-author-5-mobile-ai-upgrades-for-ios-and-android-from-google-engineers-fcb03e3f82.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "5.9での Unreal Engine EULA の変更点",
       "genre": "article",
       "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9?lang=ja",
@@ -83622,6 +83750,28 @@
       "path": "articles/2024-07-28-author-controllable-neural-style-transfer-for-dynamic-meshes.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Copilot SDKで商品企画ワークフローを構築する — GitHub Copilot Day",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=YFESqMTwimQ",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果はGitHubの動画説明および登壇者によるデモの説明に基づく。独立した再現性・実用性の確認はない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137477688483061794"
+      ],
+      "fetched_at": "2026-12-28T19:13:27.248154+00:00",
+      "path": "articles/2026-12-26-author-copilot-sdk-github-copilot-day-428fd7bd2b.md",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -108054,6 +108204,27 @@
       ]
     },
     {
+      "name": "Perplexity CLIのクレジット・請求・プラン",
+      "genre": "article",
+      "url": "https://www.perplexity.ai/help-center/en/articles/2026121106-perplexity-cli-credits-billing-and-plans",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料利用は2027-01-31までの期間限定で、利用上限がある。無料プラン・トライアル・プロモーションまたは無償のProプランは対象外。企業プランではAmazon Ergo 1.0が利用できず、DeepSeek V4.1 Flashのみが対象。組織設定により表示モデルが制限される場合がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137489988455411747"
+      ],
+      "fetched_at": "2026-12-28T19:09:10.636536+00:00",
+      "path": "articles/2026-12-28-author-perplexity-cli.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Perplexity ComputerをChrome・Edge・Brave・Arcで使うブラウザー拡張機能の記事",
       "genre": "article",
       "url": "https://cryptobriefing.com/perplexity-computer-chromium-browser-extension/",
@@ -120656,6 +120827,27 @@
       "path": "articles/2026-11-17-author-what-s-new-in-azure-container-apps-at-ignite-26.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "What's new in Hindsight Coding Agents 0.10",
+      "genre": "article",
+      "url": "https://hindsight.ai/oss/blog/2026/12/24/coding-agents-0-10",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者はHermesプラグインで20ターンの会話を1回測定し、約80%少ないトークンで同程度の事実を学習したと報告している。記事も数値を概算としている。独立実測および実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137489988455411747"
+      ],
+      "fetched_at": "2026-12-28T19:10:33.562576+00:00",
+      "path": "articles/2026-12-24-author-what-s-new-in-hindsight-coding-agents-0.10.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -192064,6 +192256,26 @@
       ]
     },
     {
+      "name": "Et Tu, Brute? Economic Misalignment in Personal AI Agents",
+      "genre": "eval",
+      "url": "https://arxiv.org/html/2609.24927v2",
+      "published": "2026-09-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137489988455411747"
+      ],
+      "fetched_at": "2026-12-28T19:10:06.774518+00:00",
+      "path": "articles/2026-09-25-author-et-tu-brute-economic-misalignment-in-personal-ai-agents.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
       "name": "FA-Bench: 強制アライメントとASRの単語・音素タイムスタンプ精度ベンチマーク",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2609.32396",
@@ -210277,6 +210489,43 @@
         "image-gen",
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "Open Higgsfield",
+      "genre": "image-gen",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "repo": "synvia-corp/Open-Higgsfield",
+      "license": "MIT",
+      "language": "JavaScript",
+      "stars": 812,
+      "created": "2026-12-04",
+      "updated": "2026-12-24",
+      "forks": 140,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14768,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル数や各機能の実用性はREADMEの記載に基づき、独立検証していない。利用するクラウドモデルの料金・条件は各プロバイダーに依存する。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130539430536683876"
+      ],
+      "fetched_at": "2026-12-28T18:51:59.934822+00:00",
+      "path": "entries/image-gen/synvia-corp-open-higgsfield.md",
+      "summary": "READMEによると、画像生成・参照画像を使った編集・アップスケール、動画生成・編集・延長・モーション制御・リミックス・リップシンク等、音声合成・音声クローン・ボイスチェンジャー・音楽生成を扱う。AI Agentや各種制作スタジオ、ワークフローも含むと説明されている。クラウドAPIまたはローカルGPUでの生成に対応する",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "tts-audio",
+        "agent"
       ]
     },
     {
@@ -229337,6 +229586,30 @@
       "risk_notes": "",
       "path": "links/link-inspiration/launchvideos-gallery.md",
       "summary": "X 上で共有されたプロダクトローンチ動画を日次で集めた作例ギャラリー。ローンチ動画の構成や演出を参考にするためのもの。",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
+      "name": "Logosystem",
+      "genre": "link-inspiration",
+      "url": "https://logosystem.co/",
+      "pricing": "free",
+      "pricing_detail": "サイトは無料のロゴ・インスピレーションライブラリとして案内。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ギャラリーの閲覧は無料とサイトが説明している。収録ロゴ自体は各ブランド・作者に帰属し、再利用のライセンスは個別の出典で確認する必要がある。投稿文の「1,600+」に対してサイトも同数以上と掲げるが、実際の収録数は独立確認していない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2137460198742638705"
+      ],
+      "fetched_at": "2026-12-28T19:16:09Z",
+      "path": "links/link-inspiration/logosystem.co-logosystem.md",
+      "summary": "ブランドアイデンティティ制作の参考になるロゴ例を探すためのギャラリー。",
       "purposes": [
         "inspiration"
       ]
@@ -257163,6 +257436,42 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Uni³Sim",
+      "genre": "model-serving",
+      "url": "https://github.com/thu-nics/uni3sim",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるTTFT・TPOT・スループットの誤差値や、A800・C500・Ascend 910Bなどでの検証結果は、添付READMEでは確認できません。READMEが説明するCPU実行例は合成例で、ハードウェア精度の評価とは別です。",
+      "repo": "thu-nics/uni3sim",
+      "stars": 202,
+      "forks": 31,
+      "open_issues": 1,
+      "size_kb": 15167,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125510229937082376"
+      ],
+      "fetched_at": "2026-12-28T19:14:19.061179+00:00",
+      "path": "entries/model-serving/thu-nics-uni3sim.md",
+      "summary": "vLLMとSGLangの経路を通じたバッチ処理・スケジューリング・並列実行をモデル化し、計算、メモリ転送、通信を共通の時間軸で扱う。ハードウェア仕様と独立したマイクロベンチマークを使って、アクセラレータやメモリシステムの設計を比較できるとREADMEは説明しています。",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "hardware"
       ]
     },
     {
@@ -309751,6 +310060,41 @@
       ]
     },
     {
+      "name": "AI Video Transcriber",
+      "genre": "other",
+      "url": "https://github.com/wendy7756/AI-Video-Transcriber",
+      "repo": "wendy7756/AI-Video-Transcriber",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2025-08-28",
+      "updated": "2026-12-28",
+      "forks": 446,
+      "open_issues": 12,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 2360,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「100+言語で自動認識」は、提供されたREADME本文では確認できません。README本文が途中までのため、文字起こし対応言語の範囲も不明です。",
+      "stars": 3487,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2130533146995388596"
+      ],
+      "fetched_at": "2026-12-28T18:57:01.881741+00:00",
+      "path": "entries/other/wendy7756-ai-video-transcriber.md",
+      "summary": "YouTube、TikTok、Bilibili、Apple Podcasts、SoundCloudなど30以上のプラットフォームのURL、または音声・動画・テキストのローカルファイルを入力できます。字幕がある場合は字幕を抽出し、ない場合はFaster-Whisperで文字起こしします。テキストの誤字修正・文の補完・段落",
+      "purposes": [
+        "tts-audio",
+        "media"
+      ]
+    },
+    {
       "name": "DataTrove",
       "genre": "other",
       "url": "https://github.com/huggingface/datatrove",
@@ -327698,6 +328042,40 @@
       "summary": "BitTorrent経由の動画・音声を、ダウンロード完了前に再生するデスクトップアプリ。READMEによると、再生中の位置を優先して取得し、シーク先から再生を再開できる。磁気リンク、.torrentファイル、リンクを開け、内蔵検索と再生キューもある。キュー内の項目はバックグラウンドでダウンロードされ、視聴中の項目が優先",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "RustGrid",
+      "genre": "other",
+      "url": "https://github.com/yisier/rustgrid",
+      "repo": "yisier/rustgrid",
+      "license": "Apache-2.0",
+      "stars": 1087,
+      "language": "Rust",
+      "created": "2026-09-11",
+      "updated": "2026-12-28",
+      "forks": 110,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29025,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TiagerBao/status/2130531619366896047"
+      ],
+      "fetched_at": "2026-12-28T18:58:06.140772+00:00",
+      "path": "entries/other/yisier-rustgrid.md",
+      "summary": "Rust + GPUI製のデータベース管理GUI。READMEではMySQL、MariaDB、SQLite/SQLCipher、SQL Server、PostgreSQL、Oracle、ClickHouse、Redis、MongoDBをサポートし、StarRocksはMySQL互換モード、DB2などはODBC経由と説明",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -346303,6 +346681,40 @@
       "summary": "点群から地形を作成し、緑地・水域・道路などの面を加え、建物と地表面を統合したwatertightな都市形状を生成する。建物は2Dポリゴンと点群の組み合わせ、属性付きフットプリントの押し出し、既存建物モデルの読み込みから再構成できる。複雑さの調整や、影響範囲・計算領域境界の自動または手動設定にも対応。入力点群はLAS/L",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "GTR",
+      "genre": "other",
+      "url": "https://github.com/Intellindust-AI-Lab/GTR",
+      "repo": "Intellindust-AI-Lab/GTR",
+      "license": "MIT",
+      "stars": 209,
+      "language": "Python",
+      "created": "2026-07-30",
+      "updated": "2026-12-21",
+      "forks": 17,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 40048,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のタスク対応、性能値、実行手順は作者側の説明であり、独立検証していない。TensorRT 10.16.1.11とRTX 5070 TiでFP32出力に問題が出た報告があり、READMEは既知問題として記載している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130535412871671968"
+      ],
+      "fetched_at": "2026-12-28T18:55:22.449383+00:00",
+      "path": "entries/other/intellindust-ai-lab-gtr.md",
+      "summary": "GTRは物体検出、インスタンスセグメンテーション、姿勢推定、セマンティックセグメンテーション、メートル深度推定向けの視覚バックボーン。READMEには、学習・評価・推論の設定、チェックポイント、ONNXおよびTensorRT推論の説明がある。深度の単位や各タスクの対応はREADMEでの説明。",
+      "purposes": [
+        "vision"
       ]
     },
     {
@@ -398006,6 +398418,31 @@
       "purposes": [
         "tts-audio",
         "eval"
+      ]
+    },
+    {
+      "name": "TontaubeV1.1-Turbo",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1-Turbo",
+      "model": "TontaubeAI/TontaubeV1.1-Turbo",
+      "license": "other",
+      "downloads": 163,
+      "likes": 3,
+      "created": "2026-11-30",
+      "updated": "2026-12-04",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130561339919642876"
+      ],
+      "fetched_at": "2026-12-28T19:17:58Z",
+      "path": "models/tts-audio/tontaubeai-tontaubev1.1-turbo.md",
+      "summary": "テキストから音声をストリーミング生成するTTSモデル。モデルカードでは、音声クローニングと5種類のスタイルスライダーに対応すると説明されている。",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
