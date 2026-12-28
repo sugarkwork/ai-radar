@@ -1,5 +1,5 @@
 {
-  "count": 12816,
+  "count": 12834,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50036,6 +50036,41 @@
       ]
     },
     {
+      "name": "NVIDIA AI Blueprint: PDF to Podcast",
+      "genre": "agent-framework",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast",
+      "repo": "NVIDIA-AI-Blueprints/pdf-to-podcast",
+      "license": "Apache-2.0",
+      "stars": 892,
+      "language": "Python",
+      "created": "2024-12-12",
+      "updated": "2026-10-14",
+      "forks": 242,
+      "open_issues": 26,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24796,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125111281015218606"
+      ],
+      "fetched_at": "2026-12-27T23:51:20.062076+00:00",
+      "path": "entries/agent-framework/nvidia-ai-blueprints-pdf-to-podcast.md",
+      "summary": "PDFを主な情報源としてポッドキャスト用の台本を生成し、音声化するBlueprint。対象PDFに加えて複数の参照PDFとガイド用プロンプトを指定でき、既定では2人構成、--monologueを付けると1人構成の音声を生成する。",
+      "purposes": [
+        "agent-framework",
+        "documents"
+      ]
+    },
+    {
       "name": "JarvisArt",
       "genre": "agent-framework",
       "url": "https://github.com/LYL1015/JarvisArt",
@@ -53642,6 +53677,42 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "NVIDIA G-Assist Plugins",
+      "genre": "agent-framework",
+      "url": "https://github.com/NVIDIA/G-Assist",
+      "repo": "NVIDIA/G-Assist",
+      "license": "unknown",
+      "stars": 258,
+      "language": "C",
+      "created": "2025-01-16",
+      "updated": "2026-09-30",
+      "forks": 44,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 5924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125111281015218606"
+      ],
+      "fetched_at": "2026-12-27T23:51:17.540394+00:00",
+      "path": "entries/agent-framework/nvidia-g-assist.md",
+      "summary": "READMEによると、G-AssistはRTX GPU上でローカル動作する実験的なAIアシスタントで、音声またはテキストのコマンドからPC設定や一部周辺機器の操作などを行う。プラグインで機能を追加でき、Python、C++、Node.js向けSDKが案内されている。これらはREADMEに記載された機能説明で、独立した動",
+      "purposes": [
+        "agent-framework",
+        "development",
+        "assistant"
       ]
     },
     {
@@ -65194,6 +65265,25 @@
       "purposes": [
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "5.9での Unreal Engine EULA の変更点",
+      "genre": "article",
+      "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9?lang=ja",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rarihoma/status/2131083170833707231"
+      ],
+      "fetched_at": "2026-12-27T23:56:46.902760+00:00",
+      "path": "articles/2026-12-10-author-5.9-unreal-engine-eula-c9f4d8b711.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -82046,6 +82136,27 @@
       ]
     },
     {
+      "name": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.14271",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は著者らが論文で報告したベンチマーク結果であり、独立実測・再現結果ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131086545197363214"
+      ],
+      "fetched_at": "2026-12-27T23:49:51.231152+00:00",
+      "path": "articles/2026-12-09-author-freeground-unifying-3d-free-space-and-object-grounding-with-gaussian-mixture-mod.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "genre": "article",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -87446,6 +87557,27 @@
       "purposes": [
         "agent",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "How to make your first AI team (builder's guide)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2130984566751920128",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・体験談は著者の記述であり、独立した動作検証ではない。記事はローカル利用に必要な条件や制約も記載している。GitHub READMEではSwitch Cloudも案内し、「agents run 24/7」としているが、これは著者のローカル実行手順とは別の利用形態。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Av1dlive/status/2131065200841523208"
+      ],
+      "fetched_at": "2026-12-27T23:59:16.631162+00:00",
+      "path": "articles/2026-12-10-author-how-to-make-your-first-ai-team-builder-s-guide.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -97229,6 +97361,28 @@
         "agent",
         "eval",
         "hardware"
+      ]
+    },
+    {
+      "name": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+      "genre": "article",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade/",
+      "published": "2025-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記載された効果はNVIDIA著者による説明・報告であり、独立検証ではない。記事の手順を第三者が再現できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2131083355634704858"
+      ],
+      "fetched_at": "2026-12-27T23:56:00.117713+00:00",
+      "path": "articles/2025-12-15-author-nemotron-cascade-scaling-cascaded-reinforcement-learning-for-general-purpose-rea.md",
+      "purposes": [
+        "training",
+        "language"
       ]
     },
     {
@@ -107634,6 +107788,27 @@
       ]
     },
     {
+      "name": "The Open Source Definition",
+      "genre": "article",
+      "url": "https://opensource.org/osd",
+      "published": "2006-07-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿が述べるUEの料金条件やライセンス適合性は、このOSDページでは確認していない。OSDの「Free Redistribution」は再配布の条件を記述している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rarihoma/status/2131083170833707231"
+      ],
+      "fetched_at": "2026-12-27T23:56:04.981403+00:00",
+      "path": "articles/2006-07-07-author-the-open-source-definition.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The Outages Are Just Getting Started",
       "genre": "article",
       "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
@@ -112296,6 +112471,28 @@
       ]
     },
     {
+      "name": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.13168",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文およびプロジェクトページに基づく著者らの報告であり、ここでは独立した実機再現・検証をしていない。対象は互換性のあるreference-to-videoインターフェースと論文で評価したモデル・ベンチマークに限られる。プロジェクトページではコードはComing soon。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131094095409955085"
+      ],
+      "fetched_at": "2026-12-27T23:49:47.963491+00:00",
+      "path": "articles/2026-12-08-author-worldrehearsal-a-training-free-agent-system-for-control-and-memory-in-video-worl.md",
+      "purposes": [
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "WorldRuler: Interactive World Modeling under Configurable Rules",
       "genre": "article",
       "url": "https://alaya-lab.github.io/WorldRuler/",
@@ -112633,6 +112830,28 @@
       "purposes": [
         "tts-audio",
         "eval"
+      ]
+    },
+    {
+      "name": "Xogot AI: Godot Tools for Coding Agents",
+      "genre": "article",
+      "url": "https://blog.xogot.com/xogot-ai-godot-tools-for-coding-agents/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式Asset Storeの掲載では初回リリース版にxo実行ファイルが含まれず、CLIは別途ダウンロードが必要と記載。また掲載版は実験的または未テストの機能を理由に作者が不安定版と表示している。記事中の機能例や効果は作者の説明であり、独立した実機検証は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131063897688089004"
+      ],
+      "fetched_at": "2026-12-28T00:00:01.482446+00:00",
+      "path": "articles/2026-12-09-author-xogot-ai-godot-tools-for-coding-agents.md",
+      "purposes": [
+        "game",
+        "coding-agent"
       ]
     },
     {
@@ -146577,6 +146796,43 @@
       ]
     },
     {
+      "name": "Godot AI Assistant Hub",
+      "genre": "coding-agent",
+      "url": "https://github.com/FlamxGames/godot-ai-assistant-hub",
+      "repo": "FlamxGames/godot-ai-assistant-hub",
+      "license": "MIT",
+      "stars": 325,
+      "language": "GDScript",
+      "created": "2024-10-16",
+      "updated": "2026-11-28",
+      "forks": 49,
+      "open_issues": 6,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1130,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではプロジェクトが現在unmaintainedとされている。対応Godot版や、抜粋にない実行条件・導入手順は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131071452740821115"
+      ],
+      "fetched_at": "2026-12-27T23:52:19.489365+00:00",
+      "path": "entries/coding-agent/flamxgames-godot-ai-assistant-hub.md",
+      "summary": "Godot内にAIアシスタントを組み込み、コードやシーンなどの作業を支援するプラグイン。ツール有効時は、設定した権限に応じてスクリプトの作成・編集、シーンやノード、リソースの操作などを行える。Quick Promptsではコードブロックを選び、用意した指示を選択範囲に適用する。複数のアシスタントや会話セッションにも対応",
+      "purposes": [
+        "coding-agent",
+        "game",
+        "assistant",
+        "hardware"
+      ]
+    },
+    {
       "name": "Anime Character Studio",
       "genre": "coding-agent",
       "url": "https://github.com/ycwdjb599-hub/anime-character-studio",
@@ -152444,6 +152700,43 @@
       "purposes": [
         "coding-agent",
         "data"
+      ]
+    },
+    {
+      "name": "Astral Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/bohuis686-creator/AstralCodex",
+      "repo": "bohuis686-creator/AstralCodex",
+      "license": "MIT",
+      "stars": 106,
+      "language": "C#",
+      "created": "2026-11-10",
+      "updated": "2026-11-14",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 20248,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の確認範囲はローカルビルド、自測、動的プレビュー、およびCodex起動済み状態でのウィンドウ交接。コールド起動、複数ディスプレイ、異なるDPI、リモートデスクトップ、異なるインストール版は未確認とされている。通常のWin32 EXE対応・複数ソフト設定・テーマシステムは今後の貢献対象。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2131071450241171541"
+      ],
+      "fetched_at": "2026-12-27T23:52:26.898770+00:00",
+      "path": "entries/coding-agent/bohuis686-creator-astralcodex.md",
+      "summary": "Windows上でアニメーション付きの開場を再生し、Codex MSIXを起動して実際のCodexウィンドウへ引き継ぐ。Escで開場をスキップできる。既存のCodexデスクトップショートカットをランチャーに接続し、アイコンを保ったまま元ファイルをバックアップし、復元できる。音量、動画の待機・交接時刻、起動識別子、プロセ",
+      "purposes": [
+        "coding-agent",
+        "ops",
+        "productivity",
+        "animation"
       ]
     },
     {
@@ -171433,6 +171726,43 @@
         "agent",
         "language",
         "development"
+      ]
+    },
+    {
+      "name": "Giskard OSS",
+      "genre": "eval",
+      "url": "https://github.com/Giskard-AI/giskard-oss",
+      "repo": "Giskard-AI/giskard-oss",
+      "license": "Apache-2.0",
+      "stars": 6033,
+      "language": "Python",
+      "created": "2022-03-06",
+      "updated": "2026-12-26",
+      "forks": 607,
+      "open_issues": 114,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 183386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137253680118452508"
+      ],
+      "fetched_at": "2026-12-27T23:55:12.526497+00:00",
+      "path": "entries/eval/giskard-ai-giskard-oss.md",
+      "summary": "Giskard v3 はエージェントやLLMベースのシステムの評価・テストを行う。giskard-checks はシナリオ、組み込みチェック、LLM-as-judgeによる評価を提供し、回帰、RAG回答の根拠性、安全ルール、複数ターンの会話を検査できる。giskard-scan はプロンプトインジェクション、ジェイルブ",
+      "purposes": [
+        "eval",
+        "agent",
+        "rag",
+        "language"
       ]
     },
     {
@@ -208415,6 +208745,29 @@
       ]
     },
     {
+      "name": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+      "genre": "link-asset",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade/",
+      "pricing": "unknown",
+      "pricing_detail": "公式研究ページに料金条件の記載はない。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2131083355634704858"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-asset/research.nvidia.com-nemotron-cascade-scaling-cascaded-reinforcement-learning-for.md",
+      "summary": "Nemotron-Cascadeの研究内容と、関連モデル・学習データの公開先を紹介するNVIDIA公式ページ。",
+      "purposes": [
+        "assets",
+        "training"
+      ]
+    },
+    {
       "type": "link",
       "name": "PLATEAU 5都市GLB 797タイル",
       "genre": "link-asset",
@@ -216332,6 +216685,54 @@
       "summary": "MetaのパーソナルAIエージェントMuseへの参加ページ。",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "NVIDIA Broadcast",
+      "genre": "link-service",
+      "url": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金表示なし。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページに料金条件の明示は確認できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125111281015218606"
+      ],
+      "fetched_at": "2026-12-27T23:51:00Z",
+      "path": "links/link-service/nvidia.com-nvidia-broadcast.md",
+      "summary": "AIによる音声・映像効果を使い、ライブ配信、ボイスチャット、ビデオ会議向けにマイクや映像を調整するWindowsアプリ。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "NVIDIA Parakeet TDT 0.6B v3 デモ",
+      "genre": "link-service",
+      "url": "https://huggingface.co/spaces/nvidia/parakeet-tdt-0.6b-v3",
+      "pricing": "unknown",
+      "pricing_detail": "デモの料金条件は公式Spaceページで確認できず。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "デモの料金条件は確認できず。投稿者の「無料で利用できる」という主張は公式資料で確認できない。利用にはHugging Faceトークンが必要で、ZeroGPUの利用枠はユーザー自身のクォータを使う。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125111281015218606"
+      ],
+      "fetched_at": "2026-12-27T23:51:05Z",
+      "path": "links/link-service/huggingface.co-nvidia-parakeet-tdt-0.6b-v3.md",
+      "summary": "音声をテキストに変換するParakeet TDT 0.6B v3をブラウザー上で試すためのNVIDIA公式Hugging Face Space。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -314911,6 +315312,40 @@
       ]
     },
     {
+      "name": "KomaRig",
+      "genre": "other",
+      "url": "https://github.com/haskaomni/koma-rig",
+      "repo": "haskaomni/koma-rig",
+      "license": "MIT",
+      "stars": 402,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-24",
+      "forks": 58,
+      "open_issues": 0,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 90501,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIによる生成・分解には設定したAPIプロバイダーの利用条件が関わるが、料金や各プロバイダーの利用条件はREADMEでは確認できない。機能とデモの記述は作者による説明で、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131078999229219165"
+      ],
+      "fetched_at": "2026-12-27T23:50:28.286053+00:00",
+      "path": "entries/other/haskaomni-koma-rig.md",
+      "summary": "READMEでは、静止画のキャラクターイラストをレイヤーに分け、ブラウザー上で2.5Dのメッシュ変形と物理駆動を設定するWebワークベンチと説明されています。作者の記載では、画像のアップロードまたはプロンプトからの生成、AIによる複数モードの分解、ローカルのAPIキー不要な輪郭ベースの簡易分解、頭部追従・表情差分・髪の",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Arturia Efx Fragments の非公式リファレンス",
       "genre": "other",
       "url": "https://github.com/mergesun2005/arturia-efx-fragments",
@@ -328221,6 +328656,42 @@
       ]
     },
     {
+      "name": "SyntaxSplat",
+      "genre": "other",
+      "url": "https://github.com/iamvillain/SyntaxSplat",
+      "repo": "iamvillain/SyntaxSplat",
+      "license": "MIT",
+      "stars": 53,
+      "language": "JavaScript",
+      "created": "2026-11-15",
+      "updated": "2026-11-15",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 4663,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125137350707843498"
+      ],
+      "fetched_at": "2026-12-27T23:53:03.801027+00:00",
+      "path": "entries/other/iamvillain-syntaxsplat.md",
+      "summary": "SDFプリミティブを組み合わせた剛体パーツでシーンをコード記述し、表面を小さなbrush-stroke splatで覆って描画する。ピクセルアート表示、パーツのアニメーション、ライトや見た目の調整、現在のポーズの標準3D Gaussian Splatting形式（.ply）への書き出しに対応。",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "animation"
+      ]
+    },
+    {
       "name": "ttf-ternary",
       "genre": "other",
       "url": "https://github.com/oguzeldereli/ttf-ternary",
@@ -333980,6 +334451,41 @@
       "summary": "OpenFOAMケースを読み込み、有限体積CFD計算を行うソルバー。READMEは非圧縮・圧縮性流れ、熱伝達、多相流、燃焼、粒子、メッシュ操作、後処理などの対応機能を列挙している。GPUバックエンドのほか、CUDA不要のOpenMP CPU参照バックエンドも記載。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "symplect3d",
+      "genre": "other",
+      "url": "https://github.com/tuzuminami/symplect3d",
+      "repo": "tuzuminami/symplect3d",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 16,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 606,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの検証環境・数値・結果は作者による報告で、独立実測ではない。投稿文にあるCodex AstraとClaude Opus 5.6の利用については、提示されたREADME範囲で確認できない。",
+      "stars": 12,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tuzuminami/status/2137192302661480680"
+      ],
+      "fetched_at": "2026-12-28T00:03:37.205137+00:00",
+      "path": "entries/other/tuzuminami-symplect3d.md",
+      "summary": "READMEによると、Rust製のライブラリとCLIでプロシージャルな3Dシーンを生成し、BeautyとClayのレンダリング、自然環境音の合成を行う。SDF、フィールド、粒子カーネルを組み合わせる設計で、CPUバックエンドはRayonを利用する。READMEには、両パスで共有するレイのヒット結果により形状が一致するこ",
+      "purposes": [
+        "3d-motion",
+        "development"
       ]
     },
     {
