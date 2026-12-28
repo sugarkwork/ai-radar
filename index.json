@@ -1,5 +1,5 @@
 {
-  "count": 13257,
+  "count": 13285,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15325,6 +15325,41 @@
       "purposes": [
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "NKD VFX Tools",
+      "genre": "3d-motion",
+      "url": "https://github.com/Nekodificador/ComfyUI-NKD-VFX-Tools",
+      "repo": "Nekodificador/ComfyUI-NKD-VFX-Tools",
+      "license": "GPL-3.0",
+      "stars": 209,
+      "language": "Vue",
+      "created": "2026-03-02",
+      "updated": "2026-12-22",
+      "forks": 11,
+      "open_issues": 3,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 22732,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125280789243838815"
+      ],
+      "fetched_at": "2026-12-28T06:06:10.931787+00:00",
+      "path": "entries/3d-motion/nekodificador-comfyui-nkd-vfx-tools.md",
+      "summary": "READMEでは、ComfyUI上でライト、実カメラ、遠近、深度、3D配置を制御して生成画像をアートディレクションするノード集と説明。ノードにはRelight、Normal Detail、Lens Blur、Preview 3D、Projection Pass / Bake Projection、fSpy Camera",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -31274,6 +31309,41 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "UpBeat",
+      "genre": "3d-motion",
+      "url": "https://github.com/mubtasimahasan/UpBeat",
+      "repo": "mubtasimahasan/UpBeat",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動作・再現性は独立確認していない。README記載の環境条件はPython 3.10とCUDA GPU。データ準備にはEmbody 3Dへのアクセスが必要とされ、約230 GBのデータ一式が記載されている。ライセンスはGitHub取得情報でunknown。入力READMEはBEAT2節の途中で終わっており、その後の記載は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 24169,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-18",
+      "archived": false,
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130875159187976623"
+      ],
+      "fetched_at": "2026-12-28T06:05:42.454423+00:00",
+      "path": "entries/3d-motion/mubtasimahasan-upbeat.md",
+      "summary": "READMEによると、音声から全身SMPL-Xモーションを生成するオンラインモデル、E3D-Online評価ベンチマーク、出力が未来の音声に依存する範囲を調べるlook-ahead監査ツールを含む。監査ツールは任意のシステムを同じseedで実行し、指定時刻以降の音声をノイズに置き換えた場合に出力が変化する最初のフレーム",
+      "purposes": [
+        "3d-motion",
+        "eval"
       ]
     },
     {
@@ -49487,6 +49557,40 @@
       ]
     },
     {
+      "name": "Moltskin Browser",
+      "genre": "agent-framework",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "repo": "yushui2022/Moltskin-Browser",
+      "license": "MIT",
+      "stars": 1366,
+      "language": "Python",
+      "created": "2026-10-25",
+      "updated": "2026-12-28",
+      "forks": 247,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 83992,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137345302117966183"
+      ],
+      "fetched_at": "2026-12-28T06:14:52.680540+00:00",
+      "path": "entries/agent-framework/yushui2022-moltskin-browser.md",
+      "summary": "公式READMEは、Chromium 159ベースの分離プロファイル、プロファイルごとのプロキシ設定、AI操作の承認ゲート、moltskin CLI・MCP、Playwright等からのCDP接続を機能として挙げています。これらはREADMEに記載された作者側の説明で、独立した実機検証結果ではありません。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "AutoContext",
       "genre": "agent-framework",
       "url": "https://github.com/greyhaven-ai/autocontext",
@@ -53521,6 +53625,41 @@
       ]
     },
     {
+      "name": "Hermes Personal Assistant Plugin",
+      "genre": "agent-framework",
+      "url": "https://github.com/100yenadmin/hermes-personal-assistant",
+      "repo": "100yenadmin/hermes-personal-assistant",
+      "license": "Apache-2.0",
+      "stars": 402,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-12-27",
+      "forks": 3,
+      "open_issues": 72,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15405,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、実サイト上で予約等を最終確定した実績はなく、オフィス業務も実アカウントではなくラボ用シナリオでの確認に限られる。電話機能はシミュレーターで、実際の発信はしない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137398217482306000"
+      ],
+      "fetched_at": "2026-12-28T05:52:22.448188+00:00",
+      "path": "entries/agent-framework/100yenadmin-hermes-personal-assistant.md",
+      "summary": "READMEでは、会話をまたいだコンテキストや作業状態の保持、アクションの準備・確認・照合、カレンダー・会議・受信箱・家庭管理・買い物・旅行などの業務フローを説明している。サイト上の操作では入力後に最終ボタンの手前で停止し、場所・時刻・価格・キャンセル条件などを含む承認内容を提示するとしている。",
+      "purposes": [
+        "agent-framework",
+        "productivity"
+      ]
+    },
+    {
       "name": "OpenAI ChatKit Python SDK",
       "genre": "agent-framework",
       "url": "https://github.com/openai/chatkit-python",
@@ -56947,6 +57086,40 @@
       ]
     },
     {
+      "name": "Hermes Field Kit",
+      "genre": "agent-framework",
+      "url": "https://github.com/asimons81/hermes-field-kit",
+      "repo": "asimons81/hermes-field-kit",
+      "license": "Apache-2.0",
+      "stars": 129,
+      "language": "Python",
+      "created": "2026-07-20",
+      "updated": "2026-12-27",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 985,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「実際のワークフローで繰り返し使用」「再現可能」などの品質説明はリポジトリ作者の記述で、独立した動作検証は未実施。提供されたREADME本文は末尾が途中で切れている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137398217482306000"
+      ],
+      "fetched_at": "2026-12-28T05:52:37.675300+00:00",
+      "path": "entries/agent-framework/asimons81-hermes-field-kit.md",
+      "summary": "Hermes Agentで使う再利用可能なスキルを収録。READMEには、環境移行、ゲートウェイ診断、プロフィール監査、トークン利用監査、更新障害調査などのスキルが掲載されています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "OpenDive",
       "genre": "agent-framework",
       "url": "https://github.com/sahilmahendrakar/opendive",
@@ -57360,6 +57533,39 @@
       "summary": "Piで名前付きエージェントを起動して作業を委任でき、エージェントはバックグラウンドで動作して最終メッセージを返す。進捗を確認し、会話したり停止したりできる。複数エージェントのグラフ実行やエージェント間のメッセージにも対応するとREADMEは説明している。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Hermes Live Voice",
+      "genre": "agent-framework",
+      "url": "https://github.com/bielcarpi/hermes-live-voice",
+      "repo": "bielcarpi/hermes-live-voice",
+      "license": "MIT",
+      "stars": 105,
+      "language": "TypeScript",
+      "created": "2026-06-23",
+      "updated": "2026-12-24",
+      "forks": 18,
+      "open_issues": 4,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 96,
+      "size_kb": 2858,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137398217482306000"
+      ],
+      "fetched_at": "2026-12-28T05:52:26.763010+00:00",
+      "path": "entries/agent-framework/bielcarpi-hermes-live-voice.md",
+      "summary": "Hermes Agentが作業している間も音声で話しかけられ、依頼後に別の会話を続けられます。READMEによると、返答への割り込み、実行中タスク・結果の表示、タスクの停止に対応します。音声プロバイダーはMac上のローカル実行、OpenAI Realtime、Gemini Liveから選択できます。",
+      "purposes": [
+        "agent-framework",
+        "model-serving"
       ]
     },
     {
@@ -58594,6 +58800,40 @@
       "fetched_at": "2026-12-19T06:17:30.250104+00:00",
       "path": "entries/agent-framework/haegong-grok-bot-profiles.md",
       "summary": "READMEは、Grok Bot向けの役割別プロフィール集と説明している。各プロフィールには担当する仕事、成果物、権限の境界が定義される。開発用の例として、仕様作成、バグ再現、PR作成、PR検証の4プロフィールが掲載されている。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "Hermes Inlay",
+      "genre": "agent-framework",
+      "url": "https://github.com/taylorsegell/hermes-inlay",
+      "repo": "taylorsegell/hermes-inlay",
+      "license": "MIT",
+      "stars": 71,
+      "language": "TypeScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 3,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 15882,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はHermes 1.0.8のmacOS（Apple silicon）で各ブロックを手動確認したと記載しています。Windows、Linux、Webapp、リモートHermesサーバーは未試用で、メッセージング画面はテストのみとされています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137398217482306000"
+      ],
+      "fetched_at": "2026-12-28T05:52:50.348453+00:00",
+      "path": "entries/agent-framework/taylorsegell-hermes-inlay.md",
+      "summary": "Hermes Desktopのチャット返信を、文章の代わりに小さなボードとして表示するプラグイン。READMEによると、数値指標、表、折れ線・棒グラフ、文章、通知、セクション、列、タブ、アクション、選択肢、フォームに対応します。ボードは1〜12ブロックで、表は最大100行、グラフは最大4系列・各60点などの制限がありま",
       "purposes": [
         "agent-framework"
       ]
@@ -60558,6 +60798,41 @@
         "tts-audio",
         "documents",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Hermes Collective Wisdom",
+      "genre": "agent-framework",
+      "url": "https://github.com/NousResearch/hermes-collective-wisdom",
+      "repo": "NousResearch/hermes-collective-wisdom",
+      "license": "MIT",
+      "stars": 27,
+      "language": "Python",
+      "created": "2026-09-11",
+      "updated": "2026-12-24",
+      "forks": 14,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3028,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hermesホストの対応機能や権限付与状況によって、提案表示やTeam skillsカタログの利用可否が異なります。READMEに記載された機能・手順の独立した実機検証は未確認です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137398217482306000"
+      ],
+      "fetched_at": "2026-12-28T05:52:47.082492+00:00",
+      "path": "entries/agent-framework/nousresearch-hermes-collective-wisdom.md",
+      "summary": "Hermes Agentのスキルをチームのライブラリで共有し、メンバーがNous PortalまたはHermesから特定バージョンを導入できます。共有時は公開するファイル一式をレビューし、明示的なShare操作が必要です。導入時もバージョンを確認し、宣言されたセットアップコマンドは別途承認されるまで実行されません。",
+      "purposes": [
+        "agent-framework",
+        "development"
       ]
     },
     {
@@ -64964,6 +65239,40 @@
       "signup_required": "unknown",
       "path": "links/agent-framework/https-x.ai-bot-_4l8w-etvs_dvc0qvmlnw.md",
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: Grok Build CLI利用者向けのread-first補助。worktreeと元フォルダを照合し、壊れたGitリポジトリや同期競合を調べると配布ページに記載。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "Hermes Telegram Stickers",
+      "genre": "agent-framework",
+      "url": "https://github.com/MichaelZelbel/hermes-telegram-stickers",
+      "repo": "MichaelZelbel/hermes-telegram-stickers",
+      "license": "CC0-1.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 7504,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プラグインにはHermes 0.21.7以降が必要。実機での動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130875176963199444"
+      ],
+      "fetched_at": "2026-12-28T06:19:22.571503+00:00",
+      "path": "entries/agent-framework/michaelzelbel-hermes-telegram-stickers.md",
+      "summary": "Hermes Agent向けに、Speedy・Bit・Mochiの3種類のTelegramステッカーセットと、指定タグに応じてBotからステッカーを送るプラグインを提供する。各セットは同じ15種類の状況タグを含む。",
       "purposes": [
         "agent-framework"
       ]
@@ -77809,6 +78118,28 @@
       ]
     },
     {
+      "name": "Claude CodeとCodexをMCP Eventsで相互レビューする開発者の事例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yuq5fi/claude_codes_new_mcp_events_support_is_changing/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "相互レビュー構成とMeshimizeの利用は投稿者本人の説明で、独立した動作確認は未確認。MCP EventsはAnthropic公式発表でもベータ機能とされている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:08:57.079769+00:00",
+      "path": "articles/2026-12-27-author-claude-code-codex-mcp-events.md",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Claude Codeに大きな仕事を任せるための検証・委任・レビュー手順",
       "genre": "article",
       "url": "https://dujian.net/content/d960e682df?column=ai-daily-brief&issue=2026-12-28&entry=d960e682df",
@@ -81026,6 +81357,27 @@
       "path": "articles/2026-12-16-author-dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "DSH英文面试官插件：💯免费开源！！！",
+      "genre": "article",
+      "url": "https://x.com/i/article/2130862665191084032",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "採点の上昇や認識精度などの効果は著者による報告。独立した再現・有効性評価は確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/wquguru/status/2130865346483786077"
+      ],
+      "fetched_at": "2026-12-28T05:54:00.659798+00:00",
+      "path": "articles/2026-12-10-author-dsh.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -87539,6 +87891,27 @@
       "path": "articles/2026-12-23-author-google-vids-ai-2027-1-31-25.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Google Workspace API と MCP サーバーの料金・課金ティア",
+      "genre": "article",
+      "url": "https://developers.google.com/workspace/guides/quota-pricing",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「2027年4月から大規模利用で課金」は説明が不十分。公式ガイドでは、Standard TierのGA MCPサーバーは引き続き無料・日次上限5,000回/プロジェクト/製品、Scaled TierではGmail・Calendar・Drive MCPに日次無料枠がなく、2027-04-01から成功リクエストに課金と区別している。Scaled Tierの選択により無料MCP枠がなくなる点に注意。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137377002277785882"
+      ],
+      "fetched_at": "2026-12-28T06:11:45.020104+00:00",
+      "path": "articles/2026-12-09-author-google-workspace-api-mcp.md",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -100917,6 +101290,27 @@
       ]
     },
     {
+      "name": "NotebookLMのAudio Overviewをクイズ番組形式にする手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/notebooklm/comments/1yv3aha/how_to_make_notebooklms_audio_overview_run_as_a/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：手順の実用性・再現性は独立確認していない。NotebookLMの画面や機能は変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:09:30.171786+00:00",
+      "path": "articles/2026-12-27-author-notebooklm-audio-overview.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "NotionのFireworks AIインシデントに関するセキュリティ告知",
       "genre": "article",
       "url": "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor",
@@ -105388,6 +105782,28 @@
       "fetched_at": "2026-12-26T20:45:28.701413+00:00",
       "path": "articles/2026-12-12-author-qwen4-35b-a3b-q8-deepseek-harness.md",
       "purposes": [
+        "language"
+      ]
+    },
+    {
+      "name": "Qwen4 35B-A3BをMCP経由でBlenderに接続し、6種類の作業を試した記録",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yuw0ml/i_tested_the_local_qwen4_35ba3b_model_in_blender/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果や性能評価は投稿者本人の報告で、独立した再現・検証は確認できていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:10:48.306199+00:00",
+      "path": "articles/2026-12-27-author-qwen4-35b-a3b-mcp-blender-6.md",
+      "purposes": [
+        "3d-motion",
         "language"
       ]
     },
@@ -120431,6 +120847,27 @@
       ]
     },
     {
+      "name": "スマホ画面の明暗でAMラジオに音声を伝える「Screen Radio」の制作報告",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yummny/i_built_a_web_page_with_claude_opus_56_that_makes/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動作は投稿者が古いラジオで確認したという報告で、独立した実測ではない。動画のラジオ音声は画面上の信号から再現したものと投稿者が説明しており、実際の録音ではない。すべてのスマートフォンで動作するとは限らない。ページと動画には強い点滅線があるとの注意もある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:10:25.495129+00:00",
+      "path": "articles/2026-12-27-author-am-screen-radio.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "スライドの「AIっぽさ」を極限まで言語化してみた",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2124480536320385289",
@@ -127330,6 +127767,25 @@
       "purposes": [
         "assistant",
         "video-gen"
+      ]
+    },
+    {
+      "name": "软件正在变得短暂、即时生成且只供需求者使用",
+      "genre": "article",
+      "url": "https://x.com/levelsio/status/2137130869139931146",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137368033895039023"
+      ],
+      "fetched_at": "2026-12-28T06:13:12.729176+00:00",
+      "path": "articles/2026-12-27-author-50b5d16d.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -139282,6 +139738,43 @@
       "summary": "リポジトリ内の挙動を自然言語で質問すると、関連ファイルと行番号付きのソース抜粋を標準出力に返す。Python、TypeScript／JavaScript、Go、Rustでは宣言を解析し、その他のテキストには代替処理を使う。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Agent Video Toolkit",
+      "genre": "coding-agent",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "repo": "digitalsamba/agent-video-toolkit",
+      "license": "MIT",
+      "stars": 3194,
+      "language": "Python",
+      "created": "2025-12-09",
+      "updated": "2026-12-25",
+      "forks": 556,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 84419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xClaudAI/status/2125267294783680939"
+      ],
+      "fetched_at": "2026-12-28T06:04:06.667069+00:00",
+      "path": "entries/coding-agent/digitalsamba-agent-video-toolkit.md",
+      "summary": "Claude Code、Codex、Kiro CLI、OpenCodeで、テンプレートまたは文章の指示から動画を制作するツールキット。スクリプト、音声、画像、レンダリングなどを扱い、ナレーション、音楽、画像・動画生成、字幕、音量や映像のチェック、縦型動画への編集、YouTube公開用ツールを含む。Blenderによる3",
+      "purposes": [
+        "coding-agent",
+        "video-gen",
+        "3d-motion",
+        "media"
       ]
     },
     {
@@ -155553,6 +156046,40 @@
       ]
     },
     {
+      "name": "improve",
+      "genre": "coding-agent",
+      "url": "https://github.com/danielwh2/improve",
+      "repo": "danielwh2/improve",
+      "license": "unknown",
+      "stars": 151,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 54,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていません。READMEの改善結果・測定値は作者の記述で、独立した再現確認はありません。作者も小規模な例であり、利用者のプロジェクトでの効果は予測できないと説明しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/yttySs/status/2137377002277785882"
+      ],
+      "fetched_at": "2026-12-28T06:13:09.337411+00:00",
+      "path": "entries/coding-agent/danielwh2-improve.md",
+      "summary": "コーディングエージェントに、修正する価値のある点を一つ探させて差分を示すためのスキル。バグ、複雑さ、速度、コスト、テスト、エージェント向け指示の見直しを扱うプレイブックがある。READMEは、検証できる変更なしで終了する場合もあると説明している。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "pi-task",
       "genre": "coding-agent",
       "url": "https://github.com/mjasnikovs/pi-task",
@@ -160076,6 +160603,41 @@
         "web-ui",
         "data",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Serein",
+      "genre": "coding-agent",
+      "url": "https://github.com/codejunkie99/Serein-Bot",
+      "repo": "codejunkie99/Serein-Bot",
+      "license": "MIT",
+      "stars": 66,
+      "language": "Swift",
+      "created": "2026-11-23",
+      "updated": "2026-12-07",
+      "forks": 7,
+      "open_issues": 3,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 37004,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応するAIアプリやモデルの実利用条件・料金は各提供元に依存します。READMEでは、タスクとコンテキストが選択したエージェントアプリを通じて提供元へ送られ、提供元の料金が適用されると説明されています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Av1dlive/status/2125282423772688737"
+      ],
+      "fetched_at": "2026-12-28T06:08:45.337891+00:00",
+      "path": "entries/coding-agent/codejunkie99-serein-bot.md",
+      "summary": "macOS向けの個人用アシスタント。Claude Code、Codex、Cursor Agent、OpenCode、Gemini CLI、Grok、Pi、Oh My Pi、およびOllama・LM Studio経由のローカルモデルを利用できるとREADMEに記載されています。最大3タスクを並行実行でき、各ターンのスナッ",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
       ]
     },
     {
@@ -182844,6 +183406,40 @@
       ]
     },
     {
+      "name": "Skilluminati",
+      "genre": "eval",
+      "url": "https://github.com/yxssxn/skilluminati",
+      "repo": "yxssxn/skilluminati",
+      "stars": 2,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 2367,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130875176963199444"
+      ],
+      "fetched_at": "2026-12-28T06:19:10.142434+00:00",
+      "path": "entries/eval/yxssxn-skilluminati.md",
+      "summary": "Hermesで使ったスキルについて、同じタスクへの回答をスキルあり・なしで作成し、Owlが回答の順序を入れ替えて盲検比較します。Better / Same / Worseの件数などから、Enlightened、Dead weight、Hindrance、Unprovenの判定を表示します。タスクごとの回答、件数、判定時",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "decision-model-canary",
       "genre": "eval",
       "url": "https://github.com/markjacksonfishing/decision-model-canary",
@@ -204172,6 +204768,40 @@
       ]
     },
     {
+      "name": "Revelio",
+      "genre": "image-gen",
+      "url": "https://github.com/chih-hao-lin/revelio",
+      "repo": "chih-hao-lin/revelio",
+      "license": "Apache-2.0",
+      "stars": 36,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-08",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 380,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未確認：README記載の品質・速度・GPUメモリ・未編集部分の保持効果は独立検証していない。動画LoRAは挿入・置換編集で学習され、その他の編集は信頼性が下がる可能性があるとREADMEに記載。動画は704×384・73フレーム（24 fps）で処理される。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2130869362102026569"
+      ],
+      "fetched_at": "2026-12-28T06:16:57.286647+00:00",
+      "path": "entries/image-gen/chih-hao-lin-revelio.md",
+      "summary": "画像はFLUX.2 [klein] 9BまたはFLUX.1 Kontext [dev]、動画はLTX-2.5上のEditAnything v2を使って指示編集できる。編集マップを予測し、選ばれたトークンだけを再生成して、残りは入力からコピーする設計。CLI、Python API、ComfyUIカスタムノードに対応し、編",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "WSMs: World Snapshot Models",
       "genre": "image-gen",
       "url": "https://github.com/World-Snapshot/WSMs",
@@ -216795,6 +217425,31 @@
         "assets",
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "huihui-ai/Huihui-GLM-5.3-abliterated-Q8_0-GGUF",
+      "genre": "link-asset",
+      "url": "https://ko-fi.com/s/8b0475af14",
+      "pricing": "paid",
+      "pricing_detail": "支払い後にダウンロードトークンを提供すると記載。希望額入力式だが最低金額は表示から確認できず、確認時点ではSold out。",
+      "signup_required": "不明。購入手続きと支払い後のトークン提供は記載されているが、アカウント登録の要否は確認できず。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認時点で配布ページに「Sold out」と表示。購入に必要な最低金額はページ上で確認できず、現時点で購入・入手できるかは未確認。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/support_huihui/status/2125312187694796961"
+      ],
+      "fetched_at": "2026-12-28T06:10:33.733916+00:00",
+      "path": "links/link-asset/ko-fi.com-huihui-ai-huihui-glm-5.3-abliterated-q8_0-gguf.md",
+      "summary": "huihui-aiが配布する、zai-org/GLM-5.3を基にしたと説明される8-bit量子化GGUFモデル。",
+      "purposes": [
+        "assets",
+        "model-serving"
       ]
     },
     {
@@ -245293,6 +245948,42 @@
       ]
     },
     {
+      "name": "konyok",
+      "genre": "model-serving",
+      "url": "https://github.com/oy-ai/konyok",
+      "repo": "oy-ai/konyok",
+      "license": "Apache-2.0",
+      "stars": 334,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 17631,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応プラットフォームはmacOS 15以降のApple siliconに限定される。READMEではWindows/Linuxビルドをexperimental、CUDAを動作不安定、Vulkanを開発中としている。日本語入出力の対応可否はREADMEに明記されていない。ベンチマークの再現性・独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:11:43.343573+00:00",
+      "path": "entries/model-serving/oy-ai-konyok.md",
+      "summary": "ローカルでLLMを動かすRust製サーバー。READMEはチャット、補完、埋め込み、ストリーミング、JSON Schemaを備えたOpenAI互換API、複数リクエスト処理、プロンプトキャッシュ、MTPドラフト、Hugging Face・Ollama・URLからのモデル取得、GGUF・safetensors読み込み、L",
+      "purposes": [
+        "model-serving",
+        "language",
+        "integration"
+      ]
+    },
+    {
       "name": "Tokedex",
       "genre": "model-serving",
       "url": "https://github.com/ArtificialAnalysis/Tokedex",
@@ -249833,6 +250524,42 @@
       "purposes": [
         "model-serving",
         "hardware"
+      ]
+    },
+    {
+      "name": "strata-relic",
+      "genre": "model-serving",
+      "url": "https://github.com/KyokoTanaami/strata-relic",
+      "repo": "KyokoTanaami/strata-relic",
+      "license": "MIT",
+      "stars": 26,
+      "language": "unknown",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 1578,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はREADME作者の報告で、独立した再測定ではない。README自身が、掲載する比較の一部は異なるビルドで測定されたと説明している。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:11:35.733531+00:00",
+      "path": "entries/model-serving/kyokotanaami-strata-relic.md",
+      "summary": "READMEによると、VRAM・システムRAM・SATA SSDを使ってQwen4-35B-A3Bを推論するためのStrataカスタムCUDA fork。Windows向け実行ZIP、Linux向けソースビルド資料、起動設定例、パッチ、ベンチマーク資料を含む。Windows ZIPの推論エンジンはstdin/stdou",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "language"
       ]
     },
     {
@@ -294159,6 +294886,41 @@
       "purposes": [
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "How to Train Your GPT",
+      "genre": "other",
+      "url": "https://github.com/raiyanyahya/how-to-train-your-gpt",
+      "repo": "raiyanyahya/how-to-train-your-gpt",
+      "license": "MIT",
+      "stars": 4327,
+      "language": "Jupyter Notebook",
+      "created": "2026-05-03",
+      "updated": "2026-10-26",
+      "forks": 520,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 274,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明と手順に基づく登録。実機での動作や記載された性能・効果は独立検証していない。日本語での利用対応はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130862567769727013"
+      ],
+      "fetched_at": "2026-12-28T06:01:11.865449+00:00",
+      "path": "entries/other/raiyanyahya-how-to-train-your-gpt.md",
+      "summary": "READMEによると、トークナイザー、埋め込み、RoPE、注意機構、Transformerブロック、学習パイプライン、推論エンジンを順に扱う。各章のノートブックと、単一ファイルの main.py も案内されている。",
+      "purposes": [
+        "model-serving",
+        "model-design"
       ]
     },
     {
@@ -364693,6 +365455,28 @@
       ]
     },
     {
+      "name": "Claudeに批判的なフィードバックを促す質問の工夫",
+      "genre": "prompt-design",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yur5bs/how_do_i_get_claude_to_stop_being_a_yesman_and/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提案された方法がClaudeの批判的評価を改善するかは、この投稿では比較検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:10:54.165455+00:00",
+      "path": "articles/2026-12-27-author-claude.md",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
       "type": "prompt",
       "name": "CodeGraph を Codex に接続する導入プロンプト",
       "genre": "prompt-design",
@@ -371515,6 +372299,41 @@
       ]
     },
     {
+      "name": "PageLens",
+      "genre": "rag",
+      "url": "https://github.com/dim-tsoukalas/pagelens",
+      "repo": "dim-tsoukalas/pagelens",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 543,
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/twryunosuke/status/2137386500585292129"
+      ],
+      "fetched_at": "2026-12-28T06:07:19.568925+00:00",
+      "path": "entries/rag/dim-tsoukalas-pagelens.md",
+      "summary": "NotebookLMの番号付き引用をクリックすると、引用を支える文章と対応するPDFページを表示し、該当箇所を黄色でハイライトする。arXivのオープンアクセスPDFを自動取得するほか、ローカルフォルダを一度選択して、手元にあるIEEE・Elsevier・Springer等のPDFを照合できるとREADMEは説明してい",
+      "purposes": [
+        "rag",
+        "documents"
+      ]
+    },
+    {
       "type": "link",
       "name": "Phind",
       "genre": "rag",
@@ -378092,6 +378911,43 @@
       "summary": "READMEによると、MRT3は入力音声に合わせたライブ伴奏、MRT2はプロンプト・ノート・続きを生成する音声クリップから、オフラインまたはライブで生成する。MRT2はMIDIキーボード入力にも対応する記載がある。READMEは、MRT3の出力を入力に揃えた48 kHzステレオの伴奏ステムとして説明している。",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Hermes Face",
+      "genre": "tts-audio",
+      "url": "https://github.com/jungwoos/hermes-plugin-face",
+      "repo": "jungwoos/hermes-plugin-face",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能と手順の実用性、再現性は独立確認していない。Apple Silicon、各音声モデル、任意のAvatarVoiceランタイム等の実行条件がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130875176963199444"
+      ],
+      "fetched_at": "2026-12-28T06:19:46.739618+00:00",
+      "path": "entries/tts-audio/jungwoos-hermes-plugin-face.md",
+      "summary": "READMEでは、Hermes Agent用の音声会話プラグインとして、連続ハンズフリー聴取、発話による割り込み、音声に反応するリップシンクアバター、文単位のLLMからTTSへのストリーミングを案内している。Hermes Desktopプラグインと、ローカルWi-FiまたはTailscale経由のモバイルPWAを掲載。",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "language",
+        "network"
       ]
     },
     {
