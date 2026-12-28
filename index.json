@@ -1,5 +1,5 @@
 {
-  "count": 13913,
+  "count": 13937,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -88828,6 +88828,27 @@
       ]
     },
     {
+      "name": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化",
+      "genre": "article",
+      "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：性能値と手法の効果は記事内で富士通が報告した測定・評価結果であり、独立検証ではない。評価条件は記事に記載されているが、学習データや実装一式は記事から確認できず、第三者による再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aki_miyabi_VRC/status/2137415984709595412"
+      ],
+      "fetched_at": "2026-12-28T20:42:01.670707+00:00",
+      "path": "articles/2026-12-28-author-fujitsu-kozuchi-photon-coding-vlm-photon.md",
+      "purposes": [
+        "vision"
+      ]
+    },
+    {
       "name": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.37709",
@@ -95198,6 +95219,29 @@
       ]
     },
     {
+      "name": "Hypa：拓展物理世界智能体",
+      "genre": "article",
+      "url": "https://hy.tencent.com/research/hypa",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率、費用、所要時間などの評価値は記事内で著者が報告した結果であり、独立した実機検証ではない。記載された手順の実用性・再現性も未確認。記事は主にシミュレーション評価を扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2137594190574092483"
+      ],
+      "fetched_at": "2026-12-28T20:45:51.187121+00:00",
+      "path": "articles/2026-12-27-author-hypa.md",
+      "purposes": [
+        "coding-agent",
+        "learning",
+        "robotics"
+      ]
+    },
+    {
       "name": "HyperQuant: A Rate-Distortion-Optimal Quantization Pipeline for Large Language and Diffusion Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2606.23406",
@@ -100161,6 +100205,28 @@
       "path": "articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model",
+      "genre": "article",
+      "url": "https://blog.tiltastech.com/projects/looped-qwen38-recurrent-depth/",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載のベンチマーク結果・速度・メモリ値は著者による評価報告で、独立再現は未確認。数値は記事中で評価条件や対象セットが異なるため、比較時は各条件を参照。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130581975488729136"
+      ],
+      "fetched_at": "2026-12-28T20:27:00.150198+00:00",
+      "path": "articles/2026-11-27-author-looped-qwen3.8-27b-retrofitting-recurrent-depth-onto-a-frozen-open-model.md",
+      "purposes": [
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -108247,6 +108313,27 @@
       ]
     },
     {
+      "name": "Padel Match Analytics Using YOLO Segmentation, Pose Estimation, Court Homography & 3D Ball Tracking",
+      "genre": "article",
+      "url": "https://www.linkedin.com/pulse/padel-match-analytics-using-yolo-segmentation-pose-court-arshad-iamnf/",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と生成結果は著者の説明に基づく。独立した性能検証や実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tokufxug/status/2130493011931103456"
+      ],
+      "fetched_at": "2026-12-28T20:45:30.859133+00:00",
+      "path": "articles/2026-12-07-author-padel-match-analytics-using-yolo-segmentation-pose-estimation-court-homography-3.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "PangramのAI検出器は考えられているほど信頼できない可能性—新たなテストが示す問題",
       "genre": "article",
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
@@ -112491,6 +112578,28 @@
       "purposes": [
         "3d-motion",
         "model-design"
+      ]
+    },
+    {
+      "name": "SWE-PreTrain: 22.8MモデルによるSWE-benchタスク解決",
+      "genre": "article",
+      "url": "https://wenhaochai.com/blogs/swe-pretrain.html",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や実験結果は記事中の著者報告であり、独立した再現・実測は確認していない。記事の手順や実用性の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130516291823759392"
+      ],
+      "fetched_at": "2026-12-28T20:31:21.415235+00:00",
+      "path": "articles/2026-12-06-author-swe-pretrain-22.8m-swe-bench.md",
+      "purposes": [
+        "coding-agent",
+        "training"
       ]
     },
     {
@@ -117066,6 +117175,27 @@
       ]
     },
     {
+      "name": "The True Value and Scalability of Fujitsu Kozuchi PHOTON: Coding Performance and PHOTONization of Existing VLMs",
+      "genre": "article",
+      "url": "https://blog-en.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-en",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定された英語版ページは今回取得できなかった。公開日および記事内容は、同日公開の富士通研究所による日本語版で確認した。英語版固有の本文や差分は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aki_miyabi_VRC/status/2137415984709595412"
+      ],
+      "fetched_at": "2026-12-28T20:42:06.679382+00:00",
+      "path": "articles/2026-12-28-author-the-true-value-and-scalability-of-fujitsu-kozuchi-photon-coding-performance-and.md",
+      "purposes": [
+        "vision"
+      ]
+    },
+    {
       "name": "The UN fails to agree on rules regulating ‘killer robots’",
       "genre": "article",
       "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
@@ -120795,6 +120925,27 @@
       "path": "articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "What I learned implementing local AI for a AAA game",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yetatc/what_i_learned_implementing_local_ai_for_a_aaa/",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術内容と性能・効果は投稿者の報告で、独立した再現確認はない。投稿者は自由会話でNPCが矛盾したり不自然な発言をしたりする問題が残ったとも述べている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130498931037520100"
+      ],
+      "fetched_at": "2026-12-28T20:23:41.658929+00:00",
+      "path": "articles/2026-12-07-author-what-i-learned-implementing-local-ai-for-a-aaa-game.md",
+      "purposes": [
+        "hardware"
       ]
     },
     {
@@ -130408,6 +130559,27 @@
       ]
     },
     {
+      "name": "日本発のAIプロダクトを世界に売る：Sakana AI GTM責任者インタビュー",
+      "genre": "article",
+      "url": "https://sakana.ai/vp-of-gtm-interview/#Japanese",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容はSakana AI公式記事におけるインタビューおよび会社側の説明・見解。独立した効果検証や実績の裏付けは記事内で確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2130497224484454899"
+      ],
+      "fetched_at": "2026-12-28T20:24:59.279436+00:00",
+      "path": "articles/2026-10-27-author-ai-sakana-ai-gtm.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "日本語組版処理の要件（JLReq）",
       "genre": "article",
       "url": "https://w3c.github.io/jlreq/",
@@ -132261,6 +132433,27 @@
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "画像と音声モーダルに対応した金融特化モデル PLaMo-3-Fin-Omni-exp1 の試作",
+      "genre": "article",
+      "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-omni-exp1",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での再現性は未確認。記事が示す評価値は著者による報告であり、独立実測ではない。記事では、一般画像ベンチマークが同規模の最新VLMに及ばないこと、推論時のループやOCR・音声認識の誤りなどを課題として挙げている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_mhirano/status/2130572796946518063"
+      ],
+      "fetched_at": "2026-12-28T20:26:53.090461+00:00",
+      "path": "articles/2026-12-09-author-plamo-3-fin-omni-exp1.md",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -182476,6 +182669,35 @@
       ]
     },
     {
+      "name": "Looped Qwen3.8-27B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "model": "sliderforthewin/Looped-Qwen3.8-27B",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文のOpera-1 Pro、Kimi K3.1 Pro、Elo 1119等の主張は、このQwen3.8-27Bモデルカードでは裏付けられない。モデルカードのベンチマーク値は配布者による報告で、独立検証は未確認。",
+      "downloads": 0,
+      "likes": 320,
+      "created": "2026-11-27",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130581975488729136"
+      ],
+      "fetched_at": "2026-12-28T20:26:27Z",
+      "path": "models/coding-agent/sliderforthewin-looped-qwen3.8-27b.md",
+      "summary": "配布者の説明では、Qwen3.8-27Bに小型アダプターを追加し、内部の反復処理で推論・コーディング時の出力トークン削減を狙う。Apple Silicon向けMLX-ServeとNVIDIA CUDA向けvLLMのプラグイン、MTP関連ファイルを掲載。",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "model-serving"
+      ]
+    },
+    {
       "name": "MiniMax M PlanでDeepSeek Flashを利用し、M4と分担する方法",
       "genre": "coding-agent",
       "url": "https://m.ithome.com/html/1041188.htm",
@@ -183890,6 +184112,35 @@
       "path": "articles/2026-02-23-derrick-choi-run-long-horizon-tasks-with-codex.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "SWE-PreTrain Baseline 22.8M",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/wchai/swe-pretrain-baseline-22.8m",
+      "model": "wchai/swe-pretrain-baseline-22.8m",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載のSWE-bench Verified pass@1は0/91および0/484。これは作者側の評価報告で、独立実測ではありません。",
+      "downloads": 84,
+      "likes": 0,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130516291823759392"
+      ],
+      "fetched_at": "2026-12-29T00:00:00+09:00",
+      "path": "models/coding-agent/wchai-swe-pretrain-baseline-22.8m.md",
+      "summary": "コーディングエージェントの会話形式テキストを入力して、テキスト生成を行う。モデルカードにはリポジトリ課題を解くエージェント向けのプロンプト例と、Pythonからの生成例がある。",
+      "purposes": [
+        "coding-agent",
+        "prompting",
+        "language"
       ]
     },
     {
@@ -189963,6 +190214,43 @@
       "purposes": [
         "eval",
         "language"
+      ]
+    },
+    {
+      "name": "SWE-PreTrain",
+      "genre": "eval",
+      "url": "https://github.com/wenhaochai/swe-pretrain",
+      "repo": "wenhaochai/swe-pretrain",
+      "license": "MIT",
+      "stars": 24,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-21",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 3171,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "競技ルールはREADME時点で策定中とされている。ルールの確定内容や、記載された手順の実用性・再現性は確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130516291823759392"
+      ],
+      "fetched_at": "2026-12-28T20:32:03.101071+00:00",
+      "path": "entries/eval/wenhaochai-swe-pretrain.md",
+      "summary": "固定コーパスのソフトウェア開発軌跡を用いてモデルを学習し、ツール呼び出し引数の予測をAgenticBPBで評価するベンチマーク。READMEにはデータ構築、ローカル評価、提出モデルのインターフェースと梱包手順が記載されている。",
+      "purposes": [
+        "eval",
+        "agent",
+        "training",
+        "development"
       ]
     },
     {
@@ -206135,6 +206423,62 @@
       "fetched_at": "2026-12-23T11:52:25.518109+00:00",
       "path": "entries/finance-quant/wafaa-alhayek-masroufi.md",
       "summary": "銀行明細の取り込み、支出分類、低信頼度の項目の確認、繰り返し支出の検出を行う。作者によれば、Jevは分類などの判断を担当し、パターン検出は算術処理で行う。確認済みの店舗分類はモデルで上書きしない。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "PLaMo-3-0.8B-Fin-Omni-exp1",
+      "genre": "finance-quant",
+      "url": "https://huggingface.co/pfnet/plamo-3-0.8b-fin-omni-exp1",
+      "model": "pfnet/plamo-3-0.8b-fin-omni-exp1",
+      "license": "other",
+      "downloads": 228,
+      "likes": 2,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験的モデル。PFNの評価報告では、一般画像ベンチマークの多くで同規模の最新VLMに届かず、読み上げ音声の認識は音声認識専用モデルに届いていない。推論ありでは音声認識の誤り率が上がり、金融系テキスト評価の一部もベースモデルから低下したとされる。これらはPFNによる評価報告で、独立実測ではない。必要なGPUメモリの具体値はモデルカードに記載を確認できない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_mhirano/status/2130572796946518063"
+      ],
+      "fetched_at": "2026-12-28T20:28:09Z",
+      "path": "models/finance-quant/pfnet-plamo-3-0.8b-fin-omni-exp1.md",
+      "summary": "テキストに加えて画像と音声を入力できる金融分野向けの実験モデル。モデルカードには、テキストでの質問、画像内の表の読み取り、音声の文字起こしを行うTransformers利用例がある。PFN公式記事は日本語金融書類のページ書き起こし、表セル読み取り、数値質問応答や音声認識について評価結果を報告している。",
+      "purposes": [
+        "finance-quant",
+        "tts-audio",
+        "model-design"
+      ]
+    },
+    {
+      "name": "PLaMo-3-8B-Fin-Omni-exp1",
+      "genre": "finance-quant",
+      "url": "https://huggingface.co/pfnet/plamo-3-8b-fin-omni-exp1",
+      "model": "pfnet/plamo-3-8b-fin-omni-exp1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PFNは実験的なモデルと位置づけ、数値や事実の誤り、幻覚、一般画像理解や音声認識の課題を記載している。金融評価の結果は作者による報告で、独立検証ではない。重要な判断に使う場合は一次資料との照合が必要。",
+      "downloads": 189,
+      "likes": 1,
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/_mhirano/status/2130572796946518063"
+      ],
+      "fetched_at": "2026-12-28T20:27:38Z",
+      "path": "models/finance-quant/pfnet-plamo-3-8b-fin-omni-exp1.md",
+      "summary": "PFNのモデルカードでは、金融分野向けの実験的なオムニモーダルモデルで、テキスト・画像・音声を入力できると説明されている。公式Tech Blogは0.8B版と8B版をPLaMoコミュニティライセンスで公開したと記載。",
       "purposes": [
         "finance-quant"
       ]
@@ -345973,6 +346317,43 @@
       ]
     },
     {
+      "name": "Kubernetes Practitioner Workshop",
+      "genre": "other",
+      "url": "https://github.com/PlatformRelay/Kubernetes-Workshop",
+      "repo": "PlatformRelay/Kubernetes-Workshop",
+      "license": "0BSD",
+      "stars": 244,
+      "language": "JavaScript",
+      "created": "2026-07-03",
+      "updated": "2026-11-16",
+      "forks": 45,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 116711,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125562402498355404"
+      ],
+      "fetched_at": "2026-12-28T20:44:52.591012+00:00",
+      "path": "entries/other/platformrelay-kubernetes-workshop.md",
+      "summary": "Kubernetesの基礎からワークロード運用、設定・ストレージ、セキュリティ、Helm、GitOps、Operatorまでを扱うワークショップ教材。READMEによると、SlidevスライドとMarkdownラボ、ブラウザー上のセルフチェッククイズ、PDF資料がある。",
+      "purposes": [
+        "ops",
+        "documents",
+        "security",
+        "learning"
+      ]
+    },
+    {
       "name": "gym-hil",
       "genre": "other",
       "url": "https://github.com/huggingface/gym-hil",
@@ -360764,6 +361145,41 @@
       ]
     },
     {
+      "name": "Papercraft Pattern Maker",
+      "genre": "other",
+      "url": "https://github.com/Jochem77/papercraft-pattern-maker",
+      "repo": "Jochem77/papercraft-pattern-maker",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ版とされ、主にWindows上のChromeとEdgeでテスト済みと記載されています。Firefox、Safari、タッチ端末はテストが少なく、約5,000三角形を超えるモデルは展開が遅くなり細かいパーツが増える場合があります。",
+      "stars": 15,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1690,
+      "language": "HTML",
+      "created": "2026-11-20",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 69,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130490113742549455"
+      ],
+      "fetched_at": "2026-12-28T20:47:50.221961+00:00",
+      "path": "entries/other/jochem77-papercraft-pattern-maker.md",
+      "summary": "STL、OBJ、GLBの低ポリゴンモデルを読み込み、接着タブ、辺番号、折り線付きの型紙に自動展開できます。辺の切断・接合、面の色塗り、パーツ配置の調整に対応し、実寸PDFとカッティングプロッター向けSVGを出力できます。モデルと編集内容は.papercraft.jsonに保存できます。これらはREADMEに記載された機",
+      "purposes": [
+        "documents",
+        "graphics"
+      ]
+    },
+    {
       "name": "PixilUI Icons",
       "genre": "other",
       "url": "https://github.com/pixilui/pixilui-icons",
@@ -361633,6 +362049,40 @@
       "purposes": [
         "documents",
         "data"
+      ]
+    },
+    {
+      "name": "Moonshine AI for Kingdom Come: Deliverance II",
+      "genre": "other",
+      "url": "https://github.com/moonshine-ai/moonshine-kcd2-ai",
+      "repo": "moonshine-ai/moonshine-kcd2-ai",
+      "license": "unknown",
+      "stars": 12,
+      "language": "C++",
+      "created": "2026-10-27",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは早期ビルドで予期しない動作があり、AI音声の品質も粗いと作者が説明している。READMEはMITライセンスのソースコードとして別リポジトリ moonshine-ai/moonshine-kcd を案内しており、この候補リポジトリのライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130498931037520100"
+      ],
+      "fetched_at": "2026-12-28T20:22:50.307025+00:00",
+      "path": "entries/other/moonshine-ai-moonshine-kcd2-ai.md",
+      "summary": "READMEによると、ModはKuttenbergとTroskyの名前のない住民などに名前・人物背景・関係性を追加し、会話の選択肢やマイク入力による自由会話を可能にする。会話の記憶、人物探し、クエスト、犬のMuttとの遊び、徒歩オートパイロットも案内されている。これはREADMEに記載された機能で、独立した実機検証では",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -394281,6 +394731,41 @@
       ]
     },
     {
+      "name": "Koyori-TTS Nano",
+      "genre": "tts-audio",
+      "url": "https://github.com/yossy79/Koyori-TTS-Nano",
+      "repo": "yossy79/Koyori-TTS-Nano",
+      "license": "Apache-2.0",
+      "stars": 144,
+      "language": "C",
+      "created": "2026-12-17",
+      "updated": "2026-12-26",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 32,
+      "size_kb": 8205,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能値（Atom S3Rで2.58倍速）はREADMEが示す測定結果であり、独立した実測ではありません。READMEはメモリ使用量の詳細をTECHNICAL.mdに案内していますが、その資料は今回の確認対象に含まれていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:43:43.619411+00:00",
+      "path": "entries/tts-audio/yossy79-koyori-tts-nano.md",
+      "summary": "ESP32、ESP32-C3、ESP32-S3、ESP32-P4、PCおよびブラウザで日本語音声を合成するエンジン。話者はKoyori。READMEによると、Arduino環境ではかな・カナ・英数字・対応記号を入力でき、ブラウザ版では漢字の読みを推定する。出力は24 kHz、16ビットモノラル。ArduinoではM5U",
+      "purposes": [
+        "tts-audio",
+        "hardware"
+      ]
+    },
+    {
       "name": "Fish Realtime",
       "genre": "tts-audio",
       "url": "https://github.com/fishaudio/fish-realtime",
@@ -394624,6 +395109,42 @@
       "purposes": [
         "tts-audio",
         "language"
+      ]
+    },
+    {
+      "name": "sanoTTS-jp",
+      "genre": "tts-audio",
+      "url": "https://github.com/ayutaz/sanoTTS-jp",
+      "repo": "ayutaz/sanoTTS-jp",
+      "license": "MIT",
+      "stars": 79,
+      "language": "Python",
+      "created": "2026-08-27",
+      "updated": "2026-12-06",
+      "forks": 2,
+      "open_issues": 4,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 55225,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは製品ではなくPoCと説明されている。品質値は人の聴取評価ではなく予測器のスコア。モデル重みはリポジトリのMITライセンスとは別条件で、帰属表示や出力用途の制限が記載されている。重みの利用前にLICENSE-MODEL.mdとMODEL_CARD.mdを確認すること。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:44:11.797759+00:00",
+      "path": "entries/tts-audio/ayutaz-sanotts-jp.md",
+      "summary": "日本語の漢字かな交じり文またはかなを音声合成するTTSのPoC。READMEは、ESP32-S3上で動かすC99推論コア、ブラウザで試せるWebAssembly版、Arduino/PlatformIOライブラリを案内している。漢字入力では端末側の辞書経路またはホスト側OpenJTalk経路を使う構成が記載されている。",
+      "purposes": [
+        "tts-audio",
+        "development",
+        "hardware"
       ]
     },
     {
@@ -394985,6 +395506,40 @@
       ]
     },
     {
+      "name": "awa-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/sizumita/awa-tts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルサイズ、音質、推論速度、G2P精度などの数値はREADMEの作者記載であり、独立した実測や再現性は未確認。README上でライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "sizumita/awa-tts",
+      "stars": 37,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 10307,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:43:46.995289+00:00",
+      "path": "entries/tts-audio/sizumita-awa-tts.md",
+      "summary": "日本語のひらがな・カタカナ入力から音声を合成するTTSと、漢字混じり文を読み・アクセントに変換するG2Pを提供するとREADMEは説明している。CLIで両エンジンを連結する例と、ブラウザ上で動かすWASMデモが記載されている。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "chibi-runtime",
       "genre": "tts-audio",
       "url": "https://github.com/simulacra-inc/chibi-runtime",
@@ -395229,6 +395784,40 @@
       "fetched_at": "2026-12-27T05:00:58.613631+00:00",
       "path": "entries/tts-audio/t8mars-comfyui-ace-music-v1-flash-t8.md",
       "summary": "READMEによると、31個のComfyUIネイティブノードでACE Music v1 Flashを利用し、テキストと歌詞からの曲生成、ABC楽譜の編集、録音からの転譜と編曲を行う。例には中文歌唱、分割生成、再開、部分的な作り直し、書き出し、LoRA関連のワークフローがある。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "mame-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/shunmoridev/mame-tts",
+      "repo": "shunmoridev/mame-tts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは音響モデルがchibi-tts由来で、学習データの出所も考慮して商用利用を利用者自身で判断するよう記載しています。基礎となる音声データの内訳はREADME上で公開されていません。性能値は作者記載の評価であり、独立実測ではありません。",
+      "stars": 25,
+      "forks": 0,
+      "open_issues": 10,
+      "size_kb": 802,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:43:51.522364+00:00",
+      "path": "entries/tts-audio/shunmoridev-mame-tts.md",
+      "summary": "日本語・英語のテキスト音声合成に対応。READMEによると、4種類の音声、ストリーミング／一括合成、アクセント・ピッチ・音素継続長の編集が可能です。ブラウザとNode.jsで利用でき、CLIではWAV生成と読みの確認ができます。",
       "purposes": [
         "tts-audio"
       ]
@@ -395710,6 +396299,40 @@
       "fetched_at": "2026-12-28T15:16:11.649928+00:00",
       "path": "entries/tts-audio/amawawdeh-bayan-arabic-tts.md",
       "summary": "無母音記号のアラビア語テキストについて、複数の候補読みと文脈を組み合わせて母音を選び、合成音声で読み上げるローカル実験ツール。READMEによると、現状は現代標準アラビア語向けで、朗誦やタジュウィード用途には不適。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Koyori-TTS Pico",
+      "genre": "tts-audio",
+      "url": "https://github.com/yossy79/Koyori-TTS-Pico",
+      "repo": "yossy79/Koyori-TTS-Pico",
+      "license": "Apache-2.0",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・サイズ・プライバシー挙動は独立に実機検証していない。モデルと生成音声にはコードとは別のモデル・話者条件が適用される。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:43:48.361997+00:00",
+      "path": "entries/tts-audio/yossy79-koyori-tts-pico.md",
+      "summary": "かなを入力してブラウザー内で音声合成し、WAV（24 kHz・16ビット・モノラル）で保存できる。READMEによると、QRコードにデモURLと音響モデル全データを含め、読み込んだページ上でモデルを復元する。入力は160文字まで、音声は最長約36秒。",
       "purposes": [
         "tts-audio"
       ]
@@ -399918,6 +400541,41 @@
       ]
     },
     {
+      "name": "nonkiTTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/kabayan/nonkiTTS",
+      "repo": "kabayan/nonkiTTS",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C",
+      "created": "2026-11-20",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 31596,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された生成速度はREADME上の目安で、独立した実測ではない。こちらでは実機での動作を検証していないため、実用性・再現性は未確認。コードと17声のモデルはMITと記載されているが、辞書や関連素材には別条件があるため、利用前にNOTICE類の確認が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:44:07.723763+00:00",
+      "path": "entries/tts-audio/kabayan-nonkitts.md",
+      "summary": "ブラウザとESP32で動く音声合成。READMEには日本語9声・英語8声を収録し、英語の声は英文を、日本語の声は標準語または関西弁の抑揚で文を読むと記載されています。ブラウザ版には日本語・英語それぞれ3曲の歌も含まれます。",
+      "purposes": [
+        "tts-audio",
+        "hardware"
+      ]
+    },
+    {
       "name": "on-device-voice",
       "genre": "tts-audio",
       "url": "https://github.com/RahulGopathi/on-device-voice",
@@ -400106,6 +400764,29 @@
       "path": "articles/2026-12-14-author-v6.1-and-v6.1-wild-crisper-vocals-and-more-control.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+      "genre": "tts-audio",
+      "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は著者によるCoreP4X上の測定報告で、独立実測ではない。著者自身が測定条件は完全には揃っていないと説明しており、一部構成には著者がPIE処理を追加、漢字読みの方式を代用したものもある。記事は読みの正確さを測定していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137424674741215660"
+      ],
+      "fetched_at": "2026-12-28T20:43:34.801646+00:00",
+      "path": "articles/2026-12-27-author-tts-m5stack-corep4x.md",
+      "purposes": [
+        "tts-audio",
+        "eval",
+        "hardware"
       ]
     },
     {
