@@ -1,5 +1,5 @@
 {
-  "count": 12834,
+  "count": 12856,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16271,6 +16271,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "WorldMirror 3 / Delta3R",
+      "genre": "3d-motion",
+      "url": "https://github.com/Wang-pengfei/WorldMirror-3",
+      "repo": "Wang-pengfei/WorldMirror-3",
+      "license": "unknown",
+      "stars": 159,
+      "language": "unknown",
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 183,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWorldMirror 3とDelta3Rのモデルはまだ公開されていない。実行手順、依存関係、実行条件は添付READMEに記載がない。READMEのベンチマーク図や性能説明は著者側の提示で、独立検証は確認していない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137062106898001930"
+      ],
+      "fetched_at": "2026-12-28T00:19:20.426288+00:00",
+      "path": "entries/3d-motion/wang-pengfei-worldmirror-3.md",
+      "summary": "READMEの説明によると、WorldMirror 3は順不同の複数視点画像を入力として大規模シーンを3D再構成する方式で、Delta3Rはストリーミング動画を入力としてフレームごとに固定サイズのメモリを更新し、幾何情報を保持する方式。READMEでは両モデルとも「not yet available」とされ、モデル配布",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -48242,6 +48276,41 @@
       ]
     },
     {
+      "name": "BrowserGym",
+      "genre": "agent-framework",
+      "url": "https://github.com/ServiceNow/BrowserGym",
+      "repo": "ServiceNow/BrowserGym",
+      "license": "unknown",
+      "stars": 1469,
+      "language": "Python",
+      "created": "2024-02-07",
+      "updated": "2026-12-18",
+      "forks": 231,
+      "open_issues": 60,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 1724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137239839183458499"
+      ],
+      "fetched_at": "2026-12-28T00:07:11.657128+00:00",
+      "path": "entries/agent-framework/servicenow-browsergym.md",
+      "summary": "Gymnasium環境としてブラウザタスクを実行し、エージェントの行動ループを組める。READMEにはMiniWoB、WebArena、VisualWebArena、WorkArenaなど複数ベンチマークの利用例がある。新しいベンチマークはAbstractBrowserTaskを継承して追加できると説明されている。",
+      "purposes": [
+        "agent-framework",
+        "eval"
+      ]
+    },
+    {
       "name": "Claude-Skills",
       "genre": "agent-framework",
       "url": "https://github.com/borghei/Claude-Skills",
@@ -59351,6 +59420,42 @@
         "agent-framework",
         "coding-agent",
         "hardware"
+      ]
+    },
+    {
+      "name": "ldraw-mecha",
+      "genre": "agent-framework",
+      "url": "https://github.com/anteloc/ldraw-mecha",
+      "repo": "anteloc/ldraw-mecha",
+      "license": "AGPL-3.0",
+      "stars": 27,
+      "language": "Python",
+      "created": "2026-10-03",
+      "updated": "2026-11-07",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 72,
+      "size_kb": 65922,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2131056358032109959"
+      ],
+      "fetched_at": "2026-12-28T00:04:05.520507+00:00",
+      "path": "entries/agent-framework/anteloc-ldraw-mecha.md",
+      "summary": "READMEでは、LDrawの.mpdソースから機構を推定し、部品間の相互作用を計画して、Blender用Pythonコードでリグを作成しアニメーションさせる仕組みと説明されています。作者掲載のサンプルには、クレーン、飛行機、ミニフィグのアニメーションがあります。",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -93273,6 +93378,26 @@
       "purposes": [
         "translation",
         "assistant"
+      ]
+    },
+    {
+      "name": "Magenta RealTime 3: A Full-Duplex Live Accompaniment Model",
+      "genre": "article",
+      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2131073205292966366"
+      ],
+      "fetched_at": "2026-12-28T00:10:38.341324+00:00",
+      "path": "articles/2026-12-08-author-magenta-realtime-3-a-full-duplex-live-accompaniment-model.md",
+      "purposes": [
+        "tts-audio",
+        "model-serving"
       ]
     },
     {
@@ -147259,6 +147384,40 @@
       ]
     },
     {
+      "name": "pi-rtk-optimizer",
+      "genre": "coding-agent",
+      "url": "https://github.com/MasuRii/pi-rtk-optimizer",
+      "repo": "MasuRii/pi-rtk-optimizer",
+      "license": "MIT",
+      "stars": 301,
+      "language": "TypeScript",
+      "created": "2026-03-01",
+      "updated": "2026-07-03",
+      "forks": 38,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1575,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能と設定を説明するが、効果の独立測定は示していない。read出力の圧縮・ソースフィルタリングは情報を失う場合があり、既定では無効。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2125122377369432463"
+      ],
+      "fetched_at": "2026-12-28T00:17:09.639998+00:00",
+      "path": "entries/coding-agent/masurii-pi-rtk-optimizer.md",
+      "summary": "Pi coding agent向けの拡張。bashコマンドをインストール済みのrtk rewriteに委譲して書き換えるほか、bash/read/grep等のツール出力を段階的に圧縮するとREADMEに記載。ANSI除去、テスト結果の集約、ビルド出力のエラー・警告抽出、git出力の簡略化、検索結果のファイル別整理などに",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Pi Emphasis",
       "genre": "coding-agent",
       "url": "https://github.com/johnlindquist/pi-emphasis",
@@ -166808,6 +166967,29 @@
       ]
     },
     {
+      "name": "Bolt",
+      "genre": "coding-agent",
+      "url": "https://bolt.new/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページでFreeは$0、月1M tokens・日次300K上限。Proは月額$25、Teamsは有料席あたり月額$30と掲載（確認日: 2026-12-28）。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GtfCyres/status/2125121773175795784"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/coding-agent/bolt.new-bolt.md",
+      "summary": "Boltは、自然言語の指示からWebサイト、Webアプリ、モバイルアプリを作成するAIアプリビルダーです。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "CCORE Web Coder 4B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/ccore/CCORE-Web-Coder-4B",
@@ -178847,6 +179029,35 @@
       "summary": "16 kHzの音声から音素ラベル列を認識する。発音評価システムの音素転写部分に利用できる。",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "WeMM-Ecom-35B-A3B-GGUF",
+      "genre": "eval",
+      "url": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B-GGUF",
+      "model": "tencent/WeMM-Ecom-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要な実行環境のハードウェア要件はモデルカードに明記されていない。ベンチマーク値は提供者の報告であり、独立実測ではない。",
+      "downloads": 16738,
+      "likes": 8,
+      "created": "2026-11-23",
+      "updated": "2026-12-01",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125113700042608980"
+      ],
+      "fetched_at": "2026-12-28T00:11:48Z",
+      "path": "models/eval/tencent-wemm-ecom-35b-a3b-gguf.md",
+      "summary": "Tencentのモデルカードでは、WeMM-Ecom-35B-A3BのGGUF版として、テキスト、画像、複数画像、動画の内容理解と、llama.cppのInstruct／Thinkingモードを案内している。カードはECベンチマークでQwen3.6-35B-A3Bを平均3.36ポイント上回ると報告しているが、これは提供",
+      "purposes": [
+        "eval",
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -213736,6 +213947,42 @@
       ]
     },
     {
+      "name": "Mautic",
+      "genre": "link-service",
+      "url": "https://github.com/mautic/mautic",
+      "repo": "mautic/mautic",
+      "license": "unknown",
+      "stars": 11293,
+      "language": "PHP",
+      "created": "2013-08-19",
+      "updated": "2026-12-24",
+      "forks": 3635,
+      "open_issues": 452,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 340805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEにはライセンス名称・版の記載がなく、測定値もunknown。利用前に対象リリースのライセンスを確認してください。GitHub版は開発・テスト向けとされ、タグ付きリリース以外はalpha扱いで本番利用非推奨です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137059903277797404"
+      ],
+      "fetched_at": "2026-12-28T00:19:51.106562+00:00",
+      "path": "entries/link-service/mautic-mautic.md",
+      "summary": "マーケティングキャンペーンの自動化を行うソフトウェア。READMEでは、セグメンテーションや自動化、マルチチャネルマーケティングなどを機能として挙げています。これらの機能・効果はプロジェクト側の説明です。",
+      "purposes": [
+        "automation",
+        "vision",
+        "business"
+      ]
+    },
+    {
       "name": "highlight.io",
       "genre": "link-service",
       "url": "https://github.com/highlight/highlight",
@@ -215603,6 +215850,30 @@
       "summary": "UCloud（优刻得）系の GPU クラウド。AI の学習・推論・画像生成用に GPU インスタンスを時間・日・月単位で借りる。",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "Copy.ai",
+      "genre": "link-service",
+      "url": "https://copy.ai/",
+      "pricing": "paid",
+      "pricing_detail": "公式料金ページ掲載: Chat $29/月（月払い）、または$24/月相当（年払い、$288/年）。Enterpriseは個別見積もり。トップページには無料開始の案内があるが、継続無料枠の条件は確認できず。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金ページにはChatが月額29ドル（月払い）または年払いで月額換算24ドルと記載。トップページには無料開始の案内もあるが、継続無料枠や無料利用の条件は確認できなかった。登録画面での条件は未確認。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GtfCyres/status/2125121773175795784"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/copy.ai-copy.ai.md",
+      "summary": "Copy.ai公式サイトが案内する、営業・マーケティング業務向けのAIコンテンツ作成およびワークフローサービス。",
+      "purposes": [
+        "business"
       ]
     },
     {
@@ -263129,6 +263400,40 @@
       ]
     },
     {
+      "name": "Saleor",
+      "genre": "other",
+      "url": "https://github.com/saleor/saleor",
+      "repo": "saleor/saleor",
+      "license": "BSD-3-Clause",
+      "stars": 23687,
+      "language": "Python",
+      "created": "2013-02-12",
+      "updated": "2026-12-22",
+      "forks": 6242,
+      "open_issues": 353,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 83,
+      "size_kb": 253360,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137173652865167696"
+      ],
+      "fetched_at": "2026-12-28T00:15:24.678150+00:00",
+      "path": "entries/other/saleor-saleor.md",
+      "summary": "商品カタログ、注文、顧客、販促、カート、決済などを扱うコマースAPIを提供する。READMEでは、GraphQL専用・APIのみのプラットフォームと説明されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "WinBoat",
       "genre": "other",
       "url": "https://github.com/winboat-org/winboat",
@@ -264741,6 +265046,40 @@
       "summary": "SwiftPMパッケージからiOSアプリをビルドし、署名してインストールできる。Apple Developer Servicesとのプログラム連携にも対応。CLIにはセットアップ、認証、Darwin Swift SDK管理、プロジェクト作成・実行、デバイス一覧・アプリのインストール等のコマンドがある。READMEでは2",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "UVdesk Community Helpdesk",
+      "genre": "other",
+      "url": "https://github.com/uvdesk/community-skeleton",
+      "repo": "uvdesk/community-skeleton",
+      "license": "OSL-3.0",
+      "stars": 19800,
+      "language": "CSS",
+      "created": "2018-11-02",
+      "updated": "2026-10-07",
+      "forks": 562,
+      "open_issues": 82,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 35738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの対応言語欄には複数言語の旗があるが、日本語対応は明記されていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137161697504682294"
+      ],
+      "fetched_at": "2026-12-28T00:17:18.870622+00:00",
+      "path": "entries/other/uvdesk-community-skeleton.md",
+      "summary": "SymfonyとBackbone.jsを基盤とする、カスタマイズ可能なヘルプデスクシステムの構築用スケルトン。チケット管理、メール連携、保存済み返信、標準ワークフロー、サポートセンター、ナレッジベース、FAQ、APIなどがREADMEに機能として記載されている。",
+      "purposes": [
+        "rag"
       ]
     },
     {
@@ -267369,6 +267708,40 @@
       ]
     },
     {
+      "name": "Spree Commerce",
+      "genre": "other",
+      "url": "https://github.com/spree/spree",
+      "repo": "spree/spree",
+      "license": "BSD-3-Clause",
+      "stars": 15909,
+      "language": "Ruby",
+      "created": "2008-03-10",
+      "updated": "2026-12-27",
+      "forks": 5344,
+      "open_issues": 244,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 403953,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137173652865167696"
+      ],
+      "fetched_at": "2026-12-28T00:15:01.943674+00:00",
+      "path": "entries/other/spree-spree.md",
+      "summary": "READMEはSpreeをヘッドレスコマース基盤と説明し、REST API、TypeScript SDK、React管理画面、Next.jsストアフロントを案内している。マーケットプレイス向けの出品者登録、注文分割、コミッション、支払い台帳、Seller Panelや、B2B向け価格表、顧客グループ、企業・カタログ機能",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "GenOffice",
       "genre": "other",
       "url": "https://github.com/genspark-ai/genoffice",
@@ -268084,6 +268457,42 @@
       "summary": "π₀、π₀-FAST、π₀.₅のベースモデルと、DROID・ALOHA・LIBEROなど向けの調整済みチェックポイントを提供。推論や独自データでの追加学習に利用できると作者は説明している。π₀.₅の学習・推論はflow matching headのみ対応。",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "QGIS",
+      "genre": "other",
+      "url": "https://github.com/qgis/QGIS",
+      "repo": "qgis/QGIS",
+      "license": "GPL-2.0",
+      "stars": 15059,
+      "language": "C++",
+      "created": "2011-05-02",
+      "updated": "2026-12-27",
+      "forks": 3631,
+      "open_issues": 5593,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5815669,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The supplied README is truncated before its remaining installation and licensing details. Runtime requirements, dependencies, and exact license terms were not verified from the supplied text.",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137181454237155803"
+      ],
+      "fetched_at": "2026-12-28T00:12:30.753488+00:00",
+      "path": "entries/other/qgis-qgis.md",
+      "summary": "READMEによると、ラスター・ベクター・メッシュ・点群データの表示や管理、編集、地理参照、座標系の再投影、地図のスタイリングと出力、地理空間分析に使えるGISです。処理フレームワークには200以上の組み込みアルゴリズムがあり、GDAL、SAGA、GRASS、OrfeoToolboxなどのプロバイダー経由で追加アルゴリ",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "hardware"
       ]
     },
     {
@@ -274516,6 +274925,40 @@
       ]
     },
     {
+      "name": "PrestaShop",
+      "genre": "other",
+      "url": "https://github.com/PrestaShop/PrestaShop",
+      "repo": "PrestaShop/PrestaShop",
+      "license": "unknown",
+      "stars": 9308,
+      "language": "PHP",
+      "created": "2012-11-19",
+      "updated": "2026-12-27",
+      "forks": 5087,
+      "open_issues": 2575,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 806025,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はGitHub上のソースコードを案内していますが、READMEによると開発・プレビュー用です。本番利用では公式リリース版を取得してください。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137173652865167696"
+      ],
+      "fetched_at": "2026-12-28T00:16:06.958952+00:00",
+      "path": "entries/other/prestashop-prestashop.md",
+      "summary": "商品カタログやストアフロントを備えたECウェブアプリケーションを構築できる。公式READMEは、主要な決済サービスへの対応、カスタマイズ性、多言語翻訳と各国向けローカライズを説明している。",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "OctoPrint",
       "genre": "other",
       "url": "https://github.com/OctoPrint/OctoPrint",
@@ -279487,6 +279930,40 @@
       ]
     },
     {
+      "name": "Sanity",
+      "genre": "other",
+      "url": "https://github.com/sanity-io/sanity",
+      "repo": "sanity-io/sanity",
+      "license": "MIT",
+      "stars": 6438,
+      "language": "TypeScript",
+      "created": "2017-01-18",
+      "updated": "2026-12-27",
+      "forks": 570,
+      "open_issues": 338,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 292806,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137098155628105876"
+      ],
+      "fetched_at": "2026-12-28T00:16:20.935093+00:00",
+      "path": "entries/other/sanity-io-sanity.md",
+      "summary": "構造化コンテンツを編集・管理するCMSワークスペースを構築できる。READMEでは、StudioのJavaScript・Reactによるカスタマイズ、プラグインや独自コンポーネント、構造化コンテンツ向けブロックエディター、コンテンツの読み書きや更新通知を扱うAPIが説明されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Slither",
       "genre": "other",
       "url": "https://github.com/crytic/slither",
@@ -279860,6 +280337,40 @@
       "fetched_at": "2026-12-19T01:10:06.528312+00:00",
       "path": "entries/other/guyungy-damaihelper.md",
       "summary": "READMEによると、Webコンソール、タスク編成とログ表示、CUDA検出、Ultralytics YOLO連携を備える。重みがない場合はmock動作と説明されている。READMEは実際のチケット取得成功を保証していない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Zammad",
+      "genre": "other",
+      "url": "https://github.com/zammad/zammad",
+      "repo": "zammad/zammad",
+      "license": "AGPL-3.0",
+      "stars": 6237,
+      "language": "Ruby",
+      "created": "2012-04-02",
+      "updated": "2026-12-23",
+      "forks": 1139,
+      "open_issues": 511,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1197438,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには具体的なセルフホスト手順、依存関係、実行条件の記載がないため、導入前に公式ドキュメントで確認が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137161697504682294"
+      ],
+      "fetched_at": "2026-12-28T00:17:01.305739+00:00",
+      "path": "entries/other/zammad-zammad.md",
+      "summary": "Webベースのオープンソースのヘルプデスク・カスタマーサポート基盤。メール、チャット、電話、ソーシャルメディアなど複数チャネルの顧客対応を扱うとREADMEに記載されています。",
       "purposes": [
         "unclassified"
       ]
@@ -286017,6 +286528,40 @@
       "summary": "GNM Headは頭部・顔の3D形状を個人差、表情、頭部姿勢ごとに制御する統計モデル。眼球、歯、舌も含む。GNM PredictionはRGB画像や単眼動画から表情を持つGNM Headメッシュを推定・最適化する。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "osTicket",
+      "genre": "other",
+      "url": "https://github.com/osTicket/osTicket",
+      "repo": "osTicket/osTicket",
+      "stars": 4038,
+      "forks": 1869,
+      "open_issues": 1254,
+      "size_kb": 77427,
+      "language": "PHP",
+      "created": "2013-08-12",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "GPL-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137161697504682294"
+      ],
+      "fetched_at": "2026-12-28T00:17:19.030082+00:00",
+      "path": "entries/other/osticket-osticket.md",
+      "summary": "READMEによると、Webサイト、メール、電話から作成された問い合わせをチケットとして保存・割り当てし、複数の担当者がWebインターフェースで対応・整理・保管できる。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -293611,6 +294156,40 @@
       "fetched_at": "2026-12-27T04:21:42.329168+00:00",
       "path": "entries/other/glslify-glslify.md",
       "summary": "GLSLモジュールをnpmから取り込み、依存モジュールを解決して、利用するWebGLフレームワーク向けに単一のシェーダー文字列へまとめる。READMEはCLI、Node/Electronインターフェース、Browserify transformを記載している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "PostGIS",
+      "genre": "other",
+      "url": "https://github.com/postgis/postgis",
+      "repo": "postgis/postgis",
+      "license": "GPL-2.0",
+      "stars": 2295,
+      "language": "C",
+      "created": "2012-05-22",
+      "updated": "2026-12-27",
+      "forks": 458,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 358322,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは案内用で、実際のREADME.postgis本文は含まれていない。機能の詳細、依存関係、実行条件、利用手順は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137181454237155803"
+      ],
+      "fetched_at": "2026-12-28T00:14:11.088511+00:00",
+      "path": "entries/other/postgis-postgis.md",
+      "summary": "候補投稿では、地理データを扱い、インタラクティブな地図アプリケーションを構築するためのOSSプロジェクトとして紹介されている。添付READMEはPostGISの実際のREADMEと公式マニュアルへの案内を示すが、具体的な機能の詳細はこの資料から確認できない。",
       "purposes": [
         "unclassified"
       ]
@@ -329733,6 +330312,40 @@
       ]
     },
     {
+      "name": "ChipTune Studio",
+      "genre": "other",
+      "url": "https://github.com/djgene01/ChipTuneStudio",
+      "repo": "djgene01/ChipTuneStudio",
+      "license": "MIT",
+      "stars": 41,
+      "language": "C#",
+      "created": "2026-12-08",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 45419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応条件を独立に実機検証していない。AI機能の利用にはClaudeとのMCP接続が必要と記載されているが、READMEの提示範囲では接続手順・アカウント条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131056348322508986"
+      ],
+      "fetched_at": "2026-12-28T00:05:34.787563+00:00",
+      "path": "entries/other/djgene01-chiptunestudio.md",
+      "summary": "READMEによると、15種のレトロ機器の音源チップとポリフォニックなStudio音源で作曲できる。GUIでのノート入力に加え、PythonスクリプトやMCP経由で編集可能な曲を作成・編集し、再生、ミックス分析、WAV/MP3への書き出しができると説明されている。MMLおよびMIDIの入出力、NSF/SPC/VGM/V",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Jev Radar",
       "genre": "other",
       "url": "https://github.com/everyinfra/jev-radar",
@@ -346848,6 +347461,35 @@
       ]
     },
     {
+      "name": "WeMM-Ecom-35B-A3B",
+      "genre": "other",
+      "url": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B",
+      "model": "tencent/WeMM-Ecom-35B-A3B",
+      "license": "apache-2.0",
+      "downloads": 21641,
+      "likes": 29,
+      "created": "2026-11-18",
+      "updated": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みはApache-2.0。ただし公式ページは第三者コンポーネントに個別ライセンスが適用される場合があるとしており、LICENSE内の対象と条件を個別確認する必要がある。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125113700042608980"
+      ],
+      "fetched_at": "2026-12-28T00:11:42.050672+00:00",
+      "path": "models/other/tencent-wemm-ecom-35b-a3b.md",
+      "summary": "テキスト、画像、複数画像、動画を入力できるマルチモーダルMoEモデル。Instruct ModeとThinking Modeを切り替えられ、EC商品属性の理解などを想定した例のほか、一般的な視覚言語・推論タスクにも対応するとTencentは説明している。公式モデルカードの評価欄はEC系28ベンチマーク、一般能力64ベン",
+      "purposes": [
+        "eval",
+        "vision",
+        "model-design"
+      ]
+    },
+    {
       "name": "Weekly CEO Letter by Avid",
       "genre": "other",
       "url": "https://x.ai/bot/Y973DvqudqHrT9ZNEFyTy",
@@ -356186,6 +356828,41 @@
       "summary": "READMEによると、Memvidはデータ、埋め込み、検索構造、メタデータを単一ファイルにまとめるAI向けメモリシステムです。文書の追加と検索、過去のメモリ状態の参照、状態の巻き戻し・再生・分岐を機能として説明しています。READMEには、Rust、Node.js、Python向けのパッケージとCLIも案内されています",
       "purposes": [
         "rag"
+      ]
+    },
+    {
+      "name": "Weaviate",
+      "genre": "rag",
+      "url": "https://github.com/weaviate/weaviate",
+      "repo": "weaviate/weaviate",
+      "license": "unknown",
+      "stars": 17023,
+      "language": "Go",
+      "created": "2016-03-30",
+      "updated": "2026-12-24",
+      "forks": 1461,
+      "open_issues": 945,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1225321,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIでunknown。READMEの提供部分ではライセンス条件を確認できないため、利用条件は別途確認が必要。README記載の性能・費用効果は公式の説明であり、独立した実測結果ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137090605599617409"
+      ],
+      "fetched_at": "2026-12-28T00:15:58.934083+00:00",
+      "path": "entries/rag/weaviate-weaviate.md",
+      "summary": "オブジェクトとベクトルを保存し、ベクトル類似検索、キーワード検索、フィルタリング、RAG向け生成検索、再ランキングを単一のクエリインターフェースで扱うベクトルデータベース。ベクトルは対応する統合モデルでインポート時に生成するか、事前計算した埋め込みを直接登録できる。画像検索なども機能としてREADMEに記載されている。",
+      "purposes": [
+        "rag",
+        "data"
       ]
     },
     {
@@ -373771,6 +374448,41 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "VideoCrafter",
+      "genre": "video-gen",
+      "url": "https://github.com/AILab-CVC/VideoCrafter",
+      "repo": "AILab-CVC/VideoCrafter",
+      "license": "unknown",
+      "stars": 5124,
+      "language": "Python",
+      "created": "2023-04-03",
+      "updated": "2026-01-09",
+      "forks": 416,
+      "open_issues": 77,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 179837,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載ではVideoCrafter1/2のモデルチェックポイントは別途ダウンロードが必要です。リポジトリのライセンスはGitHub API上でunknownで、README添付範囲にもライセンス条件の記載がありません。モデルごとの利用条件は各配布ページで確認してください。生成品質や実用性は独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137249150408483182"
+      ],
+      "fetched_at": "2026-12-28T00:05:06.998994+00:00",
+      "path": "entries/video-gen/ailab-cvc-videocrafter.md",
+      "summary": "公式READMEは、動画生成・編集用ツールボックスとして、Text-to-VideoとImage-to-Videoモデルを含むと説明しています。VideoCrafter1/2のチェックポイントと解像度を掲載しています。",
+      "purposes": [
+        "video-gen",
+        "documents"
       ]
     },
     {
