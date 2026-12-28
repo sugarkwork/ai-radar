@@ -1,5 +1,5 @@
 {
-  "count": 14015,
+  "count": 14038,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -61366,6 +61366,40 @@
       ]
     },
     {
+      "name": "hermes-plugin-obscura",
+      "genre": "agent-framework",
+      "url": "https://github.com/SGavrl/hermes-plugin-obscura",
+      "repo": "SGavrl/hermes-plugin-obscura",
+      "license": "Apache-2.0",
+      "stars": 64,
+      "language": "Python",
+      "created": "2026-07-01",
+      "updated": "2026-12-04",
+      "forks": 12,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 48,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130512820752031817"
+      ],
+      "fetched_at": "2026-12-28T23:17:41.738759+00:00",
+      "path": "entries/agent-framework/sgavrl-hermes-plugin-obscura.md",
+      "summary": "HermesのブラウザータスクをRust製ヘッドレスブラウザーObscura経由で実行するプラグイン。ローカルでObscuraを起動する方式と、既存のObscuraサーバーへ接続する方式がある。READMEによるとChrome/Chromiumを起動せず、Chrome DevTools Protocol経由で既存のHe",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Housemate",
       "genre": "agent-framework",
       "url": "https://github.com/RaYYeR220/housemate",
@@ -62591,6 +62625,40 @@
       ]
     },
     {
+      "name": "Atlas Evolution",
+      "genre": "agent-framework",
+      "url": "https://github.com/sesantanajr/hermes-atlas-evolution",
+      "repo": "sesantanajr/hermes-atlas-evolution",
+      "license": "MIT",
+      "stars": 35,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-10",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 28324,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内で現行機能の説明とv0.14.3を対象にした説明が混在している。対象バージョンごとの機能差や、記載された効果の独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130512820752031817"
+      ],
+      "fetched_at": "2026-12-28T23:18:17.621095+00:00",
+      "path": "entries/agent-framework/sesantanajr-hermes-atlas-evolution.md",
+      "summary": "READMEによると、Hermes Agent向けプラグインとして、ツールエラーと同一ターン内の回復を記録して教訓を作成し、プロフィールごとのEvolution Index（0〜100）を表示する。複数プロフィールの状態、ゲートウェイのメモリ使用量、Hermes更新後のドリフト確認や、メモリ・スキル関連の管理機能も掲げ",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Pi Live Compact",
       "genre": "agent-framework",
       "url": "https://github.com/MerkyorLynn/pi-live-compact",
@@ -63782,6 +63850,40 @@
         "tts-audio",
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "Hermes XMPP/Jabber plugin",
+      "genre": "agent-framework",
+      "url": "https://github.com/fastfinge/hermes-xmpp-plugin",
+      "repo": "fastfinge/hermes-xmpp-plugin",
+      "license": "MIT",
+      "stars": 19,
+      "language": "Python",
+      "created": "2026-05-31",
+      "updated": "2026-12-08",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 339,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応するHermes Agentのバージョン範囲が明記されていない。OMEMOは追加パッケージがある場合のみ有効で、ない場合はTLS接続のみになると説明されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130512820752031817"
+      ],
+      "fetched_at": "2026-12-28T23:18:35.762294+00:00",
+      "path": "entries/agent-framework/fastfinge-hermes-xmpp-plugin.md",
+      "summary": "Hermes Agentに第三者製XMPP/Jabberプラットフォーム接続を追加する。READMEには1対1チャット、MUCグループルーム、STARTTLS、入力中表示、HTTPファイルアップロード、データフォーム、アドホックコマンド、メッセージ装飾、スレッド返信、リアクション、OMEMO、任意の音声通話、cronと",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -68423,6 +68525,27 @@
       "fetched_at": "2026-12-21T20:13:18.444860+00:00",
       "path": "entries/agent-framework/taipanbox-typryx.md",
       "summary": "公式READMEによると、typryxはHTTPとMCP経由で質問を受け、choice、score、またはyes/no形式のnoulと確率を返すサービス。回答と拒否を改ざん検知可能な記録に残し、テンプレートで指定したフィールドだけをバックエンドへ送る仕組みを説明している。READMEは速度・価格・モデル精度の保証をして",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "放置で動くAI秘書、Meta Museの裏ワザ全公開。Spaces自動ボード＆定期タスクのコピペ手順まとめ",
+      "genre": "agent-framework",
+      "url": "https://x.com/i/article/2129926844099219456",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックグラウンド実行、Spacesの更新、承認ガードの有効性は記事中の著者の説明であり、独立した動作確認は未確認。朝ブリーフィングSpacesの具体的なプロンプト本文は取得した記事本文に見当たらず、価格監視の例などを朝ボードの再現手順として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137556058801582381"
+      ],
+      "fetched_at": "2026-12-28T23:05:04.338398+00:00",
+      "path": "articles/2026-12-06-author-ai-meta-muse-spaces.md",
       "purposes": [
         "agent-framework"
       ]
@@ -78022,6 +78145,27 @@
       ]
     },
     {
+      "name": "Boris ChernyによるClaude Shipの紹介とobserve modeの提案",
+      "genre": "article",
+      "url": "https://x.com/bcherny/status/2124961488691740941",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の「直す役は承認もマージもしない」は公式記事の説明と食い違う。公式記事ではPR Stewardは承認・マージを行わない一方、Claude Approvalsはチームのポリシーに従って承認する。投稿者が示した個人開発向けの3段階手順は本人の提案であり、公式機能や効果として検証されたものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/naka_1717/status/2125560492605202889"
+      ],
+      "fetched_at": "2026-12-28T23:05:42.354684+00:00",
+      "path": "articles/2026-11-23-author-boris-cherny-claude-ship-observe-mode.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
       "genre": "article",
       "url": "https://huggingface.co/blog/qvac/botpsy",
@@ -82119,6 +82263,28 @@
       ]
     },
     {
+      "name": "Claude Opus 5.6で3Dキャラに豊かな表情を追加する方法【Blender】",
+      "genre": "article",
+      "url": "https://note.com/ashizawakamome/n/n9ac76400e3b3",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の成果や約1時間半で9表情が完成したという所要時間は記事著者の報告で、独立した再現・実機検証は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2137526543064899643"
+      ],
+      "fetched_at": "2026-12-28T23:11:46.232612+00:00",
+      "path": "articles/2026-12-27-author-claude-opus-5.6-3d-blender.md",
+      "purposes": [
+        "3d-motion",
+        "assistant"
+      ]
+    },
+    {
       "name": "Claude Opus 5.6・Sonnet 5.6とClaude 3D Buildsの紹介・試作記事",
       "genre": "article",
       "url": "https://3dnchu.com/archives/claude-5-6-3d-builds/",
@@ -83400,6 +83566,27 @@
         "language",
         "coding-agent",
         "eval"
+      ]
+    },
+    {
+      "name": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.40324",
+      "published": "2026-09-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Cogenticの成果や専門家による検証は論文著者の報告です。この確認では、システムの独立した再現・動作検証は行っていません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125603364050526596"
+      ],
+      "fetched_at": "2026-12-28T23:09:08.516390+00:00",
+      "path": "articles/2026-09-30-author-cogentic-multi-agent-orchestration-for-automated-proof-discovery.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -120099,6 +120286,28 @@
       ]
     },
     {
+      "name": "Unsloth公式 Qwen4 35B-A3B ローカル実行ガイド",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/models/qwen4",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "16GBでの実行条件は記事内で2-bit量子化を推奨しており、投稿の「16GでUD-IQ2_S」という説明と概ね一致する一方、必要メモリは記事上でRAM・VRAMまたは統合メモリの合計として示される。ベンチマーク、速度、推論長、メモリ削減の主張はUnslothの測定・説明で、独立実測は確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137609544905916906"
+      ],
+      "fetched_at": "2026-12-28T23:15:01.644355+00:00",
+      "path": "articles/2026-12-28-author-unsloth-qwen4-35b-a3b.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "Unsloth公式ガイド：GGUFのLoRA学習とRAM・SSDオフロード",
       "genre": "article",
       "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
@@ -141797,6 +142006,41 @@
       "purposes": [
         "coding-agent",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Engram",
+      "genre": "coding-agent",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "repo": "Gentleman-Programming/engram",
+      "license": "MIT",
+      "stars": 8717,
+      "language": "Go",
+      "created": "2026-02-16",
+      "updated": "2026-12-28",
+      "forks": 861,
+      "open_issues": 107,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40384,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は「any coding agent」と述べるが、READMEが明示するのはMCP互換エージェント。READMEに列挙された14のセットアップ対象とMCP互換性の範囲に表現を限定する。 README添付文面にはQuickstartの具体的なコマンドが含まれていないため、導入コマンドと完全な最短手順は確認できていない。投稿の「any coding agent」は公式READMEの明示範囲（MCP互換エージェント）より広い表現。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130554286132404559"
+      ],
+      "fetched_at": "2026-12-28T23:19:31.843754+00:00",
+      "path": "entries/coding-agent/gentleman-programming-engram.md",
+      "summary": "AIコーディングエージェント向けに永続メモリを提供する。READMEでは、エージェントがMCP stdio経由でEngramに接続し、SQLite + FTS5のデータベースを使う構成を説明している。CLI、HTTP API、MCP、対話型TUIから利用でき、Claude Code、OpenCode、Gemini CL",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -183746,6 +183990,33 @@
       ]
     },
     {
+      "name": "LoopRes-Qwen3-1.7B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/oahzxl/LoopRes-Qwen3-1.7B",
+      "model": "oahzxl/LoopRes-Qwen3-1.7B",
+      "license": "mit",
+      "downloads": 1643,
+      "likes": 8,
+      "created": "2026-11-23",
+      "updated": "2026-12-20",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125583800797397091"
+      ],
+      "fetched_at": "2026-12-28T23:14:07Z",
+      "path": "models/coding-agent/oahzxl-loopres-qwen3-1.7b.md",
+      "summary": "Qwen3-1.7B-Baseを基にしたテキスト生成モデル。配布者のモデルカードには、数学・コードの評価スコアと、Transformers経由での利用例が掲載されています。",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Looped Qwen3.8-27B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
@@ -185621,6 +185892,36 @@
         "coding-agent",
         "eval",
         "model-design"
+      ]
+    },
+    {
+      "name": "Ternary Bonsai 2.5 27B — GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1715200,
+      "likes": 1782,
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・速度の数値は配布者による評価報告で、独立検証ではない。5.93 GBはPTQ1_0本体の記載値。公式デモREADMEでは、PQ2_0本体にMTP用ドラフトヘッドとビジョンプロジェクターを加えた取得量を約7.6 GB、PTQ1_0構成を約6.4 GBとしており、構成によって必要容量が異なる。長いコンテキストではモデルファイル以外にRAM/VRAMが必要。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125560130276327436"
+      ],
+      "fetched_at": "2026-12-28T23:01:02Z",
+      "path": "models/coding-agent/prism-ml-ternary-bonsai-2.5-27b-gguf.md",
+      "summary": "Qwen3.8-27Bをベースにした27.36Bパラメータの三値重みモデル。テキスト生成、画像入力、推論、ツール呼び出しをうたう。重みは−1、0、+1で、128個ごとに共有FP16スケールを使い、Hadamard回転を組み合わせるとモデルカードに記載。作者評価ではツール呼び出し5ベンチマーク平均が77.2（FP16版7",
+      "purposes": [
+        "coding-agent",
+        "model-serving",
+        "eval",
+        "language"
       ]
     },
     {
@@ -204398,6 +204699,43 @@
       ]
     },
     {
+      "name": "TradeMonty Trading Agent for Hermes",
+      "genre": "finance-quant",
+      "url": "https://github.com/tradermonty/hermes-trading-agent",
+      "repo": "tradermonty/hermes-trading-agent",
+      "license": "MIT",
+      "stars": 71,
+      "language": "Python",
+      "created": "2026-05-20",
+      "updated": "2026-12-18",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3402,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の現行リリースは調査・記録・レビュー用途で、注文を発注しない。利益や予測精度の実績を示す根拠は確認できていない。README記載のHermes検証版はprofileがv0.14.0、cron syncがv0.17.0で、cron syncは他バージョンでは明示的な指定がない限り書き込みを拒否する。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130512820752031817"
+      ],
+      "fetched_at": "2026-12-28T23:18:22.631312+00:00",
+      "path": "entries/finance-quant/tradermonty-hermes-trading-agent.md",
+      "summary": "READMEでは、Hermes profileとして定時ブリーフ、スラッシュコマンド、記録・レビュー、読み取り専用の口座観察を提供すると説明している。別経路として、MacまたはLinux上でHermesと併用する個人向けWebアプリがあり、リサーチチャット、市場情報、レポートとスキル結果のライブラリ、チャット内容から作",
+      "purposes": [
+        "finance-quant",
+        "agent",
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "beaapi",
       "genre": "finance-quant",
       "url": "https://github.com/us-bea/beaapi",
@@ -214453,6 +214791,40 @@
         "image-gen",
         "agent",
         "graphics"
+      ]
+    },
+    {
+      "name": "LayerGen",
+      "genre": "image-gen",
+      "url": "https://github.com/cocktailpeanut/layergen",
+      "repo": "cocktailpeanut/layergen",
+      "license": "MIT",
+      "stars": 92,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 2677,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは最低限必要なディスクリートGPUメモリ量は未計測とされている。処理時間やメモリ使用量の数値はREADME記載の作者による特定環境での報告で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2130458474643694059"
+      ],
+      "fetched_at": "2026-12-28T23:13:37.686420+00:00",
+      "path": "entries/image-gen/cocktailpeanut-layergen.md",
+      "summary": "画像を、Ming-Image-0.2-Design-Layerを使って透過PNGのレイヤーに分割する。自動分割またはプロンプト指定に対応し、分割後のレイヤーを選択、移動、変形、PNGやZIPで書き出せる。レイヤー数は1〜32。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -250269,6 +250641,40 @@
       ]
     },
     {
+      "name": "Sprite Tools",
+      "genre": "mcp-server",
+      "url": "https://github.com/trebeljahr/sprite-tools",
+      "repo": "trebeljahr/sprite-tools",
+      "license": "MIT",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-04-24",
+      "updated": "2026-12-10",
+      "forks": 1,
+      "open_issues": 3,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 7611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 取得済みリポジトリ情報のライセンス表示はMITだが、README冒頭のバッジはMIT + AGPL-3.0と記載。抜粋から適用範囲は確定できない。 README冒頭のライセンスバッジは「MIT + AGPL-3.0」と記載されている一方、取得済みリポジトリ情報はMIT。対象ファイルごとの適用範囲はこのREADME抜粋から確定できないため、利用前にLICENSEを確認すること。投稿者が述べた検出実験は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2137573924074611087"
+      ],
+      "fetched_at": "2026-12-28T22:53:31.460083+00:00",
+      "path": "entries/mcp-server/trebeljahr-sprite-tools.md",
+      "summary": "PNGシートのSheet Lintでframe bleed、alpha fringe、pivot jumpsなどを検査し、検出箇所をシート上に表示できる。CLIでは sprite-tools lint unknown-sheet.png --format text のように実行でき、MCPサーバーとしても利用可能。RE",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "TG AI Bridge",
       "genre": "mcp-server",
       "url": "https://github.com/hanasakimishio/tg-ai-bridge",
@@ -275089,6 +275495,33 @@
       ]
     },
     {
+      "name": "Ternary Bonsai 2.5 27B Uncensored GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "model": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 142575,
+      "likes": 260,
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AtomicChatの掲載評価は短い英語プロンプト24件の応答冒頭と500問のMMLU標本に限られ、元モデルのツール使用・コーディング・長文脈評価がこの編集版にも当てはまるとは確認されていない。実行には指定されたPrism ML llama.cpp forkが必要。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125560130276327436"
+      ],
+      "fetched_at": "2026-12-28T23:00:57Z",
+      "path": "models/model-serving/atomicchat-ternary-bonsai-2.5-27b-uncensored-gguf.md",
+      "summary": "ローカルのllama.cppサーバーまたはCLIから、AtomicChat版のTernary Bonsai 2.5 27Bを実行できる。配布ページは単体PTQ1_0 GGUFを5,993,834,848 bytesと記載。作者のガイドにはAtomic Chat経由の接続、CLI起動例、コンテキスト長とメモリ調整の手順が",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "ThinkingCap-Qwen4-35B-A3B",
       "genre": "model-serving",
       "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
@@ -281748,6 +282181,40 @@
       "purposes": [
         "learning",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Google Research",
+      "genre": "other",
+      "url": "https://github.com/google-research/google-research",
+      "repo": "google-research/google-research",
+      "license": "Apache-2.0",
+      "stars": 39947,
+      "language": "Jupyter Notebook",
+      "created": "2018-10-04",
+      "updated": "2026-12-21",
+      "forks": 8566,
+      "open_issues": 2051,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1222423,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある論文リンクと、このリポジトリ内の特定プロジェクトとの対応は、提供された資料だけでは確認できない。READMEは2023年更新と記載されている。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125603364050526596"
+      ],
+      "fetched_at": "2026-12-28T23:08:48.785788+00:00",
+      "path": "entries/other/google-research-google-research.md",
+      "summary": "Google Researchが公開したコードを収録するリポジトリ。READMEは、関心のあるサブディレクトリをGitHubのウェブエディターから取得する方法を案内している。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -338349,6 +338816,40 @@
       ]
     },
     {
+      "name": "Cale Experimentation",
+      "genre": "other",
+      "url": "https://github.com/ParkingSoman/Cale_Experimentation",
+      "repo": "ParkingSoman/Cale_Experimentation",
+      "license": "MIT",
+      "stars": 630,
+      "language": "Python",
+      "created": "2026-10-17",
+      "updated": "2026-12-25",
+      "forks": 81,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1771863,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や評価結果はREADMEに記載された作者側の報告で、独立した実測としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137609544905916906"
+      ],
+      "fetched_at": "2026-12-28T23:15:24.209383+00:00",
+      "path": "entries/other/parkingsoman-cale_experimentation.md",
+      "summary": "READMEでは、Qwen4-35B-A3Bから推論用コアや専門モデルを切り出すプロトタイプ群と、各プロトタイプの重み・再現用スクリプト・レシピを案内している。独自の能力を切り出す手順としてprototypes/CARVE_YOUR_OWN.mdも示されている。",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Lyrimuse",
       "genre": "other",
       "url": "https://github.com/Yudaotor/lyrimuse",
@@ -377728,6 +378229,31 @@
       ]
     },
     {
+      "name": "alkove-timbre-1",
+      "genre": "other",
+      "url": "https://huggingface.co/alkove-ai/alkove-timbre-1",
+      "model": "alkove-ai/alkove-timbre-1",
+      "license": "apache-2.0",
+      "downloads": 42804,
+      "likes": 8,
+      "created": "2026-11-21",
+      "updated": "2026-11-30",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125561477012546006"
+      ],
+      "fetched_at": "2026-12-28T23:12:39Z",
+      "path": "models/other/alkove-ai-alkove-timbre-1.md",
+      "summary": "16 kHzモノラル音声の窓から192個の値を持つ単位ノルムのベクトルを出力する。モデルカードでは、idベクトル同士の内積で同じ話者かを比較し、複数窓のidを平均・正規化して話者の声紋を登録する方法を説明している。embeddingとidはこの版では同じベクトル。",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
       "name": "autodecoder-1.5b",
       "genre": "other",
       "url": "https://huggingface.co/diqueran/autodecoder-1.5b",
@@ -389327,6 +389853,42 @@
       ]
     },
     {
+      "name": "LLM Wiki Agent",
+      "genre": "rag",
+      "url": "https://github.com/SamurAIGPT/llm-wiki-agent",
+      "repo": "SamurAIGPT/llm-wiki-agent",
+      "license": "MIT",
+      "stars": 3815,
+      "language": "Python",
+      "created": "2023-04-21",
+      "updated": "2026-12-28",
+      "forks": 440,
+      "open_issues": 3,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 482,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応形式・利用条件は公式READMEの記載に基づく。独立した動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130554286132404559"
+      ],
+      "fetched_at": "2026-12-28T23:19:41.226150+00:00",
+      "path": "entries/rag/samuraigpt-llm-wiki-agent.md",
+      "summary": "READMEによると、ソース文書を取り込んで、ソース別ページ、人物・組織・概念のページ、全体のoverview、操作ログ、相互リンク、知識グラフを維持するcoding agent skill。取り込み時の矛盾フラグ、孤立ページやリンク切れ等を調べるlint、質問への回答をWikiページとして保存する機能も説明されている",
+      "purposes": [
+        "rag",
+        "language",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AI reads books, page by page",
       "genre": "rag",
       "url": "https://github.com/echohive42/AI-reads-books-page-by-page",
@@ -389958,6 +390520,41 @@
       "purposes": [
         "rag",
         "development"
+      ]
+    },
+    {
+      "name": "Hermes Atlas",
+      "genre": "rag",
+      "url": "https://github.com/ksimback/hermes-ecosystem",
+      "repo": "ksimback/hermes-ecosystem",
+      "stars": 1392,
+      "forks": 124,
+      "open_issues": 62,
+      "size_kb": 1604807,
+      "language": "HTML",
+      "created": "2026-04-08",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130512820752031817"
+      ],
+      "fetched_at": "2026-12-28T23:18:14.679101+00:00",
+      "path": "entries/rag/ksimback-hermes-ecosystem.md",
+      "summary": "READMEによると、Hermes Agentのツール、スキル、連携機能などをカテゴリ別に掲載するカタログを提供する。検索・並べ替え・絞り込み、GitHubスター数の表示、最近のスター増加に基づくトレンド表示があり、「Ask the Atlas」は調査資料と公式ドキュメントのミラーを根拠にHermes Agentについ",
+      "purposes": [
+        "rag",
+        "agent"
       ]
     },
     {
@@ -396970,6 +397567,41 @@
       "summary": "公式READMEによると、テキストを入力して24 kHzの音声を出力する日本語音声合成器。読みとアクセントの決定にはchibi-yomiを使う。READMEはブラウザで動かす場合に別リポジトリのchibi-runtimeを案内している。投稿者はランタイムv0.2.0で高速化し、手元のCPU環境で生成速度が約1.5倍、声",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Alkove",
+      "genre": "tts-audio",
+      "url": "https://github.com/alkove-ai/alkove",
+      "repo": "alkove-ai/alkove",
+      "license": "Apache-2.0",
+      "stars": 126,
+      "language": "Rust",
+      "created": "2026-10-18",
+      "updated": "2026-12-20",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16990,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能値（AMIでの他者音声の混入低減、ウェイクワードのrecall、応答時間短縮など）はプロジェクト側の報告であり、この精査では独立検証していない。README記載のbench資料にデータセットとプロトコルがあるとの説明はあるが、資料本文は確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125561477012546006"
+      ],
+      "fetched_at": "2026-12-28T23:12:28.839544+00:00",
+      "path": "entries/tts-audio/alkove-ai-alkove.md",
+      "summary": "READMEは5モデルを紹介している。Focusは利用者の声を残し、ノイズ・音楽・他者の声を除去する機能、Cueは発話とターン終了の検出、Spotは入力したウェイクワードやコマンドの検出、Lexは単語の発音候補生成、Timbreは声紋の作成と比較を担うと説明されている。SDKの利用先としてブラウザ、Python、And",
+      "purposes": [
+        "tts-audio",
+        "development"
       ]
     },
     {
@@ -414139,6 +414771,40 @@
       ]
     },
     {
+      "name": "MAGI-2",
+      "genre": "video-gen",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "repo": "SandAI-org/MAGI-2",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの取得内容が途中で切れているため、見えている範囲以降の記載は未確認です。READMEにはライセンスバッジがありますが、利用条件の本文は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 167,
+      "forks": 9,
+      "open_issues": 1,
+      "size_kb": 2249,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137656928520294588"
+      ],
+      "fetched_at": "2026-12-28T23:10:47.481793+00:00",
+      "path": "entries/video-gen/sandai-org-magi-2.md",
+      "summary": "READMEでは、テキスト、プロンプトと初期フレーム画像、または参照画像・動画・音声から、映像と音声を一度の生成処理で作るモデルの推論コードと説明されています。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "Stickman Skill",
       "genre": "video-gen",
       "url": "https://github.com/krishnagoswami52/stickman-skill",
@@ -422130,6 +422796,32 @@
       "signup_required": false,
       "path": "models/video-gen/localai0301-anima-rgba.md",
       "summary": "アニメ画像モデル **Anima** で、**透過（RGBA）画像を生成**するための VAE と LoRA のセット。",
+      "purposes": [
+        "video-gen",
+        "image-gen"
+      ]
+    },
+    {
+      "name": "AnyFlow 2.0 LoRA Collections",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
+      "model": "dc-ai/AnyFlow2-LoRA-Collections",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 38,
+      "created": "2026-12-04",
+      "updated": "2026-12-08",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2130442918792142952"
+      ],
+      "fetched_at": "2026-12-28T23:18:30+00:00",
+      "path": "models/video-gen/dc-ai-anyflow2-lora-collections.md",
+      "summary": "配布ページには画像生成用のFLUX.1 Dev・FLUX.3 Klein Base、動画生成用のWan2.1 T2V 14B、動画と音声の生成用のH3 T2VA 33B、参照素材から動画と音声を生成するH3 Ref2VA 33BのBF16 EMA LoRAが掲載されています。提供された推論設定は4ステップです。",
       "purposes": [
         "video-gen",
         "image-gen"
