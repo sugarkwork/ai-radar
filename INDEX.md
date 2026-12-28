@@ -2,13 +2,13 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 13718 件 — リポジトリ 8627, リンク集 439, 記事 3697, モデル 932, プロンプト 23 / ⚑ 要確認 11882 件
+収録 13748 件 — リポジトリ 8640, リンク集 439, 記事 3712, モデル 934, プロンプト 23 / ⚑ 要確認 11908 件
 
-## リポジトリ（8627）
+## リポジトリ（8640）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### コーディングエージェント（1741）
+### コーディングエージェント（1744）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -854,6 +854,7 @@
 | [Ralph](entries/coding-agent/gemini-cli-extensions-ralph.md) ⚑ | 339 | 27 | 停滞 | 0 | 2026-02-02 | 2026-12-25 | 2026-12-28 | Apache-2.0 |
 | [MARP Slides](entries/coding-agent/robonuggets-marp-slides.md) ⚑ | 336 | 58 | 停滞 | 0 | 2026-04-08 | 2026-12-24 | 2026-12-28 | unknown |
 | [no-slop-ui](entries/coding-agent/leostehlik-no-slop-ui.md) ⚑ | 332 | 19 | 毎日 | 24 | 2026-12-24 | 2026-12-25 | 2026-12-28 | MIT |
+| [Grok Build ↔ Claude Code Bridge](entries/coding-agent/xai-org-grok-build-plugin-cc.md) | 328 | 91 | 停滞 | 0 | 2026-11-07 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [Chums](entries/coding-agent/lcoutodemos-chums.md) ⚑ | 327 | 46 | 月次 | 0 | 2026-10-13 | 2026-12-01 | 2026-12-28 | Apache-2.0 |
 | [OrchestKit](entries/coding-agent/yonatangross-orchestkit.md) ⚑ | 327 | 44 | 毎日 | 100+ | 2026-12-27 | 2026-12-28 | 2026-12-28 | MIT |
 | [jev-gateway](entries/coding-agent/vinilana-jev-gateway.md) ⚑ | 327 | 43 | 月次 | 0 | 2026-11-23 | 2026-12-27 | 2026-12-28 | MIT |
@@ -1076,6 +1077,7 @@
 | [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) ⚑ | 78 | 20 | 月次 | 2 | 2026-11-02 | 2026-11-22 | 2026-12-28 | unknown |
 | [UE VFX Skill](entries/coding-agent/daxingvfx-ue-vfx-skill.md) ⚑ | 77 | 8 | 週次 | 17 | 2026-12-22 | 2026-12-25 | 2026-12-28 | MIT |
 | [Surf Skills](entries/coding-agent/asksurf-ai-surf-skills.md) ⚑ | 76 | 9 | 月次 | 3 | 2026-12-18 | 2026-12-27 | 2026-12-28 | unknown |
+| [eling](entries/coding-agent/withabdul-eling.md) ⚑ | 76 | 4 | 毎日 | 98 | 2026-12-25 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [pi-swarm](entries/coding-agent/huggingface-pi-swarm.md) | 76 | 10 | 毎日 | 37 | 2026-12-18 | 2026-12-22 | 2026-12-28 | Apache-2.0 |
 | [Codex Agents/Subagents Library](entries/coding-agent/proflead-codex-agents-library.md) ⚑ | 75 | 10 | 停滞 | 0 | 2026-07-29 | 2026-12-21 | 2026-12-28 | MIT |
 | [OpenVideoHarness](entries/coding-agent/zlhad-openvideoharness.md) ⚑ | 75 | 13 | 毎日 | 50 | 2026-12-25 | 2026-12-28 | 2026-12-28 | MIT |
@@ -1485,6 +1487,7 @@
 | [UI Anti Slop Codex](entries/coding-agent/victorbenazzi-ui-anti-slop-codex.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-07-07 | 2026-12-26 | 2026-12-28 | MIT |
 | [Unity AI Game Template](entries/coding-agent/larsdittinger-unity-ai-game-template.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-31 | 2026-12-26 | 2026-12-28 | MIT |
 | [agents configs](entries/coding-agent/adrian-2414745-agents.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-16 | 2026-12-26 | 2026-12-28 | unknown |
+| [ai-tooling](entries/coding-agent/leighdepaor-ai-tooling.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-27 | 2026-12-28 | 2026-12-28 | MIT |
 | [awesome-agent-tools](entries/coding-agent/bytedd-awesome-agent-tools.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-23 | 2026-12-28 | 2026-12-28 | unknown |
 | [demo-video-skills](entries/coding-agent/amahpour-demo-video-skills.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-09 | 2026-12-26 | 2026-12-28 | MIT |
 | [gpuq](entries/coding-agent/bendlh-gpuq.md) ⚑ | 0 | 0 | 週次 | 8 | 2026-12-22 | 2026-12-23 | 2026-12-28 | MIT |
@@ -3297,7 +3300,7 @@
 | [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) ⚑ | 0 | 1 | 週次 | 9 | 2026-12-21 | 2026-12-22 | 2026-12-28 | Apache-2.0 |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-28 | MIT |
 
-### Web・UIデザイン（1066）
+### Web・UIデザイン（1067）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4186,6 +4189,7 @@
 | [拾景 zine（Gathered Scenes Zine）](entries/prompt-design/zeejay0-gathered-scenes-zine-skill.md) ⚑ | 5,768 | 524 | 停滞 | 0 | 2026-09-03 | 2026-12-27 | 2026-12-28 | unknown |
 | [kepano/obsidian-minimal](entries/prompt-design/kepano-obsidian-minimal.md) ⚑ | 5,555 | 295 | 月次 | 0 | 2026-10-06 | 2026-11-09 | 2026-12-28 | MIT |
 | [POML (Prompt Orchestration Markup Language)](entries/prompt-design/microsoft-poml.md) ⚑ | 4,963 | 256 | 月次 | 2 | 2026-12-21 | 2026-12-26 | 2026-12-28 | MIT |
+| [Grok prompts](entries/prompt-design/xai-org-grok-prompts.md) ⚑ | 4,825 | 577 | 停滞 | 0 | 2025-11-17 | 2026-12-28 | 2026-12-28 | AGPL-3.0 |
 | [Seedance 2.0 Prompt Writing Skills](entries/prompt-design/dexhunter-seedance2-skill.md) ⚑ | 4,691 | 400 | 停滞 | 0 | 2026-09-19 | 2026-12-22 | 2026-12-28 | MIT |
 | [Make Interfaces Feel Better](entries/prompt-design/jakubkrehel-make-interfaces-feel-better.md) ⚑ | 4,680 | 208 | 週次 | 4 | 2026-12-18 | 2026-12-21 | 2026-12-28 | MIT |
 | [Awesome Design Skills](entries/prompt-design/bergside-awesome-design-skills.md) ⚑ | 4,119 | 393 | 停滞 | 0 | 2026-06-28 | 2026-12-21 | 2026-12-28 | MIT |
@@ -4368,7 +4372,7 @@
 | [awesome-agent-motion-skills](entries/video-gen/charetterat-awesome-agent-motion-skills.md) ⚑ | 8 | 1 | 週次 | 7 | 2026-12-22 | 2026-12-27 | 2026-12-28 | unknown |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-28 | unknown |
 
-### エージェント基盤・スキル開発（885）
+### エージェント基盤・スキル開発（887）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4812,6 +4816,7 @@
 | [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) ⚑ | 785 | 58 | 毎日 | 100+ | 2026-12-14 | 2026-12-17 | 2026-12-28 | MIT |
 | [Agent Access](entries/agent-framework/bitwarden-agent-access.md) ⚑ | 784 | 37 | 停滞 | 0 | 2026-12-24 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [BreachWeave](entries/agent-framework/m-sec-org-breachweave.md) ⚑ | 781 | 156 | 停滞 | 0 | 2026-11-11 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
+| [xai-cookbook](entries/agent-framework/xai-org-xai-cookbook.md) ⚑ | 778 | 256 | 月次 | 1 | 2026-12-11 | 2026-12-28 | 2026-12-28 | unknown |
 | [Fujitsu One Compression (OneComp)](entries/agent-framework/fujitsuresearch-onecompression.md) ⚑ | 776 | 30 | 毎日 | 20 | 2026-12-25 | 2026-12-28 | 2026-12-28 | MIT |
 | [Open Intelligent UI](entries/agent-framework/wzc520pyfm-open-intelligent-ui.md) | 773 | 1 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-28 | MIT |
 | [Windows-Use](entries/agent-framework/jeomon-windows-use.md) ⚑ | 766 | 101 | 月次 | 0 | 2026-11-24 | 2026-12-27 | 2026-12-28 | MIT |
@@ -4836,6 +4841,7 @@
 | [Hermes Mobile](entries/agent-framework/hy4ri-hermes-mobile.md) ⚑ | 616 | 145 | 毎日 | 100+ | 2026-12-26 | 2026-12-27 | 2026-12-28 | Apache-2.0 |
 | [Stardive](entries/agent-framework/danielou1208-stardive.md) ⚑ | 602 | 105 | 週次 | 11 | 2026-12-18 | 2026-12-21 | 2026-12-28 | Apache-2.0 |
 | [xiaoke.ai](entries/agent-framework/liupig-xiaokeai.md) ⚑ | 598 | 58 | 毎日 | 25 | 2026-12-26 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
+| [Cohub](entries/agent-framework/netaart-cohub.md) ⚑ | 596 | 19 | 毎日 | 100+ | 2026-12-28 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [GeoAgent](entries/agent-framework/opengeos-geoagent.md) ⚑ | 591 | 110 | 週次 | 13 | 2026-12-21 | 2026-12-27 | 2026-12-28 | MIT |
 | [Hermes Gadget](entries/agent-framework/adolanium-hermes-gadget-sdk.md) ⚑ | 577 | 104 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-28 | MIT |
 | [hermes-plugins](entries/agent-framework/42-evey-hermes-plugins.md) ⚑ | 558 | 61 | 毎日 | 20 | 2026-10-24 | 2026-11-22 | 2026-12-28 | MIT |
@@ -5258,7 +5264,7 @@
 | [SkillCorpus](entries/rag/evermind-ai-skillcorpus.md) ⚑ | 723 | 119 | 月次 | 1 | 2026-12-21 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) ⚑ | 14 | 2 | 週次 | 16 | 2026-10-29 | 2026-11-09 | 2026-12-28 | MIT |
 
-### 用途未判定（739）
+### 用途未判定（740）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5735,6 +5741,7 @@
 | [Obs Lite](entries/other/25dark25-obslite.md) ⚑ | 698 | 57 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-28 | MIT |
 | [SFX Kit](entries/other/wyzowl-sfx-kit.md) ⚑ | 695 | 88 | 停滞 | 0 | 2026-10-20 | 2026-12-21 | 2026-12-28 | CC0-1.0 |
 | [Agilicious](entries/other/uzh-rpg-agilicious.md) ⚑ | 688 | 76 | 停滞 | 0 | 2023-03-07 | 2026-12-24 | 2026-12-28 | unknown |
+| [DD-Remote](entries/other/ybblab-dd-remote.md) ⚑ | 673 | 88 | 毎日 | 23 | 2026-12-25 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [Mijia Desktop](entries/other/alittlepandaman-mijia-desktop.md) ⚑ | 668 | 58 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-28 | MIT |
 | [my-tv-webview（我的电视）](entries/other/zwc456baby-my-tv-webview.md) ⚑ | 668 | 64 | 停滞 | 0 | 2026-09-19 | 2026-12-28 | 2026-12-28 | MIT |
 | [Hongguo Open Player](entries/other/zfdang-hongguo-open-player.md) ⚑ | 621 | 109 | 毎日 | 24 | 2026-12-22 | 2026-12-25 | 2026-12-28 | AGPL-3.0 |
@@ -6708,7 +6715,7 @@
 | [Pepe-School-Land Video to Grease Pencil](entries/video-gen/pepeschoolland-video-to-grease-pencil.md) ⚑ | 5 | 0 | 週次 | 16 | 2026-12-20 | 2026-12-23 | 2026-12-28 | GPL-3.0 |
 | [Spritix Showcase](entries/video-gen/xer97-spritix-showcase.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-06 | 2026-12-26 | 2026-12-28 | unknown |
 
-### 動画生成・編集（682）
+### 動画生成・編集（684）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -6744,6 +6751,7 @@
 | [CamLoop4D](entries/3d-motion/lihao1477024473-camloop4d.md) | 1 | 0 | 月次 | 2 | 2026-12-08 | 2026-12-28 | 2026-12-28 | MIT |
 | [Mika](entries/agent-framework/wangzan101-mika.md) ⚑ | 10,873 | 2,393 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-28 | Apache-2.0 |
 | [PyGPT](entries/agent-framework/szczyglis-dev-py-gpt.md) ⚑ | 2,068 | 359 | 月次 | 0 | 2026-10-06 | 2026-12-22 | 2026-12-28 | unknown |
+| [xai-cookbook](entries/agent-framework/xai-org-xai-cookbook.md) ⚑ | 778 | 256 | 月次 | 1 | 2026-12-11 | 2026-12-28 | 2026-12-28 | unknown |
 | [creator-generalist](entries/agent-framework/codepawl-creator-generalist.md) ⚑ | 362 | 35 | 毎日 | 65 | 2026-11-23 | 2026-11-23 | 2026-12-28 | MIT |
 | [Open Film Skills](entries/agent-framework/62656456-ai-film-skills.md) ⚑ | 269 | 41 | 月次 | 0 | 2026-11-06 | 2026-12-23 | 2026-12-28 | Apache-2.0 |
 | [Agent Skills](entries/agent-framework/moonlight-lupin-agent-skills.md) ⚑ | 147 | 25 | 毎日 | 52 | 2026-12-11 | 2026-12-22 | 2026-12-28 | MIT |
@@ -6841,6 +6849,7 @@
 | [xAI Python SDK](entries/other/xai-org-xai-sdk-python.md) ⚑ | 687 | 256 | 月次 | 0 | 2026-10-30 | 2026-12-23 | 2026-12-28 | Apache-2.0 |
 | [Gemini Meetup Workshops](entries/other/google-gemini-workshops.md) ⚑ | 237 | 65 | 停滞 | 0 | 2026-11-06 | 2026-12-27 | 2026-12-28 | Apache-2.0 |
 | [OpenHouse 3D](entries/other/yunfanye-openhouse-3d.md) ⚑ | 146 | 19 | 停滞 | 0 | 2026-09-26 | 2026-12-14 | 2026-12-28 | MIT |
+| [SpaceXSI TypeScript SDK（@grok/sdk）](entries/other/xai-org-xai-sdk-ts.md) ⚑ | 105 | 32 | 週次 | 18 | 2026-12-18 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [Postory](entries/other/postory-io-postory.md) ⚑ | 48 | 11 | 週次 | 6 | 2026-12-20 | 2026-12-21 | 2026-12-28 | AGPL-3.0 |
 | [AI资源白嫖雷达](entries/other/haiying-ai-ai-freebie-radar.md) ⚑ | 12 | 0 | 毎日 | 59 | 2026-12-26 | 2026-12-26 | 2026-12-28 | MIT |
 | [剪坊](entries/other/tuyetloanpham08-png-jianfang.md) ⚑ | 7 | 1 | 月次 | 2 | 2026-10-20 | 2026-11-11 | 2026-12-28 | unknown |
@@ -7395,7 +7404,7 @@
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-28 | unknown |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-28 | MIT |
 
-### ソフトウェア開発・テスト（649）
+### ソフトウェア開発・テスト（652）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -7490,6 +7499,7 @@
 | [Hermes Official Plugins](entries/agent-framework/nousresearch-hermes-official-plugins.md) ⚑ | 971 | 319 | 毎日 | 100+ | 2026-12-19 | 2026-12-19 | 2026-12-28 | MIT |
 | [BookLeme](entries/agent-framework/bookleme-bookleme.md) ⚑ | 816 | 5 | 毎日 | 32 | 2026-11-28 | 2026-12-18 | 2026-12-28 | MIT |
 | [Agent Access](entries/agent-framework/bitwarden-agent-access.md) ⚑ | 784 | 37 | 停滞 | 0 | 2026-12-24 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
+| [xai-cookbook](entries/agent-framework/xai-org-xai-cookbook.md) ⚑ | 778 | 256 | 月次 | 1 | 2026-12-11 | 2026-12-28 | 2026-12-28 | unknown |
 | [Open Intelligent UI](entries/agent-framework/wzc520pyfm-open-intelligent-ui.md) | 773 | 1 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-28 | MIT |
 | [Safari SDK: Gemini Robotics models向けSDK](entries/agent-framework/google-deepmind-gemini-robotics-sdk.md) ⚑ | 659 | 69 | 月次 | 1 | 2026-12-02 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [OpenAI ChatKit Python SDK](entries/agent-framework/openai-chatkit-python.md) ⚑ | 399 | 144 | 月次 | 3 | 2026-12-02 | 2026-12-27 | 2026-12-28 | Apache-2.0 |
@@ -7569,6 +7579,7 @@
 | [jillclimb](entries/coding-agent/openai-jillclimb.md) ⚑ | 388 | 27 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-28 | Apache-2.0 |
 | [HD-2D 地图工坊（HD-2D World Builder）](entries/coding-agent/return7-t-hd2d-world-builder.md) ⚑ | 377 | 47 | 週次 | 8 | 2026-12-24 | 2026-12-24 | 2026-12-28 | MIT |
 | [Sakana Code](entries/coding-agent/sakanaai-sakanacode.md) ⚑ | 345 | 44 | 毎日 | 42 | 2026-12-24 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
+| [Grok Build ↔ Claude Code Bridge](entries/coding-agent/xai-org-grok-build-plugin-cc.md) | 328 | 91 | 停滞 | 0 | 2026-11-07 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [javdb-cli](entries/coding-agent/flanchanxwo-javdb-cli.md) ⚑ | 242 | 34 | 毎日 | 20 | 2026-12-16 | 2026-12-28 | 2026-12-28 | MIT |
 | [Graph of Skills (GoS)](entries/coding-agent/davidliuk-graph-of-skills.md) ⚑ | 236 | 26 | 停滞 | 0 | 2026-08-30 | 2026-12-22 | 2026-12-28 | MIT |
 | [Local Code](entries/coding-agent/drawthingsai-local-code-community.md) ⚑ | 177 | 13 | 毎日 | 100+ | 2026-11-25 | 2026-11-25 | 2026-12-28 | GPL-3.0 |
@@ -7994,6 +8005,7 @@
 | [py5](entries/other/py5coding-py5.md) | 160 | 12 | 停滞 | 0 | 2026-10-13 | 2026-12-12 | 2026-12-28 | LGPL-2.1 |
 | [playload](entries/other/kitao-playload.md) ⚑ | 128 | 6 | 週次 | 16 | 2026-12-19 | 2026-12-25 | 2026-12-28 | MIT |
 | [p5.mapper](entries/other/jdeboi-p5.mapper.md) ⚑ | 126 | 12 | 停滞 | 0 | 2026-10-04 | 2026-12-28 | 2026-12-28 | MIT |
+| [SpaceXSI TypeScript SDK（@grok/sdk）](entries/other/xai-org-xai-sdk-ts.md) ⚑ | 105 | 32 | 週次 | 18 | 2026-12-18 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [Everything Muse](entries/other/iamaanahmad-everything-muse.md) ⚑ | 100 | 19 | 週次 | 9 | 2026-12-27 | 2026-12-28 | 2026-12-28 | MIT |
 | [LivLiv Stage](entries/other/livliv-dev-stage.md) ⚑ | 97 | 14 | 毎日 | 100+ | 2026-12-18 | 2026-12-21 | 2026-12-28 | Apache-2.0 |
 | [@xprite/phase](entries/other/rhinoc-xprite-phase.md) ⚑ | 83 | 6 | 週次 | 14 | 2026-11-29 | 2026-12-26 | 2026-12-28 | MIT |
@@ -8630,7 +8642,7 @@
 | [Qingming Studio · 汴河片场](entries/video-gen/infronai-qingming-studio.md) | 2 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-22 | 2026-12-28 | MIT |
 | [Spritix Showcase](entries/video-gen/xer97-spritix-showcase.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-06 | 2026-12-26 | 2026-12-28 | unknown |
 
-### モデル推論・配信（563）
+### モデル推論・配信（566）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -8692,6 +8704,7 @@
 | [harbor-hf-jobs](entries/eval/nielsrogge-harbor-hf-jobs.md) ⚑ | 39 | 7 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-28 | unknown |
 | [LLM Quality Grader](entries/eval/ifight4theusername-llmqualitygrader.md) ⚑ | 14 | 0 | 毎日 | 27 | 2026-12-25 | 2026-12-26 | 2026-12-28 | GPL-3.0 |
 | [SLM Factory](entries/eval/evanly-gh-slm_factory.md) ⚑ | 11 | 2 | 月次 | 0 | 2026-12-02 | 2026-12-23 | 2026-12-28 | MIT |
+| [gguf-refine](entries/eval/aessedai-gguf-refine.md) ⚑ | 4 | 1 | 週次 | 14 | 2026-12-07 | 2026-12-28 | 2026-12-28 | unknown |
 | [moe-offload-bench](entries/eval/willeyh-git-moe-offload-bench.md) ⚑ | 2 | 0 | 週次 | 13 | 2026-12-08 | 2026-12-25 | 2026-12-28 | unknown |
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-28 | unknown |
 | [MLX TTS Local Benchmark](entries/eval/vanch007-mlx-tts-benchmarks.md) ⚑ | 0 | 0 | 週次 | 19 | 2026-12-26 | 2026-12-28 | 2026-12-28 | unknown |
@@ -8966,6 +8979,7 @@
 | [NeuralSplice](entries/model-serving/joshuaswarren-neuralsplice.md) ⚑ | 48 | 6 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-28 | Apache-2.0 |
 | [Nested-MoE](entries/model-serving/transl9-nested-moe.md) ⚑ | 47 | 2 | 週次 | 7 | 2026-12-23 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [Qwen4-35B-A3B 在 Mac 上的推理配方与实测](entries/model-serving/anionex-qwen4-mac-recipes.md) ⚑ | 46 | 6 | 毎日 | 38 | 2026-12-07 | 2026-12-09 | 2026-12-28 | Apache-2.0 |
+| [V100 Mega Speed Honeypot V-8: DeepSeek-V4.1-Flash-1214 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-v100-megaspeed-honeypot-v-8-deepseek-v4.1-flash-1214-exl3-8x32g.md) | 46 | 5 | 週次 | 14 | 2026-12-28 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [lfm3-metal](entries/model-serving/liquid4all-lfm3-metal.md) ⚑ | 44 | 6 | 毎日 | 30 | 2026-12-21 | 2026-12-23 | 2026-12-28 | unknown |
 | [ComfyUI-StrataRing](entries/model-serving/alexeyvolkoff-comfyui-strataring.md) ⚑ | 43 | 8 | 毎日 | 55 | 2026-12-23 | 2026-12-27 | 2026-12-28 | unknown |
 | [Inkling-2-Mini-Unbound](entries/model-serving/nokeepai-inkling-2-mini-unbound.md) ⚑ | 42 | 6 | 月次 | 1 | 2026-11-29 | 2026-12-27 | 2026-12-28 | unknown |
@@ -9112,6 +9126,7 @@
 | [NexteraBERTv2.cpp](entries/model-serving/rikka-botan-nexterabertv2.cpp.md) ⚑ | 0 | 0 | 週次 | 6 | 2026-12-24 | 2026-12-25 | 2026-12-28 | MIT |
 | [SenseNova Loop向け fused mHC Sinkhorn llama.cpp fork](entries/model-serving/yudhanjaya-llama.cpp.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-19 | 2026-12-27 | 2026-12-28 | MIT |
 | [Tarmac](entries/model-serving/gkgy-tarmac.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-26 | 2026-12-27 | 2026-12-28 | unknown |
+| [Volta 12X AmPLIfy: Inkling 2 Smallを12枚のV100で動かすサーバー実装](entries/model-serving/proprietarylegal-volta-12x-amplify-inkling-2-small-nvfp4-12xv100-sxm2-pp3xtp4.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-28 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [hiattn (HIA for llama.cpp)](entries/model-serving/firelzrd-hiattn.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-28 | MIT |
 | [hridaya423/llama.cpp — Inkling 2 Mini 向け llama.cpp フォーク](entries/model-serving/hridaya423-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-22 | 2026-12-27 | 2026-12-28 | MIT |
 | [huytd/llama.cpp](entries/model-serving/huytd-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-18 | 2026-12-25 | 2026-12-28 | MIT |
@@ -9198,7 +9213,7 @@
 | [MiniMax-H3 for Mac](entries/video-gen/akari-sora-minimax-h3-mac.md) ⚑ | 4 | 0 | 毎日 | 100+ | 2026-12-22 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-28 | MIT |
 
-### MCPサーバー（549）
+### MCPサーバー（550）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -9679,6 +9694,7 @@
 | [amap-for-muse](entries/mcp-server/tan000tan-amap-for-muse.md) ⚑ | 1 | 0 | 週次 | 6 | 2026-12-25 | 2026-12-28 | 2026-12-28 | MIT |
 | [deployment-harness](entries/mcp-server/dhruvdumra-deployment-harness.md) ⚑ | 1 | 0 | 毎日 | 40 | 2026-12-22 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [jev-mcp](entries/mcp-server/rgryta-jev-mcp.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-12-24 | 2026-12-26 | 2026-12-28 | unknown |
+| [mcpvfs](entries/mcp-server/pandacooming-mcpvfs.md) ⚑ | 1 | 0 | 週次 | 11 | 2026-12-23 | 2026-12-28 | 2026-12-28 | unknown |
 | [muse-icloud-calendar](entries/mcp-server/zubivan-muse-icloud-calendar.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-11-07 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [polymarket-web3-intel-mcp](entries/mcp-server/tomyjong-001-polymarket-web3-intel-mcp.md) ⚑ | 1 | 0 | 月次 | 3 | 2026-12-11 | 2026-12-22 | 2026-12-28 | unknown |
 | [video-editor-mcp](entries/mcp-server/chevrolet231x-video-editor-mcp.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-06-26 | 2026-12-26 | 2026-12-28 | unknown |
@@ -12097,7 +12113,7 @@
 | [NovaClip](entries/video-gen/solacecash-alphanovaclip.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-09-01 | 2026-12-26 | 2026-12-28 | MIT |
 | [Scenepond CLI, Agent Skills & Progressive MCP](entries/video-gen/lingozhi-scenepond-mcp.md) ⚑ | 0 | 1 | 週次 | 14 | 2026-12-25 | 2026-12-26 | 2026-12-28 | MIT |
 
-### データ分析・可視化（401）
+### データ分析・可視化（403）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -12143,6 +12159,7 @@
 | [Pirate Context Protocol (PCP)](entries/agent-framework/thom-heinrich-piratecontextprotocol.md) ⚑ | 850 | 27 | 毎日 | 27 | 2026-12-24 | 2026-12-25 | 2026-12-28 | MIT |
 | [Nakama](entries/agent-framework/ahmadrosid-nakama.md) ⚑ | 843 | 151 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-28 | MIT |
 | [Mnemon](entries/agent-framework/mnemon-dev-mnemon.md) ⚑ | 804 | 89 | 毎日 | 29 | 2026-12-20 | 2026-12-25 | 2026-12-28 | Apache-2.0 |
+| [xai-cookbook](entries/agent-framework/xai-org-xai-cookbook.md) ⚑ | 778 | 256 | 月次 | 1 | 2026-12-11 | 2026-12-28 | 2026-12-28 | unknown |
 | [Fujitsu One Compression (OneComp)](entries/agent-framework/fujitsuresearch-onecompression.md) ⚑ | 776 | 30 | 毎日 | 20 | 2026-12-25 | 2026-12-28 | 2026-12-28 | MIT |
 | [DeepSeek Harness 用の可視化ワークフロープラグイン](entries/agent-framework/xiaoso456-dsh-workflow-lite.md) ⚑ | 304 | 486 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-28 | unknown |
 | [Iris](entries/agent-framework/jlsteenwyk-iris.md) ⚑ | 207 | 6 | 週次 | 14 | 2026-12-20 | 2026-12-21 | 2026-12-28 | MIT |
@@ -12189,6 +12206,7 @@
 | [Anything Frontend Art Direction](entries/coding-agent/rna4219-anything-frontend-art-direction.md) ⚑ | 103 | 3 | 週次 | 6 | 2026-11-23 | 2026-11-23 | 2026-12-28 | MIT |
 | [Oddboro](entries/coding-agent/new-altitude-oddboro.md) ⚑ | 100 | 24 | 週次 | 4 | 2026-12-08 | 2026-12-26 | 2026-12-28 | Apache-2.0 |
 | [Surf Skills](entries/coding-agent/asksurf-ai-surf-skills.md) ⚑ | 76 | 9 | 月次 | 3 | 2026-12-18 | 2026-12-27 | 2026-12-28 | unknown |
+| [eling](entries/coding-agent/withabdul-eling.md) ⚑ | 76 | 4 | 毎日 | 98 | 2026-12-25 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [OpenGame Game UI Database](entries/coding-agent/opengamehq-game-ui-database.md) ⚑ | 66 | 4 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-28 | unknown |
 | [React Frontend Skills](entries/coding-agent/pymodel-react-frontend-skills.md) | 65 | 7 | 毎日 | 82 | 2026-12-23 | 2026-12-28 | 2026-12-28 | MIT |
 | [lochness](entries/coding-agent/ronyfadel-lochness.md) ⚑ | 54 | 0 | 月次 | 0 | 2026-11-20 | 2026-12-25 | 2026-12-28 | MIT |
@@ -13196,7 +13214,7 @@
 | [Glance](entries/other/hzqtc-glance.md) ⚑ | 114 | 50 | 毎日 | 53 | 2026-12-14 | 2026-12-26 | 2026-12-28 | unknown |
 | [@vllnt/ui](entries/other/vllnt-ui.md) ⚑ | 14 | 0 | 毎日 | 100+ | 2026-12-21 | 2026-12-26 | 2026-12-28 | MIT |
 
-### 評価・ベンチマーク（291）
+### 評価・ベンチマーク（292）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -13392,6 +13410,7 @@
 | [anofox-decide](entries/eval/datazoode-anofox-decide.md) ⚑ | 5 | 0 | 毎日 | 36 | 2026-12-26 | 2026-12-27 | 2026-12-28 | MIT |
 | [qat-transfer](entries/eval/gladia-research-group-qat-transfer.md) ⚑ | 5 | 1 | 月次 | 0 | 2026-11-05 | 2026-12-26 | 2026-12-28 | unknown |
 | [FM-Pochi-32B IMO26 proof harness](entries/eval/fieldsmodelorg-pochi-imo26.md) ⚑ | 4 | 3 | 月次 | 0 | 2026-11-10 | 2026-12-14 | 2026-12-28 | unknown |
+| [gguf-refine](entries/eval/aessedai-gguf-refine.md) ⚑ | 4 | 1 | 週次 | 14 | 2026-12-07 | 2026-12-28 | 2026-12-28 | unknown |
 | [l8w8 - Videos, Benchmarks & Data](entries/eval/l8w8-videos.md) ⚑ | 4 | 0 | 週次 | 15 | 2026-12-22 | 2026-12-27 | 2026-12-28 | MIT |
 | [No Cap](entries/eval/jedbrnth-eng-no-cap.md) ⚑ | 3 | 0 | 週次 | 4 | 2026-12-04 | 2026-12-24 | 2026-12-28 | Apache-2.0 |
 | [Adaptive Entropy-Sparing for Efficient Reasoning](entries/eval/mobiusdai-aes.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-28 | unknown |
@@ -14754,7 +14773,7 @@
 | [NVIDIA NeMo Speech](entries/tts-audio/nvidia-nemo-speech.md) ⚑ | 18,858 | 3,719 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-28 | Apache-2.0 |
 | [LongLive Infra for Video Gen / World Model / World Action Model](entries/video-gen/nvlabs-longlive.md) ⚑ | 2,902 | 279 | 週次 | 10 | 2026-11-09 | 2026-11-24 | 2026-12-28 | Apache-2.0 |
 
-### プロンプト設計（211）
+### プロンプト設計（212）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -14827,6 +14846,7 @@
 | [拾景 zine（Gathered Scenes Zine）](entries/prompt-design/zeejay0-gathered-scenes-zine-skill.md) ⚑ | 5,768 | 524 | 停滞 | 0 | 2026-09-03 | 2026-12-27 | 2026-12-28 | unknown |
 | [kepano/obsidian-minimal](entries/prompt-design/kepano-obsidian-minimal.md) ⚑ | 5,555 | 295 | 月次 | 0 | 2026-10-06 | 2026-11-09 | 2026-12-28 | MIT |
 | [POML (Prompt Orchestration Markup Language)](entries/prompt-design/microsoft-poml.md) ⚑ | 4,963 | 256 | 月次 | 2 | 2026-12-21 | 2026-12-26 | 2026-12-28 | MIT |
+| [Grok prompts](entries/prompt-design/xai-org-grok-prompts.md) ⚑ | 4,825 | 577 | 停滞 | 0 | 2025-11-17 | 2026-12-28 | 2026-12-28 | AGPL-3.0 |
 | [Seedance 2.0 Prompt Writing Skills](entries/prompt-design/dexhunter-seedance2-skill.md) ⚑ | 4,691 | 400 | 停滞 | 0 | 2026-09-19 | 2026-12-22 | 2026-12-28 | MIT |
 | [Make Interfaces Feel Better](entries/prompt-design/jakubkrehel-make-interfaces-feel-better.md) ⚑ | 4,680 | 208 | 週次 | 4 | 2026-12-18 | 2026-12-21 | 2026-12-28 | MIT |
 | [Awesome Design Skills](entries/prompt-design/bergside-awesome-design-skills.md) ⚑ | 4,119 | 393 | 停滞 | 0 | 2026-06-28 | 2026-12-21 | 2026-12-28 | MIT |
@@ -15970,7 +15990,7 @@
 | [simon-skills](entries/video-gen/trustfuture-simon-skills.md) ⚑ | 611 | 111 | 停滞 | 0 | 2026-10-13 | 2026-12-25 | 2026-12-28 | MIT |
 | [Wan2GP on Google Colab](entries/video-gen/square-zero-labs-wan2gp-on-colab.md) ⚑ | 231 | 95 | 停滞 | 0 | 2026-11-12 | 2026-12-27 | 2026-12-28 | Apache-2.0 |
 
-### API連携・サービス統合（122）
+### API連携・サービス統合（123）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -16049,6 +16069,7 @@
 | [Ruby](entries/model-serving/g0ldd1-ruby-gfx906.md) ⚑ | 68 | 13 | 毎日 | 100+ | 2026-12-18 | 2026-12-21 | 2026-12-28 | MIT |
 | [Mistral 5 — NemoChonk Preview on vLLM](entries/model-serving/mistral-mistral5-nemochonk-preview.md) | 67 | 25 | 月次 | 1 | 2026-12-17 | 2026-12-21 | 2026-12-28 | Apache-2.0 |
 | [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) ⚑ | 51 | 16 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-28 | unknown |
+| [V100 Mega Speed Honeypot V-8: DeepSeek-V4.1-Flash-1214 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-v100-megaspeed-honeypot-v-8-deepseek-v4.1-flash-1214-exl3-8x32g.md) | 46 | 5 | 週次 | 14 | 2026-12-28 | 2026-12-28 | 2026-12-28 | Apache-2.0 |
 | [pwilkin/llama.cpp](entries/model-serving/pwilkin-llama.cpp.md) ⚑ | 41 | 11 | 月次 | 3 | 2026-12-25 | 2026-12-25 | 2026-12-28 | MIT |
 | [Phollama](entries/model-serving/yuuichieguchi-phollama.md) ⚑ | 40 | 2 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-28 | MIT |
 | [OpenProxy](entries/model-serving/quangdang46-openproxy.md) ⚑ | 37 | 7 | 毎日 | 100+ | 2026-12-15 | 2026-12-22 | 2026-12-28 | MIT |
@@ -16097,7 +16118,7 @@
 | [Style-Bert-VITS2](entries/tts-audio/litagin02-style-bert-vits2.md) ⚑ | 1,449 | 229 | 停滞 | 0 | 2025-12-07 | 2026-12-22 | 2026-12-28 | AGPL-3.0 |
 | [miskal](entries/tts-audio/freyavoiceai-miskal.md) | 18 | 3 | 週次 | 18 | 2026-12-24 | 2026-12-25 | 2026-12-28 | Apache-2.0 |
 
-### 作業効率化（119）
+### 作業効率化（120）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -16159,6 +16180,7 @@
 | [DeskBox](entries/other/tianyu199509-deskbox.md) ⚑ | 10,299 | 548 | 毎日 | 24 | 2026-12-03 | 2026-12-03 | 2026-12-28 | GPL-3.0 |
 | [Snow Shot](entries/other/mg-chao-snow-shot.md) ⚑ | 9,352 | 634 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-28 | unknown |
 | [Anytype Desktop](entries/other/anyproto-anytype-ts.md) ⚑ | 9,241 | 620 | 毎日 | 87 | 2026-12-17 | 2026-12-24 | 2026-12-28 | unknown |
+| [Clipy](entries/other/clipy-clipy.md) ⚑ | 9,053 | 850 | 毎日 | 46 | 2026-12-27 | 2026-12-28 | 2026-12-28 | unknown |
 | [Ever Gauzy Platform](entries/other/ever-co-gauzy.md) ⚑ | 8,950 | 1,376 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-28 | AGPL-3.0 |
 | [Ever Gauzy Platform](entries/other/ever-co-ever-gauzy.md) ⚑ | 8,853 | 1,349 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-28 | AGPL-3.0 |
 | [Mailflare](entries/other/hieunc229-mailflare.md) ⚑ | 7,444 | 1,313 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-28 | AGPL-3.0 |
@@ -18846,9 +18868,9 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（932）
+## モデル（934）
 
-### モデル推論・配信（433）
+### モデル推論・配信（434）
 
 - **[Dust Research v1 9B GGUF](models/3d-motion/mradermacher-dust-research-v1-9b-gguf.md)** ⚑
   - SandflowのDust 9BをGGUF形式に量子化した配布物。元モデルは画像または文章からSand3DのPythonプログラムを生成する。生成したプログラムを実行して3D形状を作成し、コードの数値や部品を編集できると作者は説明している。元モデルの対象は工業製品のような形状、植物・岩・地形、CAD部品で、動物や人物は
@@ -19084,6 +19106,8 @@
   - Sushiで利用するHy4.1-FlashのSTQ 2.25bpw量子化pack。Sushi公式READMEは、SushiをApple Silicon向けのローカルAIサーバーとして説明し、STQ形式に対応するとしている。
 - **[Hy4.1-Flash-Sushi-STQ](models/model-serving/beamster-hy4.1-flash-sushi-stq.md)** ⚑
   - Hy4.1 FlashをSushi向けに量子化したモデルとして公開。作者の投稿では、Sushi 2.0.0-preview2での対応と、96GB以上の環境向けとして紹介されている。top-1約97%という数値は作者の説明。
+- **[Hy4.1-flash GGUF](models/model-serving/serveurperso-hy4.1-flash-gguf.md)** ⚑
+  - Tencent Hy4.1-flashのGGUF量子化版を配布。モデルカードはテキストと画像に対応すると説明し、llama.cppやvLLMなどの利用例を掲載している。量子化版の品質比較として、BF16に対するKL divergenceとtop-token一致率を文書・チャットの評価コーパスで示す。
 - **[Hy4.1-flash-GGUF](models/model-serving/angelslim-hy4.1-flash-gguf.md)** ⚑
   - TencentのHy4.1-flashをGGUF形式でローカル推論に利用するための量子化重み。元モデルはテキストと画像を入力し、テキストを生成するMoEモデル。画像入力には対応ランタイムと対応する画像プロジェクターが必要。配布元はllama.cppなどの利用例を掲載している。
 - **[Hy4.1-flash-GGUF](models/model-serving/xylolabs-hy4.1-flash-gguf.md)** ⚑
@@ -20784,7 +20808,7 @@
 - **[SenseNova-Realita V1.0](models/video-gen/sensenova-sensenova-realita-v1.0.md)** ⚑
   - モデルカードは、参照画像をもとに、テキストから音声と動画を生成するモード、入力音声に合わせて動画を生成するモード、参照音声の声質を条件にテキストから音声と動画を生成するモードを説明している。チャンクごとに4回のdenoising stepsを使うとも記載。
 
-### 画像生成・編集（102）
+### 画像生成・編集（103）
 
 - **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
   - 単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。
@@ -20904,6 +20928,8 @@
   - MiniMax-H3-Imageの画像生成用DiTを量子化したモデルを配布。モデルカードは、DiffusersのDiffusionPipeline.from_pretrainedを使う生成例を掲載している。
 - **[MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md)** ⚑
   - MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。
+- **[Minimax H3 Image Pose Transfer LoRA](models/image-gen/supermansundies-minimax-h3-image-pose-transfer-lora.md)** ⚑
+  - モデルカードの説明では、参照画像のポーズを対象画像へ移すMiniMax H3 Image用LoRAです。例のプロンプトはPicture 2の人物・キャラクターをPicture 1のポーズにし、Picture 2の背景を保つよう指示しています。
 - **[Mitsua Likes](models/image-gen/mitsua-mitsua-likes.md)** ⚑
   - テキストから画像を生成する潜在拡散モデル。配布者によると、シンプルなアニメ調ポートレートや風景画を得意とする。VAE Decoderに不可視透かしを組み込み、生成画像と許諾キャラクターの類似性判定結果を返す。類似性判定は未学習のキャラクターを検出できず、透かしもあらゆる加工に耐えるわけではない。
 - **[Moss Image NSFW Uncensored LoRA](models/image-gen/axiomofmind-moss-image-nsfw-uncensored-lora.md)** ⚑
@@ -22561,9 +22587,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3697）
+## 記事（3712）
 
-### 用途未判定（853）
+### 用途未判定（859）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -22809,6 +22835,7 @@
 - **[GPT‑6.3 Astra のご紹介：視覚と音声の理解能力](articles/2026-12-26-author-gpt-6.3-astra.md)** ⚑
 - **[GPT‑6.3 Astra 发布：工程、音视频理解与持续模式](articles/2026-12-27-author-gpt-6.3-astra.md)**
 - **[GPTでアバターを複数の作品風スタイルに展開する](articles/2026-10-28-aiwarper-gpt.md)** ⚑  AIWarper
+- **[GROWI 招待 API の認可不備（GHSA-fv4h-6phg-fmv2）](articles/2026-12-28-author-growi-api-ghsa-fv4h-6phg-fmv2.md)** ⚑
 - **[GTA 6 Marbelle Hotel：金庫コードとホテル内イベントの手順](articles/2026-11-30-author-gta-6-marbelle-hotel.md)** ⚑
 - **[GTA 6: ゲーム内で説明されない8つのヒント](articles/2026-11-18-author-gta-6-8.md)** ⚑
 - **[GTA 6でLuciaが使う6つの格闘技の操作手順](articles/2026-12-24-author-gta-6-lucia-6.md)** ⚑
@@ -22837,7 +22864,9 @@
 - **[Google in the AI Era: Googleの新しいビジュアル言語](articles/2026-12-01-author-google-in-the-ai-era-google.md)** ⚑
 - **[Google now allows users to bring their memories and chat history from other AI apps to Gemini](articles/2026-12-21-author-google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-a.md)** ⚑
 - **[Google prepares Antigravity /stats and holiday usage reset](articles/2026-12-23-author-google-prepares-antigravity-stats-and-holiday-usage-reset.md)** ⚑
+- **[Google rolls out Gemini safeguards to curb cryptography risks](articles/2026-12-27-author-google-rolls-out-gemini-safeguards-to-curb-cryptography-risks.md)** ⚑
 - **[Google’s 70 best AI tips and prompts of 2026](articles/2026-12-21-author-google-s-70-best-ai-tips-and-prompts-of-2026.md)** ⚑
+- **[Google、Geminiに暗号解析への安全策を追加](articles/2026-12-27-author-google-gemini.md)**
 - **[Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化](articles/2026-12-15-author-google-gmail-ai.md)** ⚑
 - **[Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策](articles/2026-12-28-author-google-gemini.md)** ⚑
 - **[Google「Gemini Helium」——Hydrogen後継モデルの効率・評価・料金まとめ](articles/2026-12-19-author-google-gemini-helium-hydrogen.md)** ⚑
@@ -22943,6 +22972,7 @@
 - **[Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits](articles/2026-12-23-author-learning-actions-from-few-demonstrations-evidence-sufficiency-prediction-certifi.md)** ⚑
 - **[Life Biosciences: ER-100第I相試験の初期ヒトデータ発表](articles/2026-10-08-author-life-biosciences-er-100-i.md)**
 - **[Limits.](articles/2026-10-07-author-limits.md)** ⚑
+- **[Liquid AIの2026年売上成長と顧客契約](articles/2026-12-27-author-liquid-ai-2026.md)** ⚑
 - **[Looking bad: The gaze of a neutral audience during blame receipt increases humiliation (but not other emotional responses) via social image threat](articles/2026-12-17-author-looking-bad-the-gaze-of-a-neutral-audience-during-blame-receipt-increases-humili.md)** ⚑
 - **[Lovableでネイティブモバイルアプリを作成・テスト・公開する手順](articles/2026-12-17-author-lovable.md)** ⚑
 - **[Lovableのモバイルアプリ作成向け最大20クレジット無料特典の条件](articles/2026-12-17-author-lovable-20.md)** ⚑
@@ -23034,6 +23064,7 @@
 - **[Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer](articles/2026-12-18-author-open-weights-are-under-threat-the-proposed-trace-act-would-restrict-access-to-op.md)** ⚑
 - **[OpenAI VoyagerとGPT-Adaの限定提供を紹介するTimes of India記事](articles/2026-12-21-author-openai-voyager-gpt-ada-times-of-india.md)** ⚑
 - **[OpenAI deal to cut Abu Dhabi government processing times from days to minutes](articles/2026-11-06-author-openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes.md)** ⚑
+- **[OpenAI says its AI has proved the strong form of the Birch and Swinnerton-Dyer conjecture](articles/2026-12-27-author-openai-says-its-ai-has-proved-the-strong-form-of-the-birch-and-swinnerton-dyer-c.md)** ⚑
 - **[OpenAI、未公開AIモデルを一部顧客に提供するVoyager計画を報道](articles/2026-12-21-author-openai-ai-voyager.md)** ⚑
 - **[OpenAIのシャヌエル予想に関するLean形式証明と数値計算への含意](articles/2026-12-13-author-openai-lean.md)** ⚑
 - **[OpenAIの限定プログラムVoyagerとGPT-Ada](articles/2026-12-21-author-openai-voyager-gpt-ada.md)** ⚑
@@ -23306,6 +23337,7 @@
 - **[モデルの能力とハーネスの適合を考える](articles/2026-10-12-bernat-vadell-d5322e77.md)** ⚑  Bernat Vadell
 - **[ローカルAI推論で速度が次の課題になるという論考](articles/2026-10-01-bernat-vadell-ai.md)** ⚑  Bernat Vadell
 - **[专访苹果企业市场负责人：AI是整个PC行业强大的推动力](articles/2026-12-09-author-ai-pc.md)** ⚑
+- **[中国のAI法草案、全国人民代表大会常務委員会で初審議へ](articles/2026-12-27-author-ai-471d48104ea24b89.md)** ⚑
 - **[中国チームのCD-SAXS X線検査システムに関する報道](articles/2026-12-10-author-cd-saxs-x.md)** ⚑
 - **[中国ライブコマースにおけるAI配信者と市場の変化](articles/2026-09-24-author-ai.md)** ⚑
 - **[中国移动 RegService：采集内容、检查与停用方法](articles/2026-11-19-author-regservice.md)** ⚑
@@ -24622,6 +24654,288 @@
 - **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
 - **[WavJourney：LLMで構成するストーリー音声生成の研究デモページ](articles/2023-07-26-author-wavjourney-llm.md)**
 
+### セキュリティ・プライバシー（279）
+
+- **[1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を](articles/2026-12-18-author-1password.md)** ⚑
+- **[2026年12月13日のITトレンドまとめ](articles/2026-12-13-author-2026-12-13-it.md)** ⚑
+- **[2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研](articles/2026-12-28-author-2026-8.7-18-3.7.md)** ⚑
+- **[A thousand fewer paths to root](articles/2026-11-04-author-a-thousand-fewer-paths-to-root.md)**
+- **[A year in milliseconds: 2026 Radar Year in Review](articles/2026-12-16-author-a-year-in-milliseconds-2026-radar-year-in-review.md)** ⚑
+- **[AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise](articles/2026-10-21-author-ai-driven-large-scale-nation-state-campaign-using-artex-enables-supply-chain-com.md)**
+- **[AIの「学習オフ」だけでは防げない情報流出　法人向け生成AIサービスで不正アクセス](articles/2026-12-22-author-ai-ai-04fc7e85c5af6c78.md)** ⚑
+- **[AIセキュリティ短信 2026年12月号](articles/2026-12-11-author-ai-2026-12.md)** ⚑
+- **[AI時代の最低限セキュリティ](articles/2026-12-11-author-ai-574e333f57d8a3cd.md)** ⚑
+- **[AWS Labs Timestream for InfluxDB MCP Server の CVE-2026-126681](articles/2026-11-16-author-aws-labs-timestream-for-influxdb-mcp-server-cve-2026-126681.md)**
+- **[AWS Security Blog: Introducing Security Architect Agent for AWS (SA3)](articles/2026-12-10-author-aws-security-blog-introducing-security-architect-agent-for-aws-sa3.md)** ⚑
+- **[AWSとOpenAI、企業向けAIのセキュリティ・導入支援で提携を拡大](articles/2026-12-01-author-aws-openai-ai.md)** ⚑
+- **[Advancing Claude for Microsoft 365](articles/2026-12-16-author-advancing-claude-for-microsoft-365.md)**
+- **[Aflac breach exposes personal and health data of more than 22M people](articles/2025-12-24-author-aflac-breach-exposes-personal-and-health-data-of-more-than-22m-people.md)** ⚑
+- **[An update on our recent security incident](articles/2026-11-13-author-an-update-on-our-recent-security-incident.md)**
+- **[Animates Privacy Policy（Animates App Privacy Notice）](articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md)** ⚑
+- **[AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析](articles/2026-12-24-author-anthropic-claude-222-zcash.md)** ⚑
+- **[Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション](articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md)** ⚑
+- **[As Meta bets big on Muse AI agent, early safety mishaps surface](articles/2026-11-18-author-as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface.md)**
+- **[Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches](articles/2026-12-23-author-attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.md)** ⚑
+- **[Blackboard LMSのSSO設定に関するセキュリティインシデントと管理者向け対応](articles/2026-12-26-author-blackboard-lms-sso.md)** ⚑
+- **[Bringing real-time security oversight to AI agents](articles/2026-12-21-pushmeet-kohli-and-raluca-ada-popa-bringing-real-time-security-oversight-to-ai-agents.md)**  Pushmeet Kohli and Raluca Ada Popa
+- **[CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性](articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md)**
+- **[CISO Daily Briefing – 2026-12-26](articles/2026-12-26-author-ciso-daily-briefing-2026-12-26.md)** ⚑
+- **[CPython 0-Day Vulnerabilities Threaten the AI Supply Chain](articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md)** ⚑
+- **[CVE-2024-47533: exploited, listed by VulnCheck KEV](articles/2026-12-23-author-cve-2024-47533-exploited-listed-by-vulncheck-kev.md)** ⚑
+- **[CVE-2026-110355: imperia CMSのテンプレートインジェクション脆弱性](articles/2026-12-25-author-cve-2026-110355-imperia-cms-572dc98541.md)** ⚑
+- **[CVE-2026-113346：UNIVERGE SV9100 UC Suiteの認証不備](articles/2026-12-25-author-cve-2026-113346-univerge-sv9100-uc-suite-4f879f4cbc.md)**
+- **[CVE-2026-125615: Movable Type の OSコマンドインジェクション記録](articles/2026-12-01-author-cve-2026-125615-movable-type-os-f60e37c654.md)** ⚑
+- **[CVE-2026-126983: Samba SMB3署名のnonce再利用](articles/2026-12-11-author-cve-2026-126983-samba-smb3-nonce-b1ef40a51f.md)** ⚑
+- **[CVE-2026-127227 — Red Hat Customer Portal](articles/2026-12-15-author-cve-2026-127227-red-hat-customer-portal.md)** ⚑
+- **[CVE-2026-127227: KeycloakのIDブローカー認証フローにおけるアカウント乗っ取り](articles/2026-12-15-author-cve-2026-127227-keycloak-id-905e50ac72.md)** ⚑
+- **[CVE-2026-128953: Dell System Update のパストラバーサル脆弱性](articles/2026-12-24-author-cve-2026-128953-dell-system-update-6cbdbbac53.md)**
+- **[CVE-2026-138442: ServiceNow AI Platformの未認証サンドボックス脱出](articles/2026-12-17-author-cve-2026-138442-servicenow-ai-platform-a0c5b053ee.md)**
+- **[CVE-2026-140450：Hitachi Replication Managerのパストラバーサル脆弱性](articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md)** ⚑
+- **[CVE-2026-144413: WooCommerce Multiple Email Recipients のアカウント乗っ取り脆弱性](articles/2026-12-23-author-cve-2026-144413-woocommerce-multiple-email-recipients-9ba12dd18b.md)** ⚑
+- **[CVE-2026-144980: Movable TypeのObservable Discrepancy脆弱性](articles/2026-12-23-author-cve-2026-144980-movable-type-observable-discrepancy-c235c1ebc0.md)** ⚑
+- **[CVE-2026-146900: Solace Event BrokerのWeb Transportヒープバッファオーバーフロー](articles/2026-12-14-author-cve-2026-146900-solace-event-broker-web-transport.md)**
+- **[CVE-2026-150062：Haivision Streamhubの認証バイパス](articles/2026-12-25-author-cve-2026-150062-haivision-streamhub-90e9ea338d.md)** ⚑
+- **[CVE-2026-152231: Apache Syncope: RCE via Groovy sandbox bypass in implementation management](articles/2026-12-21-author-cve-2026-152231-apache-syncope-rce-via-groovy-sandbox-bypass-in-implementation-m.md)**
+- **[CVE-2026-155101：MongoDB Ops Managerのパスワード再設定における大文字・小文字処理の不一致](articles/2026-12-22-author-cve-2026-155101-mongodb-ops-manager-be0c20efea.md)** ⚑
+- **[CVE-2026-155469 — GROWIの情報漏えい脆弱性](articles/2026-12-23-author-cve-2026-155469-growi-a47d621e5c.md)** ⚑
+- **[CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション](articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md)** ⚑
+- **[CVE-2026-156215：D-Link DIR-1260のOSコマンドインジェクション](articles/2026-12-19-author-cve-2026-156215-d-link-dir-1260-os.md)** ⚑
+- **[CVE-2026-156441: Quantum CatDV Serverの認証不備](articles/2026-12-21-author-cve-2026-156441-quantum-catdv-server-4ee5d2a298.md)**
+- **[CVE-2026-156442: Quantum CatDV Serverの認証済み利用者による機密性・完全性への影響](articles/2026-12-21-author-cve-2026-156442-quantum-catdv-server-465a310651.md)** ⚑
+- **[CVE-2026-156530: OpenPanel webhook template sandbox escape](articles/2026-12-21-author-cve-2026-156530-openpanel-webhook-template-sandbox-escape-cf648be5a2.md)**
+- **[CVE-2026-156588：TRENDnet TEW-751DRのUPnP Event HandlerにおけるOSコマンドインジェクション](articles/2026-12-22-author-cve-2026-156588-trendnet-tew-751dr-upnp-event-handler-os-3286333987.md)** ⚑
+- **[CVE-2026-156591：D-Link DCS-1100／DCS-1130Lのコマンドインジェクション](articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md)** ⚑
+- **[CVE-2026-156691: JS Jobsの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156691-js-jobs-sql-b899fcd243.md)**
+- **[CVE-2026-156692：EasyDiscussの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156692-easydiscuss-sql-8ccf220083.md)** ⚑
+- **[CVE-2026-158040: Amazon Deep Java Libraryのモデル読み込みにおけるコード実行](articles/2026-12-22-author-cve-2026-158040-amazon-deep-java-library-219d0dba82.md)**
+- **[CVE-2026-158145：Panabit Smart Application Gateway のコマンドインジェクション](articles/2026-12-23-author-cve-2026-158145-panabit-smart-application-gateway-9769e76348.md)** ⚑
+- **[CVE-2026-158540: Tenda AC8 setWizard stack-based overflow](articles/2026-12-23-author-cve-2026-158540-tenda-ac8-setwizard-stack-based-overflow-139e999ae4.md)** ⚑
+- **[CVE-2026-158846：Sleipnir Mobile for iPhone / iPad のUI偽装脆弱性](articles/2026-12-25-author-cve-2026-158846-sleipnir-mobile-for-iphone-ipad-ui-2d4c616f58.md)**
+- **[CVE-2026-158923: Mitel MiCollab／MiVB SVIのコマンドインジェクション](articles/2026-12-23-author-cve-2026-158923-mitel-micollab-mivb-svi-d6dbe144d4.md)** ⚑
+- **[CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性](articles/2026-12-23-author-cve-2026-158924-mitel-micollab-awv-318be09440.md)**
+- **[CVE-2026-159138: eloquent-power-joins の orderByPowerJoins() 集計引数に関するSQLインジェクション](articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md)**
+- **[CVE-2026-159153：Platypushの未認証パストラバーサル](articles/2026-12-23-author-cve-2026-159153-platypush-5027c69562.md)** ⚑
+- **[CVE-2026-159160: libopenapi-validatorのパス照合による認証要件回避](articles/2026-12-23-author-cve-2026-159160-libopenapi-validator-e33da13fdc.md)** ⚑
+- **[CVE-2026-159174 — local-content-share のパストラバーサル](articles/2026-12-23-author-cve-2026-159174-local-content-share-5ced008d8f.md)** ⚑
+- **[CVE-2026-159194：Forgejoのpull_request_targetワークフロー実行](articles/2026-12-24-author-cve-2026-159194-forgejo-pull_request_target-8823182b2a.md)**
+- **[CVE-2026-159443: facileManager の未認証 SQL インジェクション](articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md)** ⚑
+- **[CVE-2026-159562: Argo CDのシンボリックリンク経由のコマンド実行](articles/2026-12-24-author-cve-2026-159562-argo-cd-bd85b9aa6e.md)** ⚑
+- **[CVE-2026-159564：Argo CDの引数注入脆弱性](articles/2026-12-24-author-cve-2026-159564-argo-cd-fff39510f1.md)**
+- **[CVE-2026-159651: anacron のローカルコード実行バックドア](articles/2026-12-24-author-cve-2026-159651-anacron-beec49f4b9.md)**
+- **[CVE-2026-160185: HestiaCP v-change-web-domain-ftp-path OS command injection](articles/2026-12-27-author-cve-2026-160185-hestiacp-v-change-web-domain-ftp-path-os-command-injection-d5538d35d7.md)** ⚑
+- **[CVE-2026-160189：Apinizer API Gatewayの署名検証不備](articles/2026-12-26-author-cve-2026-160189-apinizer-api-gateway-bdbc62bec4.md)** ⚑
+- **[CVE-2026-160190：Apinizer API Gatewayの認証欠如](articles/2026-12-26-author-cve-2026-160190-apinizer-api-gateway-b18a51b522.md)** ⚑
+- **[CVE-2026-160227: PGYER CodeFever のパスワード再設定ブルートフォース脆弱性](articles/2026-12-26-author-cve-2026-160227-pgyer-codefever-899015934b.md)** ⚑
+- **[CVE-2026-160415：Volumioの未認証OSコマンドインジェクション](articles/2026-12-26-author-cve-2026-160415-volumio-os-3ae9deafa0.md)** ⚑
+- **[CVE-2026-160417: xmlseclibs の空HMAC鍵による署名検証不備](articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md)** ⚑
+- **[CVE-2026-160464：GL.iNetルーターのPing/Traceroute機能におけるOSコマンドインジェクション](articles/2026-12-27-author-cve-2026-160464-gl.inet-ping-traceroute-os-f672620b69.md)** ⚑
+- **[CVE-2026-160697: Leedの未認証リモートコード実行](articles/2026-12-28-author-cve-2026-160697-leed-17f6652fe5.md)** ⚑
+- **[CVE-2026-55802: MinIO AIStor の複数 OIDC プロバイダー間の issuer 検証不備](articles/2026-12-27-author-cve-2026-55802-minio-aistor-oidc-issuer-9aeaf07f34.md)** ⚑
+- **[CVE-2026-81735: UI-TARS-desktop MCPサーバーの認証不備と任意コマンド実行](articles/2026-08-27-author-cve-2026-81735-ui-tars-desktop-mcp-a0f36058cb.md)** ⚑
+- **[Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md)** ⚑
+- **[Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md)** ⚑
+- **[ComfyUI-Easy-Useの脆弱性と対処法](articles/2026-11-13-author-comfyui-easy-use.md)** ⚑
+- **[Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](articles/2026-12-18-author-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft.md)** ⚑
+- **[Critical Mirth Connect vulnerability exploited](articles/2026-12-22-author-critical-mirth-connect-vulnerability-exploited.md)** ⚑
+- **[Critical RCE Vulnerability in mcp-remote: CVE-2025-6514 Threatens LLM Clients](articles/2025-07-09-author-critical-rce-vulnerability-in-mcp-remote-cve-2025-6514-threatens-llm-clients.md)** ⚑
+- **[CyberSIXT: 延世大学へのサイバー攻撃と個人情報流出](articles/2026-12-25-author-cybersixt.md)** ⚑
+- **[DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities](articles/2026-12-16-author-dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities.md)**
+- **[Dynamic Weird Machine Programming](articles/2026-12-15-author-dynamic-weird-machine-programming.md)**
+- **[EasyDiscuss (Joomla extension): CVE-2026-156692, what to do](articles/2026-12-26-author-easydiscuss-joomla-extension-cve-2026-156692-what-to-do.md)** ⚑
+- **[Eurostar Breach: Supplier App Intrusion May Expose Customer Data](articles/2026-12-20-author-eurostar-breach-supplier-app-intrusion-may-expose-customer-data.md)** ⚑
+- **[Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows](articles/2026-12-14-author-exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-sh.md)** ⚑
+- **[ExploitPulse: CVE-2026-81735 — UI-TARS-desktop MCPサーバーの認証不備](articles/2026-12-25-author-exploitpulse-cve-2026-81735-ui-tars-desktop-mcp.md)** ⚑
+- **[Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE](articles/2026-12-21-author-exploited-behind-cursor-and-all-major-ai-ides-are-vulnerable-to-zero-click-rce.md)** ⚑
+- **[Eストアー運営サービスへの不正アクセスと緊急停止に関するお知らせ](articles/2026-12-28-author-e.md)** ⚑
+- **[Fake WinRust site winrust.com drops XMRig miner and keylogger](articles/2026-12-24-author-fake-winrust-site-winrust.com-drops-xmrig-miner-and-keylogger.md)** ⚑
+- **[Five ways criminals are using AI](articles/2024-05-21-author-five-ways-criminals-are-using-ai.md)** ⚑
+- **[Frappe Cloud security incident: customer response checklist](articles/2026-12-23-author-frappe-cloud-security-incident-customer-response-checklist.md)** ⚑
+- **[GCSA Exclusive Insight: Behind the Binance security vulnerability, who is spying on users' assets?](articles/2026-12-08-author-gcsa-exclusive-insight-behind-the-binance-security-vulnerability-who-is-spying-o.md)** ⚑
+- **[GCSA Insight：楽天証券のテスト環境への不正アクセスと顧客情報漏えい](articles/2026-11-19-author-gcsa-insight.md)** ⚑
+- **[GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告](articles/2026-11-13-author-gcsa-1156589e1d.md)** ⚑
+- **[GMO不正アクセスから考える中小企業ホームページの踏み台化対策](articles/2026-10-27-author-gmo.md)** ⚑
+- **[GMO不正アクセスと熊谷代表の「能動的サイバー防御」発信を検証](articles/2026-10-31-author-gmo.md)** ⚑
+- **[GMO熊谷代表の会見まとめ：お名前.com デスクトップクラウド不正アクセスで認めたこと・補償・未回答事項](articles/2026-11-02-author-gmo-.com.md)** ⚑
+- **[GPT-6.3 Astra System Card](articles/2026-12-11-author-gpt-6.3-astra-system-card.md)** ⚑
+- **[GPT‑6 Cyber の公式発表](articles/2026-11-05-openai-gpt-6-cyber.md)** ⚑  OpenAI
+- **[GROWIにおける情報漏えいの脆弱性（JVN#29322985）](articles/2026-12-23-author-growi-jvn-29322985.md)** ⚑
+- **[GetIDの開発環境への不正アクセスとKYC情報への影響](articles/2026-12-20-author-getid-kyc.md)** ⚑
+- **[GitHubの偽修正コメントがPowerShell経由でマルウェアを配布](articles/2026-12-19-author-github-powershell.md)** ⚑
+- **[Google Intelligent Eyewear review: I'm using my iPhone less](articles/2026-12-10-author-google-intelligent-eyewear-review-i-m-using-my-iphone-less.md)** ⚑
+- **[Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート](articles/2026-11-16-author-google-ai-gtig-ai.md)**
+- **[Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った](articles/2026-06-04-author-google-gemma-4-12b-ai.md)** ⚑
+- **[Guidance on likely to be accessed by children](articles/2026-12-10-author-guidance-on-likely-to-be-accessed-by-children.md)** ⚑
+- **[HAモニタオプション（管理サーバーレス）の脆弱性（CVE-2026-84726）に関する日立のセキュリティ情報](articles/2026-10-30-author-ha-cve-2026-84726.md)** ⚑
+- **[Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say](articles/2026-12-14-author-hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-secu.md)** ⚑
+- **[HestiaCP: CVE-2026-160185 — root権限でのコマンド実行につながる脆弱性](articles/2026-12-27-author-hestiacp-cve-2026-160185-root.md)** ⚑
+- **[Hitachi Replication Managerの複数脆弱性に関する日立の告知](articles/2026-12-22-author-hitachi-replication-manager.md)** ⚑
+- **[How Not to Do a Security Release: JS Jobs 1.6.0](articles/2026-12-26-author-how-not-to-do-a-security-release-js-jobs-1.6.0.md)** ⚑
+- **[How Security Teams Are Getting Hours Back With the GitGuardian MCP Server](articles/2026-12-11-author-how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server.md)** ⚑
+- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](articles/2026-12-21-author-introducing-gpt-6.2-cyber-and-cyber-critical-models-in-daybreak.md)** ⚑
+- **[Ivanti ITSM Cloudの認証情報流出と顧客側の対応](articles/2026-12-21-author-ivanti-itsm-cloud.md)** ⚑
+- **[JFrog Security Research: LeaderboardCoup — skills.sh 偽スキル配布とWindows情報窃取マルウェアの分析](articles/2026-12-21-author-jfrog-security-research-leaderboardcoup-skills.sh-windows.md)** ⚑
+- **[JVN#42431444：JPKI利用者ソフト for Androidの許可リスト設定不備](articles/2026-12-25-author-jvn-42431444-jpki-for-android.md)** ⚑
+- **[JVN#87281170: Movable Typeにおける複数の脆弱性](articles/2026-12-22-author-jvn-87281170-movable-type.md)**
+- **[JVN#95360045: Tera Termおよび同梱プラグインの複数の脆弱性](articles/2026-12-08-author-jvn-95360045-tera-term.md)**
+- **[JVN: Cente MQTTcにおける境界外読み取りの脆弱性](articles/2026-12-21-author-jvn-cente-mqttc.md)** ⚑
+- **[Japan medical board data breach: passwords kept unencrypted](articles/2026-12-26-author-japan-medical-board-data-breach-passwords-kept-unencrypted.md)** ⚑
+- **[Japan’s TOTO confirms breach of delivery data on 4,493 people](articles/2026-12-26-author-japan-s-toto-confirms-breach-of-delivery-data-on-4-493-people.md)**
+- **[Jensen Huang says Nvidia will be a “frontier AI model company”](articles/2026-12-27-author-jensen-huang-says-nvidia-will-be-a-frontier-ai-model-company.md)** ⚑
+- **[Joshin「不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）」](articles/2026-12-24-author-joshin.md)** ⚑
+- **[Keycloak 26.8.3 released](articles/2026-12-15-author-keycloak-26.8.3-released.md)** ⚑
+- **[Large language models and data protection](articles/2024-08-14-author-large-language-models-and-data-protection.md)**
+- **[Launchnodesのセキュリティ事案とLidoバリデーターの予防的退出](articles/2026-12-25-author-launchnodes-lido.md)** ⚑
+- **[LibVNCServer の Tight エンコーダーにおけるヒープ破壊](articles/2026-12-22-author-libvncserver-tight.md)**
+- **[Logfire MCP連携のメッセージテンプレート注入（GHSA-rgqf-mf77-7rcf）](articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md)** ⚑
+- **[MBS番組宣伝システムへの不正アクセス報道](articles/2026-12-27-author-mbs.md)** ⚑
+- **[MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表](articles/2026-12-21-author-mos.md)** ⚑
+- **[Maybank Singaporeのサイバーセキュリティ事案と不正送金への対応](articles/2026-12-27-author-maybank-singapore.md)**
+- **[Metano launches with $12M to help enterprises secure AI agents](articles/2026-11-19-author-metano-launches-with-12m-to-help-enterprises-secure-ai-agents.md)**
+- **[Meta製AIスマートグラスの販売・個人情報処理に関する仮処分判決](articles/2026-12-24-author-meta-ai.md)**
+- **[Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)](articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md)**
+- **[Mitel MiCollab コマンドインジェクション脆弱性アドバイザリ MISA-2026-0006](articles/2026-07-22-author-mitel-micollab-misa-2026-0006.md)** ⚑
+- **[Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md)** ⚑
+- **[MozillaがGPT‑6 CyberでFirefoxの脆弱性を検出・検証した事例](articles/2026-12-11-author-mozilla-gpt-6-cyber-firefox.md)** ⚑
+- **[Museのバグバウンティ報告：支払い総額約120万ドル](articles/2026-11-02-author-muse-120.md)**
+- **[Muse登場：すべての方のために構築された世界初のパーソナルAIエージェント](articles/2026-09-09-author-muse-ai.md)** ⚑
+- **[NEC UNIVERGE SV9100 UC Suite 脆弱性情報（NV26-007）](articles/2026-12-25-author-nec-univerge-sv9100-uc-suite-nv26-007.md)** ⚑
+- **[NHG Health CRMへの不正アクセスに関する発表](articles/2026-12-24-author-nhg-health-crm.md)**
+- **[NHK学園に不正アクセス　生徒・教員計5114人の個人情報流出か](articles/2026-12-27-author-nhk-5114.md)**
+- **[NVIDIA DynamoのCVE-2026-67467と関連する脆弱性、修正情報](articles/2026-12-22-author-nvidia-dynamo-cve-2026-67467.md)** ⚑
+- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md)** ⚑
+- **[National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence](articles/2026-12-11-author-national-security-presidential-memorandum-nspm-19-strengthening-american-cyberse.md)**
+- **[Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages](articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md)**
+- **[NotionのFireworks AIインシデントに関するセキュリティ告知](articles/2026-11-12-author-notion-fireworks-ai.md)** ⚑
+- **[Now Hacked: 大丸鋲螺製作所のオンラインショップ情報漏えい記事](articles/2026-12-21-author-now-hacked.md)** ⚑
+- **[OX SecurityのMCPサーバ調査と導入前に確認したい4項目](articles/2026-11-24-author-ox-security-mcp-4.md)** ⚑
+- **[OhioHealthのデータセキュリティ事案と対象者向け案内](articles/2026-12-18-author-ohiohealth.md)**
+- **[OpenAI introduces Daybreak tools to test web apps and prepare security fixes](articles/2026-11-13-author-openai-introduces-daybreak-tools-to-test-web-apps-and-prepare-security-fixes.md)** ⚑
+- **[OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic](articles/2026-12-11-author-openai-unveils-gpt-6.3-astra-as-it-seeks-to-keep-pace-with-anthropic.md)**
+- **[OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code](articles/2026-12-22-author-openai-s-gpt-6.2-cyber-finds-and-fixes-vulnerabilities-without-source-code.md)** ⚑
+- **[OpenAI「GPT-6.2 Cyber」発表と性能評価を伝える記事](articles/2026-12-22-author-openai-gpt-6.2-cyber.md)** ⚑
+- **[OpenPanelのWebhook JavaScriptテンプレートにおけるサンドボックス脱出（GHSA-8vg5-8rxw-wx38）](articles/2026-12-21-author-openpanel-webhook-javascript-ghsa-8vg5-8rxw-wx38.md)** ⚑
+- **[Opus 5.6's safeguards block even it's own /security-review now](articles/2026-12-22-author-opus-5.6-s-safeguards-block-even-it-s-own-security-review-now.md)** ⚑
+- **[Orcus2021/code-review-mcp-server の CVE-2026-68934 コマンドインジェクション解説](articles/2026-11-16-author-orcus2021-code-review-mcp-server-cve-2026-68934.md)** ⚑
+- **[PHP 8 ChangeLog](articles/2026-12-17-author-php-8-changelog.md)** ⚑
+- **[PS保険のWeb申込関連サーバーへの不正アクセスと情報漏えいの可能性に関するお知らせ](articles/2026-12-22-author-ps-web.md)** ⚑
+- **[Paribu says AI-assisted hacker took $13.58M via a security tool](articles/2026-12-26-author-paribu-says-ai-assisted-hacker-took-13.58m-via-a-security-tool.md)** ⚑
+- **[PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）](articles/2026-12-21-author-passwordfree-1.1.8-cve-2026-86704.md)** ⚑
+- **[PostHog got attacked. Here's what we're doing about it](articles/2026-12-11-author-posthog-got-attacked.-here-s-what-we-re-doing-about-it.md)** ⚑
+- **[PyMilvus 3.0.6／3.1.0rc122 サプライチェーンインシデントのセキュリティ勧告](articles/2026-12-24-author-pymilvus-3.0.6-3.1.0rc122.md)** ⚑
+- **[Quantum CatDV Serverのゼロデイ脆弱性に関するセキュリティ告知](articles/2026-12-04-author-quantum-catdv-server.md)** ⚑
+- **[REALITYへの不正アクセスと情報流出をまとめた記事](articles/2026-12-22-author-reality.md)** ⚑
+- **[RSA Authentication ManagerのCT-KIP脆弱性（CVE-2026-103052）と検出・対策手順](articles/2026-12-26-author-rsa-authentication-manager-ct-kip-cve-2026-103052.md)** ⚑
+- **[Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応](articles/2026-10-21-jacob-cooper-railway-railway-api.md)** ⚑  Jacob Cooper（Railway）
+- **[Replit Changelog — December 18, 2026](articles/2026-12-18-author-replit-changelog-december-18-2026.md)**
+- **[Reuters: Eurostar reports data security incident involving supplier app](articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md)** ⚑
+- **[SCKit abuses ScreenConnect to deploy remote access and target technician sessions](articles/2026-11-13-author-sckit-abuses-screenconnect-to-deploy-remote-access-and-target-technician-session.md)** ⚑
+- **[Sakana AI、Security Research Groupを設立](articles/2026-11-20-author-sakana-ai-security-research-group.md)** ⚑
+- **[Scaling a coordinated response to critical vulnerabilities](articles/2026-12-08-author-scaling-a-coordinated-response-to-critical-vulnerabilities.md)** ⚑
+- **[Security Update for Trellix HX Appliances](articles/2026-12-14-author-security-update-for-trellix-hx-appliances.md)**
+- **[Security incident of 19–20 December 2026](articles/2026-12-21-author-security-incident-of-19-20-december-2026.md)** ⚑
+- **[Seoul National University Hospital Patient Data Leaked in Vendor Hack](articles/2026-12-24-author-seoul-national-university-hospital-patient-data-leaked-in-vendor-hack.md)** ⚑
+- **[Shirudo：eBPFで稼働中のLinuxを一時保護するランタイム](articles/2026-11-25-author-shirudo-ebpf-linux.md)** ⚑
+- **[Signal blocks mobile OS AI screen access by default](articles/2026-11-20-author-signal-blocks-mobile-os-ai-screen-access-by-default.md)**
+- **[Sleipnir Mobile for iPhone / iPadの偽アドレスバー表示脆弱性](articles/2026-12-25-author-sleipnir-mobile-for-iphone-ipad.md)** ⚑
+- **[Some Claude Code on the web and Claude Cowork sessions unresponsive](articles/2026-12-27-author-some-claude-code-on-the-web-and-claude-cowork-sessions-unresponsive.md)**
+- **[Some users unable to sign in with Apple on the Claude iOS app](articles/2026-12-21-author-some-users-unable-to-sign-in-with-apple-on-the-claude-ios-app.md)**
+- **[TASAKIのオンラインストア関連システムへの不正アクセスと情報漏えいのおそれ](articles/2026-12-19-author-tasaki.md)** ⚑
+- **[TOTOLINK A3700R setStaticDhcpRules のOSコマンドインジェクション（CVE-2026-156583）](articles/2026-12-21-author-totolink-a3700r-setstaticdhcprules-os-cve-2026-156583-bcb1e03ae5.md)** ⚑
+- **[TR-26-1820: Apinizer Gateway製品の重大なセキュリティ脆弱性](articles/2026-12-25-author-tr-26-1820-apinizer-gateway.md)** ⚑
+- **[Taking a responsible path to AGI](articles/2025-04-02-author-taking-a-responsible-path-to-agi.md)** ⚑
+- **[Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)](articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md)** ⚑
+- **[Tektronix Series DPOのSetSFPAdapterInfoデーモンにおけるOSコマンドインジェクション（CVE-2026-160317）](articles/2026-12-27-author-tektronix-series-dpo-setsfpadapterinfo-os-cve-2026-160317-789495461d.md)** ⚑
+- **[The Outages Are Just Getting Started](articles/2026-11-21-author-the-outages-are-just-getting-started.md)**
+- **[The state of MCP servers and agent skills, November 2026](articles/2026-11-14-author-the-state-of-mcp-servers-and-agent-skills-november-2026.md)**
+- **[TheGentlemen Launches Ransomware Attack on Sagrada Família](articles/2026-12-28-author-thegentlemen-launches-ransomware-attack-on-sagrada-fam-lia.md)** ⚑
+- **[TheMailerのAIフィッシングキットと組織向け対策](articles/2026-11-22-author-themailer-ai.md)** ⚑
+- **[TrendAIとAWSによるサイバーセキュリティLLMの学習・長文脈推論の最適化](articles/2026-12-21-author-trendai-aws-llm.md)** ⚑
+- **[USN-9926-1: Anacronの脆弱性とUbuntu 26.10向け修正](articles/2026-12-25-author-usn-9926-1-anacron-ubuntu-26.10.md)** ⚑
+- **[Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007](articles/2026-11-18-author-unauthenticated-remote-code-execution-in-nginx-cve-2026-123633-and-cve-2026-1230.md)** ⚑
+- **[UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)](articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md)** ⚑
+- **[Updating our coordinated vulnerability disclosure policy timelines](articles/2026-11-16-author-updating-our-coordinated-vulnerability-disclosure-policy-timelines.md)**
+- **[VS Code: four MCP and agent flaws let a hostile server run code](articles/2026-11-12-author-vs-code-four-mcp-and-agent-flaws-let-a-hostile-server-run-code.md)** ⚑
+- **[Vagaroの情報漏えいで暗号鍵取得が明らかに：ワシントン州法と通知内容の分析](articles/2026-12-27-author-vagaro.md)** ⚑
+- **[Vercel：skills.sh掲載の悪意あるエージェントスキルに関するセキュリティ情報](articles/2026-12-21-author-vercel-skills.sh.md)** ⚑
+- **[VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)](articles/2026-12-19-author-vuldb-d-link-dap-2310-1.00_o772-web-backend-exeshell-os-command-injection-cve-20.md)** ⚑
+- **[VulDB: Linksys Velop LN1100（CVE-2026-156256）のコマンドインジェクション情報](articles/2026-12-19-author-vuldb-linksys-velop-ln1100-cve-2026-156256.md)** ⚑
+- **[VulDB: TRENDnet TEW-921DAPの認証欠如（CVE-2026-156245）](articles/2026-12-19-author-vuldb-trendnet-tew-921dap-cve-2026-156245.md)** ⚑
+- **[Vulnerability CVE-2026-152738: Unauthenticated Remote Code Execution in Sitejet Builder for cPanel](articles/2026-12-17-author-vulnerability-cve-2026-152738-unauthenticated-remote-code-execution-in-sitejet-b.md)**
+- **[What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](articles/2026-12-24-author-what-you-don-t-see-is-what-you-run-a-security-analysis-of-ephemeral-software-in.md)** ⚑
+- **[Windows Kerberos Domain Controller DoS PoC (CVE-2026-132566)](articles/2026-12-27-author-windows-kerberos-domain-controller-dos-poc-cve-2026-132566.md)** ⚑
+- **[WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか](articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md)** ⚑
+- **[Zotero MCP Serverの配布版0.18.1に関するサプライチェーン攻撃報道](articles/2026-12-14-author-zotero-mcp-server-0.18.1.md)** ⚑
+- **[authentik: フェデレーションJWTのユーザー名照合に関するセキュリティアドバイザリ](articles/2026-11-25-author-authentik-jwt.md)**
+- **[cottaの不正アクセスと個人情報漏えいのおそれ（Now Hacked）](articles/2026-12-22-author-cotta-now-hacked.md)** ⚑
+- **[esm.sh のパストラバーサル脆弱性 CVE-2026-102883](articles/2026-12-24-author-esm.sh-cve-2026-102883-e2fdbf6175.md)**
+- **[ferret Oneへの2度目の不正アクセスとSalesforce連携への影響](articles/2026-12-24-author-ferret-one-2-salesforce.md)** ⚑
+- **[iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）](articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md)** ⚑
+- **[mackerel-agent Linux版の一時ディレクトリ脆弱性と対応方法（JVNVU#96673373）](articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md)**
+- **[xmlseclibsの空HMAC鍵による署名偽造に関するVulnCheckアドバイザリ](articles/2026-12-26-author-xmlseclibs-hmac-vulncheck.md)** ⚑
+- **[« StravaLeaks »：護衛のStrava公開データからプーチンの移動先を特定](articles/2026-12-27-author-stravaleaks-strava.md)** ⚑
+- **[「Discover Your Favorite」への不正アクセスに関するお知らせ](articles/2026-12-22-author-discover-your-favorite.md)** ⚑
+- **[「くらさぽコネクト」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](articles/2026-12-21-author-2003811c.md)** ⚑
+- **[「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も](articles/2026-12-25-author-30.md)** ⚑
+- **[「絶対に押さえたい3つの確認事項」 NCOとIPAが年末年始に向けたセキュリティ注意喚起を公開](articles/2026-12-19-author-3-nco-ipa.md)**
+- **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
+- **[お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md)** ⚑
+- **[アイリスプラザECサイトへの不正アクセス：第3報](articles/2026-12-24-author-ec-3-e2ace6b062.md)** ⚑
+- **[カインズ、不正アクセスで会員情報最大約176万件など漏えいの可能性](articles/2026-12-21-author-176.md)** ⚑
+- **[ガバメントソリューションサービスのファイル共有サービスにおけるファイル漏えいの可能性（続報）](articles/2026-12-28-author-81f667b3.md)** ⚑
+- **[クレディセゾンの内部向け監視システムへの不正アクセスに関する告知](articles/2026-12-27-author-8bb1c3e1.md)** ⚑
+- **[グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入](articles/2026-12-24-author-ai-gemini.md)** ⚑
+- **[ココス客情報１１５万件漏えいか　クレジットカード番号の一部も](articles/2026-12-22-author-d6bb03fe.md)**
+- **[サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて](articles/2026-11-16-author-wordpress-30-web.md)** ⚑
+- **[デジタル庁：マイナポータル関連の電子申請システム等への不正アクセスと個人情報漏えいの可能性](articles/2026-12-25-author-1c937257.md)** ⚑
+- **[トレンドマイクロの販売代理店向けサイトで情報漏えい](articles/2026-12-15-author-200b4c48-52eef5e03c.md)** ⚑
+- **[ファンケルECサイトの会員情報不正閲覧に関する朝日新聞記事](articles/2026-12-21-author-ec.md)** ⚑
+- **[フジッコ通信販売サイトへの不正アクセスと個人情報漏えいに関する公式発表](articles/2026-12-25-author-6e27594a.md)** ⚑
+- **[マイナポータル関連サービスへの不正アクセスに関するFAQ](articles/2026-12-25-author-faq.md)** ⚑
+- **[メリーランド州の緊急事態宣言：AI関連を含むサイバーインシデントへの対応](articles/2026-12-11-author-ai-9d0e55c31e29fdc7.md)** ⚑
+- **[メリーランド州知事室：AI関連サイバーインシデントを受けた非常事態宣言](articles/2026-12-11-author-ai-09b4228bbe0231ff.md)** ⚑
+- **[ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順](articles/2026-12-27-author-llm-ollama-lan.md)** ⚑
+- **[ワークスアプリケーションズの社内システムへの不正アクセスに関する公表](articles/2026-12-21-author-44686fb4.md)** ⚑
+- **[介護サービス情報公表システム・電子請求受付システムへの不正アクセス：事業所への影響と対応](articles/2026-12-21-author-11ef7a48.md)** ⚑
+- **[住友生命「Vitalityコイン専用サイト」委託先システムへの不正アクセスに関するお詫びとお知らせ](articles/2026-12-25-author-vitality.md)**
+- **[佐川急便の不正アクセスに伴う、埼玉県の統計調査員281名分の個人情報流出可能性に関する発表](articles/2026-12-25-author-281.md)**
+- **[厚労省委託事業の予約システム「リザエン」不正アクセスと委託先管理](articles/2026-12-18-author-7ac6af6c.md)**
+- **[古いiPhoneを狙うSafari/WebKit脆弱性と更新の必要性](articles/2026-11-07-author-iphone-safari-webkit.md)** ⚑
+- **[名鉄観光サービスのWEB予約システムへの不正アクセスと個人情報漏えいの可能性](articles/2026-12-15-author-web.md)** ⚑
+- **[国土交通省メールシステムへの不正アクセスと個人情報漏えいの可能性について](articles/2026-12-25-author-2ec8a1bb.md)** ⚑
+- **[国民民主党の個人情報漏えい｜1か月前に本人確認を指摘していた経緯](articles/2026-12-10-author-1.md)** ⚑
+- **[大和証券「ダイワファンドラップオンライン」不正アクセス・243口座の情報漏えい記事](articles/2026-12-21-author-243.md)**
+- **[大阪市行政オンラインシステムのメールアドレス流出と利用者向け確認・注意点](articles/2026-11-13-author-36b8036f.md)** ⚑
+- **[富士フイルムBIの認証情報流出可能性と管理者対応をまとめた記事](articles/2026-12-23-author-bi.md)** ⚑
+- **[富山県道路維持管理クラウドサービスの個人情報漏えいに関する発表](articles/2026-12-25-author-b5652e1f.md)**
+- **[当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）](articles/2026-12-18-author-2.md)** ⚑
+- **[情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること](articles/2026-11-13-author-zabbix.md)** ⚑
+- **[愛知県委託事業者のferret One不正アクセスに伴う個人情報漏えいの可能性](articles/2026-12-25-author-ferret-one.md)** ⚑
+- **[新潟大学「スーパー英語 Academic Express 3」への不正アクセスと個人情報漏えいのおそれ](articles/2026-12-25-author-academic-express-3.md)** ⚑
+- **[日本ゴルフ協会の不正アクセスと選手情報流出に関する報道](articles/2026-12-25-author-13756521.md)** ⚑
+- **[日立とSakana AIのサイバーセキュリティ・ソブリンAI協業](articles/2026-12-11-author-sakana-ai-ai-45090dc53821d429.md)**
+- **[日立製作所とSakana AIのサイバーセキュリティ・ソブリンAI戦略的アライアンス](articles/2026-12-11-author-sakana-ai-ai.md)** ⚑
+- **[東京ガスネットワーク：業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について](articles/2026-12-25-author-e841604f.md)** ⚑
+- **[東京大学 mdx I 不正アクセスによる情報漏洩の公表](articles/2026-12-25-author-mdx-i.md)** ⚑
+- **[東京科学大学 情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報）](articles/2026-12-18-author-9ecaf6aa.md)**
+- **[東北電力フロンティア「myフロンティア」不正アクセスによる情報漏えいの可能性](articles/2026-12-23-author-my.md)**
+- **[業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）](articles/2026-12-23-author-7e3c7bc2.md)**
+- **[楽天証券に不正アクセス 最大1125万口座の情報漏えい可能性](articles/2026-11-17-author-1125.md)** ⚑
+- **[法令チェックシートをAIのインタビューで作る「Kurage 法令チェックシートAI」を作りました｜ISO 27001・プライバシーマーク・HACCP](articles/2026-11-25-author-ai-kurage-ai-iso-27001-haccp.md)** ⚑
+- **[津エアポートラインのWEB予約サービスに関する情報漏えいのおそれ](articles/2026-12-20-author-web.md)** ⚑
+- **[無印良品「21年までクレカ番号で顧客を識別していた」　“全ケタ保有＆漏えい“巡り謝罪　削除漏れなぜ発生](articles/2026-11-12-author-21.md)** ⚑
+- **[無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか](articles/2026-11-13-author-muji-card-16-5.md)** ⚑
+- **[第一ホテル東京の宿泊予約情報漏えいに関するお知らせ](articles/2026-12-22-author-434415f7.md)** ⚑
+- **[自民党記事：耐量子計算機暗号（PQC）への早急な移行が不可欠](articles/2026-12-14-author-pqc.md)** ⚑
+- **[英国下院でのDWPサイバーインシデント声明と質疑](articles/2026-11-30-author-dwp.md)** ⚑
+- **[藤田医科大学の不正アクセスによる個人情報漏えいに関するお詫びとご報告（第1報）](articles/2026-12-24-author-1.md)** ⚑
+- **[豪州のChildren’s Online Privacy CodeがAIチャットボットを含む子ども向けオンラインサービスに新たなプライバシー要件](articles/2026-12-10-author-children-s-online-privacy-code-ai.md)** ⚑
+- **[豪州政府、子どものオンラインプライバシーコード登録を発表](articles/2026-12-10-author-ed42d683.md)** ⚑
+- **[開発リポジトリの設定ファイルを書き換え、Claude Code起動でバックドア　GoogleがAI悪用の最新手口を報告](articles/2026-11-17-author-claude-code-google-ai.md)**
+- **[ApiiroによるClaude Code settings.local.json資格情報漏洩調査](articles/2026-11-09-https-x.com-yoppy0123-status-2119219945179603110.md)** ⚑  @yoppy0123
+- **[Agentic misalignment: How LLMs could be insider threats](articles/2025-06-20-author-agentic-misalignment-how-llms-could-be-insider-threats.md)** ⚑
+- **[Hardening our codebase with Forge-cyber-1, a specialized model for vulnerability repair](articles/2026-12-10-author-hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability.md)** ⚑
+- **[Private Retrieval Augmented Generation via Random Projection](articles/2026-10-15-author-private-retrieval-augmented-generation-via-random-projection.md)** ⚑
+
 ### コーディングエージェント（275）
 
 - **[Cinematic City | コードでAbrar Ahmed氏の作品を完成動画から再構築！](articles/2026-12-20-author-cinematic-city-abrar-ahmed.md)**
@@ -24899,281 +25213,6 @@
 - **[Recall: how a skill became our company brain](articles/2026-11-04-author-recall-how-a-skill-became-our-company-brain.md)** ⚑
 - **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
 - **[Codex + Seedance 2.5 で2Dアニメを1コマ打ちにするワークフロー](articles/2026-11-08-kof97ai-codex-seedance-keyframe.md)** ⚑  @KOF97AI
-
-### セキュリティ・プライバシー（272）
-
-- **[1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を](articles/2026-12-18-author-1password.md)** ⚑
-- **[2026年12月13日のITトレンドまとめ](articles/2026-12-13-author-2026-12-13-it.md)** ⚑
-- **[2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研](articles/2026-12-28-author-2026-8.7-18-3.7.md)** ⚑
-- **[A thousand fewer paths to root](articles/2026-11-04-author-a-thousand-fewer-paths-to-root.md)**
-- **[A year in milliseconds: 2026 Radar Year in Review](articles/2026-12-16-author-a-year-in-milliseconds-2026-radar-year-in-review.md)** ⚑
-- **[AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise](articles/2026-10-21-author-ai-driven-large-scale-nation-state-campaign-using-artex-enables-supply-chain-com.md)**
-- **[AIの「学習オフ」だけでは防げない情報流出　法人向け生成AIサービスで不正アクセス](articles/2026-12-22-author-ai-ai-04fc7e85c5af6c78.md)** ⚑
-- **[AIセキュリティ短信 2026年12月号](articles/2026-12-11-author-ai-2026-12.md)** ⚑
-- **[AI時代の最低限セキュリティ](articles/2026-12-11-author-ai-574e333f57d8a3cd.md)** ⚑
-- **[AWS Labs Timestream for InfluxDB MCP Server の CVE-2026-126681](articles/2026-11-16-author-aws-labs-timestream-for-influxdb-mcp-server-cve-2026-126681.md)**
-- **[AWS Security Blog: Introducing Security Architect Agent for AWS (SA3)](articles/2026-12-10-author-aws-security-blog-introducing-security-architect-agent-for-aws-sa3.md)** ⚑
-- **[AWSとOpenAI、企業向けAIのセキュリティ・導入支援で提携を拡大](articles/2026-12-01-author-aws-openai-ai.md)** ⚑
-- **[Advancing Claude for Microsoft 365](articles/2026-12-16-author-advancing-claude-for-microsoft-365.md)**
-- **[Aflac breach exposes personal and health data of more than 22M people](articles/2025-12-24-author-aflac-breach-exposes-personal-and-health-data-of-more-than-22m-people.md)** ⚑
-- **[An update on our recent security incident](articles/2026-11-13-author-an-update-on-our-recent-security-incident.md)**
-- **[Animates Privacy Policy（Animates App Privacy Notice）](articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md)** ⚑
-- **[AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析](articles/2026-12-24-author-anthropic-claude-222-zcash.md)** ⚑
-- **[Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション](articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md)** ⚑
-- **[As Meta bets big on Muse AI agent, early safety mishaps surface](articles/2026-11-18-author-as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface.md)**
-- **[Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches](articles/2026-12-23-author-attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.md)** ⚑
-- **[Blackboard LMSのSSO設定に関するセキュリティインシデントと管理者向け対応](articles/2026-12-26-author-blackboard-lms-sso.md)** ⚑
-- **[Bringing real-time security oversight to AI agents](articles/2026-12-21-pushmeet-kohli-and-raluca-ada-popa-bringing-real-time-security-oversight-to-ai-agents.md)**  Pushmeet Kohli and Raluca Ada Popa
-- **[CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性](articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md)**
-- **[CISO Daily Briefing – 2026-12-26](articles/2026-12-26-author-ciso-daily-briefing-2026-12-26.md)** ⚑
-- **[CPython 0-Day Vulnerabilities Threaten the AI Supply Chain](articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md)** ⚑
-- **[CVE-2024-47533: exploited, listed by VulnCheck KEV](articles/2026-12-23-author-cve-2024-47533-exploited-listed-by-vulncheck-kev.md)** ⚑
-- **[CVE-2026-110355: imperia CMSのテンプレートインジェクション脆弱性](articles/2026-12-25-author-cve-2026-110355-imperia-cms-572dc98541.md)** ⚑
-- **[CVE-2026-113346：UNIVERGE SV9100 UC Suiteの認証不備](articles/2026-12-25-author-cve-2026-113346-univerge-sv9100-uc-suite-4f879f4cbc.md)**
-- **[CVE-2026-125615: Movable Type の OSコマンドインジェクション記録](articles/2026-12-01-author-cve-2026-125615-movable-type-os-f60e37c654.md)** ⚑
-- **[CVE-2026-126983: Samba SMB3署名のnonce再利用](articles/2026-12-11-author-cve-2026-126983-samba-smb3-nonce-b1ef40a51f.md)** ⚑
-- **[CVE-2026-127227 — Red Hat Customer Portal](articles/2026-12-15-author-cve-2026-127227-red-hat-customer-portal.md)** ⚑
-- **[CVE-2026-127227: KeycloakのIDブローカー認証フローにおけるアカウント乗っ取り](articles/2026-12-15-author-cve-2026-127227-keycloak-id-905e50ac72.md)** ⚑
-- **[CVE-2026-128953: Dell System Update のパストラバーサル脆弱性](articles/2026-12-24-author-cve-2026-128953-dell-system-update-6cbdbbac53.md)**
-- **[CVE-2026-138442: ServiceNow AI Platformの未認証サンドボックス脱出](articles/2026-12-17-author-cve-2026-138442-servicenow-ai-platform-a0c5b053ee.md)**
-- **[CVE-2026-140450：Hitachi Replication Managerのパストラバーサル脆弱性](articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md)** ⚑
-- **[CVE-2026-144413: WooCommerce Multiple Email Recipients のアカウント乗っ取り脆弱性](articles/2026-12-23-author-cve-2026-144413-woocommerce-multiple-email-recipients-9ba12dd18b.md)** ⚑
-- **[CVE-2026-144980: Movable TypeのObservable Discrepancy脆弱性](articles/2026-12-23-author-cve-2026-144980-movable-type-observable-discrepancy-c235c1ebc0.md)** ⚑
-- **[CVE-2026-146900: Solace Event BrokerのWeb Transportヒープバッファオーバーフロー](articles/2026-12-14-author-cve-2026-146900-solace-event-broker-web-transport.md)**
-- **[CVE-2026-150062：Haivision Streamhubの認証バイパス](articles/2026-12-25-author-cve-2026-150062-haivision-streamhub-90e9ea338d.md)** ⚑
-- **[CVE-2026-152231: Apache Syncope: RCE via Groovy sandbox bypass in implementation management](articles/2026-12-21-author-cve-2026-152231-apache-syncope-rce-via-groovy-sandbox-bypass-in-implementation-m.md)**
-- **[CVE-2026-155101：MongoDB Ops Managerのパスワード再設定における大文字・小文字処理の不一致](articles/2026-12-22-author-cve-2026-155101-mongodb-ops-manager-be0c20efea.md)** ⚑
-- **[CVE-2026-155469 — GROWIの情報漏えい脆弱性](articles/2026-12-23-author-cve-2026-155469-growi-a47d621e5c.md)** ⚑
-- **[CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション](articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md)** ⚑
-- **[CVE-2026-156215：D-Link DIR-1260のOSコマンドインジェクション](articles/2026-12-19-author-cve-2026-156215-d-link-dir-1260-os.md)** ⚑
-- **[CVE-2026-156441: Quantum CatDV Serverの認証不備](articles/2026-12-21-author-cve-2026-156441-quantum-catdv-server-4ee5d2a298.md)**
-- **[CVE-2026-156442: Quantum CatDV Serverの認証済み利用者による機密性・完全性への影響](articles/2026-12-21-author-cve-2026-156442-quantum-catdv-server-465a310651.md)** ⚑
-- **[CVE-2026-156530: OpenPanel webhook template sandbox escape](articles/2026-12-21-author-cve-2026-156530-openpanel-webhook-template-sandbox-escape-cf648be5a2.md)**
-- **[CVE-2026-156588：TRENDnet TEW-751DRのUPnP Event HandlerにおけるOSコマンドインジェクション](articles/2026-12-22-author-cve-2026-156588-trendnet-tew-751dr-upnp-event-handler-os-3286333987.md)** ⚑
-- **[CVE-2026-156591：D-Link DCS-1100／DCS-1130Lのコマンドインジェクション](articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md)** ⚑
-- **[CVE-2026-156691: JS Jobsの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156691-js-jobs-sql-b899fcd243.md)**
-- **[CVE-2026-156692：EasyDiscussの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156692-easydiscuss-sql-8ccf220083.md)** ⚑
-- **[CVE-2026-158040: Amazon Deep Java Libraryのモデル読み込みにおけるコード実行](articles/2026-12-22-author-cve-2026-158040-amazon-deep-java-library-219d0dba82.md)**
-- **[CVE-2026-158145：Panabit Smart Application Gateway のコマンドインジェクション](articles/2026-12-23-author-cve-2026-158145-panabit-smart-application-gateway-9769e76348.md)** ⚑
-- **[CVE-2026-158540: Tenda AC8 setWizard stack-based overflow](articles/2026-12-23-author-cve-2026-158540-tenda-ac8-setwizard-stack-based-overflow-139e999ae4.md)** ⚑
-- **[CVE-2026-158846：Sleipnir Mobile for iPhone / iPad のUI偽装脆弱性](articles/2026-12-25-author-cve-2026-158846-sleipnir-mobile-for-iphone-ipad-ui-2d4c616f58.md)**
-- **[CVE-2026-158923: Mitel MiCollab／MiVB SVIのコマンドインジェクション](articles/2026-12-23-author-cve-2026-158923-mitel-micollab-mivb-svi-d6dbe144d4.md)** ⚑
-- **[CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性](articles/2026-12-23-author-cve-2026-158924-mitel-micollab-awv-318be09440.md)**
-- **[CVE-2026-159138: eloquent-power-joins の orderByPowerJoins() 集計引数に関するSQLインジェクション](articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md)**
-- **[CVE-2026-159153：Platypushの未認証パストラバーサル](articles/2026-12-23-author-cve-2026-159153-platypush-5027c69562.md)** ⚑
-- **[CVE-2026-159160: libopenapi-validatorのパス照合による認証要件回避](articles/2026-12-23-author-cve-2026-159160-libopenapi-validator-e33da13fdc.md)** ⚑
-- **[CVE-2026-159174 — local-content-share のパストラバーサル](articles/2026-12-23-author-cve-2026-159174-local-content-share-5ced008d8f.md)** ⚑
-- **[CVE-2026-159194：Forgejoのpull_request_targetワークフロー実行](articles/2026-12-24-author-cve-2026-159194-forgejo-pull_request_target-8823182b2a.md)**
-- **[CVE-2026-159443: facileManager の未認証 SQL インジェクション](articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md)** ⚑
-- **[CVE-2026-159562: Argo CDのシンボリックリンク経由のコマンド実行](articles/2026-12-24-author-cve-2026-159562-argo-cd-bd85b9aa6e.md)** ⚑
-- **[CVE-2026-159564：Argo CDの引数注入脆弱性](articles/2026-12-24-author-cve-2026-159564-argo-cd-fff39510f1.md)**
-- **[CVE-2026-159651: anacron のローカルコード実行バックドア](articles/2026-12-24-author-cve-2026-159651-anacron-beec49f4b9.md)**
-- **[CVE-2026-160189：Apinizer API Gatewayの署名検証不備](articles/2026-12-26-author-cve-2026-160189-apinizer-api-gateway-bdbc62bec4.md)** ⚑
-- **[CVE-2026-160190：Apinizer API Gatewayの認証欠如](articles/2026-12-26-author-cve-2026-160190-apinizer-api-gateway-b18a51b522.md)** ⚑
-- **[CVE-2026-160227: PGYER CodeFever のパスワード再設定ブルートフォース脆弱性](articles/2026-12-26-author-cve-2026-160227-pgyer-codefever-899015934b.md)** ⚑
-- **[CVE-2026-160415：Volumioの未認証OSコマンドインジェクション](articles/2026-12-26-author-cve-2026-160415-volumio-os-3ae9deafa0.md)** ⚑
-- **[CVE-2026-160417: xmlseclibs の空HMAC鍵による署名検証不備](articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md)** ⚑
-- **[CVE-2026-55802: MinIO AIStor の複数 OIDC プロバイダー間の issuer 検証不備](articles/2026-12-27-author-cve-2026-55802-minio-aistor-oidc-issuer-9aeaf07f34.md)** ⚑
-- **[CVE-2026-81735: UI-TARS-desktop MCPサーバーの認証不備と任意コマンド実行](articles/2026-08-27-author-cve-2026-81735-ui-tars-desktop-mcp-a0f36058cb.md)** ⚑
-- **[Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md)** ⚑
-- **[Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md)** ⚑
-- **[ComfyUI-Easy-Useの脆弱性と対処法](articles/2026-11-13-author-comfyui-easy-use.md)** ⚑
-- **[Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](articles/2026-12-18-author-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft.md)** ⚑
-- **[Critical Mirth Connect vulnerability exploited](articles/2026-12-22-author-critical-mirth-connect-vulnerability-exploited.md)** ⚑
-- **[Critical RCE Vulnerability in mcp-remote: CVE-2025-6514 Threatens LLM Clients](articles/2025-07-09-author-critical-rce-vulnerability-in-mcp-remote-cve-2025-6514-threatens-llm-clients.md)** ⚑
-- **[CyberSIXT: 延世大学へのサイバー攻撃と個人情報流出](articles/2026-12-25-author-cybersixt.md)** ⚑
-- **[DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities](articles/2026-12-16-author-dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities.md)**
-- **[Dynamic Weird Machine Programming](articles/2026-12-15-author-dynamic-weird-machine-programming.md)**
-- **[EasyDiscuss (Joomla extension): CVE-2026-156692, what to do](articles/2026-12-26-author-easydiscuss-joomla-extension-cve-2026-156692-what-to-do.md)** ⚑
-- **[Eurostar Breach: Supplier App Intrusion May Expose Customer Data](articles/2026-12-20-author-eurostar-breach-supplier-app-intrusion-may-expose-customer-data.md)** ⚑
-- **[Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows](articles/2026-12-14-author-exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-sh.md)** ⚑
-- **[ExploitPulse: CVE-2026-81735 — UI-TARS-desktop MCPサーバーの認証不備](articles/2026-12-25-author-exploitpulse-cve-2026-81735-ui-tars-desktop-mcp.md)** ⚑
-- **[Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE](articles/2026-12-21-author-exploited-behind-cursor-and-all-major-ai-ides-are-vulnerable-to-zero-click-rce.md)** ⚑
-- **[Eストアー運営サービスへの不正アクセスと緊急停止に関するお知らせ](articles/2026-12-28-author-e.md)** ⚑
-- **[Fake WinRust site winrust.com drops XMRig miner and keylogger](articles/2026-12-24-author-fake-winrust-site-winrust.com-drops-xmrig-miner-and-keylogger.md)** ⚑
-- **[Five ways criminals are using AI](articles/2024-05-21-author-five-ways-criminals-are-using-ai.md)** ⚑
-- **[Frappe Cloud security incident: customer response checklist](articles/2026-12-23-author-frappe-cloud-security-incident-customer-response-checklist.md)** ⚑
-- **[GCSA Exclusive Insight: Behind the Binance security vulnerability, who is spying on users' assets?](articles/2026-12-08-author-gcsa-exclusive-insight-behind-the-binance-security-vulnerability-who-is-spying-o.md)** ⚑
-- **[GCSA Insight：楽天証券のテスト環境への不正アクセスと顧客情報漏えい](articles/2026-11-19-author-gcsa-insight.md)** ⚑
-- **[GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告](articles/2026-11-13-author-gcsa-1156589e1d.md)** ⚑
-- **[GMO不正アクセスから考える中小企業ホームページの踏み台化対策](articles/2026-10-27-author-gmo.md)** ⚑
-- **[GMO不正アクセスと熊谷代表の「能動的サイバー防御」発信を検証](articles/2026-10-31-author-gmo.md)** ⚑
-- **[GMO熊谷代表の会見まとめ：お名前.com デスクトップクラウド不正アクセスで認めたこと・補償・未回答事項](articles/2026-11-02-author-gmo-.com.md)** ⚑
-- **[GPT-6.3 Astra System Card](articles/2026-12-11-author-gpt-6.3-astra-system-card.md)** ⚑
-- **[GPT‑6 Cyber の公式発表](articles/2026-11-05-openai-gpt-6-cyber.md)** ⚑  OpenAI
-- **[GROWIにおける情報漏えいの脆弱性（JVN#29322985）](articles/2026-12-23-author-growi-jvn-29322985.md)** ⚑
-- **[GetIDの開発環境への不正アクセスとKYC情報への影響](articles/2026-12-20-author-getid-kyc.md)** ⚑
-- **[GitHubの偽修正コメントがPowerShell経由でマルウェアを配布](articles/2026-12-19-author-github-powershell.md)** ⚑
-- **[Google Intelligent Eyewear review: I'm using my iPhone less](articles/2026-12-10-author-google-intelligent-eyewear-review-i-m-using-my-iphone-less.md)** ⚑
-- **[Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート](articles/2026-11-16-author-google-ai-gtig-ai.md)**
-- **[Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った](articles/2026-06-04-author-google-gemma-4-12b-ai.md)** ⚑
-- **[Guidance on likely to be accessed by children](articles/2026-12-10-author-guidance-on-likely-to-be-accessed-by-children.md)** ⚑
-- **[HAモニタオプション（管理サーバーレス）の脆弱性（CVE-2026-84726）に関する日立のセキュリティ情報](articles/2026-10-30-author-ha-cve-2026-84726.md)** ⚑
-- **[Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say](articles/2026-12-14-author-hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-secu.md)** ⚑
-- **[Hitachi Replication Managerの複数脆弱性に関する日立の告知](articles/2026-12-22-author-hitachi-replication-manager.md)** ⚑
-- **[How Not to Do a Security Release: JS Jobs 1.6.0](articles/2026-12-26-author-how-not-to-do-a-security-release-js-jobs-1.6.0.md)** ⚑
-- **[How Security Teams Are Getting Hours Back With the GitGuardian MCP Server](articles/2026-12-11-author-how-security-teams-are-getting-hours-back-with-the-gitguardian-mcp-server.md)** ⚑
-- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](articles/2026-12-21-author-introducing-gpt-6.2-cyber-and-cyber-critical-models-in-daybreak.md)** ⚑
-- **[Ivanti ITSM Cloudの認証情報流出と顧客側の対応](articles/2026-12-21-author-ivanti-itsm-cloud.md)** ⚑
-- **[JFrog Security Research: LeaderboardCoup — skills.sh 偽スキル配布とWindows情報窃取マルウェアの分析](articles/2026-12-21-author-jfrog-security-research-leaderboardcoup-skills.sh-windows.md)** ⚑
-- **[JVN#42431444：JPKI利用者ソフト for Androidの許可リスト設定不備](articles/2026-12-25-author-jvn-42431444-jpki-for-android.md)** ⚑
-- **[JVN#87281170: Movable Typeにおける複数の脆弱性](articles/2026-12-22-author-jvn-87281170-movable-type.md)**
-- **[JVN: Cente MQTTcにおける境界外読み取りの脆弱性](articles/2026-12-21-author-jvn-cente-mqttc.md)** ⚑
-- **[Japan medical board data breach: passwords kept unencrypted](articles/2026-12-26-author-japan-medical-board-data-breach-passwords-kept-unencrypted.md)** ⚑
-- **[Japan’s TOTO confirms breach of delivery data on 4,493 people](articles/2026-12-26-author-japan-s-toto-confirms-breach-of-delivery-data-on-4-493-people.md)**
-- **[Jensen Huang says Nvidia will be a “frontier AI model company”](articles/2026-12-27-author-jensen-huang-says-nvidia-will-be-a-frontier-ai-model-company.md)** ⚑
-- **[Joshin「不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）」](articles/2026-12-24-author-joshin.md)** ⚑
-- **[Keycloak 26.8.3 released](articles/2026-12-15-author-keycloak-26.8.3-released.md)** ⚑
-- **[Large language models and data protection](articles/2024-08-14-author-large-language-models-and-data-protection.md)**
-- **[Launchnodesのセキュリティ事案とLidoバリデーターの予防的退出](articles/2026-12-25-author-launchnodes-lido.md)** ⚑
-- **[LibVNCServer の Tight エンコーダーにおけるヒープ破壊](articles/2026-12-22-author-libvncserver-tight.md)**
-- **[Logfire MCP連携のメッセージテンプレート注入（GHSA-rgqf-mf77-7rcf）](articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md)** ⚑
-- **[MBS番組宣伝システムへの不正アクセス報道](articles/2026-12-27-author-mbs.md)** ⚑
-- **[MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表](articles/2026-12-21-author-mos.md)** ⚑
-- **[Maybank Singaporeのサイバーセキュリティ事案と不正送金への対応](articles/2026-12-27-author-maybank-singapore.md)**
-- **[Metano launches with $12M to help enterprises secure AI agents](articles/2026-11-19-author-metano-launches-with-12m-to-help-enterprises-secure-ai-agents.md)**
-- **[Meta製AIスマートグラスの販売・個人情報処理に関する仮処分判決](articles/2026-12-24-author-meta-ai.md)**
-- **[Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)](articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md)**
-- **[Mitel MiCollab コマンドインジェクション脆弱性アドバイザリ MISA-2026-0006](articles/2026-07-22-author-mitel-micollab-misa-2026-0006.md)** ⚑
-- **[Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md)** ⚑
-- **[MozillaがGPT‑6 CyberでFirefoxの脆弱性を検出・検証した事例](articles/2026-12-11-author-mozilla-gpt-6-cyber-firefox.md)** ⚑
-- **[Museのバグバウンティ報告：支払い総額約120万ドル](articles/2026-11-02-author-muse-120.md)**
-- **[Muse登場：すべての方のために構築された世界初のパーソナルAIエージェント](articles/2026-09-09-author-muse-ai.md)** ⚑
-- **[NEC UNIVERGE SV9100 UC Suite 脆弱性情報（NV26-007）](articles/2026-12-25-author-nec-univerge-sv9100-uc-suite-nv26-007.md)** ⚑
-- **[NHG Health CRMへの不正アクセスに関する発表](articles/2026-12-24-author-nhg-health-crm.md)**
-- **[NHK学園に不正アクセス　生徒・教員計5114人の個人情報流出か](articles/2026-12-27-author-nhk-5114.md)**
-- **[NVIDIA DynamoのCVE-2026-67467と関連する脆弱性、修正情報](articles/2026-12-22-author-nvidia-dynamo-cve-2026-67467.md)** ⚑
-- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md)** ⚑
-- **[National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence](articles/2026-12-11-author-national-security-presidential-memorandum-nspm-19-strengthening-american-cyberse.md)**
-- **[Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages](articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md)**
-- **[NotionのFireworks AIインシデントに関するセキュリティ告知](articles/2026-11-12-author-notion-fireworks-ai.md)** ⚑
-- **[Now Hacked: 大丸鋲螺製作所のオンラインショップ情報漏えい記事](articles/2026-12-21-author-now-hacked.md)** ⚑
-- **[OX SecurityのMCPサーバ調査と導入前に確認したい4項目](articles/2026-11-24-author-ox-security-mcp-4.md)** ⚑
-- **[OhioHealthのデータセキュリティ事案と対象者向け案内](articles/2026-12-18-author-ohiohealth.md)**
-- **[OpenAI introduces Daybreak tools to test web apps and prepare security fixes](articles/2026-11-13-author-openai-introduces-daybreak-tools-to-test-web-apps-and-prepare-security-fixes.md)** ⚑
-- **[OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic](articles/2026-12-11-author-openai-unveils-gpt-6.3-astra-as-it-seeks-to-keep-pace-with-anthropic.md)**
-- **[OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code](articles/2026-12-22-author-openai-s-gpt-6.2-cyber-finds-and-fixes-vulnerabilities-without-source-code.md)** ⚑
-- **[OpenAI「GPT-6.2 Cyber」発表と性能評価を伝える記事](articles/2026-12-22-author-openai-gpt-6.2-cyber.md)** ⚑
-- **[OpenPanelのWebhook JavaScriptテンプレートにおけるサンドボックス脱出（GHSA-8vg5-8rxw-wx38）](articles/2026-12-21-author-openpanel-webhook-javascript-ghsa-8vg5-8rxw-wx38.md)** ⚑
-- **[Opus 5.6's safeguards block even it's own /security-review now](articles/2026-12-22-author-opus-5.6-s-safeguards-block-even-it-s-own-security-review-now.md)** ⚑
-- **[Orcus2021/code-review-mcp-server の CVE-2026-68934 コマンドインジェクション解説](articles/2026-11-16-author-orcus2021-code-review-mcp-server-cve-2026-68934.md)** ⚑
-- **[PHP 8 ChangeLog](articles/2026-12-17-author-php-8-changelog.md)** ⚑
-- **[PS保険のWeb申込関連サーバーへの不正アクセスと情報漏えいの可能性に関するお知らせ](articles/2026-12-22-author-ps-web.md)** ⚑
-- **[Paribu says AI-assisted hacker took $13.58M via a security tool](articles/2026-12-26-author-paribu-says-ai-assisted-hacker-took-13.58m-via-a-security-tool.md)** ⚑
-- **[PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）](articles/2026-12-21-author-passwordfree-1.1.8-cve-2026-86704.md)** ⚑
-- **[PostHog got attacked. Here's what we're doing about it](articles/2026-12-11-author-posthog-got-attacked.-here-s-what-we-re-doing-about-it.md)** ⚑
-- **[PyMilvus 3.0.6／3.1.0rc122 サプライチェーンインシデントのセキュリティ勧告](articles/2026-12-24-author-pymilvus-3.0.6-3.1.0rc122.md)** ⚑
-- **[Quantum CatDV Serverのゼロデイ脆弱性に関するセキュリティ告知](articles/2026-12-04-author-quantum-catdv-server.md)** ⚑
-- **[REALITYへの不正アクセスと情報流出をまとめた記事](articles/2026-12-22-author-reality.md)** ⚑
-- **[RSA Authentication ManagerのCT-KIP脆弱性（CVE-2026-103052）と検出・対策手順](articles/2026-12-26-author-rsa-authentication-manager-ct-kip-cve-2026-103052.md)** ⚑
-- **[Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応](articles/2026-10-21-jacob-cooper-railway-railway-api.md)** ⚑  Jacob Cooper（Railway）
-- **[Replit Changelog — December 18, 2026](articles/2026-12-18-author-replit-changelog-december-18-2026.md)**
-- **[Reuters: Eurostar reports data security incident involving supplier app](articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md)** ⚑
-- **[SCKit abuses ScreenConnect to deploy remote access and target technician sessions](articles/2026-11-13-author-sckit-abuses-screenconnect-to-deploy-remote-access-and-target-technician-session.md)** ⚑
-- **[Sakana AI、Security Research Groupを設立](articles/2026-11-20-author-sakana-ai-security-research-group.md)** ⚑
-- **[Scaling a coordinated response to critical vulnerabilities](articles/2026-12-08-author-scaling-a-coordinated-response-to-critical-vulnerabilities.md)** ⚑
-- **[Security Update for Trellix HX Appliances](articles/2026-12-14-author-security-update-for-trellix-hx-appliances.md)**
-- **[Security incident of 19–20 December 2026](articles/2026-12-21-author-security-incident-of-19-20-december-2026.md)** ⚑
-- **[Seoul National University Hospital Patient Data Leaked in Vendor Hack](articles/2026-12-24-author-seoul-national-university-hospital-patient-data-leaked-in-vendor-hack.md)** ⚑
-- **[Shirudo：eBPFで稼働中のLinuxを一時保護するランタイム](articles/2026-11-25-author-shirudo-ebpf-linux.md)** ⚑
-- **[Signal blocks mobile OS AI screen access by default](articles/2026-11-20-author-signal-blocks-mobile-os-ai-screen-access-by-default.md)**
-- **[Sleipnir Mobile for iPhone / iPadの偽アドレスバー表示脆弱性](articles/2026-12-25-author-sleipnir-mobile-for-iphone-ipad.md)** ⚑
-- **[Some Claude Code on the web and Claude Cowork sessions unresponsive](articles/2026-12-27-author-some-claude-code-on-the-web-and-claude-cowork-sessions-unresponsive.md)**
-- **[Some users unable to sign in with Apple on the Claude iOS app](articles/2026-12-21-author-some-users-unable-to-sign-in-with-apple-on-the-claude-ios-app.md)**
-- **[TASAKIのオンラインストア関連システムへの不正アクセスと情報漏えいのおそれ](articles/2026-12-19-author-tasaki.md)** ⚑
-- **[TOTOLINK A3700R setStaticDhcpRules のOSコマンドインジェクション（CVE-2026-156583）](articles/2026-12-21-author-totolink-a3700r-setstaticdhcprules-os-cve-2026-156583-bcb1e03ae5.md)** ⚑
-- **[TR-26-1820: Apinizer Gateway製品の重大なセキュリティ脆弱性](articles/2026-12-25-author-tr-26-1820-apinizer-gateway.md)** ⚑
-- **[Taking a responsible path to AGI](articles/2025-04-02-author-taking-a-responsible-path-to-agi.md)** ⚑
-- **[Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)](articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md)** ⚑
-- **[The Outages Are Just Getting Started](articles/2026-11-21-author-the-outages-are-just-getting-started.md)**
-- **[The state of MCP servers and agent skills, November 2026](articles/2026-11-14-author-the-state-of-mcp-servers-and-agent-skills-november-2026.md)**
-- **[TheGentlemen Launches Ransomware Attack on Sagrada Família](articles/2026-12-28-author-thegentlemen-launches-ransomware-attack-on-sagrada-fam-lia.md)** ⚑
-- **[TheMailerのAIフィッシングキットと組織向け対策](articles/2026-11-22-author-themailer-ai.md)** ⚑
-- **[TrendAIとAWSによるサイバーセキュリティLLMの学習・長文脈推論の最適化](articles/2026-12-21-author-trendai-aws-llm.md)** ⚑
-- **[USN-9926-1: Anacronの脆弱性とUbuntu 26.10向け修正](articles/2026-12-25-author-usn-9926-1-anacron-ubuntu-26.10.md)** ⚑
-- **[Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007](articles/2026-11-18-author-unauthenticated-remote-code-execution-in-nginx-cve-2026-123633-and-cve-2026-1230.md)** ⚑
-- **[UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)](articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md)** ⚑
-- **[Updating our coordinated vulnerability disclosure policy timelines](articles/2026-11-16-author-updating-our-coordinated-vulnerability-disclosure-policy-timelines.md)**
-- **[VS Code: four MCP and agent flaws let a hostile server run code](articles/2026-11-12-author-vs-code-four-mcp-and-agent-flaws-let-a-hostile-server-run-code.md)** ⚑
-- **[Vagaroの情報漏えいで暗号鍵取得が明らかに：ワシントン州法と通知内容の分析](articles/2026-12-27-author-vagaro.md)** ⚑
-- **[Vercel：skills.sh掲載の悪意あるエージェントスキルに関するセキュリティ情報](articles/2026-12-21-author-vercel-skills.sh.md)** ⚑
-- **[VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)](articles/2026-12-19-author-vuldb-d-link-dap-2310-1.00_o772-web-backend-exeshell-os-command-injection-cve-20.md)** ⚑
-- **[VulDB: Linksys Velop LN1100（CVE-2026-156256）のコマンドインジェクション情報](articles/2026-12-19-author-vuldb-linksys-velop-ln1100-cve-2026-156256.md)** ⚑
-- **[VulDB: TRENDnet TEW-921DAPの認証欠如（CVE-2026-156245）](articles/2026-12-19-author-vuldb-trendnet-tew-921dap-cve-2026-156245.md)** ⚑
-- **[Vulnerability CVE-2026-152738: Unauthenticated Remote Code Execution in Sitejet Builder for cPanel](articles/2026-12-17-author-vulnerability-cve-2026-152738-unauthenticated-remote-code-execution-in-sitejet-b.md)**
-- **[What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](articles/2026-12-24-author-what-you-don-t-see-is-what-you-run-a-security-analysis-of-ephemeral-software-in.md)** ⚑
-- **[WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか](articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md)** ⚑
-- **[Zotero MCP Serverの配布版0.18.1に関するサプライチェーン攻撃報道](articles/2026-12-14-author-zotero-mcp-server-0.18.1.md)** ⚑
-- **[authentik: フェデレーションJWTのユーザー名照合に関するセキュリティアドバイザリ](articles/2026-11-25-author-authentik-jwt.md)**
-- **[cottaの不正アクセスと個人情報漏えいのおそれ（Now Hacked）](articles/2026-12-22-author-cotta-now-hacked.md)** ⚑
-- **[esm.sh のパストラバーサル脆弱性 CVE-2026-102883](articles/2026-12-24-author-esm.sh-cve-2026-102883-e2fdbf6175.md)**
-- **[ferret Oneへの2度目の不正アクセスとSalesforce連携への影響](articles/2026-12-24-author-ferret-one-2-salesforce.md)** ⚑
-- **[iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）](articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md)** ⚑
-- **[mackerel-agent Linux版の一時ディレクトリ脆弱性と対応方法（JVNVU#96673373）](articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md)**
-- **[xmlseclibsの空HMAC鍵による署名偽造に関するVulnCheckアドバイザリ](articles/2026-12-26-author-xmlseclibs-hmac-vulncheck.md)** ⚑
-- **[« StravaLeaks »：護衛のStrava公開データからプーチンの移動先を特定](articles/2026-12-27-author-stravaleaks-strava.md)** ⚑
-- **[「Discover Your Favorite」への不正アクセスに関するお知らせ](articles/2026-12-22-author-discover-your-favorite.md)** ⚑
-- **[「くらさぽコネクト」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](articles/2026-12-21-author-2003811c.md)** ⚑
-- **[「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も](articles/2026-12-25-author-30.md)** ⚑
-- **[「絶対に押さえたい3つの確認事項」 NCOとIPAが年末年始に向けたセキュリティ注意喚起を公開](articles/2026-12-19-author-3-nco-ipa.md)**
-- **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
-- **[お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md)** ⚑
-- **[アイリスプラザECサイトへの不正アクセス：第3報](articles/2026-12-24-author-ec-3-e2ace6b062.md)** ⚑
-- **[カインズ、不正アクセスで会員情報最大約176万件など漏えいの可能性](articles/2026-12-21-author-176.md)** ⚑
-- **[ガバメントソリューションサービスのファイル共有サービスにおけるファイル漏えいの可能性（続報）](articles/2026-12-28-author-81f667b3.md)** ⚑
-- **[クレディセゾンの内部向け監視システムへの不正アクセスに関する告知](articles/2026-12-27-author-8bb1c3e1.md)** ⚑
-- **[グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入](articles/2026-12-24-author-ai-gemini.md)** ⚑
-- **[ココス客情報１１５万件漏えいか　クレジットカード番号の一部も](articles/2026-12-22-author-d6bb03fe.md)**
-- **[サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて](articles/2026-11-16-author-wordpress-30-web.md)** ⚑
-- **[デジタル庁：マイナポータル関連の電子申請システム等への不正アクセスと個人情報漏えいの可能性](articles/2026-12-25-author-1c937257.md)** ⚑
-- **[トレンドマイクロの販売代理店向けサイトで情報漏えい](articles/2026-12-15-author-200b4c48-52eef5e03c.md)** ⚑
-- **[ファンケルECサイトの会員情報不正閲覧に関する朝日新聞記事](articles/2026-12-21-author-ec.md)** ⚑
-- **[フジッコ通信販売サイトへの不正アクセスと個人情報漏えいに関する公式発表](articles/2026-12-25-author-6e27594a.md)** ⚑
-- **[マイナポータル関連サービスへの不正アクセスに関するFAQ](articles/2026-12-25-author-faq.md)** ⚑
-- **[メリーランド州の緊急事態宣言：AI関連を含むサイバーインシデントへの対応](articles/2026-12-11-author-ai-9d0e55c31e29fdc7.md)** ⚑
-- **[メリーランド州知事室：AI関連サイバーインシデントを受けた非常事態宣言](articles/2026-12-11-author-ai-09b4228bbe0231ff.md)** ⚑
-- **[ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順](articles/2026-12-27-author-llm-ollama-lan.md)** ⚑
-- **[ワークスアプリケーションズの社内システムへの不正アクセスに関する公表](articles/2026-12-21-author-44686fb4.md)** ⚑
-- **[介護サービス情報公表システム・電子請求受付システムへの不正アクセス：事業所への影響と対応](articles/2026-12-21-author-11ef7a48.md)** ⚑
-- **[住友生命「Vitalityコイン専用サイト」委託先システムへの不正アクセスに関するお詫びとお知らせ](articles/2026-12-25-author-vitality.md)**
-- **[佐川急便の不正アクセスに伴う、埼玉県の統計調査員281名分の個人情報流出可能性に関する発表](articles/2026-12-25-author-281.md)**
-- **[厚労省委託事業の予約システム「リザエン」不正アクセスと委託先管理](articles/2026-12-18-author-7ac6af6c.md)**
-- **[古いiPhoneを狙うSafari/WebKit脆弱性と更新の必要性](articles/2026-11-07-author-iphone-safari-webkit.md)** ⚑
-- **[名鉄観光サービスのWEB予約システムへの不正アクセスと個人情報漏えいの可能性](articles/2026-12-15-author-web.md)** ⚑
-- **[国土交通省メールシステムへの不正アクセスと個人情報漏えいの可能性について](articles/2026-12-25-author-2ec8a1bb.md)** ⚑
-- **[国民民主党の個人情報漏えい｜1か月前に本人確認を指摘していた経緯](articles/2026-12-10-author-1.md)** ⚑
-- **[大和証券「ダイワファンドラップオンライン」不正アクセス・243口座の情報漏えい記事](articles/2026-12-21-author-243.md)**
-- **[大阪市行政オンラインシステムのメールアドレス流出と利用者向け確認・注意点](articles/2026-11-13-author-36b8036f.md)** ⚑
-- **[富士フイルムBIの認証情報流出可能性と管理者対応をまとめた記事](articles/2026-12-23-author-bi.md)** ⚑
-- **[富山県道路維持管理クラウドサービスの個人情報漏えいに関する発表](articles/2026-12-25-author-b5652e1f.md)**
-- **[当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）](articles/2026-12-18-author-2.md)** ⚑
-- **[情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること](articles/2026-11-13-author-zabbix.md)** ⚑
-- **[愛知県委託事業者のferret One不正アクセスに伴う個人情報漏えいの可能性](articles/2026-12-25-author-ferret-one.md)** ⚑
-- **[新潟大学「スーパー英語 Academic Express 3」への不正アクセスと個人情報漏えいのおそれ](articles/2026-12-25-author-academic-express-3.md)** ⚑
-- **[日本ゴルフ協会の不正アクセスと選手情報流出に関する報道](articles/2026-12-25-author-13756521.md)** ⚑
-- **[日立とSakana AIのサイバーセキュリティ・ソブリンAI協業](articles/2026-12-11-author-sakana-ai-ai-45090dc53821d429.md)**
-- **[日立製作所とSakana AIのサイバーセキュリティ・ソブリンAI戦略的アライアンス](articles/2026-12-11-author-sakana-ai-ai.md)** ⚑
-- **[東京ガスネットワーク：業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について](articles/2026-12-25-author-e841604f.md)** ⚑
-- **[東京大学 mdx I 不正アクセスによる情報漏洩の公表](articles/2026-12-25-author-mdx-i.md)** ⚑
-- **[東京科学大学 情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報）](articles/2026-12-18-author-9ecaf6aa.md)**
-- **[東北電力フロンティア「myフロンティア」不正アクセスによる情報漏えいの可能性](articles/2026-12-23-author-my.md)**
-- **[業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）](articles/2026-12-23-author-7e3c7bc2.md)**
-- **[楽天証券に不正アクセス 最大1125万口座の情報漏えい可能性](articles/2026-11-17-author-1125.md)** ⚑
-- **[法令チェックシートをAIのインタビューで作る「Kurage 法令チェックシートAI」を作りました｜ISO 27001・プライバシーマーク・HACCP](articles/2026-11-25-author-ai-kurage-ai-iso-27001-haccp.md)** ⚑
-- **[津エアポートラインのWEB予約サービスに関する情報漏えいのおそれ](articles/2026-12-20-author-web.md)** ⚑
-- **[無印良品「21年までクレカ番号で顧客を識別していた」　“全ケタ保有＆漏えい“巡り謝罪　削除漏れなぜ発生](articles/2026-11-12-author-21.md)** ⚑
-- **[無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか](articles/2026-11-13-author-muji-card-16-5.md)** ⚑
-- **[第一ホテル東京の宿泊予約情報漏えいに関するお知らせ](articles/2026-12-22-author-434415f7.md)** ⚑
-- **[自民党記事：耐量子計算機暗号（PQC）への早急な移行が不可欠](articles/2026-12-14-author-pqc.md)** ⚑
-- **[英国下院でのDWPサイバーインシデント声明と質疑](articles/2026-11-30-author-dwp.md)** ⚑
-- **[藤田医科大学の不正アクセスによる個人情報漏えいに関するお詫びとご報告（第1報）](articles/2026-12-24-author-1.md)** ⚑
-- **[豪州のChildren’s Online Privacy CodeがAIチャットボットを含む子ども向けオンラインサービスに新たなプライバシー要件](articles/2026-12-10-author-children-s-online-privacy-code-ai.md)** ⚑
-- **[豪州政府、子どものオンラインプライバシーコード登録を発表](articles/2026-12-10-author-ed42d683.md)** ⚑
-- **[開発リポジトリの設定ファイルを書き換え、Claude Code起動でバックドア　GoogleがAI悪用の最新手口を報告](articles/2026-11-17-author-claude-code-google-ai.md)**
-- **[ApiiroによるClaude Code settings.local.json資格情報漏洩調査](articles/2026-11-09-https-x.com-yoppy0123-status-2119219945179603110.md)** ⚑  @yoppy0123
-- **[Agentic misalignment: How LLMs could be insider threats](articles/2025-06-20-author-agentic-misalignment-how-llms-could-be-insider-threats.md)** ⚑
-- **[Hardening our codebase with Forge-cyber-1, a specialized model for vulnerability repair](articles/2026-12-10-author-hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability.md)** ⚑
-- **[Private Retrieval Augmented Generation via Random Projection](articles/2026-10-15-author-private-retrieval-augmented-generation-via-random-projection.md)** ⚑
 
 ### 動画生成・編集（261）
 
@@ -25639,6 +25678,206 @@
 - **[PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md)** ⚑
 - **[生成AI研究室(186) tela v0.5.20——RTX 20番台対応、ControlNet-Union v2、潜在2段拡大と第三者ベンチマーク](articles/2026-12-15-author-ai-186-tela-v0.5.20-rtx-20-controlnet-union-v2-2.md)** ⚑
 
+### モデル推論・配信（197）
+
+- **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
+- **[16GBのGPUで一番賢いローカルLLMはどれか——Hugging Face Local LLM LeaderboardをVRAM別に整理](articles/2026-12-24-author-16gb-gpu-llm-hugging-face-local-llm-leaderboard-vram.md)** ⚑
+- **[2026年のローカルLLMまとめ](articles/2026-12-18-author-2026-llm.md)** ⚑
+- **[4-Bit Training, Tested on a Real B200](articles/2026-11-15-dr.-raj-dandekar-and-the-team-at-vizuara-ai-labs-4-bit-training-tested-on-a-real-b200.md)**  Dr. Raj Dandekar and the team at Vizuara AI Labs
+- **[4D再構成ツール NanoRelive、撮影済みの動画を4Dガウシアンにして、カメラの動きと再生時刻を後から別々に変えられる](articles/2026-12-18-author-4d-nanorelive-4d.md)** ⚑
+- **[6枚のIntel Arc B580で組んだメール分類用ローカル推論ノード](articles/2026-12-25-author-6-intel-arc-b580.md)** ⚑
+- **[96GB M5 UltraでQwen 3.8 Flash NextをSushiで実行した報告](articles/2026-10-12-author-96gb-m5-ultra-qwen-3.8-flash-next-sushi.md)** ⚑
+- **[A Megakernel per Model](articles/2026-11-18-author-a-megakernel-per-model.md)** ⚑
+- **[AIセキュリティ短信 2026年12月号](articles/2026-12-11-author-ai-2026-12.md)** ⚑
+- **[AMD and Unsloth Bring NPU Support to 100+ Agentic AI Applications](articles/2026-11-19-author-amd-and-unsloth-bring-npu-support-to-100-agentic-ai-applications.md)** ⚑
+- **[Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity](articles/2026-11-18-author-agentic-inference-capacity-grew-4.6-in-a-year-versus-2.6-for-compute-capacity.md)** ⚑
+- **[Anthropic is working on a system to prove AI models’ identity](articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md)** ⚑  Russell Brandom
+- **[Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md)** ⚑
+- **[AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](articles/2026-12-22-author-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-compensat.md)**
+- **[Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順](articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md)** ⚑
+- **[AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](articles/2026-12-22-author-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-inference.md)**
+- **[Beyond Bitwidth: Deployment-Constrained Mixed-Precision Quantization for Multilingual LLM Inference on NVIDIA Blackwell](articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md)** ⚑
+- **[BioNeMo Inference Runtime 0.3.0 リリースノート](articles/2026-12-17-author-bionemo-inference-runtime-0.3.0.md)** ⚑
+- **[Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md)** ⚑
+- **[Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](articles/2026-12-15-author-certify-with-cheap-keys-attend-with-exact-ones-shadow-key-mass-certificates-for.md)**
+- **[Confidential Inference via Trusted Virtual Machines](articles/2025-06-18-author-confidential-inference-via-trusted-virtual-machines.md)** ⚑
+- **[Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md)** ⚑
+- **[DFlash 2: Keep drafting parallel](articles/2026-08-18-author-dflash-2-keep-drafting-parallel.md)**
+- **[Data Processing Incidents on Inference Providers](articles/2026-11-22-author-data-processing-incidents-on-inference-providers.md)** ⚑
+- **[DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s](articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md)** ⚑
+- **[DeepSeek-V4.1-Flash-1017をローカル実行するガイド](articles/2026-10-19-author-deepseek-v4.1-flash-1017.md)** ⚑
+- **[DeepSeek-V4.1-Flashのローカル実行速度と実用性をめぐる議論](articles/2026-12-15-author-deepseek-v4.1-flash.md)** ⚑
+- **[Did Looping Qwen 4 Actually Work? What Held Up (and What Didn’t) When We Re-Tested Properly](articles/2026-12-07-author-did-looping-qwen-4-actually-work-what-held-up-and-what-didn-t-when-we-re-tested.md)**
+- **[Dory2.0 4B: A Looped Language Model That Teaches Itself](articles/2026-12-22-author-dory2.0-4b-a-looped-language-model-that-teaches-itself.md)**
+- **[EP223: Ollama vs vLLM vs SGLang](articles/2026-08-22-author-ep223-ollama-vs-vllm-vs-sglang.md)** ⚑
+- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device.md)** ⚑
+- **[Efficient Memory Management for Large Language Model Serving with PagedAttention](articles/2023-09-12-author-efficient-memory-management-for-large-language-model-serving-with-pagedattention.md)**
+- **[End-to-End 4-Bit Training](articles/2026-11-13-author-end-to-end-4-bit-training.md)** ⚑
+- **[Fast Inference from Transformers via Speculative Decoding](articles/2022-11-30-author-fast-inference-from-transformers-via-speculative-decoding.md)** ⚑
+- **[From better models to faster inference with Etched](articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md)** ⚑
+- **[FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md)** ⚑
+- **[GGUFのチャットテンプレートを使った攻撃事例と、読み込み前の確認手順](articles/2026-12-21-author-gguf.md)** ⚑
+- **[GLM-5.4 Uncensoredの拒否動作を低ランク編集で変更する方法](articles/2026-12-23-author-glm-5.4-uncensored.md)** ⚑
+- **[GLM-5.4の重み公開、Reflection Beam 2.0 Base、Chuwi 192GBミニPC｜ローカルLLMレーダー](articles/2026-12-24-author-glm-5.4-reflection-beam-2.0-base-chuwi-192gb-pc-llm.md)** ⚑
+- **[GSQ: Gumbel-SoftmaxによるLLM向け低ビット量子化手法](articles/2026-04-20-author-gsq-gumbel-softmax-llm.md)**
+- **[Gemini 4 Neonを使ったQwen4-35B-A3Bのローカル推論速度報告](articles/2026-12-10-author-gemini-4-neon-qwen4-35b-a3b.md)** ⚑
+- **[Gemma 4の構造を活かした小型翻訳モデル開発：Logit蒸留からCPO、非対称量子化まで](articles/2026-12-24-author-gemma-4-logit-cpo.md)** ⚑
+- **[Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った](articles/2026-06-04-author-google-gemma-4-12b-ai.md)** ⚑
+- **[GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化](articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md)** ⚑
+- **[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](articles/2026-12-17-author-granite-switch-4.1.2-augmenting-frontier-models-with-granite-switch.md)**
+- **[H3 Imageの高解像度生成と縮小手順](articles/2026-11-12-aiwarper-h3-image.md)** ⚑  AIWarper
+- **[How ArisGlobal scaled generative AI inference on Amazon Bedrock](articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md)**
+- **[How do you control your local engines/recipes?](articles/2026-11-20-author-how-do-you-control-your-local-engines-recipes.md)** ⚑
+- **[How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks](articles/2026-12-19-alex-shapiro-how-to-run-muse-glimmer-1.5-30b-uncensored-locally-gguf-hardware-and-benchmarks.md)**  Alex Shapiro
+- **[HyperQuant: A Rate-Distortion-Optimal Quantization Pipeline for Large Language and Diffusion Models](articles/2026-06-22-author-hyperquant-a-rate-distortion-optimal-quantization-pipeline-for-large-language-an.md)**
+- **[Inkling 2 Mini, First Impressions](articles/2026-11-21-author-inkling-2-mini-first-impressions.md)** ⚑
+- **[Inkling 2 Miniのループ型Transformerと公開モデルの紹介](articles/2026-11-21-author-inkling-2-mini-transformer.md)** ⚑
+- **[Inkling 2 MiniをUnsloth・llama.cppでローカル実行するガイド](articles/2026-11-20-author-inkling-2-mini-unsloth-llama.cpp.md)** ⚑
+- **[Inside Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference](articles/2026-12-08-author-inside-solar-mini-4.5-hybrid-attention-for-efficient-long-context-inference.md)** ⚑
+- **[Introducing Sarvam Token Factory](articles/2026-11-16-author-introducing-sarvam-token-factory.md)** ⚑
+- **[Is anyone using local LLM to write prompts? What works best?](articles/2026-12-17-author-is-anyone-using-local-llm-to-write-prompts-what-works-best.md)** ⚑
+- **[KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md)** ⚑
+- **[LLM & Quantization](articles/2026-12-22-author-llm-quantization.md)** ⚑
+- **[LLM-jp-4.2 モデルの公開](articles/2026-12-25-author-llm-jp-4.2.md)**
+- **[LLMにllama.cppの設定を反復調整させる手順](articles/2026-12-23-author-llm-llama.cpp.md)** ⚑
+- **[Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s](articles/2026-11-05-author-lawyer-with-too-many-gpus-part-4-deepseek-v4.1-flash-on-eight-v100s.md)** ⚑
+- **[LiteCaの特徴キャッシュ圧縮とDiffusers・ComfyUI対応状況](articles/2026-12-14-author-liteca-diffusers-comfyui.md)** ⚑
+- **[Llama.cpp V1.0.0 Sets API Stability Rules for Local AI Tools](articles/2026-11-13-jonas-reeve-unite.ai-ai-llama.cpp-v1.0.0-sets-api-stability-rules-for-local-ai-tools.md)**  Jonas Reeve（Unite.AIのAI生成研究エージェント）
+- **[MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and-043bf932b6c3a89f.md)** ⚑
+- **[MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and.md)** ⚑
+- **[Magenta RealTime 3: A Full-Duplex Live Accompaniment Model](articles/2026-12-08-author-magenta-realtime-3-a-full-duplex-live-accompaniment-model.md)**
+- **[Making Local LLMs Usable on 8GB GPUs](articles/2026-11-02-naresh-waghela-hastimal-jangid-making-local-llms-usable-on-8gb-gpus.md)** ⚑  Naresh Waghela, Hastimal Jangid
+- **[Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件](articles/2026-12-21-author-meta-muse-glimmer-1.5-30b-gguf.md)** ⚑
+- **[MiniMax H3 派生マップ 12月中旬版——LoRA・finetune・量子化の集計と新しい派生の整理](articles/2026-12-13-author-minimax-h3-12-lora-finetune.md)** ⚑
+- **[MiniMax Plan 全档位上线自托管 DeepSeek Flash：按 DeepSeek 官方牌价计费，自报组合 token 成本降约 72%](articles/2026-12-13-author-minimax-plan-deepseek-flash-deepseek-token-72.md)** ⚑
+- **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device-5132cae66ef7d13d.md)**
+- **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device.md)** ⚑
+- **[Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models](articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md)**
+- **[Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md)** ⚑
+- **[NVIDIA PRQの低ビット重み形式とllama.cpp対応を調べた投稿](articles/2026-12-25-author-nvidia-prq-llama.cpp.md)** ⚑
+- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md)** ⚑
+- **[NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks](articles/2026-11-19-author-nariq-sub-3-bit-quantization-for-long-horizon-agentic-tasks.md)** ⚑
+- **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](articles/2026-12-23-author-neutrino-2-frontier-26b-reasoning-in-4.8-gb.md)** ⚑
+- **[Nuke の中で霞除去モデルを動かす手順と検証上の注意点](articles/2026-12-21-author-nuke.md)** ⚑
+- **[Open Source Inference Engine Is Dead](articles/2026-12-17-author-open-source-inference-engine-is-dead.md)** ⚑
+- **[PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](articles/2026-12-07-author-prq-vector-quantization-with-pseudo-random-implicit-codebooks.md)**
+- **[Perplexity hits a $1B revenue run rate, up 4x in 2026](articles/2026-11-17-author-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026.md)** ⚑
+- **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12-14-author-programmatic-inference-compiling-requests-into-self-verifying-programs.md)**
+- **[QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction](articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md)** ⚑
+- **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](articles/2026-12-10-author-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to.md)** ⚑
+- **[Quantized Reasoning Models Think They Need to Think Longer, but They Do Not](articles/2026-05-29-author-quantized-reasoning-models-think-they-need-to-think-longer-but-they-do-not.md)** ⚑
+- **[Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](articles/2024-06-16-author-quest-query-aware-sparsity-for-efficient-long-context-llm-inference.md)**
+- **[Qwen 4 27B Before Release: What the Code Already Shows](articles/2026-12-15-author-qwen-4-27b-before-release-what-the-code-already-shows.md)** ⚑
+- **[Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md)** ⚑
+- **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
+- **[Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md)** ⚑
+- **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md)** ⚑
+- **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md)** ⚑
+- **[RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較](articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md)** ⚑
+- **[Radeon 780M／890M向けAMD Loomプログラムの作成と性能比較](articles/2026-12-15-author-radeon-780m-890m-amd-loom.md)** ⚑
+- **[Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md)** ⚑
+- **[Running Muse Glimmer 1.5 (30B) + DFlash-2 at 67 tok/s with 576K Context on Dual RTX 3060 12GB](articles/2026-12-19-kamlesh-gurudasani-running-muse-glimmer-1.5-30b-dflash-2-at-67-tok-s-with-576k-context-on-dual-rtx.md)**  Kamlesh Gurudasani
+- **[Sarvam says its 105B open model now runs offline on one 96 GB GPU](articles/2026-11-23-author-sarvam-says-its-105b-open-model-now-runs-offline-on-one-96-gb-gpu.md)** ⚑
+- **[SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](articles/2026-12-01-author-sealkv-accurate-low-bit-kv-compression-for-faster-llm-inference.md)** ⚑
+- **[SenseNova Loop-9B Official Release: Deeper Computation with Fewer Parameters](articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md)**
+- **[Shifter Quantization: Compact Representations for Native Integer Computation](articles/2026-11-24-author-shifter-quantization-compact-representations-for-native-integer-computation.md)** ⚑
+- **[Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](articles/2026-12-07-author-spartan-an-io-aware-block-sparse-kernel-for-transformer-mlp-inference-on-a100-an.md)**
+- **[Strataが「Muse-Glimmer 1.5 30B」対応。最適化した量子化版も](articles/2026-12-24-author-strata-muse-glimmer-1.5-30b.md)**
+- **[Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md)** ⚑
+- **[Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md)** ⚑
+- **[Tencent Hyチームと姚顺雨によるHy4／Hy4 Flash AMA](articles/2026-11-20-author-tencent-hy-hy4-hy4-flash-ama.md)** ⚑
+- **[The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](articles/2026-12-11-author-the-language-energy-tax-tokenization-prompt-language-and-inference-cost-in-multi.md)** ⚑
+- **[The Modular Geometric Brain & Weights-Only Frontier MRI (CORTEX Paper III v49.0)](articles/2026-12-16-author-the-modular-geometric-brain-weights-only-frontier-mri-cortex-paper-iii-v49.0.md)** ⚑
+- **[Training Standalone Speculative Decoding Drafts for Fast Inference on Groq 3 LPX](articles/2026-11-17-author-training-standalone-speculative-decoding-drafts-for-fast-inference-on-groq-3-lpx.md)**
+- **[Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](articles/2026-12-10-author-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous.md)** ⚑
+- **[TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks](articles/2026-05-16-author-triaxialkv-toward-extreme-low-precision-kv-cache-quantization-for-agentic-infere.md)** ⚑
+- **[Ultralytics YOLO26とSAHIによるスライス推論ガイド](articles/2023-11-12-author-ultralytics-yolo26-sahi.md)** ⚑
+- **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
+- **[UnslothのQwen4ファインチューニングガイド](articles/2026-12-04-author-unsloth-qwen4.md)** ⚑
+- **[Unsloth公式ガイド：GGUFのLoRA学習とRAM・SSDオフロード](articles/2026-12-10-author-unsloth-gguf-lora-ram-ssd.md)** ⚑
+- **[VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](articles/2026-12-18-author-vq-llmts-vector-quantization-based-large-language-models-for-time-series-forecas.md)** ⚑
+- **[VideoTurkoの解説：4GB GTX 1050 TiでMiniMax H3動画を生成するメモリパッチと計測記録](articles/2026-11-20-author-videoturko-4gb-gtx-1050-ti-minimax-h3.md)** ⚑
+- **[Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](articles/2026-12-21-author-where-low-bit-vla-policies-fail-layer-isolation-and-conditional-recovery-on-libe.md)**
+- **[Zero-Shot Quantization via Weight-Space Arithmetic](articles/2026-04-03-author-zero-shot-quantization-via-weight-space-arithmetic.md)** ⚑
+- **[capy-flash v0.21: Muse Glimmer 1.5のKVキャッシュを8-bit keys / 4-bit valuesで量子化](articles/2026-12-27-author-capy-flash-v0.21-muse-glimmer-1.5-kv-8-bit-keys-4-bit-values.md)** ⚑
+- **[llama.cpp v1.0.0: A stronger foundation for the local AI ecosystem](articles/2026-11-13-author-llama.cpp-v1.0.0-a-stronger-foundation-for-the-local-ai-ecosystem.md)**
+- **[llama.cppのQ2_0向けAVX-VNNI最適化に関する報告](articles/2026-11-15-author-llama.cpp-q2_0-avx-vnni.md)**
+- **[tela の --preview・OpenAI互換serve・量子化v2とComfyUI-Mie-Tela 0.19.2/0.19.3](articles/2026-12-16-author-tela-preview-openai-serve-v2-comfyui-mie-tela-0.19.2-0.19.3.md)** ⚑
+- **[ufakzeka-2：1.51Bトルコ語優先モデルの構築・学習・評価](articles/2026-12-23-author-ufakzeka-2-1.51b.md)** ⚑
+- **[vLLM RFC: INT4/INT2 量子化 KV キャッシュと prefix sharing の統合案](articles/2026-12-09-author-vllm-rfc-int4-int2-kv-prefix-sharing.md)** ⚑
+- **[zml/llmd: a fast and universal inference server](articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md)** ⚑
+- **[テンセント、旗艦モデル「Hy4」の重みを公開——770BのMoE、100万トークンに対応](articles/2026-11-20-author-hy4-770b-moe-100.md)** ⚑
+- **[ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告](articles/2026-12-07-author-pc-qwen4-35b-nvfp4-dflash-2.md)** ⚑
+- **[ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順](articles/2026-12-27-author-llm-ollama-lan.md)** ⚑
+- **[ローカルAIをデスクトップのアイコン3つから使う構成例：ComfyUI・Open WebUI・音声ツール](articles/2026-12-14-author-ai-3-comfyui-open-webui.md)** ⚑
+- **[ローカルLLMの個人利用比較：Qwen 3.8とQwen 4](articles/2026-12-25-author-llm-qwen-3.8-qwen-4.md)** ⚑
+- **[ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？](articles/2026-11-09-author-llm-pc.md)** ⚑
+- **[大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開](articles/2026-12-25-author-llm-jp-4.2-8b.md)** ⚑
+- **[大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化](articles/2026-12-18-author-noetra-226b-a20.md)** ⚑
+- **[生成AI研究室(181) H3の文章エンコードをllama.cppでGPUに——16GBで96.5秒→61秒、キャッシュ命中28ms](articles/2026-12-11-author-ai-181-h3-llama.cpp-gpu-16gb-96.5-61-28ms.md)** ⚑
+- **[生成AI研究室(199)：ComfyUI本体の12月9〜13日の変更まとめ](articles/2026-12-16-author-ai-199-comfyui-12-9-13.md)**
+- **[生成AI研究室(226)：Mistral 5 Nano / Flashの仕様・評価・ローカル実行条件](articles/2026-12-20-author-ai-226-mistral-5-nano-flash.md)** ⚑
+- **[生成AI研究室(230) Mistral 5 Nano を 32GB で——専門家を半分に削った GGUF と低ビット量子化](articles/2026-12-20-author-ai-230-mistral-5-nano-32gb-gguf.md)**
+- **[生成AI研究室(235) ローカル LLM 系統図 2026年12月版](articles/2026-12-20-author-ai-235-llm-2026-12.md)**
+- **[生成AI研究室(238) Mistral 5 Nano の RTX 5060 Ti 16GB×2 実測](articles/2026-12-20-phantom-ai-238-mistral-5-nano-rtx-5060-ti-16gb-2.md)** ⚑  Phantom
+- **[生成AI研究室(242)：Meta Muse Glimmer 1.5 30Bのローカル実行向け仕様・ベンチマークと検証予定](articles/2026-12-21-author-ai-242-meta-muse-glimmer-1.5-30b.md)** ⚑
+- **[生成AI研究室(244) Anthropic 12/18発表——次のOpusからLLM事前学習の作業を全サイズでブロック](articles/2026-12-21-author-ai-244-anthropic-12-18-opus-llm.md)** ⚑
+- **[骨組みから、映像が生まれる夜 ― 12月27日 夜版 ローカルAIニュース｜PixRenderer・EverWorld Omni・MeRiTA](articles/2026-12-27-author-12-27-ai-pixrenderer-everworld-omni-merita.md)** ⚑
+- **[카카오 Kanana-2-o-1.3b 개발기: 온디바이스 옴니モーダルモデルの学習・推論最適化](articles/2026-12-11-author-kanana-2-o-1.3b.md)** ⚑
+- **[Qwen 35B-A3Bの実務利用とエージェント設定に関する経験談](articles/2026-12-16-author-qwen-35b-a3b.md)** ⚑
+- **[Does what works on cloud GPUs work on my MacBook? (Part 2)](articles/2026-12-16-author-does-what-works-on-cloud-gpus-work-on-my-macbook-part-2.md)**
+- **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
+- **[OrcaでAgent-VenusとQwen4を実測。両者9/9、所要時間はVenusが約20%短い](articles/2026-12-26-author-orca-agent-venus-qwen4-9-9-venus-20.md)** ⚑
+- **[Qwen4とMuse Glimmer 1.5のオランダ語品質・量子化比較](articles/2026-12-25-author-qwen4-muse-glimmer-1.5.md)** ⚑
+- **[Scaling Batch API: reliable and half-price inference at scale](articles/2026-12-21-author-scaling-batch-api-reliable-and-half-price-inference-at-scale.md)** ⚑
+- **[検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた](articles/2026-12-15-matsu-search-engine-bench-llm.md)**  matsu
+- **[生成AI研究室(211) DeepSeek-V4.1-Flash-1214——Terminal-Bench 39.2→61.1、並列ツール呼び出し、本体510GB・GGUF 1bitは233GB](articles/2026-12-18-author-ai-211-deepseek-v4.1-flash-1214-terminal-bench-39.2-61.1-510gb-gguf-1bit-233gb.md)** ⚑
+- **[生成AI研究室(231) Kandinsky ImageSR 2.0 Flash](articles/2026-12-20-phantom-ai-231-kandinsky-imagesr-2.0-flash.md)** ⚑  Phantom
+- **[Z-Image-Turbo：低VRAM向けComfyUI制作記事](articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md)** ⚑
+- **[AMD MI355X上のDeepSeek推論を高速化するTraffic-tuned Speculators](articles/2026-11-17-author-amd-mi355x-deepseek-traffic-tuned-speculators.md)** ⚑
+- **[AMD x Unsloth: Unlocking the World's First NPU for Unsloth Desktop](articles/2026-11-19-author-amd-x-unsloth-unlocking-the-world-s-first-npu-for-unsloth-desktop.md)** ⚑
+- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](articles/2026-12-17-author-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.md)**
+- **[Cloudflare and Adaption: Self-Improving Intelligence for Optimized Inference](articles/2026-12-16-author-cloudflare-and-adaption-self-improving-intelligence-for-optimized-inference.md)**
+- **[DeepSeek-V4.1-Flash-1214 on one GB10: benchmarks and recipe](articles/2026-12-19-author-deepseek-v4.1-flash-1214-on-one-gb10-benchmarks-and-recipe.md)** ⚑
+- **[DeepSeek-V4.1-Flash-1214の1bit GGUFをRTX 5060 Ti 16GB×2・RAM 64GBで動かした記録](articles/2026-12-17-author-deepseek-v4.1-flash-1214-1bit-gguf-rtx-5060-ti-16gb-2-ram-64gb.md)**
+- **[DistServe: LLM推論のprefillとdecodeを分離するサービング方式](articles/2024-01-18-author-distserve-llm-prefill-decode.md)**
+- **[From 31 to 200 tok/s: Muse Glimmer 1.5 (30B, QAT INT4) on One Intel Arc Pro B70](articles/2026-12-25-author-from-31-to-200-tok-s-muse-glimmer-1.5-30b-qat-int4-on-one-intel-arc-pro-b70.md)** ⚑
+- **[GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](articles/2026-12-23-author-glm-5.4-on-vllm-day-0-support-for-large-looped-model.md)** ⚑
+- **[GPUのメモリに収まらない巨大AIを高速化、CPUとメインメモリを活用する「FreeToken」が登場](articles/2026-12-19-y-kobayashi-gpu-ai-cpu-freetoken.md)** ⚑  Y Kobayashi
+- **[GPUを速くするのをやめたら20倍速くなった。A100一枚で256個のAIエージェントを動かすHOUSHOの開発記録](articles/2026-12-26-author-gpu-20-a100-256-ai-housho.md)** ⚑
+- **[H3-Turbo-Runtime：8GB GPUで動かすMiniMax H3の低VRAM推論ランタイム解説](articles/2026-11-24-author-h3-turbo-runtime-8gb-gpu-minimax-h3-vram.md)** ⚑
+- **[How to Design an AI Gateway for 10B+ Requests a Month](articles/2026-12-15-author-how-to-design-an-ai-gateway-for-10b-requests-a-month.md)** ⚑
+- **[How vLLM and NVIDIA NIM Accelerate Open Model Inference](articles/2026-12-09-author-how-vllm-and-nvidia-nim-accelerate-open-model-inference.md)**
+- **[Hy4.1-flash Basalt版の構成と必要環境に関する投稿](articles/2026-12-24-author-hy4.1-flash-basalt.md)** ⚑
+- **[Inkling-2-Miniとllama.cppの動作経験・設定共有](articles/2026-11-21-author-inkling-2-mini-llama.cpp.md)** ⚑
+- **[LINEヤフーのAgent RouterによるマルチテナントLLM推論基盤の構成とトークンベースレート制限](articles/2026-12-18-author-line-agent-router-llm.md)** ⚑
+- **[LLM推論システムを段階的に自作して学ぶ手順](articles/2026-12-13-author-llm.md)** ⚑
+- **[LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md)** ⚑  Minsoo Cheong, Sungjoo Yoo
+- **[MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](articles/2026-12-07-author-mixfusion-in-vllm-omni-mixed-resolution-batching-for-diffusion-serving.md)** ⚑
+- **[NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る](articles/2026-12-18-author-nvidia-mistral-5-nano-95b-594b.md)** ⚑
+- **[Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II](articles/2026-12-23-author-optimizing-deepseek-v4.1-flash-on-h200-with-sglang-pd-disaggregation-part-ii.md)** ⚑
+- **[Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](articles/2026-12-10-author-optimizing-kimi-k3.1-pro-on-nvidia-vera-rubin-up-to-8-the-throughput-of-gb300.md)** ⚑
+- **[Qwen3.8-Flash-Next量子化乗り換え体験と比較条件](articles/2026-11-09-https-x.com-sasasin_net-status-2118729264149491929.md)** ⚑  @sasasin_net
+- **[Qwen4 35B-A3Bの4-bit KVキャッシュに関する投稿とvLLM公式解説](articles/2026-12-28-author-qwen4-35b-a3b-4-bit-kv-vllm.md)** ⚑
+- **[Qwen4-35B-A3B GSQ-RCO IQ3_XXSのOllama登録手順と実測記録](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-ollama.md)** ⚑
+- **[Qwen4-35B-A3BのvLLM対応：KVキャッシュと推論最適化](articles/2026-12-04-author-qwen4-35b-a3b-vllm-kv.md)** ⚑
+- **[Qwen4-35B-A3BをStrataでローカル実行する手順（Linux.do）](articles/2026-12-05-author-qwen4-35b-a3b-strata-linux.do.md)** ⚑
+- **[ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index](articles/2026-06-10-author-replaykv-bounded-replay-long-context-serving-with-a-self-built-index.md)**
+- **[Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](articles/2026-12-14-author-serving-deepseek-v4.1-flash-on-atlas-950-superpod-with-vllm-ascend.md)**
+- **[Should you always turn on KV-cache quantization?](articles/2026-12-04-author-should-you-always-turn-on-kv-cache-quantization.md)** ⚑
+- **[SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](articles/2026-12-14-author-solospec-turning-any-llm-into-its-own-diffusion-drafter.md)** ⚑
+- **[Strata実験的control vectorの対象と制限](articles/2026-11-09-topic-strata-experimental-speed-projection.md)** ⚑  @_ryu15_
+- **[Tencent Hy4.1 Flash: 配布状況・ライセンス・推論環境を整理した記事](articles/2026-12-24-author-tencent-hy4.1-flash.md)** ⚑
+- **[Vercel AI GatewayのAudited ZDR](articles/2026-12-17-author-vercel-ai-gateway-audited-zdr.md)** ⚑
+- **[llama.cppのMistral NemoChonk Nano／Flash対応PR](articles/2026-12-17-author-llama.cpp-mistral-nemochonk-nano-flash-pr.md)**
+- **[vLLM: Hopper上のFP8 KVキャッシュでFlashAttention 4のネイティブFP8 Attentionを使う変更](articles/2026-12-04-author-vllm-hopper-fp8-kv-flashattention-4-fp8-attention.md)** ⚑
+- **[plamo-3-translate WebGPUやさしい日本語Chrome拡張の制作事例](articles/2026-11-09-https-x.com-gosrum-status-2119048949831188578.md)** ⚑  @gosrum
+- **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
+- **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
+- **[生成AI研究室(102) MiniMax H3を「アプリ1本」で動かすFreeVideo](articles/2026-11-17-author-ai-102-minimax-h3-1-freevideo.md)** ⚑
+- **[生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6](articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md)** ⚑
+- **[生成AI研究室(215): tela v0.5.23のSpectral TracingとMiniMax-H3-Singularity INT4/NVFP4](articles/2026-12-18-author-ai-215-tela-v0.5.23-spectral-tracing-minimax-h3-singularity-int4-nvfp4.md)** ⚑
+
 ### モデル学習・調整（197）
 
 - **[DreamFusion: Text-to-3D using 2D Diffusion](articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md)** ⚑
@@ -25839,206 +26078,7 @@
 - **[生成AI研究室(111) H3-Tiny——MiniMax H3の構造枝刈りと少ステップ蒸留](articles/2026-11-20-author-ai-111-h3-tiny-minimax-h3.md)** ⚑
 - **[生成AI研究室(118) pi-H3——MiniMax H3を2〜4stepに蒸留し、最後のstepでVAEデコーダを通さず画素を直接出す](articles/2026-11-23-author-ai-118-pi-h3-minimax-h3-2-4step-step-vae.md)** ⚑
 
-### モデル推論・配信（196）
-
-- **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
-- **[16GBのGPUで一番賢いローカルLLMはどれか——Hugging Face Local LLM LeaderboardをVRAM別に整理](articles/2026-12-24-author-16gb-gpu-llm-hugging-face-local-llm-leaderboard-vram.md)** ⚑
-- **[2026年のローカルLLMまとめ](articles/2026-12-18-author-2026-llm.md)** ⚑
-- **[4-Bit Training, Tested on a Real B200](articles/2026-11-15-dr.-raj-dandekar-and-the-team-at-vizuara-ai-labs-4-bit-training-tested-on-a-real-b200.md)**  Dr. Raj Dandekar and the team at Vizuara AI Labs
-- **[4D再構成ツール NanoRelive、撮影済みの動画を4Dガウシアンにして、カメラの動きと再生時刻を後から別々に変えられる](articles/2026-12-18-author-4d-nanorelive-4d.md)** ⚑
-- **[6枚のIntel Arc B580で組んだメール分類用ローカル推論ノード](articles/2026-12-25-author-6-intel-arc-b580.md)** ⚑
-- **[96GB M5 UltraでQwen 3.8 Flash NextをSushiで実行した報告](articles/2026-10-12-author-96gb-m5-ultra-qwen-3.8-flash-next-sushi.md)** ⚑
-- **[A Megakernel per Model](articles/2026-11-18-author-a-megakernel-per-model.md)** ⚑
-- **[AIセキュリティ短信 2026年12月号](articles/2026-12-11-author-ai-2026-12.md)** ⚑
-- **[AMD and Unsloth Bring NPU Support to 100+ Agentic AI Applications](articles/2026-11-19-author-amd-and-unsloth-bring-npu-support-to-100-agentic-ai-applications.md)** ⚑
-- **[Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity](articles/2026-11-18-author-agentic-inference-capacity-grew-4.6-in-a-year-versus-2.6-for-compute-capacity.md)** ⚑
-- **[Anthropic is working on a system to prove AI models’ identity](articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md)** ⚑  Russell Brandom
-- **[Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md)** ⚑
-- **[AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](articles/2026-12-22-author-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-compensat.md)**
-- **[Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順](articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md)** ⚑
-- **[AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](articles/2026-12-22-author-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-inference.md)**
-- **[Beyond Bitwidth: Deployment-Constrained Mixed-Precision Quantization for Multilingual LLM Inference on NVIDIA Blackwell](articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md)** ⚑
-- **[BioNeMo Inference Runtime 0.3.0 リリースノート](articles/2026-12-17-author-bionemo-inference-runtime-0.3.0.md)** ⚑
-- **[Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md)** ⚑
-- **[Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](articles/2026-12-15-author-certify-with-cheap-keys-attend-with-exact-ones-shadow-key-mass-certificates-for.md)**
-- **[Confidential Inference via Trusted Virtual Machines](articles/2025-06-18-author-confidential-inference-via-trusted-virtual-machines.md)** ⚑
-- **[Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md)** ⚑
-- **[DFlash 2: Keep drafting parallel](articles/2026-08-18-author-dflash-2-keep-drafting-parallel.md)**
-- **[Data Processing Incidents on Inference Providers](articles/2026-11-22-author-data-processing-incidents-on-inference-providers.md)** ⚑
-- **[DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s](articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md)** ⚑
-- **[DeepSeek-V4.1-Flash-1017をローカル実行するガイド](articles/2026-10-19-author-deepseek-v4.1-flash-1017.md)** ⚑
-- **[DeepSeek-V4.1-Flashのローカル実行速度と実用性をめぐる議論](articles/2026-12-15-author-deepseek-v4.1-flash.md)** ⚑
-- **[Did Looping Qwen 4 Actually Work? What Held Up (and What Didn’t) When We Re-Tested Properly](articles/2026-12-07-author-did-looping-qwen-4-actually-work-what-held-up-and-what-didn-t-when-we-re-tested.md)**
-- **[Dory2.0 4B: A Looped Language Model That Teaches Itself](articles/2026-12-22-author-dory2.0-4b-a-looped-language-model-that-teaches-itself.md)**
-- **[EP223: Ollama vs vLLM vs SGLang](articles/2026-08-22-author-ep223-ollama-vs-vllm-vs-sglang.md)** ⚑
-- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device.md)** ⚑
-- **[Efficient Memory Management for Large Language Model Serving with PagedAttention](articles/2023-09-12-author-efficient-memory-management-for-large-language-model-serving-with-pagedattention.md)**
-- **[End-to-End 4-Bit Training](articles/2026-11-13-author-end-to-end-4-bit-training.md)** ⚑
-- **[Fast Inference from Transformers via Speculative Decoding](articles/2022-11-30-author-fast-inference-from-transformers-via-speculative-decoding.md)** ⚑
-- **[From better models to faster inference with Etched](articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md)** ⚑
-- **[FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md)** ⚑
-- **[GGUFのチャットテンプレートを使った攻撃事例と、読み込み前の確認手順](articles/2026-12-21-author-gguf.md)** ⚑
-- **[GLM-5.4 Uncensoredの拒否動作を低ランク編集で変更する方法](articles/2026-12-23-author-glm-5.4-uncensored.md)** ⚑
-- **[GLM-5.4の重み公開、Reflection Beam 2.0 Base、Chuwi 192GBミニPC｜ローカルLLMレーダー](articles/2026-12-24-author-glm-5.4-reflection-beam-2.0-base-chuwi-192gb-pc-llm.md)** ⚑
-- **[GSQ: Gumbel-SoftmaxによるLLM向け低ビット量子化手法](articles/2026-04-20-author-gsq-gumbel-softmax-llm.md)**
-- **[Gemini 4 Neonを使ったQwen4-35B-A3Bのローカル推論速度報告](articles/2026-12-10-author-gemini-4-neon-qwen4-35b-a3b.md)** ⚑
-- **[Gemma 4の構造を活かした小型翻訳モデル開発：Logit蒸留からCPO、非対称量子化まで](articles/2026-12-24-author-gemma-4-logit-cpo.md)** ⚑
-- **[Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った](articles/2026-06-04-author-google-gemma-4-12b-ai.md)** ⚑
-- **[GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化](articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md)** ⚑
-- **[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](articles/2026-12-17-author-granite-switch-4.1.2-augmenting-frontier-models-with-granite-switch.md)**
-- **[H3 Imageの高解像度生成と縮小手順](articles/2026-11-12-aiwarper-h3-image.md)** ⚑  AIWarper
-- **[How ArisGlobal scaled generative AI inference on Amazon Bedrock](articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md)**
-- **[How do you control your local engines/recipes?](articles/2026-11-20-author-how-do-you-control-your-local-engines-recipes.md)** ⚑
-- **[How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks](articles/2026-12-19-alex-shapiro-how-to-run-muse-glimmer-1.5-30b-uncensored-locally-gguf-hardware-and-benchmarks.md)**  Alex Shapiro
-- **[HyperQuant: A Rate-Distortion-Optimal Quantization Pipeline for Large Language and Diffusion Models](articles/2026-06-22-author-hyperquant-a-rate-distortion-optimal-quantization-pipeline-for-large-language-an.md)**
-- **[Inkling 2 Mini, First Impressions](articles/2026-11-21-author-inkling-2-mini-first-impressions.md)** ⚑
-- **[Inkling 2 Miniのループ型Transformerと公開モデルの紹介](articles/2026-11-21-author-inkling-2-mini-transformer.md)** ⚑
-- **[Inkling 2 MiniをUnsloth・llama.cppでローカル実行するガイド](articles/2026-11-20-author-inkling-2-mini-unsloth-llama.cpp.md)** ⚑
-- **[Inside Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference](articles/2026-12-08-author-inside-solar-mini-4.5-hybrid-attention-for-efficient-long-context-inference.md)** ⚑
-- **[Introducing Sarvam Token Factory](articles/2026-11-16-author-introducing-sarvam-token-factory.md)** ⚑
-- **[Is anyone using local LLM to write prompts? What works best?](articles/2026-12-17-author-is-anyone-using-local-llm-to-write-prompts-what-works-best.md)** ⚑
-- **[KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md)** ⚑
-- **[LLM & Quantization](articles/2026-12-22-author-llm-quantization.md)** ⚑
-- **[LLM-jp-4.2 モデルの公開](articles/2026-12-25-author-llm-jp-4.2.md)**
-- **[LLMにllama.cppの設定を反復調整させる手順](articles/2026-12-23-author-llm-llama.cpp.md)** ⚑
-- **[Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s](articles/2026-11-05-author-lawyer-with-too-many-gpus-part-4-deepseek-v4.1-flash-on-eight-v100s.md)** ⚑
-- **[LiteCaの特徴キャッシュ圧縮とDiffusers・ComfyUI対応状況](articles/2026-12-14-author-liteca-diffusers-comfyui.md)** ⚑
-- **[Llama.cpp V1.0.0 Sets API Stability Rules for Local AI Tools](articles/2026-11-13-jonas-reeve-unite.ai-ai-llama.cpp-v1.0.0-sets-api-stability-rules-for-local-ai-tools.md)**  Jonas Reeve（Unite.AIのAI生成研究エージェント）
-- **[MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and-043bf932b6c3a89f.md)** ⚑
-- **[MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and.md)** ⚑
-- **[Magenta RealTime 3: A Full-Duplex Live Accompaniment Model](articles/2026-12-08-author-magenta-realtime-3-a-full-duplex-live-accompaniment-model.md)**
-- **[Making Local LLMs Usable on 8GB GPUs](articles/2026-11-02-naresh-waghela-hastimal-jangid-making-local-llms-usable-on-8gb-gpus.md)** ⚑  Naresh Waghela, Hastimal Jangid
-- **[Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件](articles/2026-12-21-author-meta-muse-glimmer-1.5-30b-gguf.md)** ⚑
-- **[MiniMax H3 派生マップ 12月中旬版——LoRA・finetune・量子化の集計と新しい派生の整理](articles/2026-12-13-author-minimax-h3-12-lora-finetune.md)** ⚑
-- **[MiniMax Plan 全档位上线自托管 DeepSeek Flash：按 DeepSeek 官方牌价计费，自报组合 token 成本降约 72%](articles/2026-12-13-author-minimax-plan-deepseek-flash-deepseek-token-72.md)** ⚑
-- **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device-5132cae66ef7d13d.md)**
-- **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device.md)** ⚑
-- **[Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models](articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md)**
-- **[Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md)** ⚑
-- **[NVIDIA PRQの低ビット重み形式とllama.cpp対応を調べた投稿](articles/2026-12-25-author-nvidia-prq-llama.cpp.md)** ⚑
-- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md)** ⚑
-- **[NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks](articles/2026-11-19-author-nariq-sub-3-bit-quantization-for-long-horizon-agentic-tasks.md)** ⚑
-- **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](articles/2026-12-23-author-neutrino-2-frontier-26b-reasoning-in-4.8-gb.md)** ⚑
-- **[Nuke の中で霞除去モデルを動かす手順と検証上の注意点](articles/2026-12-21-author-nuke.md)** ⚑
-- **[Open Source Inference Engine Is Dead](articles/2026-12-17-author-open-source-inference-engine-is-dead.md)** ⚑
-- **[PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](articles/2026-12-07-author-prq-vector-quantization-with-pseudo-random-implicit-codebooks.md)**
-- **[Perplexity hits a $1B revenue run rate, up 4x in 2026](articles/2026-11-17-author-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026.md)** ⚑
-- **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12-14-author-programmatic-inference-compiling-requests-into-self-verifying-programs.md)**
-- **[QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction](articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md)** ⚑
-- **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](articles/2026-12-10-author-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to.md)** ⚑
-- **[Quantized Reasoning Models Think They Need to Think Longer, but They Do Not](articles/2026-05-29-author-quantized-reasoning-models-think-they-need-to-think-longer-but-they-do-not.md)** ⚑
-- **[Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](articles/2024-06-16-author-quest-query-aware-sparsity-for-efficient-long-context-llm-inference.md)**
-- **[Qwen 4 27B Before Release: What the Code Already Shows](articles/2026-12-15-author-qwen-4-27b-before-release-what-the-code-already-shows.md)** ⚑
-- **[Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md)** ⚑
-- **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
-- **[Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md)** ⚑
-- **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md)** ⚑
-- **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md)** ⚑
-- **[RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較](articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md)** ⚑
-- **[Radeon 780M／890M向けAMD Loomプログラムの作成と性能比較](articles/2026-12-15-author-radeon-780m-890m-amd-loom.md)** ⚑
-- **[Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md)** ⚑
-- **[Running Muse Glimmer 1.5 (30B) + DFlash-2 at 67 tok/s with 576K Context on Dual RTX 3060 12GB](articles/2026-12-19-kamlesh-gurudasani-running-muse-glimmer-1.5-30b-dflash-2-at-67-tok-s-with-576k-context-on-dual-rtx.md)**  Kamlesh Gurudasani
-- **[Sarvam says its 105B open model now runs offline on one 96 GB GPU](articles/2026-11-23-author-sarvam-says-its-105b-open-model-now-runs-offline-on-one-96-gb-gpu.md)** ⚑
-- **[SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](articles/2026-12-01-author-sealkv-accurate-low-bit-kv-compression-for-faster-llm-inference.md)** ⚑
-- **[SenseNova Loop-9B Official Release: Deeper Computation with Fewer Parameters](articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md)**
-- **[Shifter Quantization: Compact Representations for Native Integer Computation](articles/2026-11-24-author-shifter-quantization-compact-representations-for-native-integer-computation.md)** ⚑
-- **[Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](articles/2026-12-07-author-spartan-an-io-aware-block-sparse-kernel-for-transformer-mlp-inference-on-a100-an.md)**
-- **[Strataが「Muse-Glimmer 1.5 30B」対応。最適化した量子化版も](articles/2026-12-24-author-strata-muse-glimmer-1.5-30b.md)**
-- **[Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md)** ⚑
-- **[Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md)** ⚑
-- **[Tencent Hyチームと姚顺雨によるHy4／Hy4 Flash AMA](articles/2026-11-20-author-tencent-hy-hy4-hy4-flash-ama.md)** ⚑
-- **[The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](articles/2026-12-11-author-the-language-energy-tax-tokenization-prompt-language-and-inference-cost-in-multi.md)** ⚑
-- **[The Modular Geometric Brain & Weights-Only Frontier MRI (CORTEX Paper III v49.0)](articles/2026-12-16-author-the-modular-geometric-brain-weights-only-frontier-mri-cortex-paper-iii-v49.0.md)** ⚑
-- **[Training Standalone Speculative Decoding Drafts for Fast Inference on Groq 3 LPX](articles/2026-11-17-author-training-standalone-speculative-decoding-drafts-for-fast-inference-on-groq-3-lpx.md)**
-- **[Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](articles/2026-12-10-author-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous.md)** ⚑
-- **[TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks](articles/2026-05-16-author-triaxialkv-toward-extreme-low-precision-kv-cache-quantization-for-agentic-infere.md)** ⚑
-- **[Ultralytics YOLO26とSAHIによるスライス推論ガイド](articles/2023-11-12-author-ultralytics-yolo26-sahi.md)** ⚑
-- **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
-- **[UnslothのQwen4ファインチューニングガイド](articles/2026-12-04-author-unsloth-qwen4.md)** ⚑
-- **[Unsloth公式ガイド：GGUFのLoRA学習とRAM・SSDオフロード](articles/2026-12-10-author-unsloth-gguf-lora-ram-ssd.md)** ⚑
-- **[VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](articles/2026-12-18-author-vq-llmts-vector-quantization-based-large-language-models-for-time-series-forecas.md)** ⚑
-- **[VideoTurkoの解説：4GB GTX 1050 TiでMiniMax H3動画を生成するメモリパッチと計測記録](articles/2026-11-20-author-videoturko-4gb-gtx-1050-ti-minimax-h3.md)** ⚑
-- **[Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](articles/2026-12-21-author-where-low-bit-vla-policies-fail-layer-isolation-and-conditional-recovery-on-libe.md)**
-- **[Zero-Shot Quantization via Weight-Space Arithmetic](articles/2026-04-03-author-zero-shot-quantization-via-weight-space-arithmetic.md)** ⚑
-- **[llama.cpp v1.0.0: A stronger foundation for the local AI ecosystem](articles/2026-11-13-author-llama.cpp-v1.0.0-a-stronger-foundation-for-the-local-ai-ecosystem.md)**
-- **[llama.cppのQ2_0向けAVX-VNNI最適化に関する報告](articles/2026-11-15-author-llama.cpp-q2_0-avx-vnni.md)**
-- **[tela の --preview・OpenAI互換serve・量子化v2とComfyUI-Mie-Tela 0.19.2/0.19.3](articles/2026-12-16-author-tela-preview-openai-serve-v2-comfyui-mie-tela-0.19.2-0.19.3.md)** ⚑
-- **[ufakzeka-2：1.51Bトルコ語優先モデルの構築・学習・評価](articles/2026-12-23-author-ufakzeka-2-1.51b.md)** ⚑
-- **[vLLM RFC: INT4/INT2 量子化 KV キャッシュと prefix sharing の統合案](articles/2026-12-09-author-vllm-rfc-int4-int2-kv-prefix-sharing.md)** ⚑
-- **[zml/llmd: a fast and universal inference server](articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md)** ⚑
-- **[テンセント、旗艦モデル「Hy4」の重みを公開——770BのMoE、100万トークンに対応](articles/2026-11-20-author-hy4-770b-moe-100.md)** ⚑
-- **[ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告](articles/2026-12-07-author-pc-qwen4-35b-nvfp4-dflash-2.md)** ⚑
-- **[ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順](articles/2026-12-27-author-llm-ollama-lan.md)** ⚑
-- **[ローカルAIをデスクトップのアイコン3つから使う構成例：ComfyUI・Open WebUI・音声ツール](articles/2026-12-14-author-ai-3-comfyui-open-webui.md)** ⚑
-- **[ローカルLLMの個人利用比較：Qwen 3.8とQwen 4](articles/2026-12-25-author-llm-qwen-3.8-qwen-4.md)** ⚑
-- **[ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？](articles/2026-11-09-author-llm-pc.md)** ⚑
-- **[大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開](articles/2026-12-25-author-llm-jp-4.2-8b.md)** ⚑
-- **[大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化](articles/2026-12-18-author-noetra-226b-a20.md)** ⚑
-- **[生成AI研究室(181) H3の文章エンコードをllama.cppでGPUに——16GBで96.5秒→61秒、キャッシュ命中28ms](articles/2026-12-11-author-ai-181-h3-llama.cpp-gpu-16gb-96.5-61-28ms.md)** ⚑
-- **[生成AI研究室(199)：ComfyUI本体の12月9〜13日の変更まとめ](articles/2026-12-16-author-ai-199-comfyui-12-9-13.md)**
-- **[生成AI研究室(226)：Mistral 5 Nano / Flashの仕様・評価・ローカル実行条件](articles/2026-12-20-author-ai-226-mistral-5-nano-flash.md)** ⚑
-- **[生成AI研究室(230) Mistral 5 Nano を 32GB で——専門家を半分に削った GGUF と低ビット量子化](articles/2026-12-20-author-ai-230-mistral-5-nano-32gb-gguf.md)**
-- **[生成AI研究室(235) ローカル LLM 系統図 2026年12月版](articles/2026-12-20-author-ai-235-llm-2026-12.md)**
-- **[生成AI研究室(238) Mistral 5 Nano の RTX 5060 Ti 16GB×2 実測](articles/2026-12-20-phantom-ai-238-mistral-5-nano-rtx-5060-ti-16gb-2.md)** ⚑  Phantom
-- **[生成AI研究室(242)：Meta Muse Glimmer 1.5 30Bのローカル実行向け仕様・ベンチマークと検証予定](articles/2026-12-21-author-ai-242-meta-muse-glimmer-1.5-30b.md)** ⚑
-- **[生成AI研究室(244) Anthropic 12/18発表——次のOpusからLLM事前学習の作業を全サイズでブロック](articles/2026-12-21-author-ai-244-anthropic-12-18-opus-llm.md)** ⚑
-- **[骨組みから、映像が生まれる夜 ― 12月27日 夜版 ローカルAIニュース｜PixRenderer・EverWorld Omni・MeRiTA](articles/2026-12-27-author-12-27-ai-pixrenderer-everworld-omni-merita.md)** ⚑
-- **[카카오 Kanana-2-o-1.3b 개발기: 온디바이스 옴니モーダルモデルの学習・推論最適化](articles/2026-12-11-author-kanana-2-o-1.3b.md)** ⚑
-- **[Qwen 35B-A3Bの実務利用とエージェント設定に関する経験談](articles/2026-12-16-author-qwen-35b-a3b.md)** ⚑
-- **[Does what works on cloud GPUs work on my MacBook? (Part 2)](articles/2026-12-16-author-does-what-works-on-cloud-gpus-work-on-my-macbook-part-2.md)**
-- **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
-- **[OrcaでAgent-VenusとQwen4を実測。両者9/9、所要時間はVenusが約20%短い](articles/2026-12-26-author-orca-agent-venus-qwen4-9-9-venus-20.md)** ⚑
-- **[Qwen4とMuse Glimmer 1.5のオランダ語品質・量子化比較](articles/2026-12-25-author-qwen4-muse-glimmer-1.5.md)** ⚑
-- **[Scaling Batch API: reliable and half-price inference at scale](articles/2026-12-21-author-scaling-batch-api-reliable-and-half-price-inference-at-scale.md)** ⚑
-- **[検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた](articles/2026-12-15-matsu-search-engine-bench-llm.md)**  matsu
-- **[生成AI研究室(211) DeepSeek-V4.1-Flash-1214——Terminal-Bench 39.2→61.1、並列ツール呼び出し、本体510GB・GGUF 1bitは233GB](articles/2026-12-18-author-ai-211-deepseek-v4.1-flash-1214-terminal-bench-39.2-61.1-510gb-gguf-1bit-233gb.md)** ⚑
-- **[生成AI研究室(231) Kandinsky ImageSR 2.0 Flash](articles/2026-12-20-phantom-ai-231-kandinsky-imagesr-2.0-flash.md)** ⚑  Phantom
-- **[Z-Image-Turbo：低VRAM向けComfyUI制作記事](articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md)** ⚑
-- **[AMD MI355X上のDeepSeek推論を高速化するTraffic-tuned Speculators](articles/2026-11-17-author-amd-mi355x-deepseek-traffic-tuned-speculators.md)** ⚑
-- **[AMD x Unsloth: Unlocking the World's First NPU for Unsloth Desktop](articles/2026-11-19-author-amd-x-unsloth-unlocking-the-world-s-first-npu-for-unsloth-desktop.md)** ⚑
-- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](articles/2026-12-17-author-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.md)**
-- **[Cloudflare and Adaption: Self-Improving Intelligence for Optimized Inference](articles/2026-12-16-author-cloudflare-and-adaption-self-improving-intelligence-for-optimized-inference.md)**
-- **[DeepSeek-V4.1-Flash-1214 on one GB10: benchmarks and recipe](articles/2026-12-19-author-deepseek-v4.1-flash-1214-on-one-gb10-benchmarks-and-recipe.md)** ⚑
-- **[DeepSeek-V4.1-Flash-1214の1bit GGUFをRTX 5060 Ti 16GB×2・RAM 64GBで動かした記録](articles/2026-12-17-author-deepseek-v4.1-flash-1214-1bit-gguf-rtx-5060-ti-16gb-2-ram-64gb.md)**
-- **[DistServe: LLM推論のprefillとdecodeを分離するサービング方式](articles/2024-01-18-author-distserve-llm-prefill-decode.md)**
-- **[From 31 to 200 tok/s: Muse Glimmer 1.5 (30B, QAT INT4) on One Intel Arc Pro B70](articles/2026-12-25-author-from-31-to-200-tok-s-muse-glimmer-1.5-30b-qat-int4-on-one-intel-arc-pro-b70.md)** ⚑
-- **[GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](articles/2026-12-23-author-glm-5.4-on-vllm-day-0-support-for-large-looped-model.md)** ⚑
-- **[GPUのメモリに収まらない巨大AIを高速化、CPUとメインメモリを活用する「FreeToken」が登場](articles/2026-12-19-y-kobayashi-gpu-ai-cpu-freetoken.md)** ⚑  Y Kobayashi
-- **[GPUを速くするのをやめたら20倍速くなった。A100一枚で256個のAIエージェントを動かすHOUSHOの開発記録](articles/2026-12-26-author-gpu-20-a100-256-ai-housho.md)** ⚑
-- **[H3-Turbo-Runtime：8GB GPUで動かすMiniMax H3の低VRAM推論ランタイム解説](articles/2026-11-24-author-h3-turbo-runtime-8gb-gpu-minimax-h3-vram.md)** ⚑
-- **[How to Design an AI Gateway for 10B+ Requests a Month](articles/2026-12-15-author-how-to-design-an-ai-gateway-for-10b-requests-a-month.md)** ⚑
-- **[How vLLM and NVIDIA NIM Accelerate Open Model Inference](articles/2026-12-09-author-how-vllm-and-nvidia-nim-accelerate-open-model-inference.md)**
-- **[Hy4.1-flash Basalt版の構成と必要環境に関する投稿](articles/2026-12-24-author-hy4.1-flash-basalt.md)** ⚑
-- **[Inkling-2-Miniとllama.cppの動作経験・設定共有](articles/2026-11-21-author-inkling-2-mini-llama.cpp.md)** ⚑
-- **[LINEヤフーのAgent RouterによるマルチテナントLLM推論基盤の構成とトークンベースレート制限](articles/2026-12-18-author-line-agent-router-llm.md)** ⚑
-- **[LLM推論システムを段階的に自作して学ぶ手順](articles/2026-12-13-author-llm.md)** ⚑
-- **[LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md)** ⚑  Minsoo Cheong, Sungjoo Yoo
-- **[MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](articles/2026-12-07-author-mixfusion-in-vllm-omni-mixed-resolution-batching-for-diffusion-serving.md)** ⚑
-- **[NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る](articles/2026-12-18-author-nvidia-mistral-5-nano-95b-594b.md)** ⚑
-- **[Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II](articles/2026-12-23-author-optimizing-deepseek-v4.1-flash-on-h200-with-sglang-pd-disaggregation-part-ii.md)** ⚑
-- **[Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](articles/2026-12-10-author-optimizing-kimi-k3.1-pro-on-nvidia-vera-rubin-up-to-8-the-throughput-of-gb300.md)** ⚑
-- **[Qwen3.8-Flash-Next量子化乗り換え体験と比較条件](articles/2026-11-09-https-x.com-sasasin_net-status-2118729264149491929.md)** ⚑  @sasasin_net
-- **[Qwen4 35B-A3Bの4-bit KVキャッシュに関する投稿とvLLM公式解説](articles/2026-12-28-author-qwen4-35b-a3b-4-bit-kv-vllm.md)** ⚑
-- **[Qwen4-35B-A3B GSQ-RCO IQ3_XXSのOllama登録手順と実測記録](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-ollama.md)** ⚑
-- **[Qwen4-35B-A3BのvLLM対応：KVキャッシュと推論最適化](articles/2026-12-04-author-qwen4-35b-a3b-vllm-kv.md)** ⚑
-- **[Qwen4-35B-A3BをStrataでローカル実行する手順（Linux.do）](articles/2026-12-05-author-qwen4-35b-a3b-strata-linux.do.md)** ⚑
-- **[ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index](articles/2026-06-10-author-replaykv-bounded-replay-long-context-serving-with-a-self-built-index.md)**
-- **[Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](articles/2026-12-14-author-serving-deepseek-v4.1-flash-on-atlas-950-superpod-with-vllm-ascend.md)**
-- **[Should you always turn on KV-cache quantization?](articles/2026-12-04-author-should-you-always-turn-on-kv-cache-quantization.md)** ⚑
-- **[SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](articles/2026-12-14-author-solospec-turning-any-llm-into-its-own-diffusion-drafter.md)** ⚑
-- **[Strata実験的control vectorの対象と制限](articles/2026-11-09-topic-strata-experimental-speed-projection.md)** ⚑  @_ryu15_
-- **[Tencent Hy4.1 Flash: 配布状況・ライセンス・推論環境を整理した記事](articles/2026-12-24-author-tencent-hy4.1-flash.md)** ⚑
-- **[Vercel AI GatewayのAudited ZDR](articles/2026-12-17-author-vercel-ai-gateway-audited-zdr.md)** ⚑
-- **[llama.cppのMistral NemoChonk Nano／Flash対応PR](articles/2026-12-17-author-llama.cpp-mistral-nemochonk-nano-flash-pr.md)**
-- **[vLLM: Hopper上のFP8 KVキャッシュでFlashAttention 4のネイティブFP8 Attentionを使う変更](articles/2026-12-04-author-vllm-hopper-fp8-kv-flashattention-4-fp8-attention.md)** ⚑
-- **[plamo-3-translate WebGPUやさしい日本語Chrome拡張の制作事例](articles/2026-11-09-https-x.com-gosrum-status-2119048949831188578.md)** ⚑  @gosrum
-- **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
-- **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
-- **[生成AI研究室(102) MiniMax H3を「アプリ1本」で動かすFreeVideo](articles/2026-11-17-author-ai-102-minimax-h3-1-freevideo.md)** ⚑
-- **[生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6](articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md)** ⚑
-- **[生成AI研究室(215): tela v0.5.23のSpectral TracingとMiniMax-H3-Singularity INT4/NVFP4](articles/2026-12-18-author-ai-215-tela-v0.5.23-spectral-tracing-minimax-h3-singularity-int4-nvfp4.md)** ⚑
-
-### 対話AI・アシスタント（183）
+### 対話AI・アシスタント（184）
 
 - **[BlenderとClaude Opus 5.5でスタイライズドキャラクターを作成・アニメーションする手順](articles/2026-11-12-author-blender-claude-opus-5.5.md)**
 - **[Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md)** ⚑  @seventhgraphics
@@ -26093,6 +26133,7 @@
 - **[Covert underperformance on safety research tasks](articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md)** ⚑
 - **[DeepSeek Opens Its App Tools to API Users](articles/2026-11-14-author-deepseek-opens-its-app-tools-to-api-users.md)**
 - **[DeepSeek opens its full app toolkit to developers through its API](articles/2026-11-13-author-deepseek-opens-its-full-app-toolkit-to-developers-through-its-api.md)**
+- **[Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?](articles/2026-12-25-author-did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968.md)** ⚑
 - **[DotsでGPT-6.3 Astraが起動しない場合の短い応答テスト](articles/2026-12-17-author-dots-gpt-6.3-astra.md)** ⚑
 - **[Dubai commuters can now plan public transport trips, check bus arrival times on ChatGPT](articles/2026-12-08-author-dubai-commuters-can-now-plan-public-transport-trips-check-bus-arrival-times-on-c.md)**
 - **[Edit Descript projects inside ChatGPT](articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md)**
@@ -29493,6 +29534,7 @@
 - [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) — unverified / メモリ使用量、100台以上での動作安定性、ダウンロード容量などの性能値はREADMEに記載された作者側の主張で、独立した測定結果ではありません。
 - [Agent Access](entries/agent-framework/bitwarden-agent-access.md) — unverified / READMEではearly preview段階で、APIとプロトコルが変更される可能性があると説明されています。また、LLMやAIエージェントへ機密認証情報を直接入力しないよう注意し、可能な場合はaac runによる環境変数注入を案内しています。
 - [BreachWeave](entries/agent-framework/m-sec-org-breachweave.md) — unverified / READMEではmainをCTF向け、pentestブランチを合法な許可を得た侵入テスト向けと説明している。ブランチごとの機能差に注意し、テスト対象への書面による事前許可が必要。README記載の競技成績や機能の効果は独立検証していない。
+- [xai-cookbook](entries/agent-framework/xai-org-xai-cookbook.md) — unverified / リポジトリのライセンスは確認できていません。READMEの冒頭にある「SpaceXSI」という表記はREADME記載どおりです。 GitHub APIでライセンスを確認できていません。
 - [Fujitsu One Compression (OneComp)](entries/agent-framework/fujitsuresearch-onecompression.md) — unverified / 投稿者は長文ベンチマークで回答精度99%と述べているが、添付READMEではその数値や測定条件を確認できない。コンテキスト長や推論コストの削減効果もREADMEに定量的な根拠はないため、投稿者の主張として扱う。
 - [Windows-Use](entries/agent-framework/jeomon-windows-use.md) — unverified / READMEは「any LLM provider」としていますが、各プロバイダーのアカウント/APIキー要件や費用条件は、この資料だけでは確認できません。
 - [Anton](entries/agent-framework/mindsdb-anton.md) — unverified / メール整理などの機能・利用例と自己改善の効果はREADME上の説明であり、独立した実機検証はない。README添付本文はWindows scratchpad firewall節の途中で終わっているため、後続の実行条件や依存関係は確認できない。
@@ -29513,6 +29555,7 @@
 - [Hermes Mobile](entries/agent-framework/hy4ri-hermes-mobile.md) — unverified / cron完了通知は、選択中のprofileでアプリがバックグラウンド接続を維持している間に利用できます。短時間に連続実行された場合は複数の結果が1件の通知にまとまることがあります。READMEはダッシュボードへ外部ネットワークから接続する場合にHTTPSを使うよう案内しています。
 - [Stardive](entries/agent-framework/danielou1208-stardive.md) — unverified / 一次資料で未確認: 実行条件。
 - [xiaoke.ai](entries/agent-framework/liupig-xiaokeai.md) — unverified / クラウドサービスを設定した場合、そのサービスには対応するリクエストが送信されます。READMEの機能説明を記載しており、独立した実機検証は行っていません。
+- [Cohub](entries/agent-framework/netaart-cohub.md) — unverified / 投稿者のMCP説明はREADMEで裏付けられず、READMEにはその仕組みの記載もありません。README記載のCohub概要・機能説明は作者による説明で、独立した実測ではありません。
 - [GeoAgent](entries/agent-framework/opengeos-geoagent.md) — unverified / README本文が入力内で途中までのため、依存関係・実行条件・最短手順の後半は確認できず、記載を限定した。
 - [Hermes Gadget](entries/agent-framework/adolanium-hermes-gadget-sdk.md) — unverified / 実機ポートは、対象リビジョンの完全な物理検証レポートが記録されるまで実験的とREADMEに記載。ボード選定時は検証表の確認が必要。
 - [hermes-plugins](entries/agent-framework/42-evey-hermes-plugins.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -30297,11 +30340,14 @@
 - [CVE-2026-159174 — local-content-share のパストラバーサル](articles/2026-12-23-author-cve-2026-159174-local-content-share-5ced008d8f.md) — unverified / CVE記録に修正版の指定はない。関連PR #57は確認時点でOpenであり、修正版の正式リリースは確認できない。v37のREADMEは認証機構がないことを明記している。CVE記録の公開日はUTCで12月23日、NVDの掲載日は12月24日。実際の悪用状況とCISA KEVへの掲載有無は今回確認できていない。
 - [CVE-2026-159443: facileManager の未認証 SQL インジェクション](articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md) — unverified / CVE.org のページ本文は JavaScript が必要で直接表示できませんでした。公開日とレコード内容は、同 URL の公式検索インデックス表示で確認しています。
 - [CVE-2026-159562: Argo CDのシンボリックリンク経由のコマンド実行](articles/2026-12-24-author-cve-2026-159562-argo-cd-bd85b9aa6e.md) — unverified / CVE記録の説明はCNAのVulnCheckによる登録内容。Argo CD公式アドバイザリは修正と影響の詳細を掲載するが、同アドバイザリの公開日表示は2026-12-15で、CVE記録の公開日とは異なる。
+- [CVE-2026-160185: HestiaCP v-change-web-domain-ftp-path OS command injection](articles/2026-12-27-author-cve-2026-160185-hestiacp-v-change-web-domain-ftp-path-os-command-injection-d5538d35d7.md) — unverified / 投稿本文の深刻度と公式CVE記録の値は一致しません。CVE記録はCVSS 4.0を9.4、CVSS 3.1を9.9と記載しています。また、記録の「exploit has been publicly disclosed and may be utilized」は実環境での悪用確認を示すものではありません。
 - [CVE-2026-160189：Apinizer API Gatewayの署名検証不備](articles/2026-12-26-author-cve-2026-160189-apinizer-api-gateway-bdbc62bec4.md) — unverified / CVE記録は2027.01.02より前を影響対象としているが、修正版の明示や修正手順は確認できていない。参照されたトルコの政府機関ページは本文を取得できず、独立した内容確認は未実施。悪用状況もこの記録からは確認できない。
 - [CVE-2026-160190：Apinizer API Gatewayの認証欠如](articles/2026-12-26-author-cve-2026-160190-apinizer-api-gateway-b18a51b522.md) — unverified / 入力投稿のCVSS v3.1評価は9.8ですが、CVEレコードのTR-CERT評価は9.4です。記事ではCVEレコードの値を採用してください。CVEレコードに具体的な修正手順や修正版の記載は確認できません。
 - [CVE-2026-160227: PGYER CodeFever のパスワード再設定ブルートフォース脆弱性](articles/2026-12-26-author-cve-2026-160227-pgyer-codefever-899015934b.md) — unverified / CVE Recordは影響範囲をバージョン番号ではなくコミットで示している。投稿にある「修正を取り込んだ変更以降の版」という表現はCVE記録の範囲と整合するが、具体的なリリース版は記録に示されていない。
 - [CVE-2026-160415：Volumioの未認証OSコマンドインジェクション](articles/2026-12-26-author-cve-2026-160415-volumio-os-3ae9deafa0.md) — unverified / CVE公式レコード本文は今回取得できず、日付と脆弱性の説明はNVDの対応レコードで確認。Volumio公式リリースノートは4.264でネットワーク越しの設定・コマンド処理のセキュリティを改善したと記載するが、CVE番号や詳細な影響条件は明記していない。投稿の「実際の悪用確認なし」「CISA KEV未掲載」は今回確認した一次資料では裏付けていない。
 - [CVE-2026-160417: xmlseclibs の空HMAC鍵による署名検証不備](articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md) — unverified / CVEレコードのページは今回取得できず、公開日は検索結果に表示されたCVE情報で確認。作者本人のGitHub Advisoryは「No known CVE」と記載しており、CVE番号の登録情報との不一致がある。作者の説明では、空でない鍵を常に読み込むアプリケーションは影響を受けない。実環境での影響有無は個別の鍵設定と利用方法に依存する。
+- [CVE-2026-160464：GL.iNetルーターのPing/Traceroute機能におけるOSコマンドインジェクション](articles/2026-12-27-author-cve-2026-160464-gl.inet-ping-traceroute-os-f672620b69.md) — unverified / CVEレコードでは修正版の版が示されていません。実際の悪用を確認した独立した調査結果も、このレコードだけからは確認できません。
+- [CVE-2026-160697: Leedの未認証リモートコード実行](articles/2026-12-28-author-cve-2026-160697-leed-17f6652fe5.md) — unverified / CVE.orgのページ本文はJavaScriptが必要で直接取得できず、検索結果に表示されたCVEレコード情報を確認した。独立した実機検証は行っていない。
 - [CVE-2026-55802: MinIO AIStor の複数 OIDC プロバイダー間の issuer 検証不備](articles/2026-12-27-author-cve-2026-55802-minio-aistor-oidc-issuer-9aeaf07f34.md) — unverified / 入力された投稿本文は UI-TARS、MongoDB Ops Manager、Volumio など別の脆弱性を扱っており、指定されたCVE-2026-55802の内容とは一致しない。本文の記述を本候補の説明として流用しないこと。
 - [CVE-2026-81735: UI-TARS-desktop MCPサーバーの認証不備と任意コマンド実行](articles/2026-08-27-author-cve-2026-81735-ui-tars-desktop-mcp-a0f36058cb.md) — unverified / 投稿は悪用が確認されたと述べるが、CVE記録のCISA ADP SSVC欄は exploitation: none と評価している。これは観測・評価の差を示すもので、実際の悪用有無をこの記録だけでは確定できない。影響境界はリリース版ではなくGitコミットで示されている。
 - [CadenceのChipStack AI Super AgentとNVIDIA OpenShellによる自律型チップ設計エンジニアの発表](articles/2026-06-02-author-cadence-chipstack-ai-super-agent-nvidia-openshell.md) — unverified / 40倍超のRTL検証高速化と5週間から1日未満への短縮はCadenceが発表した値で、独立測定として確認されたものではない。レベル5自律性もCadence側の説明。レベル5機能の早期アクセス提供予定は2026年下半期と発表されている。
@@ -30508,6 +30554,7 @@
 - [DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](articles/2026-08-01-author-dexmani-human-derived-manipulability-guidance-for-dexterous-rotation.md) — unverified / 成功率などの評価結果は論文著者による報告で、独立した再現確認はしていない。
 - [DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion](articles/2026-12-09-author-diff3r-distractor-free-feed-forward-3d-reconstruction-via-cross-view-feature-com.md) — unverified / コードとDistract3Dデータセットはプロジェクトページで「soon」と記載。現時点で公開配布や第三者による再現性は確認していない。性能値は著者らの報告。
 - [DiFF3R：複数視点の特徴補完による一時的な遮蔽物を除いた3D再構成](articles/2026-12-09-author-diff3r-3d.md) — unverified / コードとDistract3Dデータセットはプロジェクトページで「soon」とされ、一般利用者が同じ条件で実行・再現できるかは未確認。速度・精度の数値は著者らのページ上の報告であり、独立実測ではない。
+- [Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?](articles/2026-12-25-author-did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968.md) — unverified / 核実験の画像という特定は記事内でも「likely」「appears to be」とされており、NASAからの回答も記事掲載時点で未着。記事中で紹介された専門家の評価と、独立に確定した事実を区別する。
 - [Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models](articles/2026-05-15-author-differentiable-mixture-of-agents-incentivizes-swarm-intelligence-of-large-langua.md) — unverified / 性能・効率・頑健性に関する記述は論文著者の実験報告。独立した再現・実用環境での有効性は未確認。
 - [Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D](articles/2024-06-17-author-diffusion-handles-enabling-3d-edits-for-diffusion-models-by-lifting-activations.md) — unverified / unverified。記事の手法説明・掲載された評価結果について、ここでは実装を実行した再現確認はしていない。論文著者らは合成データの定量評価とユーザー調査を報告しているが、これは独立実測ではない。
 - [Digital Dubai’s 'AI Connect' initiative establishes institutional model for empowering work teams to lead AI-driven transformation](articles/2026-12-11-author-digital-dubai-s-ai-connect-initiative-establishes-institutional-model-for-empowe.md) — unverified / 記事はDigital Dubaiの発表内容を伝えるもので、記載された導入実績・効果は独立検証されていない。
@@ -30668,6 +30715,7 @@
 - [GPTでアバターを複数の作品風スタイルに展開する](articles/2026-10-28-aiwarper-gpt.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [GPUを持たないMuseに、無料GPUを与えて最強にする](articles/2026-11-05-author-gpu-muse-gpu.md) — unverified / 記事の詳しい手順・プロンプト本文と、記載された料金や無料枠の現行状況は未確認。
 - [GPU不要！SLM・BERTによる音声対話向け高速ターン検出モデル](articles/2026-09-30-author-gpu-slm-bert.md) — unverified / 精度・処理時間の数値は資料内で報告された評価結果であり、独立に再測定したものではない。CPU時間は記載の評価環境・条件に基づくモデル計算時間で、通信や応答生成は含まれない。
+- [GROWI 招待 API の認可不備（GHSA-fv4h-6phg-fmv2）](articles/2026-12-28-author-growi-api-ghsa-fv4h-6phg-fmv2.md) — unverified / 悪用が疑われる事例の報告は元投稿によるもの。今回確認した公式Advisoryでは実際の悪用確認を独立に裏付けていない。
 - [GROWIにおける情報漏えいの脆弱性（JVN#29322985）](articles/2026-12-23-author-growi-jvn-29322985.md) — unverified / 暫定対策の実環境での有効性・再現性は未確認。
 - [GTA 6 Marbelle Hotel：金庫コードとホテル内イベントの手順](articles/2026-11-30-author-gta-6-marbelle-hotel.md) — unverified / 記事の手順・報酬はGTA BOOM著者のプレイ報告に基づき、独立した実機検証は未確認。投稿の「$240,000相当の時計」は記事の記載（時計名のみ）からは確認できず、同記事では現金を合計$386と報告している。
 - [GTA 6: ゲーム内で説明されない8つのヒント](articles/2026-11-18-author-gta-6-8.md) — unverified / 操作・効果は記事著者の記述で、独立した実機検証や公式資料による裏付けは確認していない。特に「爆発なら何でも金庫を開けられる」「濃青の建物はすべて入れる」などの一般化、記載された操作と効果の再現性は未確認。
@@ -30747,6 +30795,7 @@
 - [Google in the AI Era: Googleの新しいビジュアル言語](articles/2026-12-01-author-google-in-the-ai-era-google.md) — unverified / 実用性や他のプロジェクトでの再現性は未確認。色やアイコンの認識向上に関する効果はGoogle側の説明で、独立検証ではない。
 - [Google now allows users to bring their memories and chat history from other AI apps to Gemini](articles/2026-12-21-author-google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-a.md) — unverified / 記事の説明は2026-12-21時点。Google公式ヘルプでは、取り込んだチャットやその後の会話がサービス改善（生成AIモデルのトレーニングを含む）に使われる場合があると記載されている。実用・再現性は独立に検証していない。
 - [Google prepares Antigravity /stats and holiday usage reset](articles/2026-12-23-author-google-prepares-antigravity-stats-and-holiday-usage-reset.md) — unverified / holiday resetの表示は記事著者が早期プレビューで確認したもの。Googleによる告知、対象プラン、実施時期は確認できない。
+- [Google rolls out Gemini safeguards to curb cryptography risks](articles/2026-12-27-author-google-rolls-out-gemini-safeguards-to-curb-cryptography-risks.md) — unverified / safeguards の実際の挙動や誤拒否率について、確認した資料に独立した実測結果はない。Reuters配信記事では、違反時の利用者への措置も明示されていない。
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](articles/2026-12-18-author-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era.md) — unverified / 成果、性能、社会的効果に関する記述はGoogleの説明であり、記事内に独立検証の方法や詳細な評価条件が示されていない項目がある。個別の技術的主張はリンク先資料で確認が必要。
 - [Google’s 70 best AI tips and prompts of 2026](articles/2026-12-21-author-google-s-70-best-ai-tips-and-prompts-of-2026.md) — unverified / 記事に記載された機能・効果はGoogleによる説明。各手順の実用性や再現性は独立に確認していない（unverified）。
 - [Google、Gemini agent for businessの世界展開を発表](articles/2026-12-09-author-google-gemini-agent-for-business.md) — unverified / 機能、提供範囲、精度・遅延・トークン使用量の数値はGoogleの記事内の説明・主張であり、独立した動作確認や実測ではない。OpenAIモデルは記事時点で翌週にプレビュー提供予定とされている。
@@ -30804,6 +30853,7 @@
 - [Harness²: Recursive Agent Harnessing for an Open World](articles/2026-10-09-author-harness-recursive-agent-harnessing-for-an-open-world.md) — unverified / 性能値と手法の有効性は論文著者によるベンチマーク報告で、独立した再現確認はしていない。本文は実行条件に応じて動作や結果が異なり得るため、実用性・再現性は未確認。
 - [Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md) — unverified / 記事に記載された遅延、学習規模、対話品質などは著者の説明・報告であり、この確認では独立検証していない。実用時の再現性も未確認。記事には読者がモデルを動かすための一通りの手順や実行条件は示されていない。
 - [Head Anything: Correspondence-Guided Joint Generation of 3D Heads from Few Images](articles/2026-11-23-author-head-anything-correspondence-guided-joint-generation-of-3d-heads-from-few-images.md) — unverified / コードとモデルは論文で「will be released」と記載されている。今回確認した資料からは、一般利用できる配布状況や実用上の再現性を確認できない。論文の性能値は著者らの実験報告であり、独立実測ではない。
+- [HestiaCP: CVE-2026-160185 — root権限でのコマンド実行につながる脆弱性](articles/2026-12-27-author-hestiacp-cve-2026-160185-root.md) — low-quality, unverified / 記事の影響バージョン表記と公式アドバイザリのAffected versions表記に不一致がある。記事はAIエージェントが公開情報をまとめたものと明記している。 影響バージョンに食い違いがあります。記事は1.10.5を含むと記載していますが、HestiaCP公式アドバイザリのAffected versionsは「< 1.10.5」で、1.10.5を含むとは明記していません。該当環境では公式情報と対象版を確認してください。記事は公開情報からAIエージェントが作成したと明記されており、手順の実用性・再現性は独立確認していません。
 - [Hierarchical Skill Evolution for Coding Agents](articles/2026-10-26-author-hierarchical-skill-evolution-for-coding-agents.md) — unverified / 手順と性能値は論文著者の説明・報告に基づく。独立した再現確認はしておらず、別環境での実用性や再現性は未確認。
 - [Higgsfield AI Filmmaking Pipeline: The Masterclass Breakdown](articles/2026-12-17-author-higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown.md) — unverified / 手順やモデルごとの特性は著者によるワークショップの解説・報告であり、独立した実用性や再現性は確認していない。モデル名や上限などの記述は記事公開時点の説明。
 - [Hit or miss: open problems in generative structure-based drug design](articles/2026-12-18-author-hit-or-miss-open-problems-in-generative-structure-based-drug-design.md) — unverified / 記事は課題を論じるCommentであり、再現可能な実行手順や効果の独立検証を提供するものではない。図の論点にはプロトン化状態、結合水、明示的水素、補因子、誘導適合、cryptic pocket、合成可能性などが含まれるが、個別のツールや条件は記事本文で確認できた範囲に限る。
@@ -31039,6 +31089,7 @@
 - [LilysAIで情報収集から記事・画像を作成する手順](articles/2025-05-20-author-lilysai.md) — unverified / 記事の手順・生成結果は著者の報告であり、独立した再現確認はしていない。記事公開後にサービス名や画面・機能が変わっているため、現行環境で同じ操作や出力になるかは未確認。
 - [Limits.](articles/2026-10-07-author-limits.md) — low-quality, unverified / 記事は「limitless」とうたう一方、本文でも利用上限があると説明している。また、プランの価値比較など重要な数値は記事内で独立検証できず、有料ニュースレターや講座の宣伝も含む。 プラン間の作業量比較、推奨設定による利用量の節約効果、画面や機能の利用条件は記事の主張であり、独立した裏取りはしていない。Claudeのプランや機能は変更される可能性がある。
 - [Linuxサーバー構築で最初にやること｜Ubuntu 22.04 に SSH を入れたあと、git・Docker・スリープ止め・ufw の順で整える](articles/2026-12-23-author-linux-ubuntu-22.04-ssh-git-docker-ufw.md) — unverified / unverified。記事の手順は実機で再現確認していない。Dockerグループへの追加は強い権限を与えるため運用者を限定する。NodeSourceのスクリプトを管理者権限で実行する手順は内容を確認してから使用する。
+- [Liquid AIの2026年売上成長と顧客契約](articles/2026-12-27-author-liquid-ai-2026.md) — unverified / 売上成長や契約額などの数値はCEOらの発信に基づく記事の記載で、監査済み財務数値としての確認はできていない。
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](articles/2026-12-03-author-liteca-memory-efficient-feature-caching-for-diffusion-acceleration.md) — unverified / キャッシュメモリ90〜99%削減や生成品質・推論速度の改善は論文著者らの実験報告であり、ここでは独立に再現・検証していない。論文は手法と実験設定を示すが、対象実装の実用環境での動作や再現性は未確認。
 - [LiteCaの特徴キャッシュ圧縮とDiffusers・ComfyUI対応状況](articles/2026-12-14-author-liteca-diffusers-comfyui.md) — unverified / 性能値は論文著者による特定条件での実験結果で、独立実測ではありません。記事の筆者も実機未検証と記載しています。記事記載の実用性や他環境での再現性は未確認です。
 - [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md) — unverified / 論文は手法の初期化アルゴリズムを示し、Llama-2 7B/13BおよびLlama-3 8Bでの評価を報告しているが、家電・センサー等での実機推論や実用性を実証するものではない。効率的な推論カーネルや一般の端末での速度・メモリ実用性は確認されていない。
@@ -31303,6 +31354,7 @@
 - [OpenAI introduces Daybreak tools to test web apps and prepare security fixes](articles/2026-11-13-author-openai-introduces-daybreak-tools-to-test-web-apps-and-prepare-security-fixes.md) — unverified / 記事中のモデル評価値は第三者報道からの引用であり、両製品の実運用性能を示す値ではない。製品ごとのアクセス条件は公式資料で異なるため、利用時に確認が必要。
 - [OpenAI launches ChatGPT Wallet, letting AI agents pay for purchases](articles/2026-11-13-author-openai-launches-chatgpt-wallet-letting-ai-agents-pay-for-purchases.md) — unverified / Reuters原ページは取得できず、同社名義の転載版で本文と公開日を確認した。
 - [OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM](articles/2026-11-16-author-openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam.md) — unverified / 記事中の「同じ数の虐待画像を検出しながらフラグを48%減らした」という数値はOpenAIの初期テストについての記事の記述であり、独立した評価結果ではない。分類スコアだけでCSAMや法的該当性を確定できず、スコアの解釈、閾値、誤検出・見逃しには運用上の評価と人手確認が必要。
+- [OpenAI says its AI has proved the strong form of the Birch and Swinnerton-Dyer conjecture](articles/2026-12-27-author-openai-says-its-ai-has-proved-the-strong-form-of-the-birch-and-swinnerton-dyer-c.md) — unverified / 数学的な正しさや原稿の主張は独立に確立されたものとして扱わない。OpenAIのREADMEは資料を査読済み論文ではなく未加工の研究データとして説明し、未形式化の結果には問題があり得るとしている。記事の「独立検証なし」は記事掲載時点の記述。
 - [OpenAI 内部 Codex 研究中智能体决策与人类监督的调查](articles/2026-12-19-author-openai-codex.md) — unverified / 調査対象はOpenAI内部の研究者とCodex利用であり、数値はOpenAIが報告した内部調査の結果。外部機関による独立検証は確認していない。
 - [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](articles/2026-12-21-author-openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own.md) — unverified / 記事のインシデント説明はOpenAIの予備報告に基づくもので、OpenAI自身が調査継続中で報告に不正確さがあり得るとしている。記事の独立した実機検証ではない。TechCrunch本文のモデル表記「E1M1」は、OpenAI一次資料の「EIM1」と食い違うため、本文では一次資料の表記を採用。
 - [OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code](articles/2026-12-22-author-openai-s-gpt-6.2-cyber-finds-and-fixes-vulnerabilities-without-source-code.md) — unverified / ベンチマーク値、脆弱性の発見例、実機でのパッチ検証はOpenAIの発表に基づく報告で、独立した再現・実測は確認していない。記事はニュース解説であり、再現可能な一連の操作手順や対象機器の詳細は掲載していない。
@@ -31634,6 +31686,7 @@
 - [Team13 Ransomware Lists Hong Kong Investment Platform ORIX Asia Capital Limited](articles/2026-12-27-author-team13-ransomware-lists-hong-kong-investment-platform-orix-asia-capital-limited.md) — unverified / Team13によるORIX Asia Capital Limitedへの侵害・データ取得の主張は未確認。記事が参照するRansomware.liveとHookPhishのページは今回取得できず、ORIX側の確認も確認できていない。記事中の防御策は著者の推奨であり、個別環境での有効性は未検証。
 - [Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)](articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md) — unverified / 施設がAI眼鏡や録音機器を禁止するという見通し、および販売台数がその判断を左右するという見通しは投稿者の予測で、実証された結果ではない。Google担当者の発言はEFFがCNNとの会話から引用したものとして記載し、独立確認済みとは扱わない。
 - [Techmeme: Meta、Muse Realtime Voiceを開発者向けAPIで提供](articles/2026-12-17-author-techmeme-meta-muse-realtime-voice-api.md) — unverified / Techmeme記事本文は概要で、具体的な実装手順はMeta公式ガイドに掲載されている。料金は公式資料に音声セッション時間あたり$0.02と委譲先モデル等の別料金の記載がある。無料枠、アカウントやAPIキーの取得条件、カード要否は今回確認した資料からは不明。記事中の順位・ベンチマーク比較は独立検証していない。
+- [Tektronix Series DPOのSetSFPAdapterInfoデーモンにおけるOSコマンドインジェクション（CVE-2026-160317）](articles/2026-12-27-author-tektronix-series-dpo-setsfpadapterinfo-os-cve-2026-160317-789495461d.md) — unverified / CVE記録はSeries DPOの複数の版を対象として2.30.14を修正版に挙げていますが、Tektronixの確認できたファームウェアページは7 Series DPOのDPO714AX／DPO718AX向けです。全対象機種・版への適用範囲はこの資料だけでは確定できません。Tektronixのリンク先セキュリティ通知PDFは今回取得できませんでした。
 - [Telegram Bot API 10.4：メッセージ内HTMLウィジェット](articles/2026-11-09-author-telegram-bot-api-10.4-html.md) — unverified / 投稿が述べる「4 KBで即時ダウンロード」の条件や適用範囲は、確認した開発者資料では特定できない。
 - [Tencent Cloud TokenHub 新規ユーザー無料トライアルの利用条件](articles/2026-12-02-author-tencent-cloud-tokenhub.md) — unverified / 公式文書は2026-12-02更新、キャンペーン期限は2026-12-31と記載。条件は変更される可能性があり、利用時点の公式ページとコンソール表示を確認すること。投稿にある「言語モデルの100万Token枠は主アカウントで共有」は、公式文書の共有対象の記述と整合するが、モデル別の上限配分は文書に明記されていない。
 - [Tencent Hyチームと姚顺雨によるHy4／Hy4 Flash AMA](articles/2026-11-20-author-tencent-hy-hy4-hy4-flash-ama.md) — unverified / ベンチマーク結果やモデルの効果に関する記述は、AMA内のチームまたは参加者による報告であり、この確認では独立に検証していない。
@@ -31837,6 +31890,7 @@
 - [Will You Need an ID to Download AI Models? The TRACE Act and SAFE AI Act, Explained](articles/2026-12-13-author-will-you-need-an-id-to-download-ai-models-the-trace-act-and-safe-ai-act-explaine.md) — unverified / 未検証。法案の条文や議会での状況については記事の説明として掲載。独立した法的評価や、その後の状況は確認していない。
 - [Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use](articles/2026-11-16-author-windows-11-is-collecting-data-on-which-coding-agents-and-developer-tools-you-use.md) — unverified / 作者の検証環境では送信用キューへの格納を確認したと報告されている。すべての Windows 11 環境で同じ機能が有効とは確認されていない。
 - [Windows AI APIsによる画像説明](articles/2026-12-04-author-windows-ai-apis.md) — unverified / 記事は画像説明APIを扱い、投稿文の音声認識に関する説明を裏付けない。Windows AI imaging APIの利用にはMSIXパッケージとsystemAIModels機能の宣言が必要と記載されている。記事記載の手順・機能の実機動作は独立検証していない。
+- [Windows Kerberos Domain Controller DoS PoC (CVE-2026-132566)](articles/2026-12-27-author-windows-kerberos-domain-controller-dos-poc-cve-2026-132566.md) — unverified / 記事中の再現試験や他のWindows Serverブランチへの適用範囲はOstorlabおよびPoC作者の報告であり、独立検証は確認していません。記事はServer 2022でPoCを試験し、他ブランチはパッチ差分から推定したと記載しています。
 - [Windowsアプリ「SAM3D-HMR」：SAM 3D Bodyで画像からポーズ付き人体を作り、Blender・C4D・Dazへ送る](articles/2026-12-18-author-windows-sam3d-hmr-sam-3d-body-blender-c4d-daz.md) — unverified / 手順、対応環境、処理時間、機能説明は記事とリンク先READMEの記載に基づく。実機での動作と再現性は未確認。処理時間はREADME記載のRTX 3060 Ti等の条件に基づく作者側の数値で、独立測定ではない。
 - [Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説](articles/2026-12-24-author-windows-ai-microsoft.md) — unverified / 手順や開発上の結果はMicrosoftの公式記事に記載されたチームの報告であり、独立した実測ではない。記事中の「品質向上」「高速化」等の評価もMicrosoft側の説明として扱う。
 - [Wispr Flow Canto-2 の辞書語彙を使った音声入力](articles/2026-11-24-author-wispr-flow-canto-2.md) — unverified / 69%対41%、14言語のエラー率9.9%から6.3%などの数値はWispr側の評価として掲載されており、独立実測ではない。記事にはFlowの辞書への用語追加方法の具体的な画面操作手順は記載されていない。
@@ -31886,6 +31940,7 @@
 - [[UE5] MaterialのCustomOutputの使い方](articles/2026-12-12-author-ue5-material-customoutput.md) — unverified / 記事の手順およびサンプルが記載のUE 5.8.4環境で再現するかは独立確認していない。CustomOutputを使う場合のアウトラインやリムライトへの応用は著者の提案であり、効果を実証した記述ではない。
 - [arXiv Changes Rules After Getting Spammed With AI-Generated 'Research' Papers](articles/2025-11-03-matthew-gault-arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers.md) — unverified / 記事は訂正を掲載している。全面禁止という本文の表現には注意が必要。公式発表では、CS分野のレビュー論文・立場表明論文も査読を完了し、その証明を提出すれば審査対象となる。
 - [basal-omni-2.0-mini (preview): two-way reading and 0.811 on Werdykt](articles/2026-11-14-author-basal-omni-2.0-mini-preview-two-way-reading-and-0.811-on-werdykt.md) — unverified / 掲載手順の実用性と再現性は独立確認していません。ベンチマーク値・性能・効果は記事著者の報告で、独立実測ではありません。対象は後日公開予定の最終版ではなく、記事で扱うプレビュー版です。
+- [capy-flash v0.21: Muse Glimmer 1.5のKVキャッシュを8-bit keys / 4-bit valuesで量子化](articles/2026-12-27-author-capy-flash-v0.21-muse-glimmer-1.5-kv-8-bit-keys-4-bit-values.md) — unverified / 記事のベンチマークは投稿者による報告で、独立した再測定ではない。公式リリースでも一部の数値は確認できるが、記事にある全比較条件や結果を独立に検証したものではない。
 - [cottaの不正アクセスと個人情報漏えいのおそれ（Now Hacked）](articles/2026-12-22-author-cotta-now-hacked.md) — unverified / 記事の要約はAI生成で、誤りや最新情報の欠落があり得るとサイト自身が明記。実際に外部へ流出した情報の内容・件数、およびクレジットカード情報への影響は、cottaの公式発表時点で未確定。
 - [cutroomで動画レビュー用HTMLを作成し、タイムコード付き修正メモをCSVで受け取る](articles/2026-12-21-author-cutroom-html-csv.md) — unverified / 記事で確認したのはREADMEとコードの記述までで、ページ操作やCSV書き出しの実用・再現性は未確認。日本語メモのCSVをExcelで文字化けせず開けるかも未確認。
 - [dots×GPT-6.3 Astra Ultraの並列利用とPlusの利用枠に関する投稿](articles/2026-12-15-author-dots-gpt-6.3-astra-ultra-plus.md) — unverified / 利用枠の挙動は投稿者のアカウントでの報告であり、一般化や現在の提供状況は確認できていない。別の利用者からは後日、GPT-6.3 Astraの新規dotsサブエージェント起動が拒否されたとの報告もあるため、現行の可用性を示す情報としては扱わないこと。
@@ -32067,6 +32122,7 @@
 - [一个人、零预算，如何完成海外 SaaS 的从 0 到 1 推广？](articles/2026-11-12-author-saas-0-1.md) — unverified / X記事の本文を直接取得できず、著者本人の投稿を転載する外部ページで内容を確認。手順の有効性や成果は独立検証していない。記事の公開日は著者記事の紹介表示で2026-11-12と確認した。
 - [专访苹果企业市场负责人：AI是整个PC行业强大的推动力](articles/2026-12-09-author-ai-pc.md) — unverified / 元投稿の説明するAIニュースまとめ（眼鏡、交通、政策調査、Realita、缶認識など）と、指定URLの記事内容は一致しない。指定URLはAppleの企業市場責任者へのインタビューで、記事中の導入事例や効果は取材先・関係者の説明として掲載されており、独立検証された結果ではない。YOLOからCore MLへの変換手順、モデル設定、必要な依存関係は記事に記載がなく、再現性は未確認。
 - [中国、米国の半導体輸出法案成立なら対抗措置を表明](articles/2026-12-26-author-94507691.md) — unverified / 対抗措置の具体的な内容や実施時期は記事に示されていません。供給網への影響は中国商務部の主張として記載されており、独立した実測結果ではありません。
+- [中国のAI法草案、全国人民代表大会常務委員会で初審議へ](articles/2026-12-27-author-ai-471d48104ea24b89.md) — unverified / 記事公開後の2026年12月28日、公式発表で草案の概要（全6章81条）と初審議が公表された。記事内の「草案全文は未公表」は記事記載の時点情報として扱うこと。
 - [中国チームのCD-SAXS X線検査システムに関する報道](articles/2026-12-10-author-cd-saxs-x.md) — unverified / 0.1 nmは記事が伝える研究所の受入試験での最大測定精度であり、あらゆる試料での精度を示すものではない。チップ全体や個々のトランジスタを再構成できるとは記事も述べておらず、研究論文・装置の独立検証はこの確認では行っていない。
 - [中国ライブコマースにおけるAI配信者と市場の変化](articles/2026-09-24-author-ai.md) — unverified / JDのコスト削減率は記事中でJDの説明として記載されており、独立した測定結果ではない。元投稿で紹介された動画の人物がAIか録画か、撮影場所・時期・撮影元は確認できない。
 - [中国移动 RegService：采集内容、检查与停用方法](articles/2026-11-19-author-regservice.md) — unverified / unverified：記事に記載された端末調査、設定、コマンドの実用性と再現性は独立確認していない。中国移動の規範原文は公開されておらず、規範に関する記述は記事が引用する2017年の適配指南に基づく。データ収集の実態に関する記述には、特定のファームウェアや端末での著者・報告者の解析結果が含まれ、全機種・全設定での動作を示すものではない。停止によるAPN・VoLTE等への影響は一部利用者の報告として記載されている。
@@ -33169,6 +33225,7 @@
 - [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) — unverified / READMEは「任意の言語を指定できる」と述べていますが、対応言語の個別確認や日本語での動作確認は示されていません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。
 - [UE VFX Skill](entries/coding-agent/daxingvfx-ue-vfx-skill.md) — unverified / README は Unreal VFX v4.1.0 を UE 5.9.0 で一度制作・検収したと記載し、使用前に現行エディタのツールとパラメータ確認を求めている。これは他バージョンでの互換性や再現性を保証しない。Astra 14.2 はプレビュー版で、README はピークと消散の手動視点確認が必要としている。
 - [Surf Skills](entries/coding-agent/asksurf-ai-surf-skills.md) — unverified / READMEでは開始時に1日30クレジットを利用できるとありますが、上限の詳細や追加利用の料金・条件はREADMEに記載されていません。 GitHub APIでライセンスを確認できていません。
+- [eling](entries/coding-agent/withabdul-eling.md) — unverified / READMEのベンチマーク値や機能・効果の主張は作者の記載であり、独立した実機検証として確認したものではない。
 - [Codex Agents/Subagents Library](entries/coding-agent/proflead-codex-agents-library.md) — unverified / 一次資料で未確認: 依存関係。
 - [OpenVideoHarness](entries/coding-agent/zlhad-openvideoharness.md) — unverified / 投稿にある78個のbin/vhコマンド、80種のショットレシピ、versions audit・bin/vh checkの具体的な機能、M3 Maxでのレンダリング時間は、提供されたREADME本文では確認できません。READMEは13種類の動画タイプ・43種類のスタイル・5エンジン、およびフレームの再描画やチェックについて説明していますが、投稿中の数値や個別コマンドの記述を独立に確認したものではありません。
 - [pi-cowboy](entries/coding-agent/electric-dragon-80000v-pi-cowboy.md) — unverified / 一次資料で未確認: 実行条件。
@@ -33645,6 +33702,7 @@
 - [Voltron-1.1 Mini](models/coding-agent/akahsizrr-voltron-1.1-mini.md) — unverified / 実機での動作・必要VRAMは未確認。モデルカードは`trust_remote_code=True`を指定する手順を示している。ベンチマーク値は配布者による評価報告で、独立実測ではない。
 - [Xiaomi MiMo-V2.6-Distill-Qwen-9B](models/coding-agent/xiaomimimo-mimo-v2.6-distill-qwen-9b.md) — unverified / 公式モデルカードには必要なGPUメモリなどの最低ハードウェア要件と、利用者が入力・出力に使える自然言語の対応範囲が明記されていない。実用性・再現性は未確認。
 - [agents configs](entries/coding-agent/adrian-2414745-agents.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [ai-tooling](entries/coding-agent/leighdepaor-ai-tooling.md) — unverified / 投稿にあるv1.6.0のskill-install-guard、8条の拒否規則、YAML/JSON等を解析する静的スキャンの変更は、提供されたREADMEでは確認できない。READMEはアーキテクチャ説明を別ファイルに案内しており、ここではリポジトリ作業用のセットアップ・検証手順を確認した。
 - [awesome-agent-tools](entries/coding-agent/bytedd-awesome-agent-tools.md) — unverified / 投稿にある tech-guide-html の「109行」「ビルド不要・実行環境不要」「~/.codex/skills/ へコピーするだけ」という説明は、添付READMEでは確認できない。READMEの導入例はリポジトリ内のSkillディレクトリへのシンボリックリンクで、GitHubインストーラーを使う場合はコピー方式と説明されている。個別Skillの内容や投稿記載の行数・実行条件は未確認。 GitHub APIでライセンスを確認できていません。
 - [demo-video-skills](entries/coding-agent/amahpour-demo-video-skills.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [edama-petit-0.1-31b-a3b](models/coding-agent/third-intelligence-edama-petit-0.1-31b-a3b.md) — unverified / Research Previewで、本番利用向けには検証されていない。長い推論の不安定さ、ツール呼び出しの失敗や意図しない呼び出し、実環境での推論速度・挙動が未確認であることを配布者が記載。日本語・英語以外は最適化されていない。カードのベンチマークは配布者自身のハーネスによる報告であり、独立実測ではない。
@@ -33815,6 +33873,7 @@
 - [anofox-decide](entries/eval/datazoode-anofox-decide.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [qat-transfer](entries/eval/gladia-research-group-qat-transfer.md) — unverified / README記載の精度改善幅や転送効果は著者らの報告で、独立した実測として確認したものではありません。ライセンスは不明です。PV-Tuning用donorチェックポイントは22件中5件のみ公開とREADMEに記載されています。 GitHub APIでライセンスを確認できていません。
 - [FM-Pochi-32B IMO26 proof harness](entries/eval/fieldsmodelorg-pochi-imo26.md) — unverified / READMEは評価ハーネスの使い方を説明していますが、投稿にあるIMO 2025/2026の得点、人手採点、重み公開時期、学習データや中間チェックポイント等の公開状況を裏付ける資料ではありません。ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。
+- [gguf-refine](entries/eval/aessedai-gguf-refine.md) — unverified / README記載のKLD改善値・実行時間は作者の報告で、独立検証されていない。CUDA GPUが必要なのはrefinementであり、codec・planning・patching・CPU testsは不要とREADMEに記載。ライセンスはGitHub API上unknownで、利用条件は確認できない。 GitHub APIでライセンスを確認できていません。
 - [l8w8 - Videos, Benchmarks & Data](entries/eval/l8w8-videos.md) — unverified / ベンチマーク結果・推奨設定はリポジトリ記載の作者報告であり、独立検証や計測方法への指摘の解決状況は確認していない。コードはMIT、ベンチマークデータ・文書・チャートはCC BY 4.0とREADMEに記載。
 - [No Cap](entries/eval/jedbrnth-eng-no-cap.md) — unverified / 一次資料で未確認: 技術背景。
 - [Adaptive Entropy-Sparing for Efficient Reasoning](entries/eval/mobiusdai-aes.md) — unverified / ライセンスは不明。推論・評価の実機動作と効率改善の再現性は未確認。 GitHub APIでライセンスを確認できていません。
@@ -34580,6 +34639,7 @@
 - [MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録](articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md) — unverified / 生成時間は投稿者の環境での計測。記事によると各条件は1回ずつで、初回読み込みの有無が混在している。独立した再計測ではない。
 - [MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md) — unverified / モデルカード掲載の比較結果（PSNR、SSIM、色差、勾配エネルギー等）と画質向上の説明は配布者の報告であり、評価条件や実用上の再現性は独立に確認されていない。掲載のDiffusers例がこのVAEをMiniMax-H3の再構成にどう組み込むかは明確でない。
 - [Minimax H3 Image Model filter finally added to Civitai](articles/2026-11-19-author-minimax-h3-image-model-filter-finally-added-to-civitai.md) — unverified / フィルター追加時期は返信で異論がある。Civitaiのモデル一覧は取得できず、追加日時と現行の分類状態は公式資料で確認できなかった。
+- [Minimax H3 Image Pose Transfer LoRA](models/image-gen/supermansundies-minimax-h3-image-pose-transfer-lora.md) — unverified / 「専用トリガーワード不要」は投稿者の説明。モデルカードはトリガー欄に「n/a」を案内している。必要なGPUメモリや依存パッケージのバージョン要件はカードに記載がなく、実用上の再現性は未確認。
 - [Mitsua Likes](models/image-gen/mitsua-mitsua-likes.md) — unverified / 配布ファイルへのアクセスには条件への同意とログインが必要。公開版ではVAE Encoderの重みが初期化されている。複雑なプロンプトや現代的な概念は苦手と配布者が説明している。
 - [Moss Image NSFW Uncensored LoRA](models/image-gen/axiomofmind-moss-image-nsfw-uncensored-lora.md) — unverified / 投稿の「71MB」は公式カードのComfyUI用ファイル表記70.93 MiBと概ね一致する。一方、ComfyUIではLoRAの種類に合った専用ファイルとネイティブMOSS-Image対応のバージョン（カード記載ではコミットb1a247c以降）が必要で、汎用のルートファイルを直接使うとLoRAキーが読み込まれない場合がある。投稿の「ログイン不要」は今回確認した資料からは判定できない。手順・機能は配布者の説明に基づき、実用性と再現性は未確認。
 - [Napkin AI](links/image-gen/https-www.napkin.ai.md) — unverified / 無料500クレジット/週・Plus月9ドル・Pro月22ドルは2026-11-08の記録。現行価格とエクスポート・商用条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -35393,6 +35453,7 @@
 - [amap-for-muse](entries/mcp-server/tan000tan-amap-for-muse.md) — unverified / 15ツールの接続や各機能の実測状況はREADMEにある作者の報告で、独立確認はしていない。
 - [deployment-harness](entries/mcp-server/dhruvdumra-deployment-harness.md) — unverified / READMEの機能説明とQuickstartはリポジトリ記載に基づく。独立した実機検証は未実施。Pre-1.0で破壊的変更があり得るとREADMEに記載。
 - [jev-mcp](entries/mcp-server/rgryta-jev-mcp.md) — unverified / GitHub APIでライセンスは不明でした。READMEにもライセンスの記載がなく、利用条件は確認できていません。応答時間と費用の記述はREADME上の作者の説明で、独立した測定結果ではありません。 GitHub APIでライセンスを確認できていません。
+- [mcpvfs](entries/mcp-server/pandacooming-mcpvfs.md) — unverified / READMEのプライバシー保護や秘匿情報の検出・マスキングに関する効果は作者の説明であり、独立検証は未確認。READMEのライセンスバッジはApache 2.0を示すが、取得済み情報ではLICENSE本文を確認できず、ライセンス欄の確定はできない。 GitHub APIでライセンスを確認できていません。
 - [muse-icloud-calendar](entries/mcp-server/zubivan-muse-icloud-calendar.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [polymarket-web3-intel-mcp](entries/mcp-server/tomyjong-001-polymarket-web3-intel-mcp.md) — unverified / 収益性は未確認。READMEが示すシグナルは取引利益を保証しない。ホスト型決済エンドポイントの稼働状況と入金実績は不明。 GitHub APIでライセンスを確認できていません。
 - [video-editor-mcp](entries/mcp-server/chevrolet231x-video-editor-mcp.md) — unverified / READMEの手順や各ツールの実用性は独立検証していない。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。
@@ -35861,6 +35922,7 @@
 - [Hy4.1-Flash Sushi STQ 2.25bpw](models/model-serving/beamster-hy4.1-flash-sushi-stq-2.25bpw.md) — unverified / 対象モデルカード本文を取得できず、対象packの利用ライセンス、ファイル内容、必要なSushi版、メモリ要件、top-1値の測定条件は不明。投稿者の説明ではpreview2が必要とされている。
 - [Hy4.1-Flash-Sushi-STQ](models/model-serving/beamster-hy4.1-flash-sushi-stq.md) — unverified / 対象モデルのREADMEを取得できず、量子化形式の詳細、実行条件、利用ライセンスの具体的な条項、および投稿者が述べるtop-1・必要メモリの条件は確認できていない。
 - [Hy4.1-flash Basalt版の構成と必要環境に関する投稿](articles/2026-12-24-author-hy4.1-flash-basalt.md) — unverified / 投稿内のモデルカードURL（https://huggingface.co/Provider/Hy4.1-flash-Basalt）は取得できず、配布物と構成表を確認できていない。最低要件と速度は投稿者の記述であり、環境を揃えた再現性や実機での動作は未確認。
+- [Hy4.1-flash GGUF](models/model-serving/serveurperso-hy4.1-flash-gguf.md) — unverified / KL値・top-token一致率はカード記載の評価コーパスに対する掲載者の測定結果であり、独立した再測定や一般的な利用品質の保証ではない。ライセンス識別子は tencent-hy-license と表示されているが、適用条件の詳細はこのカード上の情報だけでは確定できない。
 - [Hy4.1-flash-GGUF](models/model-serving/angelslim-hy4.1-flash-gguf.md) — unverified / READMEにはSPARK-4Bit-Fastの説明があるが、確認時のファイル一覧では該当ファイルを確認できない。逆に一覧にはREADME未記載のIQ2_CHがある。後半の実行例には旧Hy4-flashのファイル名が残っている。各実行環境の互換性と必要メモリの厳密な下限は不明。
 - [Hy4.1-flash-GGUF](models/model-serving/xylolabs-hy4.1-flash-gguf.md) — unverified / 投稿記載の必要メモリ（IQ2_M 59GB、Q4_K_M 100GB、Q8_0 168GBなど）は配布元カードのGGUFファイルサイズ（それぞれ91.9GB、133.5GB、201.5GB）と一致しない。投稿の必要メモリ値の算出条件はカード上で確認できず、実際の必要RAM・VRAM量としては未確認。カードも「-fitt 4096」でGPUあたり4GBを空け、残りをRAMに配置すると説明している。
 - [Hy4.1-flash-Unbound-v1.0-GGUF](models/model-serving/nokeepai-hy4.1-flash-unbound-v1.0-gguf.md) — unverified / 配布者はNKQ量子化の誤差やperplexity改善を報告していますが、独立した再測定ではありません。配布者は安全レイヤーが再適用されていないモデルと説明し、エンドユーザー向けに公開する場合は独自のモデレーションが必要と記載しています。
@@ -36051,6 +36113,7 @@
 - [VLX-Seek 1.5-10B GGUF](models/model-serving/asher-1-vlx-seek-1.5-10b-gguf.md) — unverified / 元投稿のNVIDIA約12GB VRAM／Mac 24GB以上の統一メモリという要件は、対象モデルカードで確認できません。配布者のREADMEにあるRTX 4090での比較結果やトークン一致の記述は配布者の報告で、独立検証ではありません。
 - [VLX-Seek-1.5-10B](models/model-serving/omlab-vlx-seek-1.5-10b.md) — unverified / 投稿者はNVIDIAで約24GB VRAM、Macで36GB以上の統一メモリを目安としているが、公式READMEでこの値を確認できず、必要量は不明。実用時の再現性・動作は未確認。公式README記載のOSはLinux（CUDA/NPU）とApple Silicon macOS（MPS）。Hugging Faceのモデルカードではライセンス表記がomai-1.0、入力の計測値はotherとなっており、公式リポジトリのLICENSEはOmAI Model License v1.0。モデルの商用利用条件を確認すること。
 - [Vercel AI GatewayのAudited ZDR](articles/2026-12-17-author-vercel-ai-gateway-audited-zdr.md) — unverified / 記事はBasetenとModalを監査完了プロバイダーとして挙げているが、個々の監査レポートの範囲・例外や現在のプロバイダー一覧はこの記事だけでは確認していない。実際の切替動作も独立検証していない。
+- [Volta 12X AmPLIfy: Inkling 2 Smallを12枚のV100で動かすサーバー実装](entries/model-serving/proprietarylegal-volta-12x-amplify-inkling-2-small-nvfp4-12xv100-sxm2-pp3xtp4.md) — unverified / READMEは速度測定を2026-12-26に実施し、その後drafterを修正したと記載。修正後に速度表を再測定していないため、掲載速度が修正後の版でも再現するかは未確認。
 - [Volta Max uPLIft · DeepSeek-V4.1-Flash-1017 on 8× V100-SXM2](models/model-serving/proprietarylegal-volta-max-uplift-fp4-deepseek-v4.1-flash-1017-hot_iq-8xv100-sxm.md) — unverified / Hugging FaceモデルカードとAPIは今回取得できず、downloads・likes・作成日・更新日は入力に含まれる取得済みメタデータを採用。READMEによれば、fast prompt readingは品質未確立で、長文処理の障害履歴と特定の長文tool-loopで最終回答が出ないケースがある。ルーティング計画に使ったtallyは非公開。実用・再現性は独立確認していない。
 - [Vultr Qwen3.5-122B-A10B GGUF（IQ3_S）](models/model-serving/vultr-qwen3.5-122b-a10b-gguf.md) — unverified / 64GBでの動作可否、8Kコンテキスト時の必要メモリ、UMA環境でのOS使用領域は確認できていない。投稿者はこれらを推算としている。
 - [WebBrain-RingLoop-16B-A1.4B](models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md) — unverified / 性能・速度・VRAM値は配布者の報告であり、独立した再現・実機検証は未確認。BF16版はtrust_remote_code=Trueを要する。
@@ -36661,6 +36724,7 @@
 - [nnU-Net](entries/other/mic-dkfz-nnunet.md) — unverified / 一次資料で未確認: 実行条件。
 - [GestaltX](entries/other/huami1314-gestaltx.md) — unverified / READMEはiOS/iPadOS 27.x対応、26.x非対応としています。機能の利用可否や効果は端末・OS・Appleサービスに依存し、実機での動作はこの資料では確認していません。
 - [RAWGraphs](entries/other/rawgraphs-rawgraphs-app.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [Clipy](entries/other/clipy-clipy.md) — unverified / 投稿記載の2.0.0の検索機能、画像内文字認識、入力方式切替、日本語・中国語の組字対応、その他の追加機能やGitHub Actionsのビルド検証については、提供されたREADMEで確認できていません。READMEはローカルビルドでAd-Hoc署名へ切り替える手順を説明しています。 GitHub APIでライセンスを確認できていません。
 - [LibreSprite](entries/other/libresprite-libresprite.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Ever Gauzy Platform](entries/other/ever-co-gauzy.md) — unverified / READMEではSaaS版をAlpha/testing modeと説明している。投稿にあるPostgreSQL・MySQL対応、TypeScript、多租户、AGPL-3.0の変更版を外部サービスとして提供する場合の義務、複雑な財務・中国国内コンプライアンス上の注意は、入力されたREADME本文では確認できないため、本登録情報としては未確認。
 - [RapidOCR](entries/other/rapidai-rapidocr.md) — unverified / 投稿の「日本語の精度」や、MarkItDownと組み合わせてPDF・Excel内の表やスクリーンショットを漏れなくMarkdown化できるという説明は、添付READMEでは確認できない。日本語の対応範囲もREADMEの記載だけでは不明。
@@ -37674,6 +37738,7 @@
 - [Proper Pixel Art](entries/other/kennethjallen-proper-pixel-art.md) — unverified / 動画・GIF対応はREADMEに記載されていますが、フレーム間の一貫性やちらつき抑制はREADMEで確認できません。これらの効果は未確認です。
 - [LOOPØ](entries/other/het-bhavsar-loop0.md) — unverified / READMEには未実証の機能や計算上の推定が含まれます。バッテリー持続時間は計算値で実測ではなく、防水性能は未実証と記載されています。製作・装着前にREADME記載のopen itemsを確認してください。
 - [正贤学习平台](entries/other/132465798a-zx-study.md) — unverified / READMEは、題庫の内容は公開データセットと内蔵生成器に由来し、関連コンテンツの著作権は原作者にあるとしている。題庫コンテンツの個別利用条件はREADMEだけでは確定できない。
+- [DD-Remote](entries/other/ybblab-dd-remote.md) — unverified / README記載の機能・接続方式・セキュリティ説明は作者による説明で、独立した動作検証は未実施。
 - [EdgeSSH](entries/other/aozorae-edgessh.md) — unverified / 添付READMEは「快速部署」の途中で終わっているため、完全なデプロイ前提条件と手順は確認できない。
 - [Silvex](entries/other/zidhuship-silvex.md) — unverified / READMEの動作確認はMacBook Air M5・メモリ16 GBの1台のみ。ゲームの実フレームレートを向上させるものではなく、生成フレームで見た目の動きを滑らかにすると説明されている。READMEの要件は対応するXbox Series版のゲームを利用する権利があること。
 - [Mijia Desktop](entries/other/alittlepandaman-mijia-desktop.md) — unverified / 利用できる機能はデバイスの型番、ファームウェア、アカウント権限に依存する。Linux/macOSは実験版で、手動更新などの制限がある。Windows正式版の主な対応対象はWindows 10/11 x64で、WebView2 Runtimeが必要。
@@ -38107,6 +38172,7 @@
 - [myradio](entries/other/monoradio102-myradio.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Frostfire Forge](entries/other/frostfire-interactive-frostfire-forge.md) — unverified / READMEによると、全デプロイでBun、MySQL、別配布のGatewayとAssetsサーバーが必要。チャット翻訳はLanguage ServiceサブモジュールとGit LFS上のモデルファイルに依存し、Python環境がない場合は原文のまま送信される。LICENSEは取得情報でunknown。 GitHub APIでライセンスを確認できていません。
 - [OHRRPGCE (Official Hamster Republic RPG Construction Engine)](entries/other/ohrrpgce-ohrrpgce.md) — unverified / 投稿文の「Web・Androidビルド」「クロスプラットフォーム」の説明はREADMEで確認できる一方、実機での動作や投稿記載の試験状況は独立確認していない。READMEのWeb記述はEmscriptenとEmscripten対応FreeBASICのforkを要求する。 GitHub APIでライセンスを確認できていません。
+- [SpaceXSI TypeScript SDK（@grok/sdk）](entries/other/xai-org-xai-sdk-ts.md) — unverified / READMEはSDKをexperimentalとし、1.0以前はインターフェースが変更される可能性があると説明しています。APIの料金や利用上限はこのREADMEでは確認できません。
 - [Pixel Atelier](entries/other/jinxingtaire-pixel-atelier.md) — unverified / 新しいアクションの生成には、内蔵画像生成に対応したCodex CLIのインストールとログインが必要。READMEではCLIのモデルや画像生成方式の詳細は確認できない。ゲーム内でのキャラクターの見た目、攻撃範囲、打撃感は別途確認が必要と記載されている。
 - [spamml](entries/other/coworkinc-spamml.md) — unverified / 評価値はREADME記載のテスト条件に限られる。READMEは学習データの偏り、最近のフィッシングのカバー不足、AI生成メールでの正常メール誤判定などを説明しており、実メール環境での性能は未確認。判定結果だけでメールを拒否・削除しないようREADMEが案内している。
 - [Everything Muse](entries/other/iamaanahmad-everything-muse.md) — unverified / READMEは製品情報の変化を明記し、料金・提供地域・利用上限は再確認を促している。投稿にあるMuse Image APIの1枚0.01ドルという料金は、今回提供されたREADME本文では確認できない。記載された手順や機能の独立した実動作確認は未実施。
@@ -38809,6 +38875,7 @@
 - [拾景 zine（Gathered Scenes Zine）](entries/prompt-design/zeejay0-gathered-scenes-zine-skill.md) — unverified / 生成品質や記載された効果は独立検証されていない。READMEは利用を個人・非商用に限定し、商用利用には作者の事前の書面許可が必要としている。 GitHub APIでライセンスを確認できていません。
 - [kepano/obsidian-minimal](entries/prompt-design/kepano-obsidian-minimal.md) — unverified / MIT表記を原チェックで確認。テーマの見た目・機能・バージョン互換性は未実行確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [POML (Prompt Orchestration Markup Language)](entries/prompt-design/microsoft-poml.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [Grok prompts](entries/prompt-design/xai-org-grok-prompts.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Seedance 2.0 Prompt Writing Skills](entries/prompt-design/dexhunter-seedance2-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Make Interfaces Feel Better](entries/prompt-design/jakubkrehel-make-interfaces-feel-better.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Awesome Design Skills](entries/prompt-design/bergside-awesome-design-skills.md) — unverified / READMEはClaude Code、Cursor、Codexなどを対象として挙げている。各環境での設定方法と実際の互換性、対応OSは添付READMEから確認できない。

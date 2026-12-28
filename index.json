@@ -1,5 +1,5 @@
 {
-  "count": 13718,
+  "count": 13748,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53035,6 +53035,43 @@
       ]
     },
     {
+      "name": "xai-cookbook",
+      "genre": "agent-framework",
+      "url": "https://github.com/xai-org/xai-cookbook",
+      "repo": "xai-org/xai-cookbook",
+      "license": "unknown",
+      "stars": 778,
+      "language": "Python",
+      "created": "2025-02-23",
+      "updated": "2026-12-11",
+      "forks": 256,
+      "open_issues": 67,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 23,
+      "size_kb": 31173,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できていません。READMEの冒頭にある「SpaceXSI」という表記はREADME記載どおりです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137399263852171519"
+      ],
+      "fetched_at": "2026-12-28T16:19:07.865460+00:00",
+      "path": "entries/agent-framework/xai-org-xai-cookbook.md",
+      "summary": "READMEには、Grok SDKを利用するTypeScriptアプリ、ブラウザー・電話・iOS・Android向けの音声エージェント例、Pythonノートブックなどが掲載されています。記事から音声を作る例、MCP経由でSQLiteを読む例、画像から動画を作る例、プロンプトキャッシュやインジェクション対策のガイドなど、",
+      "purposes": [
+        "agent-framework",
+        "video-gen",
+        "development",
+        "data"
+      ]
+    },
+    {
       "name": "Fujitsu One Compression (OneComp)",
       "genre": "agent-framework",
       "url": "https://github.com/FujitsuResearch/OneCompression",
@@ -53873,6 +53910,40 @@
       "purposes": [
         "agent-framework",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Cohub",
+      "genre": "agent-framework",
+      "url": "https://github.com/netaart/cohub",
+      "repo": "netaart/cohub",
+      "license": "Apache-2.0",
+      "stars": 596,
+      "language": "TypeScript",
+      "created": "2026-03-05",
+      "updated": "2026-12-28",
+      "forks": 19,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 41861,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者のMCP説明はREADMEで裏付けられず、READMEにはその仕組みの記載もありません。README記載のCohub概要・機能説明は作者による説明で、独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137498046757790119"
+      ],
+      "fetched_at": "2026-12-28T16:15:49.969307+00:00",
+      "path": "entries/agent-framework/netaart-cohub.md",
+      "summary": "READMEはCohubを、人とエージェントがSpace内でアイデア、プロンプト、ファイルを扱い、共同で作成・保存・共有する場と説明しています。Web、モバイル、CLI、Discord、WeChatから利用でき、ゲーム、アプリ、メディア、オートメーションなどに使えるとも述べています。これらはREADMEの製品説明であり",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -79145,6 +79216,27 @@
       ]
     },
     {
+      "name": "CVE-2026-160185: HestiaCP v-change-web-domain-ftp-path OS command injection",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160185",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の深刻度と公式CVE記録の値は一致しません。CVE記録はCVSS 4.0を9.4、CVSS 3.1を9.9と記載しています。また、記録の「exploit has been publicly disclosed and may be utilized」は実環境での悪用確認を示すものではありません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:12:38.682906+00:00",
+      "path": "articles/2026-12-27-author-cve-2026-160185-hestiacp-v-change-web-domain-ftp-path-os-command-injection-d5538d35d7.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CVE-2026-160189：Apinizer API Gatewayの署名検証不備",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-160189",
@@ -79247,6 +79339,48 @@
       ],
       "fetched_at": "2026-12-28T04:14:04.290773+00:00",
       "path": "articles/2026-12-26-author-cve-2026-160417-xmlseclibs-hmac-c543759627.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160464：GL.iNetルーターのPing/Traceroute機能におけるOSコマンドインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160464",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEレコードでは修正版の版が示されていません。実際の悪用を確認した独立した調査結果も、このレコードだけからは確認できません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:14:04.426074+00:00",
+      "path": "articles/2026-12-27-author-cve-2026-160464-gl.inet-ping-traceroute-os-f672620b69.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160697: Leedの未認証リモートコード実行",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160697",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE.orgのページ本文はJavaScriptが必要で直接取得できず、検索結果に表示されたCVEレコード情報を確認した。独立した実機検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:14:47.459290+00:00",
+      "path": "articles/2026-12-28-author-cve-2026-160697-leed-17f6652fe5.md",
       "purposes": [
         "security"
       ]
@@ -84640,6 +84774,27 @@
       ]
     },
     {
+      "name": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+      "genre": "article",
+      "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "核実験の画像という特定は記事内でも「likely」「appears to be」とされており、NASAからの回答も記事掲載時点で未着。記事中で紹介された専門家の評価と、独立に確定した事実を区別する。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T16:00:16.274827+00:00",
+      "path": "articles/2026-12-25-author-did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "Did Looping Qwen 4 Actually Work? What Held Up (and What Didn’t) When We Re-Tested Properly",
       "genre": "article",
       "url": "https://blog.tiltastech.com/projects/looped-qwen4-controlled-reanalysis/",
@@ -88831,6 +88986,27 @@
       ]
     },
     {
+      "name": "GROWI 招待 API の認可不備（GHSA-fv4h-6phg-fmv2）",
+      "genre": "article",
+      "url": "https://github.com/growilabs/growi/security/advisories/GHSA-fv4h-6phg-fmv2",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "悪用が疑われる事例の報告は元投稿によるもの。今回確認した公式Advisoryでは実際の悪用確認を独立に裏付けていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:11:16.771691+00:00",
+      "path": "articles/2026-12-28-author-growi-api-ghsa-fv4h-6phg-fmv2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GROWIにおける情報漏えいの脆弱性（JVN#29322985）",
       "genre": "article",
       "url": "https://jvn.jp/en/jp/JVN29322985/",
@@ -90765,6 +90941,27 @@
       ]
     },
     {
+      "name": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "genre": "article",
+      "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "safeguards の実際の挙動や誤拒否率について、確認した資料に独立した実測結果はない。Reuters配信記事では、違反時の利用者への措置も明示されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T15:56:01.137632+00:00",
+      "path": "articles/2026-12-27-author-google-rolls-out-gemini-safeguards-to-curb-cryptography-risks.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
@@ -90845,6 +91042,25 @@
       "path": "articles/2026-12-09-author-google-gemini-agent-for-business.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Google、Geminiに暗号解析への安全策を追加",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T15:56:28.235735+00:00",
+      "path": "articles/2026-12-27-author-google-gemini.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -92247,6 +92463,28 @@
       "path": "articles/2026-11-23-author-head-anything-correspondence-guided-joint-generation-of-3d-heads-from-few-images.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "HestiaCP: CVE-2026-160185 — root権限でのコマンド実行につながる脆弱性",
+      "genre": "article",
+      "url": "https://walterstein.eu/en/security-alerts/hestiacp-cve-2026-160185",
+      "published": "2026-12-27",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "記事の影響バージョン表記と公式アドバイザリのAffected versions表記に不一致がある。記事はAIエージェントが公開情報をまとめたものと明記している。 影響バージョンに食い違いがあります。記事は1.10.5を含むと記載していますが、HestiaCP公式アドバイザリのAffected versionsは「< 1.10.5」で、1.10.5を含むとは明記していません。該当環境では公式情報と対象版を確認してください。記事は公開情報からAIエージェントが作成したと明記されており、手順の実用性・再現性は独立確認していません。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:12:42.067358+00:00",
+      "path": "articles/2026-12-27-author-hestiacp-cve-2026-160185-root.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -96358,6 +96596,25 @@
       ]
     },
     {
+      "name": "JVN#95360045: Tera Termおよび同梱プラグインの複数の脆弱性",
+      "genre": "article",
+      "url": "https://jvn.jp/en/jp/JVN95360045/index.html",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:10:34.724282+00:00",
+      "path": "articles/2026-12-08-author-jvn-95360045-tera-term.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "JVN: Cente MQTTcにおける境界外読み取りの脆弱性",
       "genre": "article",
       "url": "https://jvn.jp/en/vu/JVNVU99894117/index.html",
@@ -98457,6 +98714,27 @@
       "purposes": [
         "ops",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Liquid AIの2026年売上成長と顧客契約",
+      "genre": "article",
+      "url": "https://huggingnews.com/ai/liquid-ai-revenue-grows-10-fold-in-2026-as-customer-contracts-top-100-mi-679f11ca",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "売上成長や契約額などの数値はCEOらの発信に基づく記事の記載で、監査済み財務数値としての確認はできていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T15:58:27.134338+00:00",
+      "path": "articles/2026-12-27-author-liquid-ai-2026.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -105525,6 +105803,27 @@
       "purposes": [
         "assistant",
         "development"
+      ]
+    },
+    {
+      "name": "OpenAI says its AI has proved the strong form of the Birch and Swinnerton-Dyer conjecture",
+      "genre": "article",
+      "url": "https://meerkatupdates.com/en/posts/openai-math-strong-bsd-conjecture/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数学的な正しさや原稿の主張は独立に確立されたものとして扱わない。OpenAIのREADMEは資料を査読済み論文ではなく未加工の研究データとして説明し、未形式化の結果には問題があり得るとしている。記事の「独立検証なし」は記事掲載時点の記述。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T15:56:35.147342+00:00",
+      "path": "articles/2026-12-27-author-openai-says-its-ai-has-proved-the-strong-form-of-the-birch-and-swinnerton-dyer-c.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -114406,6 +114705,27 @@
       ]
     },
     {
+      "name": "Tektronix Series DPOのSetSFPAdapterInfoデーモンにおけるOSコマンドインジェクション（CVE-2026-160317）",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160317",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録はSeries DPOの複数の版を対象として2.30.14を修正版に挙げていますが、Tektronixの確認できたファームウェアページは7 Series DPOのDPO714AX／DPO718AX向けです。全対象機種・版への適用範囲はこの資料だけでは確定できません。Tektronixのリンク先セキュリティ通知PDFは今回取得できませんでした。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:14:04.745414+00:00",
+      "path": "articles/2026-12-27-author-tektronix-series-dpo-setsfpadapterinfo-os-cve-2026-160317-789495461d.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Telegram Bot API 10.4：メッセージ内HTMLウィジェット",
       "genre": "article",
       "url": "https://t.me/BotNews/122",
@@ -119926,6 +120246,27 @@
       ]
     },
     {
+      "name": "Windows Kerberos Domain Controller DoS PoC (CVE-2026-132566)",
+      "genre": "article",
+      "url": "https://blog.ostorlab.co/windows-kerberos-domain-controller-dos-cve-2026-132566.html",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の再現試験や他のWindows Serverブランチへの適用範囲はOstorlabおよびPoC作者の報告であり、独立検証は確認していません。記事はServer 2022でPoCを試験し、他ブランチはパッチ差分から推定したと記載しています。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137552824288579667"
+      ],
+      "fetched_at": "2026-12-28T16:12:04.009764+00:00",
+      "path": "articles/2026-12-27-author-windows-kerberos-domain-controller-dos-poc-cve-2026-132566.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Windows Sandboxes: a window into the software that powers the world",
       "genre": "article",
       "url": "https://modal.com/blog/windows-sandboxes-available-beta",
@@ -121146,6 +121487,27 @@
       "path": "articles/2026-11-14-author-basal-omni-2.0-mini-preview-two-way-reading-and-0.811-on-werdykt.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "capy-flash v0.21: Muse Glimmer 1.5のKVキャッシュを8-bit keys / 4-bit valuesで量子化",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yusr2u/capyflash_v021_8bit_keys_and_4bit_values_for_muse/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のベンチマークは投稿者による報告で、独立した再測定ではない。公式リリースでも一部の数値は確認できるが、記事にある全比較条件や結果を独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137432622489866678"
+      ],
+      "fetched_at": "2026-12-28T16:17:19.992807+00:00",
+      "path": "articles/2026-12-27-author-capy-flash-v0.21-muse-glimmer-1.5-kv-8-bit-keys-4-bit-values.md",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -125669,6 +126031,27 @@
       "path": "articles/2026-12-26-author-94507691.md",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "中国のAI法草案、全国人民代表大会常務委員会で初審議へ",
+      "genre": "article",
+      "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開後の2026年12月28日、公式発表で草案の概要（全6章81条）と初審議が公表された。記事内の「草案全文は未公表」は記事記載の時点情報として扱うこと。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137554048723427523"
+      ],
+      "fetched_at": "2026-12-28T15:58:22.127277+00:00",
+      "path": "articles/2026-12-27-author-ai-471d48104ea24b89.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -156689,6 +157072,39 @@
       ]
     },
     {
+      "name": "Grok Build ↔ Claude Code Bridge",
+      "genre": "coding-agent",
+      "url": "https://github.com/xai-org/grok-build-plugin-cc",
+      "repo": "xai-org/grok-build-plugin-cc",
+      "license": "Apache-2.0",
+      "stars": 328,
+      "language": "JavaScript",
+      "created": "2026-07-10",
+      "updated": "2026-11-07",
+      "forks": 91,
+      "open_issues": 68,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 30,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137399263852171519"
+      ],
+      "fetched_at": "2026-12-28T16:19:02.930089+00:00",
+      "path": "entries/coding-agent/xai-org-grok-build-plugin-cc.md",
+      "summary": "Grok BuildをClaude Codeに接続し、コードレビュー、設計・リスクの批評、調査や実装の委任、Claudeのトランスクリプト取り込みを行うプラグイン。実行状況の管理、結果表示、停止にも対応する。",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Chums",
       "genre": "coding-agent",
       "url": "https://github.com/lcoutodemos/chums",
@@ -164488,6 +164904,41 @@
         "coding-agent",
         "data",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "eling",
+      "genre": "coding-agent",
+      "url": "https://github.com/withabdul/eling",
+      "repo": "withabdul/eling",
+      "license": "Apache-2.0",
+      "stars": 76,
+      "language": "Rust",
+      "created": "2026-12-06",
+      "updated": "2026-12-25",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 98,
+      "commit_cadence": "daily",
+      "commits_90d": 98,
+      "size_kb": 1976,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマーク値や機能・効果の主張は作者の記載であり、独立した実機検証として確認したものではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130599747887231136"
+      ],
+      "fetched_at": "2026-12-28T16:02:59.867429+00:00",
+      "path": "entries/coding-agent/withabdul-eling.md",
+      "summary": "READMEによると、elingは会話やコマンド結果をローカルSQLiteデータベースに保存し、後続セッションで関連する記憶を検索してエージェントのコンテキストへ戻すツール。ルールや好みの保存、検索、確認・編集・削除、複数エージェント間での共有を機能として挙げている。対応エージェントとしてAntigravity、Cod",
+      "purposes": [
+        "coding-agent",
+        "data"
       ]
     },
     {
@@ -182257,6 +182708,40 @@
       ]
     },
     {
+      "name": "ai-tooling",
+      "genre": "coding-agent",
+      "url": "https://github.com/LeighdePaor/ai-tooling",
+      "repo": "LeighdePaor/ai-tooling",
+      "license": "MIT",
+      "stars": 0,
+      "language": "PowerShell",
+      "created": "2026-12-03",
+      "updated": "2026-12-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5948,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるv1.6.0のskill-install-guard、8条の拒否規則、YAML/JSON等を解析する静的スキャンの変更は、提供されたREADMEでは確認できない。READMEはアーキテクチャ説明を別ファイルに案内しており、ここではリポジトリ作業用のセットアップ・検証手順を確認した。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137459243846688870"
+      ],
+      "fetched_at": "2026-12-28T16:06:36.378508+00:00",
+      "path": "entries/coding-agent/leighdepaor-ai-tooling.md",
+      "summary": "Claude Code、Codex互換ツール、Gemini CLI、GitHub Copilot、Cursor、Windsurf向けの指示や設定を共通の場所で管理し、各ツール用のアダプターから参照する構成を提供する。READMEにはセットアップ用スクリプトと、構成・インデックス・アダプター参照などを確認する検証スクリプ",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "awesome-agent-tools",
       "genre": "coding-agent",
       "url": "https://github.com/bytedd/awesome-agent-tools",
@@ -188670,6 +189155,41 @@
       "purposes": [
         "eval",
         "ops"
+      ]
+    },
+    {
+      "name": "gguf-refine",
+      "genre": "eval",
+      "url": "https://github.com/AesSedai/gguf-refine",
+      "repo": "AesSedai/gguf-refine",
+      "license": "unknown",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のKLD改善値・実行時間は作者の報告で、独立検証されていない。CUDA GPUが必要なのはrefinementであり、codec・planning・patching・CPU testsは不要とREADMEに記載。ライセンスはGitHub API上unknownで、利用条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 4,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 423,
+      "created": "2026-11-23",
+      "updated": "2026-12-07",
+      "commits_30d": 14,
+      "commits_90d": 23,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137475399294554187"
+      ],
+      "fetched_at": "2026-12-28T16:16:27.310005+00:00",
+      "path": "entries/eval/aessedai-gguf-refine.md",
+      "summary": "Stock GGUFのブロック形式と固定スケールを保ち、校正アクティベーション由来のHessianを使って量子化コードを最適化する。per-tensorの型割り当てと、native referenceに対するKLD評価にも対応するとREADMEに記載。llama.cppの未改変ビルドで出力を読み込めるとしている。",
+      "purposes": [
+        "eval",
+        "model-serving"
       ]
     },
     {
@@ -215944,6 +216464,33 @@
       ],
       "fetched_at": "2026-12-25T01:54:04.905746+00:00",
       "path": "articles/2026-11-19-author-minimax-h3-image-model-filter-finally-added-to-civitai.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Minimax H3 Image Pose Transfer LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/supermansundies/Minimax-H3-Image-Pose-Transfer-Lora",
+      "model": "supermansundies/Minimax-H3-Image-Pose-Transfer-Lora",
+      "license": "apache-2.0",
+      "downloads": 5952,
+      "likes": 115,
+      "created": "2026-11-25",
+      "updated": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「専用トリガーワード不要」は投稿者の説明。モデルカードはトリガー欄に「n/a」を案内している。必要なGPUメモリや依存パッケージのバージョン要件はカードに記載がなく、実用上の再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125496853714407787"
+      ],
+      "fetched_at": "2026-12-28T16:02:37+00:00",
+      "path": "models/image-gen/supermansundies-minimax-h3-image-pose-transfer-lora.md",
+      "summary": "モデルカードの説明では、参照画像のポーズを対象画像へ移すMiniMax H3 Image用LoRAです。例のプロンプトはPicture 2の人物・キャラクターをPicture 1のポーズにし、Picture 2の背景を保つよう指示しています。",
       "purposes": [
         "image-gen"
       ]
@@ -246479,6 +247026,40 @@
       ]
     },
     {
+      "name": "mcpvfs",
+      "genre": "mcp-server",
+      "url": "https://github.com/pandacooming/mcpvfs",
+      "repo": "pandacooming/mcpvfs",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Go",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 6030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのプライバシー保護や秘匿情報の検出・マスキングに関する効果は作者の説明であり、独立検証は未確認。READMEのライセンスバッジはApache 2.0を示すが、取得済み情報ではLICENSE本文を確認できず、ライセンス欄の確定はできない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137498046757790119"
+      ],
+      "fetched_at": "2026-12-28T16:16:03.343255+00:00",
+      "path": "entries/mcp-server/pandacooming-mcpvfs.md",
+      "summary": "MCPサーバーを読み取り専用のローカルファイルシステムとしてマウントするGo製ツール。READMEでは、MCPツールの応答をローカルファイルへ退避する設定、JSON内の秘匿情報・個人情報のマスキング、ツール呼び出しの許可・拒否や承認、監査ログを説明している。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "muse-icloud-calendar",
       "genre": "mcp-server",
       "url": "https://github.com/zubivan/muse-icloud-calendar",
@@ -256975,6 +257556,39 @@
       ]
     },
     {
+      "name": "V100 Mega Speed Honeypot V-8: DeepSeek-V4.1-Flash-1214 on eight V100-SXM2 32 GB cards",
+      "genre": "model-serving",
+      "url": "https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4",
+      "repo": "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4",
+      "license": "Apache-2.0",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-12-28",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 16819,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137483954584187199"
+      ],
+      "fetched_at": "2026-12-28T16:16:24.259746+00:00",
+      "path": "entries/model-serving/proprietarylegal-v100-megaspeed-honeypot-v-8-deepseek-v4.1-flash-1214-exl3-8x32g.md",
+      "summary": "READMEによると、8枚のTesla V100-SXM2 32 GB上でDeepSeek-V4.1-Flash-1214をPP2×TP4構成で実行し、vLLM互換APIを提供する。導入スクリプトはエンジンとカーネルをビルドし、モデルを取得して起動・スモークテストを行う。",
+      "purposes": [
+        "model-serving",
+        "integration"
+      ]
+    },
+    {
       "name": "lfm3-metal",
       "genre": "model-serving",
       "url": "https://github.com/Liquid4All/lfm3-metal",
@@ -264137,6 +264751,33 @@
       ]
     },
     {
+      "name": "Hy4.1-flash GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Serveurperso/Hy4.1-flash-GGUF",
+      "model": "Serveurperso/Hy4.1-flash-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "KL値・top-token一致率はカード記載の評価コーパスに対する掲載者の測定結果であり、独立した再測定や一般的な利用品質の保証ではない。ライセンス識別子は tencent-hy-license と表示されているが、適用条件の詳細はこのカード上の情報だけでは確定できない。",
+      "downloads": 8228,
+      "likes": 4,
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137475399294554187"
+      ],
+      "fetched_at": "2026-12-28T16:17:21Z",
+      "path": "models/model-serving/serveurperso-hy4.1-flash-gguf.md",
+      "summary": "Tencent Hy4.1-flashのGGUF量子化版を配布。モデルカードはテキストと画像に対応すると説明し、llama.cppやvLLMなどの利用例を掲載している。量子化版の品質比較として、BF16に対するKL divergenceとtop-token一致率を文書・チャットの評価コーパスで示す。",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Hy4.1-flash-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
@@ -270006,6 +270647,40 @@
       ],
       "fetched_at": "2026-12-24T23:50:08.620974+00:00",
       "path": "articles/2026-12-17-author-vercel-ai-gateway-audited-zdr.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "Volta 12X AmPLIfy: Inkling 2 Smallを12枚のV100で動かすサーバー実装",
+      "genre": "model-serving",
+      "url": "https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4",
+      "repo": "ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1328,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは速度測定を2026-12-26に実施し、その後drafterを修正したと記載。修正後に速度表を再測定していないため、掲載速度が修正後の版でも再現するかは未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137483954584187199"
+      ],
+      "fetched_at": "2026-12-28T16:16:25.146273+00:00",
+      "path": "entries/model-serving/proprietarylegal-volta-12x-amplify-inkling-2-small-nvfp4-12xv100-sxm2-pp3xtp4.md",
+      "summary": "READMEによると、12枚の32 GB Tesla V100-SXM2上でInkling 2 Smallを提供するサーバーを構築できます。READMEには、新規128,000トークンの入力で初回応答まで平均11.56秒、127,642トークンからのチャットでlegal textを277.0 tokens/s、code",
       "purposes": [
         "model-serving"
       ]
@@ -293537,6 +294212,40 @@
         "data",
         "graphics",
         "web-tools"
+      ]
+    },
+    {
+      "name": "Clipy",
+      "genre": "other",
+      "url": "https://github.com/Clipy/Clipy",
+      "repo": "Clipy/Clipy",
+      "license": "unknown",
+      "stars": 9053,
+      "language": "Swift",
+      "created": "2015-06-20",
+      "updated": "2026-12-27",
+      "forks": 850,
+      "open_issues": 84,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 117437,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の2.0.0の検索機能、画像内文字認識、入力方式切替、日本語・中国語の組字対応、その他の追加機能やGitHub Actionsのビルド検証については、提供されたREADMEで確認できていません。READMEはローカルビルドでAd-Hoc署名へ切り替える手順を説明しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137432296907293164"
+      ],
+      "fetched_at": "2026-12-28T16:18:14.276780+00:00",
+      "path": "entries/other/clipy-clipy.md",
+      "summary": "READMEによると、ClipyはmacOS向けのクリップボード拡張アプリです。クリップボード履歴やスニペットへ既定のキーボードショートカットからアクセスできます。",
+      "purposes": [
+        "productivity"
       ]
     },
     {
@@ -331243,6 +331952,40 @@
       ]
     },
     {
+      "name": "DD-Remote",
+      "genre": "other",
+      "url": "https://github.com/ybblab/DD-Remote",
+      "repo": "ybblab/DD-Remote",
+      "license": "Apache-2.0",
+      "stars": 673,
+      "language": "Kotlin",
+      "created": "2026-11-25",
+      "updated": "2026-12-25",
+      "forks": 88,
+      "open_issues": 6,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 6267,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・接続方式・セキュリティ説明は作者による説明で、独立した動作検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130604637954674735"
+      ],
+      "fetched_at": "2026-12-28T15:50:13.878348+00:00",
+      "path": "entries/other/ybblab-dd-remote.md",
+      "summary": "Android 13以降のスマートフォンを被制御端末として、macOS、Windows、Linux、Android、iOS/iPadOSのControllerから操作する。READMEによると、アプリは独立した仮想画面で動き、許可したアプリだけを遠隔利用できる。接続は同一Wi‑Fiでの直接接続、遠隔でのWebRTC P",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "EdgeSSH",
       "genre": "other",
       "url": "https://github.com/aozorae/EdgeSSH",
@@ -347238,6 +347981,41 @@
         "graphics",
         "animation",
         "game"
+      ]
+    },
+    {
+      "name": "SpaceXSI TypeScript SDK（@grok/sdk）",
+      "genre": "other",
+      "url": "https://github.com/xai-org/xai-sdk-ts",
+      "repo": "xai-org/xai-sdk-ts",
+      "license": "Apache-2.0",
+      "stars": 105,
+      "language": "TypeScript",
+      "created": "2026-08-26",
+      "updated": "2026-12-18",
+      "forks": 32,
+      "open_issues": 14,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 54,
+      "size_kb": 634,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはSDKをexperimentalとし、1.0以前はインターフェースが変更される可能性があると説明しています。APIの料金や利用上限はこのREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137399263852171519"
+      ],
+      "fetched_at": "2026-12-28T16:18:56.839044+00:00",
+      "path": "entries/other/xai-org-xai-sdk-ts.md",
+      "summary": "READMEでは、Responses API、画像・動画生成、Files、Batch、Voice API、トークン化、モデル・アカウント情報の取得に対応すると説明しています。ストリーミング、構造化出力、関数ツール、画像入力、ファイルアップロード、複数ターンの会話なども列挙されています。これらはREADMEに記載された機",
+      "purposes": [
+        "development",
+        "video-gen"
       ]
     },
     {
@@ -372588,6 +373366,41 @@
       "fetched_at": "2026-12-26T14:35:13.582580+00:00",
       "path": "entries/prompt-design/microsoft-poml.md",
       "summary": "HTML風のタグ（<role>、<task>、<example>など）でプロンプトの要素を整理し、<document>、<table>、<img>で外部データを埋め込むか参照できる。<stylesheet>またはインライン属性で表示形式を設定し、変数、ループ、条件分岐、<let>による変数定義を使ったテンプレートを記述",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "Grok prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/xai-org/grok-prompts",
+      "repo": "xai-org/grok-prompts",
+      "license": "AGPL-3.0",
+      "stars": 4825,
+      "language": "Jinja",
+      "created": "2025-05-15",
+      "updated": "2025-11-17",
+      "forks": 577,
+      "open_issues": 98,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137399263852171519"
+      ],
+      "fetched_at": "2026-12-28T16:18:33.975782+00:00",
+      "path": "entries/prompt-design/xai-org-grok-prompts.md",
+      "summary": "Grok 4／Grok 3のチャットアシスタント、X上のGrok Explain機能やGrokボット、xAI APIの複数モデルなどで使われるシステムプロンプトを閲覧できます。READMEが公開対象として挙げているプロンプトの一覧です。",
       "purposes": [
         "prompting",
         "web-ui"
