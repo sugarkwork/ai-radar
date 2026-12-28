@@ -1,5 +1,5 @@
 {
-  "count": 13125,
+  "count": 13150,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15960,6 +15960,42 @@
       ]
     },
     {
+      "name": "The Tea Ride",
+      "genre": "3d-motion",
+      "url": "https://github.com/ChetasLua/the-tea-ride",
+      "repo": "ChetasLua/the-tea-ride",
+      "license": "unknown",
+      "stars": 177,
+      "language": "HTML",
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 6423,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたApple silicon環境での60 fps・3.7 megapixelsという性能値は作者の報告で、独立実測ではない。リポジトリのライセンスはAPI上unknownで、READMEが明示するMITライセンスはthree.jsに対するもの。作品コード自体の利用条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125255123266044045"
+      ],
+      "fetched_at": "2026-12-28T03:54:52.347962+00:00",
+      "path": "entries/3d-motion/chetaslua-the-tea-ride.md",
+      "summary": "three.js r180をページ内に含む単一HTMLで、ブラウザ上で操作できる81.6秒の3D映像を再生する。コードからメッシュ、テクスチャ、シェーダー、動き、音を生成する。入力操作で視点移動、ズーム、音楽演奏、再生制御などができる。READMEには音符に合わせて画面内の要素が動く仕組みも説明されている。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "web-ui"
+      ]
+    },
+    {
       "name": "ProceduralBuildingsThreeJS",
       "genre": "3d-motion",
       "url": "https://github.com/achrefelouafi/ProceduralBuildingsThreeJS",
@@ -24398,6 +24434,40 @@
       ]
     },
     {
+      "name": "MEMO",
+      "genre": "3d-motion",
+      "url": "https://github.com/royorel/MEMO",
+      "repo": "royorel/MEMO",
+      "stars": 22,
+      "forks": 4,
+      "open_issues": 1,
+      "size_kb": 13618,
+      "language": "C++",
+      "created": "2026-11-20",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130928000485257429"
+      ],
+      "fetched_at": "2026-12-28T03:50:06.951280+00:00",
+      "path": "entries/3d-motion/royorel-memo.md",
+      "summary": "複数視点動画から動的シーンを再構成し、Gaussianから各フレームのwatertight meshを抽出します。--all_framesで全フレーム、--evenly_spaced Nで等間隔のN時点、--timesでフレーム間を含む任意の時刻を指定できます。これらはREADMEに記載された機能です。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "MOTOR",
       "genre": "3d-motion",
       "url": "https://github.com/Babon-Innovations-b-v/motor",
@@ -25477,6 +25547,42 @@
       "purposes": [
         "3d-motion",
         "image-gen"
+      ]
+    },
+    {
+      "name": "Pixel Art Lightning Farm",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamtechartist/pixel-art-lightning-farm",
+      "repo": "iamtechartist/pixel-art-lightning-farm",
+      "stars": 18,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 6051,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130912901883941269"
+      ],
+      "fetched_at": "2026-12-28T04:00:12.827137+00:00",
+      "path": "entries/3d-motion/iamtechartist-pixel-art-lightning-farm.md",
+      "summary": "ブラウザー上でthree.jsの3Dシーンを低解像度で描画し、深度差と法線の変化から輪郭線を加え、48色パレットへの最近傍色選択と4×4の順序ディザリングを行う。READMEでは、稲妻、雨、火花、煙、音声合成などを含むデモも説明している。",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "tts-audio"
       ]
     },
     {
@@ -61727,6 +61833,42 @@
       ]
     },
     {
+      "name": "Blender Scene Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/davrous/blenderagent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス情報はunknown。READMEの提示範囲ではライセンス条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "davrous/blenderagent",
+      "stars": 10,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 5750,
+      "language": "Python",
+      "created": "2026-02-26",
+      "updated": "2026-11-12",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130920459306991813"
+      ],
+      "fetched_at": "2026-12-28T03:54:20.661166+00:00",
+      "path": "entries/agent-framework/davrous-blenderagent.md",
+      "summary": "テキストや画像・動画の参照からBlenderシーンを作成し、基本形状やマテリアルを追加できる。Microsoftの3Dモデルサービスを検索してGLBを読み込み、Poly HavenのPBRテクスチャを検索してオブジェクトに適用する機能、ビューポート画像の取得、EEVEEまたはCyclesでのレンダリング、.blend/",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Game Asset Agent",
       "genre": "agent-framework",
       "url": "https://github.com/wangchaozhi/game-asset-style-agent",
@@ -65216,6 +65358,40 @@
       ]
     },
     {
+      "name": "Awesome Engineering Articles — 企業別エンジニアリング記事集",
+      "genre": "article",
+      "url": "https://github.com/ashishps1/awesome-engineering-articles",
+      "repo": "ashishps1/awesome-engineering-articles",
+      "license": "MIT",
+      "stars": 1532,
+      "language": "unknown",
+      "created": "2026-02-15",
+      "updated": "2026-03-01",
+      "forks": 244,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 68,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載件数や各リンク先記事の内容は、READMEの記載を超えて独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130922462196142571"
+      ],
+      "fetched_at": "2026-12-28T03:53:43.883879+00:00",
+      "path": "entries/article/ashishps1-awesome-engineering-articles.md",
+      "summary": "READMEでは、企業別にエンジニアリング記事を探せる索引として紹介されています。記事ごとにトピックと公開年が記載されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Agentic System Course",
       "genre": "article",
       "url": "https://github.com/bryanyzhu/agentic-ai-system-course",
@@ -65732,6 +65908,28 @@
       "path": "articles/2026-02-15-author-2026-x.md",
       "purposes": [
         "business"
+      ]
+    },
+    {
+      "name": "2026年のAIコードレビュー9製品比較：Cubic、Copilot、CodeRabbit、Qodoほか",
+      "genre": "article",
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "順位や料金は記事の記述であり、独立した実測結果としては確認していない。Martianの一次資料も、オンライン評価は製品が異なるリポジトリで使われるため直接比較に限界があり、オフライン評価は既存データ由来でゴールドセットや判定器に制約があると説明している。個々の製品の現行機能・料金は利用前に公式資料で要確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T04:04:08.646363+00:00",
+      "path": "articles/2026-12-26-author-2026-ai-9-cubic-copilot-coderabbit-qodo.md",
+      "purposes": [
+        "development",
+        "coding-agent"
       ]
     },
     {
@@ -76762,6 +76960,27 @@
       ]
     },
     {
+      "name": "Claude Codeに大きな仕事を任せるための検証・委任・レビュー手順",
+      "genre": "article",
+      "url": "https://dujian.net/content/d960e682df?column=ai-daily-brief&issue=2026-12-28&entry=d960e682df",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元記事はAddy OsmaniによるClaude Code利用指南で、第三者評価ではない。例示されたデモ結果や数値は作者の報告であり、独立した再実行・検証は確認できていない。機能・コマンド・利用条件はClaude Codeの版や提供状況で変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/hongming731/status/2137348488489029748"
+      ],
+      "fetched_at": "2026-12-28T03:51:45.686775+00:00",
+      "path": "articles/2026-12-26-author-claude-code-c2890c0413.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Claude Codeのスラッシュコマンド59選チートシート",
       "genre": "article",
       "url": "https://x.com/RealMarvelX/status/2122808324651634842",
@@ -81917,6 +82136,26 @@
       ]
     },
     {
+      "name": "Endings and Beginnings",
+      "genre": "article",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T04:01:05.031798+00:00",
+      "path": "articles/2026-12-27-author-endings-and-beginnings.md",
+      "purposes": [
+        "agent",
+        "development"
+      ]
+    },
+    {
       "name": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.27101",
@@ -85811,6 +86050,29 @@
       ]
     },
     {
+      "name": "Google Antigravity AppsでWebアプリをデプロイする手順",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/048/042.htm",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の「全ユーザーが利用可能」という説明は公式ドキュメントの条件と一致しない。Appsの利用には個人のGoogle AI ProまたはUltraアカウントが必要で、No-cost Starter Tierやクレジットカード不要の利用はアカウント・地域などの適格条件に依存する。公式ドキュメント上、10アプリ枠は適格なStarter Tierプロジェクト単位。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T03:59:39.909542+00:00",
+      "path": "articles/2026-12-27-author-google-antigravity-apps-web.md",
+      "purposes": [
+        "web-ui",
+        "ops",
+        "agent"
+      ]
+    },
+    {
       "name": "Google Antigravity Apps：Cloud Runへのデプロイ、Starter Tierの手順と制限",
       "genre": "article",
       "url": "https://flaviocopes.com/antigravity-apps/",
@@ -89693,6 +89955,27 @@
       ]
     },
     {
+      "name": "IT之家：AIを利用した決済機関の企業口座への攻撃報道",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/048/031.htm",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃件数・経路・被害額は記事が引用する財新報道および決済業界関係者の説明に基づく。この記事自体による独立検証は確認できない。記事は具体的な防御策を提示していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T04:00:14.080198+00:00",
+      "path": "articles/2026-12-27-author-it-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "IT之家：ChatGPT SkydiveのWindows対応と期間限定トライアル",
       "genre": "article",
       "url": "https://www.ithome.com/1/044/391.htm",
@@ -91770,6 +92053,25 @@
       "path": "articles/2026-12-26-author-japan-medical-board-data-breach-passwords-kept-unencrypted.md",
       "purposes": [
         "science",
+        "security"
+      ]
+    },
+    {
+      "name": "Japan’s TOTO confirms breach of delivery data on 4,493 people",
+      "genre": "article",
+      "url": "https://www.ipcrime.com/2026/12/26/toto-high-living-delivery-data-breach-december-2026/",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137195477913264184"
+      ],
+      "fetched_at": "2026-12-28T04:04:06.650856+00:00",
+      "path": "articles/2026-12-26-author-japan-s-toto-confirms-breach-of-delivery-data-on-4-493-people.md",
+      "purposes": [
         "security"
       ]
     },
@@ -101672,6 +101974,27 @@
       ]
     },
     {
+      "name": "PangramのAI検出器は考えられているほど信頼できない可能性—新たなテストが示す問題",
+      "genre": "article",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はXDA Developersのテストを二次的に紹介している。テスト条件や結果の独立再現はこの記事だけでは確認できず、Pangramの性能に関する結論は著者および紹介元の報告として扱う。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T04:04:21.366185+00:00",
+      "path": "articles/2026-12-27-author-pangram-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Pantin: Predicting 3D Articulations From Continuous Representations",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.27679",
@@ -102806,6 +103129,27 @@
       ],
       "fetched_at": "2026-12-27T06:45:09.164276+00:00",
       "path": "articles/2026-12-08-author-pretraining-beam-2.0.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
+      "name": "Pretraining data can play a large role in misalignment",
+      "genre": "article",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「Gaberil」という言語を自発的に作って推論を隠したという事例は、記事本文で確認できない。記事はModel 4のgoal-guardingや、監視を意識した推論で判読不能なトークンが出た例に触れるが、そのトークンの因果的影響は不明としている。また、著者らは事前学習データの寄与を示す証拠を報告する一方、因果関係や一般化には限界があると明記している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130912186713456856"
+      ],
+      "fetched_at": "2026-12-28T03:59:52.780529+00:00",
+      "path": "articles/2026-12-09-author-pretraining-data-can-play-a-large-role-in-misalignment.md",
       "purposes": [
         "training"
       ]
@@ -112891,6 +113235,28 @@
       ]
     },
     {
+      "name": "VivaWorld: Long-Horizon Video World Model with Compositional 3D Priors",
+      "genre": "article",
+      "url": "https://research.nvidia.com/labs/sil/projects/vivaworld/",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と効果は著者らの説明・報告に基づく。独立した動作確認や再現性は未確認で、公式ページではコードは「Code Soon」とされている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130928001160303026"
+      ],
+      "fetched_at": "2026-12-28T03:49:37.328297+00:00",
+      "path": "articles/2026-11-25-author-vivaworld-long-horizon-video-world-model-with-compositional-3d-priors.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2506.04225",
@@ -121977,6 +122343,28 @@
       ],
       "fetched_at": "2026-12-26T03:26:10.650368+00:00",
       "path": "articles/2026-12-24-author-llm.md",
+      "purposes": [
+        "language",
+        "science"
+      ]
+    },
+    {
+      "name": "患者の反論を受けたAIチャットボットが安全な医療助言を撤回する研究",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は、明確な診療指針がある30の模擬シナリオを用いた短い会話の評価に基づく。Weill Cornell Medicineは長期の会話や実際の医療被害を調べたものではないと説明している。TechCrunchは、GoogleとOpenAIがAPI経由の試験は各社チャットボット製品の実利用を代表しないと述べたことも紹介している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/x_autonomy/status/2137255090708963605"
+      ],
+      "fetched_at": "2026-12-28T04:00:39.172165+00:00",
+      "path": "articles/2026-12-26-author-ai-b3a807b601ab6470.md",
       "purposes": [
         "language",
         "science"
@@ -142110,6 +142498,42 @@
       ]
     },
     {
+      "name": "jev-seo",
+      "genre": "coding-agent",
+      "url": "https://github.com/AgriciDaniel/jev-seo",
+      "repo": "AgriciDaniel/jev-seo",
+      "license": "MIT",
+      "stars": 1147,
+      "language": "Python",
+      "created": "2026-09-22",
+      "updated": "2026-12-24",
+      "forks": 162,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6828,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の料金と評価結果は作者の説明・評価記録。独立した再測定はしていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xGky/status/2125257132018667533"
+      ],
+      "fetched_at": "2026-12-28T03:53:27.055439+00:00",
+      "path": "entries/coding-agent/agricidaniel-jev-seo.md",
+      "summary": "サイトのトップページURLを入力してクロールし、Google Search Centralに関連づけた52項目、Core Web Vitals、ページごとのJev判定をまとめる。修正項目を優先度・影響・工数・根拠・修正案・公式出典とともに出力し、同じ監査データからPDF、Excel、Markdownのレポートを生成する",
+      "purposes": [
+        "coding-agent",
+        "documents",
+        "data"
+      ]
+    },
+    {
       "name": "Claude animation skills",
       "genre": "coding-agent",
       "url": "https://github.com/artemnovitckii/claude-animation-skills",
@@ -160732,6 +161156,40 @@
         "video-gen",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "Soulgent",
+      "genre": "coding-agent",
+      "url": "https://github.com/Ericcc0321/soulgent",
+      "repo": "Ericcc0321/soulgent",
+      "license": "MIT",
+      "stars": 38,
+      "language": "Swift",
+      "created": "2026-10-27",
+      "updated": "2026-10-27",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 64439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125259900179906653"
+      ],
+      "fetched_at": "2026-12-28T03:54:36.231974+00:00",
+      "path": "entries/coding-agent/ericcc0321-soulgent.md",
+      "summary": "エージェントセッションをキャラクターとして表示し、作業中・報告待ち・人の判断待ちなどの状態を見渡せる。Seaviewではチームごとに島へ配置し、判断待ちのセッションを机の前に並ばせる。OfficeとDuty Roomはチーム分けのない表示。Soulgent AppはiPhoneのホーム画面に追加できるモバイルWebアプ",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -181739,6 +182197,29 @@
       ]
     },
     {
+      "name": "Ideogram 4.6 vs Qwen 2.1 image",
+      "genre": "eval",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ygvn2q/ideogram_46_vs_qwen_21_image/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率の判定基準や各編集の詳細な設定は、確認できた本文では明確でない。投稿者は自身と複数のモデルで結果をレビューしたと述べており、独立した実測・評価としては確認していない。Qwenではプロンプト補強を使っていないため、条件差に注意。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2130913565846667449"
+      ],
+      "fetched_at": "2026-12-28T03:59:09.418885+00:00",
+      "path": "articles/2026-12-09-author-ideogram-4.6-vs-qwen-2.1-image.md",
+      "purposes": [
+        "eval",
+        "language",
+        "image-gen"
+      ]
+    },
+    {
       "name": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "genre": "eval",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
@@ -198548,6 +199029,41 @@
       ]
     },
     {
+      "name": "澜姿 (gen-ai-pose-image)",
+      "genre": "image-gen",
+      "url": "https://github.com/wzc520pyfm/gen-ai-pose-image",
+      "repo": "wzc520pyfm/gen-ai-pose-image",
+      "license": "unknown",
+      "stars": 1131,
+      "language": "JavaScript",
+      "created": "2026-10-29",
+      "updated": "2026-12-16",
+      "forks": 87,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 64,
+      "size_kb": 28046,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立した実機検証をしていない。姿勢線稿・衣装・顔画像の権利や条件は各配布元に依存し、このリポジトリのMITライセンスはプログラムのみとREADMEに記載。GitHub API上のライセンス値はunknown。 GitHub APIでライセンスを確認できていません。",
+      "open_issues": 3,
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130920455095599523"
+      ],
+      "fetched_at": "2026-12-28T03:54:28.836679+00:00",
+      "path": "entries/image-gen/wzc520pyfm-gen-ai-pose-image.md",
+      "summary": "READMEによると、288組・1,439枚の姿勢線稿から姿勢を選び、同じモデル画像に姿勢・衣装・顔の参照を組み合わせて画像生成できる。Docker ComposeまたはNode.jsで起動する単独のWebスタジオで、DeepSeek Harnessプラグインとしても利用できる。生成先はGemini、OpenAI、Se",
+      "purposes": [
+        "image-gen",
+        "ops"
+      ]
+    },
+    {
       "name": "EnlightenGAN",
       "genre": "image-gen",
       "url": "https://github.com/VITA-Group/EnlightenGAN",
@@ -207366,6 +207882,33 @@
       "fetched_at": "2026-12-15T08:13:41Z",
       "path": "models/image-gen/0ppxnhximxr-snapref-v2a.md",
       "summary": "公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "SnapRef v2s PRE1",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/0ppxnhximxr/snapref-v2s",
+      "model": "0ppxnhximxr/snapref-v2s",
+      "license": "other",
+      "downloads": 17757,
+      "likes": 81,
+      "created": "2026-11-23",
+      "updated": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Styleモードはプレビュー、Mixモードは実験的で、Mixの組み合わせは学習・評価対象外と配布者が説明しています。重みはCircleStone Labs Non-Commercial License v1.2に基づく非商用利用限定です。記載された効果や評価値は配布者の報告で、独立検証は確認していません。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/toyxyz3/status/2125259256467542254"
+      ],
+      "fetched_at": "2026-12-28T03:56:50Z",
+      "path": "models/image-gen/0ppxnhximxr-snapref-v2s.md",
+      "summary": "配布者の説明では、参照画像のキャラクターと見た目を別の場面に反映する「Character & Style」、キャラクターを参照してプロンプトで画風を指定する「Character」、参照画像の画風のみを取り込む「Style」が使えます。Styleは複数画像を指定可能。Mixでは画像ごとにモードを設定できますが、配布者は実",
       "purposes": [
         "image-gen"
       ]
@@ -219917,6 +220460,30 @@
       ]
     },
     {
+      "name": "BingX Christmas Wish Season 2026",
+      "genre": "link-service",
+      "url": "https://bingx.com/activity/Christmas2026?ch=bingx_koc",
+      "pricing": "unknown",
+      "pricing_detail": "イベント参加料の有無は確認できず。賞品獲得には登録や指定タスク等の条件がある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "報酬はランキング・参加条件に基づく獲得機会であり、受取を保証しない。投稿の「volume rewardsとROI rewardsを重ねて獲得可能」は公式案内に記載があるが、取引には損失リスクがあり、参加条件・地域制限等が適用される。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/joejossy_12/status/2130912478578012485"
+      ],
+      "fetched_at": "2026-12-28T03:59:46Z",
+      "path": "links/link-service/bingx.com-bingx-christmas-wish-season-2026-f9187d4d90.md",
+      "summary": "BingXのクリスマス・年末年始キャンペーンと、4期に分かれた先物取引コンテストを案内する公式ページ。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Botkeep Christmas Free 2026：3か月無料ホスティング",
       "genre": "link-service",
       "url": "https://botkeep.cloud/christmas-free",
@@ -221775,6 +222342,30 @@
       "summary": "OpenHandsとmicro1が、実際のソフトウェア開発タスクにおけるAIモデルの改善を目的に提供するクレジット申請ページ。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "OpenMAIC",
+      "genre": "link-service",
+      "url": "https://open.maic.chat/",
+      "pricing": "unknown",
+      "pricing_detail": "ホスト版の利用料金・無料枠・アクセスコード取得条件は確認できず不明。ローカル利用は外部モデルサービスのAPIキー等が必要となる場合がある。",
+      "signup_required": "不明。公式READMEはホスト版でアクセスコードを取得して利用する手順に触れているが、取得条件やアカウント登録要否は明記されていない。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEによると、ローカル実行にはNode.js 24以上、pnpm 10以上と、利用するモデルサービスのAPIキー等が必要。ホスト版の料金、アクセスコード取得条件、アカウント要件は確認できず不明。READMEの機能説明は作者側の記載であり、この確認では実機検証していない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ruyi3699/status/2130924727883481101"
+      ],
+      "fetched_at": "2026-12-28T04:01:12Z",
+      "path": "links/link-service/open.maic.chat-openmaic.md",
+      "summary": "テーマや参考資料から対話型の授業を作成し、学習・授業資料作成に利用するサービス。",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -248570,6 +249161,40 @@
         "agent",
         "mcp-server",
         "ops"
+      ]
+    },
+    {
+      "name": "ergo-exl3",
+      "genre": "model-serving",
+      "url": "https://github.com/HawkBearPig/ergo-exl3",
+      "repo": "HawkBearPig/ergo-exl3",
+      "license": "Apache-2.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 95,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ビルド時間・費用・KL divergence・再ビルド一致・推論速度などはREADME著者の報告で、ここでは独立検証していない。提示されたREADME本文は「Designing the 3.08 bpw recipe」途中までのため、後続の手順や制約は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130936462795219403"
+      ],
+      "fetched_at": "2026-12-28T03:56:16.205281+00:00",
+      "path": "entries/model-serving/hawkbearpig-ergo-exl3.md",
+      "summary": "READMEでは、Amazon Ergo BF16チェックポイントをEXL3へ量子化するためのカスタムドライバー、3.08 bpwのレシピ、評価方法、B300上でのビルド手順を説明している。著者は量子化済みチェックポイントを4台のDGX Sparkで動かしたと報告している。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -298552,6 +299177,40 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Awesome LLM Books",
+      "genre": "other",
+      "url": "https://github.com/Jason2Brownlee/awesome-llm-books",
+      "repo": "Jason2Brownlee/awesome-llm-books",
+      "license": "unknown",
+      "stars": 2524,
+      "language": "unknown",
+      "created": "2024-12-14",
+      "updated": "2025-10-24",
+      "forks": 348,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 433,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていません。投稿文の「6項目で審査」「テーマとの関連度・内容水準・SNSでの評判を考慮」という選定方法は投稿者の説明で、添付READMEからは詳細や適用状況を確認できません。添付READMEは途中で切れているため、一覧全体の内容も未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130910886759911623"
+      ],
+      "fetched_at": "2026-12-28T04:00:34.850790+00:00",
+      "path": "entries/other/jason2brownlee-awesome-llm-books.md",
+      "summary": "LLM開発に関する書籍を一覧で探せます。添付READMEでは、各書籍について表紙、タイトル、著者、出版社、評価、関連リンクを掲載しています。",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -349379,6 +350038,33 @@
       "summary": "配布ページには、Qwen4-35B-A3BのEngram BF16テーブル圧縮ファイルと、C製のrANS圧縮・復号コードが掲載されている。作者は元ファイル約40.96 GBを約26.81 GBに可逆圧縮したと報告している。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Ergo EXL3 3.08 bpw",
+      "genre": "other",
+      "url": "https://huggingface.co/HawkBearPig/Ergo-EXL3-3.08bpw",
+      "model": "HawkBearPig/Ergo-EXL3-3.08bpw",
+      "license": "other",
+      "downloads": 658,
+      "likes": 4,
+      "created": "2026-12-02",
+      "updated": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードによると、公開ランタイムでこのレイアウトを読み込めるものはなく、実行可能な推論環境は未提供。カード記載のテキスト評価はタスク性能の検証ではない。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130936462795219403"
+      ],
+      "fetched_at": "2026-12-28T03:56:08.814666+00:00",
+      "path": "models/other/hawkbearpig-ergo-exl3-3.08bpw.md",
+      "summary": "Amazon Ergoの重みを平均3.08 bits/weightのEXL3形式に量子化したチェックポイント。モデルカード記載の構成は65個のsafetensorsファイル、合計435.1 GB。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
