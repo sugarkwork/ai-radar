@@ -1,5 +1,5 @@
 {
-  "count": 13882,
+  "count": 13900,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72518,6 +72518,27 @@
       ]
     },
     {
+      "name": "AI時代、情報を守る暗号はどう変わるのか",
+      "genre": "article",
+      "url": "https://www.jaist.ac.jp/whatsnew/info/2026/12/08-2.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年12月8日付の発表を解説しており、個別の暗号方式・発見手法は公表されていないと記載。記載された発表内容の範囲を超える安全性評価や個別システムへの適用可否は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/alfredplpl/status/2130515717728661898"
+      ],
+      "fetched_at": "2026-12-28T19:40:33.763381+00:00",
+      "path": "articles/2026-12-08-author-ai-10208c2816490260.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "AI時代にWindowsは必要なのか?　新OS「KORA」が描くコンピュータの未来",
       "genre": "article",
       "url": "https://www.watch.impress.co.jp/docs/news/2166286.html",
@@ -75634,6 +75655,27 @@
       ]
     },
     {
+      "name": "Apple Vision Pro × ARグラス/AI 技術検証｜OnePlanet Tech Blog #12",
+      "genre": "article",
+      "url": "https://1planet.co.jp/tech-blog/oneplanet-r-and-d-01-13-202611",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的な実装手順、使用API・設定、位置補正の方式や精度は記事に記載されていない。再現性や実用時の性能は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tokufxug/status/2125518807548764465"
+      ],
+      "fetched_at": "2026-12-28T19:42:26.073635+00:00",
+      "path": "articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-12.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates",
       "genre": "article",
       "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
@@ -78125,6 +78167,27 @@
       "path": "articles/2026-11-12-author-build-once-run-on-any-agent-a-practical-guide-to-agent-skills.md",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Building Persistent Agents",
+      "genre": "article",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある10エージェント環境の件数・時間・性能値は投稿者の報告であり、この記事では裏付けられていない。記事の指針を投稿記載の構成で再現できるかも未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/theKaiWood/status/2130504102681698625"
+      ],
+      "fetched_at": "2026-12-28T19:43:32.424689+00:00",
+      "path": "articles/2026-12-08-author-building-persistent-agents.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -80823,6 +80886,27 @@
       ]
     },
     {
+      "name": "China’s AI Labs Move Onto Huawei Silicon as Washington Closes the Remote-Compute Door",
+      "genre": "article",
+      "url": "https://oodaloop.com/analysis/disruptive-technology/china-ai-labs-move-onto-huawei-silicon-as-washington-closes-remote-compute-door/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Ascendの性能値はDeepSeekの自己申告として記事が紹介しており、記事はチップ価格・消費電力・運用コストが未公表で真のコスト差を算出できないと記している。独立検証済みの数値として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/StarboySAR/status/2130522192689676621"
+      ],
+      "fetched_at": "2026-12-28T19:24:41.066783+00:00",
+      "path": "articles/2026-12-08-author-china-s-ai-labs-move-onto-huawei-silicon-as-washington-closes-the-remote-compute.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.23386",
@@ -82140,6 +82224,29 @@
       "path": "articles/2026-12-08-author-claude-abc-lean.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Claudeを使ったゲーム制作ワークフロー：The Backwave",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhog9/claude_is_helping_me_build_a_game_sharing_my/",
+      "published": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作手順、Claudeが生成した範囲、デバッグアプリとLanesの挙動・効果は投稿者の説明であり、独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130516537761222984"
+      ],
+      "fetched_at": "2026-12-28T19:39:59.383174+00:00",
+      "path": "articles/2026-12-05-author-claude-the-backwave.md",
+      "purposes": [
+        "game",
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -91565,6 +91672,27 @@
       ],
       "fetched_at": "2026-12-28T06:11:45.020104+00:00",
       "path": "articles/2026-12-09-author-google-workspace-api-mcp.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "Google Workspace MCPサーバーと公式CLI「gwscli」の一般提供、接続・初期設定手順",
+      "genre": "article",
+      "url": "https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Googleの公式資料では、AIエージェントによる初期設定フローは実験段階で、macOS上のGoogle Antigravityでのみエンドツーエンド試験済みとされている。Linux・WindowsおよびClaude Code・Codexでの同フローの試験状況には制限がある。記事に記載された記事公開時点の情報と、2026-12-29に確認した現行資料には差が生じる場合がある。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/east_k1mitsu/status/2125548656556478817"
+      ],
+      "fetched_at": "2026-12-28T19:32:17.585451+00:00",
+      "path": "articles/2026-11-25-author-google-workspace-mcp-cli-gwscli.md",
       "purposes": [
         "mcp-server"
       ]
@@ -105211,6 +105339,27 @@
       "purposes": [
         "agent",
         "hardware"
+      ]
+    },
+    {
+      "name": "Neonのキャッシュが40分後もヒットしたという投稿",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2130519909306376341",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "40分後のキャッシュヒットは投稿者の報告で、独立検証されていない。対象モデルの版、利用環境、測定方法、再現性は不明。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/awe0_io/status/2130519909306376341"
+      ],
+      "fetched_at": "2026-12-28T19:25:52.447028+00:00",
+      "path": "articles/2026-12-09-author-neon-40.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -133430,6 +133579,27 @@
       "path": "articles/2026-11-10-author-85-3000.md",
       "purposes": [
         "writing"
+      ]
+    },
+    {
+      "name": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+      "genre": "article",
+      "url": "https://sakana.ai/defense-are-interview-2026/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の効果や導入状況はインタビュー対象者の説明であり、独立した実測・検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2137307544683249745"
+      ],
+      "fetched_at": "2026-12-28T19:27:05.233745+00:00",
+      "path": "articles/2026-12-28-author-ai-sakana-ai-applied-research-engineer.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -179424,6 +179594,40 @@
       ]
     },
     {
+      "name": "InVRAM / BitLift",
+      "genre": "coding-agent",
+      "url": "https://github.com/invram-labs/InVRAM",
+      "repo": "invram-labs/InVRAM",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 3182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・精度・VRAM値は作者側の報告で、この確認ではログや実機を独立検証していない。READMEはAGPL-3.0と記載する一方、API測定値のlicenseはunknown。対象版のライセンス条件は別途確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2130516575480332557"
+      ],
+      "fetched_at": "2026-12-28T19:43:58.672197+00:00",
+      "path": "entries/coding-agent/invram-labs-invram.md",
+      "summary": "READMEによると、低ビット重みのパッキングと復元、LoRA SFT、フルウェイト更新方式、検証器付きRLのスクリプトを提供。カスタムJSONLデータやPython検証器を使う例も掲載。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Personal Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/eho/agent-skills",
@@ -180632,6 +180836,31 @@
       "summary": "投稿の CGI 広告スタックで、クライアントブリーフをショットリストとカメラワークに落とす『DIRECT』工程を担うコーディングエージェント。ただし CGI 専用ツールではなく、汎用のコード/ツール実行エージェントをプロンプトとスキルで CGI 制作向けに使う位置づけ。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude Code",
+      "genre": "coding-agent",
+      "url": "https://code.claude.com/",
+      "pricing": "unknown",
+      "pricing_detail": "Claude Codeの利用にはPro、Max、Ultra、Team、Enterprise、Consoleのいずれかのアカウント、または対応する第三者クラウドプロバイダーが必要。個別料金は契約・提供元により異なる。無料claude.aiプランにはClaude Codeアクセスが含まれない。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「Claude Code Agent Teams」を協調するエージェントチームとして紹介しているが、確認した公式製品ページと文書はClaude Codeの機能を説明するもので、Agent Teams固有の利用条件や挙動をこの確認範囲では確定できない。料金は利用するプランまたはAPI等の提供元に依存し、公式ページには一律の金額が示されていない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2137581790709608804"
+      ],
+      "fetched_at": "2026-12-28T19:37:15Z",
+      "path": "links/coding-agent/code.claude.com-claude-code-1b3fb0699ceb8f93.md",
+      "summary": "AnthropicのClaude Code製品ページ。ターミナルやIDEなどからClaudeを使い、コードの修正、テスト、複数日にわたる移行作業などを行うコーディングエージェントを案内する。",
+      "purposes": [
+        "coding-agent",
+        "system"
       ]
     },
     {
@@ -218171,6 +218400,33 @@
       ]
     },
     {
+      "name": "MiniMax H3 Image Outpaint LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/ausboss/MiniMax-H3-Image-Outpaint-LoRA",
+      "model": "ausboss/MiniMax-H3-Image-Outpaint-LoRA",
+      "license": "other",
+      "downloads": 12550,
+      "likes": 31,
+      "created": "2026-11-25",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "大きな拡張、生成領域への文字・ロゴ追加、端で切れた顔の補完は作者未テスト。作者の作例・性能記述は独立検証ではない。商用利用前にMiniMax H3 Image Community License Agreementの条件確認が必要。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/wildmindai/status/2125538453911711967"
+      ],
+      "fetched_at": "2026-12-28T19:46:24Z",
+      "path": "models/image-gen/ausboss-minimax-h3-image-outpaint-lora.md",
+      "summary": "MiniMax H3 Imageに適用し、画像の片側・複数側を拡張したり、回転した画像の角に生じた領域を補完したりするLoRA。作者は元画像の画素を最後に貼り戻すComfyUIワークフローも掲載している。画像を大きくしたり鮮明化したりする機能ではない。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "MiniMax H3 Image（Comfy-Org再パッケージ）",
       "genre": "image-gen",
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
@@ -249987,6 +250243,28 @@
       ]
     },
     {
+      "name": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "genre": "mcp-server",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Skills over MCPはパブリックベータ」という説明は記事公開時点の情報。記事は2026-12-18の更新でClaudeおよびClaude Codeにおける一般提供を告知している。記事中の効果や導入例はAnthropicの説明であり、独立した実測結果ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/rion_natume/status/2125547819549548656"
+      ],
+      "fetched_at": "2026-12-28T19:21:56.253824+00:00",
+      "path": "articles/2026-11-24-author-mcp-servers-can-now-ship-skills-run-tasks-and-more-with-claude.md",
+      "purposes": [
+        "mcp-server",
+        "system"
+      ]
+    },
+    {
       "name": "McClipFace plugin",
       "genre": "mcp-server",
       "url": "https://github.com/velhetica/mcclipface-plugin",
@@ -266094,6 +266372,27 @@
       ],
       "fetched_at": "2026-12-25T09:25:55.953673+00:00",
       "path": "articles/2026-12-17-author-deepseek-v4.1-flash-1214-1bit-gguf-rtx-5060-ti-16gb-2-ram-64gb.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "DeepSeek开源生产级昇腾推理代码；英伟达GTC大会释放多项成果丨盘前情报",
+      "genre": "model-serving",
+      "url": "https://www.21jingji.com/article/20261202/herald/384f9011b2551b843856dc246c01f3a4.html",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論性能・実運用・カード当たり収入は記事がDeepSeekの発表として伝えた値で、この記事だけでは測定方法、稼働条件、収入算出の内訳を確認できない。記事内の証券機関による銘柄・業界見解は投資推奨として扱わない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/EnoTZ2009/status/2130520314929127572"
+      ],
+      "fetched_at": "2026-12-28T19:25:43.555446+00:00",
+      "path": "articles/2026-12-02-author-deepseek-gtc.md",
       "purposes": [
         "model-serving"
       ]
@@ -291629,6 +291928,39 @@
       "summary": "macOSのメニューバー項目を隠し、必要時に戻す、グループ化する、プロファイルを切り替える、レイアウトを変更する、Zen Modeを使う機能をREADMEが説明しています。項目をキー操作で探せるほか、thaw://リンク経由でRaycast、Floe、Shortcuts、シェルスクリプトから操作できると記載されています",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MyIP",
+      "genre": "other",
+      "url": "https://github.com/jason5ng32/MyIP",
+      "repo": "jason5ng32/MyIP",
+      "license": "AGPL-3.0",
+      "stars": 12662,
+      "language": "JavaScript",
+      "created": "2023-11-22",
+      "updated": "2026-12-28",
+      "forks": 1320,
+      "open_issues": 10,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 803595,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2130502192943755735"
+      ],
+      "fetched_at": "2026-12-28T19:48:51.952034+00:00",
+      "path": "entries/other/jason5ng32-myip.md",
+      "summary": "READMEでは、IPアドレス情報の複数ソース照合、任意IPの検索、WebRTC・DNSリーク検出、広告・トラッカーブロック確認、接続性・速度・レイテンシ・MTR・検閲チェック、DNS・Whois検索などを機能として挙げています。ダークモード、PWA、キーボードショートカット、複数言語UIも記載されています。これらはR",
+      "purposes": [
+        "web-ui",
+        "productivity"
       ]
     },
     {
@@ -338283,6 +338615,40 @@
       ]
     },
     {
+      "name": "Match3 Game in Unity",
+      "genre": "other",
+      "url": "https://github.com/daltonbr/Match3",
+      "repo": "daltonbr/Match3",
+      "license": "MIT",
+      "stars": 478,
+      "language": "C#",
+      "created": "2018-07-19",
+      "updated": "2026-11-22",
+      "forks": 120,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 10894,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはUnity 6000.3.29f1 LTS向けのプラットフォーム条件と配布物の第三者素材ライセンスを記載している。記載された各プラットフォームでの実機動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125552581531336999"
+      ],
+      "fetched_at": "2026-12-28T19:42:13.121188+00:00",
+      "path": "entries/other/daltonbr-match3.md",
+      "summary": "タイル状の盤面で同一アイテムを3つ以上そろえるMatch 3ゲームの構成を扱う。READMEでは、グリッド盤面、継承を使った異なるピース種別、障害物と新しいレベル、マッチ検出とピース消去、スコア画面を含むUIを挙げている。",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "moving icons",
       "genre": "other",
       "url": "https://github.com/jis3r/icons",
@@ -349532,6 +349898,42 @@
       "summary": "three.js / WebGLで動作するブラウザー向け武侠アクションゲーム。草原、雨の竹林、灯籠のある運河沿いの町の3章を収録。軽攻撃・重攻撃、連撃、ガード・パリィ、回避、架勢崩し、処刑、剣気などの戦闘要素がREADMEに記載されている。地形・植生・町・天候・市民は手続き生成、音楽や効果音などはWebAudioでリア",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "LoopRes",
+      "genre": "other",
+      "url": "https://github.com/NUS-HPC-AI-Lab/LoopRes",
+      "repo": "NUS-HPC-AI-Lab/LoopRes",
+      "license": "MIT",
+      "stars": 137,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-20",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 885,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能向上は著者の報告であり、独立実測ではありません。READMEだけでは実用時の再現性や実行環境ごとの性能を確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125549261488320986"
+      ],
+      "fetched_at": "2026-12-28T19:45:43.209677+00:00",
+      "path": "entries/other/nus-hpc-ai-lab-loopres.md",
+      "summary": "事前学習済みLLMをファインチューニングしてループ型Transformerに変換する実装です。各ループの出力に学習可能なloop-aware keyを持たせ、各層が直近Wループの出力を読む方式を説明しています。READMEは、Qwen3-1.7Bで計算量2倍時にSFT比29.1%向上したこと、6モデル・3系統・最大30",
+      "purposes": [
+        "training",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -377487,6 +377889,43 @@
       "purposes": [
         "prompting",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Code Animation Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/XiaoyeCodes/code-animation-prompts",
+      "repo": "XiaoyeCodes/code-animation-prompts",
+      "license": "unknown",
+      "stars": 2233,
+      "language": "HTML",
+      "created": "2026-10-29",
+      "updated": "2026-11-05",
+      "forks": 398,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 125376,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは無料利用・共有を案内していますが、第三者コンテンツには個別ライセンスが適用されるとしています。添付READMEにはLICENSE.mdの本文がなく、個々の素材の利用条件とリポジトリ全体のライセンスは確認できません。実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/CY160909/status/2130526804960272433"
+      ],
+      "fetched_at": "2026-12-28T19:29:57.979220+00:00",
+      "path": "entries/prompt-design/xiaoyecodes-code-animation-prompts.md",
+      "summary": "READMEによると、341種のMarkdownスタイル提示と196枚の参考静止画を閲覧でき、付属の検索スクリプトやオフラインのスタイル選択器で候補を探せます。Claude Code／Codex向けSkillとして導入し、スタイルを参照しながらコードアニメーションを作る用途が説明されています。付属レンダラーは時間インタ",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "animation",
+        "coding-agent"
       ]
     },
     {
@@ -417900,6 +418339,40 @@
       "purposes": [
         "video-gen",
         "robotics"
+      ]
+    },
+    {
+      "name": "Steppe H3 Video Tests",
+      "genre": "video-gen",
+      "url": "https://github.com/gabrieledigiu-maker/steppe-h3-video-test",
+      "repo": "gabrieledigiu-maker/steppe-h3-video-test",
+      "license": "unknown",
+      "stars": 1,
+      "language": "unknown",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 36793,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの動画とワークフローメタデータはこの確認では検証していません。最良のバランスという評価は作者の所感です。ライセンスはGitHub APIで不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2130553024380809384"
+      ],
+      "fetched_at": "2026-12-28T19:34:28.943157+00:00",
+      "path": "entries/video-gen/gabrieledigiu-maker-steppe-h3-video-test.md",
+      "summary": "READMEでは、Steppeの空間・時間アップスケール単独、時間アップスケール単独、および時間アップスケールと1.5倍のlatent 2D upscalerを組み合わせた動画比較を掲載しています。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
