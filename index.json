@@ -1,5 +1,5 @@
 {
-  "count": 13821,
+  "count": 13843,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12031,6 +12031,42 @@
       ]
     },
     {
+      "name": "RoboKit",
+      "genre": "3d-motion",
+      "url": "https://github.com/openrobokit/robokit",
+      "repo": "openrobokit/robokit",
+      "license": "MIT",
+      "stars": 499,
+      "language": "Python",
+      "created": "2026-10-30",
+      "updated": "2026-12-15",
+      "forks": 29,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 11195,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存関係と導入・実行手順は、提供されたREADME本文では確認できない。READMEのベンチマーク詳細は論文参照とされているが、論文は確認していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2125522385147445734"
+      ],
+      "fetched_at": "2026-12-28T17:51:05.444363+00:00",
+      "path": "entries/3d-motion/openrobokit-robokit.md",
+      "summary": "公式READMEによると、逆運動学、MPC、運動計画、最適化、強化学習、ロボットシミュレーションなどのタスクを扱う汎用ツールキット。解析的な目的関数の最適化と、シミュレーションを使った最適化・学習の例を掲載している。",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "robotics"
+      ]
+    },
+    {
       "name": "ISS Mimic",
       "genre": "3d-motion",
       "url": "https://github.com/ISS-Mimic/Mimic",
@@ -22588,6 +22624,41 @@
       ]
     },
     {
+      "name": "Intertidal",
+      "genre": "3d-motion",
+      "url": "https://github.com/jeantimex/Intertidal",
+      "repo": "jeantimex/Intertidal",
+      "license": "MIT",
+      "stars": 41,
+      "language": "WGSL",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 28613,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された説明と実装主張は独立に検証していない。実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fixedseed/status/2137367934133510339"
+      ],
+      "fetched_at": "2026-12-28T18:15:40.823544+00:00",
+      "path": "entries/3d-motion/jeantimex-intertidal.md",
+      "summary": "波が岩の入り江に砕ける場面を、ブラウザー上でWebGPUによりリアルタイムにシミュレーション・描画する構成を解説。液体ソルバーとしてPIC/APICとSPHを扱い、白波のスプレー・泡・気泡の生成、移動、描画や、粒子からの水面再構成も説明している。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "WonderPlay",
       "genre": "3d-motion",
       "url": "https://github.com/kyleleey/WonderPlay",
@@ -23006,6 +23077,42 @@
       "summary": "三角形メッシュ（.objまたは.ply）を、目・口・四肢などの特徴に沿った閉じたエッジループを持つ四角形メッシュにリメッシュする。開いた境界を含む入力にも対応するとREADMEにある。出力には四角形メッシュ（quads.obj）、ループ等のレポート（report.json）、処理済み方向場（field.npz）、設定（",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "World2Code",
+      "genre": "3d-motion",
+      "url": "https://github.com/Westlake-AGI-Lab/World2Code",
+      "repo": "Westlake-AGI-Lab/World2Code",
+      "license": "unknown",
+      "stars": 37,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 78418,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「動画モデルがリアルな映像を生成」と説明しているが、READMEではデモの比較動画はプロジェクトページからストリーミングされ、録画映像は固定と説明されている。フルソースコードは未公開。READMEにライセンスの記載はなく、リポジトリAPIでもライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2137273057593225711"
+      ],
+      "fetched_at": "2026-12-28T18:18:43.364126+00:00",
+      "path": "entries/3d-motion/westlake-agi-lab-world2code.md",
+      "summary": "READMEによると、動画を実行可能な3Dワールドへ変換する研究プロジェクト。固定スケルトンで人の動きを導き、動画モデルで細かな動作と外観を生成すると説明している。公開デモは6件で、リプレイとライブシミュレーションへの切り替え、Garden caféとRabbit holeでの操作が案内されている。完全なエージェントの",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "agent"
       ]
     },
     {
@@ -40423,6 +40530,43 @@
       "summary": "公式READMEは、製品発見、戦略、実行、ローンチ、成長などを扱うPM向けスキルとワークフローを提供すると説明しています。確認したREADMEの概要では72スキル、42ワークフロー、9プラグインです。作者は、各スキルがPMフレームワークやガイド付きワークフローを提供すると説明しています。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Vercel AI SDK",
+      "genre": "agent-framework",
+      "url": "https://github.com/vercel/ai",
+      "repo": "vercel/ai",
+      "license": "unknown",
+      "stars": 28772,
+      "language": "TypeScript",
+      "created": "2023-05-23",
+      "updated": "2026-12-28",
+      "forks": 6098,
+      "open_issues": 2061,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 523698,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README lists Node.js 22+ and npm or another package manager. README does not establish the repository license; measured license is unknown. Model availability, API credentials, and provider costs depend on the selected gateway or provider and were not verified here. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xxxdemo9/status/2130587226425774193"
+      ],
+      "fetched_at": "2026-12-28T17:50:02.843784+00:00",
+      "path": "entries/agent-framework/vercel-ai.md",
+      "summary": "READMEでは、AIモデル向けTypeScript APIとして、構造化出力、複数ステップのツール実行、ストリーミング、embedding・reranking・画像生成・音声生成・文字起こし・動画生成・リアルタイム音声を挙げています。ToolLoopAgentやgenerateText/streamTextの例も掲載",
+      "purposes": [
+        "agent-framework",
+        "development",
+        "image-gen",
+        "video-gen"
       ]
     },
     {
@@ -58515,6 +58659,43 @@
       ]
     },
     {
+      "name": "OpenLark",
+      "genre": "agent-framework",
+      "url": "https://github.com/ZSeven-W/openlark",
+      "repo": "ZSeven-W/openlark",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるCursor・Claude Code・Codexとの接続後に設計規範を常時適用する手順、各アプリの機能範囲、自己ホストの料金条件は、確認できたREADME部分では明記されていません。本文にはREADMEで確認できた機能だけを記載してください。 GitHub APIでライセンスを確認できていません。",
+      "stars": 133,
+      "forks": 26,
+      "open_issues": 3,
+      "size_kb": 103670,
+      "language": "Rust",
+      "created": "2026-11-03",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 63,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2130584553446097197"
+      ],
+      "fetched_at": "2026-12-28T17:50:44.651591+00:00",
+      "path": "entries/agent-framework/zseven-w-openlark.md",
+      "summary": "公式READMEによると、OpenLarkは文書、表計算、スライド、画板・マインドマップ、OpenPencil設計稿、Wiki・Noema記憶などを備える協業オフィススイートです。設計稿は文書内の.opブロックと独立Studio間で双方向同期すると説明されています。自己ホスト、CLI、MCP Serverも案内されてい",
+      "purposes": [
+        "agent-framework",
+        "mcp-server",
+        "documents",
+        "data"
+      ]
+    },
+    {
       "name": "Echo",
       "genre": "agent-framework",
       "url": "https://github.com/deegolol/echo",
@@ -69221,6 +69402,28 @@
       "path": "articles/2022-10-03-author-7-simple-yet-powerful-video-editing-tricks-for-every-editor.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "8つのカメラアングルでAI生成の部屋を一貫させる手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1y4cxme/how_i_kept_one_aigenerated_room_consistent_across/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と結果は投稿者本人の報告であり、独立した再現確認はない。使用モデルや参照画像の扱いによって結果が変わる可能性があり、実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125527734055313899"
+      ],
+      "fetched_at": "2026-12-28T18:10:52.136701+00:00",
+      "path": "articles/2026-11-24-author-8-ai.md",
+      "purposes": [
+        "image-gen",
+        "3d-motion"
       ]
     },
     {
@@ -92181,6 +92384,25 @@
       ]
     },
     {
+      "name": "Grok×GPTで超ローコストMVを組み立てる手順",
+      "genre": "article",
+      "url": "https://x.com/Eris_Create_Lab/status/2123671428348457445",
+      "published": "2026-11-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2125521493551681842"
+      ],
+      "fetched_at": "2026-12-28T18:00:33.024748+00:00",
+      "path": "articles/2026-11-20-author-grok-gpt-mv.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Guidance on likely to be accessed by children",
       "genre": "article",
       "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/childrens-online-privacy-code/likely-to-be-accessed-by-children",
@@ -103815,6 +104037,27 @@
       ]
     },
     {
+      "name": "NDLOCR-Lite ver.2.0.0の機能と手書き・表OCRの評価",
+      "genre": "article",
+      "url": "https://joho-todai.com/ndlocr-lite-2-0-0-gpu-free-ocr/",
+      "published": "2026-11-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dragoner_JP/status/2125524764076974591"
+      ],
+      "fetched_at": "2026-12-28T17:58:10.442345+00:00",
+      "path": "articles/2026-11-25-author-ndlocr-lite-ver.2.0.0-ocr.md",
+      "purposes": [
+        "documents",
+        "tts-audio",
+        "web-ui"
+      ]
+    },
+    {
       "name": "NEAR Shipped: A 2026 Recap",
       "genre": "article",
       "url": "https://x.com/i/article/2134343997292154880",
@@ -106802,6 +107045,27 @@
       "path": "articles/2026-10-21-bernat-vadell-openui-ui.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Opera-1: A Model Post-Trained to Communicate as a Colleague",
+      "genre": "article",
+      "url": "https://concept.dev/blog/opera-1",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果はConcept社内のSlack質問165件と同社チームの選好評価に基づく著者報告。別組織での再現性や一般化は独立確認されていない。記事の手法・結果は未検証（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130582064332505490"
+      ],
+      "fetched_at": "2026-12-28T18:00:55.947354+00:00",
+      "path": "articles/2026-12-08-author-opera-1-a-model-post-trained-to-communicate-as-a-colleague.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -145087,6 +145351,43 @@
       ]
     },
     {
+      "name": "fastsh",
+      "genre": "coding-agent",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "repo": "QwinkleTee/fastsh",
+      "license": "MIT",
+      "stars": 2908,
+      "language": "Rust",
+      "created": "2026-12-06",
+      "updated": "2026-12-23",
+      "forks": 204,
+      "open_issues": 63,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7244,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・時間短縮・API費用削減の数値はREADME記載のベンチマーク報告で、独立した再現確認はしていない。提供されたREADME本文は末尾が途中で切れているため、残りのインストール手順や追加条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130574681790939362"
+      ],
+      "fetched_at": "2026-12-28T17:58:14.487373+00:00",
+      "path": "entries/coding-agent/qwinkletee-fastsh.md",
+      "summary": "AIコーディングエージェントからコマンドを受け付ける常駐プログラムとして説明されている。READMEによると、組み込みコマンド、複数コマンドのバッチ実行、Webページや出力の構造化要約、MCPツール（run、run_batch、session）、ローカルの利用状況ダッシュボードを提供する。速度や費用の改善値はREADM",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "data",
+        "hardware"
+      ]
+    },
+    {
       "name": "Seep Reverse Lab",
       "genre": "coding-agent",
       "url": "https://github.com/angusdevgo/Seep-Reverse-Lab",
@@ -182864,6 +183165,34 @@
       ]
     },
     {
+      "name": "SenseNova-Loop-9B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+      "model": "sensenova/SenseNova-Loop-9B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードではTransformersの依存関係例として transformers 5.18.0、PyTorch 2.11.0、CUDA 13.0を挙げているが、記載の一部はPreview環境の確認値。推論エンジンごとの対応条件はモデル版・実装に依存する。日本語の機能対応は確認できず、非対応とは判断できない。",
+      "downloads": 8382,
+      "likes": 661,
+      "created": "2026-11-17",
+      "updated": "2026-12-02",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125500559805362685"
+      ],
+      "fetched_at": "2026-12-28T18:16:33Z",
+      "path": "models/coding-agent/sensenova-sensenova-loop-9b.md",
+      "summary": "公式モデルカードによると、テキストと画像を入力し、テキストを生成する。複雑な推論、コーディング、ツール利用、マルチモーダル用途向けと説明されている。32層のうち中間24層を共有重みで2回実行し、1回のforward passで56層分の計算を行う構成。コンテキスト長は最大512K tokensと記載。これらの能力・仕様",
+      "purposes": [
+        "coding-agent",
+        "vision"
+      ]
+    },
+    {
       "name": "SmolSwarm-9B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
@@ -186355,6 +186684,42 @@
       ]
     },
     {
+      "name": "OpenEvals",
+      "genre": "eval",
+      "url": "https://github.com/langchain-ai/openevals",
+      "repo": "langchain-ai/openevals",
+      "license": "MIT",
+      "stars": 1282,
+      "language": "Python",
+      "created": "2025-02-08",
+      "updated": "2026-12-25",
+      "forks": 172,
+      "open_issues": 60,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 99,
+      "size_kb": 4448,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "候補の投稿本文にあるverify_gate.py、diff検査、テスト実行、JSON判定の説明は、対象リポジトリのREADMEでは確認できません。投稿本文が示す内容とこのリポジトリの対応関係は不明です。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2137423317766168825"
+      ],
+      "fetched_at": "2026-12-28T18:14:33.376441+00:00",
+      "path": "entries/eval/langchain-ai-openevals.md",
+      "summary": "LLMアプリの出力を評価するための評価器を作成できます。READMEには、LLMを判定役にする評価器、事前定義プロンプト、構造化出力・コード・エージェント軌跡などを対象にした評価機能が記載されています。",
+      "purposes": [
+        "eval",
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "360°-JEPA",
       "genre": "eval",
       "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
@@ -186422,6 +186787,42 @@
       "purposes": [
         "eval",
         "agent",
+        "language"
+      ]
+    },
+    {
+      "name": "Autoevals",
+      "genre": "eval",
+      "url": "https://github.com/braintrustdata/autoevals",
+      "repo": "braintrustdata/autoevals",
+      "license": "MIT",
+      "stars": 1110,
+      "language": "Python",
+      "created": "2023-07-11",
+      "updated": "2026-12-23",
+      "forks": 123,
+      "open_issues": 81,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 35,
+      "size_kb": 2549,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは評価手法と利用例を示すが、個々の評価の正確性や品質向上効果を保証するものではない。Braintrust-hosted GatewayはREADMEでベータ期間中無料と記載されているが、確認できる料金・利用条件はこの記述の範囲に限られる。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2137423317766168825"
+      ],
+      "fetched_at": "2026-12-28T18:14:31.002031+00:00",
+      "path": "entries/eval/braintrustdata-autoevals.md",
+      "summary": "AIモデルの出力を評価するツール。READMEにはLLM-as-a-judge、ヒューリスティック（Levenshtein距離など）、統計的手法（BLEUなど）が挙げられている。評価カテゴリとして事実性、安全性、RAG評価、埋め込み類似度、JSON妥当性なども列挙されている。",
+      "purposes": [
+        "eval",
+        "rag",
         "language"
       ]
     },
@@ -189616,6 +190017,42 @@
         "eval",
         "language",
         "science"
+      ]
+    },
+    {
+      "name": "Kinoform",
+      "genre": "eval",
+      "url": "https://github.com/nurikw3/kinoform",
+      "repo": "nurikw3/kinoform",
+      "license": "MIT",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 15956,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の比較評価は作者による報告で、独立検証ではありません。README自身も評価対象が30シーン、エラー検出例が7シーンと少なく、採点に使ったモデルのばらつきがあると説明しています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2137354594946879817"
+      ],
+      "fetched_at": "2026-12-28T18:16:07.916363+00:00",
+      "path": "entries/eval/nurikw3-kinoform.md",
+      "summary": "Three.jsシーンを実行してフレームを記録し、時間経過に沿って画面外、遮蔽、貫通、浮遊、照明不足、静止を検査します。問題を時間範囲と修正案付きで報告し、対象オブジェクトの位置や移動などの情報も出力します。カメラ経路の修正案を計算する機能があり、AIなしで実行できます。Claude Code向けプラグインやMCPサー",
+      "purposes": [
+        "eval",
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
@@ -283651,6 +284088,41 @@
       ]
     },
     {
+      "name": "Lima",
+      "genre": "other",
+      "url": "https://github.com/lima-vm/lima",
+      "repo": "lima-vm/lima",
+      "license": "Apache-2.0",
+      "stars": 22758,
+      "language": "Go",
+      "created": "2021-05-14",
+      "updated": "2026-12-28",
+      "forks": 1065,
+      "open_issues": 567,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の環境で不適合だった理由や、個別環境での動作は確認できていない。READMEはWindowsからのインストール手順とLinux・NetBSD等の非macOSホスト対応に触れるが、投稿者の構成との適合性までは示していない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2137423317766168825"
+      ],
+      "fetched_at": "2026-12-28T18:13:57.772126+00:00",
+      "path": "entries/other/lima-vm-lima.md",
+      "summary": "公式READMEによると、Limaはファイル共有とポート転送を自動化してLinux仮想マシンを起動する。Linuxコマンドの実行に加え、containerd、Docker、Kubernetesなどのコンテナ環境にも利用できる。",
+      "purposes": [
+        "automation",
+        "ops"
+      ]
+    },
+    {
       "name": "ScrollReveal",
       "genre": "other",
       "url": "https://github.com/jlmakes/scrollreveal",
@@ -298486,6 +298958,40 @@
       "fetched_at": "2026-11-24T01:34:47.121807+00:00",
       "path": "entries/other/dmunozv04-isponsorblocktv.md",
       "summary": "YouTube for TVアプリに接続し、SponsorBlock APIを使ってスポンサー区間やイントロなどの動画内セグメントを自動スキップする自己ホスト型アプリ。YouTube広告の自動ミュートと、「広告をスキップ」ボタンが利用可能になった時点での自動押下にも対応するとREADMEに記載されている。READMEの",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Proxifly free proxy list",
+      "genre": "other",
+      "url": "https://github.com/proxifly/free-proxy-list",
+      "repo": "proxifly/free-proxy-list",
+      "license": "GPL-3.0",
+      "stars": 7285,
+      "language": "unknown",
+      "created": "2023-07-13",
+      "updated": "2026-12-28",
+      "forks": 818,
+      "open_issues": 3,
+      "commits_30d": 92,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5988171,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は60か国・806件と述べるが、README掲載の2026-12-28更新値は153か国・14,424件。投稿時点の値との関係は不明。 投稿記載の60か国・806件に対し、READMEは2026-12-28の更新で153か国・14,424件と記載しています。件数は変動するため、投稿時点の値かどうかは確認できません。README記載の稼働判定や更新を独立検証したものではありません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2130571147460927734"
+      ],
+      "fetched_at": "2026-12-28T18:11:58.923301+00:00",
+      "path": "entries/other/proxifly-free-proxy-list.md",
+      "summary": "HTTP、HTTPS、SOCKS4、SOCKS5のプロキシ一覧を、プロトコル別・国別にJSON、TXT、CSV、YAML形式で取得できます。READMEは5分ごとの更新・検証、重複なしを説明しています。",
       "purposes": [
         "unclassified"
       ]
@@ -317694,6 +318200,40 @@
       ]
     },
     {
+      "name": "CarWithin",
+      "genre": "other",
+      "url": "https://github.com/xmz28/CarWithin",
+      "repo": "xmz28/CarWithin",
+      "license": "AGPL-3.0",
+      "stars": 1971,
+      "language": "Swift",
+      "created": "2026-11-14",
+      "updated": "2026-12-28",
+      "forks": 338,
+      "open_issues": 197,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README の記述に基づく情報です。対応状況は車種・年式・ファームウェア・接続環境で異なり、README でも実験档は実車確認や安定性の再確認が必要とされています。投稿文の「無線 CarLife」はREADMEにも記載がありますが、投稿文が挙げる車種全体への適用は確認できません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130583981766623250"
+      ],
+      "fetched_at": "2026-12-28T17:51:22.625298+00:00",
+      "path": "entries/other/xmz28-carwithin.md",
+      "summary": "README によると、iPhone では CarPlay を実行し、画面をブラウザーや無線 CarLife 対応車載機へ投影できます。Android では端末上の CarLife 画面を受信し、タッチ操作の返送と Wi-Fi Direct によるメーター投影に対応するとされています。",
+      "purposes": [
+        "network"
+      ]
+    },
+    {
       "name": "@vis.gl/react-google-maps",
       "genre": "other",
       "url": "https://github.com/visgl/react-google-maps",
@@ -317725,6 +318265,40 @@
       "summary": "Google Maps JavaScript API を React アプリに組み込む TypeScript/JavaScript ライブラリ。Map、Marker、AdvancedMarker、InfoWindow、Circle、Polyline、Polygon、Map3D などのコンポーネントを提供する。useMa",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "WallpaperMachine",
+      "genre": "other",
+      "url": "https://github.com/MMFoundation/WallpaperMachine",
+      "repo": "MMFoundation/WallpaperMachine",
+      "license": "GPL-3.0",
+      "stars": 1968,
+      "language": "Swift",
+      "created": "2026-09-14",
+      "updated": "2026-12-28",
+      "forks": 79,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 70853,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137526448714133511"
+      ],
+      "fetched_at": "2026-12-28T17:59:21.557901+00:00",
+      "path": "entries/other/mmfoundation-wallpapermachine.md",
+      "summary": "Wallpaper Engineのシーン、動画、Web壁紙をmacOSのデスクトップに適用できる。Steam Workshopとpixivの閲覧、壁紙のプレビュー、複数ディスプレイごとの再生操作、プレイリスト、壁紙プロパティの調整に対応するとREADMEに記載されている。Workshopはサインインなしで閲覧できるが、",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -326077,6 +326651,41 @@
       "summary": "建築要素を含むアリーナゲーム「Unvanquished」のゲームロジックのソースコードを取得し、変更への貢献や独自ゲームロジックを使うMODの作成に利用できる。ゲームをプレイするためのビルド済みダウンロードは別途案内されている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "PuzzleScript",
+      "genre": "other",
+      "url": "https://github.com/increpare/PuzzleScript",
+      "repo": "increpare/PuzzleScript",
+      "license": "MIT",
+      "stars": 1125,
+      "language": "JavaScript",
+      "created": "2013-09-29",
+      "updated": "2026-12-08",
+      "forks": 191,
+      "open_issues": 36,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 45946,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには投稿文が述べるJavaScript、MITライセンスの記載がない。開発条件や利用条件の詳細はREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130580711039975615"
+      ],
+      "fetched_at": "2026-12-28T17:51:46.647586+00:00",
+      "path": "entries/other/increpare-puzzlescript.md",
+      "summary": "HTML5パズルゲームを作るためのオープンソースエンジン。READMEからライブ版を試せる。",
+      "purposes": [
+        "game",
+        "web-ui"
       ]
     },
     {
@@ -334890,6 +335499,40 @@
       "summary": "Windows CLFSの認証ファイル「.cnpf」の作成時に生じる権限処理の問題を示すPoC。READMEは、条件が揃うとSYSTEM権限の取得やアンチマルウェア製品の保護回避につながると主張している。これらの効果は独立検証していない。",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "glash",
+      "genre": "other",
+      "url": "https://github.com/gangz1o/clash4docker",
+      "repo": "gangz1o/clash4docker",
+      "license": "unknown",
+      "stars": 577,
+      "language": "TypeScript",
+      "created": "2026-01-21",
+      "updated": "2026-12-27",
+      "forks": 59,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 4415,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「AIアカウントの風控対策」やIP純净度を使った選路の効果はREADMEにある作者側の説明で、独立した効果検証は確認していない。ライセンスはREADME内で確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2137548875929936334"
+      ],
+      "fetched_at": "2026-12-28T18:08:21.083669+00:00",
+      "path": "entries/other/gangz1o-clash4docker.md",
+      "summary": "READMEによると、DockerまたはLinux上でMihomoを管理するWebコントロールセンター。複数のサブスクリプションや共有リンクの取り込み、設定の統合、ノード選択、TUNを使った旁路由設定、LAN内機器ごとの振り分け、稼働監視や通知などを案内している。遅延とIPリスク評価を使った選路機能も作者が説明している",
+      "purposes": [
+        "ops"
       ]
     },
     {
@@ -371912,6 +372555,33 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "SenseNova-Loop-9B-DFlash2",
+      "genre": "other",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B-DFlash2",
+      "model": "sensenova/SenseNova-Loop-9B-DFlash2",
+      "license": "apache-2.0",
+      "downloads": 2719,
+      "likes": 10,
+      "created": "2026-11-20",
+      "updated": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度値は配布者が4基のNVIDIA H800で固定プロンプト3,030件を使い、各条件1回測定した報告。独立した再測定ではなく、他の環境での実用性や再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125500559805362685"
+      ],
+      "fetched_at": "2026-12-28T18:16:33Z",
+      "path": "models/other/sensenova-sensenova-loop-9b-dflash2.md",
+      "summary": "SenseNova-Loop-9Bの推論時に候補トークンを並列生成し、対象モデルが検証するドラフトモデル。モデルカード記載の測定では、4基のNVIDIA H800環境で対象モデル単体に対し約1.34〜2.14倍のスループットが報告されている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -411528,6 +412198,43 @@
         "image-gen",
         "coding-agent",
         "media"
+      ]
+    },
+    {
+      "name": "ReFrameVideo",
+      "genre": "video-gen",
+      "url": "https://github.com/VoidEclipseAI/ReFrameVideo",
+      "repo": "VoidEclipseAI/ReFrameVideo",
+      "license": "AGPL-3.0",
+      "stars": 47,
+      "language": "JavaScript",
+      "created": "2026-11-18",
+      "updated": "2026-12-28",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 3201,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能・所要時間は作者による説明で、独立した動作確認や実測ではない。READMEではWindowsのみを完全にテスト済みとしており、Linux/macOSの実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2130583499254190397"
+      ],
+      "fetched_at": "2026-12-28T18:11:38.436355+00:00",
+      "path": "entries/video-gen/voideclipseai-reframevideo.md",
+      "summary": "既存動画から人物や物体をレイヤー化して移動・拡大縮小・反転・非表示にし、画角の拡張やクロップ、マスク指定を行って動画全体を再生成する。カメラ移動やレイヤー・背景のアニメーション、参照画像の生成、長い動画の分割編集、ComfyUIワークフローの利用・エクスポートにも対応するとREADMEに記載されている。作者は3D再構成",
+      "purposes": [
+        "video-gen",
+        "image-gen",
+        "3d-motion",
+        "animation"
       ]
     },
     {
