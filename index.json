@@ -1,5 +1,5 @@
 {
-  "count": 13483,
+  "count": 13508,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35185,6 +35185,28 @@
       ]
     },
     {
+      "name": "PanoPact: Grounding Video World Models with Panoramic Memory",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.08809",
+      "published": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は論文著者による評価報告で、独立実測ではない。評価は既知のカメラ姿勢・深度を使ったHM3D等のレンダリング環境に基づき、実撮影の歩行動画での有効性は確認されていない。公開ページ上で実行可能な配布物や利用条件は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130709308459663598"
+      ],
+      "fetched_at": "2026-12-28T09:49:56.660414+00:00",
+      "path": "articles/2026-12-05-author-panopact-grounding-video-world-models-with-panoramic-memory.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
+      ]
+    },
+    {
       "name": "PartLock-CMU",
       "genre": "3d-motion",
       "url": "https://huggingface.co/Yakimask/PartLock-CMU",
@@ -35361,6 +35383,27 @@
       ],
       "fetched_at": "2026-12-25T22:53:03.845948+00:00",
       "path": "articles/2026-12-13-author-pockettake-directing-whole-body-motion-in-the-palm-of-your-hand.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.11717",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文著者による実験報告であり、独立した再現確認はない。評価条件はDNA-Renderingの動的領域、入力8視点・512×512解像度。論文は入力解像度への依存と未知シーンへの汎化を制約として挙げている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130686409262485794"
+      ],
+      "fetched_at": "2026-12-28T09:50:41.156210+00:00",
+      "path": "articles/2026-12-07-author-pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction.md",
       "purposes": [
         "3d-motion"
       ]
@@ -43028,6 +43071,43 @@
       "summary": "**長編の物語創作に特化した AI エージェント**。世界観・人物設定・伏筆（伏線）・校閲・改稿を1つのワークフローに統合する。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Tambo",
+      "genre": "agent-framework",
+      "url": "https://github.com/tambo-ai/tambo",
+      "repo": "tambo-ai/tambo",
+      "license": "MIT",
+      "stars": 11228,
+      "language": "TypeScript",
+      "created": "2024-06-15",
+      "updated": "2026-12-22",
+      "forks": 572,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 297208,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリはアーカイブ済み。Tambo Cloudは2026-10-31に終了し、READMEはセルフホストを案内している。READMEにはセルフホストの具体的な要件が含まれていないため、実行条件や依存関係の詳細は未確認。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:19:04.670029+00:00",
+      "path": "entries/agent-framework/tambo-ai-tambo.md",
+      "summary": "ReactコンポーネントをZodスキーマとともに登録し、エージェントが適切なコンポーネントを選んでpropsをストリーミングし、画面に描画する生成UIを構築できる。ユーザーの入力に応じて一度描画するコンポーネントと、ユーザーが修正を重ねられる状態保持型コンポーネントを扱う。MCPサーバーやブラウザー内で動くローカルツー",
+      "purposes": [
+        "agent-framework",
+        "mcp-server",
+        "web-ui",
+        "graphics"
       ]
     },
     {
@@ -51309,6 +51389,42 @@
       "purposes": [
         "agent-framework",
         "productivity"
+      ]
+    },
+    {
+      "name": "StyleKit",
+      "genre": "agent-framework",
+      "url": "https://github.com/AnxForever/stylekit",
+      "repo": "AnxForever/stylekit",
+      "license": "MIT",
+      "stars": 1077,
+      "language": "TypeScript",
+      "created": "2026-02-01",
+      "updated": "2026-12-23",
+      "forks": 65,
+      "open_issues": 25,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 105511,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:20:05.159469+00:00",
+      "path": "entries/agent-framework/anxforever-stylekit.md",
+      "summary": "WebページをAIで作る際に使える視覚スタイル集。スタイルごとにデザイントークン、コンポーネントコード、AI向けルール、ページのデモを掲載。MCP、Agent Skill、npm CLIで利用でき、shadcnテーマ、Tailwind preset、CSS変数、Figma tokensなどへの利用・出力方法もREADM",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
@@ -75154,6 +75270,27 @@
       "path": "articles/2026-11-29-author-behind-the-scenes-creating-the-house-that-remembers.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds",
+      "genre": "article",
+      "url": "https://yihua7.github.io/OnTo-website/",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードとモデル重みは「coming soon」と記載されている。PSNR等の数値は著者らがページで報告した実験結果であり、独立検証ではない。水面など変化し続ける表面では、メモリにより変化が抑えられる制約を著者らが記載している。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130678874098860222"
+      ],
+      "fetched_at": "2026-12-28T09:56:22.631746+00:00",
+      "path": "articles/2026-12-04-author-being-before-seeing-persistent-video-worlds-on-geometric-scaffolds.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -112965,6 +113102,27 @@
       ]
     },
     {
+      "name": "Text2Villa: Hierarchical Generation of 3D Indoor Environments with Physics-Aware Analysis-by-Synthesis",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2607.17145",
+      "published": "2026-07-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文に記載された手法・結果の記述を確認したが、実用性や再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130693962776388049"
+      ],
+      "fetched_at": "2026-12-28T09:49:27.777417+00:00",
+      "path": "articles/2026-07-19-author-text2villa-hierarchical-generation-of-3d-indoor-environments-with-physics-aware.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Texture Space Material Diffusion",
       "genre": "article",
       "url": "https://nvlabs.github.io/texdiffusion/",
@@ -141728,6 +141886,41 @@
       ]
     },
     {
+      "name": "ScreenCoder",
+      "genre": "coding-agent",
+      "url": "https://github.com/leigest519/ScreenCoder",
+      "repo": "leigest519/ScreenCoder",
+      "license": "Apache-2.0",
+      "stars": 3024,
+      "language": "Python",
+      "created": "2025-07-28",
+      "updated": "2026-09-15",
+      "forks": 320,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 159203,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが述べる生成品質や「production-ready」という評価は独立検証されていない。利用するモデル/APIの料金や利用条件はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:19:24.843666+00:00",
+      "path": "entries/coding-agent/leigest519-screencoder.md",
+      "summary": "READMEでは、スクリーンショットやデザイン案からHTML/CSSを生成し、生成後にカスタマイズできるUI-to-codeシステムと説明されています。README記載の処理には、ブロック検出、HTML生成、画像領域検出、UI要素検出、マッピング、画像置換があります。",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Pro Workflow",
       "genre": "coding-agent",
       "url": "https://github.com/rohitg00/pro-workflow",
@@ -147003,6 +147196,41 @@
       "purposes": [
         "coding-agent",
         "graphics"
+      ]
+    },
+    {
+      "name": "Instagram Marketing Skills for Claude Code and Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/sergebulaev/instagram-skills",
+      "repo": "sergebulaev/instagram-skills",
+      "license": "MIT",
+      "stars": 1100,
+      "language": "Python",
+      "created": "2026-07-02",
+      "updated": "2026-12-23",
+      "forks": 209,
+      "open_issues": 6,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 4382,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と手順はREADME上の作者の記述で、実際の動作や再現性は未確認。日本語対応はREADMEから確認できない。Publora連携には外部サービス接続が必要とされるが、料金・利用条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125380196807356686"
+      ],
+      "fetched_at": "2026-12-28T09:52:27.551632+00:00",
+      "path": "entries/coding-agent/sergebulaev-instagram-skills.md",
+      "summary": "READMEでは、キャプション作成、カルーセル構成、Reelsのフック分析、ハッシュタグ案、文章のAIらしさの監査、週間コンテンツ計画、他媒体投稿のInstagram向け再構成、プロフィール監査、Apify経由のニッチ・プロフィール情報取得を行う9スキルを説明している。画像や動画そのものは利用者が用意する。これらはRE",
+      "purposes": [
+        "coding-agent",
+        "business"
       ]
     },
     {
@@ -163461,6 +163689,41 @@
       ]
     },
     {
+      "name": "AI Clipping Skill for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/social-media-skills/ai-clipping-skill",
+      "repo": "social-media-skills/ai-clipping-skill",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-15",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 6885,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはキャンペーンの収益見積もりや投稿機能を説明していますが、収益や実際の投稿成功率は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125380196807356686"
+      ],
+      "fetched_at": "2026-12-28T09:51:25.840981+00:00",
+      "path": "entries/coding-agent/social-media-skills-ai-clipping-skill.md",
+      "summary": "公式READMEによると、キャンペーンのbrief、提供された映像、アカウント情報を受け取り、確認用チェックリスト、アカウントごとの縦型クリップ、字幕・キャプション、投稿前チェック、投稿計画ページを作成します。接続済みアカウントへの投稿は利用者の確認後に行い、投稿リンクと提出期限を記録すると説明されています。TikTo",
+      "purposes": [
+        "coding-agent",
+        "media"
+      ]
+    },
+    {
       "name": "Pixel Science Reel Skill",
       "genre": "coding-agent",
       "url": "https://github.com/10291124jcjc-dotcom/pixel-science-reel-skill",
@@ -167721,6 +167984,40 @@
       ]
     },
     {
+      "name": "Swarmstorm",
+      "genre": "coding-agent",
+      "url": "https://github.com/Ovich/swarmstorm",
+      "repo": "Ovich/swarmstorm",
+      "license": "MIT",
+      "stars": 23,
+      "language": "TypeScript",
+      "created": "2026-08-23",
+      "updated": "2026-12-27",
+      "forks": 4,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28770,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文では具体的なインストール手順と実行条件・依存関係を確認できない。README記載の機能・効果は独立検証済みではない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ADCDIII/status/2137485592787374236"
+      ],
+      "fetched_at": "2026-12-28T10:09:38.277929+00:00",
+      "path": "entries/coding-agent/ovich-swarmstorm.md",
+      "summary": "READMEでは、Claude Code・Codex・Cursor向けのエージェントスキル群として、複数のコーディングエージェントを並行して動かし、共有ファイルの調整を経てひとつのブランチにまとめる仕組みを説明している。計画やプロトタイプの確認、独立したQAエージェントによる実行中アプリの検証、作業状況や合意内容を表示",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "hermes-plugin-chrome-profiles",
       "genre": "coding-agent",
       "url": "https://github.com/anpicasso/hermes-plugin-chrome-profiles",
@@ -168312,6 +168609,43 @@
       "summary": "READMEによると、リポジトリのissueおよびPRコメントでボットへのメンションを監視し、許可リストと .pi/superagent.yml のルールを確認する。対象ごとにworktreeとブランチを作成し、新しい pi -p セッションで処理する。変更をcommitした場合はブランチをpushしてPRを作成し、元",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Auto Captions Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/social-media-skills/auto-captions-skill",
+      "repo": "social-media-skills/auto-captions-skill",
+      "license": "MIT",
+      "stars": 19,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 11389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、所要時間、対応環境に関する記述はREADMEに基づく作者側の説明で、独立した実機検証はしていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125380196807356686"
+      ],
+      "fetched_at": "2026-12-28T09:52:16.528287+00:00",
+      "path": "entries/coding-agent/social-media-skills-auto-captions-skill.md",
+      "summary": "動画の音声を文字起こしし、単語ごとのタイミングを保持して字幕を作成します。SRT・VTT・テキスト形式の書き起こしを出力し、字幕の修正、8種類の字幕スタイル、縦横比の変更、翻訳字幕、フォルダ単位の処理に対応するとREADMEに記載されています。",
+      "purposes": [
+        "coding-agent",
+        "tts-audio",
+        "translation",
+        "media"
       ]
     },
     {
@@ -177843,6 +178177,28 @@
       "fetched_at": "2026-12-26T20:59:40.338400+00:00",
       "path": "entries/coding-agent/an-chundan-one-task-one-sidechat.md",
       "summary": "READMEの説明では、助手が作業をプロジェクト単位の旁聊へ振り分け、目的・制約・決定事項・作業状況などの引き継ぎ要約を渡します。単純な質問は現在の対話に残し、作業結果の要約を依頼元へ戻す運用も定めています。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "OpenCode",
+      "genre": "coding-agent",
+      "url": "https://opencode.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "OpenCodeは無料で利用可能と公式案内。無料モデルはアカウント不要。追加プロバイダー利用時は費用が発生する場合があり、任意のOpenCode Goは月額$10から。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Av1dlive/status/2137187426326262218"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/coding-agent/opencode.ai-opencode.md",
+      "summary": "AIモデルを使ってコード作成を支援するオープンソースのコーディングエージェント。",
       "purposes": [
         "coding-agent"
       ]
@@ -200210,6 +200566,30 @@
       ]
     },
     {
+      "name": "Simply Wall St",
+      "genre": "finance-quant",
+      "url": "https://simplywall.st/",
+      "pricing": "freemium",
+      "pricing_detail": "公式プランページではFree（USD $0、Free forever）、Premium（USD $10.95/月、年額USD $131.40）、Unlimited（USD $21.50/月、年額USD $258）と表示。確認時点の掲載価格。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金は公式プランページの確認時点の表示。地域や税などにより最終価格が異なる場合がある。サイトの助言は一般的なもので、利用者の目的・状況を考慮したものではないと公式サイトに記載。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AlexRiad84837/status/2131062894678949963"
+      ],
+      "fetched_at": "2026-12-28T10:17:47Z",
+      "path": "links/finance-quant/simplywall.st-simply-wall-st.md",
+      "summary": "株式・ETFの調査、ポートフォリオ管理、投資候補の検索を行うWebサービス。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Supertake",
       "genre": "finance-quant",
       "url": "https://supertake.com/",
@@ -200410,6 +200790,30 @@
       "fetched_at": "2026-12-26T00:00:00Z",
       "path": "links/finance-quant/usdd.io-usdd.md",
       "summary": "暗号資産を担保にUSDDを発行し、担保を売却せずに流動性を得るためのステーブルコイン・Vaultサービス。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "Value Investors Club",
+      "genre": "finance-quant",
+      "url": "https://valueinvestorsclub.com/",
+      "pricing": "free",
+      "pricing_detail": "公式サインアップページは無料会員登録を案内し、有料サブスクリプションを提供していないと説明。登録後は45日遅れのアイデアにアクセス可能。遅延なしの完全アクセスには、投資案を含むオンライン申請が必要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載される投資アイデアの正確性や投資成果は独立確認していない。投資判断に使う場合は各自で検証が必要。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AlexRiad84837/status/2131062894678949963"
+      ],
+      "fetched_at": "2026-12-28T10:17:22Z",
+      "path": "links/finance-quant/valueinvestorsclub.com-value-investors-club.md",
+      "summary": "バリュー投資や特別な投資機会に関する投資アイデアを共有し、利用者同士で議論するためのサイト。",
       "purposes": [
         "finance-quant"
       ]
@@ -218608,6 +219012,33 @@
       ]
     },
     {
+      "name": "24fps Agent Skills",
+      "genre": "link-asset",
+      "url": "https://24fps.dev/skills",
+      "pricing": "unknown",
+      "pricing_detail": "一覧ページではカタログ利用・各項目の料金条件を一律には説明していない。個別配布物の条件はそれぞれの配布元で確認が必要。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載数はページの確認時点で280 open skill packs・953 skills。投稿本文の222・769と一致しないため、投稿記載の数値は採用していない。ページ掲載の各配布物の内容・継続的な利用条件・実用性は個別には確認していない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2130693638606770213"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-asset/24fps.dev-24fps-agent-skills.md",
+      "summary": "動画制作やモーショングラフィックスに使うAgent Skillを一覧から探し、掲載された配布元や導入手順へ進むためのカタログ。",
+      "purposes": [
+        "assets",
+        "agent",
+        "video-gen",
+        "animation"
+      ]
+    },
+    {
       "name": "801-30B-A3B Tiny-SFT Dataset",
       "genre": "link-asset",
       "url": "https://huggingface.co/datasets/SII-GAIR-NLP/801-30B-A3B-tiny-sft-dataset",
@@ -222876,6 +223307,31 @@
       ]
     },
     {
+      "name": "A Wealth of Common Sense",
+      "genre": "link-inspiration",
+      "url": "https://awealthofcommonsense.com/",
+      "pricing": "free",
+      "pricing_detail": "サイトの記事を閲覧可能。広告や書籍へのアフィリエイトリンクがある旨を開示。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は著者の意見・分析であり、個別の投資推奨ではないとサイトが明記。掲載内容を投資判断の根拠として扱えるかは読者側で評価が必要。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AlexRiad84837/status/2131062894678949963"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-inspiration/awealthofcommonsense.com-a-wealth-of-common-sense.md",
+      "summary": "個人金融、投資、経済、金融市場について、著者Ben Carlsonが記事やポッドキャストで解説するブログ。",
+      "purposes": [
+        "inspiration",
+        "finance-quant"
+      ]
+    },
+    {
       "name": "AGIBOT X2 Ultra（新バージョン）",
       "genre": "link-inspiration",
       "url": "https://www.agibot.com/products/X2",
@@ -226830,6 +227286,30 @@
       "summary": "UCloud（优刻得）系の GPU クラウド。AI の学習・推論・画像生成用に GPU インスタンスを時間・日・月単位で借りる。",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "CompaniesMarketCap",
+      "genre": "link-service",
+      "url": "https://companiesmarketcap.com/",
+      "pricing": "freemium",
+      "pricing_detail": "基本的なランキング等を閲覧可能。Plusは月額7 USDまたは年額29 USD（税別）。有料機能は詳細な財務データ、スクリーナー、CSVダウンロード等。価格確認日: 2026-12-28。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト上の情報について、正確性・完全性・適時性は保証されていないと利用規約に記載。株価は数分から数時間遅延する場合がある。投資判断に用いる場合は一次情報で確認すること。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/AlexRiad84837/status/2131062894678949963"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/companiesmarketcap.com-companiesmarketcap.md",
+      "summary": "上場企業の時価総額や関連する財務データを調べ、企業・国・カテゴリごとに比較するためのウェブサイト。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -232028,6 +232508,39 @@
       ]
     },
     {
+      "name": "Talk to Figma MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/grab/cursor-talk-to-figma-mcp",
+      "repo": "grab/cursor-talk-to-figma-mcp",
+      "license": "MIT",
+      "stars": 7186,
+      "language": "JavaScript",
+      "created": "2025-03-16",
+      "updated": "2026-07-26",
+      "forks": 816,
+      "open_issues": 104,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7423,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:18:30.293516+00:00",
+      "path": "entries/mcp-server/grab-cursor-talk-to-figma-mcp.md",
+      "summary": "README記載のMCPツールでFigma文書・選択範囲・ノード情報の取得、注釈の読み書き、フレームやテキスト等の作成、テキスト・レイアウト・スタイルの変更、ノードの移動・複製・削除、コンポーネント情報やインスタンス上書きの取得・適用、画像等への書き出しができる。MCPサーバーとFigmaプラグインはWebSocket",
+      "purposes": [
+        "mcp-server",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Godot MCP",
       "genre": "mcp-server",
       "url": "https://github.com/Coding-Solo/godot-mcp",
@@ -233092,6 +233605,42 @@
       "summary": "x64dbg のネイティブプラグインを HTTP 経由で MCP クライアントに接続する。READMEによると、逆アセンブル、ステップ実行、ブレークポイント設定、レジスタ・メモリの読み取り、モジュールやスレッドの調査などに対応する。Streamable HTTP と SSE を提供する。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Doop",
+      "genre": "mcp-server",
+      "url": "https://github.com/doop-design/doop",
+      "repo": "doop-design/doop",
+      "license": "AGPL-3.0",
+      "stars": 2992,
+      "language": "TypeScript",
+      "created": "2026-08-22",
+      "updated": "2026-12-28",
+      "forks": 382,
+      "open_issues": 210,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 26775,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README identifies Doop as open source and provides self-hosting instructions, but does not establish that the hosted doop.design service is free or specify its pricing.",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:17:47.230501+00:00",
+      "path": "entries/mcp-server/doop-design-doop.md",
+      "summary": "ブラウザー上の共有キャンバスで、人とAIエージェントが同じデザインを編集できます。キャンバス内のフレームはサンドボックス化されたiframeでHTMLを表示します。READMEでは、MCPクライアント経由の編集、ライブカーソルや共同編集、ページ管理、クリック可能なプロトタイプ、図形・テキスト・レイアウト編集を案内してい",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "web-ui"
       ]
     },
     {
@@ -297200,6 +297749,40 @@
       ]
     },
     {
+      "name": "Bespoke Synth",
+      "genre": "other",
+      "url": "https://github.com/BespokeSynth/BespokeSynth",
+      "repo": "BespokeSynth/BespokeSynth",
+      "license": "GPL-3.0",
+      "stars": 4814,
+      "language": "C++",
+      "created": "2016-08-14",
+      "updated": "2026-12-21",
+      "forks": 313,
+      "open_issues": 321,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 54021,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境を独立に実機検証したものではない。iOSではPythonスクリプトモジュールとプラグインホストが利用不可。Androidは初期段階で、同機能が利用不可。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2131071249031860433"
+      ],
+      "fetched_at": "2026-12-28T10:06:21.786174+00:00",
+      "path": "entries/other/bespokesynth-bespokesynth.md",
+      "summary": "ライブ再生中にパッチを組み立てられるソフトウェアモジュラーシンセ。VST、VST3、LV2のホスティング、Pythonライブコーディング、MIDIおよびOSCコントローラーマッピングをREADMEに記載。Windows、macOS、Linuxに対応するとしている。iOSではパッチの再生・編集・保存が可能だが、Pytho",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "OGL",
       "genre": "other",
       "url": "https://github.com/oframe/ogl",
@@ -300092,6 +300675,40 @@
         "development",
         "hardware",
         "system"
+      ]
+    },
+    {
+      "name": "Furnace",
+      "genre": "other",
+      "url": "https://github.com/tildearrow/furnace",
+      "repo": "tildearrow/furnace",
+      "license": "unknown",
+      "stars": 4017,
+      "language": "C++",
+      "created": "2021-05-13",
+      "updated": "2026-12-27",
+      "forks": 359,
+      "open_issues": 54,
+      "commits_30d": 66,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 235079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2131071249031860433"
+      ],
+      "fetched_at": "2026-12-28T10:06:57.639540+00:00",
+      "path": "entries/other/tildearrow-furnace.md",
+      "summary": "多くのレトロ音源チップや独自の音源を使ってチップチューンを作成できます。チップの組み合わせ、プリセットの利用・作成、モジュール編集、MIDI入力、サンプル編集、オーディオや各種チップ向け形式への書き出しに対応するとREADMEに記載されています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -308997,6 +309614,42 @@
       ]
     },
     {
+      "name": "Open X-Embodiment",
+      "genre": "other",
+      "url": "https://github.com/google-deepmind/open_x_embodiment",
+      "repo": "google-deepmind/open_x_embodiment",
+      "stars": 2135,
+      "forks": 134,
+      "open_issues": 57,
+      "size_kb": 30324,
+      "language": "Jupyter Notebook",
+      "created": "2023-10-20",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2137285248333557829"
+      ],
+      "fetched_at": "2026-12-28T09:49:18.539269+00:00",
+      "path": "entries/other/google-deepmind-open_x_embodiment.md",
+      "summary": "複数のロボットデータセットをRLDSエピソード形式で扱うための資料を提供する。READMEにはデータセットの可視化と学習・推論用バッチ作成を示すColab、およびRT-1-Xチェックポイントでオフラインエピソード上の推論を行うColabが案内されている。",
+      "purposes": [
+        "training",
+        "data",
+        "robotics"
+      ]
+    },
+    {
       "name": "excalidraw-animate",
       "genre": "other",
       "url": "https://github.com/dai-shi/excalidraw-animate",
@@ -313515,6 +314168,40 @@
       "summary": "READMEによると、DevOps、SRE、Cloud系の面接経験151件を85社分収録しています。Kubernetes、Docker、Terraform、AWS/Azure/GCP、CI/CD、Ansible、Linux、スクリプト、SREの基礎などの話題を含みます。企業名やフォルダから記録を探せます。",
       "purposes": [
         "ops"
+      ]
+    },
+    {
+      "name": "Solid Glass",
+      "genre": "other",
+      "url": "https://github.com/deeplethe/solid-glass",
+      "repo": "deeplethe/solid-glass",
+      "license": "MIT",
+      "stars": 1558,
+      "language": "TypeScript",
+      "created": "2026-10-12",
+      "updated": "2026-10-31",
+      "forks": 68,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 92,
+      "size_kb": 17604,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/0xclayo/status/2131052747021566146"
+      ],
+      "fetched_at": "2026-12-28T10:19:27.009510+00:00",
+      "path": "entries/other/deeplethe-solid-glass.md",
+      "summary": "ガラス調の見た目を与えるCSSテーマと、Solid Glass独自のReactコンポーネントをshadcn/uiプロジェクトに追加できる。READMEは、テーマがshadcn/uiコンポーネントのdata-slot属性や既存クラスを使い、コンポーネント側の変更なしで適用できると説明している。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -340181,6 +340868,40 @@
       "purposes": [
         "tts-audio",
         "integration"
+      ]
+    },
+    {
+      "name": "p5.mapper",
+      "genre": "other",
+      "url": "https://github.com/jdeboi/p5.mapper",
+      "repo": "jdeboi/p5.mapper",
+      "license": "MIT",
+      "stars": 126,
+      "language": "TypeScript",
+      "created": "2021-11-06",
+      "updated": "2026-10-04",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 10172,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130678606779105452"
+      ],
+      "fetched_at": "2026-12-28T09:56:53.339241+00:00",
+      "path": "entries/other/jdeboi-p5.mapper.md",
+      "summary": "p5.js のインタラクティブなアルゴリズムスケッチを、四角形、三角形、ベジェ形状、LEDラインに合わせてキーストーン補正し投影するライブラリです。READMEには基本、ライン、ベジェ、動画、instance modeの例とAPIリファレンスが案内されています。",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -409526,6 +410247,35 @@
       "summary": "配布者は、MiniMax-H3 ref2vaの2チェックポイントをPRISM手法でマージし、ComfyUI向けのBF16版とINT8 ConvRot版を提供すると説明している。モデルカードでは、元モデル由来の動き・映像表現・音声映像同期や、人体・ポーズ・動きの特性を組み合わせたとしているが、品質向上は配布者の説明であり",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism",
+      "model": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス欄はMiniMax H3 Community Licenseと上流モデル／LoRAのライセンスを継承すると記載されている。各上流素材を含む利用条件の詳細は、それぞれのライセンス確認が必要。",
+      "downloads": 0,
+      "likes": 53,
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "type": "model",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125415221389066367"
+      ],
+      "fetched_at": "2026-12-28T09:51:14+00:00",
+      "path": "models/video-gen/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism.md",
+      "summary": "配布元の説明によると、Sulphur-3、10Eros-Max 8stepTurbo、Singularity V2 (ref2va) の3-way Tri-PRISMマージを基にしたMiniMax H3系の動画生成用拡散モデル。BF16版と、INT8 ConvRot量子化版が公開されている。",
+      "purposes": [
+        "video-gen",
+        "model-serving",
+        "model-design"
       ]
     },
     {
