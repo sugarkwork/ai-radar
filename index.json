@@ -1,5 +1,5 @@
 {
-  "count": 12969,
+  "count": 12981,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21819,6 +21819,40 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "LCQRemesh",
+      "genre": "3d-motion",
+      "url": "https://github.com/3dlg-hcvc/lcqremesh",
+      "repo": "3dlg-hcvc/lcqremesh",
+      "license": "Apache-2.0",
+      "stars": 37,
+      "language": "Python",
+      "created": "2026-11-28",
+      "updated": "2026-12-16",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 44907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録で、実機での動作や処理時間は独立検証していない。CrossLiftを使う場合はNVIDIA GPUとCUDA 12 toolkitが必要。Mixamo由来メッシュはライセンス上配布されず、利用者自身で取得する必要がある。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130995972499017775"
+      ],
+      "fetched_at": "2026-12-28T01:56:09.956758+00:00",
+      "path": "entries/3d-motion/3dlg-hcvc-lcqremesh.md",
+      "summary": "三角形メッシュ（.objまたは.ply）を、目・口・四肢などの特徴に沿った閉じたエッジループを持つ四角形メッシュにリメッシュする。開いた境界を含む入力にも対応するとREADMEにある。出力には四角形メッシュ（quads.obj）、ループ等のレポート（report.json）、処理済み方向場（field.npz）、設定（",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -86348,6 +86382,27 @@
       ]
     },
     {
+      "name": "Grok for Startups Program Terms",
+      "genre": "article",
+      "url": "https://spacexsi.com/legal/startup-program-terms",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「約5分」「通常当日付与」は規約で確認できず、規約は審査・発行の所要時間を約束していない。金額も一律公開ではなく、承認通知に記載された額が適用される。規約は2026-10-27更新と表示されており、内容は変更される場合がある。投稿のGoogle Cloud・AWSに関する説明はこのGrok公式規約の対象外。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137096434054779015"
+      ],
+      "fetched_at": "2026-12-28T02:00:10.697238+00:00",
+      "path": "articles/2026-10-27-author-grok-for-startups-program-terms.md",
+      "purposes": [
+        "business"
+      ]
+    },
+    {
       "name": "Guidance on likely to be accessed by children",
       "genre": "article",
       "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/childrens-online-privacy-code/likely-to-be-accessed-by-children",
@@ -95826,6 +95881,27 @@
       "path": "articles/2026-12-25-author-minimax-10-1-000.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "MiniMaxの暗号解析能力制限とM4の公開延期に関する安全責任者インタビュー",
+      "genre": "article",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "暗号アルゴリズムの解読、脆弱性発見、社内インフラへの攻撃能力に関する記述はMiniMax側の報告として記事が紹介している。記事中に検証用の技術詳細や独立評価は示されておらず、主張の実証状況は不明。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2131012663475843243"
+      ],
+      "fetched_at": "2026-12-28T01:57:57.699601+00:00",
+      "path": "articles/2026-12-07-author-minimax-m4.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -117208,6 +117284,27 @@
       ]
     },
     {
+      "name": "ソフトウェアエンジニアの仕事を「段」で捉える見取り図",
+      "genre": "article",
+      "url": "https://x.com/poteto/status/2130810986537885779",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの一次URLは今回取得できず、投稿本文と日付は同じ投稿IDの転載ページで確認。図の内容は入力された投稿要約に基づき、画像自体は未確認。段ごとの影響力や言語がエージェントのハーネスになるという説明は作者の見解で、独立に検証された結論ではない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130977078246019476"
+      ],
+      "fetched_at": "2026-12-28T01:53:58.969256+00:00",
+      "path": "articles/2026-12-09-author-4c28b759.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "タイポグラフィ（概要）｜デジタル庁デザインシステムβ版",
       "genre": "article",
       "url": "https://design.digital.go.jp/dads/foundations/typography/",
@@ -120277,6 +120374,27 @@
       "purposes": [
         "video-gen",
         "learning"
+      ]
+    },
+    {
+      "name": "小鳥遊ねむさんの作例から分かる、Museの「スペース」で作ると便利なものの選び方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2119392012126552270",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "HTML/CSS/JavaScript対応、スペースごとのデータベース、別端末で同じデータを見られるという投稿内の説明は、確認したMeta公式資料では技術仕様まで裏付けられなかった。投稿者の説明として扱う。実用性・再現性は独立確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/tetumemo/status/2130972475555254552"
+      ],
+      "fetched_at": "2026-12-28T02:02:20.918708+00:00",
+      "path": "articles/2026-11-08-author-muse.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -210554,6 +210672,28 @@
       ]
     },
     {
+      "name": "Neural Deformable Optimizer (NeDO)",
+      "genre": "link-asset",
+      "url": "https://zhoujingyu.com/nedo/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金の記載を確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bdsqlsz/status/2130990168622674103"
+      ],
+      "fetched_at": "2026-12-28T01:53:08.152353+00:00",
+      "path": "links/link-asset/zhoujingyu.com-neural-deformable-optimizer-nedo.md",
+      "summary": "布などの変形体シミュレーション向けに、Neural Deformable Optimizer（NeDO）を紹介する公式プロジェクトページ。論文、スタンドアロン実装、Newton連携コード、インタラクティブWebGPUシミュレーションへのリンクを掲載。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "type": "link",
       "name": "PLATEAU 5都市GLB 797タイル",
       "genre": "link-asset",
@@ -218390,6 +218530,30 @@
       "summary": "GPT、Claude、Geminiなどのモデルを単一のAPIエンドポイント経由で利用するサービス。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Locally Uncensored",
+      "genre": "link-service",
+      "url": "https://locallyuncensored.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式サイトはローカル利用を無料と案内。LU Cloudは€19/月からの有料プラン、€15からのクレジットパックも案内している。プラン・価格は確認日現在の公式料金ページ記載。",
+      "signup_required": "ローカル利用は不要と公式トップページに記載。クラウド利用はアカウントが必要と公式クラウド案内に記載。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のv3.1.5+に対し、確認時の公式トップページはv3.1.9、料金ページはLU 3.0.6の記載。投稿の各機能・ハードウェア目安・安全上の挙動が現行版にも当てはまるかは個別に確認できていない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/NikolaiHri60143/status/2131007679518867461"
+      ],
+      "fetched_at": "2026-12-28T01:50:18Z",
+      "path": "links/link-service/locallyuncensored.com-locally-uncensored.md",
+      "summary": "デスクトップでローカルAIモデルを利用するためのアプリと、任意のクラウドサービスを案内する公式サイト。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -314297,6 +314461,40 @@
       ]
     },
     {
+      "name": "Lyrimuse",
+      "genre": "other",
+      "url": "https://github.com/Yudaotor/lyrimuse",
+      "repo": "Yudaotor/lyrimuse",
+      "license": "GPL-3.0",
+      "stars": 626,
+      "language": "Swift",
+      "created": "2026-07-10",
+      "updated": "2026-12-27",
+      "forks": 44,
+      "open_issues": 34,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 329882,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2131000894892417151"
+      ],
+      "fetched_at": "2026-12-28T01:57:50.454046+00:00",
+      "path": "entries/other/yudaotor-lyrimuse.md",
+      "summary": "macOSのメニューバーに常駐し、再生中の曲に合わせて歌詞を単語単位でハイライトする。歌詞は常時手前のフローティング表示、メニューバー、ノッチ下のDynamic-Island風カプセル、Touch Bar、歌詞ウィンドウに表示できる。READMEでは30プレーヤーと18の歌詞ソースへの対応を説明し、翻訳・ローマ字表記、",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "轻哩 LiLite",
       "genre": "other",
       "url": "https://github.com/liuliuya2333/LiLite",
@@ -316449,6 +316647,40 @@
       "fetched_at": "2026-12-27T06:27:44.913616+00:00",
       "path": "entries/other/sujar-henry-pitch-replay.md",
       "summary": "サッカーのトラッキングデータをピッチ上の動く点として再生し、ボール保持・パス数、軌跡、ヒートマップ、チーム形状、選手ごとの速度・距離を表示する。GUIでの再生に加え、同じレンダラーからMP4を書き出せる。統計JSONの出力にも対応。READMEによると、表示はGPU・学習済みモデル・映像素材を必要としない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Camlo（开幕）",
+      "genre": "other",
+      "url": "https://github.com/Kianuni/Camlo",
+      "repo": "Kianuni/Camlo",
+      "license": "GPL-3.0",
+      "stars": 507,
+      "language": "Swift",
+      "created": "2026-11-15",
+      "updated": "2026-12-19",
+      "forks": 23,
+      "open_issues": 7,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 350205,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、免电脑直写通道はiOS/iPadOS 27.3 beta 1までで、27.3 beta 2以降は.tendies壁紙パックの作成・書き出しのみ対応。iOS/iPadOS 26.0–27.3 beta 1対応もREADME上の記載。機能の独立検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2125203729401942080"
+      ],
+      "fetched_at": "2026-12-28T02:04:31.614010+00:00",
+      "path": "entries/other/kianuni-camlo.md",
+      "summary": "READMEでは、iPhoneのロック画面壁紙を作成し、点灯時と上スワイプ時に異なる画像へ変化する演出、Live Photoまたは短動画からの動的壁紙、視差効果、人物などを時刻表示の前に重ねる表現、昼夜切替、動的エフェクトを提供すると説明している。作者はクラウドに公式壁紙76セットとコミュニティ作品300点超があると記",
       "purposes": [
         "unclassified"
       ]
@@ -329663,6 +329895,40 @@
       ]
     },
     {
+      "name": "Dream-Cubed",
+      "genre": "other",
+      "url": "https://github.com/SakanaAI/DreamCubed",
+      "repo": "SakanaAI/DreamCubed",
+      "license": "Apache-2.0",
+      "stars": 87,
+      "language": "Python",
+      "created": "2026-04-14",
+      "updated": "2026-11-14",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 43769,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成品質、実用性、再現性は独立に確認していません。READMEにある性能や機能の説明は、リポジトリ作者の記述として扱っています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2131003499714617729"
+      ],
+      "fetched_at": "2026-12-28T01:50:04.862220+00:00",
+      "path": "entries/other/sakanaai-dreamcubed.md",
+      "summary": "READMEによると、Minecraftのボクセルデータを扱うMD4、連続表現のDDPM、自己回帰ベースラインの学習・評価コードを含みます。推論用には、標準インペインティング、バイオーム差し替え、シードコンテキストからのインペインティングの手順が掲載されています。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Godot RPG Creator",
       "genre": "other",
       "url": "https://github.com/newold3/Godot-RPG-Creator",
@@ -336822,6 +337088,40 @@
       "purposes": [
         "assets",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "dark-social-attribution",
+      "genre": "other",
+      "url": "https://github.com/sarwarner/dark-social-attribution",
+      "repo": "sarwarner/dark-social-attribution",
+      "license": "Unlicense",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIの取得値はUnlicenseだが、READMEはライセンスファイルが含まれていないと記載しており、ライセンス状況に食い違いがある。 READMEはライセンスファイルが未収録と記載していますが、GitHub APIの取得値はUnlicenseです。ライセンスの実際の適用状況は資料間で確定できません。README自身も相関は因果の証明ではなく、出力は確率的な帰属ウィンドウと説明しています。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130967017968542093"
+      ],
+      "fetched_at": "2026-12-28T02:01:09.049093+00:00",
+      "path": "entries/other/sarwarner-dark-social-attribution.md",
+      "summary": "時刻付きの投稿・トラフィック等のデータを照合し、異常スパイク候補、投稿からスパイクまでの時間差、帰属確度スコア、dark-lift deltaを算出する。READMEはUTM帰属が過少になりうる流入の推定を用途として説明している。相関は因果の証明ではなく、出力は確率的な帰属ウィンドウ。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -358098,6 +358398,42 @@
         "prompting",
         "web-ui",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Claude Code System Prompts",
+      "genre": "prompt-other",
+      "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+      "repo": "Piebald-AI/claude-code-system-prompts",
+      "license": "MIT",
+      "stars": 13400,
+      "language": "JavaScript",
+      "created": "2025-11-18",
+      "updated": "2026-12-27",
+      "forks": 2045,
+      "open_issues": 7,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10998,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、スクリプトで確認できないページは古い版のまま残り、新しいプロンプトが未掲載の場合もある。各ページの現行性は個別に確認が必要。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2130972199674908968"
+      ],
+      "fetched_at": "2026-12-28T01:55:23.032717+00:00",
+      "path": "entries/prompt-other/piebald-ai-claude-code-system-prompts.md",
+      "summary": "READMEでは、Claude Codeのシステムプロンプト群、組み込みエージェントやツールの説明、各種AIユーティリティ用プロンプトを掲載すると説明している。掲載内容には個別プロンプトへのリンクとトークン数が含まれる。",
+      "purposes": [
+        "prompting",
+        "coding-agent",
+        "hardware"
       ]
     },
     {
