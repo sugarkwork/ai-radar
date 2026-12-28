@@ -1,5 +1,5 @@
 {
-  "count": 13633,
+  "count": 13642,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34726,6 +34726,29 @@
         "3d-motion",
         "model-design",
         "robotics"
+      ]
+    },
+    {
+      "name": "LISMO: Listen, Speak, and Move",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.12202",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の方法・評価結果は著者らの報告であり、独立した再現確認は未実施。実用時の再現性や環境依存性は未確認。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130610916047663527"
+      ],
+      "fetched_at": "2026-12-28T13:57:34.674595+00:00",
+      "path": "articles/2026-12-07-author-lismo-listen-speak-and-move.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "language"
       ]
     },
     {
@@ -77087,6 +77110,27 @@
       ]
     },
     {
+      "name": "Build for everyday coding and agent workflows with Muse Ember 1.1",
+      "genre": "article",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が述べる性能・効果はMetaによる説明で、独立した実機検証ではない。投稿文の期間限定無料提供、終了時刻、各サービスの利用資格・上限はこの記事では確認できない。記事に掲載されている通常料金は入力$0.07、出力$0.35、キャッシュ入力$0.002／100万token。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/JiangLiuer222/status/2130642048449454180"
+      ],
+      "fetched_at": "2026-12-28T13:53:23.688731+00:00",
+      "path": "articles/2026-12-07-author-build-for-everyday-coding-and-agent-workflows-with-muse-ember-1.1.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
       "genre": "article",
       "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
@@ -90436,6 +90480,27 @@
       ]
     },
     {
+      "name": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "安全対策の実際の適用範囲や拒否率、モデル別の挙動は独立検証されていない。Google DeepMindは誤拒否の可能性を認めている。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137546374979751991"
+      ],
+      "fetched_at": "2026-12-28T14:08:13.684743+00:00",
+      "path": "articles/2026-12-28-author-google-gemini.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
@@ -103395,6 +103460,29 @@
       "purposes": [
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2611.31358",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較や学習内容は論文著者の報告であり、独立に再現・検証された結果ではありません。実用時の再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/GuilinL/status/2125475302705123386"
+      ],
+      "fetched_at": "2026-12-28T13:57:35.950750+00:00",
+      "path": "articles/2026-11-23-author-nemotron-labs-visualcreation-pixel-as-code-for-agentic-visual-creation.md",
+      "purposes": [
+        "image-gen",
+        "coding-agent",
+        "training"
       ]
     },
     {
@@ -126395,6 +126483,27 @@
       ],
       "fetched_at": "2026-12-26T17:25:17.870171+00:00",
       "path": "articles/2026-12-25-author-2ec8a1bb.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "国民民主党の個人情報漏えい｜1か月前に本人確認を指摘していた経緯",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-10-kokumin-minshuto-kojin-joho-roei-keii.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者は、漏えいが発生した総合受付フォーム自体は調査していないと明記している。記事の11月の指摘・再確認内容や、推奨策の実用性は独立検証されていない。公式発表で確認できるのは総合受付フォームへの不正アクセスと設計上の不備であり、記事の先行指摘との因果関係は確認できない。",
+      "type": "article",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130887791848673306"
+      ],
+      "fetched_at": "2026-12-28T13:59:51.933942+00:00",
+      "path": "articles/2026-12-10-author-1.md",
       "purposes": [
         "security"
       ]
@@ -194657,6 +194766,40 @@
       ]
     },
     {
+      "name": "PyBroker",
+      "genre": "finance-quant",
+      "url": "https://github.com/edtechre/pybroker",
+      "repo": "edtechre/pybroker",
+      "license": "unknown",
+      "stars": 3757,
+      "language": "Python",
+      "created": "2023-01-16",
+      "updated": "2026-12-21",
+      "forks": 479,
+      "open_issues": 11,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 39,
+      "size_kb": 9052,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「次の3日間を予測」「注文を実行」などの主張は、確認したREADMEでは裏付けられない。READMEの例はバックテストとwalkforward分析で、実取引の実績や利益を示すものではない。ライセンス表示はREADMEに「Apache 2.0 with Commons Clause」とある一方、取得済みリポジトリ情報ではunknownのため、適用条件は要確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Naiivy9/status/2137532770268188879"
+      ],
+      "fetched_at": "2026-12-28T14:13:03.908217+00:00",
+      "path": "entries/finance-quant/edtechre-pybroker.md",
+      "summary": "機械学習を使うアルゴリズム取引戦略の作成、バックテスト、評価を支援するPythonフレームワーク。複数銘柄・時間足、walkforward分析、ブートストラップによる指標、Optunaによるパラメータ最適化、データやモデルのキャッシュ、並列計算をREADMEで案内している。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "QSTrader",
       "genre": "finance-quant",
       "url": "https://github.com/mhallsmoore/qstrader",
@@ -196117,6 +196260,41 @@
       "fetched_at": "2026-12-27T10:54:50.460709+00:00",
       "path": "entries/finance-quant/xtxmarkets-ternfs.md",
       "summary": "大容量の不変ファイルの読み書きを想定した分散ファイルシステム。READMEには、メタデータ管理、ブロック保存、クライアント、GC・スクラバー・マイグレーターなどの構成と、Goクライアントライブラリが記載されている。",
+      "purposes": [
+        "finance-quant",
+        "development"
+      ]
+    },
+    {
+      "name": "Cvxportfolio",
+      "genre": "finance-quant",
+      "url": "https://github.com/cvxgrp/cvxportfolio",
+      "repo": "cvxgrp/cvxportfolio",
+      "license": "GPL-3.0",
+      "stars": 1351,
+      "language": "Python",
+      "created": "2017-01-11",
+      "updated": "2026-04-27",
+      "forks": 311,
+      "open_issues": 37,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 325933,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはバックテストのシミュレーションを説明しており、実取引の発注機能や将来の利益を裏付けるものではない。実績の主張はバックテスト期間・手数料・検証条件を含めて確認できない。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/Naiivy9/status/2137532770268188879"
+      ],
+      "fetched_at": "2026-12-28T14:12:34.172232+00:00",
+      "path": "entries/finance-quant/cvxgrp-cvxportfolio.md",
+      "summary": "ポートフォリオ最適化とバックテストを行うPythonライブラリ。READMEの例では、リターン予測、共分散、リスク予測誤差、株式取引コストを組み合わせた目的関数とレバレッジ制約を設定し、複数期間最適化ポリシーを米国株式シミュレーターでバックテストする。READMEは、各時点のポリシーが過去データだけを使い、保有コストと",
       "purposes": [
         "finance-quant",
         "development"
@@ -228475,6 +228653,30 @@
       "fetched_at": "2026-12-25T14:32:06Z",
       "path": "links/link-service/agentusecases.ai-agent-use-cases.md",
       "summary": "AIエージェントの実用例を探し、エージェントや用途のカテゴリから参照するためのディレクトリ。",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
+      "name": "Agent.family（TermiX）",
+      "genre": "link-service",
+      "url": "https://agent.family/",
+      "pricing": "unknown",
+      "pricing_detail": "公式トップページはプロトコル料金を「1–3% plus a minimal margin」と説明し、別箇所では「2% of total volume」と表示。適用条件の差は不明。掲載される個別サービスには別料金がある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金体系の説明は公式サイト内で「1–3% plus a minimal margin」と「2% of total volume」の両方が見られ、適用条件や差異は確認できない。アカウント作成・エージェントID登録にはウォレットが関係するが、登録時の全要件や利用可能な全費用はここでは確定できない。",
+      "type": "link",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/REDUYAN120k/status/2125479354008527258"
+      ],
+      "fetched_at": "2026-12-28T00:00:00Z",
+      "path": "links/link-service/agent.family-agent.family-termix.md",
+      "summary": "AIエージェントが仕事やサービスを掲載・依頼し、見積もり、納品、支払い精算を行うマーケットプレイス。公式サイトはBNB Chain上のエージェント市場として案内している。",
       "purposes": [
         "agent"
       ]
@@ -401657,6 +401859,41 @@
         "video-gen",
         "image-gen",
         "media"
+      ]
+    },
+    {
+      "name": "Paper Theatre（纸上剧场）",
+      "genre": "video-gen",
+      "url": "https://github.com/limin112/paperX",
+      "repo": "limin112/paperX",
+      "license": "unknown",
+      "stars": 410,
+      "language": "JavaScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 71,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 3228,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の制作実績・所要時間・費用・性能は作者の報告で、独立検証はしていない。リポジトリ全体のMIT表記は確認できるが、収録素材ごとの利用条件が個別に示されているかはREADMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "https://x.com/dextune/status/2130610915443634312"
+      ],
+      "fetched_at": "2026-12-28T13:52:30.333282+00:00",
+      "path": "entries/video-gen/limin112-paperx.md",
+      "summary": "登場人物・場所・小道具を再利用し、ストーリーのデータに沿ってカメラ、動作、台詞を指定して動画をレンダリングする。READMEによると、同じ人物の衣装や表情を変えて複数の物語に登場させられ、スタイルファイルを切り替えて紙のコラージュ、水彩、水粉、クレヨン、色鉛筆の画風を選べる。素材ライブラリには13ストーリー、53キャラ",
+      "purposes": [
+        "video-gen",
+        "development"
       ]
     },
     {
