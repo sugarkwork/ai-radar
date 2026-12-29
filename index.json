@@ -1,5 +1,5 @@
 {
-  "count": 14288,
+  "count": 14290,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -226367,6 +226367,31 @@
       ]
     },
     {
+      "name": "Steppe-Flux.2",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/TensorForger/Steppe-Flux.2",
+      "license": "mit",
+      "model": "TensorForger/Steppe-Flux.2",
+      "downloads": 17233,
+      "likes": 30,
+      "created": "2026-11-24",
+      "updated": "2026-11-25",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125757029306487252"
+      ],
+      "fetched_at": "2026-12-30T00:00:00+09:00",
+      "path": "models/image-gen/tensorforger-steppe-flux.2.md",
+      "summary": "FLUX.2 VAEの画像潜在表現を縦横2倍に拡大する生成アップスケーラー。2回連続で適用して4倍にでき、hff設定で細部やシャープネスを調整できる。対象は画像のみで、動画やフレームレートの拡大には対応しない。小さい文字や背景の顔は改善が限定的と作者は説明している。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Tongyi-MAI / Z-Image-Turbo",
       "genre": "image-gen",
       "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
@@ -338134,6 +338159,40 @@
         "web-ui",
         "development",
         "web-tools"
+      ]
+    },
+    {
+      "name": "gln",
+      "genre": "other",
+      "url": "https://github.com/constantterm/gln",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述だけでは証明の正当性、Leanによる検証結果、依存関係、実行条件は確認できない。元投稿にある第三者による検証結果も未確認。",
+      "repo": "constantterm/gln",
+      "stars": 1022,
+      "forks": 156,
+      "open_issues": 78,
+      "size_kb": 370287,
+      "language": "Lean",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137932899026415914"
+      ],
+      "fetched_at": "2026-12-29T20:43:57.525346+00:00",
+      "path": "entries/other/constantterm-gln.md",
+      "summary": "READMEは、数体上のGLₙに関するLanglands reciprocityやgrand RiemannなどをChallenge.leanで参照できると説明している。各主張の証明や検証の成否は確認していない。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
