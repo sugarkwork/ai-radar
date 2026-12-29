@@ -2,13 +2,13 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14215 件 — リポジトリ 8901, リンク集 459, 記事 3866, モデル 966, プロンプト 23 / ⚑ 要確認 12328 件
+収録 14218 件 — リポジトリ 8902, リンク集 459, 記事 3867, モデル 967, プロンプト 23 / ⚑ 要確認 12330 件
 
-## リポジトリ（8901）
+## リポジトリ（8902）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### コーディングエージェント（1791）
+### コーディングエージェント（1792）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1454,6 +1454,7 @@
 | [pi-debugger](entries/coding-agent/yiyabo-pi-debugger.md) ⚑ | 3 | 0 | 月次 | 0 | 2026-11-17 | 2026-12-25 | 2026-12-29 | MIT |
 | [pi-persistent](entries/coding-agent/amidrent-pi-persistent.md) ⚑ | 3 | 2 | 週次 | 15 | 2026-12-20 | 2026-12-24 | 2026-12-29 | MIT |
 | [rpn-gpt](entries/coding-agent/markab21-rpn-gpt.md) ⚑ | 3 | 1 | 毎日 | 23 | 2026-11-07 | 2026-11-23 | 2026-12-29 | MIT |
+| [AgentPath](entries/coding-agent/dhruv-j11-agentpath.md) ⚑ | 2 | 0 | 週次 | 8 | 2026-12-29 | 2026-12-29 | 2026-12-29 | unknown |
 | [Cracked Engineer](entries/coding-agent/codejunkie99-cracked-engineer.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-11-06 | 2026-11-23 | 2026-12-29 | unknown |
 | [Creator Brand Skills](entries/coding-agent/albertaz1992-creator-brand-skills.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-10-26 | 2026-12-25 | 2026-12-29 | MIT |
 | [DuckDB Skills](entries/coding-agent/open-source-on-ai-skill-duckdb.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-08-30 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
@@ -19443,7 +19444,7 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（966）
+## モデル（967）
 
 ### モデル推論・配信（442）
 
@@ -22746,7 +22747,7 @@
 - **[XLaw-JP-4B](models/rag/x-lawjapan-xlaw-jp-4b.md)** ⚑
   - 日本法に関する質問への回答を想定したモデル。公式API資料では、小型モデル xlaw-jp-4b による回答について、検索・出典つきで利用できると案内されている。
 
-### 用途未判定（23）
+### 用途未判定（24）
 
 - **[BEN3（Background Erase Network）](models/other/pramallc-ben3.md)** ⚑
   - 配布元の説明では、BEN3はRGB画像から前景画像と8-bitのアルファマスクを生成し、単一画像・バッチ画像・動画の背景除去に対応する。公開版は3つの候補マスクを生成し、補助スコアで候補を選ぶ。透明WebMまたは背景合成MP4として動画を書き出す例もある。配布元は、商用版には境界調整などを行う独自のfusion net
@@ -22792,6 +22793,8 @@
   - 画像、複数画像、動画とテキストを入力し、説明文や質問への回答をテキストで生成する。画像・動画の生成には対応しない。
 - **[Universal Brain Model (Base)](models/other/facebook-universal-brain-base.md)** ⚑
   - EEG、MEG、頭蓋内EEG（iEEG）、fMRI、fNIRSの記録を対応する入力処理器とエンコーダで特徴表現に変換できる。公式モデルカードは分類・回帰・検索などの下流デコーダに使う想定を示している。
+- **[Weave-8B (Research Preview v0.1)](models/other/eltokh7-weave-8b-v0.1.md)** ⚑
+  - 複数のテキスト間の関係を行列として推定する8Bモデル。公式READMEは重複・グループ判定のsame、対応付けのlink、順位付けのorder、方向付き関係のedge、賛否関係のstanceを説明している。
 - **[gpt-oss-20b](models/other/openai-gpt-oss-20b.md)**
   - OpenAIのモデルカードは、gpt-oss-20bをローカルまたは特化用途向けのオープンウェイトモデルと説明し、推論、ツール利用、構造化出力などの用途を挙げています。投稿者はこのモデルを「複雑な論理推理」向けに分類しています。
 
@@ -23282,7 +23285,7 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3866）
+## 記事（3867）
 
 ### 用途未判定（899）
 
@@ -24186,7 +24189,7 @@
 - **[연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道](articles/2026-12-26-author-c13d3fa1-94b2a17cda.md)** ⚑
 - **[Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area](articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md)** ⚑
 
-### AIエージェント（478）
+### AIエージェント（479）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[DotsのサブエージェントとBlenderでキャラクターを3D化した事例](articles/2026-12-14-author-dots-blender-3d.md)** ⚑
@@ -24639,6 +24642,7 @@
 - **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](articles/2026-11-16-author-vira-toward-ultra-high-resolution-visual-agents-via-cross-input-relative-policy.md)**
 - **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](articles/2026-12-23-author-websitebench-can-ai-agents-rebuild-websites-through-browser-exploration.md)** ⚑
 - **[raven-1 now available on AI Gateway for free](articles/2026-12-18-author-raven-1-now-available-on-ai-gateway-for-free.md)** ⚑
+- **[AIに資金操作を任せる際のリスク管理](articles/2026-12-29-author-ai.md)**
 - **[LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark](articles/2026-11-14-jackson-wang-llm-trading-agents-earn-beta-not-alpha-a-look-ahead-free-benchmark.md)** ⚑  Jackson Wang
 - **[QuantModelBench: Can AI Agents Build Financial Models That Generalize?](articles/2026-12-14-author-quantmodelbench-can-ai-agents-build-financial-models-that-generalize.md)** ⚑
 - **[Robinhood Agentic Trading Review: AI Can Trade for You Now. Here’s the Catch.](articles/2026-11-15-author-robinhood-agentic-trading-review-ai-can-trade-for-you-now.-here-s-the-catch.md)** ⚑
@@ -27704,7 +27708,7 @@
 - **[Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](articles/2026-12-19-author-web.md)** ⚑
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 
-### 金融・クオンツ（95）
+### 金融・クオンツ（96）
 
 - **[How Duco transforms financial data automation with Amazon Bedrock AgentCore](articles/2026-11-16-author-how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore.md)**
 - **[Open banking is for agents: the moment open banking has been waiting for](articles/2026-12-10-author-open-banking-is-for-agents-the-moment-open-banking-has-been-waiting-for.md)**
@@ -27760,6 +27764,7 @@
 - **[12月14日 ドル円・ユーロドル・ゴールドの相場見通しとEA稼働時の注意点](articles/2026-12-14-author-12-14-ea.md)** ⚑
 - **[AIが世界中の情報を分析しても、株価予測が外れる理由](articles/2026-11-17-author-ai.md)** ⚑
 - **[AIで株価は予測できる。18年分を検証｜機械学習・日本株・バックテスト](articles/2026-12-17-3ca7f824-ai-18.md)** ⚑  あすら♨️日本株
+- **[AIに資金操作を任せる際のリスク管理](articles/2026-12-29-author-ai.md)**
 - **[Announcement on the Launch of BTT Buyback and Burn](articles/2026-07-06-author-announcement-on-the-launch-of-btt-buyback-and-burn.md)** ⚑
 - **[Anthropic共同創業者7人のIPO売却株数と保有額の分析](articles/2026-11-19-author-anthropic-7-ipo.md)** ⚑
 - **[Bank of America: Dividends and quality lead in Asia ex-Japan year to date, while cyclical signals remain positive](articles/2026-12-12-author-bank-of-america-dividends-and-quality-lead-in-asia-ex-japan-year-to-date-while-c.md)** ⚑
@@ -34627,6 +34632,7 @@
 - [pi-debugger](entries/coding-agent/yiyabo-pi-debugger.md) — unverified / 機能・対応言語・設定例はリポジトリREADMEの記載に基づきます。独立した実機検証は確認していません。
 - [pi-persistent](entries/coding-agent/amidrent-pi-persistent.md) — unverified / 一次資料で未確認: 有効性。
 - [rpn-gpt](entries/coding-agent/markab21-rpn-gpt.md) — unverified / READMEの評価値や実行例は配布者の報告であり、独立に検証していない。
+- [AgentPath](entries/coding-agent/dhruv-j11-agentpath.md) — unverified / 早期アルファ版。ライセンスと利用条件は確認できていない。変更の検出だけでは、その変更がバグを隠したかどうかは判定できない。 GitHub APIでライセンスを確認できていません。
 - [Cracked Engineer](entries/coding-agent/codejunkie99-cracked-engineer.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Creator Brand Skills](entries/coding-agent/albertaz1992-creator-brand-skills.md) — unverified / README verification claims and example outputs are repository-provided; independent execution and practical reproducibility were not verified. README excerpt is truncated after the Versions section, so remaining documentation was unavailable.
 - [DuckDB Skills](entries/coding-agent/open-source-on-ai-skill-duckdb.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
@@ -40087,6 +40093,7 @@
 - [Voltron-1.3 Mini](models/other/akahsizrr-voltron-1.3-mini.md) — unverified / 投稿は1.2比の改善と1.4の開発に言及しているが、指定配布先は1.3 Mini。性能値は配布者の報告であり独立検証は未実施。ライセンスはカードにLFM Open Licenseと記載されるが、この配布ツリーに独立したLICENSEファイルは見当たらず、具体的な利用条件は未確定。
 - [VoxNexus-MT-0.6B-GGUF](models/other/voxnexusai-voxnexus-mt-0.6b-gguf.md) — unverified / Hugging Face上の重み取得にはアカウント情報の共有とライセンスへの同意が必要。作者は評価・研究・非商用利用は登録不要、年商100万米ドル以下の商用利用は登録後無料、それを超える組織はEnterprise Licenseが必要と記載。Gemma Terms of Useも適用される。記載された性能・品質値は作者の測定報告で、独立検証ではない。
 - [WeMM-Ecom-35B-A3B](models/other/tencent-wemm-ecom-35b-a3b.md) — unverified / モデル重みはApache-2.0。ただし公式ページは第三者コンポーネントに個別ライセンスが適用される場合があるとしており、LICENSE内の対象と条件を個別確認する必要がある。
+- [Weave-8B (Research Preview v0.1)](models/other/eltokh7-weave-8b-v0.1.md) — unverified / Hugging Faceの対象ページは取得できず、ファイル一覧を直接確認できなかった。公式READMEは約2.2秒をGPU 1基での200項目の全ペア判定として報告しているが、取得できた箇所ではGPU型番やニュース記事を使った測定条件は確認できない。日本語を含む入力テキストの対応言語は不明。
 - [Weekly CEO Letter by Avid](links/other/x.ai-weekly-ceo-letter-by-avid.md) — unverified / 利用可能な接続先の具体的な権限・設定と、実際の出力品質は確認できていない。
 - [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) — unverified / Bluetooth対応機種はREADMEに「A1、A1 Proおよびその他のWiLinkモデル」とある。WoW描画と実機でのベルト動作は未検証とREADMEに記載。
 - [X流量助手](entries/other/eason0086-x-views-extension.md) — unverified / README記載の機能およびインストール手順は独立に動作確認していない。AI生成・翻訳の品質、無料APIの提供条件や継続性、データ非収集の実装状況はREADMEから独立確認できていない。 GitHub APIでライセンスを確認できていません。

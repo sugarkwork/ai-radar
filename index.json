@@ -1,5 +1,5 @@
 {
-  "count": 14215,
+  "count": 14218,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -182768,6 +182768,40 @@
       ]
     },
     {
+      "name": "AgentPath",
+      "genre": "coding-agent",
+      "url": "https://github.com/dhruv-j11/agentpath",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "早期アルファ版。ライセンスと利用条件は確認できていない。変更の検出だけでは、その変更がバグを隠したかどうかは判定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dhruv-j11/agentpath",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1636,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137783171542654999"
+      ],
+      "fetched_at": "2026-12-29T09:51:19.549669+00:00",
+      "path": "entries/coding-agent/dhruv-j11-agentpath.md",
+      "summary": "Git上のPlaywrightテスト変更を監査し、skipの追加、検証条件の削除・緩和、ネットワーク応答のスタブ化など、テストを通過しやすくする17種類の変更を報告する。READMEによれば、旧テストを新しいビルドで再実行し、旧版が失敗して新版が成功する場合にPRチェックを失敗させる設定もできる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Cracked Engineer",
       "genre": "coding-agent",
       "url": "https://github.com/codejunkie99/cracked-engineer",
@@ -210116,6 +210150,26 @@
       "path": "articles/2026-12-17-3ca7f824-ai-18.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "AIに資金操作を任せる際のリスク管理",
+      "genre": "finance-quant",
+      "url": "https://x.com/tommy13120888/status/2137794872010752450",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tommy13120888/status/2137794872010752450"
+      ],
+      "fetched_at": "2026-12-29T09:44:22.533661+00:00",
+      "path": "articles/2026-12-29-author-ai.md",
+      "purposes": [
+        "finance-quant",
+        "agent"
       ]
     },
     {
@@ -382903,6 +382957,33 @@
         "eval",
         "vision",
         "model-design"
+      ]
+    },
+    {
+      "name": "Weave-8B (Research Preview v0.1)",
+      "genre": "other",
+      "url": "https://huggingface.co/eltokh7/weave-8b-v0.1",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceの対象ページは取得できず、ファイル一覧を直接確認できなかった。公式READMEは約2.2秒をGPU 1基での200項目の全ペア判定として報告しているが、取得できた箇所ではGPU型番やニュース記事を使った測定条件は確認できない。日本語を含む入力テキストの対応言語は不明。",
+      "model": "eltokh7/weave-8b-v0.1",
+      "downloads": 0,
+      "likes": 17,
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "license": "cc-by-nc-4.0",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137760529191997753"
+      ],
+      "fetched_at": "2026-12-29T10:04:19Z",
+      "path": "models/other/eltokh7-weave-8b-v0.1.md",
+      "summary": "複数のテキスト間の関係を行列として推定する8Bモデル。公式READMEは重複・グループ判定のsame、対応付けのlink、順位付けのorder、方向付き関係のedge、賛否関係のstanceを説明している。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
