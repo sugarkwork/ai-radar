@@ -1,5 +1,5 @@
 {
-  "count": 14172,
+  "count": 14194,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7519,6 +7519,40 @@
       ]
     },
     {
+      "name": "NICE-SLAM",
+      "genre": "3d-motion",
+      "url": "https://github.com/cvg/nice-slam",
+      "repo": "cvg/nice-slam",
+      "license": "Apache-2.0",
+      "stars": 1598,
+      "language": "Python",
+      "created": "2022-03-28",
+      "updated": "2023-03-10",
+      "forks": 209,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 159658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのデモ注記では、デモの設定・性能は論文と異なる場合があるとされている。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137503844804317655"
+      ],
+      "fetched_at": "2026-12-29T04:05:54.254242+00:00",
+      "path": "entries/3d-motion/cvg-nice-slam.md",
+      "summary": "RGB-Dフレームを使ってカメラ軌跡を推定し、室内シーンの密な3D形状を再構成する。公式READMEにはScanNet、Replica、TUM RGB-Dなどの実行例と、再構成結果を表示するインタラクティブビジュアライザーの手順がある。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "HumanML3D",
       "genre": "3d-motion",
       "url": "https://github.com/EricGuo5513/HumanML3D",
@@ -10734,6 +10768,40 @@
       ]
     },
     {
+      "name": "AtlasNet",
+      "genre": "3d-motion",
+      "url": "https://github.com/ThibaultGROUEIX/AtlasNet",
+      "repo": "ThibaultGROUEIX/AtlasNet",
+      "license": "MIT",
+      "stars": 723,
+      "language": "Python",
+      "created": "2018-01-10",
+      "updated": "2022-10-26",
+      "forks": 120,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9327,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "定量結果はREADME掲載の作者報告であり、独立した再現・実機検証は未確認です。README記載の導入環境はPython 3.6、PyTorch 1.7.1、CUDA 10.1などで、現在の環境での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137564480158511238"
+      ],
+      "fetched_at": "2026-12-29T03:59:24.317617+00:00",
+      "path": "entries/3d-motion/thibaultgroueix-atlasnet.md",
+      "summary": "2Dパッチ上の座標を3D表面上の点へ写像するデコーダを使い、3D形状の表面を生成する実装です。READMEにはオートエンコーダと単一画像からの形状再構成、メッシュを直接生成するフラグが記載されています。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Anime Pilot",
       "genre": "3d-motion",
       "url": "https://github.com/andrewtdiz/anime-pilot",
@@ -12103,6 +12171,43 @@
       "summary": "単一のRGB-Dアンカー画像を使い、未知物体について新しいシーンでの6D姿勢とサイズを推定するフレームワークです。著者は、遮蔽、重なりのない視点、照明や環境の大きな違いを含む条件で評価したと説明しています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "IBRNet: Learning Multi-View Image-Based Rendering",
+      "genre": "3d-motion",
+      "url": "https://github.com/googleinterns/IBRNet",
+      "repo": "googleinterns/IBRNet",
+      "license": "Apache-2.0",
+      "stars": 524,
+      "language": "Python",
+      "created": "2021-02-18",
+      "updated": "2024-10-04",
+      "forks": 51,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6992,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの対応環境はPython 3.7、PyTorch 1.5、CUDA 10.2。推論はGPU機種により1000×800画像あたり30秒から1分超と記載され、実行時間の最適化は十分でない。READMEの記載内容を独立に実機検証したものではない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137579338686148916"
+      ],
+      "fetched_at": "2026-12-29T03:52:08.051107+00:00",
+      "path": "entries/3d-motion/googleinterns-ibrnet.md",
+      "summary": "複数の入力画像とカメラ情報を使って、実写シーンの新しい視点を描画し、滑らかなカメラパスの動画を生成する。事前学習済みモデルを使った評価・描画に加え、学習や特定シーンへのファインチューニングにも対応する。",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "training",
+        "graphics"
       ]
     },
     {
@@ -19859,6 +19964,40 @@
       ]
     },
     {
+      "name": "Scenario for Unity",
+      "genre": "3d-motion",
+      "url": "https://github.com/scenario-labs/unity-plugin",
+      "repo": "scenario-labs/unity-plugin",
+      "license": "MIT",
+      "stars": 92,
+      "language": "C#",
+      "created": "2023-06-19",
+      "updated": "2026-12-27",
+      "forks": 6,
+      "open_issues": 12,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 49241,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137511387664453642"
+      ],
+      "fetched_at": "2026-12-29T04:06:03.517476+00:00",
+      "path": "entries/3d-motion/scenario-labs-unity-plugin.md",
+      "summary": "READMEでは、Unity Editor内で画像、動画、3Dモデル、キャラクターアニメーション、音声、PBR素材、スカイボックスを扱うと説明しています。3Dモデルにはプロンプトによる編集、リテクスチャ、リメッシュ、リギング、アニメーション、パーツ分割を行え、結果をUnityアセットとして取り込むとしています。",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "name": "Toyxyz Blender Retargeter",
       "genre": "3d-motion",
       "url": "https://github.com/toyxyz/toyxyz-blender-retargeter",
@@ -21221,6 +21360,40 @@
       "purposes": [
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "Sketch2Model",
+      "genre": "3d-motion",
+      "url": "https://github.com/bennyguo/sketch2model",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の学習データ、事前学習済み重み、推論の実行結果は個別に確認していません。記載された手順の実用性と再現性は未確認です。",
+      "repo": "bennyguo/sketch2model",
+      "stars": 66,
+      "forks": 13,
+      "open_issues": 6,
+      "size_kb": 2161,
+      "language": "Python",
+      "created": "2021-06-15",
+      "updated": "2021-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137556679143354627"
+      ],
+      "fetched_at": "2026-12-29T03:59:58.569361+00:00",
+      "path": "entries/3d-motion/bennyguo-sketch2model.md",
+      "summary": "単一のスケッチ画像から3Dメッシュを生成する推論用コードです。視点を推定する方法と、仰角・方位角を指定する方法がREADMEに記載されています。README記載の対応クラスは飛行機、ベンチ、キャビネット、自動車、椅子、ディスプレイ、ランプ、スピーカー、ライフル、ソファ、テーブル、電話、水上船です。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -35017,6 +35190,28 @@
       ]
     },
     {
+      "name": "GNM + Image + MiniMax - IMO pretty impressive",
+      "genre": "3d-motion",
+      "url": "https://www.reddit.com/r/comfyui/comments/1yvigfp/gnm_image_minimax_imo_pretty_impressive/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル実行やスクリプトのGPU不要という説明は投稿者の記述。実用性・再現性は未確認。workflowとscriptの配布ページは今回の確認環境から開けず、内容・利用条件も未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137555810792419486"
+      ],
+      "fetched_at": "2026-12-29T04:10:11.608933+00:00",
+      "path": "articles/2026-12-28-author-gnm-image-minimax-imo-pretty-impressive.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
+      ]
+    },
+    {
       "name": "GPT-6.3 AstraとTripoで3DダンスMVを制作した事例",
       "genre": "3d-motion",
       "url": "https://x.com/dstudio_ai/status/2132741370423243087/video/1",
@@ -36653,6 +36848,40 @@
       ],
       "fetched_at": "2026-12-25T05:30:34.595647+00:00",
       "path": "articles/2026-11-13-author-pose-based-neural-clothing-for-animated-characters.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Proscenium for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/vkfolio/proscenium-blender",
+      "repo": "vkfolio/proscenium-blender",
+      "license": "GPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub測定値のライセンスGPL-3.0とREADMEのGPL-3.0-or-later表記が異なる。適用条件は提供資料だけでは確定できない。 投稿にあるNVIDIA Kimodo対応はREADMEで確認できず、対象モデルは不明。READMEはBlender 5.0以上と無料Animaticaアカウントを必要条件としている。GitHubのライセンス情報はGPL-3.0だが、READMEはGPL-3.0-or-laterと記載しており、適用条件はLICENSEとの照合が必要。動作・実用性は独立確認していない。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 725,
+      "language": "unknown",
+      "created": "2026-07-24",
+      "updated": "2026-05-31",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137609531890753932"
+      ],
+      "fetched_at": "2026-12-29T03:50:05.020003+00:00",
+      "path": "entries/3d-motion/vkfolio-proscenium-blender.md",
+      "summary": "READMEによると、テキストプロンプトやキーポーズからフレーム範囲のモーションを生成し、現在フレームの単一ポーズも生成できる。タイムライン上のプロンプトブロック、キャラクターの経路、手足の固定を指定でき、生成結果をプレビューして採用または却下できる。",
       "purposes": [
         "3d-motion"
       ]
@@ -50045,6 +50274,41 @@
       "summary": "READMEでは、WeChatのデスクトップクライアント、CLI、HTTP/WebSocket API、OpenClawプラグインを提供すると説明されています。DM・グループ、画像・動画・音声、Moments、Favorites、連絡先やグループ管理などを扱えます。検索対象はローカル保存済みの履歴です。OpenClaw",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Microverse",
+      "genre": "agent-framework",
+      "url": "https://github.com/KsanaDock/Microverse",
+      "repo": "KsanaDock/Microverse",
+      "license": "MIT",
+      "stars": 2534,
+      "language": "GDScript",
+      "created": "2025-10-09",
+      "updated": "2026-04-10",
+      "forks": 405,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8431,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137518947591438427"
+      ],
+      "fetched_at": "2026-12-29T04:04:43.921377+00:00",
+      "path": "entries/agent-framework/ksanadock-microverse.md",
+      "summary": "READMEでは、Godot上で複数のAIキャラクターが移動・交流し、個別の性格や背景に沿って応答するサンドボックスとして説明されている。作者の説明による機能には、複数人・個別の対話、会話履歴の確認、JSON形式のローカル記憶、タスクの作成・割り当て・進捗追跡が含まれる。",
+      "purposes": [
+        "agent-framework",
+        "game"
       ]
     },
     {
@@ -83612,6 +83876,27 @@
       ]
     },
     {
+      "name": "Claudeの不正防止テストとデスクトップアプリ更新に関する告知",
+      "genre": "article",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象範囲、収集情報、テスト停止およびデータ削除に関する説明はAnthropicの自己申告で、独立した検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/addyosmani/status/2137717905844519226"
+      ],
+      "fetched_at": "2026-12-29T04:21:44.629330+00:00",
+      "path": "articles/2026-12-29-author-claude.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Claudeの非同期ツールを紹介する公式動画",
       "genre": "article",
       "url": "https://x.com/ClaudeDevs/status/2130763921577726006/video/1",
@@ -89143,6 +89428,29 @@
         "tts-audio",
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "FabのアセットをAIエージェントで検索・導入する方法",
+      "genre": "article",
+      "url": "https://www.fab.com/o/news/fab-meets-your-ai-agent-search-and-install-assets-through-unreal-mcp",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能と手順は独立した環境で検証していません。Unreal MCPはExperimentalと説明されています。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137594431582675233"
+      ],
+      "fetched_at": "2026-12-29T03:50:45.894452+00:00",
+      "path": "articles/2026-12-15-author-fab-ai.md",
+      "purposes": [
+        "assets",
+        "agent",
+        "game"
       ]
     },
     {
@@ -104737,6 +105045,28 @@
       ]
     },
     {
+      "name": "MiniMax H3を使った一貫性のある動画生成と設定・プロンプトの試行記録",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1yvznil/i_spent_a_month_generating_1750_videos_of_the/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 4080での生成時間、品質、同一seed比較などは投稿者の報告で、独立実測ではない。記事末尾で作者のアプリを案内しているが、アプリの機能や必要条件も投稿者の説明に基づく。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137737407827189842"
+      ],
+      "fetched_at": "2026-12-29T03:54:30.426759+00:00",
+      "path": "articles/2026-12-28-author-minimax-h3.md",
+      "purposes": [
+        "video-gen",
+        "prompting"
+      ]
+    },
+    {
       "name": "MiniMax H3向けTemporal Upscaler V2の3-pass構成と実行設定",
       "genre": "article",
       "url": "https://x.com/hiwise_aigc/status/2132850978860974434",
@@ -114312,6 +114642,28 @@
       "path": "articles/2026-12-18-author-sat-solving-with-neural-cellular-automata.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "SB Energy IPO pause: who funds the Ohio AI campus?",
+      "genre": "article",
+      "url": "https://perennialmarkets.com/sb-energy-ipo-pause/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が引用するBloomberg報道および2026年11月のSEC登録届出書の内容は、この記事本文の記載として確認したもの。各資料の独立照合や、記事公開後の状況変化は今回確認していない。IPOの正式な中止、代替融資の成立、建設資金の確保は記事でも確認されていない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xGky/status/2137548624334561474"
+      ],
+      "fetched_at": "2026-12-29T04:02:09.454276+00:00",
+      "path": "articles/2026-12-26-author-sb-energy-ipo-pause-who-funds-the-ohio-ai-campus.md",
+      "purposes": [
+        "finance-quant",
+        "business"
       ]
     },
     {
@@ -192370,6 +192722,40 @@
       ]
     },
     {
+      "name": "BenchAuditor",
+      "genre": "eval",
+      "url": "https://github.com/Benchmarks-Last-Exam/BenchAuditor",
+      "repo": "Benchmarks-Last-Exam/BenchAuditor",
+      "license": "MIT",
+      "stars": 116,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 1674,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。実際の利用環境での再現性・有効性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137589938552275133"
+      ],
+      "fetched_at": "2026-12-29T03:55:29.008549+00:00",
+      "path": "entries/eval/benchmarks-last-exam-benchauditor.md",
+      "summary": "タスクの要求、実行環境、採点コードを照合し、採点ルールが有効な提出物を誤って評価する可能性や、記録された提出内容とスコアの対応を調べる。既存の提出物と採点記録を使った確認に対応し、ソースファイルだけから確認できる問題も調べられる。READMEは、判定を原資料と照合して確認し、根拠を報告書に記録する手順を説明している。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?",
       "genre": "eval",
       "url": "https://github.com/GAIR-NLP/801-30B",
@@ -219223,6 +219609,40 @@
       ]
     },
     {
+      "name": "ComfyUI-Nemotron-Image",
+      "genre": "image-gen",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image",
+      "repo": "PedroMarinhoDev/ComfyUI-Nemotron-Image",
+      "license": "GPL-3.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-11-25",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 9642,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Research and evaluation use only」と記載しています。ライセンス本文や利用条件の詳細は添付資料に含まれず、GPL-3.0というAPIメタデータとの関係も確認できません。利用条件の詳細は不明です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/toyxyz3/status/2125718636723851627"
+      ],
+      "fetched_at": "2026-12-29T03:53:42.766060+00:00",
+      "path": "entries/image-gen/pedromarinhodev-comfyui-nemotron-image.md",
+      "summary": "READMEによると、Nemotron-Labs-Image-30B-A3BをComfyUI上で実行し、Nemotron Image GenerateノードでプロンプトからLATENTを生成、標準のVAE Decodeノードで画像に変換する構成です。READMEはモデルをautoregressive方式と説明し、拡散モ",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "The Layout Studio for MOSS-Image (ComfyUI node)",
       "genre": "image-gen",
       "url": "https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node",
@@ -239730,6 +240150,30 @@
       ]
     },
     {
+      "name": "PxC — PhotoCraft向けローカル生成AI companion app",
+      "genre": "link-service",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y5a6ex/releasing_pxc_110_generative_ai_in_photocraft_the/",
+      "pricing": "free",
+      "pricing_detail": "作者は無料で提供し続けると告知。モデルウェイト等の別途費用条件はこの確認範囲では不明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果や作者が述べる対応条件は独立実測していない。告知時の1.1.0と、確認したREADMEの現行版1.3.10では記載内容・対応状況が異なるため、現行版の条件を1.1.0へ遡って適用しない。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125723867830473207"
+      ],
+      "fetched_at": "2026-12-29T00:00:00Z",
+      "path": "links/link-service/reddit.com-pxc-photocraft-ai-companion-app.md",
+      "summary": "PhotoCraft文書から使うローカル生成AI機能を追加するPxCの作者告知。作者によると、ComfyUIインスタンスを利用し、生成結果をPhotoCraft文書の新規レイヤーとして取り込む。",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "PyTorch CPU wheel index",
       "genre": "link-service",
       "url": "https://download.pytorch.org/whl/cpu",
@@ -253549,6 +253993,41 @@
       "purposes": [
         "mcp-server",
         "data"
+      ]
+    },
+    {
+      "name": "Gamebrew",
+      "genre": "mcp-server",
+      "url": "https://github.com/ataberk-xyz/Gamebrew",
+      "repo": "ataberk-xyz/Gamebrew",
+      "license": "MIT",
+      "stars": 4,
+      "language": "C#",
+      "created": "2026-07-09",
+      "updated": "2026-07-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 143,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで記載された機能・手順の独立した実機検証は未実施。READMEの提示が途中で終わっているため、Node.jsの必要版以外の依存関係詳細、利用条件の全容、実行条件の残りは確認できていない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137534032216719417"
+      ],
+      "fetched_at": "2026-12-29T04:04:26.945230+00:00",
+      "path": "entries/mcp-server/ataberk-xyz-gamebrew.md",
+      "summary": "READMEによると、Unity Editor上で動作中のゲームに対し、プレイヤー移動、NavMeshによる名前指定オブジェクトへの移動、カメラ操作、PNGキャプチャ、シーン階層と実行時コンポーネント値の取得、Play ModeでのInput System入力、EditModeテスト実行、コンパイル確認をエージェントか",
+      "purposes": [
+        "mcp-server",
+        "agent"
       ]
     },
     {
@@ -328949,6 +329428,40 @@
       ]
     },
     {
+      "name": "MVSNet & R-MVSNet",
+      "genre": "other",
+      "url": "https://github.com/YoYo000/MVSNet",
+      "repo": "YoYo000/MVSNet",
+      "license": "MIT",
+      "stars": 1548,
+      "language": "Python",
+      "created": "2018-07-04",
+      "updated": "2021-06-02",
+      "forks": 300,
+      "open_issues": 77,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6741,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "点群のフィルタ・融合に使うfusibile経由の結果について、READMEは作者の実装より定量的に劣ると述べています。作者側の完全な後処理コードは提供されず、深度マップの変分リファインメントも未提供です。README記載の古い実行条件（CUDA 9.0、cuDNN 7.0、Python 2.7）が現在の環境で動くかは未確認です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137571782999904510"
+      ],
+      "fetched_at": "2026-12-29T03:58:25.108202+00:00",
+      "path": "entries/other/yoyo000-mvsnet.md",
+      "summary": "公式READMEでは、MVSNetを非構造の複数視点画像から深度マップを推定する深層学習アーキテクチャ、R-MVSNetをスケーラブルな学習ベースMVS再構成の拡張として説明しています。各視点の深度マップから点群を作るには後処理が必要です。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ebook-to-mindmap",
       "genre": "other",
       "url": "https://github.com/SSShooter/ebook-to-mindmap",
@@ -338839,6 +339352,40 @@
       "summary": "ForecastがLAMEに加えた、ポッドキャスト向けのMP3エンコーダー改変。READMEによると、CBRエンコード時にビットレートなどに応じた設定を適用し、コマンドラインまたはC APIから利用できる。出力は標準的なCBR MP3と説明されている。",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "Tinydroid",
+      "genre": "other",
+      "url": "https://github.com/zhinea/tinydroid",
+      "repo": "zhinea/tinydroid",
+      "license": "unknown",
+      "stars": 812,
+      "language": "C",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "forks": 108,
+      "open_issues": 15,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 6920,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のメモリ・ディスク使用量やアプリ互換性の数値は作者の説明で、独立した実測としては確認していません。READMEは個人・非商用利用向けとし、業務利用には有料ライセンスが必要と記載しています。リポジトリの測定ライセンス表示はunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137555446462591211"
+      ],
+      "fetched_at": "2026-12-29T04:14:11.918769+00:00",
+      "path": "entries/other/zhinea-tinydroid.md",
+      "summary": "Tinydroidは、PC上でAndroidアプリを実行する実験的な互換レイヤーです。作者はWindows、Linux、ブラウザーで動作し、APKをウィンドウへドラッグして起動できると説明しています。Android Studioのエミュレーターとは異なり、Android全体を仮想マシンで起動しない設計としています。RE",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -371839,6 +372386,40 @@
       ]
     },
     {
+      "name": "ComfyUI Easy Image Nodes",
+      "genre": "other",
+      "url": "https://github.com/mengod-gh/ComfyUI-Easy-Image-Nodes",
+      "repo": "mengod-gh/ComfyUI-Easy-Image-Nodes",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-06-07",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 109,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはComfyUI Portableでテストしたと記載するが、他の実行環境での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137556313853043172"
+      ],
+      "fetched_at": "2026-12-29T04:05:01.046992+00:00",
+      "path": "entries/other/mengod-gh-comfyui-easy-image-nodes.md",
+      "summary": "READMEによると、単一画像またはフォルダ内の画像を読み込み、画像データ、透過情報、ファイル名、拡張子をワークフローで使える。フォルダ内のTXTファイルを順に読み込み、ファイルごとにワークフローを実行する機能もある。Easy Save ImageはPNG、JPG、WebPで保存でき、設定によりEXIFへ正負のプロンプ",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Compiler Toolchain",
       "genre": "other",
       "url": "https://github.com/call-me-sensei-app/compiler-toolchain",
@@ -379925,6 +380506,34 @@
       "summary": "**学習せずに重みを直接編集して、モデルの病的な挙動を直したチェックポイント**。Qwen3.5-0.8B が数学問題でトークン上限までループする症状を、勾配降下も微調整も使わずに修正している。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Qwen3.5-9B MiniMax-H3 Conditioning（Projection + LoRA）",
+      "genre": "other",
+      "url": "https://huggingface.co/Alissonerdx/Qwen3.5-9B-Minimax-H3",
+      "model": "Alissonerdx/Qwen3.5-9B-Minimax-H3",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "類似度・動画指標や参照画像の忠実度向上は配布者が掲載した評価値・説明であり、独立した実測として確認していない。評価条件の詳細と第三者環境での再現性は未確認。",
+      "downloads": 0,
+      "likes": 43,
+      "created": "2026-11-24",
+      "updated": "2026-11-25",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125723643510698096"
+      ],
+      "fetched_at": "2026-12-29T04:06:21Z",
+      "path": "models/other/alissonerdx-qwen3.5-9b-minimax-h3.md",
+      "summary": "配布ページの説明では、Qwen/Qwen3.5-9BをMiniMax-H3 Ref2VA向けのマルチモーダル条件付けエンコーダーとして使うためのprojection重みとLoRA重みを提供する。テキストと参照画像（<Picture 1..N>）を扱う構成。参照画像の忠実度向上などの効果は配布者の説明・評価値で、独立検証",
+      "purposes": [
+        "language",
+        "vision"
       ]
     },
     {
@@ -426162,6 +426771,42 @@
       ]
     },
     {
+      "name": "EM H3 Reference Panel",
+      "genre": "video-gen",
+      "url": "https://github.com/EllipsesMark/EM-H3-Reference-Panel",
+      "repo": "EllipsesMark/EM-H3-Reference-Panel",
+      "license": "unknown",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 23737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125723022615253088"
+      ],
+      "fetched_at": "2026-12-29T03:56:23.238435+00:00",
+      "path": "entries/video-gen/ellipsesmark-em-h3-reference-panel.md",
+      "summary": "ComfyUI上でMiniMax H3用の参照画像、RefMod、Mix、I2Vの各モードを使い、参照入力の選択、プロンプト準備、H3 conditioningの組み立てを行う。LLMローダーはローカルGGUFモデルと任意のvision projector、またはOpenAI互換チャット補完サーバーへのHTTP接続を選",
+      "purposes": [
+        "video-gen",
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "GPT TimeBack ChronoDesk",
       "genre": "video-gen",
       "url": "https://github.com/VictorSimon1/gpt-timeback-chronodesk",
@@ -432404,6 +433049,27 @@
       "purposes": [
         "video-gen",
         "language"
+      ]
+    },
+    {
+      "name": "生成AI研究室(129) 肩越しにテレビの陸上ニュースを見る5秒——室内の演技・テレビ内のレース・実況音声を別々の生成から取り、後処理で一つに",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/26/genai-lab-129-minimax-h3-over-the-shoulder-tv-cut-running-woman-series-room-00161-race-00156-commentary-00158-composited-into-one-5s-cut-perspective-insert-aac-stream-copy-30clips-208s-16gb/",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載内容は著者の生成記録と所見に基づき、手順の実用性・再現性は独立確認されていません。参照画像や生成条件、合成スクリプトの詳細は記事中にすべて掲載されていません。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2125718616448614644"
+      ],
+      "fetched_at": "2026-12-29T03:53:21.961808+00:00",
+      "path": "articles/2026-11-26-author-ai-129-5.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
