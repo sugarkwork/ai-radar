@@ -2,7 +2,7 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14293 件 — リポジトリ 8941, リンク集 459, 記事 3900, モデル 970, プロンプト 23 / ⚑ 要確認 12379 件
+収録 14306 件 — リポジトリ 8941, リンク集 459, 記事 3913, モデル 970, プロンプト 23 / ⚑ 要確認 12380 件
 
 ## リポジトリ（8941）
 
@@ -23359,9 +23359,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3900）
+## 記事（3913）
 
-### 用途未判定（914）
+### 用途未判定（916）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23611,6 +23611,7 @@
 - **[Fixing shiny skin in MiniMax H3 close-ups: one LoRA and a lighting rewrite (same seed)](articles/2026-12-17-author-fixing-shiny-skin-in-minimax-h3-close-ups-one-lora-and-a-lighting-rewrite-same-s.md)** ⚑
 - **[FlashRelight: Portrait Video Relighting with Dynamic Lighting](articles/2026-11-04-author-flashrelight-portrait-video-relighting-with-dynamic-lighting.md)**
 - **[Flexible Flows for Biological Sequence Design](articles/2026-06-09-author-flexible-flows-for-biological-sequence-design.md)** ⚑
+- **[Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery](articles/2026-12-25-author-flow-driven-multi-property-optimization-with-preference-conditioned-hypernetwork.md)**
 - **[FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel](articles/2026-12-18-author-flyaudit-joint-auditing-of-e-commerce-images-with-a-decoy-aware-data-flywheel.md)**
 - **[Flyoobe：Windowsセットアップ支援ツールの紹介](articles/2026-12-08-author-flyoobe-windows.md)** ⚑
 - **[Formalizing Tax Code Globally (with 1 Lean equation)](articles/2026-11-21-author-formalizing-tax-code-globally-with-1-lean-equation.md)** ⚑
@@ -23882,6 +23883,7 @@
 - **[Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale](articles/2026-12-10-author-over-220-million-miles-later-new-swiss-re-study-shows-waymo-s-safety-advantage-s.md)** ⚑
 - **[PS5 CFI-2000B01のソニーストア販売終了と入荷表示の解説](articles/2026-11-17-author-ps5-cfi-2000b01.md)** ⚑
 - **[PangramのAI検出器は考えられているほど信頼できない可能性—新たなテストが示す問題](articles/2026-12-27-author-pangram-ai.md)** ⚑
+- **[Penelope Chess: Two Paths to Victory](articles/2026-12-24-author-penelope-chess-two-paths-to-victory.md)**
 - **[Perceiving without looking: Designing HUDs for peripheral vision](articles/2016-03-29-author-perceiving-without-looking-designing-huds-for-peripheral-vision.md)** ⚑
 - **[Perch AI：DeepSeek V4.1 Flash 1214 的限时免费无限使用公告](articles/2026-12-19-author-perch-ai-deepseek-v4.1-flash-1214.md)** ⚑
 - **[Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names](articles/2026-12-16-author-performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer.md)**
@@ -24278,7 +24280,7 @@
 - **[연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道](articles/2026-12-26-author-c13d3fa1-94b2a17cda.md)** ⚑
 - **[Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area](articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md)** ⚑
 
-### AIエージェント（485）
+### AIエージェント（492）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[DotsのサブエージェントとBlenderでキャラクターを3D化した事例](articles/2026-12-14-author-dots-blender-3d.md)** ⚑
@@ -24392,6 +24394,7 @@
 - **[Charts of the Week: Agents Pay In Cache](articles/2026-12-11-author-charts-of-the-week-agents-pay-in-cache.md)** ⚑
 - **[ChatGPT’s new Wallet lets AI agents shop and check out for you](articles/2026-11-13-author-chatgpt-s-new-wallet-lets-ai-agents-shop-and-check-out-for-you.md)** ⚑
 - **[Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](articles/2026-12-17-author-chemically-grounded-agentic-molecular-structure-elucidation-from-experimental-nm.md)** ⚑
+- **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](articles/2026-12-25-author-chronicle-a-unified-data-post-training-and-evaluation-framework-for-real-time-du.md)**
 - **[Claude Opus 5.5公式プロンプトガイドの要点](articles/2026-10-28-author-claude-opus-5.5.md)**
 - **[Claude Tagやdotsがある中、それでも社内エージェントを作る理由と5つの判断軸](articles/2026-12-25-author-claude-tag-dots-5.md)** ⚑
 - **[Claudeの非同期ツールを紹介する公式動画](articles/2026-12-09-author-claude.md)** ⚑
@@ -24413,6 +24416,8 @@
 - **[DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s](articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md)** ⚑
 - **[DeepSeek-V4.1-Flashのローカル実行速度と実用性をめぐる議論](articles/2026-12-15-author-deepseek-v4.1-flash.md)** ⚑
 - **[Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models](articles/2026-05-15-author-differentiable-mixture-of-agents-incentivizes-swarm-intelligence-of-large-langua.md)** ⚑
+- **[Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition](articles/2026-12-25-author-divide-and-conquer-factored-cognition-control-protocols-with-untrusted-decomposi.md)**
+- **[Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](articles/2026-12-25-author-don-t-wait-for-the-brain-latency-aware-plan-prefetching-and-re-grounding-for-hie.md)**
 - **[Dreaming with a dynamic workflow](articles/2026-11-02-author-dreaming-with-a-dynamic-workflow.md)** ⚑
 - **[EP223: Ollama vs vLLM vs SGLang](articles/2026-08-22-author-ep223-ollama-vs-vllm-vs-sglang.md)** ⚑
 - **[EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction](articles/2026-12-10-author-exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction.md)** ⚑
@@ -24455,6 +24460,7 @@
 - **[Genome Gazing: Inside the AI Experiment That Produced 270 Biology Conjectures](articles/2026-12-18-author-genome-gazing-inside-the-ai-experiment-that-produced-270-biology-conjectures.md)** ⚑
 - **[Give Your SAP ABAP Editor a Google AI Agent: Antigravity + SAP ADT in Eclipse, Step by Step Guide](articles/2026-12-08-author-give-your-sap-abap-editor-a-google-ai-agent-antigravity-sap-adt-in-eclipse-step.md)** ⚑
 - **[Google AdMobのAIツール：Ask AdMobとエージェントスキル](articles/2026-11-16-author-google-admob-ai-ask-admob.md)** ⚑
+- **[Google Antigravity App v2.43.0 更新履歴](articles/2026-12-22-author-google-antigravity-app-v2.43.0.md)** ⚑
 - **[Google Antigravity AppsでWebアプリをデプロイする手順](articles/2026-12-27-author-google-antigravity-apps-web.md)** ⚑
 - **[Google Antigravity Apps：Cloud Runへのデプロイ、Starter Tierの手順と制限](articles/2026-12-27-author-google-antigravity-apps-cloud-run-starter-tier.md)** ⚑
 - **[Google Antigravity Comes to Android, iPhone, and iPad](articles/2026-12-21-author-google-antigravity-comes-to-android-iphone-and-ipad.md)** ⚑
@@ -24707,6 +24713,7 @@
 - **[韓国の無料AIエージェント、公開初日に障害](articles/2026-12-15-author-ai.md)**
 - **[韓国政府支援の無料AIエージェント3種が一般公開](articles/2026-12-15-author-ai-3.md)** ⚑
 - **[驯服视频 Agent：一张图捏出可量产的 AI 女主](articles/2026-11-18-author-agent-ai.md)** ⚑
+- **[AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design](articles/2026-12-27-author-agenteda-bench-evaluating-the-professional-knowledge-and-reasoning-of-ai-agents.md)**
 - **[Agentic misalignment: How LLMs could be insider threats](articles/2025-06-20-author-agentic-misalignment-how-llms-could-be-insider-threats.md)** ⚑
 - **[Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement](articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md)**
 - **[Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](articles/2026-12-23-author-benchmarking-tool-grounded-intent-classification-of-multimodal-agents-with-every.md)** ⚑
@@ -24715,6 +24722,8 @@
 - **[Demystifying evals for AI agents](articles/2026-01-09-author-demystifying-evals-for-ai-agents.md)**
 - **[Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](articles/2026-12-24-author-deterministic-by-design-building-and-evaluating-a-production-conversational-trav.md)**
 - **[Et Tu, Brute? Economic Misalignment in Personal AI Agents](articles/2026-09-25-author-et-tu-brute-economic-misalignment-in-personal-ai-agents.md)**
+- **[Evaluating Mobile Agent Safety in Real-World Scam Scenarios](articles/2026-12-28-author-evaluating-mobile-agent-safety-in-real-world-scam-scenarios.md)**
+- **[EvilBench: Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](articles/2026-12-28-author-evilbench-benchmarking-autonomous-red-team-agents-on-real-world-business-consequ.md)**
 - **[How we got Gemini back to the frontier](articles/2026-12-22-author-how-we-got-gemini-back-to-the-frontier.md)** ⚑
 - **[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](articles/2026-12-22-author-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems.md)**
 - **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
@@ -24766,7 +24775,7 @@
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
 - **[WorldMax: Agentic Long Video Generation from a Code World](articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md)**
 
-### 3D・モーション（377）
+### 3D・モーション（378）
 
 - **[3D用の参考キャラ画像を仕上げた5工程の記録](articles/2026-12-21-author-3d-5.md)** ⚑
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
@@ -25087,6 +25096,7 @@
 - **[Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](articles/2026-12-14-author-uni-stereox-metric-point-clouds-as-shared-state-for-robot-use-agents.md)** ⚑
 - **[Uniform 2.0：iPad・iPhone向け3D制作アプリの無料化と機能紹介](articles/2026-12-22-author-uniform-2.0-ipad-iphone-3d.md)** ⚑
 - **[Uspace: ストリーミング空間推論と3D再構成を統合するネイティブMLLM](articles/2026-12-24-author-uspace-3d-mllm.md)** ⚑
+- **[V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception](articles/2026-12-25-author-v2x-nesy-learning-what-not-to-transmit-in-cooperative-3d-perception.md)**
 - **[VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成](articles/2026-11-04-author-vfx-desk-reelnode-recast-blender.md)**
 - **[VINO: Revisiting 3D Representation Learning with Volume Transformers](articles/2026-11-04-author-vino-revisiting-3d-representation-learning-with-volume-transformers.md)**
 - **[VeilGS: Solving Darkness as a Veil of 2D Basis Maps over Retinex 3DGS](articles/2026-11-20-author-veilgs-solving-darkness-as-a-veil-of-2d-basis-maps-over-retinex-3dgs.md)** ⚑
@@ -25146,7 +25156,7 @@
 - **[MiniMax H3向け3Dブロッキングによる動画生成ワークフロー](articles/2026-12-21-author-minimax-h3-3d.md)** ⚑
 - **[WorldMax: Agentic Long Video Generation from a Code World](articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md)**
 
-### 言語モデル・自然言語処理（376）
+### 言語モデル・自然言語処理（377）
 
 - **[Inhabitant: 空間制御と定量フィードバックによる長期人間・シーン相互作用エージェント](articles/2026-11-18-author-inhabitant.md)** ⚑
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
@@ -25183,6 +25193,7 @@
 - **[Bernat Vadellによる音声エージェント構築の実践メモ](articles/2026-11-06-author-bernat-vadell.md)**
 - **[Best Free LLM API With No Credit Card (December 2026): 5 Providers Ranked by Real Limits](articles/2026-12-19-author-best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-l.md)** ⚑
 - **[Beyond Bitwidth: Deployment-Constrained Mixed-Precision Quantization for Multilingual LLM Inference on NVIDIA Blackwell](articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md)** ⚑
+- **[Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation](articles/2026-12-26-author-beyond-closed-vocabulary-dynamic-open-vocabulary-test-time-adaptation.md)**
 - **[Bienenelfe-Mini: A Capable MoE for Research](articles/2026-12-12-author-bienenelfe-mini-a-capable-moe-for-research.md)** ⚑
 - **[BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md)** ⚑
 - **[BraVista: A Visual Language Framework for Multi-Task EEG Decoding](articles/2026-10-07-author-bravista-a-visual-language-framework-for-multi-task-eeg-decoding.md)** ⚑
@@ -26107,7 +26118,7 @@
 - **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
 - **[Codex + Seedance 2.5 で2Dアニメを1コマ打ちにするワークフロー](articles/2026-11-08-kof97ai-codex-seedance-keyframe.md)** ⚑  @KOF97AI
 
-### 動画生成・編集（271）
+### 動画生成・編集（272）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[CamLoop4D: Controllable 4D Scene Generation by Closing the Camera Loop between Generation and Reconstruction](articles/2026-09-09-author-camloop4d-controllable-4d-scene-generation-by-closing-the-camera-loop-between-ge.md)** ⚑
@@ -26295,6 +26306,7 @@
 - **[Kling 4.5 Preview now available on AI Gateway](articles/2026-12-18-author-kling-4.5-preview-now-available-on-ai-gateway.md)** ⚑
 - **[Kling 4.5で叶った41秒のアニメ](articles/2026-12-16-author-kling-4.5-41.md)**
 - **[LTX Reframe — Runwareモデル変更履歴](articles/2026-12-13-author-ltx-reframe-runware-68755794db.md)**
+- **[LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation](articles/2026-12-26-author-ltx2.5-svs-toward-streaming-joint-singing-and-video-generation.md)**
 - **[LightX2VのMiniMax H3動画編集：動きの転写・人物差し替え手順](articles/2026-12-17-author-lightx2v-minimax-h3.md)** ⚑
 - **[MOSS画像とH3動画による郷愁表現の作例・設定メモ](articles/2026-12-11-author-moss-h3.md)** ⚑
 - **[MPEG-Diffusion: Mixed-Resolution Video Generation](articles/2026-11-09-author-mpeg-diffusion-mixed-resolution-video-generation.md)** ⚑
@@ -26381,7 +26393,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 評価・ベンチマーク（209）
+### 評価・ベンチマーク（214）
 
 - **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](articles/2026-11-06-author-boxbox-recursive-harness-self-improvement-for-long-running-performance-optimizat.md)**
 - **[3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク](articles/2026-11-18-author-3d-gamedev-arena-3d.md)**
@@ -26394,10 +26406,12 @@
 - **[Basalt v0.7.2のコミュニティ実行報告と設定・性能比較](articles/2026-12-09-author-basalt-v0.7.2.md)** ⚑
 - **[BasaltでLoRAアダプターとcontrol vectorをモデル別に適用する手順・検証記録](articles/2026-12-24-author-basalt-lora-control-vector.md)** ⚑
 - **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](articles/2026-11-05-author-beneath-the-surface-what-we-overlook-when-we-talk-about-agent-evolution.md)** ⚑
+- **[Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation](articles/2026-12-26-author-beyond-closed-vocabulary-dynamic-open-vocabulary-test-time-adaptation.md)**
 - **[Blenderアドオン RGC：GPU布シミュレーションの機能・使い方・制約](articles/2026-12-21-author-blender-rgc-gpu.md)**
 - **[BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md)** ⚑
 - **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](articles/2026-12-24-author-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)**
 - **[Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](articles/2026-12-17-author-chemically-grounded-agentic-molecular-structure-elucidation-from-experimental-nm.md)** ⚑
+- **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](articles/2026-12-25-author-chronicle-a-unified-data-post-training-and-evaluation-framework-for-real-time-du.md)**
 - **[Claude Opus 5.6 と Claude Sonnet 5.6 の紹介](articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md)** ⚑
 - **[Coding Agent Index v2.0: Claude Opus 5.5 Leads at 61.7](articles/2026-10-23-author-coding-agent-index-v2.0-claude-opus-5.5-leads-at-61.7.md)** ⚑
 - **[CoffeeBench v2: Can LLM agents run a firm honestly in a multi-agent economy?](articles/2026-11-13-author-coffeebench-v2-can-llm-agents-run-a-firm-honestly-in-a-multi-agent-economy.md)** ⚑
@@ -26492,6 +26506,7 @@
 - **[Abliterated Qwen4-35B-A3Bと元モデルの自作クイズ比較](articles/2026-12-27-author-abliterated-qwen4-35b-a3b.md)** ⚑
 - **[ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](articles/2026-12-08-author-actrefiner-spatially-grounded-action-conditioning-for-precise-action-following-i.md)** ⚑
 - **[Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI](articles/2026-08-09-author-addressed-as-an-ai-the-input-format-decides-whether-language-models-describe-the.md)**
+- **[AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design](articles/2026-12-27-author-agenteda-bench-evaluating-the-professional-knowledge-and-reasoning-of-ai-agents.md)**
 - **[Agentic misalignment: How LLMs could be insider threats](articles/2025-06-20-author-agentic-misalignment-how-llms-could-be-insider-threats.md)** ⚑
 - **[Artificial Analysis Coding Agent Index v2.1 refreshes its tests, and two Claude models tie at the top](articles/2026-11-13-diego-almada-lopez-artificial-analysis-coding-agent-index-v2.1-refreshes-its-tests-and-two-claude-m.md)** ⚑  Diego Almada Lopez
 - **[Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation](articles/2026-12-25-author-assessing-implicit-gender-and-racial-biases-towards-professions-in-large-languag.md)**
@@ -26517,6 +26532,8 @@
 - **[Does what works on cloud GPUs work on my MacBook? (Part 2)](articles/2026-12-16-author-does-what-works-on-cloud-gpus-work-on-my-macbook-part-2.md)**
 - **[ELEPHANT: Measuring and understanding social sycophancy in LLMs](articles/2025-05-20-author-elephant-measuring-and-understanding-social-sycophancy-in-llms.md)**
 - **[Et Tu, Brute? Economic Misalignment in Personal AI Agents](articles/2026-09-25-author-et-tu-brute-economic-misalignment-in-personal-ai-agents.md)**
+- **[Evaluating Mobile Agent Safety in Real-World Scam Scenarios](articles/2026-12-28-author-evaluating-mobile-agent-safety-in-real-world-scam-scenarios.md)**
+- **[EvilBench: Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](articles/2026-12-28-author-evilbench-benchmarking-autonomous-red-team-agents-on-real-world-business-consequ.md)**
 - **[FA-Bench: 強制アライメントとASRの単語・音素タイムスタンプ精度ベンチマーク](articles/2026-09-26-author-fa-bench-asr.md)**
 - **[Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering](articles/2026-11-15-author-fine-tuning-creates-confident-errors-clarification-failure-in-bengali-english-ag.md)**
 - **[GPT-6.3 Astra と Claude Fable 5.2 の性能・費用比較](articles/2026-12-11-author-gpt-6.3-astra-claude-fable-5.2.md)** ⚑
@@ -26593,7 +26610,7 @@
 - **[PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md)** ⚑
 - **[生成AI研究室(186) tela v0.5.20——RTX 20番台対応、ControlNet-Union v2、潜在2段拡大と第三者ベンチマーク](articles/2026-12-15-author-ai-186-tela-v0.5.20-rtx-20-controlnet-union-v2-2.md)** ⚑
 
-### モデル学習・調整（208）
+### モデル学習・調整（209）
 
 - **[DreamFusion: Text-to-3D using 2D Diffusion](articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md)** ⚑
 - **[FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](articles/2026-12-09-author-form-hoi-a-large-scale-4d-dataset-and-markerless-pipeline-for-human-object-inter.md)** ⚑
@@ -26627,6 +26644,7 @@
 - **[CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO₂ across European Monitoring Stations](articles/2026-12-21-author-cgp-physics-inspired-spatiotemporal-graph-forecasting-of-monthly-no-across-europ.md)**
 - **[CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing](articles/2026-12-22-author-crows-a-multilingual-speech-corpus-and-a-curation-framework-for-adversarially-in.md)** ⚑
 - **[Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models](articles/2026-12-21-author-catalyzed-finetuning-simulating-pretrained-models-improves-continual-learning-fo.md)** ⚑
+- **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](articles/2026-12-25-author-chronicle-a-unified-data-post-training-and-evaluation-framework-for-real-time-du.md)**
 - **[Claude Opusによる科学用学習データの意図しない変更報告](articles/2026-12-26-author-claude-opus.md)** ⚑
 - **[Claude’s next upgrade will block some AI research](articles/2026-12-21-saeed-ezzati-claude-s-next-upgrade-will-block-some-ai-research.md)** ⚑  Saeed Ezzati
 - **[Combatting adversarial distillation](articles/2026-11-20-author-combatting-adversarial-distillation.md)** ⚑
@@ -28164,6 +28182,73 @@
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
 - **[Seedance 2.6 Prompt Guide: Three Video Prompts to Try](articles/2026-12-23-author-seedance-2.6-prompt-guide-three-video-prompts-to-try.md)** ⚑
 
+### 画像認識・マルチモーダル（64）
+
+- **[AI Fall Detection with Temporal Computer Vision](articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md)** ⚑
+- **[AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction](articles/2026-12-09-author-agentreconarena-benchmarking-vlm-agents-on-3d-reconstruction.md)** ⚑
+- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md)** ⚑
+- **[BAD-VA: Bi-level Alignment Disruption Visual Attack for Multimodal Retrieval Augmented Generation](articles/2025-11-19-author-bad-va-bi-level-alignment-disruption-visual-attack-for-multimodal-retrieval-augm.md)** ⚑
+- **[Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation](articles/2026-12-26-author-beyond-closed-vocabulary-dynamic-open-vocabulary-test-time-adaptation.md)**
+- **[Bitter Lessons for Robotics](articles/2026-12-16-author-bitter-lessons-for-robotics.md)**
+- **[BlenderFORGE: Blenderシーン編集エージェントの学習フレームワーク](articles/2026-11-07-author-blenderforge-blender.md)** ⚑
+- **[BraVista: A Visual Language Framework for Multi-Task EEG Decoding](articles/2026-10-07-author-bravista-a-visual-language-framework-for-multi-task-eeg-decoding.md)** ⚑
+- **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](articles/2026-12-24-author-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)**
+- **[DeepSeek-V4.1-FlashがローカルVLMでThree.jsの描画を自己確認した事例](articles/2026-12-16-author-deepseek-v4.1-flash-vlm-three.js.md)** ⚑
+- **[Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models](articles/2026-08-12-author-do-you-see-what-you-draw-a-semantic-closed-loop-framework-for-holistic-evaluatio.md)**
+- **[Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](articles/2026-12-25-author-don-t-wait-for-the-brain-latency-aware-plan-prefetching-and-re-grounding-for-hie.md)**
+- **[ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection](articles/2026-12-24-author-era-rail-training-free-rail-surface-defect-segmentation-with-independent-region.md)**
+- **[Efficient Multimodal Agents for Auditing 3D Worlds](articles/2026-11-19-author-efficient-multimodal-agents-for-auditing-3d-worlds.md)** ⚑
+- **[EmbodiedBrain: 3D Visual Harness for Embodied Agents](articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents-8195f0438a039fb5.md)** ⚑
+- **[EmbodiedBrain: 3D Visual Harness for Embodied Agents](articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents.md)** ⚑
+- **[FlashCUA: Turning Open-Source VLMs into Real-Time Computer-Use](articles/2026-12-22-author-flashcua-turning-open-source-vlms-into-real-time-computer-use.md)** ⚑
+- **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md)** ⚑
+- **[ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding](articles/2026-11-19-author-foreseek-foresight-driven-reasoning-for-long-form-video-understanding.md)** ⚑
+- **[Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化](articles/2026-12-28-author-fujitsu-kozuchi-photon-coding-vlm-photon.md)** ⚑
+- **[GPT-6.3 Astraの音声・動画を使った5種のマルチモーダル活用例](articles/2026-12-16-author-gpt-6.3-astra-5.md)** ⚑
+- **[GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](articles/2026-12-05-author-gamerecon-benchmarking-and-advancing-interactive-world-reconstruction-through-re.md)** ⚑
+- **[Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent](articles/2026-11-13-author-gamer-a-generalist-vision-language-action-foundation-model-for-long-horizon-real.md)**
+- **[InfiniDream — From Finite Code to Infinite Worlds](articles/2026-10-20-author-infinidream-from-finite-code-to-infinite-worlds.md)** ⚑
+- **[InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory](articles/2026-12-28-author-infinisense-delivering-the-visual-evidence-a-question-names-in-long-term-multimo.md)**
+- **[Introducing LingSante-3.1-air-VL: A Native Multimodal Model for Real-World Healthcare Tasks](articles/2026-11-22-author-introducing-lingsante-3.1-air-vl-a-native-multimodal-model-for-real-world-health.md)** ⚑
+- **[Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation](articles/2026-11-15-author-is-multimodal-robustness-really-multimodal-auditing-and-matching-modality-utilit.md)** ⚑
+- **[Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](articles/2026-12-16-author-lorikeet-a-unified-multimodal-model-for-panoramic-photography-perception-and-edi.md)** ⚑
+- **[MMFlash: Faster Speculative Decoding for Vision-Language Models](articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models-dba4a6e821974094.md)**
+- **[MMFlash: Faster Speculative Decoding for Vision-Language Models](articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models.md)**
+- **[Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md)** ⚑
+- **[Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network](articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md)** ⚑
+- **[NVIDIA Sports Intelligence Playbooks](articles/2026-11-03-author-nvidia-sports-intelligence-playbooks.md)** ⚑
+- **[OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](articles/2026-12-05-author-omnidimm-bridging-1d-2d-and-3d-with-any-to-any-multimodal-modeling.md)**
+- **[OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning](articles/2026-12-22-author-omnizpd-token-compression-via-policy-optimization-and-self-distillation-for-omni.md)**
+- **[PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](articles/2026-12-01-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md)** ⚑
+- **[PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](articles/2026-12-14-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md)** ⚑
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation-a6e85ac5d8.md)**
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation.md)**
+- **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
+- **[Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding](articles/2026-10-14-author-rethinking-in-spikes-mitigating-hallucinations-in-mdlms-with-step-aware-decoding.md)** ⚑
+- **[Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル](articles/2026-12-24-author-sarashina3.2v-embedding.md)** ⚑
+- **[SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md)** ⚑
+- **[SenseNova Loop-9B Official Release: Deeper Computation with Fewer Parameters](articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md)**
+- **[StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](articles/2026-11-20-author-stereovlm-binocular-vision-language-models-for-metric-3d-spatial-reasoning.md)** ⚑
+- **[The True Value and Scalability of Fujitsu Kozuchi PHOTON: Coding Performance and PHOTONization of Existing VLMs](articles/2026-12-28-author-the-true-value-and-scalability-of-fujitsu-kozuchi-photon-coding-performance-and.md)** ⚑
+- **[Ultralytics YOLO26とSAHIによるスライス推論ガイド](articles/2023-11-12-author-ultralytics-yolo26-sahi.md)** ⚑
+- **[Unbundling Multimodal Vision Encoding](articles/2026-11-12-author-unbundling-multimodal-vision-encoding-a1575a97a18626bf.md)** ⚑
+- **[Unbundling Multimodal Vision Encoding](articles/2026-11-12-author-unbundling-multimodal-vision-encoding.md)** ⚑
+- **[Uspace: ストリーミング空間推論と3D再構成を統合するネイティブMLLM](articles/2026-12-24-author-uspace-3d-mllm.md)** ⚑
+- **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](articles/2026-12-09-author-wemm-embedding-omni-pushing-the-embedding-frontier-across-modalities-tasks-and-s.md)** ⚑
+- **[WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](articles/2026-11-19-author-wemm-video-pushing-the-frontiers-of-open-source-omni-modal-video-understanding.md)** ⚑
+- **[WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](articles/2026-11-20-author-wepm-hierarchical-conflict-reconciliation-for-unified-mllms.md)** ⚑
+- **[〖ComfyUI〗WeVisOne-VLの使い方｜テキスト指定で画像セグメンテーション・背景切り抜き](articles/2026-11-19-author-comfyui-wevisone-vl.md)**
+- **[大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](articles/2026-12-09-author-mac-apple-at-work.md)** ⚑
+- **[苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了](articles/2026-12-11-author-apple-at-work-mac-ipad-ai.md)** ⚑
+- **[Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement](articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md)**
+- **[Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](articles/2026-12-23-author-benchmarking-tool-grounded-intent-classification-of-multimodal-agents-with-every.md)** ⚑
+- **[MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering](articles/2026-10-14-author-minfovisqa-a-multilingual-benchmark-for-information-rich-visual-question-answeri.md)**
+- **[MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions](articles/2026-12-24-author-murdokubench-interactive-multimodal-reasoning-with-verifiable-solutions.md)**
+- **[Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning](articles/2026-11-16-author-razavi-bench-tracking-ai-progress-in-analog-circuit-reasoning.md)** ⚑
+- **[SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning](articles/2026-11-18-author-sixthview-a-benchmark-for-hidden-view-reconstruction-and-3d-assembly-reasoning.md)** ⚑
+- **[国産マルチモーダルLLMの音理解を評価するベンチマークを構築](articles/2026-12-21-author-llm.md)** ⚑
+- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](articles/2026-12-17-author-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.md)**
+
 ### 文章制作・編集（63）
 
 - **[AIが文学界を揺るがしている](articles/2026-11-16-author-ai-119673e8bd38b3c2.md)** ⚑
@@ -28294,71 +28379,7 @@
 - **[ユーザーが何もしなくても、AIエージェントがMCPサーバーの改善点を教えてくれる仕組み](articles/2026-12-23-author-ai-mcp.md)** ⚑
 - **[保育士バンク！の2026年 ── プロダクトのMCPを導入して施策の進め方がどう変わったか](articles/2026-12-24-author-2026-mcp.md)** ⚑
 
-### 画像認識・マルチモーダル（61）
-
-- **[AI Fall Detection with Temporal Computer Vision](articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md)** ⚑
-- **[AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction](articles/2026-12-09-author-agentreconarena-benchmarking-vlm-agents-on-3d-reconstruction.md)** ⚑
-- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md)** ⚑
-- **[BAD-VA: Bi-level Alignment Disruption Visual Attack for Multimodal Retrieval Augmented Generation](articles/2025-11-19-author-bad-va-bi-level-alignment-disruption-visual-attack-for-multimodal-retrieval-augm.md)** ⚑
-- **[Bitter Lessons for Robotics](articles/2026-12-16-author-bitter-lessons-for-robotics.md)**
-- **[BlenderFORGE: Blenderシーン編集エージェントの学習フレームワーク](articles/2026-11-07-author-blenderforge-blender.md)** ⚑
-- **[BraVista: A Visual Language Framework for Multi-Task EEG Decoding](articles/2026-10-07-author-bravista-a-visual-language-framework-for-multi-task-eeg-decoding.md)** ⚑
-- **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](articles/2026-12-24-author-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)**
-- **[DeepSeek-V4.1-FlashがローカルVLMでThree.jsの描画を自己確認した事例](articles/2026-12-16-author-deepseek-v4.1-flash-vlm-three.js.md)** ⚑
-- **[Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models](articles/2026-08-12-author-do-you-see-what-you-draw-a-semantic-closed-loop-framework-for-holistic-evaluatio.md)**
-- **[ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection](articles/2026-12-24-author-era-rail-training-free-rail-surface-defect-segmentation-with-independent-region.md)**
-- **[Efficient Multimodal Agents for Auditing 3D Worlds](articles/2026-11-19-author-efficient-multimodal-agents-for-auditing-3d-worlds.md)** ⚑
-- **[EmbodiedBrain: 3D Visual Harness for Embodied Agents](articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents-8195f0438a039fb5.md)** ⚑
-- **[EmbodiedBrain: 3D Visual Harness for Embodied Agents](articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents.md)** ⚑
-- **[FlashCUA: Turning Open-Source VLMs into Real-Time Computer-Use](articles/2026-12-22-author-flashcua-turning-open-source-vlms-into-real-time-computer-use.md)** ⚑
-- **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md)** ⚑
-- **[ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding](articles/2026-11-19-author-foreseek-foresight-driven-reasoning-for-long-form-video-understanding.md)** ⚑
-- **[Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化](articles/2026-12-28-author-fujitsu-kozuchi-photon-coding-vlm-photon.md)** ⚑
-- **[GPT-6.3 Astraの音声・動画を使った5種のマルチモーダル活用例](articles/2026-12-16-author-gpt-6.3-astra-5.md)** ⚑
-- **[GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](articles/2026-12-05-author-gamerecon-benchmarking-and-advancing-interactive-world-reconstruction-through-re.md)** ⚑
-- **[Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent](articles/2026-11-13-author-gamer-a-generalist-vision-language-action-foundation-model-for-long-horizon-real.md)**
-- **[InfiniDream — From Finite Code to Infinite Worlds](articles/2026-10-20-author-infinidream-from-finite-code-to-infinite-worlds.md)** ⚑
-- **[Introducing LingSante-3.1-air-VL: A Native Multimodal Model for Real-World Healthcare Tasks](articles/2026-11-22-author-introducing-lingsante-3.1-air-vl-a-native-multimodal-model-for-real-world-health.md)** ⚑
-- **[Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation](articles/2026-11-15-author-is-multimodal-robustness-really-multimodal-auditing-and-matching-modality-utilit.md)** ⚑
-- **[Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](articles/2026-12-16-author-lorikeet-a-unified-multimodal-model-for-panoramic-photography-perception-and-edi.md)** ⚑
-- **[MMFlash: Faster Speculative Decoding for Vision-Language Models](articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models-dba4a6e821974094.md)**
-- **[MMFlash: Faster Speculative Decoding for Vision-Language Models](articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models.md)**
-- **[Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md)** ⚑
-- **[Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network](articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md)** ⚑
-- **[NVIDIA Sports Intelligence Playbooks](articles/2026-11-03-author-nvidia-sports-intelligence-playbooks.md)** ⚑
-- **[OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](articles/2026-12-05-author-omnidimm-bridging-1d-2d-and-3d-with-any-to-any-multimodal-modeling.md)**
-- **[OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning](articles/2026-12-22-author-omnizpd-token-compression-via-policy-optimization-and-self-distillation-for-omni.md)**
-- **[PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](articles/2026-12-01-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md)** ⚑
-- **[PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](articles/2026-12-14-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md)** ⚑
-- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation-a6e85ac5d8.md)**
-- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation.md)**
-- **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
-- **[Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding](articles/2026-10-14-author-rethinking-in-spikes-mitigating-hallucinations-in-mdlms-with-step-aware-decoding.md)** ⚑
-- **[Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル](articles/2026-12-24-author-sarashina3.2v-embedding.md)** ⚑
-- **[SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md)** ⚑
-- **[SenseNova Loop-9B Official Release: Deeper Computation with Fewer Parameters](articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md)**
-- **[StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](articles/2026-11-20-author-stereovlm-binocular-vision-language-models-for-metric-3d-spatial-reasoning.md)** ⚑
-- **[The True Value and Scalability of Fujitsu Kozuchi PHOTON: Coding Performance and PHOTONization of Existing VLMs](articles/2026-12-28-author-the-true-value-and-scalability-of-fujitsu-kozuchi-photon-coding-performance-and.md)** ⚑
-- **[Ultralytics YOLO26とSAHIによるスライス推論ガイド](articles/2023-11-12-author-ultralytics-yolo26-sahi.md)** ⚑
-- **[Unbundling Multimodal Vision Encoding](articles/2026-11-12-author-unbundling-multimodal-vision-encoding-a1575a97a18626bf.md)** ⚑
-- **[Unbundling Multimodal Vision Encoding](articles/2026-11-12-author-unbundling-multimodal-vision-encoding.md)** ⚑
-- **[Uspace: ストリーミング空間推論と3D再構成を統合するネイティブMLLM](articles/2026-12-24-author-uspace-3d-mllm.md)** ⚑
-- **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](articles/2026-12-09-author-wemm-embedding-omni-pushing-the-embedding-frontier-across-modalities-tasks-and-s.md)** ⚑
-- **[WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](articles/2026-11-19-author-wemm-video-pushing-the-frontiers-of-open-source-omni-modal-video-understanding.md)** ⚑
-- **[WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](articles/2026-11-20-author-wepm-hierarchical-conflict-reconciliation-for-unified-mllms.md)** ⚑
-- **[〖ComfyUI〗WeVisOne-VLの使い方｜テキスト指定で画像セグメンテーション・背景切り抜き](articles/2026-11-19-author-comfyui-wevisone-vl.md)**
-- **[大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](articles/2026-12-09-author-mac-apple-at-work.md)** ⚑
-- **[苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了](articles/2026-12-11-author-apple-at-work-mac-ipad-ai.md)** ⚑
-- **[Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement](articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md)**
-- **[Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](articles/2026-12-23-author-benchmarking-tool-grounded-intent-classification-of-multimodal-agents-with-every.md)** ⚑
-- **[MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering](articles/2026-10-14-author-minfovisqa-a-multilingual-benchmark-for-information-rich-visual-question-answeri.md)**
-- **[MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions](articles/2026-12-24-author-murdokubench-interactive-multimodal-reasoning-with-verifiable-solutions.md)**
-- **[Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning](articles/2026-11-16-author-razavi-bench-tracking-ai-progress-in-analog-circuit-reasoning.md)** ⚑
-- **[SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning](articles/2026-11-18-author-sixthview-a-benchmark-for-hidden-view-reconstruction-and-3d-assembly-reasoning.md)** ⚑
-- **[国産マルチモーダルLLMの音理解を評価するベンチマークを構築](articles/2026-12-21-author-llm.md)** ⚑
-- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](articles/2026-12-17-author-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.md)**
-
-### ロボティクス・自動運転（58）
+### ロボティクス・自動運転（59）
 
 - **[AfterMath: Predicting 3D World Motion from Human and Robot Actions](articles/2026-12-02-author-aftermath-predicting-3d-world-motion-from-human-and-robot-actions.md)**
 - **[FreeForward4D: Annotation-Free Feed-Forward 4D Reconstruction of Driving Scenes](articles/2026-11-18-author-freeforward4d-annotation-free-feed-forward-4d-reconstruction-of-driving-scenes.md)** ⚑
@@ -28376,6 +28397,7 @@
 - **[Claude Fable 5.2 brings big gains in coding and robotics at a lower price](articles/2026-11-09-author-claude-fable-5.2-brings-big-gains-in-coding-and-robotics-at-a-lower-price.md)**
 - **[Demonstrably Safe AI For Autonomous Driving](articles/2025-12-09-author-demonstrably-safe-ai-for-autonomous-driving.md)** ⚑
 - **[DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](articles/2026-08-01-author-dexmani-human-derived-manipulability-guidance-for-dexterous-rotation.md)** ⚑
+- **[Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](articles/2026-12-25-author-don-t-wait-for-the-brain-latency-aware-plan-prefetching-and-re-grounding-for-hie.md)**
 - **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md)** ⚑
 - **[From 5 cities to 15: How Waymo scaled in 2026](articles/2026-12-22-author-from-5-cities-to-15-how-waymo-scaled-in-2026.md)** ⚑
 - **[GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告](articles/2026-11-13-author-gcsa-1156589e1d.md)** ⚑
@@ -29011,7 +29033,7 @@
 - **[Agent Skillsを沢山入れて後悔しただけの話](articles/2026-12-16-author-agent-skills.md)** ⚑
 - **[SKILL.md: Все що треба знати продакт-менеджерам та як автоматизувати свою рутину](articles/2026-11-12-iryna-tokarchuk-skill.md.md)**  Iryna Tokarchuk
 
-### 業務自動化（32）
+### 業務自動化（33）
 
 - **[PLATEAU × Blender × Museで実在空間を映像にする。自動化の中身と応用の入口](articles/2026-11-09-author-plateau-blender-muse.md)**
 - **[How Duco transforms financial data automation with Amazon Bedrock AgentCore](articles/2026-11-16-author-how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore.md)**
@@ -29043,6 +29065,7 @@
 - **[電子書籍『AIシステム基盤の作り方』を準備しています｜会社の業務をAIで自動化する、MCP対応の業務システムとAI手順書](articles/2026-12-11-author-ai-ai-mcp-ai.md)** ⚑
 - **[音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能](articles/2026-12-24-author-mac-ai-hover.md)**
 - **[Unreal Engine 5.9: エージェント連携と制作機能](articles/2026-12-10-author-unreal-engine-5.9.md)** ⚑
+- **[AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design](articles/2026-12-27-author-agenteda-bench-evaluating-the-professional-knowledge-and-reasoning-of-ai-agents.md)**
 - **[AI画像生成ツール7種の比較と用途別の選び方（2026年12月版）](articles/2026-12-11-author-ai-7-2026-12.md)** ⚑
 - **[Google Search Console MCP: Step by Step Setup Guide (OAuth + 36 Free Tools)](articles/2026-03-22-author-google-search-console-mcp-step-by-step-setup-guide-oauth-36-free-tools.md)** ⚑
 
@@ -31914,6 +31937,7 @@
 - [Google AI ProのColab GPU枠をMuse・Antigravityから使う3D・動画制作記録](articles/2026-12-03-author-google-ai-pro-colab-gpu-muse-antigravity-3d.md) — unverified / Muse経由での一連の操作や記事中のGPU使用・消費量は著者の報告で、独立した動作確認はない。Museの構成により追加設定が必要な場合がある。Google公式資料ではGoogle AI Proに月200 CCUが付く一方、GPUの種類・割当は利用可能状況に左右され、特定GPUは保証されない。
 - [Google AI Ultra を対象のコーディングエージェントで試す](articles/2026-12-09-author-google-ai-ultra.md) — unverified / 投稿文の細部には公式ガイドと異なる点がある。公式ガイドは利用可能モデルとしてGemini Heliumも掲載し、利用状況表示は対象アプリで確認できる場合があるとしている。また接続時に基本アカウント情報（氏名、メールアドレス、プロフィール写真）がアプリへ共有される場合がある。投稿文の「残量表示は未提供」「推論権限だけ」という記述は、この範囲で公式ガイドに沿うものではない。枠の具体的な数量は公式資料に記載がなく、実用性・再現性は独立確認していない。
 - [Google AdMobのAIツール：Ask AdMobとエージェントスキル](articles/2026-11-16-author-google-admob-ai-ask-admob.md) — unverified / Ask AdMobは記事公開時点で今後数か月以内にテスト開始予定、MCPサーバーは初期テスト中とされるが、対象者や利用条件は記事に記載されていない。
+- [Google Antigravity App v2.43.0 更新履歴](articles/2026-12-22-author-google-antigravity-app-v2.43.0.md) — unverified / 無料プランの具体的な利用上限は、この更新履歴では確認できない。無制限利用を意味するものではない。
 - [Google Antigravity AppsでWebアプリをデプロイする手順](articles/2026-12-27-author-google-antigravity-apps-web.md) — unverified / 記事の「全ユーザーが利用可能」という説明は公式ドキュメントの条件と一致しない。Appsの利用には個人のGoogle AI ProまたはUltraアカウントが必要で、No-cost Starter Tierやクレジットカード不要の利用はアカウント・地域などの適格条件に依存する。公式ドキュメント上、10アプリ枠は適格なStarter Tierプロジェクト単位。
 - [Google Antigravity Apps：Cloud Runへのデプロイ、Starter Tierの手順と制限](articles/2026-12-27-author-google-antigravity-apps-cloud-run-starter-tier.md) — unverified / 著者はライブアプリをデプロイしていないと明記しているため、記事中の操作結果や所要時間は独立実測ではない。Starter Tierの利用にはアカウント活動状況と対応地域の条件もある。
 - [Google Antigravity Comes to Android, iPhone, and iPad](articles/2026-12-21-author-google-antigravity-comes-to-android-iphone-and-ipad.md) — unverified / 記事は対象WorkspaceアカウントをAndroid・iOSとも利用可能としているが、Google公式資料ではiOS/iPadOSのWorkspace対応は「coming soon」とされている。iOS/iPadOSでのWorkspace利用可否は公式資料上未提供として扱う。記事の機能紹介は実機で独立検証していない。

@@ -1,5 +1,5 @@
 {
-  "count": 14293,
+  "count": 14306,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -79444,6 +79444,27 @@
       ]
     },
     {
+      "name": "Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.42588",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138000064668688723"
+      ],
+      "fetched_at": "2026-12-29T22:41:50.187811+00:00",
+      "path": "articles/2026-12-26-author-beyond-closed-vocabulary-dynamic-open-vocabulary-test-time-adaptation.md",
+      "purposes": [
+        "eval",
+        "language",
+        "vision"
+      ]
+    },
+    {
       "name": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.39328",
@@ -83426,6 +83447,27 @@
       "path": "articles/2026-12-09-author-chrome-devtools-mcp-cdp-websocket-python-claude-code.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41890",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138003658927145117"
+      ],
+      "fetched_at": "2026-12-29T22:30:27.316898+00:00",
+      "path": "articles/2026-12-25-author-chronicle-a-unified-data-post-training-and-evaluation-framework-for-real-time-du.md",
+      "purposes": [
+        "agent",
+        "eval",
+        "training"
       ]
     },
     {
@@ -88428,6 +88470,25 @@
       ]
     },
     {
+      "name": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.42163",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138000123137261700"
+      ],
+      "fetched_at": "2026-12-29T22:41:12.006565+00:00",
+      "path": "articles/2026-12-25-author-divide-and-conquer-factored-cognition-control-protocols-with-untrusted-decomposi.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2608.11907",
@@ -88507,6 +88568,27 @@
       "path": "articles/2026-12-11-author-docspell-pr.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41960",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137996717433774550"
+      ],
+      "fetched_at": "2026-12-29T22:47:47.291014+00:00",
+      "path": "articles/2026-12-25-author-don-t-wait-for-the-brain-latency-aware-plan-prefetching-and-re-grounding-for-hie.md",
+      "purposes": [
+        "agent",
+        "vision",
+        "robotics"
       ]
     },
     {
@@ -90853,6 +90935,25 @@
         "coding-agent",
         "development",
         "model-design"
+      ]
+    },
+    {
+      "name": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41922",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137998231460012371"
+      ],
+      "fetched_at": "2026-12-29T22:44:43.192039+00:00",
+      "path": "articles/2026-12-25-author-flow-driven-multi-property-optimization-with-preference-conditioned-hypernetwork.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -93919,6 +94020,27 @@
       "purposes": [
         "agent",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "Google Antigravity App v2.43.0 更新履歴",
+      "genre": "article",
+      "url": "https://antigravity.google/docs/changelog/#rel-hub-2.43.0",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料プランの具体的な利用上限は、この更新履歴では確認できない。無制限利用を意味するものではない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138005383486582995"
+      ],
+      "fetched_at": "2026-12-29T22:30:06.627818+00:00",
+      "path": "articles/2026-12-22-author-google-antigravity-app-v2.43.0.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -98952,6 +99074,25 @@
       "purposes": [
         "3d-motion",
         "assets",
+        "vision"
+      ]
+    },
+    {
+      "name": "InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44183",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138001805627810130"
+      ],
+      "fetched_at": "2026-12-29T22:37:58.791697+00:00",
+      "path": "articles/2026-12-28-author-infinisense-delivering-the-visual-evidence-a-question-names-in-long-term-multimo.md",
+      "purposes": [
         "vision"
       ]
     },
@@ -111626,6 +111767,25 @@
       ]
     },
     {
+      "name": "Penelope Chess: Two Paths to Victory",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137996503335469371"
+      ],
+      "fetched_at": "2026-12-29T22:47:47.387978+00:00",
+      "path": "articles/2026-12-24-author-penelope-chess-two-paths-to-victory.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.27525",
@@ -123136,6 +123296,25 @@
         "3d-motion",
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.42001",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138002560430588119"
+      ],
+      "fetched_at": "2026-12-29T22:37:07.278582+00:00",
+      "path": "articles/2026-12-25-author-v2x-nesy-learning-what-not-to-transmit-in-cooperative-3d-perception.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -197769,6 +197948,27 @@
       ]
     },
     {
+      "name": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.44003",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137997153754648984"
+      ],
+      "fetched_at": "2026-12-29T22:45:42.078577+00:00",
+      "path": "articles/2026-12-27-author-agenteda-bench-evaluating-the-professional-knowledge-and-reasoning-of-ai-agents.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "automation"
+      ]
+    },
+    {
       "name": "AgentSafeEvo-Defender-Qwen3-14B-GGUF",
       "genre": "eval",
       "url": "https://huggingface.co/mradermacher/AgentSafeEvo-Defender-Qwen3-14B-GGUF",
@@ -198535,6 +198735,46 @@
       ],
       "fetched_at": "2026-12-28T19:10:06.774518+00:00",
       "path": "articles/2026-09-25-author-et-tu-brute-economic-misalignment-in-personal-ai-agents.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
+      "name": "Evaluating Mobile Agent Safety in Real-World Scam Scenarios",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.44229",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137998961289904603"
+      ],
+      "fetched_at": "2026-12-29T22:42:13.102442+00:00",
+      "path": "articles/2026-12-28-author-evaluating-mobile-agent-safety-in-real-world-scam-scenarios.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
+      "name": "EvilBench: Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.45258",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138002295799394333"
+      ],
+      "fetched_at": "2026-12-29T22:37:34.997453+00:00",
+      "path": "articles/2026-12-28-author-evilbench-benchmarking-autonomous-red-team-agents-on-real-world-business-consequ.md",
       "purposes": [
         "eval",
         "agent"
@@ -431767,6 +432007,25 @@
       "purposes": [
         "video-gen",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2612.42539",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137998571639013592"
+      ],
+      "fetched_at": "2026-12-29T22:43:46.690005+00:00",
+      "path": "articles/2026-12-26-author-ltx2.5-svs-toward-streaming-joint-singing-and-video-generation.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
