@@ -1,5 +1,5 @@
 {
-  "count": 14280,
+  "count": 14284,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29721,6 +29721,43 @@
       "summary": "READMEによると、ブラウザー上で動く15秒ループの魔法戦闘VFXを、停止・シーク・4分の1速度で再生できる。シェーダー、リグ付きキャラクター2体とアニメーションクリップ、ゴシック様式のホール、JavaScriptで合成したサウンドをリポジトリに収録。ホールは blender/make_hall_kit.py から ",
       "purposes": [
         "3d-motion",
+        "animation"
+      ]
+    },
+    {
+      "name": "voxel-pixel-film",
+      "genre": "3d-motion",
+      "url": "https://github.com/juneins/voxel-pixel-film",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。コードや同梱素材の利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "juneins/voxel-pixel-film",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1067,
+      "language": "C",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2137971920075112500"
+      ],
+      "fetched_at": "2026-12-29T18:53:41.144090+00:00",
+      "path": "entries/3d-motion/juneins-voxel-pixel-film.md",
+      "summary": "READMEによると、ゲームエンジン、美術素材、GPUを使わずに、Cコードからピクセル風アニメーションをオフライン描画できる。付属例は、麦畑での機甲の離着陸と歩兵との交戦を描く22.6秒の1080p60映像で、合成音も含む。指定した時刻の静止画や確認用のコンタクトシートも生成できる。",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "graphics",
         "animation"
       ]
     },
@@ -123828,6 +123865,27 @@
       ]
     },
     {
+      "name": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可能な地域や料金の詳細は確認できていない。Walmart公式発表は広範な購入履歴を共有しないと説明しているが、個人情報が一切共有されないことまでは確認できていない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/tetumemo/status/2125771569809260593"
+      ],
+      "fetched_at": "2026-12-29T18:18:30.173516+00:00",
+      "path": "articles/2026-11-24-author-walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Watch: 4 Ways 'The Babadook' Brilliantly Uses Classic Techniques to Create Suspense",
       "genre": "article",
       "url": "https://nofilmschool.com/2018/06/how-build-tension-babadook",
@@ -145468,6 +145526,42 @@
         "web-ui",
         "graphics",
         "assistant"
+      ]
+    },
+    {
+      "name": "Antigravity Chinese Localization",
+      "genre": "coding-agent",
+      "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、macOSでapp.asarを置き換えるとGoogleの元のコード署名が無効になる。プロジェクトは新しいクライアントへの対応更新を終了し、2026年12月31日にアーカイブ予定と記載されている。",
+      "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+      "stars": 8122,
+      "forks": 175,
+      "open_issues": 1,
+      "size_kb": 39607,
+      "language": "JavaScript",
+      "created": "2026-05-25",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125772068830532089"
+      ],
+      "fetched_at": "2026-12-29T18:57:52.659048+00:00",
+      "path": "entries/coding-agent/antigravity-cn-community-antigravity-chinese-localization.md",
+      "summary": "Antigravityのインターフェースを中国語化するコミュニティ製パッチ。READMEには、公式の中国語UIへの移行と旧パッチの復元手順も掲載されている。",
+      "purposes": [
+        "coding-agent",
+        "translation",
+        "web-ui"
       ]
     },
     {
@@ -432081,6 +432175,26 @@
       "path": "articles/2026-12-20-author-minimax-h3-comfyui-video-builder-mv.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MiniMax H3とComfyUIによる3Dガイドを使ったMV制作工程",
+      "genre": "video-gen",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yw3uvf/minimax_h3s_full_potential_has_been_unlocked_full/",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137837097184886847"
+      ],
+      "fetched_at": "2026-12-29T18:28:43.561485+00:00",
+      "path": "articles/2026-12-29-author-minimax-h3-comfyui-3d-mv.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
