@@ -1,5 +1,5 @@
 {
-  "count": 14075,
+  "count": 14098,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16063,6 +16063,40 @@
       "purposes": [
         "3d-motion",
         "image-gen"
+      ]
+    },
+    {
+      "name": "ExMR",
+      "genre": "3d-motion",
+      "url": "https://github.com/twehrbein/ExMR",
+      "repo": "twehrbein/ExMR",
+      "license": "unknown",
+      "stars": 205,
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-12-14",
+      "forks": 24,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 33,
+      "size_kb": 9452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスは確認できません。投稿文の「リターゲット時に足が固定される」という効果はREADMEの記載から確認できないため、効果としては掲載しません。READMEに記載された速度・精度の説明は作者による報告で、独立実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2130361769474589006"
+      ],
+      "fetched_at": "2026-12-29T01:05:47.700789+00:00",
+      "path": "entries/3d-motion/twehrbein-exmr.md",
+      "summary": "単眼動画から3Dの全身・手・足のモーションを推定し、SMPL-Xパラメータと関節、ワールド座標系のモーションを出力します。READMEにはBlenderで利用できるAMASS形式のSMPL-Xファイル、BVH、Blender経由のUnity・Unreal向けFBX出力が記載されています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -67392,6 +67426,34 @@
       ]
     },
     {
+      "name": "Arkheon-Verdict-0.8B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/Arkheon/Arkheon-Verdict-0.8B",
+      "model": "Arkheon/Arkheon-Verdict-0.8B",
+      "license": "apache-2.0",
+      "downloads": 543,
+      "likes": 11,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "正答率・レイテンシは配布者が記載した評価結果で、独立実測ではない。評価は英語・トルコ語の11クラス技術運用分類に特化した条件であり、他のタスクへの一般化や日本語対応は確認できない。",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130365543399997534"
+      ],
+      "fetched_at": "2026-12-29T01:04:46Z",
+      "path": "models/agent-framework/arkheon-arkheon-verdict-0.8b.md",
+      "summary": "配布元の説明では、ユーザー依頼を技術運用タスクの複数ルートへ振り分ける分類モデル。選択肢ごとの判定スロットを一度の非因果 forward pass で採点し、文章生成を行わずにルートを選ぶ設計。",
+      "purposes": [
+        "agent-framework",
+        "writing"
+      ]
+    },
+    {
       "name": "BANK OF AI SKILLS Introduction",
       "genre": "agent-framework",
       "url": "https://docs.bankofai.io/McpServer-Skills/SKILLS/Intro/",
@@ -68574,6 +68636,34 @@
       ]
     },
     {
+      "name": "castrix-tooluse-1.0-500m",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m",
+      "model": "CastrixAI/castrix-tooluse-1.0-500m",
+      "license": "apache-2.0",
+      "downloads": 142,
+      "likes": 1,
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "単一ターン73.3%、複数ターン69.9%などの評価値は作者の報告で、独立再現や評価条件の詳細はこの確認では確かめられていない。モデルカードは研究・デモ用とし、事実知識や回答の信頼性に限界がある旨を記載している。",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130394986567160140"
+      ],
+      "fetched_at": "2026-12-29T00:49:58Z",
+      "path": "models/agent-framework/castrixai-castrix-tooluse-1.0-500m.md",
+      "summary": "Web検索、計算機、Python、文書検索のどれを呼び出すか、または直接回答するかを出力するツール利用向け言語モデル。モデルカードの例では、ツール定義をチャットテンプレートに渡して生成し、ツール結果を会話へ追加して再生成する。実際のツール実行は利用側で実装する。",
+      "purposes": [
+        "agent-framework",
+        "language"
+      ]
+    },
+    {
       "name": "laiaric-open",
       "genre": "agent-framework",
       "url": "https://huggingface.co/xeditai/laiaric-open",
@@ -69680,6 +69770,28 @@
       "path": "articles/2026-12-28-author-2026-8.7-18-3.7.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "2026年普通人自学AI的完整路线图：从零基础到独立做出AI项目（附三阶段计划与实操Prompt）",
+      "genre": "article",
+      "url": "https://cloud.baidu.com/article/9873994",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のRAGコードは著者が「教学骨架」と説明しており、文書解析や本格的なベクトル検索などが未実装。実用・再現性は未確認。モデルの能力・効果に関する記述は著者の説明であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ruizheriex/status/2125623152399270334"
+      ],
+      "fetched_at": "2026-12-29T01:00:48.916345+00:00",
+      "path": "articles/2026-11-14-author-2026-ai-ai-prompt.md",
+      "purposes": [
+        "rag",
+        "learning"
       ]
     },
     {
@@ -73439,6 +73551,27 @@
       "path": "articles/2026-12-17-author-ai-brain-ai-mind.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "AI自學怎麼開始？零基礎7天學習路線：提示詞、查證與第一份AI作品",
+      "genre": "article",
+      "url": "https://yololab.net/archives/ai-self-study-7-day-beginner-roadmap",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は、掲載された練習手順や8問のテストを特定モデルで実施した実測結果ではないと明記しています。実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ruizheriex/status/2125623152399270334"
+      ],
+      "fetched_at": "2026-12-29T01:00:39.154609+00:00",
+      "path": "articles/2026-11-12-author-ai-7-ai.md",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -89669,6 +89802,25 @@
       "purposes": [
         "model-design",
         "language"
+      ]
+    },
+    {
+      "name": "GA4でAIアシスタント由来の流入をカスタムチャネルで分類する手順",
+      "genre": "article",
+      "url": "https://x.com/FutureGirlAi/status/2125660888565006513",
+      "published": "2026-11-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FutureGirlAi/status/2125660888565006513"
+      ],
+      "fetched_at": "2026-12-29T01:06:49.142250+00:00",
+      "path": "articles/2026-11-25-author-ga4-ai.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -110081,6 +110233,28 @@
       ]
     },
     {
+      "name": "PlanSimArt: 画像に基づく構造計画による関節付き3Dアセット生成",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.06124",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の性能・効果は著者らの報告。独立した再現確認はしていない。実装やモデルの公開状況、手元の環境での利用・再現性は確認できていない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130376873175900279"
+      ],
+      "fetched_at": "2026-12-29T01:02:07.678404+00:00",
+      "path": "articles/2026-12-03-author-plansimart-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.16851",
@@ -125918,6 +126092,50 @@
       ]
     },
     {
+      "name": "〖2026/12/21〜12/28〗週刊AIニュース",
+      "genre": "article",
+      "url": "https://ai-database.beehiiv.com/p/news-20261228",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude Opus 5.6などの性能評価、製品機能、利用条件や効果には、投稿者の説明・報告が含まれる。独立実測としては確認していない。指定されたBeehiiv記事は閲覧できなかったため、本文と公開日は同じ著者のnote掲載版で確認した。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137542276532654103"
+      ],
+      "fetched_at": "2026-12-29T00:55:27.851335+00:00",
+      "path": "articles/2026-12-28-author-2026-12-21-12-28-ai.md",
+      "purposes": [
+        "development",
+        "robotics",
+        "assistant"
+      ]
+    },
+    {
+      "name": "〖2026/12/21〜12/28〗週刊AIニュース：Claude Opus 5.6、OpenAI Voyager、ChatGPT dots など",
+      "genre": "article",
+      "url": "https://note.com/chaen_channel/n/nf59dc35e74a5",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の後半は有料部分で、本文全体を確認できない。確認できた範囲ではAnthropic、OpenAIの公式発表と一部の説明を照合したが、記事中の全ニュースや効果を独立に確認したものではない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137542276532654103"
+      ],
+      "fetched_at": "2026-12-29T00:55:30.997162+00:00",
+      "path": "articles/2026-12-28-author-2026-12-21-12-28-ai-claude-opus-5.6-openai-voyager-chatgpt-dots.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "〖2026/12/7〜12/14〗週刊AIニュース",
       "genre": "article",
       "url": "https://ai-database.beehiiv.com/p/news-20261214",
@@ -131105,6 +131323,27 @@
       ]
     },
     {
+      "name": "小白怎么学 AI？一份学习路线图",
+      "genre": "article",
+      "url": "https://ai.xingqiushi.com/learn/ai/ai-learning-roadmap/",
+      "published": "2026-10-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習期間や「大部分の人が前半2段階で十分」といった効果・適合性は記事執筆者の説明であり、独立した評価や実用性の検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ruizheriex/status/2125623152399270334"
+      ],
+      "fetched_at": "2026-12-29T01:00:41.776582+00:00",
+      "path": "articles/2026-10-05-author-ai.md",
+      "purposes": [
+        "learning"
+      ]
+    },
+    {
       "name": "小説公募にAI旋風、問われる人間力　選考負担増、著作権侵害の懸念も",
       "genre": "article",
       "url": "https://www.sankei.com/article/20261227-C4QFUGQNVBJTLBYF5TGKXFGI34/",
@@ -135437,6 +135676,27 @@
         "image-gen",
         "learning",
         "model-design"
+      ]
+    },
+    {
+      "name": "零基础 AI 入门指南：避开付费课程陷阱",
+      "genre": "article",
+      "url": "https://youmind.com/zh-CN/landing/x-viral-articles/ai-beginner-roadmap-free",
+      "published": "2026-09-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順は著者による提案で、独立した実用性・再現性の検証は確認できていません。本文中のAIの能力や学習効果に関する説明も著者の記述です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ruizheriex/status/2125623152399270334"
+      ],
+      "fetched_at": "2026-12-29T01:00:49.948256+00:00",
+      "path": "articles/2026-09-21-author-ai.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -188958,6 +189218,40 @@
       ]
     },
     {
+      "name": "Anthropic's Original Performance Take-Home",
+      "genre": "eval",
+      "url": "https://github.com/anthropics/original_performance_takehome",
+      "repo": "anthropics/original_performance_takehome",
+      "license": "unknown",
+      "stars": 4261,
+      "language": "Python",
+      "created": "2026-01-19",
+      "updated": "2026-01-22",
+      "forks": 951,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は異なる実行時間やハーネスでの過去の結果として記載されており、このリポジトリの現行コードで独立に再測定した値ではない。ライセンスは添付READMEに記載がない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ryrenz/status/2130371854992863427"
+      ],
+      "fetched_at": "2026-12-29T01:08:18.971998+00:00",
+      "path": "entries/eval/anthropics-original_performance_takehome.md",
+      "summary": "シミュレーションマシン上で実行する課題コードを最適化し、python tests/submission_tests.py でサイクル数の閾値を確認できます。READMEには、過去のモデル実行で記録されたサイクル数も紹介されています。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Schemathesis",
       "genre": "eval",
       "url": "https://github.com/schemathesis/schemathesis",
@@ -228886,6 +229180,30 @@
       ]
     },
     {
+      "name": "Stremio Addons",
+      "genre": "link-asset",
+      "url": "https://stremio-addons.net/",
+      "pricing": "free",
+      "pricing_detail": "カタログの閲覧料金は明記されていない。サイト上には有料プロモーション枠や有料アドオンの掲載もある。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カタログ掲載アドオンごとに提供元や利用条件が異なる。個々のアドオンの安全性・配信権・動作状況は未確認。カタログの公開API・掲載データは個人・非商用利用向けで、APIデータを表示する場合はStremio Addonsへの帰属表示が必要。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xGky/status/2130424392119378289"
+      ],
+      "fetched_at": "2026-12-29T01:12:05.151696+00:00",
+      "path": "links/link-asset/stremio-addons.net-stremio-addons.md",
+      "summary": "Stremio向けコミュニティアドオンを探して内容を確認するカタログ。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "Stylized Water for Godot 4",
       "genre": "link-asset",
       "url": "https://tinylanterndev.itch.io/stylized-water",
@@ -232124,6 +232442,28 @@
       ],
       "fetched_at": "2026-11-10T03:00:43Z",
       "path": "articles/2026-10-22-jarvis11x-claude-duet.md",
+      "purposes": [
+        "inspiration"
+      ]
+    },
+    {
+      "name": "Claudeの暗号解析に関する利用ポリシーとサイバー保護の更新",
+      "genre": "link-inspiration",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "pricing": "unknown",
+      "pricing_detail": "告知ページに料金の記載なし。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130363183131140549"
+      ],
+      "fetched_at": "2026-12-29T00:00:00Z",
+      "path": "links/link-inspiration/claude.com-claude.md",
+      "summary": "Claudeの利用ポリシー更新と、広く使われている暗号を破る方法の開発を防ぐためのサイバー保護拡張について、Anthropicが告知している。",
       "purposes": [
         "inspiration"
       ]
@@ -236136,6 +236476,30 @@
       ]
     },
     {
+      "name": "Creality Wiki: Ender-3 V3 / V3 Plus エラーコード2529のトラブルシューティング",
+      "genre": "link-service",
+      "url": "https://wiki.creality.com/en/ender-series/3v3-3v3plus-2529",
+      "pricing": "free",
+      "pricing_detail": "公式Wikiの参照は無料。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象のプリンター機種と実際に表示されたエラーコードは投稿文から確認できないため、このページの手順が投稿者の停止事象に当てはまるかは不明。公式ページ本文は取得時に読み取れず、手順の詳細を確認できなかった。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/ymt3d/status/2137689795262632052"
+      ],
+      "fetched_at": "2026-12-29T00:00:00Z",
+      "path": "links/link-service/wiki.creality.com-creality-wiki-ender-3-v3-v3-plus-2529.md",
+      "summary": "Ender-3 V3 / Ender-3 V3 Plusでエラーコード2529が発生した場合の公式トラブルシューティング情報への案内。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Cua Driver",
       "genre": "link-service",
       "url": "https://cua.ai/docs/cua-driver",
@@ -239398,6 +239762,30 @@
       ]
     },
     {
+      "name": "wasmdroid",
+      "genre": "link-service",
+      "url": "https://wasmdroid.dev/",
+      "pricing": "free",
+      "pricing_detail": "公式ページおよびREADMEに利用料金の記載なし。公開サイトから利用可能。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEの現行記載では対応ブラウザはPCのChrome/Edge/Firefox/OperaとAndroid版Chromeで、iPhone/iPadは未対応。Androidに割り当てるメモリは通常2GB（Liteは1.5GB）、ブラウザタブ全体は約2.5～2.8GBが目安。READMEではリポジトリはMIT、unkernelの一部はGPL-2.0系、Androidイメージ内の各ソフトウェアはそれぞれのライセンスと区別されている。オンラインページ本文はJavaScript必須のため取得時に内容を読めず、記載内容は公式READMEに基づく。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2130432231915311528"
+      ],
+      "fetched_at": "2026-12-29T00:00:00Z",
+      "path": "links/link-service/wasmdroid.dev-wasmdroid.md",
+      "summary": "ブラウザ上でAndroid環境を起動し、アプリの試用やテストを行うサービス。公式READMEはアプリの導入、ログ・クラッシュ確認、adb/Android Studio接続を案内している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "「違法っぽいけど合法」30サイトまとめの検証メモ",
       "genre": "link-service",
       "url": "https://x.com/hey_Jessicaai/status/2118687676710998522",
@@ -239548,6 +239936,30 @@
       "summary": "VPN・プロキシ関連アプリや設定資料を探し、種類、対応プラットフォーム、コード状態、価格などで絞り込むためのディレクトリ。",
       "purposes": [
         "network"
+      ]
+    },
+    {
+      "name": "合众盘",
+      "genre": "link-service",
+      "url": "https://hezhongpan.com/",
+      "pricing": "unknown",
+      "pricing_detail": "公式サイト上で利用料金の記載を確認できず。",
+      "signup_required": "不明。公式サイトのトップページと「关于本站」では登録要否の明記を確認できず。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は無料・広告なし・ログイン不要と述べているが、確認した公式ページでは料金・広告表示・登録要否を明示する記載を確認できなかったため、これらの条件は未確認。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Manorgw/status/2130369065508057315"
+      ],
+      "fetched_at": "2026-12-29T01:06:40Z",
+      "path": "links/link-service/hezhongpan.com.md",
+      "summary": "夸克网盘の共有リソースや他の网盘资源站をまとめて探すためのナビゲーションサイト。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -249467,6 +249879,43 @@
         "mcp-server",
         "game",
         "hardware"
+      ]
+    },
+    {
+      "name": "BlenderXAlpha-3DGenSkill",
+      "genre": "mcp-server",
+      "url": "https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill",
+      "repo": "ig-shadow-walker/BlenderXAlpha-3DGenSkill",
+      "license": "MIT",
+      "stars": 35,
+      "language": "JavaScript",
+      "created": "2026-07-07",
+      "updated": "2026-07-21",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成・配置、費用見積もり、精錬機能などの効果はREADMEの説明に基づく作者の主張で、添付README内にデモはなく独立実測は未確認。READMEが参照するSKILL.mdの具体的手順本文は添付範囲にない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130384421836722347"
+      ],
+      "fetched_at": "2026-12-29T00:52:03.772763+00:00",
+      "path": "entries/mcp-server/ig-shadow-walker-blenderxalpha-3dgenskill.md",
+      "summary": "READMEによると、テキスト・画像・複数視点画像からの3D生成、既存ライブラリ素材の再利用、同一モデルの複製、Blenderプリミティブの利用、既存シーンを考慮した配置、任意のリグ・リトポロジー・UV展開・再テクスチャ・パーツ分割に対応する。Alpha3Dが既定で、TripoまたはMeshyも選択可能と説明されている",
+      "purposes": [
+        "mcp-server",
+        "3d-motion",
+        "assets",
+        "development"
       ]
     },
     {
@@ -277259,6 +277708,41 @@
       "summary": "対応サイトの動画から、配信元が提供する字幕や自動生成字幕をファイルに保存できる。--skip-download で動画本体の保存を省ける。",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "Awesome Go",
+      "genre": "other",
+      "url": "https://github.com/avelino/awesome-go",
+      "repo": "avelino/awesome-go",
+      "license": "MIT",
+      "stars": 202521,
+      "language": "Go",
+      "created": "2014-07-06",
+      "updated": "2026-12-28",
+      "forks": 13926,
+      "open_issues": 99,
+      "commits_30d": 89,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15858,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130365543286817054"
+      ],
+      "fetched_at": "2026-12-29T01:05:19.742502+00:00",
+      "path": "entries/other/avelino-awesome-go.md",
+      "summary": "Go向けのフレームワーク、ライブラリ、ソフトウェア、学習リソースをカテゴリ別に探せるキュレーションリスト。READMEでは、カテゴリを見て必要なツールを選び、コードベースに組み込む流れを案内している。",
+      "purposes": [
+        "development",
+        "learning"
       ]
     },
     {
@@ -367987,6 +368471,40 @@
       ]
     },
     {
+      "name": "Hollowmere",
+      "genre": "other",
+      "url": "https://github.com/robintrepte/hollowmere.tretu.de",
+      "repo": "robintrepte/hollowmere.tretu.de",
+      "stars": 6,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 110163,
+      "language": "GDScript",
+      "created": "2026-10-03",
+      "updated": "2026-11-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2130391974020776201"
+      ],
+      "fetched_at": "2026-12-29T00:50:51.789032+00:00",
+      "path": "entries/other/robintrepte-hollowmere.tretu.de.md",
+      "summary": "READMEによると、農場運営、106種のWildlingsの育成・繁殖・ターン制バトル、釣り、採掘、クエスト、オンライン協力プレイなどを備えるGodot製ゲーム。ブラウザー、Windows、macOS向けと記載されている。",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "IMPOSSIBLE",
       "genre": "other",
       "url": "https://github.com/Kodoque1/super-demo",
@@ -420995,6 +421513,40 @@
       ]
     },
     {
+      "name": "ComfyUI-MAGI2Wrapper",
+      "genre": "video-gen",
+      "url": "https://github.com/mesmerlord/ComfyUI-MAGI2Wrapper",
+      "repo": "mesmerlord/ComfyUI-MAGI2Wrapper",
+      "license": "unknown",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 142309,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはExperimental releaseと記載し、レンダーやレイヤーテストの完了を作者が報告しています。これらの結果は独立に確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/toyxyz3/status/2137674765813047696"
+      ],
+      "fetched_at": "2026-12-29T00:52:35.917175+00:00",
+      "path": "entries/video-gen/mesmerlord-comfyui-magi2wrapper.md",
+      "summary": "READMEによると、ComfyUIノードでMAGI-2を使い、テキストからの動画生成（T2V）と、入力画像を使う動画生成（I2V）を行えます。動画とステレオ音声を同時に生成すると説明されています。チェックポイント形式はINT4 ConvRot、NVFP4、W4A8 ConvRot、INT8 ConvRotで、テンプレ",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "su-card-to-video",
       "genre": "video-gen",
       "url": "https://github.com/doublesq97-ui/su-card-to-video",
@@ -421204,6 +421756,42 @@
       ]
     },
     {
+      "name": "MAGI-2-ComfyUI",
+      "genre": "video-gen",
+      "url": "https://github.com/alisson-anjos/MAGI-2-ComfyUI",
+      "repo": "alisson-anjos/MAGI-2-ComfyUI",
+      "license": "unknown",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 1092,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある速度・VRAM使用量・画質などの数値はリポジトリ作者の報告で、独立した実測としては確認していない。READMEでは32 GB以下のPC向けと説明する一方、作例に76.38 GiB VRAM使用の記載もあり、条件によって必要VRAMが異なる。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/toyxyz3/status/2137659435141169188"
+      ],
+      "fetched_at": "2026-12-29T00:52:59.147777+00:00",
+      "path": "entries/video-gen/alisson-anjos-magi-2-comfyui.md",
+      "summary": "MAGI-2の動画・音声生成をComfyUIのカスタムノードから実行する構成をREADMEで案内。モデル読み込み、テキストエンコード、画像・動画・音声の参照入力、サンプリング、動画・音声デコードのノードを含む。",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "media"
+      ]
+    },
+    {
       "name": "ChorusCut",
       "genre": "video-gen",
       "url": "https://github.com/drphero/ChorusCut",
@@ -421312,6 +421900,40 @@
       "purposes": [
         "video-gen",
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Omni-H3-AV",
+      "genre": "video-gen",
+      "url": "https://github.com/RedRoman/Omni-H3-AV",
+      "repo": "RedRoman/Omni-H3-AV",
+      "license": "MIT",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-08",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 183561,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの技術説明・ベンチマーク値は作者による記載で、独立検証は未実施。READMEにはMIT Licenseとあるが、モデル重みの利用条件は別途確認できていない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2130425436991570411"
+      ],
+      "fetched_at": "2026-12-29T01:19:14.473871+00:00",
+      "path": "entries/video-gen/redroman-omni-h3-av.md",
+      "summary": "READMEによると、動画の映像と音声をまとめて復元するリポジトリ。視覚経路で白バランスや文字・細部を扱い、音声経路で音声復元と音楽の保護を行う構成を説明している。長尺動画向けのPhaseLockストリーミング機構、CPUで実行できるチャンク計画・音楽ガード・safetensors検証のCLI例も掲載。性能値はREAD",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
