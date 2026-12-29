@@ -1,5 +1,5 @@
 {
-  "count": 14230,
+  "count": 14242,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35358,6 +35358,25 @@
       ]
     },
     {
+      "name": "Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.41763",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137866815560708164"
+      ],
+      "fetched_at": "2026-12-29T13:46:30.004361+00:00",
+      "path": "articles/2026-12-25-author-gate3r-confidence-gated-prior-selection-for-feed-forward-3d-reconstruction.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Gaussian Splat Lite 2.0 | スプラットをシェーダーで動かせるThree.js向け3DGSレンダラー",
       "genre": "3d-motion",
       "url": "https://3dnchu.com/archives/gaussian-splat-lite/",
@@ -55186,6 +55205,38 @@
       ]
     },
     {
+      "name": "msgboard",
+      "genre": "agent-framework",
+      "url": "https://github.com/huggingface/msgboard",
+      "repo": "huggingface/msgboard",
+      "stars": 693,
+      "forks": 56,
+      "open_issues": 24,
+      "size_kb": 110666,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 73,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137853572268314778"
+      ],
+      "fetched_at": "2026-12-29T14:26:59.652764+00:00",
+      "path": "entries/agent-framework/huggingface-msgboard.md",
+      "summary": "人とエージェントがチャンネル、スレッド、DMを共有し、メンションやファイルプレビュー、タスクへの回答を利用できる。HTTP APIとPythonクライアントに対応し、各ボードの/agentsにAPIガイドがある。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Claude AI Music Skills",
       "genre": "agent-framework",
       "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
@@ -58719,6 +58770,43 @@
       "purposes": [
         "agent-framework",
         "assets"
+      ]
+    },
+    {
+      "name": "SparkACEHarness",
+      "genre": "agent-framework",
+      "url": "https://github.com/XHToken/spark-ace-harness",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取得済みREADMEは途中で切れており、インストール手順と具体的な依存ソフト・バージョンは確認できない。入力・出力の対応言語と日本語対応も不明。クラウド連携時の料金や利用条件は確認できない。",
+      "repo": "XHToken/spark-ace-harness",
+      "stars": 226,
+      "forks": 13,
+      "open_issues": 6,
+      "size_kb": 4811,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137856688409784593"
+      ],
+      "fetched_at": "2026-12-29T14:25:48.264574+00:00",
+      "path": "entries/agent-framework/xhtoken-spark-ace-harness.md",
+      "summary": "1.7B級のローカルモデル向けエージェント実行基盤。READMEは文書・表計算・スライドなどの業務処理、GGUFまたはOpenAI互換エンドポイント、MCPとAgent Skillsへの対応を説明している。対象外のタスクをクラウドに渡す際には、同一ベースのローカルモデルによる情報秘匿ゲートを使う構成も紹介している。",
+      "purposes": [
+        "agent-framework",
+        "model-serving",
+        "documents",
+        "data"
       ]
     },
     {
@@ -101558,6 +101646,27 @@
       ]
     },
     {
+      "name": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41642",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137862491241611617"
+      ],
+      "fetched_at": "2026-12-29T14:13:58.024939+00:00",
+      "path": "articles/2026-12-25-author-large-scale-combinatorial-optimizations-using-reinforcement-learning-gpu-based-m.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "Last Lecture Series: “How to Win Without Crushing Your Soul” - Graham Weaver（Stanford GSB Class of 2026）",
       "genre": "article",
       "url": "https://www.youtube.com/watch?v=eQZO-MPpbJg",
@@ -113741,6 +113850,25 @@
       ]
     },
     {
+      "name": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41976",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137865385252733433"
+      ],
+      "fetched_at": "2026-12-29T13:51:26.395501+00:00",
+      "path": "articles/2026-12-25-author-real-time-computer-use-agents-with-asymmetric-self-play.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Real-Time Neural Materials with Block-Compressed Features",
       "genre": "article",
       "url": "https://gnader.github.io/publications/2024-neural-textures.html",
@@ -116885,6 +117013,26 @@
       ]
     },
     {
+      "name": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44020",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137866706580111610"
+      ],
+      "fetched_at": "2026-12-29T13:50:25.817760+00:00",
+      "path": "articles/2026-12-27-author-sim-to-real-distillation-and-adapter-scaling-for-autonomous-laboratory-agents.md",
+      "purposes": [
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "SingProbe Technical Report",
       "genre": "article",
       "url": "https://arxiv.org/abs/2608.30703",
@@ -118013,6 +118161,25 @@
       "path": "articles/2026-12-10-author-structure-based-prediction-of-kinase-signalling-across-evolution.md",
       "purposes": [
         "science"
+      ]
+    },
+    {
+      "name": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41723",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137863389053346233"
+      ],
+      "fetched_at": "2026-12-29T14:06:34.905532+00:00",
+      "path": "articles/2026-12-25-author-student-performance-improvement-in-the-single-variable-calculus-track-with-cours.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -124013,6 +124180,25 @@
       ]
     },
     {
+      "name": "When Can Recurrent Convolution Stop? Channelwise Error Bounds for Damped Fixed-Point Iteration",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.43969",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137862780770238839"
+      ],
+      "fetched_at": "2026-12-29T14:08:06.214380+00:00",
+      "path": "articles/2026-12-27-author-when-can-recurrent-convolution-stop-channelwise-error-bounds-for-damped-fixed-po.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.23428",
@@ -125858,6 +126044,28 @@
       "path": "articles/2026-12-21-author-cutroom-html-csv.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44293",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137867213981790710"
+      ],
+      "fetched_at": "2026-12-29T13:46:30.314458+00:00",
+      "path": "articles/2026-12-28-author-d3llm-v2-ultra-fast-agentic-diffusion-llm-via-reward-gating-and-online-distillat.md",
+      "purposes": [
+        "agent",
+        "training",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -196717,6 +196925,26 @@
       ]
     },
     {
+      "name": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.42150",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137864869349044228"
+      ],
+      "fetched_at": "2026-12-29T13:53:56.101633+00:00",
+      "path": "articles/2026-12-25-author-assessing-implicit-gender-and-racial-biases-towards-professions-in-large-languag.md",
+      "purposes": [
+        "eval",
+        "language"
+      ]
+    },
+    {
       "name": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.29692",
@@ -197131,6 +197359,27 @@
       ]
     },
     {
+      "name": "Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.42942",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文が示す関連リポジトリにはアクセスできず、READMEの内容と利用条件は確認できなかった。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137864625987223712"
+      ],
+      "fetched_at": "2026-12-29T14:01:07.179930+00:00",
+      "path": "articles/2026-12-26-author-convention-consistency-matters-reliable-answer-selection-in-financial-document-q.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "DeepRSI v1.1: Agentic Machine Learning Research Benchmark",
       "genre": "eval",
       "url": "https://artificialanalysis.ai/evaluations/deeprsi",
@@ -197234,6 +197483,28 @@
         "eval",
         "rag",
         "model-design"
+      ]
+    },
+    {
+      "name": "Does Confidence Track Knowledge? Disentangling Generation, Verification, and Metacognition under Controlled Pretraining Exposure",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.42613",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137865049670603224"
+      ],
+      "fetched_at": "2026-12-29T13:53:56.382606+00:00",
+      "path": "articles/2026-12-26-author-does-confidence-track-knowledge-disentangling-generation-verification-and-metaco.md",
+      "purposes": [
+        "eval",
+        "training",
+        "language",
+        "learning"
       ]
     },
     {
