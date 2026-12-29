@@ -1,5 +1,5 @@
 {
-  "count": 14098,
+  "count": 14113,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17806,6 +17806,43 @@
       "summary": "READMEはリアルタイム布料シミュレーションを紹介し、オンライン裁布デモと走行・風場デモを案内している。服装接入用の資料もリンクされている。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "GSS (GPU Style Sheets)",
+      "genre": "3d-motion",
+      "url": "https://github.com/LukyVj/GSS",
+      "repo": "LukyVj/GSS",
+      "license": "Apache-2.0",
+      "stars": 144,
+      "language": "TypeScript",
+      "created": "2026-09-29",
+      "updated": "2026-11-16",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 10907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはバージョン0.0.8のearly stageと説明し、構文が変更される可能性を記載。投稿者が述べる機能も含め、実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2130346669665304777"
+      ],
+      "fetched_at": "2026-12-29T01:34:10.855098+00:00",
+      "path": "entries/3d-motion/lukyvj-gss.md",
+      "summary": "@scene内に形状を宣言し、CSS風のセレクターでスタイルを指定して、単一のレイマーチングシェーダーへコンパイルする。READMEにはcube、sphere、torus、pathなどの形状、matte・metal・glass等のマテリアル、テクスチャ、キーフレーム、transition、スクロール駆動アニメーション、",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "web-ui",
+        "animation"
       ]
     },
     {
@@ -117832,6 +117869,27 @@
       ]
     },
     {
+      "name": "The Alignment Risks of AI Overconfidence about Consciousness",
+      "genre": "article",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/japp.70087",
+      "published": "2026-04-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の中心的なリスクは著者が提示する仮説的な失敗モードであり、実証された発生例やリスク比較ではない。著者自身も、このリスクが他のリスクを上回るとは主張していない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rootport/status/2130333483088424974"
+      ],
+      "fetched_at": "2026-12-29T01:37:41.665949+00:00",
+      "path": "articles/2026-04-24-author-the-alignment-risks-of-ai-overconfidence-about-consciousness.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The Big Sleep Theory: When to Sleep in the Era of AI?",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.38354v1",
@@ -141725,6 +141783,43 @@
       ]
     },
     {
+      "name": "anti-slop",
+      "genre": "coding-agent",
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "repo": "miqdadbadjuber/anti-slop",
+      "license": "MIT",
+      "stars": 12009,
+      "language": "Python",
+      "created": "2026-08-07",
+      "updated": "2026-12-28",
+      "forks": 800,
+      "open_issues": 1,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 10458,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの前後比較や効果の説明は作者による提示で、独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137511548037865937"
+      ],
+      "fetched_at": "2026-12-29T01:49:50.480963+00:00",
+      "path": "entries/coding-agent/miqdadbadjuber-anti-slop.md",
+      "summary": "AIコーディングエージェントがUI、Webページ、利用者向け文章、コードコメントを生成・編集・レビューする際に参照するルール集。READMEでは40のルールを3段階に分け、Liveliness Toolkit、PASS/FAILレポート、必要に応じて読み込む7つのスキルを含むと説明している。色・フォント・レイアウトを指",
+      "purposes": [
+        "coding-agent",
+        "assets",
+        "web-ui",
+        "web-tools"
+      ]
+    },
+    {
       "name": "GEO-SEO Claude Code Skill",
       "genre": "coding-agent",
       "url": "https://github.com/zubair-trabzada/geo-seo-claude",
@@ -143552,6 +143647,42 @@
         "coding-agent",
         "3d-motion",
         "game",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "Waza",
+      "genre": "coding-agent",
+      "url": "https://github.com/tw93/Waza",
+      "repo": "tw93/Waza",
+      "license": "MIT",
+      "stars": 7778,
+      "language": "Python",
+      "created": "2026-03-12",
+      "updated": "2026-12-27",
+      "forks": 441,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 6413,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137511548037865937"
+      ],
+      "fetched_at": "2026-12-29T01:49:51.295709+00:00",
+      "path": "entries/coding-agent/tw93-waza.md",
+      "summary": "READMEでは、/think（要件や設計の検討）、/ui（フロントエンドUI制作）、/check（変更のレビューと検証）、/hunt（不具合の原因調査）、/write（文章の編集）、/learn（調査ワークフロー）、/read（URLやPDFの要約・整形）、/health（エージェント環境の監査）の8スキルを案内して",
+      "purposes": [
+        "coding-agent",
+        "documents",
         "web-ui"
       ]
     },
@@ -148438,6 +148569,41 @@
         "coding-agent",
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Lusor",
+      "genre": "coding-agent",
+      "url": "https://github.com/lusor-ai/lusor",
+      "repo": "lusor-ai/lusor",
+      "license": "MIT",
+      "stars": 2619,
+      "language": "TypeScript",
+      "created": "2026-10-01",
+      "updated": "2026-12-28",
+      "forks": 400,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15446,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにあるAndroidWorldのスコアと実行時間・モデル費用は、2026年11月9日の本番Lusorビルドの結果であり、このリポジトリのオープンソースCLIやローカルランナーのベンチマークではない。Cloud Phonesは1台月40ドルで、Lusorアカウントとプランが必要。ローカルiPhone CLIにはMacとXcodeが必要。実機での独立検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137707696862167046"
+      ],
+      "fetched_at": "2026-12-29T01:20:06.976507+00:00",
+      "path": "entries/coding-agent/lusor-ai-lusor.md",
+      "summary": "READMEによると、Lusorは実機のiOS・Androidアプリを、対応するAIエージェント、@lusor/sdk、npx lusor-aiから操作する。既知の操作フローはphone.*スクリプトで実行し、画面が変化した場合はAIエージェントに処理を引き継げるとしている。AndroidではChromeにPlaywr",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -165060,6 +165226,41 @@
       "summary": "Pi coding agent向けの拡張、スキル、スクリプトを収録。READMEでは、モデル別の圧縮しきい値、セッションの分岐や移動、セッション内容のMarkdown出力、MCPツールの呼び出しごとの承認、モデル切り替えの通知などを紹介している。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "jev-lint",
+      "genre": "coding-agent",
+      "url": "https://github.com/mizchi/jev-lint",
+      "repo": "mizchi/jev-lint",
+      "license": "MIT",
+      "stars": 147,
+      "language": "TypeScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-16",
+      "forks": 8,
+      "open_issues": 5,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 59,
+      "size_kb": 6291,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明や評価結果は作者による記述。独立した実用性・再現性の確認は未実施。モデル判定時は対象コードがAPIへ送信される。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137541824734503287"
+      ],
+      "fetched_at": "2026-12-29T01:47:52.516744+00:00",
+      "path": "entries/coding-agent/mizchi-jev-lint.md",
+      "summary": "ast-grepのマッチャーで対象箇所を選び、Jevなどのモデルに自然言語のルールを質問して確率付きで判定する。READMEでは、名前と実体、コメントとコード、テストの主張と挙動などの矛盾を検査する用途を説明している。コンパイラや型チェッカーが判断する問題や、特定APIの知識が必要な欠陥は対象外としている。",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -190349,6 +190550,40 @@
       "purposes": [
         "eval",
         "training"
+      ]
+    },
+    {
+      "name": "imajev",
+      "genre": "eval",
+      "url": "https://github.com/mohit67890/imajev",
+      "repo": "mohit67890/imajev",
+      "license": "Apache-2.0",
+      "stars": 449,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-10-10",
+      "forks": 50,
+      "open_issues": 50,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 20230,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク順位・スコアはREADMEに記載された作者の報告で、独立した再測定はしていない。README本文は提示範囲の途中で切れているため、依存関係、実行条件、ライセンス詳細はREADME記載範囲から確認できない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137541824734503287"
+      ],
+      "fetched_at": "2026-12-29T01:48:12.501903+00:00",
+      "path": "entries/eval/mohit67890-imajev.md",
+      "summary": "READMEでは、2B・4B・9Bのモデルが、画像・記録・文章を入力として、利用者が定義した選択肢ごとの確率と「判断できない」回答を返すと説明されている。質問形式はREADMEにある例ではchoiceとnoul。READMEの作者は、確信がある場合にシステムが処理し、それ以外を人に回す用途を掲げている。",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -259697,6 +259932,42 @@
       ]
     },
     {
+      "name": "SonicDecision",
+      "genre": "model-serving",
+      "url": "https://github.com/agentex-ai/SonicDecision",
+      "repo": "agentex-ai/SonicDecision",
+      "license": "unknown",
+      "stars": 483,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-28",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 4107,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・精度・ベンチマーク結果は作者側の報告で、独立実測は未確認。READMEの提供範囲に実行手順・依存関係・対応OSの記載が確認できないため、再現条件は不明。READMEにはApache 2.0のバッジがある一方、GitHub APIのライセンス判定はunknownで、ライセンス本文は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137541824734503287"
+      ],
+      "fetched_at": "2026-12-29T01:47:46.428966+00:00",
+      "path": "entries/model-serving/agentex-ai-sonicdecision.md",
+      "summary": "READMEによると、Nano／Pro／Ultraの3段階の意思決定ルーティングモデルと、System-2へのエスカレーション構成を提供する。候補選択肢ごとの確率を出力し、作者は自前環境での実行、複数言語SDK、画像・動画関連機能も説明している。README記載の精度・速度は作者側のベンチマーク報告であり、独立検証は未",
+      "purposes": [
+        "model-serving",
+        "eval",
+        "development"
+      ]
+    },
+    {
       "name": "Jeeves",
       "genre": "model-serving",
       "url": "https://github.com/PostHog/jeeves",
@@ -261496,6 +261767,42 @@
       "summary": "GLM-5.3-Flash（zai-org/GLM-5.3-Flash、MIT）を、DGX Spark 2台で動かすための配備レシピ。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "ippon",
+      "genre": "model-serving",
+      "url": "https://github.com/sqwishai/ippon",
+      "repo": "sqwishai/ippon",
+      "license": "Apache-2.0",
+      "stars": 163,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-28",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 76157,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・メモリ・ベンチマーク値はREADMEに記載された作者の測定主張で、独立検証は確認していない。モデルごとの利用条件は各モデルのライセンスに従う。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137541824734503287"
+      ],
+      "fetched_at": "2026-12-29T01:47:46.531371+00:00",
+      "path": "entries/model-serving/sqwishai-ippon.md",
+      "summary": "READMEによると、Apple silicon搭載Mac上で意思決定モデルをローカル実行し、テキスト・画像・音声・動画を扱える。Claude Code、Codex、Cursor、OpenCode、Pi、Hermesとの連携と、他のエージェント向けMCPサーバーを案内している。速度・メモリ効率や確率出力の忠実性に関する",
+      "purposes": [
+        "model-serving",
+        "coding-agent",
+        "mcp-server"
       ]
     },
     {
@@ -342990,6 +343297,41 @@
       ]
     },
     {
+      "name": "PhantomCtx",
+      "genre": "other",
+      "url": "https://github.com/r3xmax/PhantomCtx",
+      "repo": "r3xmax/PhantomCtx",
+      "license": "Apache-2.0",
+      "stars": 484,
+      "language": "C",
+      "created": "2026-06-16",
+      "updated": "2026-06-17",
+      "forks": 114,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 445,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEに、署名済み実行ファイルを使ったActivation Context hijacking、リモートプロセスへのDLLロード、EDR監視ルールの回避を目的とする記述があります。 READMEはEDR回避を目的とするプロセスへのDLLロード手法を説明しています。Elastic等の検知回避に関する記述は作者の報告で、独立検証済みではありません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130337860137988454"
+      ],
+      "fetched_at": "2026-12-29T01:35:31.830374+00:00",
+      "path": "entries/other/r3xmax-phantomctx.md",
+      "summary": "READMEによると、Activation ContextのDLLリダイレクト情報を調べるrecon、ディスク上の実行ファイルを対象とするspawn、実行中プロセスを対象とするruntimeの各モードを備えます。作者は、Activation Contextのメモリ領域を同じアドレスに読み取り専用で再マップする手法を説明",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Dojo",
       "genre": "other",
       "url": "https://github.com/dojoengine/dojo",
@@ -361966,6 +362308,43 @@
       ]
     },
     {
+      "name": "Scuro",
+      "genre": "other",
+      "url": "https://github.com/frizzoot/Scuro",
+      "repo": "frizzoot/Scuro",
+      "license": "Apache-2.0",
+      "stars": 35,
+      "language": "Go",
+      "created": "2026-12-26",
+      "updated": "2026-12-29",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 63,
+      "size_kb": 3358,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・セキュリティ説明は作者による説明で、独立した動作検証は未確認です。READMEでは本リリースをalphaとし、CPU VMはWindows 11/WSL2および64-bit ARM Linuxでexperimentalとしています。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137704406439088299"
+      ],
+      "fetched_at": "2026-12-29T01:27:09.632742+00:00",
+      "path": "entries/other/frizzoot-scuro.md",
+      "summary": "READMEによると、ScuroはLinux向けのmicroVM管理エンジンで、CLIとターミナルダッシュボードを備えます。VM管理、ポリシールーター、認証情報管理、暗号化ストレージ、イメージ・カーネル管理、MCPサーバーなどを含むと説明されています。保存したDebian VMの再開、タスク用の一時VM、VM間接続、プ",
+      "purposes": [
+        "mcp-server",
+        "security",
+        "data",
+        "system"
+      ]
+    },
+    {
       "name": "WholeBoard",
       "genre": "other",
       "url": "https://github.com/DingoOz/WholeBoard",
@@ -375012,6 +375391,32 @@
       ]
     },
     {
+      "name": "Hy4.1-flash GSQ-RCO GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+      "license": "other",
+      "downloads": 186545,
+      "likes": 108,
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2137686245530591579"
+      ],
+      "fetched_at": "2026-12-29T01:33:08Z",
+      "path": "models/other/ista-daslab-hy4.1-flash-gsq-rco-gguf.md",
+      "summary": "Hy4.1-flashをGSQとRCOで非均一量子化したGGUF形式の4ビルド（IQ2_XXS、IQ2_S、Q2_K_XL、Q3_K_S）を提供する。モデルカードでは画像入力対応の220BパラメータMoEモデルとして説明されている。",
+      "purposes": [
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "Hy4.1-flash-Unbound-v1.0",
       "genre": "other",
       "url": "https://huggingface.co/nokeepai/Hy4.1-flash-Unbound-v1.0",
@@ -385890,6 +386295,41 @@
       ]
     },
     {
+      "name": "better-prompt",
+      "genre": "prompt-design",
+      "url": "https://github.com/giuliocsr/better-prompt",
+      "repo": "giuliocsr/better-prompt",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Shell",
+      "created": "2026-12-04",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 66,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・ベンチマーク結果は作者の説明で、独立検証は未確認です。README自身も、報告された集計差はセッション間のばらつきの範囲内と説明しています。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/CY160909/status/2130332704604405894"
+      ],
+      "fetched_at": "2026-12-29T01:41:48.378133+00:00",
+      "path": "entries/prompt-design/giuliocsr-better-prompt.md",
+      "summary": "READMEによると、短い依頼を制約・成功条件・対象外範囲・検証方法を含むタスク仕様に整え、その仕様に沿って実行し、各条件の根拠と未達項目を報告します。ユーザーの元の要件を制約台帳に残す設計も説明されています。",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
       "name": "PromptMaker",
       "genre": "prompt-design",
       "url": "https://github.com/Kisahime/promptmaker",
@@ -390687,6 +391127,42 @@
       "purposes": [
         "rag",
         "language"
+      ]
+    },
+    {
+      "name": "LLM Zoomcamp",
+      "genre": "rag",
+      "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+      "repo": "DataTalksClub/llm-zoomcamp",
+      "license": "unknown",
+      "stars": 8008,
+      "language": "Jupyter Notebook",
+      "created": "2024-03-26",
+      "updated": "2026-12-27",
+      "forks": 1487,
+      "open_issues": 18,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 151535,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはリポジトリのライセンスを明記していないため、コードや教材の利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125669600217981170"
+      ],
+      "fetched_at": "2026-12-29T01:25:28.301041+00:00",
+      "path": "entries/rag/datatalksclub-llm-zoomcamp.md",
+      "summary": "READMEでは、RAG、ベクトル検索、埋め込み、AIエージェント、function calling、評価、監視、ハイブリッド検索、rerankingを学ぶコースと説明されている。シラバスには、キーワード検索を使うRAGパイプライン、function callingによるエージェント化、埋め込みによる意味検索、Kest",
+      "purposes": [
+        "rag",
+        "language",
+        "agent"
       ]
     },
     {
@@ -430121,6 +430597,27 @@
       ],
       "fetched_at": "2026-12-29T00:45:20.168997+00:00",
       "path": "articles/2026-12-08-author-ai-167-anyflow-2.0-16gb-turbo-8step-40-2-seed.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "生成AI研究室(168) 番宣をAnyFlow 2.0で作り直した——クリスマス特別編 第2版、24秒",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/09/genai-lab-168-running-woman-series-christmas-promo-v2-anyflow-2-0-4-step-24s-three-8s-cuts-empty-white-start-short-positive-prompt-exit-yuka-yui-voices-separated-vs-turbo-10-step-version-rtx-5060-ti-d/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Turbo版との品質比較は同一条件の対照実験ではなく、仕草・声の棲み分け・台詞再現の評価は作者本人の評価。記事によると当該動画はAnyFlow 2.0のbasis headが適用されない状態で生成されており、公式PRも修正前の実装でbasis headが適用されなかったと説明している。記事の設定を再現した場合、修正前後で出力条件が異なる可能性がある。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130331716598526046"
+      ],
+      "fetched_at": "2026-12-29T01:45:05.776957+00:00",
+      "path": "articles/2026-12-09-author-ai-168-anyflow-2.0-2-24.md",
       "purposes": [
         "video-gen"
       ]
