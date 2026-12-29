@@ -2,13 +2,13 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14149 件 — リポジトリ 8863, リンク集 456, 記事 3844, モデル 963, プロンプト 23 / ⚑ 要確認 12273 件
+収録 14156 件 — リポジトリ 8867, リンク集 458, 記事 3844, モデル 964, プロンプト 23 / ⚑ 要確認 12280 件
 
-## リポジトリ（8863）
+## リポジトリ（8867）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### コーディングエージェント（1788）
+### コーディングエージェント（1789）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -857,6 +857,7 @@
 | [PI Dashboard](entries/coding-agent/blackbelttechnology-pi-agent-dashboard.md) ⚑ | 371 | 59 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-29 | MIT |
 | [Pi-Harness](entries/coding-agent/wangmiaozero-pi-harness.md) ⚑ | 370 | 36 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-29 | AGPL-3.0 |
 | [DSH Android](entries/coding-agent/zseven-w-dsh-android.md) ⚑ | 365 | 37 | 月次 | 2 | 2026-11-10 | 2026-11-22 | 2026-12-29 | MIT |
+| [oil-cover](entries/coding-agent/oil-oil-oil-cover.md) ⚑ | 364 | 43 | 月次 | 1 | 2026-12-11 | 2026-12-29 | 2026-12-29 | unknown |
 | [Motion Video Director](entries/coding-agent/mattypark-motion-graphics-skill.md) ⚑ | 363 | 74 | 月次 | 0 | 2026-10-08 | 2026-12-26 | 2026-12-29 | unknown |
 | [dotta-experiments](entries/coding-agent/aimrdy-dotta-experiments.md) ⚑ | 361 | 16 | 月次 | 3 | 2026-12-24 | 2026-12-27 | 2026-12-29 | MIT |
 | [Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线](entries/coding-agent/xiaomoboy-pi-bluebook.md) ⚑ | 359 | 24 | 週次 | 5 | 2026-12-19 | 2026-12-22 | 2026-12-29 | MIT |
@@ -1801,7 +1802,7 @@
 | [OpenMontage](entries/video-gen/viganr-openmontage.md) ⚑ | 6 | 0 | 停滞 | 0 | 2026-04-13 | 2026-12-16 | 2026-12-29 | AGPL-3.0 |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-29 | MIT |
 
-### 3D・モーション（1575）
+### 3D・モーション（1576）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2464,6 +2465,7 @@
 | [ComfyUI Blender Toolbox](entries/3d-motion/geekatplaystudio-comfyui_blender_toolbox.md) ⚑ | 39 | 2 | 停滞 | 0 | 2026-09-24 | 2026-12-25 | 2026-12-29 | MIT |
 | [Plan4D](entries/3d-motion/amap-ml-plan4d.md) ⚑ | 39 | 2 | 月次 | 0 | 2026-11-24 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
 | [VIZOR Hermes Suite](entries/3d-motion/sjq148632-ai-vizor-hermes-suite.md) ⚑ | 39 | 7 | 週次 | 4 | 2026-12-12 | 2026-12-25 | 2026-12-29 | MIT |
+| [WildAnySplat](entries/3d-motion/wildanysplat-wildanysplat.md) ⚑ | 39 | 1 | 月次 | 0 | 2026-11-01 | 2026-12-29 | 2026-12-29 | unknown |
 | [animated-asset-skill](entries/3d-motion/rehan-remade-animated-asset-skill.md) ⚑ | 39 | 6 | 停滞 | 0 | 2026-09-18 | 2026-12-26 | 2026-12-29 | MIT |
 | [Blender Puffy Icons](entries/3d-motion/bagaspng-blender-puffy-icons-skill.md) ⚑ | 38 | 3 | 週次 | 10 | 2026-12-21 | 2026-12-26 | 2026-12-29 | MIT |
 | [Greenware](entries/3d-motion/instruktlabs-greenware.md) ⚑ | 38 | 8 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-29 | Apache-2.0 |
@@ -6884,7 +6886,7 @@
 | [Pepe-School-Land Video to Grease Pencil](entries/video-gen/pepeschoolland-video-to-grease-pencil.md) ⚑ | 5 | 0 | 週次 | 16 | 2026-12-20 | 2026-12-23 | 2026-12-29 | GPL-3.0 |
 | [Spritix Showcase](entries/video-gen/xer97-spritix-showcase.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-06 | 2026-12-26 | 2026-12-29 | unknown |
 
-### 動画生成・編集（706）
+### 動画生成・編集（708）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -6909,6 +6911,7 @@
 | [Gaussian Turntable · 圣诞肖像](entries/3d-motion/arekejoker-gaussian-turntable.md) ⚑ | 51 | 8 | 月次 | 3 | 2026-12-25 | 2026-12-28 | 2026-12-29 | unknown |
 | [WonderPlay](entries/3d-motion/kyleleey-wonderplay.md) ⚑ | 40 | 1 | 停滞 | 0 | 2026-03-03 | 2026-12-27 | 2026-12-29 | unknown |
 | [Plan4D](entries/3d-motion/amap-ml-plan4d.md) ⚑ | 39 | 2 | 月次 | 0 | 2026-11-24 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
+| [WildAnySplat](entries/3d-motion/wildanysplat-wildanysplat.md) ⚑ | 39 | 1 | 月次 | 0 | 2026-11-01 | 2026-12-29 | 2026-12-29 | unknown |
 | [World2Code](entries/3d-motion/westlake-agi-lab-world2code.md) ⚑ | 37 | 1 | 月次 | 1 | 2026-12-25 | 2026-12-28 | 2026-12-29 | unknown |
 | [Generate, Track, Match (GTM)](entries/3d-motion/royvelich-gtm.md) ⚑ | 25 | 1 | 週次 | 17 | 2026-12-04 | 2026-12-27 | 2026-12-29 | unknown |
 | [LAGOON](entries/3d-motion/reef3d-lagoon.md) ⚑ | 17 | 3 | 毎日 | 66 | 2026-12-23 | 2026-12-23 | 2026-12-29 | GPL-3.0 |
@@ -7417,6 +7420,7 @@
 | [VFX.LAB](entries/video-gen/spellbound-labs-vfx.lab.md) ⚑ | 81 | 15 | 月次 | 2 | 2026-11-24 | 2026-11-30 | 2026-12-29 | MIT |
 | [Clapboard](entries/video-gen/ratneshjha-clapboard.md) ⚑ | 80 | 13 | 毎日 | 43 | 2026-12-25 | 2026-12-26 | 2026-12-29 | MIT |
 | [MiniMax H3 Accelerator for ComfyUI](entries/video-gen/skolastick-comfyui-minimaxh3-accelerator.md) | 80 | 9 | 週次 | 5 | 2026-12-16 | 2026-12-24 | 2026-12-29 | MIT |
+| [Motion Starter Kit](entries/video-gen/motalim-ai-motion-starter-kit.md) ⚑ | 80 | 32 | 月次 | 0 | 2026-10-17 | 2026-12-29 | 2026-12-29 | MIT |
 | [Stickman Studio](entries/video-gen/atharv01h-stickman-studio.md) ⚑ | 79 | 18 | 毎日 | 21 | 2026-12-22 | 2026-12-24 | 2026-12-29 | MIT |
 | [H3-tela Studio](entries/video-gen/fx-feihou-h3-tela-studio.md) ⚑ | 77 | 14 | 週次 | 17 | 2026-12-20 | 2026-12-22 | 2026-12-29 | unknown |
 | [H3 AutoVideo Skillpack](entries/video-gen/loverain1997-h3-autovideo-skillpack.md) ⚑ | 75 | 7 | 毎日 | 100+ | 2026-12-09 | 2026-12-09 | 2026-12-29 | unknown |
@@ -7595,7 +7599,7 @@
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-29 | unknown |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-29 | MIT |
 
-### ソフトウェア開発・テスト（672）
+### ソフトウェア開発・テスト（673）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -8163,6 +8167,7 @@
 | [Resium](entries/other/reearth-resium.md) ⚑ | 896 | 139 | 週次 | 5 | 2026-12-23 | 2026-12-28 | 2026-12-29 | MIT |
 | [DDNet](entries/other/ddnet-ddnet.md) ⚑ | 874 | 771 | 毎日 | 100+ | 2026-12-16 | 2026-12-17 | 2026-12-29 | unknown |
 | [vintageJS](entries/other/rendro-vintagejs.md) ⚑ | 845 | 111 | 週次 | 6 | 2026-11-07 | 2026-12-06 | 2026-12-29 | MIT |
+| [pyCapCut](entries/other/guanyixuan-pycapcut.md) ⚑ | 821 | 118 | 月次 | 0 | 2026-10-16 | 2026-12-29 | 2026-12-29 | unknown |
 | [Rubber Band Library](entries/other/breakfastquay-rubberband.md) ⚑ | 819 | 134 | 停滞 | 0 | 2025-03-03 | 2026-11-30 | 2026-12-29 | GPL-2.0 |
 | [awesome-esp32](entries/other/s0lness-awesome-esp32.md) ⚑ | 811 | 167 | 週次 | 10 | 2026-12-25 | 2026-12-27 | 2026-12-29 | CC0-1.0 |
 | [frax](entries/other/stanfordasl-frax.md) ⚑ | 785 | 55 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-29 | MIT |
@@ -8272,7 +8277,7 @@
 | [Paper Theatre（纸上剧场）](entries/video-gen/limin112-paperx.md) ⚑ | 410 | 71 | 週次 | 4 | 2026-12-05 | 2026-12-28 | 2026-12-29 | unknown |
 | [Muse Video](entries/video-gen/luojiangyong-muse-video-skill.md) ⚑ | 149 | 29 | 月次 | 0 | 2026-09-30 | 2026-11-23 | 2026-12-29 | MIT |
 
-### アニメーション・映像合成（593）
+### アニメーション・映像合成（595）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -8707,6 +8712,7 @@
 | [小马错题本 (PonyNote)](entries/other/margrop-wrong-notebook.md) | 1,008 | 216 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-29 | MIT |
 | [Wick Editor](entries/other/wicklets-wick-editor.md) ⚑ | 862 | 192 | 停滞 | 0 | 2023-03-06 | 2026-12-12 | 2026-12-29 | GPL-3.0 |
 | [Bforartists](entries/other/bforartists-bforartists.md) ⚑ | 839 | 96 | 毎日 | 100+ | 2026-12-25 | 2026-12-26 | 2026-12-29 | unknown |
+| [pyCapCut](entries/other/guanyixuan-pycapcut.md) ⚑ | 821 | 118 | 月次 | 0 | 2026-10-16 | 2026-12-29 | 2026-12-29 | unknown |
 | [Open RV](entries/other/academysoftwarefoundation-openrv.md) ⚑ | 800 | 262 | 毎日 | 34 | 2026-11-27 | 2026-11-30 | 2026-12-29 | unknown |
 | [Maya Workflow Kit for Blender](entries/other/5hyuns-maya-workflow-kit-for-blender.md) ⚑ | 747 | 69 | 毎日 | 100+ | 2026-12-21 | 2026-12-25 | 2026-12-29 | GPL-3.0 |
 | [SplitType](entries/other/lukepeavey-splittype.md) ⚑ | 739 | 45 | 停滞 | 0 | 2023-12-03 | 2026-12-21 | 2026-12-29 | unknown |
@@ -8853,6 +8859,7 @@
 | [Claude Code Video Toolkit](entries/video-gen/wilwaldon-claude-code-video-toolkit.md) ⚑ | 110 | 17 | 停滞 | 0 | 2026-02-26 | 2026-11-10 | 2026-12-29 | unknown |
 | [H3Anim for ComfyUI](entries/video-gen/ercelcan-comfyui-h3anim.md) | 102 | 9 | 週次 | 5 | 2026-11-29 | 2026-12-01 | 2026-12-29 | Apache-2.0 |
 | [VFX.LAB](entries/video-gen/spellbound-labs-vfx.lab.md) ⚑ | 81 | 15 | 月次 | 2 | 2026-11-24 | 2026-11-30 | 2026-12-29 | MIT |
+| [Motion Starter Kit](entries/video-gen/motalim-ai-motion-starter-kit.md) ⚑ | 80 | 32 | 月次 | 0 | 2026-10-17 | 2026-12-29 | 2026-12-29 | MIT |
 | [Stickman Studio](entries/video-gen/atharv01h-stickman-studio.md) ⚑ | 79 | 18 | 毎日 | 21 | 2026-12-22 | 2026-12-24 | 2026-12-29 | MIT |
 | [ComfyUI-ReaVideoBreakdown](entries/video-gen/benjiyaya-comfyui-reavideobreakdown.md) ⚑ | 73 | 4 | 週次 | 4 | 2026-11-22 | 2026-11-23 | 2026-12-29 | MIT |
 | [ReFrameVideo](entries/video-gen/voideclipseai-reframevideo.md) ⚑ | 47 | 5 | 毎日 | 29 | 2026-12-28 | 2026-12-28 | 2026-12-29 | AGPL-3.0 |
@@ -13877,7 +13884,7 @@
 | [LocAvatar](entries/video-gen/locraftapp-locavatar.md) ⚑ | 198 | 41 | 毎日 | 62 | 2026-12-14 | 2026-12-14 | 2026-12-29 | unknown |
 | [mmh3](entries/video-gen/mmh3-org-mmh3.md) ⚑ | 56 | 20 | 毎日 | 34 | 2026-11-22 | 2026-12-06 | 2026-12-29 | MIT |
 
-### メディア再生・変換（275）
+### メディア再生・変換（276）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -14020,6 +14027,7 @@
 | [VidStab](entries/other/georgmartius-vid.stab.md) ⚑ | 996 | 126 | 停滞 | 0 | 2026-08-14 | 2026-11-16 | 2026-12-29 | unknown |
 | [Cueaxis](entries/other/blue-b-cueaxis.md) ⚑ | 890 | 73 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-29 | GPL-3.0 |
 | [Theta](entries/other/weightspacelabs-theta.md) ⚑ | 844 | 90 | 週次 | 15 | 2026-12-18 | 2026-12-28 | 2026-12-29 | MIT |
+| [pyCapCut](entries/other/guanyixuan-pycapcut.md) ⚑ | 821 | 118 | 月次 | 0 | 2026-10-16 | 2026-12-29 | 2026-12-29 | unknown |
 | [FLAME](entries/other/marcoarment-flame.md) ⚑ | 816 | 24 | 毎日 | 31 | 2026-12-20 | 2026-12-21 | 2026-12-29 | unknown |
 | [拉片笔记（Lapian Notes）](entries/other/bkingfilm-lapian-notes.md) ⚑ | 798 | 74 | 週次 | 7 | 2026-10-26 | 2026-11-16 | 2026-12-29 | MIT |
 | [Tomoru](entries/other/acane0320-tomoru.md) ⚑ | 724 | 42 | 毎日 | 94 | 2026-12-26 | 2026-12-27 | 2026-12-29 | GPL-3.0 |
@@ -17806,7 +17814,7 @@
 - **[院内掲示を日英にする画像入力プロンプト](prompts/prompt-design/2386af6a-9c25a189bf.md)**  公開用の院内掲示を画像から文字起こしし、短い英訳の下書きを作成する
   - 公開用の院内掲示を画像から文字起こしし、短い英訳の下書きを作る。
 
-## リンク集（456）
+## リンク集（458）
 
 ### 用途未判定（106）
 
@@ -18744,12 +18752,14 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-### 画像生成・編集（20）
+### 画像生成・編集（21）
 
 - **[AI Manga Creative Suite / AIまんが制作エコシステム](links/article/note.com-ai-manga-creative-suite-ai.md)** ⚑  freemium
   - 漫画・ストーリー制作から、翻訳、画像編集、動画・音楽・ナレーション制作までを扱うアプリやComfyUIワークフローの総合案内。
 - **[Clipdrop](links/image-gen/https-clipdrop.co.md)** ⚑  @hey_Jessicaai
   - 背景除去・画像修復・アップスケール等を提供するClipdrop。
+- **[Ideogram](links/image-gen/ideogram.ai-ideogram.md)** ⚑  freemium
+  - 指定した文字を含む画像を生成するサービス。
 - **[Krea](links/image-gen/https-www.krea.ai.md)** ⚑  @hey_Jessicaai
   - 画像の実時間生成、LoRA学習、ノード型編集を案内するKrea。
 - **[Magnific](links/image-gen/https-www.magnific.com.md)** ⚑  @hey_Jessicaai
@@ -18786,6 +18796,49 @@
   - 画像編集・ベクター・動画・PDF・DTP・3Dテクスチャ・DAW・CAD・表計算など、商用クリエイティブソフト相当の機能をRust製ネイティブアプリとして無料・オープンソースで提供するスイート。
 - **[Higgsfield](links/video-gen/higgsfield.ai-higgsfield.md)** ⚑  freemium / Higgsfield Inc.
   - 複数の画像・動画生成モデルを1つのアカウントとクレジットで使えるクリエイティブ基盤。公式は「AI-native creative suite」とうたい、自社モデル（Soul、Genjutsu、DoP など）と外部モデル（Seedance、Kling、Veo、Wan、Nano Banana など）を同じ画面に並べている。
+
+### 動画生成・編集（20）
+
+- **[4DAnyone](links/3d-motion/4danyone.github.io-4danyone.md)** ⚑  free / 4DAnyone authors（Zhejiang University / Ant Group、コードは ant-research 名義）
+  - スマートフォンなどで撮った1本の手持ち動画から、カメラ内部・外部パラメータや撮影リグなしで多視点動画を生成し、そのまま 4D Gaussian Splatting (4DGS) の再構成に渡せるようにする研究プロジェクト（SIGGRAPH Asia 2026、Zhejiang University / Ant Grou
+- **[SHOT OF THE DEAD — ブラウザ3Dプリビズ](links/3d-motion/shotofthedead.com-shot-of-the-dead.md)** ⚑  freemium / SHOT OF THE DEAD — ブラウザ3Dプリビズ
+  - 最終動画を生成する前に、3D上で人物・小物・レンズ・カメラ移動とカット構成を設計する。
+- **[24fps Agent Skills](links/link-asset/24fps.dev-24fps-agent-skills.md)** ⚑
+  - 動画制作やモーショングラフィックスに使うAgent Skillを一覧から探し、掲載された配布元や導入手順へ進むためのカタログ。
+- **[ALTER](links/link-asset/scenario.com-alter.md)** ⚑
+  - Scenarioの動画編集向けエージェントスキル「ALTER」と、そのワークフローを紹介するページ。
+- **[Edmond キャラクター三面図（AIペルソナ用ターンアラウンド）](links/link-asset/x.com-edmond-ai.md)** ⚑  free / @Y0urDumble
+  - AIで作った人物を毎回同じ見た目でショート動画に出すための、参照画像（キャラクターシート）の実例。1枚の中に全身の向きと顔の寄りを揃えてあり、画像生成・動画生成モデルに「この人物」を渡すときの入力として使う。
+- **[Opus Edit Machine](links/link-inspiration/opus-edit-machine.vercel.app-opus-edit-machine.md)** ⚑  free / Dumble (@Y0urDumble)
+  - 「40分の生素材が58秒の縦動画になるまで」を、8つの工程（station）に分解して体感するためのブラウザ教材。実際に動画を編集するツールではなく、各工程で何を判断しているか・どこを間違えやすいかを3Dデスク上で再現する。制作者は映像編集者・モーションデザイナーで、AI 編集パイプラインの工程分解を示す目的で作られて
+- **[FLUX Agent](links/link-service/flux.bfl.ai-flux-agent.md)** ⚑
+  - 画像・動画制作のブリーフを計画し、生成結果を確認しながら制作するFLUX Agentの案内ページ。ベータ版で、公式ページは新規利用者を順次受け入れるとしている。
+- **[Google Flow](links/link-service/flow.google.com-google-flow.md)** ⚑  freemium
+  - Googleの生成AIを使って動画を作成・編集するサービス。
+- **[MakeNSFW](links/link-service/makensfw.com-makensfw.md)**  free
+  - プロンプトから成人向けAI画像・動画を生成するWebサービス。
+- **[Muapi HappyWan API](links/link-service/muapi.ai-muapi-happywan-api.md)** ⚑  paid
+  - Muapi上でHappyWan動画生成APIを利用するためのサービス案内。
+- **[Higgsfield MCP](links/mcp-server/higgsfield.ai-higgsfield-mcp.md)** ⚑  freemium
+  - HiggsfieldをMCP対応エージェントに接続し、チャットから画像・動画生成などの機能を呼び出す。公式ページには、参照画像と指示から編集可能なBlenderシーンを組み立てるScene Builderも掲載されている。
+- **[FFmpeg](links/video-gen/ffmpeg.org-ffmpeg.md)**  free / FFmpeg project
+  - 動画・音声の録画、変換、ストリーミングを行うクロスプラットフォームのツール群。投稿の CGI スタックでは、完成した映像を 16:9・9:16・1:1 などの納品フォーマットに変換する『DELIVER』工程を担う。
+- **[Higgsfield](links/video-gen/higgsfield.ai-higgsfield.md)** ⚑  freemium / Higgsfield Inc.
+  - 複数の画像・動画生成モデルを1つのアカウントとクレジットで使えるクリエイティブ基盤。公式は「AI-native creative suite」とうたい、自社モデル（Soul、Genjutsu、DoP など）と外部モデル（Seedance、Kling、Veo、Wan、Nano Banana など）を同じ画面に並べている。
+- **[Higgsfield AI Influencer](links/video-gen/higgsfield.ai-higgsfield-ai-influencer.md)** ⚑  freemium
+  - 実在しない人物（AIインフルエンサー）の見た目と動きを、プロンプトではなくメニュー操作で組み立てるためのスタジオ。作った人物を element として保存し、縦動画の差し替え用キャラクターとして使い回す。
+- **[Higgsfield Genjutsu](links/video-gen/higgsfield.ai-higgsfield-genjutsu.md)** ⚑  freemium
+  - 撮影済みの実写動画の動き・カメラ・タイミングをそのまま残し、演じている人物や周囲の世界だけを差し替える動画ツール。AIインフルエンサーの「実写の動きに顔だけ載せる」工程を担う。
+- **[Kling AI Motion Control](links/video-gen/kling.ai-kling-ai-motion-control.md)** ⚑  paid
+  - 1枚の静止画キャラクターに、参照動画の動き・表情・カメラを移植する motion control 機能。Higgsfield を使わない代替ルートとして記事の Step 4 が挙げている。
+- **[MiniMax H3 long take 連結ワークフロー](links/video-gen/https-civitai.com-models-3038677.md)** ⚑  @aiaicreate
+  - H3の4〜6秒クリップをつないで40〜50秒にするComfyUIワークフロー配布。
+- **[Runway](links/video-gen/https-runway.com.md)** ⚑  @hey_Jessicaai
+  - 動画生成サービスRunway。一覧の「Gen-3 trial」という説明は旧世代に基づく。
+- **[SadTalker商用サイト（OSS本体とは別）](links/video-gen/https-sadtalker.ai.md)** ⚑  @hey_Jessicaai
+  - 写真等から発話映像を作ると紹介されたsadtalker.aiの商用サイト。
+- **[pi-H3 Demo（Lakonik）](links/video-gen/huggingface.co-pi-h3-demo-lakonik.md)**  freemium
+  - Lakonikのpi-H3動画生成デモ。Spaceページ上で実行中と表示され、ZeroGPUで稼働している。
 
 ### 音声認識・合成・音響（19）
 
@@ -18827,47 +18880,6 @@
   - Zyphraが公開したZONOS3-Smallの紹介と技術解説。TTS、音声認識（ASR）、音声理解を1つの音声言語モデルで扱う。
 - **[irodori_md / aegigoe-specs v4 成人向け音声演技仕様パック](links/tts-audio/https-note.com-dr1610-n-nb70662a06f7d.md)** ⚑  @ai_1610
   - Irodori-TTS向けに成人向けの音声演技を文章で指定するmarkdown仕様パックを配布する案内。
-
-### 動画生成・編集（19）
-
-- **[4DAnyone](links/3d-motion/4danyone.github.io-4danyone.md)** ⚑  free / 4DAnyone authors（Zhejiang University / Ant Group、コードは ant-research 名義）
-  - スマートフォンなどで撮った1本の手持ち動画から、カメラ内部・外部パラメータや撮影リグなしで多視点動画を生成し、そのまま 4D Gaussian Splatting (4DGS) の再構成に渡せるようにする研究プロジェクト（SIGGRAPH Asia 2026、Zhejiang University / Ant Grou
-- **[SHOT OF THE DEAD — ブラウザ3Dプリビズ](links/3d-motion/shotofthedead.com-shot-of-the-dead.md)** ⚑  freemium / SHOT OF THE DEAD — ブラウザ3Dプリビズ
-  - 最終動画を生成する前に、3D上で人物・小物・レンズ・カメラ移動とカット構成を設計する。
-- **[24fps Agent Skills](links/link-asset/24fps.dev-24fps-agent-skills.md)** ⚑
-  - 動画制作やモーショングラフィックスに使うAgent Skillを一覧から探し、掲載された配布元や導入手順へ進むためのカタログ。
-- **[ALTER](links/link-asset/scenario.com-alter.md)** ⚑
-  - Scenarioの動画編集向けエージェントスキル「ALTER」と、そのワークフローを紹介するページ。
-- **[Edmond キャラクター三面図（AIペルソナ用ターンアラウンド）](links/link-asset/x.com-edmond-ai.md)** ⚑  free / @Y0urDumble
-  - AIで作った人物を毎回同じ見た目でショート動画に出すための、参照画像（キャラクターシート）の実例。1枚の中に全身の向きと顔の寄りを揃えてあり、画像生成・動画生成モデルに「この人物」を渡すときの入力として使う。
-- **[Opus Edit Machine](links/link-inspiration/opus-edit-machine.vercel.app-opus-edit-machine.md)** ⚑  free / Dumble (@Y0urDumble)
-  - 「40分の生素材が58秒の縦動画になるまで」を、8つの工程（station）に分解して体感するためのブラウザ教材。実際に動画を編集するツールではなく、各工程で何を判断しているか・どこを間違えやすいかを3Dデスク上で再現する。制作者は映像編集者・モーションデザイナーで、AI 編集パイプラインの工程分解を示す目的で作られて
-- **[FLUX Agent](links/link-service/flux.bfl.ai-flux-agent.md)** ⚑
-  - 画像・動画制作のブリーフを計画し、生成結果を確認しながら制作するFLUX Agentの案内ページ。ベータ版で、公式ページは新規利用者を順次受け入れるとしている。
-- **[MakeNSFW](links/link-service/makensfw.com-makensfw.md)**  free
-  - プロンプトから成人向けAI画像・動画を生成するWebサービス。
-- **[Muapi HappyWan API](links/link-service/muapi.ai-muapi-happywan-api.md)** ⚑  paid
-  - Muapi上でHappyWan動画生成APIを利用するためのサービス案内。
-- **[Higgsfield MCP](links/mcp-server/higgsfield.ai-higgsfield-mcp.md)** ⚑  freemium
-  - HiggsfieldをMCP対応エージェントに接続し、チャットから画像・動画生成などの機能を呼び出す。公式ページには、参照画像と指示から編集可能なBlenderシーンを組み立てるScene Builderも掲載されている。
-- **[FFmpeg](links/video-gen/ffmpeg.org-ffmpeg.md)**  free / FFmpeg project
-  - 動画・音声の録画、変換、ストリーミングを行うクロスプラットフォームのツール群。投稿の CGI スタックでは、完成した映像を 16:9・9:16・1:1 などの納品フォーマットに変換する『DELIVER』工程を担う。
-- **[Higgsfield](links/video-gen/higgsfield.ai-higgsfield.md)** ⚑  freemium / Higgsfield Inc.
-  - 複数の画像・動画生成モデルを1つのアカウントとクレジットで使えるクリエイティブ基盤。公式は「AI-native creative suite」とうたい、自社モデル（Soul、Genjutsu、DoP など）と外部モデル（Seedance、Kling、Veo、Wan、Nano Banana など）を同じ画面に並べている。
-- **[Higgsfield AI Influencer](links/video-gen/higgsfield.ai-higgsfield-ai-influencer.md)** ⚑  freemium
-  - 実在しない人物（AIインフルエンサー）の見た目と動きを、プロンプトではなくメニュー操作で組み立てるためのスタジオ。作った人物を element として保存し、縦動画の差し替え用キャラクターとして使い回す。
-- **[Higgsfield Genjutsu](links/video-gen/higgsfield.ai-higgsfield-genjutsu.md)** ⚑  freemium
-  - 撮影済みの実写動画の動き・カメラ・タイミングをそのまま残し、演じている人物や周囲の世界だけを差し替える動画ツール。AIインフルエンサーの「実写の動きに顔だけ載せる」工程を担う。
-- **[Kling AI Motion Control](links/video-gen/kling.ai-kling-ai-motion-control.md)** ⚑  paid
-  - 1枚の静止画キャラクターに、参照動画の動き・表情・カメラを移植する motion control 機能。Higgsfield を使わない代替ルートとして記事の Step 4 が挙げている。
-- **[MiniMax H3 long take 連結ワークフロー](links/video-gen/https-civitai.com-models-3038677.md)** ⚑  @aiaicreate
-  - H3の4〜6秒クリップをつないで40〜50秒にするComfyUIワークフロー配布。
-- **[Runway](links/video-gen/https-runway.com.md)** ⚑  @hey_Jessicaai
-  - 動画生成サービスRunway。一覧の「Gen-3 trial」という説明は旧世代に基づく。
-- **[SadTalker商用サイト（OSS本体とは別）](links/video-gen/https-sadtalker.ai.md)** ⚑  @hey_Jessicaai
-  - 写真等から発話映像を作ると紹介されたsadtalker.aiの商用サイト。
-- **[pi-H3 Demo（Lakonik）](links/video-gen/huggingface.co-pi-h3-demo-lakonik.md)**  freemium
-  - Lakonikのpi-H3動画生成デモ。Spaceページ上で実行中と表示され、ZeroGPUで稼働している。
 
 ### エージェント基盤・スキル開発（18）
 
@@ -19374,7 +19386,7 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（963）
+## モデル（964）
 
 ### モデル推論・配信（441）
 
@@ -21354,7 +21366,7 @@
 - **[SenseNova-Realita V1.0](models/video-gen/sensenova-sensenova-realita-v1.0.md)** ⚑
   - モデルカードは、参照画像をもとに、テキストから音声と動画を生成するモード、入力音声に合わせて動画を生成するモード、参照音声の声質を条件にテキストから音声と動画を生成するモードを説明している。チャンクごとに4回のdenoising stepsを使うとも記載。
 
-### 画像生成・編集（108）
+### 画像生成・編集（109）
 
 - **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
   - 単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。
@@ -21492,6 +21504,8 @@
   - テキストとタグから画像を生成する拡散モデル。公式カードにプロンプトの書式と生成設定がある。
 - **[Ostris Caption Grounding 2B](models/image-gen/ostris-caption_grounding_2b.md)** ⚑
   - 画像とキャプションを受け取り、キャプション中の語句に対応する領域を矩形で示す。出力は語句の開始・終了位置と、画像の幅・高さをそれぞれ0〜1000とする左上・右下座標。複数対象の語句には同じ行に複数の矩形を出力する。
+- **[Ostris H3 Image VAE](models/image-gen/ostris-ostris_h3_image_vae.md)** ⚑
+  - MiniMax-H3-ImageのVAE decoderを微調整した重み。作者は、過度にシャープな細部をなめらかにし、小さな文字や顔の品質を改善すると説明している。この効果は配布元の説明であり、ここでは独立に検証していない。
 - **[Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md)** ⚑
   - テキストから画像を生成する、拡散モデルではない masked generative image transformer（MGIT）のプレビュー版です。モデルカードでは1024×1024画像を既定30ステップで生成すると説明しています。
 - **[Ostris Tokenizer DI16 v1](models/image-gen/ostris-ostris_tokenizer_di16_v1.md)** ⚑
@@ -29568,6 +29582,7 @@
 - [ComfyUI Blender Toolbox](entries/3d-motion/geekatplaystudio-comfyui_blender_toolbox.md) — malicious, unverified / READMEは生成コードの非隔離実行を明示している。悪意あるコードの存在は確認していないため、悪性判定には実装確認が必要。 AI Scene Builderは生成したPythonをBlender内で実行し、サンドボックスはない。READMEによればdry_runで事前確認でき、開いているBlenderへの実行は初期状態で無効。CHORDは別途ライセンスへの同意が必要なゲート付きモデル。
 - [Plan4D](entries/3d-motion/amap-ml-plan4d.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [VIZOR Hermes Suite](entries/3d-motion/sjq148632-ai-vizor-hermes-suite.md) — unverified / README記載の対応OS、Hermes Desktop版、音声遅延などは作者の説明。実機での動作・性能は未確認。音声機能にはSenseVoiceモデルとMiniMax API Keyの設定が必要とREADMEに記載されている。
+- [WildAnySplat](entries/3d-motion/wildanysplat-wildanysplat.md) — unverified / READMEは「transient objects」への頑健性を説明しているが、入力中の人物を必ず除去する機能とは確認できない。元投稿の「people walking throughをマスク」「照明を均す」という説明はREADMEの記載と一致する機能として確認できず、ここでは採用していない。実用上の品質は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [animated-asset-skill](entries/3d-motion/rehan-remade-animated-asset-skill.md) — unverified / READMEの生成時間、費用、40体のバッチ結果は作者の報告で、独立検証は確認できていない。Seedream/Hunyuan-3Dの費用はREADME記載時の概算で、現在の料金や実行条件は不明。
 - [Blender Puffy Icons](entries/3d-motion/bagaspng-blender-puffy-icons-skill.md) — unverified / README記載のレンダリング時間（RTX 2050で約3.5〜4分/アイコン）や、出力品質・QCの実用性は独立確認していない。手元環境での再現性も未確認。
 - [Greenware](entries/3d-motion/instruktlabs-greenware.md) — unverified / READMEでは、macOSのエディタ取り込みとLinux上のUnrealは未検証、Intel Macも未検証とされている。投稿の「配置後にゲーム内で改訂を保存・再オープンできる」という説明はREADMEの機能説明と整合するが、対応インポーターごとの保持可能な編集内容は異なる。
@@ -33953,6 +33968,7 @@
 - [PI Dashboard](entries/coding-agent/blackbelttechnology-pi-agent-dashboard.md) — unverified / READMEによると、macOS配布物は未notarizedで、Windowsでは初回起動時にSmartScreen警告が表示されます。記載された機能や導入手順の実機での再現性は未確認です。
 - [Pi-Harness](entries/coding-agent/wangmiaozero-pi-harness.md) — unverified / 確認結果（公式READMEとの相違）: リポジトリのライセンス表示はAGPL-3.0-onlyだが、READMEは商用利用を禁止している。両者の整合性と適用条件は確認できない。 READMEは商用利用を禁止する一方、リポジトリのライセンス表示はAGPL-3.0-onlyとしており、利用条件が整合しない。適用されるライセンス条件はREADMEだけでは確定できない。READMEの機能説明について、実機での独立検証はしていない。
 - [DSH Android](entries/coding-agent/zseven-w-dsh-android.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
+- [oil-cover](entries/coding-agent/oil-oil-oil-cover.md) — unverified / READMEの機能説明と手順に基づく登録です。生成品質や実用性は独立検証していません。スクリプトモードはZenMuxアカウントとAPIキーが必要で、候補フレーム・字幕・プロンプトを設定済みサービスへ送信するとREADMEに記載されています。 GitHub APIでライセンスを確認できていません。
 - [Motion Video Director](entries/coding-agent/mattypark-motion-graphics-skill.md) — unverified / 確認結果（公式READMEとの相違）: 対象リポジトリは mattypark/Motion-graphics-skill だが、READMEのQuick installとClaude Code plugin手順は Miftahul-Islam-Efaz/Motion-graphics-skill を指定している。対象リポジトリ固有の導入手順か確認できない。 添付READMEの導入コマンドとプラグイン手順は Miftahul-Islam-Efaz/Motion-graphics-skill を参照していますが、対象リポジトリは mattypark/Motion-graphics-skill です。対象リポジトリ固有の導入先・内容との一致は未確認です。READMEにライセンスの記載がないため利用条件は不明です。 GitHub APIでライセンスを確認できていません。
 - [dotta-experiments](entries/coding-agent/aimrdy-dotta-experiments.md) — unverified / READMEではWindowsでテスト済みとされ、macOS/Linuxは動作する見込みとの記述にとどまる。実用・再現性は独立確認していない。
 - [Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线](entries/coding-agent/xiaomoboy-pi-bluebook.md) — unverified / unverified。README記載の学習内容・手順は掲載者の説明に基づくもので、実用性と再現性は未確認。Windowsの実画面とExtensionデスクトップ通知のシステム全体での確認は未完了とREADMEに記載。
@@ -35596,6 +35612,7 @@
 - [H3 Image — Reference Fidelity](models/image-gen/banyenbkk-h3_image_reference_fidelity.md) — unverified / 効果の説明は作者による定性的なA/B評価で、正式なベンチマークや独立した再現確認はない。参照忠実度は保証されず、他LoRAとの互換性も保証されない。
 - [HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md) — unverified / LoRA互換性向上や画質等の調整・改善は作者の説明であり、独立した性能検証結果ではありません。実用時の再現性は未確認です。利用条件はCircleStone Labs Non-Commercial License v1.2に従い、非商用・非本番用途に制限されます。
 - [Hy Image3.5 正式版发布](articles/2026-12-17-author-hy-image3.5.md) — unverified / 正式版APIは単輪編集。複数ターンの履歴入力はpreview版の仕様で、画質が劣化しないという投稿の保証は確認できない。深度図・法線図は記事中の素材分解用途であり、専用の出力パラメータはAPI文書で確認できない。
+- [Ideogram](links/image-gen/ideogram.ai-ideogram.md) — unverified / 投稿の「無料」は現行の新規アカウント条件と一致しません。公式料金資料によると、2026-11-26以降に作成されたアカウントは無料クレジットなしで、生成には購入クレジットまたは有料プランが必要です。適格な既存アカウント等には週次クレジットがある場合があります。短文でも綴りを確認してください。
 - [Ideogram 4.6 Dev](models/image-gen/ideogram-ai-ideogram-4.6-dev.md) — unverified / 24 GB GPUでの動作と編集品質は作者の説明に基づく。ランキングは2026年12月9日の特定設定での結果。他条件での優位性や非編集部分の完全な保持は保証されない。
 - [Ideogram 4.6 Dev TurboTime](models/image-gen/akhaliq-ideogram-4.6-dev-turbotime.md) — unverified / 作者の記述では、評価は少数のプロンプト・編集例に限られ、ComfyUIでの推論は独立ベンチマークされていない。2ステップは実験的品質で、参照画像編集では意図より大きく変更される場合がある。配布物にはIdeogram 4.6およびIdeogram 4の非商用モデル契約が適用されるため、利用・再配布前に両契約とNOTICE.txtを確認すること。
 - [Ideogram 4.6 Dev fp8](models/image-gen/ideogram-ai-ideogram-4.6-dev-fp8.md) — unverified / 商用利用は年間収益が100万米ドル未満などライセンス条件付きで、モデル/APIサービス提供は別途許諾が必要。投稿にあるベンチマーク値はホスト版Precise Editの評価であり、このfp8モデルの独立した実測値ではない。
@@ -35643,6 +35660,7 @@
 - [NoobAI XL 1.1](models/image-gen/laxhar-noobai-xl-1.1.md) — unverified / 投稿の画質・キャラクター認識に関する最上級の評価は裏付け未確認。公式モデルカードは商用利用を禁止し、派生物の公開と制作手順の共有を要求している。
 - [Orime — ComfyUI Canvas](entries/image-gen/aiwithyou-orime.md) — unverified / 開発初期版。カスタムノードの互換性は個別確認が必要。モデルは別途用意し、各配布元の利用条件に従う。任意のノード構成の簡易設定への逆変換、画像レイヤー管理、テキスト描画、複数人利用は未実装。
 - [Ostris Caption Grounding 2B](models/image-gen/ostris-caption_grounding_2b.md) — unverified / 座標精度や各環境での実用性は独立に確認していない。RTX 5090での処理速度・VRAM使用量は作者による記載で、独立実測ではない。
+- [Ostris H3 Image VAE](models/image-gen/ostris-ostris_h3_image_vae.md) — unverified / ライセンスはMiniMax-H3-Image Community License Agreement。利用地域などの条件を含むため、利用前に配布元およびベースモデルのライセンス全文を確認してください。
 - [Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md) — unverified / 作者はこのモデルを学習継続中のプレビューと説明し、品質・プロンプト追従・文字描画は未完成で失敗例があると記載しています。RTX 5090での速度とVRAM使用量は作者記載の値で、独立した実測は確認していません。
 - [Ostris Tokenizer DI16 v1](models/image-gen/ostris-ostris_tokenizer_di16_v1.md) — unverified / 品質比較と速度・メモリに関する数値は配布者による記載で、独立検証は確認できていません。比較は単一画像であり、作者自身もベンチマークとして一般化できない旨を記載しています。
 - [P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md) — unverified, low-quality / 18+ / NSFW。成人向けのP-H3利用レポート。本文は露骨な内容を含むため、当エントリでは内容を転載・詳細化しない。投稿はLINE登録と『12大特典』へ誘導する販促色が強く、技術的な検証は示されていない。P-H3-Image自体は既出（models/video-gen/prunaai-p-h3-image.md）。
@@ -36058,6 +36076,7 @@
 - [Google Cloud Free Tier and Free Trial](links/link-service/cloud.google.com-google-cloud-free-tier-and-free-trial.md) — unverified / 投稿の記載は取得時点の条件を保証しません。公式資料では、90日経過または$300消費でFree Trialアカウントが閉じ、リソースが停止すると説明されています。有料アカウントへ手動で切り替えた後は、クレジット対象外の利用や残額超過分が請求対象です。対象サービスにも制限があります。
 - [Google Colab](links/link-service/colab.research.google.com-google-colab.md) — unverified / 無料枠の計算資源は保証・無制限ではなく、利用制限やGPU等の提供状況は変動します。Googleアカウントへのログインは公式ページに表示されますが、新規アカウント作成が必須かは確認していません。
 - [Google Developer Program](links/link-service/developers.google.com-google-developer-program.md) — unverified / クレジットの利用にはGoogle Developer Programプロフィールの作成とBenefitsページでの特典claimが必要。Cloud Billingへの自動適用には、有効で良好な状態の請求先アカウントと有効な支払い方法が必要。
+- [Google Flow](links/link-service/flow.google.com-google-flow.md) — unverified / 無契約利用では、混雑時間帯（公式ヘルプ記載では約14:00〜17:00 UTC）に動画生成できない場合があります。機能・クレジット条件は変更される可能性があります。
 - [GreenVideo](links/link-service/greenvideo.cc-greenvideo.md) — unverified / 投稿者は小红书とB站向けとして紹介しているが、公式トップページではB站の対応を確認できない。小红书・B站の個別リンクでの動作は独立検証していない。
 - [Grok Bot](links/link-service/docs.x.ai-grok-bot.md) — unverified / 投稿の収益主張（3か月で$315回収、Elon Musk の27Mビュー投稿の実践など）は一次情報で確認できない。同じ文面を複数アカウントが微妙に数値を変えて使い回しており（$315/$217 等）、収益誘導のテンプレートとみられる。投稿の『step-by-step breakdown』リンクはログイン必須の X 記事で本文未確認。grokbot.sh は同名の別ブログで、現在はドメイン売却ページになっており本製品とは無関係。製品仕様・料金は公式ドキュメントと料金ページで確認済み。
 - [Grok Bot Marketplace](links/link-service/x.ai-grok-bot-marketplace.md) — unverified / 「146」という総数は公式未確認（マーケットプレイスに総数の表示はなく、複数の第三者投稿がマーケット90＋ユースケース56と主張）。ボットの追加は無料だが、Grok Botの利用自体はPremium $30/月以上が必要で「完全無料」ではない。8体は第三者の出品で、品質・サポート・更新は作者依存（公式製ではない）。全ボットが1つのクラウドPCとファイル・ブラウザ・ログインを共有し、分離はユーザー単位のため、権限の広いアカウント連携は注意。投稿が引用する記事はログイン壁で本文未確認。
@@ -38736,6 +38755,7 @@
 - [Bforartists](entries/other/bforartists-bforartists.md) — unverified / READMEによると、GitHub ActionsのnightlyはCUDAとOptiXを欠き、実用を目的とせず、動作しない可能性もあります。READMEは個別ファイルに異なる互換ライセンスがあり得るとしています。 GitHub APIでライセンスを確認できていません。
 - [Terra](entries/other/polyhedraldev-terra.md) — unverified / ライセンス欄の取得値はMIT。READMEはAPIとcore addonsをMIT、platform-agnostic implementationsとplatform implementationsをGPL-3.0としているため、利用対象ファイルのライセンスは個別に確認が必要。READMEではベータ版と説明されている。
 - [ToddlerBot](entries/other/hshi74-toddlerbot.md) — unverified / READMEの説明と手順を掲載しています。実機での動作や再現性は独立に確認していません。コードはMITライセンスですが、ロボット設計データはCC BY-NC-SA 4.0で、非商用利用の条件があります。
+- [pyCapCut](entries/other/guanyixuan-pycapcut.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Rubber Band Library](entries/other/breakfastquay-rubberband.md) — unverified / GPL（GPL-2.0以降）で配布され、別ライセンスで利用するには商用ライセンスが必要とREADMEに記載。依存ライブラリはビルド設定により異なる。
 - [airplay-esp32](entries/other/rbouteiller-airplay-esp32.md) — unverified / READMEは将来のiOS/macOSでの動作を保証していないと明記。投稿にある約10ドルという費用や、特定の既存スピーカーとの動作は独立確認していない。
 - [MIB2Q CarPlay](entries/other/luka-dev-mib2q-carplay-rgi.md) — unverified / 機能・性能はREADMEに記載された作者側の説明で、独立した実機検証は未確認。提供されたREADME本文は途中で切れており、具体的なインストール手順や全ての互換条件は確認できていない。
@@ -40902,6 +40922,7 @@
 - [ComfyUI-kukkiri](entries/video-gen/treehog2-comfyui-kukkiri.md) — unverified / README記載の処理内容・性能・GPU要件・検出の限界は作者による説明で、独立した実機検証は未確認。kiyo-ltx重みの利用条件はLTX-2.x Community Licenseとされるが、本READMEだけでは詳細条件を確認できない。
 - [VFX.LAB](entries/video-gen/spellbound-labs-vfx.lab.md) — unverified / 一次資料で未確認: 有効性。
 - [Clapboard](entries/video-gen/ratneshjha-clapboard.md) — unverified / READMEではMac/Linuxの手順も掲載されていますが、作者がテストしたのはWindowsのみと記載されています。作者の機能説明は独立した実機検証ではありません。Geminiの無料枠には制限があるとREADMEにありますが、具体的な上限やカード要否は記載されていません。
+- [Motion Starter Kit](entries/video-gen/motalim-ai-motion-starter-kit.md) — prompt-injection, unverified / READMEにAIエージェントへcloneや追加指示の実行を促す記述がある。候補の評価根拠としては扱わず、添付README内の機能・手順の記述のみ確認した。 スタイル分析や動画生成の効果はREADMEの説明に基づく。独立した動作確認は未実施。
 - [Stickman Studio](entries/video-gen/atharv01h-stickman-studio.md) — unverified / READMEによるとWindowsインストーラーは署名されていません。配布ページのSHA-256チェックサムと照合する手順が案内されています。初回セットアップにはインターネット接続が必要です。
 - [H3-tela Studio](entries/video-gen/fx-feihou-h3-tela-studio.md) — unverified / 投稿にあるクラウド実行、再配音、顔修復はREADMEでは確認できない。長動画人物替換の対応尺、必要VRAM、クラウド料金は不明。無料・非商用限定。 GitHub APIでライセンスを確認できていません。
 - [H3 AutoVideo Skillpack](entries/video-gen/loverain1997-h3-autovideo-skillpack.md) — unverified / 投稿にある「動画生成速度が大幅に向上」「Qwen4-35B-A3Bで良好な作品を生成」という効果は、添付READMEでは確認できません。READMEは8GB VRAM向けの量子化重みを案内していますが、その条件での実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。
