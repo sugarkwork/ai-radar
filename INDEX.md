@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14223 件 — リポジトリ 8904, リンク集 459, 記事 3868, モデル 969, プロンプト 23 / ⚑ 要確認 12334 件
+収録 14227 件 — リポジトリ 8905, リンク集 459, 記事 3871, モデル 969, プロンプト 23 / ⚑ 要確認 12335 件
 
-## リポジトリ（8904）
+## リポジトリ（8905）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1805,7 +1805,7 @@
 | [OpenMontage](entries/video-gen/viganr-openmontage.md) ⚑ | 6 | 0 | 停滞 | 0 | 2026-04-13 | 2026-12-16 | 2026-12-29 | AGPL-3.0 |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-29 | MIT |
 
-### 3D・モーション（1591）
+### 3D・モーション（1592）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3026,6 +3026,7 @@
 | [ae-mcp](entries/mcp-server/ptewalk-ae-mcp.md) | 4 | 0 | 週次 | 10 | 2026-12-23 | 2026-12-26 | 2026-12-29 | MIT |
 | [Assetgrove](entries/mcp-server/clockgrove-assetgrove.md) | 2 | 0 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-29 | MIT |
 | [Blender AI Bridge](entries/mcp-server/welizard-blender-ai-bridge.md) ⚑ | 1 | 1 | 毎日 | 25 | 2026-12-18 | 2026-12-23 | 2026-12-29 | GPL-3.0 |
+| [computer-use-mcp](entries/mcp-server/froredion-computer-use-mcp.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-28 | 2026-12-29 | 2026-12-29 | MIT |
 | [sharkgate](entries/mcp-server/harusameee-sharkgate-mcp.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-29 | Apache-2.0 |
 | [DeepSpeed](entries/model-serving/deepspeedai-deepspeed.md) ⚑ | 43,530 | 5,168 | 毎日 | 100+ | 2026-12-28 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
 | [paiton-vllm-plugin](entries/model-serving/eliovp-bv-paiton-vllm-plugin.md) ⚑ | 184 | 19 | 毎日 | 100+ | 2026-12-25 | 2026-12-26 | 2026-12-29 | Apache-2.0 |
@@ -9492,7 +9493,7 @@
 | [EM H3 Reference Panel](entries/video-gen/ellipsesmark-em-h3-reference-panel.md) ⚑ | 1 | 3 | 週次 | 8 | 2026-12-22 | 2026-12-29 | 2026-12-29 | unknown |
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-29 | MIT |
 
-### MCPサーバー（573）
+### MCPサーバー（574）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -10013,6 +10014,7 @@
 | [YC GraphQL MCP](entries/mcp-server/arthurcolle-yc-graphql-mcp.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-01 | 2026-12-04 | 2026-12-29 | unknown |
 | [cadence-noca-adapter](entries/mcp-server/happypeepo-cadence-noca-adapter.md) ⚑ | 0 | 0 | 週次 | 7 | 2026-12-22 | 2026-12-24 | 2026-12-29 | Apache-2.0 |
 | [chatmcp-open](entries/mcp-server/agilia-srl-chatmcp-open.md) ⚑ | 0 | 0 | 週次 | 9 | 2026-12-28 | 2026-12-28 | 2026-12-29 | AGPL-3.0 |
+| [computer-use-mcp](entries/mcp-server/froredion-computer-use-mcp.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-28 | 2026-12-29 | 2026-12-29 | MIT |
 | [freebie-radar-mcp](entries/mcp-server/ppppppppairi-freebie-radar-mcp.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-11 | 2026-12-25 | 2026-12-29 | MIT |
 | [ga4-muse-connector](entries/mcp-server/keikyufun-ga4-muse-connector.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-28 | 2026-12-28 | 2026-12-29 | MIT |
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-29 | unknown |
@@ -12914,7 +12916,7 @@
 | [d3/d3](entries/video-gen/d3-d3.md) ⚑ | 113,890 | 22,723 | 週次 | 4 | 2026-11-03 | 2026-11-09 | 2026-12-29 | ISC |
 | [vasturiano/three-globe](entries/video-gen/vasturiano-three-globe.md) ⚑ | 1,658 | 190 | 週次 | 12 | 2026-10-14 | 2026-11-09 | 2026-12-29 | MIT |
 
-### 文書処理・資料作成（358）
+### 文書処理・資料作成（359）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -13059,6 +13061,7 @@
 | [iPhone Control](entries/mcp-server/codejunkie99-iphone-control.md) ⚑ | 10 | 2 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-29 | Apache-2.0 |
 | [WA MCP](entries/mcp-server/tsahospital-beep-wa-mcp.md) ⚑ | 5 | 1 | 月次 | 0 | 2026-12-21 | 2026-12-27 | 2026-12-29 | MIT |
 | [Magpie](entries/mcp-server/akshaykrishh-magpie.md) ⚑ | 2 | 0 | 月次 | 0 | 2026-12-01 | 2026-12-25 | 2026-12-29 | GPL-3.0 |
+| [computer-use-mcp](entries/mcp-server/froredion-computer-use-mcp.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-28 | 2026-12-29 | 2026-12-29 | MIT |
 | [Unlimited OCR 2](entries/model-serving/baidu-unlimited-ocr.md) ⚑ | 32,524 | 3,505 | 週次 | 19 | 2026-11-16 | 2026-11-23 | 2026-12-29 | MIT |
 | [apfel](entries/model-serving/arthur-ficial-apfel.md) ⚑ | 6,681 | 256 | 月次 | 1 | 2026-12-13 | 2026-12-26 | 2026-12-29 | MIT |
 | [MuScriptor](entries/model-serving/muscriptor-muscriptor.md) ⚑ | 2,231 | 256 | 週次 | 5 | 2026-11-29 | 2026-12-14 | 2026-12-29 | MIT |
@@ -23295,9 +23298,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3868）
+## 記事（3871）
 
-### 用途未判定（899）
+### 用途未判定（901）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23619,6 +23622,7 @@
 - **[How AGI became the most consequential conspiracy theory of our time](articles/2025-10-30-author-how-agi-became-the-most-consequential-conspiracy-theory-of-our-time.md)** ⚑
 - **[How Fremantle is Bringing the World's Greatest Artworks to Life with Runway](articles/2026-05-14-author-how-fremantle-is-bringing-the-world-s-greatest-artworks-to-life-with-runway.md)**
 - **[How Gabo Produces One-Hour AI Films With Higgsfield](articles/2026-09-22-author-how-gabo-produces-one-hour-ai-films-with-higgsfield.md)** ⚑
+- **[How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials](articles/2026-12-26-author-how-much-review-is-left-for-the-teacher-checkable-rules-for-small-offline-models.md)**
 - **[How People Will Make Money with AI in 2027 (10 Proven Ways)](articles/2026-12-26-author-how-people-will-make-money-with-ai-in-2027-10-proven-ways.md)** ⚑
 - **[How Video Could Replace Every App Interface](articles/2026-12-07-author-how-video-could-replace-every-app-interface-0f23c614a0.md)** ⚑
 - **[How We Built Muse Network](articles/2026-12-21-author-how-we-built-muse-network.md)** ⚑
@@ -23712,6 +23716,7 @@
 - **[MY GROK BOT CREATES VIRAL X POSTS FOR ME (FREE TOOL)](articles/2026-11-12-author-my-grok-bot-creates-viral-x-posts-for-me-free-tool.md)** ⚑
 - **[Mac miniを自宅の常時稼働拠点にしてスマホからAI作業を指示する運用例](articles/2026-12-18-author-mac-mini-ai.md)** ⚑
 - **[Machines I Built in My Sleep](articles/2026-12-21-author-machines-i-built-in-my-sleep.md)** ⚑
+- **[MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs](articles/2026-12-28-author-magpiebridge-multi-topology-aware-generative-paths-for-integer-step-exploration.md)**
 - **[Manage usage credits for paid Claude plans](articles/2026-11-10-author-manage-usage-credits-for-paid-claude-plans.md)** ⚑
 - **[Mark Ajzenstadt「Paid AI discovery is a trap」：本番AI構築を10段階で計画する](articles/2026-12-17-author-mark-ajzenstadt-paid-ai-discovery-is-a-trap-ai-10.md)** ⚑
 - **[Maya GeoTracker Mesh Warp 面トラッキング](articles/2026-12-21-author-maya-geotracker-mesh-warp.md)** ⚑
@@ -27105,7 +27110,7 @@
 - **[Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md)** ⚑
 - **[用国产AI破解了GPT-6.3 Astra 9种神级玩法，一口气全公开](articles/2026-12-26-author-ai-gpt-6.3-astra-9.md)** ⚑
 
-### モデル設計・研究（183）
+### モデル設計・研究（184）
 
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
 - **[AnyGarment: Physics-Grounded Dynamics for Arbitrary 3D Garments via UV Diffusion Transformers](articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md)** ⚑
@@ -27207,6 +27212,7 @@
 - **[NerfDiff: NeRF-guided Distillation from 3D-aware Diffusion](articles/2023-02-20-author-nerfdiff-nerf-guided-distillation-from-3d-aware-diffusion.md)** ⚑
 - **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](articles/2026-12-22-author-nested-moe-learning-a-model-family-across-memory-budgets-from-one-pretrained-moe.md)** ⚑
 - **[Neural Network of Transformers](articles/2026-12-24-author-neural-network-of-transformers.md)** ⚑
+- **[Noise-Stable Attention: A Boolean Fourier-Analytic View of Relation Selection in Vision Transformers](articles/2026-12-25-author-noise-stable-attention-a-boolean-fourier-analytic-view-of-relation-selection-in.md)**
 - **[Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers](articles/2026-11-19-author-online-temporal-rotations-for-2-bit-kv-cache-quantization-in-video-diffusion-tra.md)** ⚑
 - **[PGU-Decoder: Prior-Guided Unified Decoding for Industrial Road-Network Map Updating](articles/2026-11-18-author-pgu-decoder-prior-guided-unified-decoding-for-industrial-road-network-map-updati.md)** ⚑
 - **[Personalized Federated Diffusion for Client-Specific Distribution Estimation](articles/2026-12-18-author-personalized-federated-diffusion-for-client-specific-distribution-estimation.md)**
@@ -36686,6 +36692,7 @@
 - [Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware](articles/2026-12-11-author-zotero-mcp-server-compromise-delivers-malfunctioning-windows-and-macos-malware.md) — unverified / 記事中の動的解析結果はSocketが調査した実行環境での結果であり、すべての被害環境でペイロードが同様に停止したことを示さない。記事は0.18.1の侵害について記述しており、現在の配布状態は確認時点に依存する。
 - [cadence-noca-adapter](entries/mcp-server/happypeepo-cadence-noca-adapter.md) — unverified / READMEではmacOS Apple SiliconのCadence 0.3.0をテスト済みとしている。Linux / Windows x64向けのCadence 0.2.2 portable buildはエンドツーエンド未テスト。README記載の音声認識ウェイトはPolyForm Noncommercial 1.0.0で、商用利用条件の詳細は添付資料から確認できない。
 - [chatmcp-open](entries/mcp-server/agilia-srl-chatmcp-open.md) — unverified / READMEの主張に基づく登録で、独立した動作検証は未実施。ChatGPTとの接続はREADMEで未試験とされている。Meta料金に関する記載はREADME記載の情報であり、Meta公式料金資料との照合は未実施。
+- [computer-use-mcp](entries/mcp-server/froredion-computer-use-mcp.md) — unverified / READMEには必要なNode.js・npmのバージョンとMCPクライアントへの接続設定が記載されていない。著者のベンチマークは少数の自作タスクによるもので、一般的な性能や長期安定性は確認されていない。
 - [freebie-radar-mcp](entries/mcp-server/ppppppppairi-freebie-radar-mcp.md) — unverified / Resource Radarの非公式クライアント。READMEによると公開APIにはバージョン維持の保証がなく、応答形式の変更で動作しなくなる可能性がある。福利情報の有効性や品質は独立確認していない。
 - [ga4-muse-connector](entries/mcp-server/keikyufun-ga4-muse-connector.md) — unverified / READMEの無料枠に関する説明は作者の記述であり、API利用料金や無料枠の適用条件は独立確認していない。記載された手順の実用性・再現性も未確認。
 - [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) — low-quality, unverified / 作者自身がX投稿で「not in production stage」「you need to configure multiple things by yourself」と説明。 作者の説明では本番利用段階ではなく、複数の設定を利用者が行う必要がある。必要な設定項目と本番利用条件は今回確認した資料だけでは特定できない。 GitHub APIでライセンスを確認できていません。

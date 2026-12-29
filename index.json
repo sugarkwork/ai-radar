@@ -1,5 +1,5 @@
 {
-  "count": 14223,
+  "count": 14227,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -96102,6 +96102,25 @@
       ]
     },
     {
+      "name": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.42486",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137868610764787891"
+      ],
+      "fetched_at": "2026-12-29T13:08:51.130230+00:00",
+      "path": "articles/2026-12-26-author-how-much-review-is-left-for-the-teacher-checkable-rules-for-small-offline-models.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "How Not to Do a Security Release: JS Jobs 1.6.0",
       "genre": "article",
       "url": "https://mysites.guru/blog/js-jobs-1-6-0-security-release/",
@@ -103279,6 +103298,25 @@
       ]
     },
     {
+      "name": "MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44819",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137869106128863390"
+      ],
+      "fetched_at": "2026-12-29T12:54:23.241789+00:00",
+      "path": "articles/2026-12-28-author-magpiebridge-multi-topology-aware-generative-paths-for-integer-step-exploration.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Making Claude Science easier to use and share",
       "genre": "article",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
@@ -108222,6 +108260,25 @@
       "path": "articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Noise-Stable Attention: A Boolean Fourier-Analytic View of Relation Selection in Vision Transformers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41986",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2137869294545367402"
+      ],
+      "fetched_at": "2026-12-29T12:52:08.856525+00:00",
+      "path": "articles/2026-12-25-author-noise-stable-attention-a-boolean-fourier-analytic-view-of-relation-selection-in.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -256872,6 +256929,42 @@
       "purposes": [
         "mcp-server",
         "agent"
+      ]
+    },
+    {
+      "name": "computer-use-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/Froredion/computer-use-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには必要なNode.js・npmのバージョンとMCPクライアントへの接続設定が記載されていない。著者のベンチマークは少数の自作タスクによるもので、一般的な性能や長期安定性は確認されていない。",
+      "repo": "Froredion/computer-use-mcp",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 4923,
+      "language": "TypeScript",
+      "created": "2026-10-07",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137871270448423025"
+      ],
+      "fetched_at": "2026-12-29T12:51:37.745224+00:00",
+      "path": "entries/mcp-server/froredion-computer-use-mcp.md",
+      "summary": "画面のアクセシビリティ情報やローカルOCRを使って要素を探し、JavaScriptまたはステップのリストで操作・分岐・再試行・結果確認をまとめて実行できる。成功した操作の保存と再実行、3D環境での対象検出や移動にも対応するとREADMEは説明している。",
+      "purposes": [
+        "mcp-server",
+        "3d-motion",
+        "documents"
       ]
     },
     {
