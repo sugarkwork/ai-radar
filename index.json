@@ -1,5 +1,5 @@
 {
-  "count": 14209,
+  "count": 14210,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -429591,6 +429591,34 @@
       "summary": "テキストから動画を生成するほか、プロンプトと最初のフレーム画像を使う生成、画像・動画・音声を参照素材にする生成に対応するとモデルカードは説明している。映像と音声を一度に生成し、出力は540pまたは720p、25または12.5fps、ステレオ44.1kHz音声。サンプリングは16ステップで、classifier-free",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MAGI-2 INT4 ConvRot",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/mesmertech/MAGI-2-INT4-ConvRot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が尋ねた256GB RAM環境での動作可否や必要な最小RAMは、確認した資料では特定できない。Hugging Faceのメタデータはライセンスをotherとする一方、モデルカードはMAGI Model Community Licenseを明示している。",
+      "model": "mesmertech/MAGI-2-INT4-ConvRot",
+      "downloads": 0,
+      "likes": 9,
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "license": "other",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/alfredplpl/status/2137674740827603200"
+      ],
+      "fetched_at": "2026-12-29T07:28:37Z",
+      "path": "models/video-gen/mesmertech-magi-2-int4-convrot.md",
+      "summary": "MAGI-2の非公式INT4量子化チェックポイント。対応するComfyUIラッパーを使い、テキストや画像を入力とする動画生成に利用できる。配布者はステレオ音声付き動画の生成例を公開している。量子化は非可逆で、画質に影響する可能性がある。",
+      "purposes": [
+        "video-gen",
+        "model-serving"
       ]
     },
     {
