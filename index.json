@@ -1,5 +1,5 @@
 {
-  "count": 14277,
+  "count": 14280,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -170515,6 +170515,38 @@
       ]
     },
     {
+      "name": "Claude Live Status",
+      "genre": "coding-agent",
+      "url": "https://github.com/kromminga15-prog/Claude-Live-Status",
+      "repo": "kromminga15-prog/Claude-Live-Status",
+      "stars": 101,
+      "forks": 10,
+      "open_issues": 2,
+      "size_kb": 3367,
+      "language": "TypeScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137841055001358732"
+      ],
+      "fetched_at": "2026-12-29T18:09:05.348163+00:00",
+      "path": "entries/coding-agent/kromminga15-prog-claude-live-status.md",
+      "summary": "作者によると、Claude Codeの利用上限、エージェントの作業状況と残り時間の見積もり、タスクの手順、提案、プロジェクト画像、ロードマップをパネルに表示できる。提案は利用者が選んでプロンプト欄に入れ、自分で送信する。残り時間は推定値。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Walk-In Skill",
       "genre": "coding-agent",
       "url": "https://github.com/Motionsites-AI/walk-in-skill",
@@ -221935,6 +221967,38 @@
       ]
     },
     {
+      "name": "ComfyUI Wardrobe Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/FencerNodes/ComfyUI-Wardrobe-Studio",
+      "repo": "FencerNodes/ComfyUI-Wardrobe-Studio",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 14141,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137839910807871717"
+      ],
+      "fetched_at": "2026-12-29T18:09:13.445829+00:00",
+      "path": "entries/image-gen/fencernodes-comfyui-wardrobe-studio.md",
+      "summary": "ComfyUI上で衣装カード、素材、色を選び、衣装を表す文字列を出力できる。READMEによると、プリセットや履歴、ランダム衣装、キャラクターシート用プロンプトの作成にも対応する。プレビュー画像の生成には対応モデルやワークフローを別途用意する。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "ComfyUI-MOSS-Lite",
       "genre": "image-gen",
       "url": "https://github.com/k3scat/ComfyUI-MOSS-Lite",
@@ -257358,6 +257422,41 @@
         "mcp-server",
         "language",
         "assistant"
+      ]
+    },
+    {
+      "name": "Godot Wingman",
+      "genre": "mcp-server",
+      "url": "https://github.com/Godot-Wingman/godot-wingman",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは0.xの初期開発段階であり、変更や不具合があり得ると説明している。",
+      "repo": "Godot-Wingman/godot-wingman",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 29798,
+      "language": "TypeScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 94,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137836039653990469"
+      ],
+      "fetched_at": "2026-12-29T17:44:25.723311+00:00",
+      "path": "entries/mcp-server/godot-wingman-godot-wingman.md",
+      "summary": "Godot 4の開いているエディターをAIアプリから操作するためのMCPサーバーとアドオン。READMEによると、シーンやノード、プロパティ、スクリプト、プロジェクト設定の編集に加え、ゲームの実行、キー入力やクリック、スクリーンショット、ログの確認に対応する。インスペクターのプロパティ変更はundoに対応する。",
+      "purposes": [
+        "mcp-server",
+        "game"
       ]
     },
     {
