@@ -1,5 +1,5 @@
 {
-  "count": 14135,
+  "count": 14149,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53712,6 +53712,43 @@
       ]
     },
     {
+      "name": "Maku skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/inference-sh/skills",
+      "repo": "inference-sh/skills",
+      "license": "unknown",
+      "stars": 851,
+      "language": "Shell",
+      "created": "2026-01-31",
+      "updated": "2026-12-28",
+      "forks": 116,
+      "open_issues": 6,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 22,
+      "size_kb": 1417,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはMITバッジの表示がある一方、取得済みリポジトリ情報ではライセンスを確認できないため、ライセンス条件は未確定。Maku CLIの利用にはログインが必要とREADMEに記載。各スキルの実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:47:54.387241+00:00",
+      "path": "entries/agent-framework/inference-sh-skills.md",
+      "summary": "READMEでは、Maku CLI経由で画像・動画生成、LLM呼び出し、Web検索などを行うエージェントスキル集として案内されている。個別スキルにAI画像生成、AI動画生成、LLM、Web検索、X/Twitter API、画像編集、動画補正、AI 3D生成などが挙げられている。",
+      "purposes": [
+        "agent-framework",
+        "image-gen",
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Pirate Context Protocol (PCP)",
       "genre": "agent-framework",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
@@ -85937,6 +85974,25 @@
       "path": "articles/2026-11-16-author-dneo-your-parallel-draft-model-needs-better-target-feature-encoding.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "DPC: Denoising Predictive Coding — End-to-End Generative World Models",
+      "genre": "article",
+      "url": "https://kdwonn.github.io/dpc/",
+      "published": "2026-12-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130308922057929120"
+      ],
+      "fetched_at": "2026-12-29T02:27:23.562591+00:00",
+      "path": "articles/2026-12-04-author-dpc-denoising-predictive-coding-end-to-end-generative-world-models.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -145561,6 +145617,42 @@
       ]
     },
     {
+      "name": "Social Media Skills for AI Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/charlie947/social-media-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「415k followersを支えたシステム」という説明はREADMEでは裏付けられていません。READMEは、このリポジトリが公開ツールキットであり、非公開のLinkedIn AI OS、Figma制作パイプライン、作者のアカウントや設定一式は含まないと説明しています。効果や実用性は独立検証されていません。",
+      "repo": "charlie947/social-media-skills",
+      "stars": 5039,
+      "forks": 1072,
+      "open_issues": 18,
+      "size_kb": 199,
+      "language": "Python",
+      "created": "2026-04-22",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:47:36.151740+00:00",
+      "path": "entries/coding-agent/charlie947-social-media-skills.md",
+      "summary": "READMEには、音声・文体プロフィール作成、LinkedIn投稿やプロフィールの作成、Reel台本、投稿分析、コンテンツ企画、Gemini向け画像生成プロンプトなど17個の公開スキルが掲載されています。各スキルの入力や依存関係は、それぞれのSKILL.mdを参照する構成です。",
+      "purposes": [
+        "coding-agent",
+        "image-gen",
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Claude Plugins — Community",
       "genre": "coding-agent",
       "url": "https://github.com/anthropics/claude-plugins-community",
@@ -162437,6 +162529,42 @@
       ]
     },
     {
+      "name": "claude-marketing",
+      "genre": "coding-agent",
+      "url": "https://github.com/dgtldept/claude-marketing",
+      "repo": "dgtldept/claude-marketing",
+      "license": "MIT",
+      "stars": 281,
+      "language": "Python",
+      "created": "2026-02-09",
+      "updated": "2026-12-15",
+      "forks": 54,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4426,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された監査チェック数や採点機能などは配布者の説明であり、独立した動作確認はしていない。READMEには監査結果の例が「made-up example」と明記されている。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:47:38.576422+00:00",
+      "path": "entries/coding-agent/dgtldept-claude-marketing.md",
+      "summary": "マーケティング向けのClaude Codeスキル57件、専門エージェント、n8nワークフローを提供するとREADMEに記載。対象領域として広告運用、SEO・AI検索、メール、分析、コンテンツ、戦略、クリエイティブ、レポートを挙げている。",
+      "purposes": [
+        "coding-agent",
+        "business",
+        "automation"
+      ]
+    },
+    {
       "name": "veriDSH",
       "genre": "coding-agent",
       "url": "https://github.com/vharness/veriDSH",
@@ -163169,6 +163297,40 @@
       "fetched_at": "2026-12-27T14:33:48.643793+00:00",
       "path": "entries/coding-agent/slavingia-mote.md",
       "summary": "モデルが回答またはツール呼び出しを行い、回答が完了するまでツール結果を戻して処理を続けるエージェント。bashでシェルコマンド、readでファイルや画像の読み取り、editでファイル編集、mcpでコネクターを呼び出す。記憶とスキルはホーム内のMarkdownファイルとして保持し、mote recallとgrepで必要な",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Blotato Free Claude Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Blotato-Inc/blotato-skills",
+      "repo": "Blotato-Inc/blotato-skills",
+      "license": "unknown",
+      "stars": 243,
+      "language": "Shell",
+      "created": "2026-07-08",
+      "updated": "2026-11-23",
+      "forks": 50,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 60,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはスキルがContentSkills by Blotatoへ移転したと明記し、新規導入には移転先リポジトリを使うよう案内している。このリポジトリの現行性や各スキルの実用性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:48:06.750579+00:00",
+      "path": "entries/coding-agent/blotato-inc-blotato-skills.md",
+      "summary": "READMEでは、content-coach、brand-brief、post-writer、post-grader、post-scheduler、repurpose、viral-hooks、generateの8スキルを案内している。投稿作成、下書き評価、Blotato経由の投稿予約、既存記事の再利用、フック案の利用、",
       "purposes": [
         "coding-agent"
       ]
@@ -178515,6 +178677,43 @@
       "purposes": [
         "coding-agent",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Claude Code Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/kkoppenhaver/cc-skills",
+      "repo": "kkoppenhaver/cc-skills",
+      "license": "unknown",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-01-17",
+      "updated": "2026-07-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 135,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンス情報を各スキルのディレクトリで確認するよう案内している。リポジトリ全体および個別スキルの利用条件はここでは確定できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:47:51.188436+00:00",
+      "path": "entries/coding-agent/kkoppenhaver-cc-skills.md",
+      "summary": "READMEには、コピーライティングや既存文の編集、コンテンツ戦略、事実確認、SNS投稿の作成・予約、マーケティング案、HyperFramesを使ったHTML動画制作、画像生成、Web UI制作などのスキルが掲載されている。個別スキルの説明に基づく機能一覧で、独立した動作確認は行っていない。",
+      "purposes": [
+        "coding-agent",
+        "image-gen",
+        "video-gen",
+        "writing"
       ]
     },
     {
@@ -218049,6 +218248,41 @@
       ]
     },
     {
+      "name": "SuperFine3D",
+      "genre": "image-gen",
+      "url": "https://github.com/Lihhan/SuperFine3D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・機能説明は作者側の報告で、独立した実機検証は未確認。READMEの導入条件はRTX PRO 6000 Blackwell（96 GB）等に限定した記載で、他環境での再現性は不明。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Lihhan/SuperFine3D",
+      "stars": 12,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 811777,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 47,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130346675638059050"
+      ],
+      "fetched_at": "2026-12-29T02:20:48.049900+00:00",
+      "path": "entries/image-gen/lihhan-superfine3d.md",
+      "summary": "入力画像から高解像度の3D形状を生成し、粗い形状から段階的に細部を加える研究プロジェクト。READMEでは、入力画像から推定した表面法線をメッシュの補正に使い、共有のrefinement networkで解像度を上げる構成を説明している。README記載の機能・性能は作者側の報告で、独立検証は未確認。",
+      "purposes": [
+        "image-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ComfyUI-Krea2Edit-Advanced",
       "genre": "image-gen",
       "url": "https://github.com/FurrySphere/comfyui-krea2edit-advanced",
@@ -244948,6 +245182,41 @@
       ]
     },
     {
+      "name": "elevenlabs-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/elevenlabs/elevenlabs-mcp",
+      "repo": "elevenlabs/elevenlabs-mcp",
+      "license": "MIT",
+      "stars": 1570,
+      "language": "Python",
+      "created": "2025-03-14",
+      "updated": "2026-08-20",
+      "forks": 279,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 640,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのローカルサーバーを非推奨としており、現在は積極的に保守されていないと記載。利用者が必要な機能・実行条件を満たすかは未確認。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:49:12.246580+00:00",
+      "path": "entries/mcp-server/elevenlabs-elevenlabs-mcp.md",
+      "summary": "READMEでは、MCPクライアントからElevenLabsのText to Speechおよび音声処理APIを利用でき、音声生成、音声クローン、音声の文字起こしなどを行えると説明されている。音声APIの利用にはElevenLabsクレジットが必要と記載されている。",
+      "purposes": [
+        "mcp-server",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Baku",
       "genre": "mcp-server",
       "url": "https://github.com/anomalyco/baku",
@@ -248311,6 +248580,42 @@
       ]
     },
     {
+      "name": "Nano-Banana MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/ConechoAI/Nano-Banana-MCP",
+      "repo": "ConechoAI/Nano-Banana-MCP",
+      "license": "MIT",
+      "stars": 245,
+      "language": "JavaScript",
+      "created": "2025-09-04",
+      "updated": "2025-11-04",
+      "forks": 94,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 84,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "README内のclone先とサポート先が対象のConechoAI/Nano-Banana-MCPではなくclaude-code/nano-banana-mcpになっており、リポジトリ情報が不整合です。 確認結果（公式READMEとの相違）: 対象はConechoAI/Nano-Banana-MCPですが、READMEのローカル開発手順とサポート欄はclaude-code/nano-banana-mcpをclone先・サポート先として記載しています。 READMEのローカル開発手順では別リポジトリ「claude-code/nano-banana-mcp」をcloneするよう記載されています。対象リポジトリとの関係はREADMEだけでは確認できません。機能説明はREADME上の記載で、独立した動作確認はありません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:49:01.401121+00:00",
+      "path": "entries/mcp-server/conechoai-nano-banana-mcp.md",
+      "summary": "READMEでは、テキストからの画像生成、既存画像の編集、直前の画像への反復編集、複数の参照画像を使ったスタイル指定を提供すると説明されています。これらはREADME記載の機能で、独立した動作確認はありません。",
+      "purposes": [
+        "mcp-server",
+        "image-gen"
+      ]
+    },
+    {
       "name": "Tripo MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/Tripo-Developer/tripo-mcp",
@@ -250223,6 +250528,41 @@
       ]
     },
     {
+      "name": "Video Editor MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/Kush36Agrawal/Video_Editor_MCP",
+      "repo": "Kush36Agrawal/Video_Editor_MCP",
+      "license": "unknown",
+      "stars": 54,
+      "language": "Python",
+      "created": "2025-01-04",
+      "updated": "2025-01-04",
+      "forks": 12,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 14,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:48:53.947212+00:00",
+      "path": "entries/mcp-server/kush36agrawal-video_editor_mcp.md",
+      "summary": "READMEによると、MCPツール execute_ffmpeg でFFmpeg操作を実行する。動画のトリミング、結合、形式変換、速度変更、音声追加・抽出、字幕追加、基本的な映像フィルターを例として挙げている。",
+      "purposes": [
+        "mcp-server",
+        "media"
+      ]
+    },
+    {
       "name": "Cadenca",
       "genre": "mcp-server",
       "url": "https://github.com/Daniel-Ve/cadenca",
@@ -251282,6 +251622,42 @@
       ]
     },
     {
+      "name": "ComfyUI MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/shawnrushefsky/comfyui-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文は途中で切れているため、詳細な前提条件やソースからの導入手順は確認できていない。",
+      "repo": "shawnrushefsky/comfyui-mcp",
+      "stars": 23,
+      "forks": 7,
+      "open_issues": 5,
+      "size_kb": 499,
+      "language": "TypeScript",
+      "created": "2025-12-30",
+      "updated": "2026-01-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:48:34.368577+00:00",
+      "path": "entries/mcp-server/shawnrushefsky-comfyui-mcp.md",
+      "summary": "MCP対応AIアシスタントからComfyUIのワークフローを実行し、画像・音声・動画などを生成するためのサーバー。READMEには、テンプレート検索・取得・保存、ワークフロー検証とノード構成、モデルや機能の検出、生成キューの確認・キャンセル、SVG描画などのツールが記載されている。",
+      "purposes": [
+        "mcp-server",
+        "graphics",
+        "assistant"
+      ]
+    },
+    {
       "name": "aseprite-live",
       "genre": "mcp-server",
       "url": "https://github.com/N7z/aseprite-live",
@@ -252067,6 +252443,42 @@
         "mcp-server",
         "coding-agent",
         "documents"
+      ]
+    },
+    {
+      "name": "vfx-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/connerohnesorge/vfx-mcp",
+      "repo": "connerohnesorge/vfx-mcp",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2025-06-23",
+      "updated": "2025-07-21",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEの開発用clone手順はconneroisu/vfx-mcpを指していますが、identityで確認された対象はconnerohnesorge/vfx-mcpです。 READMEの開発用手順にあるリポジトリURL（conneroisu/vfx-mcp）と、対象リポジトリ（connerohnesorge/vfx-mcp）が異なります。README記載の開発用clone手順は対象リポジトリへの手順として流用できません。PyPI導入手順は記載されていますが、README抜粋から配布版と対象リポジトリの対応は確認できません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/falconhere1/status/2130698247207276569"
+      ],
+      "fetched_at": "2026-12-29T02:48:53.120239+00:00",
+      "path": "entries/mcp-server/connerohnesorge-vfx-mcp.md",
+      "summary": "READMEでは、動画のトリミング・結合・形式変換・解像度変更、音声抽出・追加、FFmpegフィルター適用、再生速度変更、サムネイル生成、動画メタデータ取得を行うMCPサーバーとして説明されています。動画ファイルの一覧やメタデータを扱うResource endpointも記載されています。",
+      "purposes": [
+        "mcp-server",
+        "animation",
+        "media"
       ]
     },
     {
@@ -366802,6 +367214,40 @@
       ]
     },
     {
+      "name": "Denoising Predictive Coding (DPC)",
+      "genre": "other",
+      "url": "https://github.com/kdwonn/DPC",
+      "repo": "kdwonn/DPC",
+      "license": "unknown",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 69661,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能比較は作者側の報告で、ここでは独立実測していない。GPU・ドライバーによってFlashAttention-4が動作しない場合があり、READMEはFlexAttentionへの切替手順を案内している。README記載の外部データ、重み、チェックポイントやGPU環境を用いた実行確認はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130308922057929120"
+      ],
+      "fetched_at": "2026-12-29T02:28:06.946910+00:00",
+      "path": "entries/other/kdwonn-dpc.md",
+      "summary": "動画から学習した潜在表現を使い、過去の観測と行動をもとに未来を予測する世界モデルのコードと学習レシピを提供する。READMEではWaymoの予測、RECONの計画、ロボットデータで学習したDPC-WAMを扱い、チェックポイントの取得とPythonでのモデル読み込み例も掲載している。性能の比較値はREADMEに記載された",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "Idle Fishing",
       "genre": "other",
       "url": "https://github.com/goateddhleminh/Idle-Fishing",
@@ -418443,6 +418889,42 @@
         "video-gen",
         "image-gen",
         "media",
+        "graphics"
+      ]
+    },
+    {
+      "name": "VibeFilming 2.0",
+      "genre": "video-gen",
+      "url": "https://github.com/chanlyccc/VibeFilming",
+      "repo": "chanlyccc/VibeFilming",
+      "license": "MIT",
+      "stars": 125,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-15",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 150910,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と手順はリポジトリREADMEの記載に基づく。実際の動作と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130301381886333380"
+      ],
+      "fetched_at": "2026-12-29T02:28:00.181155+00:00",
+      "path": "entries/video-gen/chanlyccc-vibefilming.md",
+      "summary": "READMEによると、音楽・素材・briefから音声と画面の分析をまとめて脚本を作成し、Director Planで各ショットの素材、動画モデル、コード描画器などを選ぶ。画布で選定理由を確認し、音楽を再生しながら変更箇所を見直せるとしている。READMEには、Seedance生成映像、Canvasの重ね描画、ピクセルア",
+      "purposes": [
+        "video-gen",
+        "writing",
         "graphics"
       ]
     },
