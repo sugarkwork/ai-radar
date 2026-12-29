@@ -1,5 +1,5 @@
 {
-  "count": 14260,
+  "count": 14271,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7440,6 +7440,40 @@
       ]
     },
     {
+      "name": "UVtools",
+      "genre": "3d-motion",
+      "url": "https://github.com/sn4k3/UVtools",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的な機能に注意するよう呼びかけている。形式ごとの変換可否や制限、CLIの具体的な使い方は添付範囲では確認できない。",
+      "repo": "sn4k3/UVtools",
+      "stars": 1680,
+      "forks": 149,
+      "open_issues": 11,
+      "size_kb": 1064036,
+      "language": "C#",
+      "created": "2020-04-05",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 35,
+      "commits_90d": 84,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/hsianghui/status/2137831129583624423"
+      ],
+      "fetched_at": "2026-12-29T16:20:33.453228+00:00",
+      "path": "entries/3d-motion/sn4k3-uvtools.md",
+      "summary": "MSLA/DLP向けスライスファイルのレイヤーや設定を確認・編集し、島やレジントラップなどの問題を検出して、可能な範囲で修復できるとREADMEに記載されている。形式変換やキャリブレーションテストにも対応する。既知の形式としてPhoton、CTB、PWS、SL1などが挙げられている。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "StykAnimate",
       "genre": "3d-motion",
       "url": "https://github.com/filippocalippo/StykAnimate-App",
@@ -13072,6 +13106,40 @@
         "3d-motion",
         "video-gen",
         "graphics"
+      ]
+    },
+    {
+      "name": "ShapeScript",
+      "genre": "3d-motion",
+      "url": "https://github.com/nicklockwood/ShapeScript",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "App Store版でアプリ内課金によって解除される機能の詳細と料金、Blenderとのデータ互換性は添付READMEでは不明。",
+      "repo": "nicklockwood/ShapeScript",
+      "stars": 441,
+      "forks": 26,
+      "open_issues": 2,
+      "size_kb": 57661,
+      "language": "Swift",
+      "created": "2019-11-11",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2125763973744341274"
+      ],
+      "fetched_at": "2026-12-29T16:35:19.266269+00:00",
+      "path": "entries/3d-motion/nicklockwood-shapescript.md",
+      "summary": "2Dパスの押し出しや回転によって立体を作り、CSGで形状を結合・減算できる。Mac版Viewerは外部テキストエディタで編集したソースの変更を監視し、表示をリアルタイムに更新する。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -19259,6 +19327,38 @@
       ]
     },
     {
+      "name": "NatuPy",
+      "genre": "3d-motion",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "repo": "mino-minomushi/NatuPy",
+      "stars": 113,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 10382,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137864142757531651"
+      ],
+      "fetched_at": "2026-12-29T16:14:44.133646+00:00",
+      "path": "entries/3d-motion/mino-minomushi-natupy.md",
+      "summary": "胸部の動きを入力し、乳房表面の19点の変位を計算する。左右別のモデルを使い、9種類の体積と4種類の条件を選べる。揺れの大きさや減衰を調整するパラメータもある。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "FBT Pods",
       "genre": "3d-motion",
       "url": "https://github.com/IROHAuwu/FBTPods",
@@ -20349,6 +20449,41 @@
       "summary": "Tripo製キャラクターをBlenderで仕上げるためのAI向け制作Skills。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Terrain Synth",
+      "genre": "3d-motion",
+      "url": "https://github.com/kenjinp/terrain-synth",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンス、生成物やデータセットの利用条件、セットアップ手順および対応環境は添付READMEから確認できない。元投稿にあるWGAN-GP、ブラウザ内推論、WebAssemblyフォールバック、地形の特徴や海底生成の詳細もREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "kenjinp/terrain-synth",
+      "stars": 82,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 221977,
+      "language": "TypeScript",
+      "created": "2023-11-16",
+      "updated": "2024-04-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137919072759431653"
+      ],
+      "fetched_at": "2026-12-29T16:27:51.069126+00:00",
+      "path": "entries/3d-motion/kenjinp-terrain-synth.md",
+      "summary": "実地形の標高データを使った地形生成と、生成地形の3D描画を試すプロジェクト。READMEにはGANモデルによる生成例が掲載されている。作者は現行モデルを初歩的なものとし、出力品質に限界があると述べている。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -109520,6 +109655,25 @@
       ]
     },
     {
+      "name": "OpenAI API Changelog：GPT-Live-1.2の音声・映像セッション更新",
+      "genre": "article",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rion_natume/status/2137882408406180189"
+      ],
+      "fetched_at": "2026-12-29T16:35:15.368273+00:00",
+      "path": "articles/2026-12-18-author-openai-api-changelog-gpt-live-1.2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby",
       "genre": "article",
       "url": "https://thedefiant.io/frontier/ai/openai-brings-gpt-live-1-1-to-api-with-cheaper-standby",
@@ -175030,6 +175184,39 @@
       ]
     },
     {
+      "name": "Stratum",
+      "genre": "coding-agent",
+      "url": "https://github.com/foxn2000/stratum",
+      "repo": "foxn2000/stratum",
+      "stars": 38,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1920,
+      "language": "Rust",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2137830783683527068"
+      ],
+      "fetched_at": "2026-12-29T16:21:02.930713+00:00",
+      "path": "entries/coding-agent/foxn2000-stratum.md",
+      "summary": "Codex、Claude Codeなど6種類のコーディングエージェントのローカルログを対象に、軌跡の閲覧、検索、実行中の監視、エージェント間の系譜表示、セッション群の分析を行うとREADMEは説明している。Hugging Face互換データセットのインポートと、秘密情報・ホームパスを既定でマスキングするJSONLエクス",
+      "purposes": [
+        "coding-agent",
+        "training"
+      ]
+    },
+    {
       "name": "Thenwise",
       "genre": "coding-agent",
       "url": "https://github.com/dheerajponnaganti/thenwise",
@@ -209155,6 +209342,40 @@
       ]
     },
     {
+      "name": "Bandz Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/samuelharting/bandz-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はTimonkru/pine-indicatorsの20本のスクリプトを紹介しているが、指定されたsamuelharting/bandz-indicatorsのREADMEはBandzの9種類の指標を記載している。 元投稿はTimonkru/pine-indicatorsと20本のスクリプトを紹介しているが、指定された対象はsamuelharting/bandz-indicatorsで、READMEは9種類の指標を記載している。元投稿にある先物出来高やオプションGammaなどの機能は対象リポジトリでは確認できない。",
+      "repo": "samuelharting/bandz-indicators",
+      "stars": 23,
+      "forks": 13,
+      "open_issues": 0,
+      "size_kb": 392,
+      "language": "unknown",
+      "created": "2026-10-06",
+      "updated": "2026-10-11",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/_zheergen/status/2137863961068601465"
+      ],
+      "fetched_at": "2026-12-29T16:17:07.855730+00:00",
+      "path": "entries/finance-quant/samuelharting-bandz-indicators.md",
+      "summary": "READMEには、高時間足のローソク足、セッションとオープニングレンジ、複数時間足のダイバージェンスなどに関する9種類の指標が掲載されている。各指標のPine Scriptソースを参照できる。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Impulse MACD の Python 移植版",
       "genre": "finance-quant",
       "url": "https://github.com/edyatl/impulse-macd",
@@ -210360,6 +210581,40 @@
       "fetched_at": "2026-12-26T15:43:15.970144+00:00",
       "path": "entries/finance-quant/lucky8drummer-ai-mtf-volatility-dashboard.md",
       "summary": "READMEの説明では、VIX、VVIX、MOVE、VXN、OVX、GVZとVVIX/VIX比を1つのパネルに表示する。各指数の表示切替、中央値を基準にした色分け、前日比、パネル位置と文字サイズの設定がある。データは日次の終値で、売買シグナルを出さない観察用ツールとされている。これらはREADMEに記載された機能説明で",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "Pine Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/Timonkru/pine-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TradingViewのプラン、取引所データへのアクセス権、データ料金などの利用条件はREADMEから確認できない。戦略のバックテスト期間や手数料の具体的な設定値、実取引での成績は不明。",
+      "repo": "Timonkru/pine-indicators",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 396,
+      "language": "unknown",
+      "created": "2026-07-09",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/_zheergen/status/2137863961068601465"
+      ],
+      "fetched_at": "2026-12-29T16:16:11.646686+00:00",
+      "path": "entries/finance-quant/timonkru-pine-indicators.md",
+      "summary": "TradingView向けに、先物出来高を参照する出来高プロファイルやVWAP、セッション分析、注文ブロック、流動性スイープなどのPineスクリプトを提供する。オプションチェーンを手入力するGamma Exposure分析、インプライド日次レンジ、RSI(2)のシグナルとStrategy Tester用スクリプトも含む",
       "purposes": [
         "finance-quant"
       ]
@@ -284986,6 +285241,40 @@
       ]
     },
     {
+      "name": "Umi-OCR",
+      "genre": "other",
+      "url": "https://github.com/hiroi-sora/Umi-OCR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はRapidOCRとPaddleOCRの両方を内蔵すると述べるが、READMEのScoop配布はエンジン別の選択式で、両パッケージを同時にインストールしないよう案内している。 元投稿はRapidOCRとPaddleOCRの両方が内蔵されると述べているが、READMEのScoop版はエンジン別の選択式で、両方を同時にインストールしないよう案内している。OCRの対応言語と日本語認識の可否、検索可能PDFの元レイアウト再現性、具体的な依存関係の詳細は添付READMEだけでは確認できない。",
+      "repo": "hiroi-sora/Umi-OCR",
+      "stars": 49769,
+      "forks": 4854,
+      "open_issues": 375,
+      "size_kb": 281373,
+      "language": "Python",
+      "created": "2022-03-28",
+      "updated": "2025-11-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137826863930384555"
+      ],
+      "fetched_at": "2026-12-29T16:27:53.930195+00:00",
+      "path": "entries/other/hiroi-sora-umi-ocr.md",
+      "summary": "公式READMEによると、スクリーンショットや画像の一括OCR、スキャン文書の文字抽出と二層の検索可能PDFへの出力、QRコードの読み取り・生成に対応する。無視領域を指定して透かしやヘッダー・フッターを除外できる。無視されるのは領域内に完全に収まったテキストブロックである。コマンドラインとHTTPによる外部呼び出しも案",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Slidev",
       "genre": "other",
       "url": "https://github.com/slidevjs/slidev",
@@ -296239,6 +296528,41 @@
       "summary": "READMEでは、技術メタデータ、データ品質、リネージ、所有者、利用状況、ポリシー、用語集、指標、データ契約、会話やメモリーを統合して管理し、Semantic Search、MCP、API、SDK、イベント、ワークフローから利用できると説明している。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "genre": "other",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "repo": "LiveContainer/LiveContainer",
+      "stars": 16173,
+      "forks": 1554,
+      "open_issues": 53,
+      "size_kb": 14926,
+      "language": "Swift",
+      "created": "2023-07-14",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 16,
+      "commits_90d": 33,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137940958717399387"
+      ],
+      "fetched_at": "2026-12-29T16:27:50.244412+00:00",
+      "path": "entries/other/livecontainer-livecontainer.md",
+      "summary": "iOSアプリをLiveContainer内で起動するランチャー。READMEによると、無料開発者アカウントのアプリ数・App ID数の制限をコンテナ内のアプリには適用せず、同じアプリの複数バージョンと複数のデータコンテナを利用できる。ただし、すべてのアプリが動作するわけではない。",
+      "purposes": [
+        "ops",
+        "system"
       ]
     },
     {
@@ -339528,6 +339852,40 @@
       "summary": "LuxCore render engineをBlenderに統合するアドオンです。READMEは、間接光のレンダリング加速やコースティクスの効率的なレンダリングなどの機能を説明しています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "CVE-2026-43499-root-KernelSU",
+      "genre": "other",
+      "url": "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「ブートローダーの解除不要」「再起動でroot権限が失効する」という条件は、添付READMEでは確認できない。READMEによると、既定設定ではSELinuxをpermissiveに変更する。BTFが利用できない場合に生成されたtargetの実行信頼性は実機確認が必要とされている。",
+      "repo": "woshimaniubi8/CVE-2026-43499-root-KernelSU",
+      "stars": 889,
+      "forks": 145,
+      "open_issues": 2,
+      "size_kb": 3620,
+      "language": "C",
+      "created": "2026-07-26",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137910256730816612"
+      ],
+      "fetched_at": "2026-12-29T16:36:17.596932+00:00",
+      "path": "entries/other/woshimaniubi8-cve-2026-43499-root-kernelsu.md",
+      "summary": "READMEによると、カーネル脆弱性CVE-2026-43499を利用するローカル権限昇格にKernelSUを組み合わせ、成功時にKernelSUをlate-loadモードで起動する。動作の独立検証は行っていない。",
+      "purposes": [
+        "security"
       ]
     },
     {
