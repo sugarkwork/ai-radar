@@ -124,7 +124,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14222 件** — リポジトリ 8904, プロンプト 23, リンク集 459, モデル 969, 記事 3867
+**収録 14223 件** — リポジトリ 8904, プロンプト 23, リンク集 459, モデル 969, 記事 3868
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
@@ -132,21 +132,21 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | プロンプト | 23 |
 | リンク集 | 459 |
 | モデル | 969 |
-| 記事 | 3867 |
+| 記事 | 3868 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
-| コーディングエージェント | 2220 | `coding-agent` |
+| コーディングエージェント | 2221 | `coding-agent` |
 | 3D・モーション | 2069 | `3d-motion` |
 | 用途未判定 | 1798 | `unclassified` |
 | Web・UIデザイン | 1309 | `web-ui` |
-| モデル推論・配信 | 1236 | `model-serving` |
-| 言語モデル・自然言語処理 | 1193 | `language` |
+| モデル推論・配信 | 1237 | `model-serving` |
+| 言語モデル・自然言語処理 | 1194 | `language` |
 | 動画生成・編集 | 1105 | `video-gen` |
 | AIエージェント | 997 | `agent` |
-| エージェント基盤・スキル開発 | 972 | `agent-framework` |
+| エージェント基盤・スキル開発 | 973 | `agent-framework` |
 | 音声認識・合成・音響 | 806 | `tts-audio` |
 | ソフトウェア開発・テスト | 805 | `development` |
 | 作画・グラフィックデザイン | 794 | `graphics` |
