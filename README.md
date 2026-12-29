@@ -124,15 +124,15 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14194 件** — リポジトリ 8892, プロンプト 23, リンク集 459, モデル 965, 記事 3855
+**収録 14197 件** — リポジトリ 8893, プロンプト 23, リンク集 459, モデル 965, 記事 3857
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 8892 |
+| リポジトリ | 8893 |
 | プロンプト | 23 |
 | リンク集 | 459 |
 | モデル | 965 |
-| 記事 | 3855 |
+| 記事 | 3857 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
@@ -140,7 +140,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 |---|---:|---|
 | コーディングエージェント | 2219 | `coding-agent` |
 | 3D・モーション | 2066 | `3d-motion` |
-| 用途未判定 | 1788 | `unclassified` |
+| 用途未判定 | 1790 | `unclassified` |
 | Web・UIデザイン | 1308 | `web-ui` |
 | モデル推論・配信 | 1234 | `model-serving` |
 | 言語モデル・自然言語処理 | 1191 | `language` |
@@ -178,7 +178,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | API連携・サービス統合 | 146 | `integration` |
 | 作例・アイデア収集 | 139 | `inspiration` |
 | 作業効率化 | 135 | `productivity` |
-| ブラウザ・Web活用 | 120 | `web-tools` |
+| ブラウザ・Web活用 | 121 | `web-tools` |
 | ネットワーク・通信 | 96 | `network` |
 | 科学・医療研究 | 96 | `science` |
 | 事業・マーケティング | 78 | `business` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 12316 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 12319 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
