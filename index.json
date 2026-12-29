@@ -1,5 +1,5 @@
 {
-  "count": 14287,
+  "count": 14288,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -319594,6 +319594,40 @@
       "fetched_at": "2026-12-05T12:28:08.511996+00:00",
       "path": "entries/other/imxieyi-kernarium.md",
       "summary": "READMEによると、User-mode Linuxカーネルをarm64ネイティブコードにコンパイルし、iOSランタイムフレームワークにリンクして動作させる。AndariumはKernariumランタイムを使うAndroidエミュレーターアプリとして説明されている。CPU命令はarm64、arm32、x86_64のゲス",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "wechat-windows-versions",
+      "genre": "other",
+      "url": "https://github.com/tom-snow/wechat-windows-versions",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は長年のWindows版のほぼすべてを保存したと述べる一方、READMEの収集対象は3.x以前に限定されている。 元投稿は長年のバージョンをほぼ保存したと述べているが、READMEが示す収集対象はWindows版WeChat 3.x以前。各版の網羅性、インストーラーの利用条件・再配布条件、ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "tom-snow/wechat-windows-versions",
+      "stars": 3387,
+      "forks": 530,
+      "open_issues": 8,
+      "size_kb": 23,
+      "language": "Shell",
+      "created": "2022-01-29",
+      "updated": "2025-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125758434800959994"
+      ],
+      "fetched_at": "2026-12-29T19:48:45.708694+00:00",
+      "path": "entries/other/tom-snow-wechat-windows-versions.md",
+      "summary": "Windows版WeChatの3.x以前のインストーラーを収集・保存するリポジトリ。READMEによると、GitHub Actionsで最新版インストーラーを自動取得し、ハッシュを計算してリポジトリに反映する。",
       "purposes": [
         "unclassified"
       ]

@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14287 件 — リポジトリ 8937, リンク集 459, 記事 3899, モデル 969, プロンプト 23 / ⚑ 要確認 12375 件
+収録 14288 件 — リポジトリ 8938, リンク集 459, 記事 3899, モデル 969, プロンプト 23 / ⚑ 要確認 12376 件
 
-## リポジトリ（8937）
+## リポジトリ（8938）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -5441,7 +5441,7 @@
 | [SkillCorpus](entries/rag/evermind-ai-skillcorpus.md) ⚑ | 723 | 119 | 月次 | 1 | 2026-12-21 | 2026-12-24 | 2026-12-29 | Apache-2.0 |
 | [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) ⚑ | 14 | 2 | 週次 | 16 | 2026-10-29 | 2026-11-09 | 2026-12-29 | MIT |
 
-### 用途未判定（770）
+### 用途未判定（771）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5739,6 +5739,7 @@
 | [Clypra](entries/other/aieradev-clypra.md) ⚑ | 3,419 | 355 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-29 | MIT |
 | [Tendedero](entries/other/alejandrobujan-tendedero.md) ⚑ | 3,402 | 303 | 毎日 | 63 | 2026-11-18 | 2026-11-23 | 2026-12-29 | unknown |
 | [Kernarium](entries/other/imxieyi-kernarium.md) ⚑ | 3,396 | 363 | 毎日 | 100+ | 2026-12-01 | 2026-12-05 | 2026-12-29 | GPL-2.0 |
+| [wechat-windows-versions](entries/other/tom-snow-wechat-windows-versions.md) ⚑ | 3,387 | 530 | 停滞 | 0 | 2025-12-20 | 2026-12-29 | 2026-12-29 | unknown |
 | [OpenSpot Music](entries/other/blackhatdevx-openspot-music-app.md) ⚑ | 3,365 | 246 | 停滞 | 0 | 2026-11-12 | 2026-12-28 | 2026-12-29 | MIT |
 | [Apex Neural Rendering (ANR)](entries/other/apex-compute-anr.md) ⚑ | 3,351 | 82 | 週次 | 18 | 2026-11-19 | 2026-12-10 | 2026-12-29 | unknown |
 | [PMTiles](entries/other/protomaps-pmtiles.md) ⚑ | 3,335 | 230 | 週次 | 5 | 2026-12-21 | 2026-12-24 | 2026-12-29 | unknown |
@@ -38472,6 +38473,7 @@
 - [CFPilot](entries/other/xmwengxing-cfpilot.md) — unverified / 投稿にあるVLESS・Trojan・XHTTP対応は、確認できたREADME本文では裏付けられなかったため未確認。READMEではコントロール面はPages固定、データ面はPagesまたはWorkersと説明され、Workers利用時は独自ドメインが必要。
 - [Tendedero](entries/other/alejandrobujan-tendedero.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Kernarium](entries/other/imxieyi-kernarium.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文はAndroidシミュレーターがTestFlightで公開中と述べるが、READMEではAndariumはApp Storeから削除され、現在App Storeで入手できないと記載。 投稿文の「AndroidシミュレーターがTestFlightで公開中」という記述は、READMEの「App Storeから削除され、現在ダウンロードできない」という説明と食い違う。READMEではAltStoreまたはSideStoreによるサイドロード手順を案内している。Docker、Linuxデスクトップ、Wine/Proton、Androidなどの動作・速度は作者の説明であり、独立した実機検証結果ではない。汎用Linuxアプリは開発初期で、リリース可能な状態ではないとREADMEに記載。
+- [wechat-windows-versions](entries/other/tom-snow-wechat-windows-versions.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿は長年のWindows版のほぼすべてを保存したと述べる一方、READMEの収集対象は3.x以前に限定されている。 元投稿は長年のバージョンをほぼ保存したと述べているが、READMEが示す収集対象はWindows版WeChat 3.x以前。各版の網羅性、インストーラーの利用条件・再配布条件、ライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [Fancy Components](entries/other/danielpetho-fancy.md) — unverified / 元投稿はAIで文字にデザイン性を加えるライブラリとして紹介していますが、READMEにはAI機能の記載がありません。AI機能の有無は不明です。
 - [HolyArrs](entries/other/holyarrs-holyarrs.md) — unverified / 容量・メモリの比較値はREADME記載の作者測定で、独立確認していない。投稿では約15 MB・約140 MBとされるが、READMEの記載はダウンロード約16.1 MB、アイドル時約95 MiB（別の比較表では約140 MiB）で、測定条件・版も異なる。実用時の動作や再現性は未確認。
 - [Lastbook](entries/other/immortal-protocols-lastbook.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はMac・Windows・Linuxの版を1.1.11と記載するが、提示された公式READMEの現行リリース表では各プラットフォームが1.1.27。投稿時点の版との関係は確定できない。 投稿ではMac・Windows・Linuxが1.1.11とされているが、README記載の現行版は各プラットフォーム1.1.27。投稿時点の版との関係は確認できない。投稿にあるGemma 4 26B A4B、約17 GBという記述は、提示されたREADME部分では確認できない。
