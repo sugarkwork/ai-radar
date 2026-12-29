@@ -124,11 +124,11 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14197 件** — リポジトリ 8893, プロンプト 23, リンク集 459, モデル 965, 記事 3857
+**収録 14200 件** — リポジトリ 8896, プロンプト 23, リンク集 459, モデル 965, 記事 3857
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 8893 |
+| リポジトリ | 8896 |
 | プロンプト | 23 |
 | リンク集 | 459 |
 | モデル | 965 |
@@ -140,11 +140,11 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 |---|---:|---|
 | コーディングエージェント | 2219 | `coding-agent` |
 | 3D・モーション | 2066 | `3d-motion` |
-| 用途未判定 | 1790 | `unclassified` |
+| 用途未判定 | 1791 | `unclassified` |
 | Web・UIデザイン | 1308 | `web-ui` |
 | モデル推論・配信 | 1234 | `model-serving` |
 | 言語モデル・自然言語処理 | 1191 | `language` |
-| 動画生成・編集 | 1103 | `video-gen` |
+| 動画生成・編集 | 1104 | `video-gen` |
 | AIエージェント | 995 | `agent` |
 | エージェント基盤・スキル開発 | 972 | `agent-framework` |
 | 音声認識・合成・音響 | 806 | `tts-audio` |
@@ -155,7 +155,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | MCPサーバー | 646 | `mcp-server` |
 | 制作素材・アセット | 645 | `assets` |
 | 評価・ベンチマーク | 601 | `eval` |
-| モデル学習・調整 | 526 | `training` |
+| モデル学習・調整 | 527 | `training` |
 | モデル設計・研究 | 515 | `model-design` |
 | データ分析・可視化 | 485 | `data` |
 | 金融・クオンツ | 450 | `finance-quant` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 12319 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 12322 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。

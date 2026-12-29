@@ -1,5 +1,5 @@
 {
-  "count": 14197,
+  "count": 14200,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -296730,6 +296730,40 @@
       ]
     },
     {
+      "name": "Stable Baselines3",
+      "genre": "other",
+      "url": "https://github.com/DLR-RM/stable-baselines3",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、信頼できない保存済みモデルや統計ファイルの読み込み時にpickleによって任意のコードが実行され得ると警告している。対応OSの全範囲は添付READMEからは確認できない。",
+      "repo": "DLR-RM/stable-baselines3",
+      "stars": 14169,
+      "forks": 2194,
+      "open_issues": 99,
+      "size_kb": 5399,
+      "language": "Python",
+      "created": "2020-05-05",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2131972591145341361"
+      ],
+      "fetched_at": "2026-12-29T05:44:31.742326+00:00",
+      "path": "entries/other/dlr-rm-stable-baselines3.md",
+      "summary": "PyTorchで実装された強化学習アルゴリズムを利用できる。READMEには、カスタム環境・ポリシー、共通インターフェース、TensorBoard、コールバックへの対応が記載されている。CartPole環境でPPOを学習・実行する例も掲載されている。",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "Nivo",
       "genre": "other",
       "url": "https://github.com/plouc/nivo",
@@ -332923,6 +332957,40 @@
         "game",
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Hardcaml",
+      "genre": "other",
+      "url": "https://github.com/janestreet/hardcaml",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応OS、必要なOCaml・opamのバージョン、FPGA向け合成に必要なツールとその条件は、添付READMEでは確認できない。",
+      "repo": "janestreet/hardcaml",
+      "stars": 1275,
+      "forks": 82,
+      "open_issues": 13,
+      "size_kb": 2311,
+      "language": "OCaml",
+      "created": "2018-05-23",
+      "updated": "2026-11-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Jackmudr/status/2137029951027290573"
+      ],
+      "fetched_at": "2026-12-29T05:47:23.955412+00:00",
+      "path": "entries/other/janestreet-hardcaml.md",
+      "summary": "OCamlで回路を設計・シミュレーションし、階層構造を含むVerilogまたはVHDLに変換できる。回路の変換・解析や、新しいバックエンドのためのモジュールも作成できる。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -408406,6 +408474,40 @@
       "purposes": [
         "video-gen",
         "data"
+      ]
+    },
+    {
+      "name": "OpenCut",
+      "genre": "video-gen",
+      "url": "https://github.com/OpenCut-app/editor",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "書き直し版で現在利用できる具体的な編集機能と、対応するOSの詳細はREADMEからは確認できない。READMEに記載されたMCPサーバーやバッチレンダリングは今後の予定であり、現時点で利用できる機能としては確認できていない。",
+      "repo": "OpenCut-app/editor",
+      "stars": 101291,
+      "forks": 10178,
+      "open_issues": 391,
+      "size_kb": 28243,
+      "language": "TypeScript",
+      "created": "2025-06-22",
+      "updated": "2026-09-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/coolerwave/status/2124522715281347053"
+      ],
+      "fetched_at": "2026-12-29T05:42:41.468315+00:00",
+      "path": "entries/video-gen/opencut-app-editor.md",
+      "summary": "OpenCutは、Web・デスクトップ・モバイル向けの無料オープンソース動画エディターとして紹介されている。対象リポジトリは全面的な書き直しの途中で、現在利用できる具体的な編集機能はREADMEからは確認できない。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {

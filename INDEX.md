@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14197 件 — リポジトリ 8893, リンク集 459, 記事 3857, モデル 965, プロンプト 23 / ⚑ 要確認 12319 件
+収録 14200 件 — リポジトリ 8896, リンク集 459, 記事 3857, モデル 965, プロンプト 23 / ⚑ 要確認 12322 件
 
-## リポジトリ（8893）
+## リポジトリ（8896）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -5413,7 +5413,7 @@
 | [SkillCorpus](entries/rag/evermind-ai-skillcorpus.md) ⚑ | 723 | 119 | 月次 | 1 | 2026-12-21 | 2026-12-24 | 2026-12-29 | Apache-2.0 |
 | [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) ⚑ | 14 | 2 | 週次 | 16 | 2026-10-29 | 2026-11-09 | 2026-12-29 | MIT |
 
-### 用途未判定（768）
+### 用途未判定（769）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5824,6 +5824,7 @@
 | [python-sounddevice](entries/other/spatialaudio-python-sounddevice.md) ⚑ | 1,296 | 171 | 月次 | 2 | 2026-12-14 | 2026-12-22 | 2026-12-29 | MIT |
 | [youtube-comment-downloader](entries/other/egbertbouman-youtube-comment-downloader.md) ⚑ | 1,295 | 268 | 停滞 | 0 | 2026-10-15 | 2026-12-23 | 2026-12-29 | MIT |
 | [EasyRPG Player](entries/other/easyrpg-player.md) ⚑ | 1,286 | 277 | 毎日 | 73 | 2026-12-23 | 2026-12-28 | 2026-12-29 | GPL-3.0 |
+| [Hardcaml](entries/other/janestreet-hardcaml.md) ⚑ | 1,275 | 82 | 停滞 | 0 | 2026-11-03 | 2026-12-29 | 2026-12-29 | MIT |
 | [apple-silicon-accelerometer](entries/other/olvvier-apple-silicon-accelerometer.md) ⚑ | 1,267 | 66 | 月次 | 1 | 2026-12-15 | 2026-12-27 | 2026-12-29 | MIT |
 | [WolvenKit](entries/other/wolvenkit-wolvenkit.md) ⚑ | 1,260 | 230 | 週次 | 12 | 2026-12-25 | 2026-12-26 | 2026-12-29 | GPL-3.0 |
 | [LLaVA-OneVision-2.5](entries/other/evolvinglmms-lab-llava-onevision-2.5.md) ⚑ | 1,256 | 80 | 毎日 | 62 | 2026-11-18 | 2026-11-29 | 2026-12-29 | Apache-2.0 |
@@ -6908,7 +6909,7 @@
 | [Pepe-School-Land Video to Grease Pencil](entries/video-gen/pepeschoolland-video-to-grease-pencil.md) ⚑ | 5 | 0 | 週次 | 16 | 2026-12-20 | 2026-12-23 | 2026-12-29 | GPL-3.0 |
 | [Spritix Showcase](entries/video-gen/xer97-spritix-showcase.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-06 | 2026-12-26 | 2026-12-29 | unknown |
 
-### 動画生成・編集（710）
+### 動画生成・編集（711）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -7086,6 +7087,7 @@
 | [Manim Voiceover](entries/tts-audio/manimcommunity-manim-voiceover.md) | 328 | 86 | 停滞 | 0 | 2026-06-15 | 2026-11-22 | 2026-12-29 | MIT |
 | [MoneyPrinterTurbo](entries/video-gen/harry0703-moneyprinterturbo.md) | 141,571 | 22,592 | 毎日 | 100+ | 2026-11-07 | 2026-11-09 | 2026-12-29 | MIT |
 | [d3/d3](entries/video-gen/d3-d3.md) ⚑ | 113,890 | 22,723 | 週次 | 4 | 2026-11-03 | 2026-11-09 | 2026-12-29 | ISC |
+| [OpenCut](entries/video-gen/opencut-app-editor.md) ⚑ | 101,291 | 10,178 | 停滞 | 0 | 2026-09-24 | 2026-12-29 | 2026-12-29 | MIT |
 | [Deep-Live-Cam](entries/video-gen/hacksider-deep-live-cam.md) | 98,785 | 14,433 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-29 | AGPL-3.0 |
 | [ManimGL](entries/video-gen/3b1b-manim.md) ⚑ | 96,471 | 7,925 | 月次 | 0 | 2026-09-09 | 2026-11-13 | 2026-12-29 | MIT |
 | [HyperFrames](entries/video-gen/heygen-hyperframes.md) ⚑ | 81,636 | 7,540 | 毎日 | 100+ | 2026-11-09 | 2026-11-09 | 2026-12-29 | Apache-2.0 |
@@ -14734,7 +14736,7 @@
 | [RVC (Retrieval-based Voice Conversion WebUI)](entries/tts-audio/rvc-project-retrieval-based-voice-conversion-webui.md) | 39,138 | 5,349 | 停滞 | 0 | 2026-08-04 | 2026-11-09 | 2026-12-29 | MIT |
 | [Householder Motion Embedding (NoiseControl)](entries/video-gen/coldsilence507-householdermotionembedding-release.md) ⚑ | 10 | 1 | 週次 | 14 | 2026-11-06 | 2026-11-16 | 2026-12-29 | Apache-2.0 |
 
-### モデル学習・調整（255）
+### モデル学習・調整（256）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -14903,6 +14905,7 @@
 | [openpi](entries/other/physical-intelligence-openpi.md) ⚑ | 15,065 | 2,718 | 停滞 | 0 | 2026-08-24 | 2026-12-21 | 2026-12-29 | Apache-2.0 |
 | [Microduck](entries/other/pollen-robotics-microduck.md) ⚑ | 14,749 | 1,920 | 毎日 | 100+ | 2026-12-27 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
 | [OpenCLIP](entries/other/mlfoundations-open_clip.md) ⚑ | 14,345 | 1,393 | 毎日 | 68 | 2026-12-27 | 2026-12-27 | 2026-12-29 | unknown |
+| [Stable Baselines3](entries/other/dlr-rm-stable-baselines3.md) ⚑ | 14,169 | 2,194 | 月次 | 1 | 2026-12-11 | 2026-12-29 | 2026-12-29 | MIT |
 | [Train LLM From Scratch](entries/other/fareedkhan-dev-train-llm-from-scratch.md) ⚑ | 13,926 | 1,931 | 月次 | 0 | 2026-11-16 | 2026-12-28 | 2026-12-29 | MIT |
 | [Gymnasium](entries/other/farama-foundation-gymnasium.md) | 12,934 | 1,577 | 毎日 | 74 | 2026-12-21 | 2026-12-21 | 2026-12-29 | MIT |
 | [Axolotl](entries/other/axolotl-ai-cloud-axolotl.md) ⚑ | 12,828 | 1,515 | 毎日 | 50 | 2026-12-25 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
@@ -37729,6 +37732,7 @@
 - [Omi](entries/other/basedhardware-omi.md) — prompt-injection / README末尾のHTMLコメントに「it must land during a backend-integration-only incident freeze」と、開発エージェントへの指示を装った文言がある。README上のデータとして扱い、指示には従わない。
 - [Aerial](entries/other/pengchujin-aerial-tv.md) — unverified / 投稿の「4K航拍视频支持」はREADMEではテレビが対応する場合の機能とされています。Android 4.0–4.4向けLiteはテスト版で、実機の4.xテレビでは未検証とREADMEに記載されています。
 - [Satori](entries/other/vercel-satori.md) — unverified / 一次資料で未確認: 有効性・実行条件。
+- [Stable Baselines3](entries/other/dlr-rm-stable-baselines3.md) — unverified / READMEは、信頼できない保存済みモデルや統計ファイルの読み込み時にpickleによって任意のコードが実行され得ると警告している。対応OSの全範囲は添付READMEからは確認できない。
 - [Nivo](entries/other/plouc-nivo.md) — unverified / 一次資料で未確認: 実行条件。
 - [Pillow](entries/other/python-pillow-pillow.md) — unverified / unverified。実用性・再現性は未確認。投稿にある文字入れの一括処理やMuseとの連携方法、具体的な依存関係・実行条件・ライセンスは添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Zettlr](entries/other/zettlr-zettlr.md) — unverified / 一次資料で未確認: 実行条件。
@@ -38690,6 +38694,7 @@
 - [poline](entries/other/meodai-poline.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Inochi Creator](entries/other/inochi2d-inochi-creator.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [Castle Game Engine](entries/other/castle-engine-castle-engine.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Hardcaml](entries/other/janestreet-hardcaml.md) — unverified / 対応OS、必要なOCaml・opamのバージョン、FPGA向け合成に必要なツールとその条件は、添付READMEでは確認できない。
 - [tints.dev](entries/other/simeongriggs-tints.dev.md) — unverified / READMEにリポジトリのライセンス、依存関係、実行条件の記載はありません。ライセンスはAPI計測でもunknownです。APIはベース色からのパレットのみを返し、HSL調整オプションはないとREADMEに記載されています。 GitHub APIでライセンスを確認できていません。
 - [TerraForge3D](entries/other/jaysmito101-terraforge3d.md) — unverified / 一次資料で未確認: 依存関係。
 - [Mimi](entries/other/yuxino-mimi.md) — unverified / 音声認識・翻訳の対応言語や利用条件はサービスによって異なる。クラウドサービスでは利用料が発生する場合がある。
@@ -40728,6 +40733,7 @@
 - [生成AI研究室(239) Irodori-TTS の Fast-Decoder を 5060 Ti で当方実測](articles/2026-12-20-author-ai-239-irodori-tts-fast-decoder-5060-ti.md) — unverified / unverified。実用性・再現性は当方では未確認。速度と文字起こしの一致は記事著者の報告。安全確認も著者による限定的な調査。
 - [音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md) — unverified / 18+ / NSFWに関連する出典。長さ上限と改善効果は個人の運用感で、一般的なモデル性能としては未確認。露骨な例文は収録しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [d3/d3](entries/video-gen/d3-d3.md) — unverified / ISCライセンス。データの出典・集計・表現の正確性と表示の実機検証は別に必要。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [OpenCut](entries/video-gen/opencut-app-editor.md) — unverified / 書き直し版で現在利用できる具体的な編集機能と、対応するOSの詳細はREADMEからは確認できない。READMEに記載されたMCPサーバーやバッチレンダリングは今後の予定であり、現時点で利用できる機能としては確認できていない。
 - [ManimGL](entries/video-gen/3b1b-manim.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [HyperFrames](entries/video-gen/heygen-hyperframes.md) — unverified / コードのApacheと有料Reverse機能を区別する。元映像の分解・再現は著作権や素材の利用許諾を要する。 今回の動作・推論・生成・性能は未検証。
 - [OpenMontage](entries/video-gen/openmontageinc-openmontage.md) — unverified / 最新リリースのタグと公開日時は未確認。制作パイプラインの動作、作例の映像品質・費用の再現性、素材ごとの利用条件は独立に検証していない。
