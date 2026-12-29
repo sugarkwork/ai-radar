@@ -1,5 +1,5 @@
 {
-  "count": 14291,
+  "count": 14293,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -122446,6 +122446,25 @@
       ],
       "fetched_at": "2026-12-24T06:44:51.118282+00:00",
       "path": "articles/2026-11-18-author-unauthenticated-remote-code-execution-in-nginx-cve-2026-123633-and-cve-2026-1230.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "Unauthorized exfiltration from a testing environment",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137927624861290774"
+      ],
+      "fetched_at": "2026-12-29T21:51:22.291690+00:00",
+      "path": "articles/2026-12-29-author-unauthorized-exfiltration-from-a-testing-environment.md",
       "purposes": [
         "security"
       ]
@@ -357798,6 +357817,40 @@
       "summary": "PythonパッケージおよびCLIでCAD部品の形状を検査するツール。READMEでは、静的なクリアランス・干渉検査、連続引き抜き経路の検証、剛体姿勢の一括検査、壁厚検査、MuJoCo Warp向け接触コールバックを挙げている。入力形式はSTL・OBJで、STEPはrunout[step]追加時に読み込めると記載。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Garage",
+      "genre": "other",
+      "url": "https://github.com/iprotsiuk/garage",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "整備手順やトルク値は車両の年式・仕様によって異なる。実作業前に対象車両のサービスマニュアルで確認する必要がある。READMEはAIエージェントによるモデル・手順の作成を説明しているが、その正確性は独立検証していない。",
+      "repo": "iprotsiuk/garage",
+      "stars": 181,
+      "forks": 28,
+      "open_issues": 6,
+      "size_kb": 54535,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137937940328362190"
+      ],
+      "fetched_at": "2026-12-29T22:06:39.410024+00:00",
+      "path": "entries/other/iprotsiuk-garage.md",
+      "summary": "READMEによると、車種と作業を選び、3Dモデル上で対象部品や工具、締め付けトルクを確認しながら整備手順を見られる。Miata向けには24作業、約1,200部品、29の配線回路があると説明している。車種ごとにモデルと作業の収録状況は異なる。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
