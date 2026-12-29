@@ -1,5 +1,5 @@
 {
-  "count": 14271,
+  "count": 14277,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16231,6 +16231,42 @@
       ]
     },
     {
+      "name": "UniTEX",
+      "genre": "3d-motion",
+      "url": "https://github.com/YixunLiang/UniTEX",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応OS、必要なGPU・VRAM、入力メッシュと出力テクスチャの対応形式、取得される各チェックポイントの利用条件は添付READMEから確認できない。リポジトリのライセンスをチェックポイントにも適用できるかは不明。",
+      "repo": "YixunLiang/UniTEX",
+      "stars": 219,
+      "forks": 10,
+      "open_issues": 0,
+      "size_kb": 66204,
+      "language": "Python",
+      "created": "2025-05-29",
+      "updated": "2026-03-19",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137843573559042502"
+      ],
+      "fetched_at": "2026-12-29T17:16:41.934715+00:00",
+      "path": "entries/3d-motion/yixunliang-unitex.md",
+      "summary": "参照画像と既存の3Dメッシュからテクスチャを生成する2段階のフレームワーク。READMEによると、多視点画像を生成し、画像と形状から3D空間上の連続的なテクスチャ関数を予測する。著者はメッシュのトポロジーに依存しない表現だと説明している。実機での品質は未検証。",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
+        "assets"
+      ]
+    },
+    {
       "name": "SnowflakeNet",
       "genre": "3d-motion",
       "url": "https://github.com/AllenXiangX/SnowflakeNet",
@@ -16819,6 +16855,40 @@
       "purposes": [
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "3D Hand Tracking Demo",
+      "genre": "3d-motion",
+      "url": "https://github.com/collidingScopes/threejs-handtracking-101",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMIT Licenseと記載する一方、取得済みGitHub APIのライセンス判定はunknown。LICENSE本文は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "collidingScopes/threejs-handtracking-101",
+      "stars": 190,
+      "forks": 36,
+      "open_issues": 0,
+      "size_kb": 4792,
+      "language": "HTML",
+      "created": "2025-05-08",
+      "updated": "2025-05-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137873766843842766"
+      ],
+      "fetched_at": "2026-12-29T16:49:45.756891+00:00",
+      "path": "entries/3d-motion/collidingscopes-threejs-handtracking-101.md",
+      "summary": "READMEによると、MediaPipe Handsで手を追跡し、左手の親指と人差し指をつまんで球体の大きさを変え、右手の人差し指で球体に触れて色を変えられる。手の追跡結果は色分けして表示される。実機での動作は未検証。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -17910,6 +17980,41 @@
       "purposes": [
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "DiffMat",
+      "genre": "3d-motion",
+      "url": "https://github.com/mit-gfx/diffmat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスと利用条件は、添付READMEおよび取得済み情報からは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "mit-gfx/diffmat",
+      "stars": 154,
+      "forks": 17,
+      "open_issues": 0,
+      "size_kb": 1339,
+      "language": "Python",
+      "created": "2022-07-03",
+      "updated": "2025-01-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137858918785376618"
+      ],
+      "fetched_at": "2026-12-29T17:05:43.957019+00:00",
+      "path": "entries/3d-motion/mit-gfx-diffmat.md",
+      "summary": "Substanceの.sbsマテリアルを微分可能な計算グラフに変換し、入力画像の見た目に合わせてノードパラメータを最適化する。連続値と離散値の混合最適化、連続パラメータのサンプリングにも対応する。READMEには最適化後のSBSファイルと、base color、normal、roughness、metallicなどのマ",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -150035,6 +150140,40 @@
       ]
     },
     {
+      "name": "Gortex",
+      "genre": "coding-agent",
+      "url": "https://github.com/zzet/gortex",
+      "repo": "zzet/gortex",
+      "stars": 3093,
+      "forks": 444,
+      "open_issues": 437,
+      "size_kb": 102152,
+      "language": "Go",
+      "created": "2026-04-06",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xGky/status/2137844825668096189"
+      ],
+      "fetched_at": "2026-12-29T17:14:07.428517+00:00",
+      "path": "entries/coding-agent/zzet-gortex.md",
+      "summary": "作者によると、リポジトリのシンボル、呼び出し、型、ルートなどをグラフ化し、MCPまたはCLI経由でコーディングエージェントに提供する。複数リポジトリ間のAPI契約の照合、変更の影響確認、シンボル単位の編集、書き込み前のプレビューに対応する。解析結果の正確性や実用性は未検証。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AI Marketing Suite for Claude Code",
       "genre": "coding-agent",
       "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
@@ -257453,6 +257592,26 @@
       ]
     },
     {
+      "name": "Meet the GameDriver MCP Server",
+      "genre": "mcp-server",
+      "url": "https://gamedriver.ai/blog/2026/august/gamedriver-mcp-server",
+      "published": "2026-08-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137866238760026450"
+      ],
+      "fetched_at": "2026-12-29T16:57:31.552351+00:00",
+      "path": "articles/2026-08-26-author-meet-the-gamedriver-mcp-server.md",
+      "purposes": [
+        "mcp-server",
+        "assistant"
+      ]
+    },
+    {
       "name": "Model Context Protocol Specification",
       "genre": "mcp-server",
       "url": "https://modelcontextprotocol.io/specification/latest",
@@ -358655,6 +358814,43 @@
         "data",
         "productivity",
         "graphics"
+      ]
+    },
+    {
+      "name": "CanCut",
+      "genre": "other",
+      "url": "https://github.com/thumanggors/cancut",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声認識・音声合成の対応言語と日本語対応はREADMEから確認できない。ソースコードのライセンスはGPL-3.0だが、同梱の音楽・効果音それぞれの利用条件は添付READMEから確認できない。",
+      "repo": "thumanggors/cancut",
+      "stars": 144,
+      "forks": 25,
+      "open_issues": 12,
+      "size_kb": 6938,
+      "language": "Rust",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/aiaicreate/status/2137913783549132992"
+      ],
+      "fetched_at": "2026-12-29T17:20:59.971774+00:00",
+      "path": "entries/other/thumanggors-cancut.md",
+      "summary": "READMEによると、タイムラインでの動画編集、自動字幕、SRTの読み込み・保存、背景除去、テキスト読み上げ、MP4・MOVへの書き出しに対応する。AIエージェントは複数の外部サービスまたはローカルサーバーを選択できる。AIによる画像・動画生成は未対応と記載されている。",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "agent",
+        "media"
       ]
     },
     {
