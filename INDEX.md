@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14200 件 — リポジトリ 8896, リンク集 459, 記事 3857, モデル 965, プロンプト 23 / ⚑ 要確認 12322 件
+収録 14202 件 — リポジトリ 8897, リンク集 459, 記事 3858, モデル 965, プロンプト 23 / ⚑ 要確認 12323 件
 
-## リポジトリ（8896）
+## リポジトリ（8897）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -14203,7 +14203,7 @@
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-29 | unknown |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-29 | MIT |
 
-### ゲーム開発（265）
+### ゲーム開発（266）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -14347,6 +14347,7 @@
 | [Three CC0 pixel art game kits](entries/link-asset/spriteai-org-free-cc0-pixel-game-kits.md) | 1 | 0 | 月次 | 2 | 2026-12-24 | 2026-12-26 | 2026-12-29 | CC0-1.0 |
 | [magictools](entries/link-inspiration/ellisonleao-magictools.md) ⚑ | 18,044 | 1,453 | 毎日 | 77 | 2026-12-11 | 2026-12-16 | 2026-12-29 | MIT |
 | [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) ⚑ | 3,275 | 261 | 停滞 | 0 | 2026-08-25 | 2026-12-16 | 2026-12-29 | CC-BY-SA-4.0 |
+| [Starglade](entries/link-inspiration/kevintngo-starglade.md) ⚑ | 13 | 9 | 月次 | 3 | 2026-12-10 | 2026-12-29 | 2026-12-29 | unknown |
 | [Godot MCP](entries/mcp-server/coding-solo-godot-mcp.md) ⚑ | 7,098 | 576 | 停滞 | 0 | 2026-04-16 | 2026-12-16 | 2026-12-29 | MIT |
 | [Unreal MCP](entries/mcp-server/chongdashu-unreal-mcp.md) ⚑ | 2,172 | 357 | 停滞 | 0 | 2025-04-22 | 2026-12-18 | 2026-12-29 | unknown |
 | [Godot MCP Native](entries/mcp-server/yurineko73-godot-mcp-native.md) ⚑ | 911 | 77 | 週次 | 6 | 2026-12-22 | 2026-12-22 | 2026-12-29 | MIT |
@@ -17524,7 +17525,7 @@
 | [Yuzu-TTS Mini](entries/tts-audio/skins-777-yuzu-tts-mini.md) ⚑ | 15 | 1 | 月次 | 1 | 2026-12-26 | 2026-12-28 | 2026-12-29 | Apache-2.0 |
 | [Hermes Face](entries/tts-audio/jungwoos-hermes-plugin-face.md) ⚑ | 1 | 0 | 週次 | 18 | 2026-12-10 | 2026-12-28 | 2026-12-29 | MIT |
 
-### 作例・アイデア収集（68）
+### 作例・アイデア収集（69）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -17592,6 +17593,7 @@
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-29 | CC0-1.0 |
 | [Awesome GPT-6.3 Astra Videos](entries/link-inspiration/yihui-dev-awesome-gpt-astra-6-3.md) ⚑ | 21 | 2 | 週次 | 8 | 2026-12-19 | 2026-12-26 | 2026-12-29 | MIT |
 | [Aesthetic Atlas](entries/link-inspiration/wechat-numbshark-aesthetic-atlas.md) ⚑ | 15 | 1 | 週次 | 9 | 2026-12-09 | 2026-12-26 | 2026-12-29 | MIT |
+| [Starglade](entries/link-inspiration/kevintngo-starglade.md) ⚑ | 13 | 9 | 月次 | 3 | 2026-12-10 | 2026-12-29 | 2026-12-29 | unknown |
 | [Awesome Brains](entries/link-inspiration/lakshyabuilds-awesome-brains.md) ⚑ | 9 | 0 | 停滞 | 0 | 2026-04-26 | 2026-12-23 | 2026-12-29 | CC0-1.0 |
 | [Awesome GPT-6.3 Astra](entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md) ⚑ | 9 | 1 | 週次 | 4 | 2026-12-12 | 2026-12-22 | 2026-12-29 | CC0-1.0 |
 | [Kehribar Kahve — Scroll-driven Coffee Scrollytelling Site](entries/link-inspiration/berkayozdmr21-coffee-scrollytelling-site.md) ⚑ | 3 | 0 | 停滞 | 0 | 2026-11-26 | 2026-12-26 | 2026-12-29 | unknown |
@@ -23268,9 +23270,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3857）
+## 記事（3858）
 
-### 用途未判定（893）
+### 用途未判定（894）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23283,6 +23285,7 @@
 - **[A Frontier de Sitter model in M theory](articles/2026-12-18-author-a-frontier-de-sitter-model-in-m-theory.md)** ⚑
 - **[A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints](articles/2026-12-24-author-a-polynomial-time-proportional-and-committee-monotone-rule-for-ranked-ballots-wi.md)** ⚑
 - **[A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease](articles/2026-12-14-author-a-potent-lariat-peptide-that-selectively-inhibits-the-sars-cov-2-papain-like-pro.md)** ⚑
+- **[A Statement from Cryptography Researchers](articles/2026-12-11-author-a-statement-from-cryptography-researchers.md)**
 - **[A Western Comedy Short Film Made with HappyWan](articles/2026-12-19-author-a-western-comedy-short-film-made-with-happywan.md)**
 - **[A current AI model on used 2018 graphics cards: what we learned](articles/2026-11-18-author-a-current-ai-model-on-used-2018-graphics-cards-what-we-learned.md)** ⚑
 - **[A gauge-invariant measure for lattice chiral fermions](articles/2026-10-06-author-a-gauge-invariant-measure-for-lattice-chiral-fermions.md)**
@@ -36035,6 +36038,7 @@
 - [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) — unverified / 目录中的项目能力、维护状态及“真正能用”等评价是 README 的整理说明，未在本次审查中逐项核验；README 引用的行业数据也未独立确认。
 - [Awesome GPT-6.3 Astra Videos](entries/link-inspiration/yihui-dev-awesome-gpt-astra-6-3.md) — unverified / READMEはリポジトリ内の動画・画像・プロンプト等の個別コンテンツの利用条件を明記していません。MIT表記はリポジトリのライセンス情報であり、個別コンテンツの再利用許可を示すものではありません。
 - [Aesthetic Atlas](entries/link-inspiration/wechat-numbshark-aesthetic-atlas.md) — unverified / 一次資料で未確認: 技術背景。
+- [Starglade](entries/link-inspiration/kevintngo-starglade.md) — unverified / リポジトリおよび収録素材のライセンス・利用条件は不明。READMEの記述に基づく紹介であり、制作手順の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [Awesome Brains](entries/link-inspiration/lakshyabuilds-awesome-brains.md) — unverified / 料金、評価、自己ホスト条件はリポジトリ著者の記述。各ツールの最新公式条件は未確認。
 - [Awesome GPT-6.3 Astra](entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md) — unverified / 掲載内容はリポジトリ作者がXから収集し手作業で確認したと説明している。各作品や作者の説明、制作時間・費用などの主張は独立検証されていない。
 - [Kehribar Kahve — Scroll-driven Coffee Scrollytelling Site](entries/link-inspiration/berkayozdmr21-coffee-scrollytelling-site.md) — unverified / リポジトリのライセンスは確認できず、利用・改変・再配布の条件は不明。READMEによるとページ本文はトルコ語で、ブランド情報・連絡先・住所はプレースホルダー。記載された機能や動作は独立検証していない。 GitHub APIでライセンスを確認できていません。

@@ -1,5 +1,5 @@
 {
-  "count": 14200,
+  "count": 14202,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71361,6 +71361,25 @@
       ],
       "fetched_at": "2026-12-21T16:31:00.165689+00:00",
       "path": "articles/2026-12-14-author-a-potent-lariat-peptide-that-selectively-inhibits-the-sars-cov-2-papain-like-pro.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "A Statement from Cryptography Researchers",
+      "genre": "article",
+      "url": "https://cryptography-letter.ai/",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2131435031117889876"
+      ],
+      "fetched_at": "2026-12-29T06:00:13.143779+00:00",
+      "path": "articles/2026-12-11-author-a-statement-from-cryptography-researchers.md",
       "purposes": [
         "unclassified"
       ]
@@ -233943,6 +233962,41 @@
         "inspiration",
         "image-gen",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Starglade",
+      "genre": "link-inspiration",
+      "url": "https://github.com/kevintngo/starglade",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリおよび収録素材のライセンス・利用条件は不明。READMEの記述に基づく紹介であり、制作手順の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "kevintngo/starglade",
+      "stars": 13,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 493439,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2131207862819131769"
+      ],
+      "fetched_at": "2026-12-29T06:12:55.629739+00:00",
+      "path": "entries/link-inspiration/kevintngo-starglade.md",
+      "summary": "ブラウザでボットと1対1の対戦を行うトップダウン型MOBA。READMEには、生成AIを使ったアートや音声の制作と、画像をピクセル化してゲーム用アトラスにまとめる素材パイプラインが紹介されている。",
+      "purposes": [
+        "inspiration",
+        "game"
       ]
     },
     {
