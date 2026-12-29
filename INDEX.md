@@ -2,7 +2,7 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14218 件 — リポジトリ 8902, リンク集 459, 記事 3867, モデル 967, プロンプト 23 / ⚑ 要確認 12330 件
+収録 14220 件 — リポジトリ 8902, リンク集 459, 記事 3867, モデル 969, プロンプト 23 / ⚑ 要確認 12332 件
 
 ## リポジトリ（8902）
 
@@ -19444,9 +19444,9 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（967）
+## モデル（969）
 
-### モデル推論・配信（442）
+### モデル推論・配信（443）
 
 - **[Dust Research v1 9B GGUF](models/3d-motion/mradermacher-dust-research-v1-9b-gguf.md)** ⚑
   - SandflowのDust 9BをGGUF形式に量子化した配布物。元モデルは画像または文章からSand3DのPythonプログラムを生成する。生成したプログラムを実行して3D形状を作成し、コードの数値や部品を編集できると作者は説明している。元モデルの対象は工業製品のような形状、植物・岩・地形、CAD部品で、動物や人物は
@@ -20296,6 +20296,8 @@
   - Gemma 4 E2B-pro-40LをGGUF形式で量子化したモデル群。配布ページにはQ2_KからF16までの複数形式があり、llama.cpp、Ollama、Transformersなどでの利用例が記載されている。
 - **[gemma-4-E2B-pro-40L-i1-GGUF](models/other/mradermacher-gemma-4-e2b-pro-40l-i1-gguf.md)** ⚑
   - Firworksのgemma-4-E2B-pro-40LをGGUF形式で量子化したモデルを取得し、対応するローカル推論ソフトで利用できる。配布ページには複数のi1量子化ファイルがあり、例としてQ4_K_Mは約4.0 GBと記載されている。配布者はQ4_K_Mを「fast, recommended」と説明しているが、速度
+- **[llm-jp-4.2-8b-thinking-abliterated-GGUF](models/other/t0mannn-llm-jp-4.2-8b-thinking-abliterated-gguf.md)** ⚑
+  - llm-jp-4.2-8b-thinkingを基に、回答拒否の挙動を抑える改変を施したテキスト生成モデルのGGUF版。配布者はQ4_K_M版の単一ターン評価400問で明示的な拒否が0件、最終回答あり388件、トークン上限到達12件だったと報告している。回答内容の正確性は監査しておらず、複数ターンや別のサンプリング設定で
 - **[mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF](models/other/mradermacher-deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-gguf.md)** ⚑  free / mradermacher
   - xtools-atの9B Heretic版を第三者がGGUFへ変換した配布。紹介対象Q4_K_Mは5629111968bytesの記録。
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
@@ -20333,7 +20335,7 @@
 - **[WeMM-Video-4B · GGUF Q4_K_M](models/video-gen/tencent-wemm-video-4b-gguf.md)**
   - テキスト、画像、音声、動画を入力し、テキストで応答するGGUF Q4_K_M版。動画は映像フレームのみ、または元の音声トラックと合わせて処理する例が掲載されています。モデルカードでは中国語・英語の二言語モデルファミリーと説明されています。
 
-### 言語モデル・自然言語処理（303）
+### 言語モデル・自然言語処理（304）
 
 - **[CCORE Qwen3.5-4B-GLB-3D-Coder](models/3d-motion/ccore-qwen3.5-4b-glb-3d-coder.md)** ⚑
   - テキスト指示から、プレビューと「Export GLB」ボタンを備えたThree.jsのHTML/JavaScriptページを生成するモデル。生成したページをブラウザで開いてシーンを確認し、GLBを書き出してGodotなどGLB対応エディタへ取り込む使い方が案内されている。アニメーションが必要な場合は指示に含め、書き出し
@@ -20907,6 +20909,8 @@
   - Gemma 3 270M ITを元に拒否動作を変更したテキスト生成モデル。モデルカードによると、Heretic 2.xのArbitrary-Rank AblationとTPEハイパーパラメータ探索で変更した。
 - **[gpt-oss-120b](models/other/openai-gpt-oss-120b.md)** ⚑
   - OpenAIのオープンウェイト大規模言語モデル。公式カードは汎用の推論・エージェント用途、関数呼び出し、構造化出力、ファインチューニングを案内し、推論レベルをlow・medium・highから設定できるとしている。
+- **[llm-jp-4.2-8b-thinking-abliterated-GGUF](models/other/t0mannn-llm-jp-4.2-8b-thinking-abliterated-gguf.md)** ⚑
+  - llm-jp-4.2-8b-thinkingを基に、回答拒否の挙動を抑える改変を施したテキスト生成モデルのGGUF版。配布者はQ4_K_M版の単一ターン評価400問で明示的な拒否が0件、最終回答あり388件、トークン上限到達12件だったと報告している。回答内容の正確性は監査しておらず、複数ターンや別のサンプリング設定で
 - **[mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF](models/other/mradermacher-deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-gguf.md)** ⚑  free / mradermacher
   - xtools-atの9B Heretic版を第三者がGGUFへ変換した配布。紹介対象Q4_K_Mは5629111968bytesの記録。
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
@@ -22843,7 +22847,7 @@
 - **[WePocketModel 1.0 4B](models/rag/tencent-wepocketmodel1.0-4b.md)** ⚑
   - 公式モデルカードでは、テキスト・画像・両者を交互に含む入力からの文章生成（OCR、画像キャプション、視覚質問応答など）、画像とテキストのL2正規化埋め込みによる検索・候補順位付け、選択肢・順序スコア・二値判断を挙げている。4B版の埋め込み次元は2048で、64、128、256、512、1024、2048次元を選択できる
 
-### 文書処理・資料作成（16）
+### 文書処理・資料作成（17）
 
 - **[OfficeRL-9B](models/agent-framework/baidu-frontier-research-officerl-9b.md)** ⚑
   - 配布元は、Excel・Word・PowerPointの編集を行うマルチモーダルなOffice編集エージェントとして説明しています。モデルカード掲載の評価では、OfficeRL-9BについてSpreadsheetBench Verif. 60.8%、PPT-Eval成功率52.5%・平均70.3、WordEval 19.
@@ -22867,6 +22871,8 @@
   - テキスト・JSONと任意の画像やPDFを入力し、指定した型に従って値、リスト、数値推定、予測系列を返す。抽出の信頼度やnull確率、推定・予測の分位点を取得できる。出力の完全性と入力切り詰めの確認が必要。
 - **[Clairic Flash](models/other/cloudflare-clairic-flash.md)** ⚑
   - 文章・JSON・画像・PDFを入力し、指定したフィールドの型に沿って値を抽出できる。数値、日付、真偽値、リスト、オブジェクトなどに対応し、数値推定や予測系列の出力も扱う。公式カードによれば、抽出結果には信頼度やnull確率が付く。テキスト内で一意に一致する根拠には文字位置が付く。
+- **[DT-OCR-1.0](models/other/inclusionai-dt-ocr-1.0.md)** ⚑
+  - 切り出した画像から印刷文字、表、数式を認識するOCRモデル。表はOTSL、数式はLaTeXとして出力する。別途提供されるレイアウト解析モデルとパイプラインを組み合わせると、複数ページのPDFや画像を解析し、Markdownと構造化JSONを出力できる。文字の欠落、数式の誤読、読み順の誤りがあり得るため、重要な内容は原文
 - **[Myna OCR](models/other/greasebird-myna-ocr.md)** ⚑
   - PDFの既存テキスト層と画像領域のOCRを組み合わせ、読み順付きHTML、座標付きJSON、検索可能なPDFを出力する。表はHTML、数式はLaTeXとして取り出す設計。
 - **[PaddleOCR-VL-1.5](models/other/paddlepaddle-paddleocr-vl-1.5.md)** ⚑
@@ -39903,6 +39909,7 @@
 - [Contour C2 Lite NemoChonk Nano 95B A7B GGUF](models/other/nivhypyr-contour-c2-lite-nemochonk-nano-95b-a7b-gguf.md) — unverified / 配布ページのREADMEとLICENSE本文は取得できず、詳細な依存関係、ライセンスの利用条件、正式な起動設定は不明。
 - [Cyber-Frost-35B-FP8](models/other/blackfrost-ai-cyber-frost-35b-fp8.md) — unverified / ベンチマーク結果、性能値、記載されたB300環境での検証状況は配布者の報告であり、独立した再測定はしていません。記載の実行例が現在の各ランタイム・ハードウェア構成で再現するかは未確認です。
 - [CytoNucs](models/other/podtyazhki1337-cytonucs.md) — unverified / Hugging Faceのモデルカード本文は取得できず、重みの具体的なライセンスと全収録ファイルは未確認。配布メタデータのlicenseはother。コードのMITライセンスを重みの利用条件に適用できるかは不明。性能は作者の報告に基づく。
+- [DT-OCR-1.0](models/other/inclusionai-dt-ocr-1.0.md) — unverified / 日本語OCRの対応状況は公式資料で確認できない。
 - [Dark-Frost-35B](models/other/blackfrost-ai-dark-frost-35b.md) — unverified / 実機での動作、性能、再現性は独立に確認していない。配布者は本モデルを実験的リリースと説明している。
 - [Decision Logger by Avid](links/other/x.ai-decision-logger-by-avid.md) — unverified / 実際の記録精度や「理由を捏造しない」という説明の実効性は未確認。利用にはGrok Botが必要。料金・登録条件の詳細はこのボット固有のページでは確認できなかった。
 - [DeepSeek V4.1 Flash 1017 Uncensored GSQ-RCO GGUF](models/other/atomicchat-deepseek-v4.1-flash-1017-uncensored-gsq-rco-gguf.md) — unverified / 記載されたベンチマーク、単一12 GB GPUでの実行条件、実用性は独立検証していない。実行にはモデル本体のほか、配布者が案内する約110 GBの共有Engramファイルが必要。元投稿の「完全無料・カード不要」は別サービスについての主張で、このモデルの配布ページからは確認できない。
@@ -40107,6 +40114,7 @@
 - [gpt-oss-120b](models/other/openai-gpt-oss-120b.md) — unverified / 投稿者は自身の環境で動作したと報告しているが、独立実測ではない。公式カードは単一80GB GPUでの利用を想定しており、16GB GPU 2枚構成での動作や性能は公式資料では確認できない。
 - [image-slice](entries/other/junglin830-image-slice.md) — unverified / 一次資料で未確認: 有効性。
 - [langfix](entries/other/druadach-langfix.md) — unverified / unverified。実用・再現性は未確認。READMEによるとAPIキーは既定で平文保存される。環境変数による指定が可能。
+- [llm-jp-4.2-8b-thinking-abliterated-GGUF](models/other/t0mannn-llm-jp-4.2-8b-thinking-abliterated-gguf.md) — unverified / 引用投稿の「8Bで33B越え」を裏付ける比較対象や評価条件は、対象モデルカードでは確認できなかった。配布者の評価結果は独立検証されていない。
 - [meeting-transcriber](entries/other/myamazum-meeting-transcriber.md) — unverified / 議事録生成時に --allow-cloud を指定すると、文字起こし本文・話者表示名・時刻などがCodexの設定済み接続先へ送信される。認識や議事録の内容の正しさは人による確認が必要。依存ソフトウェア・モデルの利用条件は各資料で確認が必要。
 - [meow](entries/other/sachinyadavaug20-meow.md) — unverified / Neovimとの63/63ケース一致と127msの起動時間は作者の報告。独立実測は未確認。
 - [mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF](models/other/mradermacher-deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-gguf.md) — unverified / 原チェックではMTPテンソル欠落とconfig不一致によるllama.cppのロード失敗報告。元重み修復後の再生成・ロードは未確認。能力保持の宣伝は未追試。 当方でインストール・推論・生成・ベンチ再現はしていない。

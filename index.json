@@ -1,5 +1,5 @@
 {
-  "count": 14218,
+  "count": 14220,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -376778,6 +376778,33 @@
       ]
     },
     {
+      "name": "DT-OCR-1.0",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語OCRの対応状況は公式資料で確認できない。",
+      "model": "inclusionAI/DT-OCR-1.0",
+      "downloads": 0,
+      "likes": 20,
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137726546651591163"
+      ],
+      "fetched_at": "2026-12-29T11:13:54Z",
+      "path": "models/other/inclusionai-dt-ocr-1.0.md",
+      "summary": "切り出した画像から印刷文字、表、数式を認識するOCRモデル。表はOTSL、数式はLaTeXとして出力する。別途提供されるレイアウト解析モデルとパイプラインを組み合わせると、複数ページのPDFや画像を解析し、Markdownと構造化JSONを出力できる。文字の欠落、数式の誤読、読み順の誤りがあり得るため、重要な内容は原文",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Dark-Frost-35B",
       "genre": "other",
       "url": "https://huggingface.co/Blackfrost-AI/Dark-Frost-35B",
@@ -383472,6 +383499,34 @@
       "summary": "選択した文章の文法、綴り、語の組み合わせ、明らかな句読点の誤りを校正し、変更理由を表示する。1回につき最大1,500文字。表現の推敲、翻訳、カスタムプロンプト、確認画面を省く置換も設定できる。",
       "purposes": [
         "translation"
+      ]
+    },
+    {
+      "name": "llm-jp-4.2-8b-thinking-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/T0MANnn/llm-jp-4.2-8b-thinking-abliterated-GGUF",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "引用投稿の「8Bで33B越え」を裏付ける比較対象や評価条件は、対象モデルカードでは確認できなかった。配布者の評価結果は独立検証されていない。",
+      "model": "T0MANnn/llm-jp-4.2-8b-thinking-abliterated-GGUF",
+      "downloads": 0,
+      "likes": 3,
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "license": "apache-2.0",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137710357007527995"
+      ],
+      "fetched_at": "2026-12-29T11:19:27Z",
+      "path": "models/other/t0mannn-llm-jp-4.2-8b-thinking-abliterated-gguf.md",
+      "summary": "llm-jp-4.2-8b-thinkingを基に、回答拒否の挙動を抑える改変を施したテキスト生成モデルのGGUF版。配布者はQ4_K_M版の単一ターン評価400問で明示的な拒否が0件、最終回答あり388件、トークン上限到達12件だったと報告している。回答内容の正確性は監査しておらず、複数ターンや別のサンプリング設定で",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
