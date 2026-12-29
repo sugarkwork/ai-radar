@@ -1,5 +1,5 @@
 {
-  "count": 14113,
+  "count": 14135,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8643,6 +8643,40 @@
       ]
     },
     {
+      "name": "Motion Canvas Examples",
+      "genre": "3d-motion",
+      "url": "https://github.com/motion-canvas/examples",
+      "repo": "motion-canvas/examples",
+      "license": "MIT",
+      "stars": 1189,
+      "language": "JavaScript",
+      "created": "2022-06-21",
+      "updated": "2024-03-21",
+      "forks": 84,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 94898,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2130434271030476832"
+      ],
+      "fetched_at": "2026-12-29T02:04:14.932285+00:00",
+      "path": "entries/3d-motion/motion-canvas-examples.md",
+      "summary": "Motion Canvasで作られた動画のサンプルを実行できる。READMEにはCould This Asset Be Code、One Year of Motion Canvas、Smooth Parallax、Motion Canvas is now Open Source!、Deferred Lights、Mot",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Interactive Particles with Three.js",
       "genre": "3d-motion",
       "url": "https://github.com/brunoimbrizi/interactive-particles",
@@ -11897,6 +11931,42 @@
       "summary": "threestudioを基盤に、MVDreamを用いたSDSによるテキスト条件付き3D生成を実行できます。READMEにはsoft-shadingなしの省メモリ・高速設定と、論文で使用したsoft-shading設定が案内されています。作者は大きなCFG guidanceで生じるテクスチャの過飽和を緩和するrescal",
       "purposes": [
         "3d-motion",
+        "assets"
+      ]
+    },
+    {
+      "name": "Spellcast3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/IgorAherne/Spellcast3d",
+      "repo": "IgorAherne/Spellcast3d",
+      "license": "AGPL-3.0",
+      "stars": 537,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-12-17",
+      "forks": 53,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23097,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、構成要素ごとにライセンスが異なり、一部には非商用利用の制限があると記載。生成物の販売前に各構成要素の条件確認が必要。個々の外部モデルの利用条件や、記載された機能の実機での再現性はこのREADMEだけでは独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2130298418476257748"
+      ],
+      "fetched_at": "2026-12-29T02:08:31.332363+00:00",
+      "path": "entries/3d-motion/igoraherne-spellcast3d.md",
+      "summary": "READMEによると、画像または複数視点の画像からテクスチャ付き高密度メッシュを生成し、リトポロジーでUV付き低ポリゴンメッシュを作成、詳細テクスチャを投影・ベイクする。GLB、FBX、OBJとPBRマップを出力できる。複数アセットを画像生成、3D生成、リトポロジー、投影の段階ごとにまとめて処理する設計。",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
         "assets"
       ]
     },
@@ -31560,6 +31630,39 @@
       ]
     },
     {
+      "name": "CONNECT AI Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/wonseokjung/connect-ai-blender",
+      "repo": "wonseokjung/connect-ai-blender",
+      "license": "MIT",
+      "stars": 3,
+      "forks": 27,
+      "open_issues": 0,
+      "size_kb": 32187,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 13,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130361776005152837"
+      ],
+      "fetched_at": "2026-12-29T01:54:37.920489+00:00",
+      "path": "entries/3d-motion/wonseokjung-connect-ai-blender.md",
+      "summary": "Blenderのレシピ60種を使い、照明、カメラ移動、マテリアル、Geometry Nodes、3Dテキスト、物理演算などを含むショットをJSONで組み立てる。READMEでは、例やコミュニティ作品からベースを選ぶか、新しい候補を探し、ショットを構築・検証してドラフトを作成し、16:9と9:16でレンダーする流れを案内",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "ComfyUI-2T3-Mocap",
       "genre": "3d-motion",
       "url": "https://github.com/DavidSchobl/ComfyUI-2T3-Mocap",
@@ -33095,6 +33198,26 @@
       "path": "articles/2026-11-19-author-adapixflow-learning-continuous-time-3d-dynamics-across-scenes-from-sparse-multi.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.04328",
+      "published": "2026-12-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2130369319984845116"
+      ],
+      "fetched_at": "2026-12-29T01:54:07.433570+00:00",
+      "path": "articles/2026-12-02-author-aftermath-predicting-3d-world-motion-from-human-and-robot-actions.md",
+      "purposes": [
+        "3d-motion",
+        "robotics"
       ]
     },
     {
@@ -37429,6 +37552,34 @@
       ]
     },
     {
+      "name": "WVY-3D-23m",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/StarpowerTechnology/WVY-3D-23m",
+      "model": "StarpowerTechnology/WVY-3D-23m",
+      "license": "apache-2.0",
+      "downloads": 166,
+      "likes": 3,
+      "created": "2026-11-14",
+      "updated": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応語彙は25種類の物体と6種類のスタイルに限られ、任意のメッシュを作るモデルではないと作者が説明。作者掲載のベンチマークでは未学習の物体・スタイル組合せ240件中218件が規定チェックを通過した一方、SVGは64/80件で、チェックを通過しても形状が不完全な例がある。これらはモデルカード記載の作者評価であり、独立した再現確認ではない。",
+      "type": "model",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2130301370120958024"
+      ],
+      "fetched_at": "2026-12-29T02:01:36.364064+00:00",
+      "path": "models/3d-motion/starpowertechnology-wvy-3d-23m.md",
+      "summary": "短いプロンプトから、three.jsでTHREE.Groupを構築するJavaScript、単体のSVG文書、または符号付き距離関数を使うGLSL ES 3.0フラグメントシェーダーを生成する。モデルカード記載のブラウザSpaceでは生成コードを実行でき、three.js出力をGLBとして書き出せる。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "Waifu2D: We Animate Illustrations For You",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2612.20310",
@@ -41132,6 +41283,40 @@
       ]
     },
     {
+      "name": "Agent Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/agentskills/agentskills",
+      "repo": "agentskills/agentskills",
+      "license": "Apache-2.0",
+      "stars": 28504,
+      "language": "Python",
+      "created": "2025-12-16",
+      "updated": "2026-11-04",
+      "forks": 2146,
+      "open_issues": 163,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応クライアントを個別列挙しておらず、依存関係や実行条件も記載されていません。個別クライアントでの互換性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137536695335809504"
+      ],
+      "fetched_at": "2026-12-29T02:15:16.112443+00:00",
+      "path": "entries/agent-framework/agentskills-agentskills.md",
+      "summary": "専門知識や作業手順を、エージェント向けのスキルとしてまとめて再利用できます。スキルにはSKILL.mdのほか、任意でスクリプト、参照資料、テンプレートなどを含められます。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "12-Factor Agents",
       "genre": "agent-framework",
       "url": "https://github.com/humanlayer/12-factor-agents",
@@ -44773,6 +44958,41 @@
       "summary": "自然言語のゴールを渡すと、エージェントが画面を読み、tap・swipe・文字入力・アプリ起動まで自分で組み立てて実行する(Android 実機/エミュレータ、iOS 実機/シミュレータ)。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "AiSOC",
+      "genre": "agent-framework",
+      "url": "https://github.com/beenuar/AiSOC",
+      "repo": "beenuar/AiSOC",
+      "license": "AGPL-3.0",
+      "stars": 9797,
+      "language": "Python",
+      "created": "2026-05-02",
+      "updated": "2026-12-29",
+      "forks": 1132,
+      "open_issues": 40,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 266894,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・動作例や性能に関する説明はプロジェクト作者の記述。独立した実機検証は行っていない。READMEによるとルールライブラリ7,409件中、実行可能なのは3,525件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/shenxiankk/status/2130350191555600696"
+      ],
+      "fetched_at": "2026-12-29T02:12:50.175191+00:00",
+      "path": "entries/agent-framework/beenuar-aisoc.md",
+      "summary": "READMEによると、セキュリティテレメトリを正規化し、実行可能な検知ルールで検知してインシデントにまとめ、AIエージェントで調査し、対応案を提示する。エージェントのプロンプトとツール呼び出しを記録し、対応をベンダーへ送る前に人が承認する構成。脅威インテリジェンスの追加情報で過去の収集データを再スキャンする説明もある。",
+      "purposes": [
+        "agent-framework",
+        "security"
       ]
     },
     {
@@ -61887,6 +62107,40 @@
       ]
     },
     {
+      "name": "pi-fusion",
+      "genre": "agent-framework",
+      "url": "https://github.com/synthetic-recon/pi-fusion",
+      "repo": "synthetic-recon/pi-fusion",
+      "license": "MIT",
+      "stars": 59,
+      "language": "TypeScript",
+      "created": "2026-06-14",
+      "updated": "2026-12-22",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 2283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137443520239616190"
+      ],
+      "fetched_at": "2026-12-29T01:59:52.679593+00:00",
+      "path": "entries/agent-framework/synthetic-recon-pi-fusion.md",
+      "summary": "Piで認証済みの複数モデルに質問を並列送信し、judgeモデルが回答間の合意点、矛盾、部分的な網羅、独自の洞察、見落としを整理。その分析を受けてアクティブモデルが最終回答を作る。README記載の機能説明であり、回答品質の独立評価は未実施。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Imagination Studio for Hermes",
       "genre": "agent-framework",
       "url": "https://github.com/Keys-Wasserman/hermes-imagination-studio",
@@ -71815,6 +72069,27 @@
       "path": "articles/2026-12-13-author-ai-news-sunday-december-13-2026-openai-lean.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI safety can’t wait—We need bold action now to protect the public",
+      "genre": "article",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "政策提案とリスク評価は著者の主張として掲載。独立した裏付けや提案の実施状況はこの記事だけでは確認していない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/satyanadella/status/2130308889682063790"
+      ],
+      "fetched_at": "2026-12-29T01:49:55.649532+00:00",
+      "path": "articles/2026-12-08-author-ai-safety-can-t-wait-we-need-bold-action-now-to-protect-the-public.md",
+      "purposes": [
+        "policy"
       ]
     },
     {
@@ -123444,6 +123719,27 @@
       ]
     },
     {
+      "name": "WorldLatent: A Unified 4D Latent Space for World Perception and Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.31209",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や生成品質は論文著者による実験報告で、独立した再現確認ではない。確認した論文・プロジェクトページには重みや推論コードの配布案内を確認できなかった。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125680673344348161"
+      ],
+      "fetched_at": "2026-12-29T02:12:08.453054+00:00",
+      "path": "articles/2026-11-23-author-worldlatent-a-unified-4d-latent-space-for-world-perception-and-generation.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.13168",
@@ -133254,6 +133550,27 @@
       "path": "articles/2026-11-25-author-ai-125-rtx-5060-ti-16gb-3-44-ai-h3-drama-studio-24-281-84.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI研究室(128) H3Remover——MiniMax H3を「消す」道具に。基盤を凍結し、強化学習のLoRAでマスクの物体を影・反射ごと消す",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/26/genai-lab-128-h3remover-video-object-removal-minimax-h3-base-ref2va-frozen-rl-lora-rank16-diffusionart-no-paired-data-depth-geometry-appearance-rewards-hpsv3-960x544-124f-50-steps-sam-3-1-pi4-arxiv-26/",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事執筆者は実機で未検証と明記しており、記事記載の推論手順や動作条件の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2125688881718952190"
+      ],
+      "fetched_at": "2026-12-29T01:52:29.465150+00:00",
+      "path": "articles/2026-11-26-author-ai-128-h3remover-minimax-h3-lora.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -145818,6 +146135,40 @@
       "fetched_at": "2026-11-23T21:43:59Z",
       "path": "entries/coding-agent/t3dotgg-tstack.md",
       "summary": "PRの説明作成、CIやレビュー指摘への対応、複数モデルによるレビューなどの手順を、用途別のスキルとしてエージェントから呼び出せる。READMEに記載された機能で、実行結果は未検証。 [README](https://raw.githubusercontent.com/t3dotgg/tstack/main/README",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Task Observer (One Skill to Rule Them All)",
+      "genre": "coding-agent",
+      "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "repo": "rebelytics/one-skill-to-rule-them-all",
+      "license": "CC-BY-4.0",
+      "stars": 4290,
+      "language": "Markdown",
+      "created": "2026-02-15",
+      "updated": "2026-12-23",
+      "forks": 449,
+      "open_issues": 43,
+      "commits_30d": 87,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5856,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・利用報告は作者による記述で、独立した動作検証ではない。本文にある効果や連携実績の実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137511548037865937"
+      ],
+      "fetched_at": "2026-12-29T01:49:33.347248+00:00",
+      "path": "entries/coding-agent/rebelytics-one-skill-to-rule-them-all.md",
+      "summary": "作業セッションを観察し、繰り返し現れる作業パターンから新しいスキル候補を見つけたり、利用者の修正・好み・不足を既存スキルの改善案にまとめたりするメタスキル。観察ログには対象スキルと提案内容を記録し、利用者がレビューして変更を承認する。READMEによると、対話形式のレビューでは変更ごとに承認し、定期レビューでは判断不要",
       "purposes": [
         "coding-agent"
       ]
@@ -163697,6 +164048,41 @@
       ]
     },
     {
+      "name": "pi-ask-user",
+      "genre": "coding-agent",
+      "url": "https://github.com/edlsh/pi-ask-user",
+      "repo": "edlsh/pi-ask-user",
+      "license": "MIT",
+      "stars": 209,
+      "language": "TypeScript",
+      "created": "2026-02-16",
+      "updated": "2026-12-25",
+      "forks": 57,
+      "open_issues": 2,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 46,
+      "size_kb": 2290,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作や再現性は独立確認していない。添付READMEの範囲では依存関係と対応OSの明記を確認できない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137443520239616190"
+      ],
+      "fetched_at": "2026-12-29T01:59:00.827536+00:00",
+      "path": "entries/coding-agent/edlsh-pi-ask-user.md",
+      "summary": "Piパッケージとして対話式のask_userツールを追加し、エージェント実行中にユーザーの判断を収集する。READMEでは、検索可能な単一選択、複数選択、自由記述、独立した2〜4問の一括提示と送信前レビュー、選択時の追加コンテキスト、タイムアウト、overlayまたはinline表示、対話UIが利用できない場合のフォー",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "agent-startup-kit",
       "genre": "coding-agent",
       "url": "https://github.com/Blink-h/agent-startup-kit",
@@ -166153,6 +166539,41 @@
       ]
     },
     {
+      "name": "pi-maestro-flow",
+      "genre": "coding-agent",
+      "url": "https://github.com/catlog22/pi-maestro-flow",
+      "repo": "catlog22/pi-maestro-flow",
+      "license": "MIT",
+      "stars": 130,
+      "language": "TypeScript",
+      "created": "2026-07-07",
+      "updated": "2026-12-28",
+      "forks": 18,
+      "open_issues": 7,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 74,
+      "size_kb": 27898,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、GitHub正式版v0.36.0は完全なリリースゲートを通過しておらず、検証はmacOS arm64上の限定条件にとどまる。Windowsはシミュレーションのみで、全プラットフォーム互換性やオンラインモデルでの動作は未検証。README掲載のnpm導入手順はv0.35.1。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137443520239616190"
+      ],
+      "fetched_at": "2026-12-29T01:59:50.182786+00:00",
+      "path": "entries/coding-agent/catlog22-pi-maestro-flow.md",
+      "summary": "Pi Coding Agent向けのマルチエージェント編成プラグイン。READMEは、複数の子プロセスエージェントの並列実行、DAG依存関係、構造化出力、目標に沿った複数ラウンドの実行、計画作成、永続化知識システム、実行状況の可視化などを機能として挙げている。",
+      "purposes": [
+        "coding-agent",
+        "data"
+      ]
+    },
+    {
       "name": "Awesome Motion Design Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
@@ -166959,6 +167380,40 @@
       "purposes": [
         "coding-agent",
         "assistant"
+      ]
+    },
+    {
+      "name": "pi-rust",
+      "genre": "coding-agent",
+      "url": "https://github.com/yannelli/pi-rust",
+      "repo": "yannelli/pi-rust",
+      "license": "MIT",
+      "stars": 115,
+      "language": "Rust",
+      "created": "2026-10-12",
+      "updated": "2026-12-29",
+      "forks": 21,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 27366,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137443520239616190"
+      ],
+      "fetched_at": "2026-12-29T01:59:44.270820+00:00",
+      "path": "entries/coding-agent/yannelli-pi-rust.md",
+      "summary": "LLMプロバイダー向けストリーミングAPI、ツールを呼び出すagent loop、コーディングエージェントのCLIを提供する。READMEはupstream piとの設定・セッションファイル・RPC/JSONイベントの互換性を説明している。TypeScript拡張、skills、prompt templates、the",
+      "purposes": [
+        "coding-agent",
+        "prompting",
+        "language"
       ]
     },
     {
@@ -170098,6 +170553,40 @@
         "coding-agent",
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "My Lean Pi Setup",
+      "genre": "coding-agent",
+      "url": "https://github.com/kunkun9527/my-lean-pi-setup",
+      "repo": "kunkun9527/my-lean-pi-setup",
+      "license": "unknown",
+      "stars": 61,
+      "language": "JavaScript",
+      "created": "2026-08-30",
+      "updated": "2026-12-19",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 57,
+      "size_kb": 194,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのトークン削減値は作者が記載した計測結果で、ここでは独立に再計測していない。記載の計測はPi 1.4.0上での文字数からの推定であり、実際の請求トークン数ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2137443520239616190"
+      ],
+      "fetched_at": "2026-12-29T01:59:02.307575+00:00",
+      "path": "entries/coding-agent/kunkun9527-my-lean-pi-setup.md",
+      "summary": "Pi向けの軽量版拡張4種、長文脈管理拡張の選択肢2種、トークン使用量の確認ツール、Piのベースプロンプトを短くするツール、AGENTS.mdテンプレートをまとめている。READMEは、軽量版拡張についてツールのスキーマ・説明・注入プロンプトを短縮すると説明している。",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -185278,6 +185767,27 @@
       ]
     },
     {
+      "name": "Nanolize Code with Agents",
+      "genre": "coding-agent",
+      "url": "https://arxiv.org/abs/2612.10354",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は論文著者による報告で、独立した再現確認はしていない。論文記載の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2130317728548626691"
+      ],
+      "fetched_at": "2026-12-29T01:51:11.784396+00:00",
+      "path": "articles/2026-12-07-author-nanolize-code-with-agents.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
@@ -194971,6 +195481,32 @@
       "purposes": [
         "eval",
         "language"
+      ]
+    },
+    {
+      "name": "Cekura CK-TTS Auto — Text-to-Speechベンチマーク",
+      "genre": "eval",
+      "url": "https://benchmarks.cekura.ai/text-to-speech",
+      "pricing": "free",
+      "pricing_detail": "ベンチマークページは閲覧可能。比較対象のTTSサービス料金とは別で、ページ上では各社の公開料金を掲載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格は各ベンダーの公開料金をページ記載時点で集めた比較値で、現在の請求条件や追加料金はこのページだけでは確認できない。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/tarush_agarwal_/status/2125674888493220308"
+      ],
+      "fetched_at": "2026-12-29T01:56:43Z",
+      "path": "links/eval/benchmarks.cekura.ai-cekura-ck-tts-auto-text-to-speech.md",
+      "summary": "音声エージェント用途のTTSモデルを、速度、読み上げの正確さ、停止時の挙動、価格などで比較する。",
+      "purposes": [
+        "eval",
+        "tts-audio",
+        "agent"
       ]
     },
     {
@@ -241887,6 +242423,40 @@
       "last_release_at": "2026-11-22",
       "path": "entries/mcp-server/open-pencil-open-pencil.md",
       "summary": ".figの読み書きと対応する.pen文書の読み込みができる。MCP経由でデザイン文書の調査・編集ができ、CLIでは文書検査やデザイントークンの抽出もできる。",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "Model Context Protocol",
+      "genre": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "repo": "modelcontextprotocol/modelcontextprotocol",
+      "license": "unknown",
+      "stars": 10034,
+      "language": "TypeScript",
+      "created": "2024-09-24",
+      "updated": "2026-12-29",
+      "forks": 1973,
+      "open_issues": 72,
+      "commits_30d": 57,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 109314,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137536695335809504"
+      ],
+      "fetched_at": "2026-12-29T02:16:27.486417+00:00",
+      "path": "entries/mcp-server/modelcontextprotocol-modelcontextprotocol.md",
+      "summary": "MCPの仕様、プロトコルスキーマ、公式ドキュメントを参照できる。スキーマはTypeScriptを一次定義とし、JSON Schemaも提供するとREADMEに記載。",
       "purposes": [
         "mcp-server"
       ]
@@ -309673,6 +310243,40 @@
       ]
     },
     {
+      "name": "jsonschema",
+      "genre": "other",
+      "url": "https://github.com/python-jsonschema/jsonschema",
+      "repo": "python-jsonschema/jsonschema",
+      "license": "MIT",
+      "stars": 5021,
+      "language": "Python",
+      "created": "2011-12-30",
+      "updated": "2026-12-28",
+      "forks": 778,
+      "open_issues": 65,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 56,
+      "size_kb": 4038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137536695335809504"
+      ],
+      "fetched_at": "2026-12-29T02:17:42.157515+00:00",
+      "path": "entries/other/python-jsonschema-jsonschema.md",
+      "summary": "Python向けのJSON Schema実装。READMEではDraft 2020-12、2019-09、7、6、4、3への対応、すべての検証エラーを順次取得するlazy validation、失敗したプロパティや項目を調べる機能を説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Y2A-Auto",
       "genre": "other",
       "url": "https://github.com/fqscfqj/Y2A-Auto",
@@ -315003,6 +315607,40 @@
       "summary": "公式READMEによると、WebGLを利用してブラウザー上で写真に画像効果をリアルタイムに適用するJavaScriptライブラリ。元投稿にある漫画網点効果はREADMEで確認できていない。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "OpenUU",
+      "genre": "other",
+      "url": "https://github.com/onekb/OpenUU",
+      "repo": "onekb/OpenUU",
+      "license": "MIT",
+      "stars": 3445,
+      "language": "Swift",
+      "created": "2026-11-20",
+      "updated": "2026-12-29",
+      "forks": 289,
+      "open_issues": 27,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32107,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる最大60FPS、LAN自動検出・P2P、Cloudflare WorkersまたはDockerによるサーバー構築は、添付READMEの確認できた範囲では裏付けを確認できない。投稿者の説明として扱い、READMEで確認済みの機能とは区別する。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137656836543086827"
+      ],
+      "fetched_at": "2026-12-29T02:13:56.265438+00:00",
+      "path": "entries/other/onekb-openuu.md",
+      "summary": "READMEでは、macOS、Windows、Linux、Androidの端末から単一アプリのウィンドウを開き、ローカルアプリと並べて操作できると説明している。全画面デスクトップ表示にも切り替えられる。クリップボードはテキストと画像の双方向同期、ファイルは端末間でドラッグ転送できると記載。これらはREADME上の機能説",
+      "purposes": [
+        "productivity"
       ]
     },
     {
@@ -430556,6 +431194,28 @@
       "path": "articles/2026-11-23-author-ai-122-5-10-1-5.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "生成AI研究室(127) MiniMax H3の条件づけをQwen3.5-9Bで置き換えるComfyUIノード",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/26/genai-lab-127-qwen3-5-9b-as-minimax-h3-conditioning-encoder-projection-4096-5120-rank16-lora-tap-20-replaces-qwen3-vl-32b-ref2va-comfyui-node-v0-2-7-text-cos-0-956-vision-0-902-psnr-18-to-11db-nov-25/",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の比較PSNR値は公式READMEのEpoch 3（v1）比較値で、記事が別途示すv2の一致度とは別の結果。公式READMEは更新されておりv2を既定重みにしている。速度・VRAMの実測値は掲載されておらず、記事の独立動作検証もないため、実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2125684901701931371"
+      ],
+      "fetched_at": "2026-12-29T01:51:19.740386+00:00",
+      "path": "articles/2026-11-26-author-ai-127-minimax-h3-qwen3.5-9b-comfyui.md",
+      "purposes": [
+        "video-gen",
+        "language"
       ]
     },
     {
