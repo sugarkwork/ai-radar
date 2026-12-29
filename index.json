@@ -1,5 +1,5 @@
 {
-  "count": 14067,
+  "count": 14075,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11622,6 +11622,41 @@
       "purposes": [
         "3d-motion",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Nobody",
+      "genre": "3d-motion",
+      "url": "https://github.com/EddizEge/nobody",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "顔の形状・皮膚・表情の数値はGemini生成ポートレートから測定したものとREADMEに記載されているが、元ポートレートと測定スクリプトはリポジトリに含まれず、測定を再現できない。READMEの説明は作者による記述で、独立した実機検証ではない。",
+      "repo": "EddizEge/nobody",
+      "stars": 599,
+      "forks": 101,
+      "open_issues": 0,
+      "size_kb": 3860,
+      "language": "TypeScript",
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2137379600481349907"
+      ],
+      "fetched_at": "2026-12-29T00:47:44.453605+00:00",
+      "path": "entries/3d-motion/eddizege-nobody.md",
+      "summary": "WebGPUで人物の顔をリアルタイム描画するブラウザページ。顔を引っ張る、視点を回す、年齢スライダーで8〜90歳の顔を変える操作に対応し、懐中電灯・水・ドライヤーのツールも使える。READMEによると、顔の変形、皮膚表現、毛髪、目、照明、水や風などをシェーダーとGPU上の計算で処理する。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -101204,6 +101239,28 @@
       ]
     },
     {
+      "name": "Looped Transformers: Thinking twice with the same weights",
+      "genre": "article",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の小規模実験は著者の報告で、独立した再現確認はしていない。著者自身も、約100万パラメータのモデルによる単一の合成タスクであり、大規模言語モデルでの性能測定ではないと説明している。大規模モデルに関する数値や効果も、記事が各社発表として紹介している内容と著者の実験結果を区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125618760673591576"
+      ],
+      "fetched_at": "2026-12-29T00:39:28.944794+00:00",
+      "path": "articles/2026-11-25-author-looped-transformers-thinking-twice-with-the-same-weights.md",
+      "purposes": [
+        "model-design",
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Lord of the Rigs: One Tokenizer to Drive Them All",
       "genre": "article",
       "url": "https://valeoai.github.io/lord/",
@@ -134245,6 +134302,29 @@
       "path": "articles/2025-03-21-author-ai-second-me.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "自分専用のAI秘書を安全につくる講座 完全アーカイブ",
+      "genre": "article",
+      "url": "https://note.com/chaen_channel/n/n35a53151ba0b",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "講座の実演、教材の内容、受講者アンケートの集計は著者による説明。第三者による独立検証は確認していない。AIの利用料は講座価格に含まれず、料金や画面名は記事記載時点の情報。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/masahirochaen/status/2137542313740222576"
+      ],
+      "fetched_at": "2026-12-29T00:45:49.586064+00:00",
+      "path": "articles/2026-12-27-author-ai-dba8d1d05fb02817.md",
+      "purposes": [
+        "learning",
+        "coding-agent",
+        "automation"
       ]
     },
     {
@@ -228484,6 +228564,32 @@
       ]
     },
     {
+      "name": "Oversight Supply — Website Sections",
+      "genre": "link-asset",
+      "url": "https://supply.madebyoversight.com/sections",
+      "pricing": "freemium",
+      "pricing_detail": "対象ページは全76セクション、41件無料と表示。料金ページはSectionsプランを月額15 USD、Lifetimeを確認時点で149 USDの買い切りと表示。税は該当時に追加。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金ページの確認時点ではセクション総数が35件（Pro 35件）と表示され、対象URLの76件・無料41件という表示と食い違う。セクション掲載数が更新途中またはページ間で不一致の可能性がある。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/I_am_Aiabir/status/2125617514189353397"
+      ],
+      "fetched_at": "2026-12-29T00:33:20.462517+00:00",
+      "path": "links/link-asset/supply.madebyoversight.com-oversight-supply-website-sections.md",
+      "summary": "Claude Code、Cursor、v0などのAIビルダーで利用できるWebサイトセクションのデザイン例、プロンプト、ソースコードを探して再利用する。",
+      "purposes": [
+        "assets",
+        "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
       "type": "link",
       "name": "PLATEAU 5都市GLB 797タイル",
       "genre": "link-asset",
@@ -238142,6 +238248,30 @@
       "fetched_at": "2026-12-27T01:00:15Z",
       "path": "links/link-service/getshipframe.com-shipframe.md",
       "summary": "アプリのスクリーンショットを編集し、App StoreとGoogle Play向けの掲載画像を作成するブラウザサービス。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Shotreel",
+      "genre": "link-service",
+      "url": "https://shotreel.app/",
+      "pricing": "freemium",
+      "pricing_detail": "公式トップページでは無料枠（無料アカウント、720p、月5回まで等）とPro買い切り$29を表示し、2027年1月2日から$49と記載。利用規約には月額・年額プランの記載もあり、価格・プラン表示に不一致がある。",
+      "signup_required": "書き出しには無料アカウントが必要。公式ページでは無料枠にカード不要と記載。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページ内で無料枠のテンプレート数に21と20の記載が混在している。価格もトップページではPro買い切り$29（2027年1月2日から$49）と表示される一方、利用規約には月額・年額プランの記載があるため、購入時の現行条件は要確認。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130911242558582887"
+      ],
+      "fetched_at": "2026-12-29T00:00:00Z",
+      "path": "links/link-service/shotreel.app-shotreel.md",
+      "summary": "画像や短い動画を使い、ポートフォリオやSNS投稿などに使えるループ動画をブラウザー上で作成するサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -295418,6 +295548,41 @@
       "summary": "公式READMEによると、Windows上でAndroidアプリを実行し、アプリごとのデスクトップ・スタートメニュー用ショートカットや独立ウィンドウを作成する。APKからアイコンを抽出し、共有フォルダーを介してWindowsとAndroid間でファイルを同期する機能も説明されている。これらはREADMEに記載された機能",
       "purposes": [
         "productivity"
+      ]
+    },
+    {
+      "name": "LeetCUDA：CUDA学習ノート・カーネル実装集",
+      "genre": "other",
+      "url": "https://github.com/xlite-dev/LeetCUDA",
+      "repo": "xlite-dev/LeetCUDA",
+      "license": "GPL-3.0",
+      "stars": 12345,
+      "language": "TeX",
+      "created": "2022-12-17",
+      "updated": "2026-12-06",
+      "forks": 1292,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 98,
+      "size_kb": 667564,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "HGEMMのcuBLAS比98〜100%などの性能値はREADMEに記載された作者側の報告で、独立した再測定や再現性は確認していない。READMEにはCUDA 13系の導入例とBlackwell向け実行例があるが、他のGPU・環境での動作条件は確認していない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2130404046066319871"
+      ],
+      "fetched_at": "2026-12-29T00:49:32.459525+00:00",
+      "path": "entries/other/xlite-dev-leetcuda.md",
+      "summary": "CUDA学習ノートとオンライン文書、200以上のCUDAカーネル課題、HGEMMやFlashAttentionの実装例を参照できる。READMEには100以上のLLM/CUDAブログ記事も案内されている。",
+      "purposes": [
+        "language",
+        "model-design"
       ]
     },
     {
@@ -389064,6 +389229,41 @@
       ]
     },
     {
+      "name": "pgvector",
+      "genre": "rag",
+      "url": "https://github.com/pgvector/pgvector",
+      "repo": "pgvector/pgvector",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEにはライセンス名の記載がなく、ライセンス条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 24138,
+      "forks": 1449,
+      "open_issues": 16,
+      "size_kb": 2656,
+      "language": "C",
+      "created": "2021-04-20",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xclayo/status/2125586628018053493"
+      ],
+      "fetched_at": "2026-12-29T00:45:24.267449+00:00",
+      "path": "entries/rag/pgvector-pgvector.md",
+      "summary": "PostgreSQLにベクトルを保存し、完全近傍検索または近似近傍検索を実行できる。L2、内積、コサイン、L1、Hamming、Jaccard距離に対応し、HNSWとIVFFlatの索引を利用できる。",
+      "purposes": [
+        "rag",
+        "data"
+      ]
+    },
+    {
       "type": "repo",
       "name": "obsidianmd/obsidian-releases",
       "genre": "rag",
@@ -429280,6 +429480,27 @@
       "purposes": [
         "video-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "生成AI研究室(167) AnyFlow 2.0を16GBで——Turbo 8stepより40%短く、参照2人が分かれ、同じseedで同じ映像が出た",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/08/genai-lab-167-anyflow-2-0-on-16gb-rtx-5060-ti-minimax-h3-ref2va-int8-4-step-vs-turbo-8-step-263s-vs-442s-40-pct-shorter-two-refs-stay-separate-same-seed-identical-output-comfyui-0-47-official-node-dec/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の初期測定はbasis headが実行時に適用されていない状態だったと、作者が記事内の続報で訂正している。公式PRも未修正経路ではheadが適用されないことを説明しているため、263秒対442秒などの記事中の測定値は修正前の条件の報告として扱う。修正版の同条件での再測定結果はこの記事からは確認できない。作者の実測報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130414215836094856"
+      ],
+      "fetched_at": "2026-12-29T00:45:20.168997+00:00",
+      "path": "articles/2026-12-08-author-ai-167-anyflow-2.0-16gb-turbo-8step-40-2-seed.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
