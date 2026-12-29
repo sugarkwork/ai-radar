@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14306 件 — リポジトリ 8941, リンク集 459, 記事 3913, モデル 970, プロンプト 23 / ⚑ 要確認 12380 件
+収録 14309 件 — リポジトリ 8942, リンク集 459, 記事 3914, モデル 970, プロンプト 24 / ⚑ 要確認 12381 件
 
-## リポジトリ（8941）
+## リポジトリ（8942）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -6219,7 +6219,7 @@
 | [image-slice](entries/other/junglin830-image-slice.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-14 | 2026-12-26 | 2026-12-29 | MIT |
 | [rubima-editor（るびまエディタ）](entries/other/rubima-rubima-editor.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-28 | 2026-12-29 | unknown |
 
-### 作画・グラフィックデザイン（721）
+### 作画・グラフィックデザイン（722）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -6734,6 +6734,7 @@
 | [BRL-CAD](entries/other/brl-cad-brlcad.md) ⚑ | 1,061 | 257 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-29 | unknown |
 | [ThreeRT](entries/other/meshy-dev-threert.md) | 1,028 | 81 | 毎日 | 100+ | 2026-12-27 | 2026-12-27 | 2026-12-29 | MIT |
 | [小马错题本 (PonyNote)](entries/other/margrop-wrong-notebook.md) | 1,008 | 216 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-29 | MIT |
+| [Mapgen4](entries/other/redblobgames-mapgen4.md) | 997 | 154 | 月次 | 3 | 2026-12-08 | 2026-12-29 | 2026-12-29 | Apache-2.0 |
 | [unfake.js](entries/other/jenissimo-unfake.js.md) | 996 | 70 | 月次 | 0 | 2026-09-29 | 2026-11-25 | 2026-12-29 | MIT |
 | [tui](entries/other/vercel-labs-tui.md) ⚑ | 992 | 46 | 毎日 | 100+ | 2026-12-25 | 2026-12-27 | 2026-12-29 | Apache-2.0 |
 | [OpenGlobus](entries/other/openglobus-openglobus.md) ⚑ | 967 | 136 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-29 | Apache-2.0 |
@@ -17789,9 +17790,9 @@
 | [Croma + TypeSafe AI](entries/other/croma-labs-croma-jev.md) ⚑ | 2 | 0 | 月次 | 2 | 2026-12-12 | 2026-12-23 | 2026-12-29 | MIT |
 | [formal-conjectures-lint](entries/other/aiandlabor-formal-conjectures-lint.md) ⚑ | 1 | 0 | 月次 | 3 | 2026-12-25 | 2026-12-28 | 2026-12-29 | MIT |
 
-## プロンプト（23）
+## プロンプト（24）
 
-### プロンプト設計（21）
+### プロンプト設計（22）
 
 - **[ADA MODE for GPT-6.3 Astra](prompts/prompt-design/ada-mode-for-gpt-6.3-astra-e6ec51c67f.md)** ⚑  GPT-6.3 Astra（投稿者の指定。適用可能性は未確認）
   - 目標と制約を受け取り、利用者の介入を抑えながら完成したシステムを作るよう指示するプロンプト。
@@ -17809,6 +17810,8 @@
   - 機能を出荷する前に、モデル呼び出しや周辺サービスの費用を項目別に見積もる。
 - **[Clashのアプリ別ルーティング設定プロンプト](prompts/prompt-design/clash-3d9ffaf023.md)** ⚑  Clashの分流設定
   - Clashでアプリごとの通信ルートを指定する。
+- **[Claude Artifactで日常の課題をデスクトップアプリ化するプロンプト](prompts/prompt-design/claude-artifact-8b39acb50b.md)** ⚑  Claude Artifact
+  - 繰り返し発生する生活・仕事上の課題を聞き取り、単一の中心機能を持つ小さなデスクトップアプリとして検討・構築する。
 - **[Claude Code 向け UI 設計ルール19条](prompts/prompt-design/claude-code-ui-design-rules.md)**  Claude Code / @Av1dlive
   - 生成 AI が作る UI が「同じ見た目・同じ質感」に寄る問題に対して、数値と制約で縛るためのプロンプト。色の役割、セマンティックトークン、タップ領域の実寸、既定値の選び方、応答時間のしきい値、画面ごとのレビュー観点を19条にまとめている。
 - **[CodeGraph を Codex に接続する導入プロンプト](prompts/prompt-design/codegraph-codex-setup.md)**  Codex / @goan999999
@@ -17836,7 +17839,7 @@
 - **[英語リスニング訓練コーチ（教材生成＋盲聴＋誤り分類）](prompts/prompt-other/990639c4-15d8bdb039.md)** ⚑  ChatGPT（Voice モード／テキストチャット併用） / @momoai_daily（momoai沫沫🫧）
   - A2〜C1 の英語学習者が、その日の主題と練習時間に合わせた英文素材を ChatGPT に書き下ろさせ、盲聴→大意1問→文本開示→誤り分類→復盤までを1本の会話で回すためのコーチ用プロンプト。
 
-### Web・UIデザイン（16）
+### Web・UIデザイン（17）
 
 - **[ADA MODE for GPT-6.3 Astra](prompts/prompt-design/ada-mode-for-gpt-6.3-astra-e6ec51c67f.md)** ⚑  GPT-6.3 Astra（投稿者の指定。適用可能性は未確認）
   - 目標と制約を受け取り、利用者の介入を抑えながら完成したシステムを作るよう指示するプロンプト。
@@ -17854,6 +17857,8 @@
   - 機能を出荷する前に、モデル呼び出しや周辺サービスの費用を項目別に見積もる。
 - **[Clashのアプリ別ルーティング設定プロンプト](prompts/prompt-design/clash-3d9ffaf023.md)** ⚑  Clashの分流設定
   - Clashでアプリごとの通信ルートを指定する。
+- **[Claude Artifactで日常の課題をデスクトップアプリ化するプロンプト](prompts/prompt-design/claude-artifact-8b39acb50b.md)** ⚑  Claude Artifact
+  - 繰り返し発生する生活・仕事上の課題を聞き取り、単一の中心機能を持つ小さなデスクトップアプリとして検討・構築する。
 - **[Claude Code 向け UI 設計ルール19条](prompts/prompt-design/claude-code-ui-design-rules.md)**  Claude Code / @Av1dlive
   - 生成 AI が作る UI が「同じ見た目・同じ質感」に寄る問題に対して、数値と制約で縛るためのプロンプト。色の役割、セマンティックトークン、タップ領域の実寸、既定値の選び方、応答時間のしきい値、画面ごとのレビュー観点を19条にまとめている。
 - **[CodeGraph を Codex に接続する導入プロンプト](prompts/prompt-design/codegraph-codex-setup.md)**  Codex / @goan999999
@@ -23359,7 +23364,7 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3913）
+## 記事（3914）
 
 ### 用途未判定（916）
 
@@ -24280,7 +24285,7 @@
 - **[연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道](articles/2026-12-26-author-c13d3fa1-94b2a17cda.md)** ⚑
 - **[Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area](articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md)** ⚑
 
-### AIエージェント（492）
+### AIエージェント（493）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[DotsのサブエージェントとBlenderでキャラクターを3D化した事例](articles/2026-12-14-author-dots-blender-3d.md)** ⚑
@@ -24745,6 +24750,7 @@
 - **[Verify by Doing: Co-Evolving Agent Execution and Evaluation without External Feedback](articles/2026-11-11-author-verify-by-doing-co-evolving-agent-execution-and-evaluation-without-external-feed.md)**
 - **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](articles/2026-11-16-author-vira-toward-ultra-high-resolution-visual-agents-via-cross-input-relative-policy.md)**
 - **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](articles/2026-12-23-author-websitebench-can-ai-agents-rebuild-websites-through-browser-exploration.md)** ⚑
+- **[Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution](articles/2026-12-28-author-where-should-this-agent-go-path-directed-testing-for-llm-agent-execution.md)**
 - **[raven-1 now available on AI Gateway for free](articles/2026-12-18-author-raven-1-now-available-on-ai-gateway-for-free.md)** ⚑
 - **[AIに資金操作を任せる際のリスク管理](articles/2026-12-29-author-ai.md)**
 - **[LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark](articles/2026-11-14-jackson-wang-llm-trading-agents-earn-beta-not-alpha-a-look-ahead-free-benchmark.md)** ⚑  Jackson Wang
@@ -25156,7 +25162,7 @@
 - **[MiniMax H3向け3Dブロッキングによる動画生成ワークフロー](articles/2026-12-21-author-minimax-h3-3d.md)** ⚑
 - **[WorldMax: Agentic Long Video Generation from a Code World](articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md)**
 
-### 言語モデル・自然言語処理（377）
+### 言語モデル・自然言語処理（378）
 
 - **[Inhabitant: 空間制御と定量フィードバックによる長期人間・シーン相互作用エージェント](articles/2026-11-18-author-inhabitant.md)** ⚑
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
@@ -25512,6 +25518,7 @@
 - **[Recall at 950K Tokens: Qwen4-35B-A3B Finds Facts but Misses Callers](articles/2026-12-11-author-recall-at-950k-tokens-qwen4-35b-a3b-finds-facts-but-misses-callers.md)** ⚑
 - **[SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning](articles/2026-11-18-author-sixthview-a-benchmark-for-hidden-view-reconstruction-and-3d-assembly-reasoning.md)** ⚑
 - **[The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect](articles/2026-12-22-author-the-ontology-bound-measuring-what-evaluations-of-enterprise-llm-agents-can-detec.md)** ⚑
+- **[Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution](articles/2026-12-28-author-where-should-this-agent-go-path-directed-testing-for-llm-agent-execution.md)**
 - **[国産マルチモーダルLLMの音理解を評価するベンチマークを構築](articles/2026-12-21-author-llm.md)** ⚑
 - **[検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた](articles/2026-12-15-matsu-search-engine-bench-llm.md)**  matsu
 - **[LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark](articles/2026-11-14-jackson-wang-llm-trading-agents-earn-beta-not-alpha-a-look-ahead-free-benchmark.md)** ⚑  Jackson Wang
@@ -26393,7 +26400,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 評価・ベンチマーク（214）
+### 評価・ベンチマーク（215）
 
 - **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](articles/2026-11-06-author-boxbox-recursive-harness-self-improvement-for-long-running-performance-optimizat.md)**
 - **[3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク](articles/2026-11-18-author-3d-gamedev-arena-3d.md)**
@@ -26589,6 +26596,7 @@
 - **[WebCode 2.0: Search Evals for Coding Agents](articles/2026-12-14-author-webcode-2.0-search-evals-for-coding-agents.md)** ⚑
 - **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](articles/2026-12-23-author-websitebench-can-ai-agents-rebuild-websites-through-browser-exploration.md)** ⚑
 - **[What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after Post-Training](articles/2026-10-05-author-what-pass-k-cannot-measure-evaluating-diversity-and-capability-retention-after-p.md)** ⚑
+- **[Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution](articles/2026-12-28-author-where-should-this-agent-go-path-directed-testing-for-llm-agent-execution.md)**
 - **[Which $200 AI subscription is the best?](articles/2026-12-04-author-which-200-ai-subscription-is-the-best.md)** ⚑
 - **[raven-1 now available on AI Gateway for free](articles/2026-12-18-author-raven-1-now-available-on-ai-gateway-for-free.md)** ⚑
 - **[『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張](articles/2026-12-25-author-jamc-qa-v2.md)** ⚑
@@ -40478,6 +40486,7 @@
 - [Agent Skillsを沢山入れて後悔しただけの話](articles/2026-12-16-author-agent-skills.md) — unverified / 記事が紹介する実験結果は各研究の条件に依存する。著者自身の利用環境での改善幅や、読者の環境での実用・再現性は未確認（unverified）。
 - [Blenderで揺れもの用ボーンとウェイトを作るプロンプト例](articles/2026-12-14-author-blender.md) — unverified / 「7割がた完成」と時短効果は作者の報告で、独立した実測ではありません。対象形状や環境ごとの再現性・実用性は未確認です。作者はボーン位置とウェイトの最終調整が必要とも述べています。
 - [Clashのアプリ別ルーティング設定プロンプト](prompts/prompt-design/clash-3d9ffaf023.md) — unverified / 指定したルートの動作や各アプリの通信経路は独立確認していません。
+- [Claude Artifactで日常の課題をデスクトップアプリ化するプロンプト](prompts/prompt-design/claude-artifact-8b39acb50b.md) — unverified / 画像のインストール手順は「共有」メニューを指定するが、確認時の公式手順はClaude DesktopのArtifactタイトルメニューまたは右クリックから「Install as app」を選ぶとしている。また、公式資料によるとインストール済みアプリを開くにはオンライン接続とClaude Desktopへのサインインが必要。プロンプトの実行結果や節約効果は未検証。
 - [Claude Opus/Sonnet 5.6 roleplay discussion and prompt advice](articles/2026-12-22-author-claude-opus-sonnet-5.6-roleplay-discussion-and-prompt-advice.md) — unverified / モデルの品質・拒否傾向に関する記述はスレッド参加者の個別報告で、統制された比較や独立検証ではない。助言の効果や他の設定での再現性は確認されていない。
 - [Claudeに批判的なフィードバックを促す質問の工夫](articles/2026-12-27-author-claude.md) — unverified / 提案された方法がClaudeの批判的評価を改善するかは、この投稿では比較検証されていない。
 - [CodexのWebデザインslop除去プロンプトと承認・検証フロー](articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md) — unverified / 承認前停止は指示でありファイル書込ロックではないと本人も注記。完全な原文をここでは取得していないためpromptを創作せず記事として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。

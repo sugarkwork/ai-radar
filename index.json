@@ -1,5 +1,5 @@
 {
-  "count": 14306,
+  "count": 14309,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -200673,6 +200673,27 @@
       ]
     },
     {
+      "name": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.44623",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138004015774302619"
+      ],
+      "fetched_at": "2026-12-29T23:07:45.937634+00:00",
+      "path": "articles/2026-12-28-author-where-should-this-agent-go-path-directed-testing-for-llm-agent-execution.md",
+      "purposes": [
+        "eval",
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "Which $200 AI subscription is the best?",
       "genre": "eval",
       "url": "https://x.com/arena/status/2128882879937835156",
@@ -338864,6 +338885,38 @@
       ]
     },
     {
+      "name": "Mapgen4",
+      "genre": "other",
+      "url": "https://github.com/redblobgames/mapgen4",
+      "repo": "redblobgames/mapgen4",
+      "stars": 997,
+      "forks": 154,
+      "open_issues": 4,
+      "size_kb": 455,
+      "language": "TypeScript",
+      "created": "2018-12-25",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125786369322524793"
+      ],
+      "fetched_at": "2026-12-29T22:53:40.384584+00:00",
+      "path": "entries/other/redblobgames-mapgen4.md",
+      "summary": "地形を描きながら荒野の地図を再生成することを目指したプロシージャル地図生成器。作者は、リアルな地形より見栄えを優先する設計と説明している。降雨、バイオーム、蒸発、風、斜投影による描画についても背景資料へのリンクがある。",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "repo": "georgmartius/vid.stab",
       "name": "VidStab",
       "genre": "other",
@@ -392548,6 +392601,31 @@
       "fetched_at": "2026-12-27T07:58:35.964446+00:00",
       "path": "prompts/prompt-design/clash-3d9ffaf023.md",
       "summary": "Clashでアプリごとの通信ルートを指定する。",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "Claude Artifactで日常の課題をデスクトップアプリ化するプロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/AIExplorerTim/status/2125789651105615921",
+      "prompt_sha1": "8b39acb50baf2b0a4ae4e16200f76751e824e862",
+      "target": "Claude Artifact",
+      "transcribed_from": "image",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画像のインストール手順は「共有」メニューを指定するが、確認時の公式手順はClaude DesktopのArtifactタイトルメニューまたは右クリックから「Install as app」を選ぶとしている。また、公式資料によるとインストール済みアプリを開くにはオンライン接続とClaude Desktopへのサインインが必要。プロンプトの実行結果や節約効果は未検証。",
+      "type": "prompt",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125789651105615921"
+      ],
+      "fetched_at": "2026-12-29T23:01:10Z",
+      "path": "prompts/prompt-design/claude-artifact-8b39acb50b.md",
+      "summary": "繰り返し発生する生活・仕事上の課題を聞き取り、単一の中心機能を持つ小さなデスクトップアプリとして検討・構築する。",
       "purposes": [
         "prompting",
         "web-ui"
