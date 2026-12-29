@@ -1,5 +1,5 @@
 {
-  "count": 14213,
+  "count": 14215,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13627,6 +13627,39 @@
       "summary": "Blender用のゲーム向け自動リギングアドオン。Rigifyを基盤に、変形ボーンを単一の階層にまとめ、変形ボーンのスケーリングを既定で無効にし、Bendy Bonesを使わないリグを作るとREADMEで説明されています。これらは作者による機能説明です。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "SketchCraft",
+      "genre": "3d-motion",
+      "url": "https://github.com/jasonsutter87/sketchcraft",
+      "repo": "jasonsutter87/sketchcraft",
+      "stars": 375,
+      "forks": 48,
+      "open_issues": 17,
+      "size_kb": 148733,
+      "language": "Rust",
+      "created": "2026-11-13",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125741574315442474"
+      ],
+      "fetched_at": "2026-12-29T09:30:18.035388+00:00",
+      "path": "entries/3d-motion/jasonsutter87-sketchcraft.md",
+      "summary": "輪郭を描いて押し出し、部屋や家具などを3Dで設計できる。READMEによると、SketchUpファイルの読み込み、木工用のカットリストや切断計画、Blender向けのFBX・glTF出力に対応する。MCPではモデル操作、レンダリング画像の取得、情報取得をエージェントから利用できる。これらはREADMEに記載された機能で",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -102413,6 +102446,26 @@
       "purposes": [
         "model-design",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "genre": "article",
+      "url": "https://mbzuai-oryx.github.io/LoopedWSP/",
+      "published": "2026-11-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2137805823548244354"
+      ],
+      "fetched_at": "2026-12-29T09:34:41.726563+00:00",
+      "path": "articles/2026-11-23-author-looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re.md",
+      "purposes": [
+        "language",
+        "model-design"
       ]
     },
     {
