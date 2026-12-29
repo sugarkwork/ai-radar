@@ -1,5 +1,5 @@
 {
-  "count": 14156,
+  "count": 14172,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4320,6 +4320,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "HY-World 2.0",
+      "genre": "3d-motion",
+      "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+      "repo": "Tencent-Hunyuan/HY-World-2.0",
+      "license": "unknown",
+      "stars": 3041,
+      "language": "Python",
+      "created": "2026-04-10",
+      "updated": "2026-08-12",
+      "forks": 265,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 340521,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはBlenderへの直接インポート可能性を主張するが、ここで確認できる範囲には具体的な手順や対応ファイル形式の記載がない。利用条件・ライセンスは取得済みREADME本文から確認できず、別途確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137700136054587646"
+      ],
+      "fetched_at": "2026-12-29T03:43:10.214570+00:00",
+      "path": "entries/3d-motion/tencent-hunyuan-hy-world-2.0.md",
+      "summary": "公式READMEによると、テキストまたは単一画像からナビゲーション可能な3Dワールドを生成し、複数視点画像または動画から3Dを再構成する。出力としてメッシュや3D Gaussian Splattingを挙げ、WorldMirror 2.0は深度、表面法線、カメラパラメータ、点群、3DGS属性を一度の推論で予測すると説明",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -13960,6 +13994,40 @@
       ]
     },
     {
+      "name": "SparseNeuS",
+      "genre": "3d-motion",
+      "url": "https://github.com/xxlong0/SparseNeuS",
+      "repo": "xxlong0/SparseNeuS",
+      "license": "MIT",
+      "stars": 348,
+      "language": "Python",
+      "created": "2022-06-07",
+      "updated": "2024-02-03",
+      "forks": 16,
+      "open_issues": 32,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 79348,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のデータセット、学習済み重み、依存環境を用いた実機での再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137669937069994012"
+      ],
+      "fetched_at": "2026-12-29T03:48:43.566717+00:00",
+      "path": "entries/3d-motion/xxlong0-sparseneus.md",
+      "summary": "2〜3枚程度の疎な画像からニューラル表面を再構成する手法の実装です。READMEでは、汎用モデルによる再構成と、複数視点との整合性を使う追加の微調整が紹介されています。出力や品質はREADMEの説明に基づくもので、独立した実測ではありません。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Character DNA Addon",
       "genre": "3d-motion",
       "url": "https://github.com/poly-hammer/character-dna-addon",
@@ -20875,6 +20943,40 @@
       ]
     },
     {
+      "name": "UniGaussianGPT",
+      "genre": "3d-motion",
+      "url": "https://github.com/AresCheah/UniGaussianGPT",
+      "repo": "AresCheah/UniGaussianGPT",
+      "license": "MIT",
+      "stars": 69,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-12-07",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2186,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの入力範囲がシーン構築手順の途中で終わっているため、以降の手順は確認できていません。生成・選択等の機能説明はリポジトリ作者の記載で、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2130348429696004208"
+      ],
+      "fetched_at": "2026-12-29T03:24:23.087045+00:00",
+      "path": "entries/3d-motion/arescheah-unigaussiangpt.md",
+      "summary": "READMEによると、3D Gaussianシーンの生成・補完・編集と、Gaussian単位のカテゴリ付与に対応する。カテゴリ付き出力はクラス別の選択、削除、レンダリングに利用できると説明されている。これらは作者の説明で、独立した動作確認は未実施。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "slashfx",
       "genre": "3d-motion",
       "url": "https://github.com/KanghyuckMoon/slashfx",
@@ -24962,6 +25064,40 @@
       "purposes": [
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "NeuralSketch2Surf",
+      "genre": "3d-motion",
+      "url": "https://github.com/Hongsheng-Y/NeuralSketch2Surf",
+      "repo": "Hongsheng-Y/NeuralSketch2Surf",
+      "license": "unknown",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-04-27",
+      "updated": "2026-07-20",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 50278,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・品質は論文または作者の報告で、独立実測ではありません。薄い隙間や小さく離れた形状はボクセル解像度の制約を受け、開いた面や単独の装飾ストロークは対象外とされています。モデル重みは別途配布され、リポジトリのライセンスは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137715227277898167"
+      ],
+      "fetched_at": "2026-12-29T03:41:36.262790+00:00",
+      "path": "entries/3d-motion/hongsheng-y-neuralsketch2surf.md",
+      "summary": "疎で向きのない3Dスケッチから閉じたサーフェスを再構成する。公式READMEによると、入力スケッチをボクセル化し、S2V-Netで占有場を予測、Marching Cubesでメッシュ化した後、忠実度と平滑さを調整できる。推論スクリプトはOBJを読み、再構成OBJと確率格子などを含むNPZを出力する。Polyscopeの",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -37421,6 +37557,28 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "Trace and Pace: Controllable Pedestrian Animation via Guided Trajectory Diffusion",
+      "genre": "3d-motion",
+      "url": "https://research.nvidia.com/labs/toronto-ai/trace-pace/",
+      "published": "2023-06-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137639472410116553"
+      ],
+      "fetched_at": "2026-12-29T03:48:52.935143+00:00",
+      "path": "articles/2023-06-18-author-trace-and-pace-controllable-pedestrian-animation-via-guided-trajectory-diffusion.md",
+      "purposes": [
+        "3d-motion",
+        "animation",
+        "model-design",
+        "science"
       ]
     },
     {
@@ -67431,6 +67589,41 @@
       ]
     },
     {
+      "name": "OmniSight QA",
+      "genre": "agent-framework",
+      "url": "https://github.com/itsbakr/OmniSight_QA",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのQuick Startにあるclone先は「https://github.com/yourusername/ai-game-qa.git」で、確認対象のリポジトリURLと一致しません。README記載のベンチマーク値や検出効果は作者の主張で、独立した実測・動作確認は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "itsbakr/OmniSight_QA",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1444,
+      "language": "Python",
+      "created": "2025-11-05",
+      "updated": "2026-04-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137624629678334336"
+      ],
+      "fetched_at": "2026-12-29T03:49:36.203133+00:00",
+      "path": "entries/agent-framework/itsbakr-omnisight_qa.md",
+      "summary": "READMEによると、Unityゲームのスクリーンショットと空間テレメトリを使い、VLMエージェントがゲームを操作してQA情報を記録します。高速制御ループと非同期の推論ループを組み合わせ、softlock、無限ループ、衝突問題、難易度の急変などを報告対象として挙げています。セッション終了時にMarkdown・JSONレ",
+      "purposes": [
+        "agent-framework",
+        "vision"
+      ]
+    },
+    {
       "name": "Social0",
       "genre": "agent-framework",
       "url": "https://github.com/adarshkshitij/Multi-Platform-Social-Media-Schedular",
@@ -88637,6 +88830,27 @@
       ]
     },
     {
+      "name": "Extracting Neural Materials from Images",
+      "genre": "article",
+      "url": "https://nvlabs.github.io/neumatex/",
+      "published": "2026-06-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果は著者らの説明・実験報告に基づく。読者環境での実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/tokufxug/status/2137724802463125928"
+      ],
+      "fetched_at": "2026-12-29T03:44:11.942064+00:00",
+      "path": "articles/2026-06-25-author-extracting-neural-materials-from-images.md",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "Eストアー運営サービスへの不正アクセスと緊急停止に関するお知らせ",
       "genre": "article",
       "url": "https://estore.jp/press/20261228/",
@@ -108200,6 +108414,28 @@
       ]
     },
     {
+      "name": "Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26334",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者の報告であり、独立した再現・実機検証は確認していない。コードや実行条件の詳細もこの確認範囲では未確認。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/CSVisionPapers/status/2125691415648690436"
+      ],
+      "fetched_at": "2026-12-29T03:21:33.434134+00:00",
+      "path": "articles/2026-11-19-author-online-temporal-rotations-for-2-bit-kv-cache-quantization-in-video-diffusion-tra.md",
+      "purposes": [
+        "model-design",
+        "model-serving"
+      ]
+    },
+    {
       "name": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.17520",
@@ -114959,6 +115195,27 @@
         "3d-motion",
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "SceneTether: Activity-Gated Value Anchoring for Long-Horizon Autoregressive Image Animation",
+      "genre": "article",
+      "url": "https://minar09.github.io/scenetether/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はCausal Forcing++での評価や1分・4分時点のPSNR改善を報告しているが、この登録では実機での再現や独立測定を確認していない。元投稿の「約1%遅い」という速度差は記事上で確認できない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2125697785366274189"
+      ],
+      "fetched_at": "2026-12-29T03:33:39.841946+00:00",
+      "path": "articles/2026-11-19-author-scenetether-activity-gated-value-anchoring-for-long-horizon-autoregressive-image.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -177429,6 +177686,41 @@
       ]
     },
     {
+      "name": "muse-hard-lessons-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/OatruDev/muse-hard-lessons-skills",
+      "repo": "OatruDev/muse-hard-lessons-skills",
+      "license": "MIT",
+      "stars": 14,
+      "language": "unknown",
+      "created": "2026-12-26",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 66,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは各スキルを実際の失敗をもとに作成したと説明しているが、その効果や実用性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2137710691532640499"
+      ],
+      "fetched_at": "2026-12-29T03:42:08.315194+00:00",
+      "path": "entries/coding-agent/oatrudev-muse-hard-lessons-skills.md",
+      "summary": "READMEには9種類のSKILL.mdが掲載されている。ツールの主張監査、生成クレジットのガードレール、クーポン適用資格の確認、既読を含むメール確認、外部AIへの中立的な質問、旅行計画の範囲明示、スキルの安全性・信頼性評価、間隔反復学習、Magic: The Gatheringのルール判定を扱う。",
+      "purposes": [
+        "coding-agent",
+        "agent-framework"
+      ]
+    },
+    {
       "name": "pi-charter",
       "genre": "coding-agent",
       "url": "https://github.com/win4r/pi-charter",
@@ -197663,6 +197955,29 @@
       "path": "articles/2026-12-22-author-stet-opus-5.6-opus-5.5-69.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Teaching NVIDIA Nemotron 3.5 Lightning to route code reviews",
+      "genre": "eval",
+      "url": "https://www.coderabbit.ai/blog/teaching-nvidia-nemotron-3-5-lightning-to-route-code-reviews",
+      "published": "2026-08-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・コスト・学習時間などの数値は記事著者による報告で、独立検証は確認できない。著者自身も本番トラフィックでの継続負荷検証は次段階としている。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2125707678244892736"
+      ],
+      "fetched_at": "2026-12-29T03:41:07.565430+00:00",
+      "path": "articles/2026-08-11-author-teaching-nvidia-nemotron-3.5-lightning-to-route-code-reviews.md",
+      "purposes": [
+        "eval",
+        "training",
+        "development"
       ]
     },
     {
@@ -244937,6 +245252,41 @@
       ]
     },
     {
+      "name": "Open MMORPG (OpenMMO)",
+      "genre": "mcp-server",
+      "url": "https://github.com/Julian-adv/OpenMMO",
+      "repo": "Julian-adv/OpenMMO",
+      "license": "unknown",
+      "stars": 1867,
+      "language": "Rust",
+      "created": "2025-08-09",
+      "updated": "2026-12-28",
+      "forks": 274,
+      "open_issues": 45,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1830528,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・規模・挙動は公式READMEの説明に基づき、独立した実機検証はしていない。リポジトリのライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137685031833489818"
+      ],
+      "fetched_at": "2026-12-29T03:48:20.023042+00:00",
+      "path": "entries/mcp-server/julian-adv-openmmo.md",
+      "summary": "人間プレイヤーとAIエージェントが同じワールドに接続し、同一のWebSocketプロトコルとゲームルールでプレイするMMORPG。公式READMEは、Claude Desktop・Claude Code・Codexがopenmmo-mcp MCPサーバーを通じてキャラクターを操作できると説明している。手続き生成の32 ",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "LLM Wiki",
       "genre": "mcp-server",
       "url": "https://github.com/lucasastorian/llmwiki",
@@ -251904,6 +252254,43 @@
       "summary": "AuditHubの組織・プロジェクト情報の取得、ツールタスクの起動と監視、課題や検出結果へのアクセスをMCPツールとして提供する。READMEでは既定機能を読み取り専用・非破壊と説明している。タスク実行、プロジェクト版の作成、カスタム検出器の編集は設定で明示的に有効化できる。",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "DCC Buddy for Houdini",
+      "genre": "mcp-server",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-houdini",
+      "repo": "dcc-mcp/dcc-mcp-houdini",
+      "license": "MIT",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-05-24",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 8,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73898,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137617079595581704"
+      ],
+      "fetched_at": "2026-12-29T03:49:53.220465+00:00",
+      "path": "entries/mcp-server/dcc-mcp-dcc-mcp-houdini.md",
+      "summary": "Houdini内にMCP Streamable HTTPサーバーを組み込み、Houdiniのシーンやノードをエージェントから扱うためのアダプターです。READMEには、シーン検査、ノード作成、HDA実行、自動化向けのスキル、Houdini Python（hython）での実行、対話UIスレッドへのディスパッチが記載され",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "automation",
+        "web-ui"
       ]
     },
     {
@@ -323285,6 +323672,40 @@
       ]
     },
     {
+      "name": "OpenColorIO",
+      "genre": "other",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenColorIO",
+      "repo": "AcademySoftwareFoundation/OpenColorIO",
+      "license": "BSD-3-Clause",
+      "stars": 2181,
+      "language": "C++",
+      "created": "2010-07-14",
+      "updated": "2026-12-22",
+      "forks": 523,
+      "open_issues": 236,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 69426,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2130420932544024798"
+      ],
+      "fetched_at": "2026-12-29T03:24:20.769599+00:00",
+      "path": "entries/other/academysoftwarefoundation-opencolorio.md",
+      "summary": "映画制作、VFX、コンピューターアニメーション向けの色管理を提供する。ACESと互換性があり、複数の一般的なLUT形式に対応するとREADMEに記載されている。READMEは対応アプリケーションとしてKatana、Mari、Nuke、Maya、Houdini、Silhouette FXなどを挙げている。",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "Tear",
       "genre": "other",
       "url": "https://github.com/anomalyco/tear",
@@ -324934,6 +325355,41 @@
       "purposes": [
         "web-ui",
         "animation"
+      ]
+    },
+    {
+      "name": "Godot Procedural Generation",
+      "genre": "other",
+      "url": "https://github.com/gdquest-demos/godot-4-procedural-generation",
+      "repo": "gdquest-demos/godot-4-procedural-generation",
+      "license": "unknown",
+      "stars": 1977,
+      "language": "GDScript",
+      "created": "2020-06-02",
+      "updated": "2026-06-26",
+      "forks": 106,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1271,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンス、Godotの対応バージョン、追加依存関係の記載を確認できないため、これらは不明。READMEの記載に基づく紹介であり、実行・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2125711132690108580"
+      ],
+      "fetched_at": "2026-12-29T03:41:40.432472+00:00",
+      "path": "entries/other/gdquest-demos-godot-4-procedural-generation.md",
+      "summary": "手続き型コンテンツ生成の学習用アルゴリズムとデモを収録。ランダムウォークで手設計のレベル片を配置・ランダム化する例、バイオームと河川のあるワールドマップ、矩形・有機形状の部屋と接続通路、移動修飾子や発射器を組み合わせる武器システム、ノイズを使った小惑星世界、惑星・衛星・交易路・小惑星帯を含む無限ワールド生成などをREA",
+      "purposes": [
+        "game",
+        "learning"
       ]
     },
     {
@@ -372419,6 +372875,40 @@
         "3d-motion",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "Relight",
+      "genre": "other",
+      "url": "https://github.com/PredragMilovanovic/Relight",
+      "repo": "PredragMilovanovic/Relight",
+      "license": "unknown",
+      "stars": 2,
+      "language": "C++",
+      "created": "2026-11-08",
+      "updated": "2026-11-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 9860,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・テスト結果・画質に関する効果は作者の説明であり、独立検証はしていない。READMEの実行条件はWindows PowerShellと最近のChromeまたはEdge（WebGL2、WebGPUは任意）。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137654833792647565"
+      ],
+      "fetched_at": "2026-12-29T03:49:13.581072+00:00",
+      "path": "entries/other/predragmilovanovic-relight.md",
+      "summary": "1枚の写真から深度を推定して、ブラウザー上で光源を動かし、推定した奥行きに沿った陰影や光の変化を表示する。写真、サンプル画像、Webカメラ画像を利用できる。平面表示、深度・法線表示、視差±13°のレイヤー状3D表示に対応するとREADMEに記載。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
