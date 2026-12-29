@@ -1,5 +1,5 @@
 {
-  "count": 14202,
+  "count": 14209,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74376,6 +74376,25 @@
       ]
     },
     {
+      "name": "AI短劇《卿本红尘却相宜》の創作と宋代考証",
+      "genre": "article",
+      "url": "https://www.bjnews.com.cn/detail/1797807852189932.html",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2137098027215290811"
+      ],
+      "fetched_at": "2026-12-29T06:29:36.160464+00:00",
+      "path": "articles/2026-12-21-author-ai-9cc9d3d36fd945c8.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI短編映画の19シーンをレビューするカスタムダッシュボードの制作記録",
       "genre": "article",
       "url": "https://x.com/bestbubbledev/status/2131871076556984365",
@@ -103800,6 +103819,25 @@
       "path": "articles/2026-12-24-author-meshsync-k8sservice-nil-panic.md",
       "purposes": [
         "ops"
+      ]
+    },
+    {
+      "name": "MeshSyncのDiscoveryKeyがホットリロード時に同期されない問題",
+      "genre": "article",
+      "url": "https://github.com/meshery/meshsync/issues/852",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2137403166589431933"
+      ],
+      "fetched_at": "2026-12-29T06:36:55.935623+00:00",
+      "path": "articles/2026-12-27-author-meshsync-discoverykey.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -135387,6 +135425,25 @@
       ]
     },
     {
+      "name": "米国内データセンター経由の中国企業によるAI半導体利用",
+      "genre": "article",
+      "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130652853132042253"
+      ],
+      "fetched_at": "2026-12-29T06:45:08.454700+00:00",
+      "path": "articles/2026-12-09-author-ai-3b6708899c00960b.md",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
       "genre": "article",
       "url": "https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia",
@@ -137018,6 +137075,25 @@
       "path": "articles/2026-12-20-author-ncs.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "韓国電力公社の情報漏えいと軍事関連文書",
+      "genre": "article",
+      "url": "https://www.straitstimes.com/asia/east-asia/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137400254714786169"
+      ],
+      "fetched_at": "2026-12-29T06:58:03.633379+00:00",
+      "path": "articles/2026-12-24-author-3b1a29b6.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -227856,6 +227932,41 @@
       ]
     },
     {
+      "name": "Flare: Empyrean Campaign",
+      "genre": "link-asset",
+      "url": "https://github.com/flareteam/flare-game",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アート・データの商用利用と再配布の具体的な条件、必要なクレジット表記、Blenderファイルの拡張子・対応版は、添付READMEだけでは確認できない。ゲームの翻訳状況は素材自体の対応言語を示すものではない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "flareteam/flare-game",
+      "stars": 1380,
+      "forks": 288,
+      "open_issues": 71,
+      "size_kb": 1441838,
+      "language": "CMake",
+      "created": "2012-09-17",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2125409140432576624"
+      ],
+      "fetched_at": "2026-12-29T06:40:30.764988+00:00",
+      "path": "entries/link-asset/flareteam-flare-game.md",
+      "summary": "ダークファンタジー風のシングルプレイヤー向け2DアクションRPGのゲームデータとアートを参照できる。READMEによると、art_srcにはアート生成に使ったBlenderファイルなどの原稿データが含まれる。",
+      "purposes": [
+        "assets",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Awesome Cloudflare Self-Hosted",
       "genre": "link-asset",
       "url": "https://github.com/theoephraim/awesome-cloudflare-selfhosted",
@@ -287760,6 +287871,40 @@
       ]
     },
     {
+      "name": "Helm",
+      "genre": "other",
+      "url": "https://github.com/helm/helm",
+      "repo": "helm/helm",
+      "stars": 30843,
+      "forks": 8031,
+      "open_issues": 622,
+      "size_kb": 30806,
+      "language": "Go",
+      "created": "2015-10-06",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 30,
+      "commits_90d": 85,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2130682633226965480"
+      ],
+      "fetched_at": "2026-12-29T06:39:16.136560+00:00",
+      "path": "entries/other/helm-helm.md",
+      "summary": "KubernetesリソースをまとめたChartを利用・共有し、マニフェストやパッケージのリリースを管理できる。READMEは、Kubernetesアプリケーションの再現可能なビルドにも利用できると説明している。",
+      "purposes": [
+        "ops"
+      ]
+    },
+    {
       "name": "Hands-On Large Language Models",
       "genre": "other",
       "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
@@ -297803,6 +297948,42 @@
       "summary": "RSS、Hacker News、Reddit、Telegram、X、GitHub、金融ニュースなどを1つの巡回にまとめ、AI で選別して日次ブリーフィングを作る。",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "Piskel",
+      "genre": "other",
+      "url": "https://github.com/piskelapp/piskel",
+      "repo": "piskelapp/piskel",
+      "stars": 13127,
+      "forks": 951,
+      "open_issues": 101,
+      "size_kb": 21660,
+      "language": "TypeScript",
+      "created": "2012-08-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 20,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/awe0_io/status/2137028971581804583"
+      ],
+      "fetched_at": "2026-12-29T06:59:10.951339+00:00",
+      "path": "entries/other/piskelapp-piskel.md",
+      "summary": "ゲーム用スプライト、アニメーション、ピクセルアートを作成できるエディター。公式サイトで利用されている。",
+      "purposes": [
+        "game",
+        "graphics",
+        "animation"
       ]
     },
     {
