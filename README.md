@@ -124,11 +124,11 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14284 件** — リポジトリ 8934, プロンプト 23, リンク集 459, モデル 969, 記事 3899
+**収録 14287 件** — リポジトリ 8937, プロンプト 23, リンク集 459, モデル 969, 記事 3899
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 8934 |
+| リポジトリ | 8937 |
 | プロンプト | 23 |
 | リンク集 | 459 |
 | モデル | 969 |
@@ -139,9 +139,9 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
 | コーディングエージェント | 2226 | `coding-agent` |
-| 3D・モーション | 2082 | `3d-motion` |
+| 3D・モーション | 2084 | `3d-motion` |
 | 用途未判定 | 1814 | `unclassified` |
-| Web・UIデザイン | 1310 | `web-ui` |
+| Web・UIデザイン | 1311 | `web-ui` |
 | モデル推論・配信 | 1238 | `model-serving` |
 | 言語モデル・自然言語処理 | 1197 | `language` |
 | 動画生成・編集 | 1107 | `video-gen` |
@@ -153,7 +153,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 画像生成・編集 | 718 | `image-gen` |
 | アニメーション・映像合成 | 699 | `animation` |
 | MCPサーバー | 651 | `mcp-server` |
-| 制作素材・アセット | 648 | `assets` |
+| 制作素材・アセット | 649 | `assets` |
 | 評価・ベンチマーク | 605 | `eval` |
 | モデル学習・調整 | 533 | `training` |
 | モデル設計・研究 | 518 | `model-design` |
@@ -163,8 +163,8 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 文書処理・資料作成 | 432 | `documents` |
 | RAG・検索 | 344 | `rag` |
 | 対話AI・アシスタント | 336 | `assistant` |
-| ゲーム開発 | 333 | `game` |
-| プロンプト設計 | 317 | `prompting` |
+| ゲーム開発 | 334 | `game` |
+| プロンプト設計 | 318 | `prompting` |
 | メディア再生・変換 | 307 | `media` |
 | インフラ・運用 | 285 | `ops` |
 | ハードウェア・組み込み | 258 | `hardware` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 12374 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 12375 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。

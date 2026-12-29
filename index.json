@@ -1,5 +1,5 @@
 {
-  "count": 14284,
+  "count": 14287,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28652,6 +28652,38 @@
       ]
     },
     {
+      "name": "bloody3d",
+      "genre": "3d-motion",
+      "url": "https://github.com/sylvanismm/bloody3d",
+      "repo": "sylvanismm/bloody3d",
+      "stars": 15,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 2535,
+      "language": "PowerShell",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2137941727130550783"
+      ],
+      "fetched_at": "2026-12-29T19:29:52.609991+00:00",
+      "path": "entries/3d-motion/sylvanismm-bloody3d.md",
+      "summary": "形状、切り抜き、ロフト、材質などをスクリプトで指定して3Dソリッドを作成するツール。READMEによると、各パーツの寸法、体積、三角形数、watertight状態などを出力し、GLB・STL・PNGに書き出せる。保存に追従するブラウザビューアも備える。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blender-Kimodo-NeDO",
       "genre": "3d-motion",
       "url": "https://github.com/Moeary/Blender-Kimodo-NeDO",
@@ -33362,6 +33394,42 @@
       "summary": "READMEによると、122層の透明RGBA画像を使い、WebGL2で表示するブラウザ向け2Dリグ・スタジオ。表情19種、衣装6種、動作12種、手のポーズ7種を切り替えられると説明している。マウス操作、ローカルMediaPipe FaceLandmarkerによる顔追跡、マイク入力による口パク、PNG画像と造形・動作J",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Genga",
+      "genre": "3d-motion",
+      "url": "https://github.com/zjeref/genga",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHubの取得済みライセンス情報はApache-2.0だが、READMEはMITまたはApache-2.0の選択式と記載している。画像からの生成に使うダウンロードモデルには個別の利用条件があり、一部は非商用データを含む学習データを使用したとREADMEに記載されている。各モデルの条件は未確認。",
+      "repo": "zjeref/genga",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 12574,
+      "language": "Rust",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2137926362686259585"
+      ],
+      "fetched_at": "2026-12-29T19:30:10.924426+00:00",
+      "path": "entries/3d-motion/zjeref-genga.md",
+      "summary": "作者によると、1枚のキャラクター画像からテクスチャ、スケルトン、指定した動きを備える3Dモデルを生成し、GLBとGodot 4用シーンを書き出せる。側面画像やモデルの段階だけを再生成する指定もできる。UnityとUnreal向けのファイルも出力するとしているが、READMEではそれらのソフトで開いた検証は未実施と記載し",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
       ]
     },
     {
@@ -388849,6 +388917,39 @@
         "web-ui",
         "image-gen",
         "video-gen"
+      ]
+    },
+    {
+      "name": "not-just-x",
+      "genre": "prompt-design",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "repo": "farrashaykar/not-just-x",
+      "stars": 657,
+      "forks": 55,
+      "open_issues": 2,
+      "size_kb": 7254,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 79,
+      "commits_90d": 79,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2137923143490756991"
+      ],
+      "fetched_at": "2026-12-29T19:14:15.152454+00:00",
+      "path": "entries/prompt-design/farrashaykar-not-just-x.md",
+      "summary": "AI生成文に見られる言い回しを検出し、理由の説明と書き換えを支援するスキル。READMEは、文章、製品ページ、コードコメント、UI文言などを対象に挙げている。書き換え時には事実を維持する設計と説明しているが、結果の正確さは利用者が原文と照合する必要がある。",
+      "purposes": [
+        "prompting",
+        "web-ui"
       ]
     },
     {
