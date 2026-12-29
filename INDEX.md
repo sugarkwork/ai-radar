@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14220 件 — リポジトリ 8902, リンク集 459, 記事 3867, モデル 969, プロンプト 23 / ⚑ 要確認 12332 件
+収録 14222 件 — リポジトリ 8904, リンク集 459, 記事 3867, モデル 969, プロンプト 23 / ⚑ 要確認 12334 件
 
-## リポジトリ（8902）
+## リポジトリ（8904）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1805,7 +1805,7 @@
 | [OpenMontage](entries/video-gen/viganr-openmontage.md) ⚑ | 6 | 0 | 停滞 | 0 | 2026-04-13 | 2026-12-16 | 2026-12-29 | AGPL-3.0 |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-29 | MIT |
 
-### 3D・モーション（1590）
+### 3D・モーション（1591）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2107,6 +2107,7 @@
 | [Nova3D](entries/3d-motion/raresense-nova3d.md) ⚑ | 775 | 71 | 月次 | 0 | 2026-10-23 | 2026-12-07 | 2026-12-29 | MIT |
 | [WonderJourney](entries/3d-motion/kovenyu-wonderjourney.md) ⚑ | 774 | 47 | 停滞 | 0 | 2024-09-20 | 2026-12-22 | 2026-12-29 | MIT |
 | [SculptForge](entries/3d-motion/islandmed-sculptforge.md) | 770 | 95 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-29 | GPL-3.0 |
+| [Blender Launcher V2](entries/3d-motion/victor-ix-blender-launcher-v2.md) ⚑ | 765 | 47 | 毎日 | 25 | 2026-12-27 | 2026-12-29 | 2026-12-29 | GPL-3.0 |
 | [AHA-3D](entries/3d-motion/kevinxu02-aha-3d.md) ⚑ | 759 | 58 | 毎日 | 29 | 2026-12-27 | 2026-12-27 | 2026-12-29 | Apache-2.0 |
 | [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) ⚑ | 751 | 74 | 停滞 | 0 | 2026-08-09 | 2026-12-07 | 2026-12-29 | unknown |
 | [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) ⚑ | 734 | 92 | 停滞 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-29 | MIT |
@@ -3400,7 +3401,7 @@
 | [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) ⚑ | 0 | 1 | 週次 | 9 | 2026-12-21 | 2026-12-22 | 2026-12-29 | Apache-2.0 |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-29 | MIT |
 
-### Web・UIデザイン（1101）
+### Web・UIデザイン（1102）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3873,6 +3874,7 @@
 | [Framelink MCP for Figma](entries/mcp-server/glips-figma-context-mcp.md) ⚑ | 16,290 | 1,299 | 停滞 | 0 | 2026-11-15 | 2026-11-23 | 2026-12-29 | MIT |
 | [Windows-MCP](entries/mcp-server/cursortouch-windows-mcp.md) ⚑ | 13,128 | 1,403 | 毎日 | 59 | 2026-12-14 | 2026-12-21 | 2026-12-29 | MIT |
 | [MCP Inspector](entries/mcp-server/modelcontextprotocol-inspector.md) ⚑ | 11,538 | 1,622 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-29 | unknown |
+| [wechatDownload](entries/mcp-server/qiye45-wechatdownload.md) ⚑ | 10,360 | 1,166 | 停滞 | 0 | 2026-11-01 | 2026-12-29 | 2026-12-29 | unknown |
 | [Talk to Figma MCP](entries/mcp-server/grab-cursor-talk-to-figma-mcp.md) | 7,186 | 816 | 停滞 | 0 | 2026-07-26 | 2026-12-28 | 2026-12-29 | MIT |
 | [21st MCP compatibility proxy (formerly Magic MCP)](entries/mcp-server/21st-dev-magic-mcp.md) ⚑ | 6,649 | 547 | 月次 | 0 | 2026-09-09 | 2026-11-23 | 2026-12-29 | ISC |
 | [designlang](entries/mcp-server/manavarya09-design-extract.md) ⚑ | 5,196 | 430 | 週次 | 15 | 2026-11-18 | 2026-11-23 | 2026-12-29 | MIT |
@@ -9490,7 +9492,7 @@
 | [EM H3 Reference Panel](entries/video-gen/ellipsesmark-em-h3-reference-panel.md) ⚑ | 1 | 3 | 週次 | 8 | 2026-12-22 | 2026-12-29 | 2026-12-29 | unknown |
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-29 | MIT |
 
-### MCPサーバー（572）
+### MCPサーバー（573）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -9663,6 +9665,7 @@
 | [PAL MCP](entries/mcp-server/beehiveinnovations-pal-mcp-server.md) ⚑ | 11,936 | 1,040 | 停滞 | 0 | 2026-11-23 | 2026-12-25 | 2026-12-29 | unknown |
 | [MCP Inspector](entries/mcp-server/modelcontextprotocol-inspector.md) ⚑ | 11,538 | 1,622 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-29 | unknown |
 | [Desktop Commander MCP](entries/mcp-server/wonderwhy-er-desktopcommandermcp.md) | 10,686 | 1,296 | 毎日 | 82 | 2026-12-21 | 2026-12-23 | 2026-12-29 | MIT |
+| [wechatDownload](entries/mcp-server/qiye45-wechatdownload.md) ⚑ | 10,360 | 1,166 | 停滞 | 0 | 2026-11-01 | 2026-12-29 | 2026-12-29 | unknown |
 | [OpenPencil](entries/mcp-server/open-pencil-open-pencil.md) ⚑ | 10,063 | 1,098 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-29 | MIT |
 | [Model Context Protocol](entries/mcp-server/modelcontextprotocol-modelcontextprotocol.md) ⚑ | 10,034 | 1,973 | 毎日 | 57 | 2026-12-29 | 2026-12-29 | 2026-12-29 | unknown |
 | [Pencil](entries/mcp-server/evolus-pencil.md) | 9,924 | 796 | 月次 | 0 | 2026-11-18 | 2026-11-23 | 2026-12-29 | GPL-2.0 |
@@ -12911,7 +12914,7 @@
 | [d3/d3](entries/video-gen/d3-d3.md) ⚑ | 113,890 | 22,723 | 週次 | 4 | 2026-11-03 | 2026-11-09 | 2026-12-29 | ISC |
 | [vasturiano/three-globe](entries/video-gen/vasturiano-three-globe.md) ⚑ | 1,658 | 190 | 週次 | 12 | 2026-10-14 | 2026-11-09 | 2026-12-29 | MIT |
 
-### 文書処理・資料作成（357）
+### 文書処理・資料作成（358）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -13035,6 +13038,7 @@
 | [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) ⚑ | 260 | 21 | 週次 | 18 | 2026-12-13 | 2026-12-15 | 2026-12-29 | unknown |
 | [codebase-memory-mcp](entries/mcp-server/deusdata-codebase-memory-mcp.md) ⚑ | 50,407 | 4,196 | 毎日 | 100+ | 2026-12-27 | 2026-12-27 | 2026-12-29 | MIT |
 | [Desktop Commander MCP](entries/mcp-server/wonderwhy-er-desktopcommandermcp.md) | 10,686 | 1,296 | 毎日 | 82 | 2026-12-21 | 2026-12-23 | 2026-12-29 | MIT |
+| [wechatDownload](entries/mcp-server/qiye45-wechatdownload.md) ⚑ | 10,360 | 1,166 | 停滞 | 0 | 2026-11-01 | 2026-12-29 | 2026-12-29 | unknown |
 | [Firecrawl MCP Server](entries/mcp-server/firecrawl-firecrawl-mcp-server.md) ⚑ | 7,960 | 952 | 毎日 | 100+ | 2026-12-01 | 2026-12-01 | 2026-12-29 | MIT |
 | [Zotero MCP](entries/mcp-server/54yyyu-zotero-mcp.md) ⚑ | 6,682 | 548 | 毎日 | 100+ | 2026-12-22 | 2026-12-27 | 2026-12-29 | MIT |
 | [draw.io MCP Server](entries/mcp-server/jgraph-drawio-mcp.md) ⚑ | 6,038 | 379 | 毎日 | 99 | 2026-12-26 | 2026-12-27 | 2026-12-29 | AGPL-3.0 |
@@ -29375,6 +29379,7 @@
 - [HyperFrames Launches](entries/3d-motion/heygen-com-hyperframes-launches.md) — unverified / Apache-2.0はHeyGen作成の対象ソース等に適用される。同梱メディア、フォント、ブランド素材には別途利用条件があり、再配布には差し替えや許諾が必要な場合がある。
 - [Nova3D](entries/3d-motion/raresense-nova3d.md) — unverified / 添付READMEの末尾が途中で切れており、インストール手順、依存関係、実行条件は確認できません。機能やシミュレーション例の独立した動作確認はありません。
 - [WonderJourney](entries/3d-motion/kovenyu-wonderjourney.md) — unverified / README記載の実行にはCUDA対応GPUと24GBのGPUメモリが必要。OpenAI APIキーも必要と記載されている。実用性・再現性は独立確認していない。
+- [Blender Launcher V2](entries/3d-motion/victor-ix-blender-launcher-v2.md) — unverified / 依存関係の詳細は添付READMEに記載されていない。
 - [AHA-3D](entries/3d-motion/kevinxu02-aha-3d.md) — unverified / READMEの注意では、形状生成など一部の処理がCodexを `--sandbox danger-full-access` で実行し、作業ディレクトリ外のファイルにもアクセスできる。prepは再構成の検証前にモデル呼び出しやローカルコマンドを実行する場合がある。READMEは信頼できる入力とリポジトリのみを使うよう案内している。結果の正式な受け入れは保留で、品質状態と未解決の品質指摘は別途確認が必要。
 - [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) — unverified / ライセンスは確認できていません。README記載の操作手順と機能説明は、実用性・再現性を独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) — unverified / READMEには依存パッケージのバージョン、対応環境、必要なハードウェアの詳細が記載されていない。
@@ -36351,6 +36356,7 @@
 - [ghidraMCP](entries/mcp-server/lauriewired-ghidramcp.md) — unverified / 一次資料で未確認: 依存関係。
 - [PAL MCP](entries/mcp-server/beehiveinnovations-pal-mcp-server.md) — unverified / 添付READMEではライセンス、料金、各プロバイダーの利用条件を確認できない。APIキー取得の説明は途中で途切れているため、完全なセットアップ手順は未確認。 GitHub APIでライセンスを確認できていません。
 - [MCP Inspector](entries/mcp-server/modelcontextprotocol-inspector.md) — unverified / ライセンスは取得済み情報でunknownです。README記載では、OSキーチェーンが使えない環境ではシークレットが既定で ~/.mcp-inspector/secrets.json に保存され、キーを指定しない場合は暗号化されません。 GitHub APIでライセンスを確認できていません。
+- [wechatDownload](entries/mcp-server/qiye45-wechatdownload.md) — unverified / ライセンスは不明。READMEはソフトが提供する内容について学習・交流以外の利用を禁止し、ダウンロード後24時間以内の削除を求めている。実用性と再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [OpenPencil](entries/mcp-server/open-pencil-open-pencil.md) — unverified / .figの往復保存でレイアウトや変数がどこまで保持されるか、MCP接続と生成結果の品質は実機未検証。リリースの正確な公開日時は未確認。コミット数は各期間100件で打ち切り。
 - [Model Context Protocol](entries/mcp-server/modelcontextprotocol-modelcontextprotocol.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [PrusaSlicer](entries/mcp-server/prusa3d-prusaslicer.md) — unverified / 添付の公式READMEでは、投稿にあるMCPサーバー機能、localhost限定、プロジェクト読込・スライス・G-code出力・プレビュー取得の手順を確認できない。これらの主張は未確認。
