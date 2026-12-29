@@ -2,7 +2,7 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14210 件 — リポジトリ 8900, リンク集 459, 記事 3862, モデル 966, プロンプト 23 / ⚑ 要確認 12327 件
+収録 14213 件 — リポジトリ 8900, リンク集 459, 記事 3865, モデル 966, プロンプト 23 / ⚑ 要確認 12328 件
 
 ## リポジトリ（8900）
 
@@ -23280,9 +23280,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（3862）
+## 記事（3865）
 
-### 用途未判定（896）
+### 用途未判定（899）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23323,6 +23323,7 @@
 - **[AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』](articles/2026-12-22-author-ai-ai.md)**
 - **[AIだけが働く会社になるまでの半年｜20年分より多くのシステムを、経営者1人とAIで作った2026年の記録](articles/2026-12-25-author-ai-20-1-ai-2026.md)** ⚑
 - **[AIでCloudflare Pagesと独自ドメインを設定した事例と、作業後の学び方](articles/2026-08-25-author-ai-cloudflare-pages.md)** ⚑
+- **[AIでドーピングしたコンサルの実力は　使わない人材との能力差、BCG約500人で検証](articles/2026-11-25-author-ai-bcg-500.md)** ⚑
 - **[AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md)** ⚑
 - **[AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話](articles/2026-12-25-author-ai-dd24758b56e1f1a4.md)**
 - **[AIと10分でつくったゲーム〖制作記録〗](articles/2026-12-28-author-ai-10.md)** ⚑
@@ -23402,6 +23403,7 @@
 - **[BTTC Proposer Bonus](articles/2022-08-29-author-bttc-proposer-bonus.md)** ⚑
 - **[BTTC Validator Staking](articles/2022-08-29-author-bttc-validator-staking.md)** ⚑
 - **[BTTC委任者向けBTTステーキング・投票移転・解除手順](articles/2022-08-29-author-bttc-btt.md)** ⚑
+- **[BTTInferGrid Whitepaper](articles/2026-04-16-author-bttinfergrid-whitepaper.md)**
 - **[BakedSDF: 写真からのシーン再構成と視点依存外観を持つメッシュ化](articles/2023-02-28-author-bakedsdf.md)**
 - **[Basalt：Mistral 5のゼロ重みニューロン検出と圧縮の検討](articles/2026-12-20-priestru-basalt-mistral-5.md)** ⚑  Priestru
 - **[Beal’s conjecture and primes of order three](articles/2026-12-15-author-beal-s-conjecture-and-primes-of-order-three.md)** ⚑
@@ -24006,6 +24008,7 @@
 - **[“PartyLine” — PaperCut に関連するカードスキミング活動の技術調査](articles/2026-12-24-author-partyline-papercut.md)** ⚑
 - **[「4000個」のアプリを自作　最初は“全然興味ナシ“だった社員を巻き込んだ、老舗建設会社のDXがすごかった](articles/2026-11-20-author-4000-dx.md)** ⚑
 - **[「AIポン出し制作ゲーム」の次の一手](articles/2026-12-26-author-ai-eb2f35ec3de6f905.md)** ⚑
+- **[「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](articles/2026-12-29-author-claude-anthropic.md)**
 - **[「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア](articles/2026-12-28-author-sier-copilot-9-ai-it.md)**
 - **[「人間にしかできない仕事に集中を」 AI時代の企業での働き方とは](articles/2026-12-25-author-ai-81b1bd6a601203a0.md)** ⚑
 - **[「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万円投資の不動産テック企業に聞いた](articles/2026-12-22-author-dgx-spark-1.md)** ⚑
@@ -30996,6 +30999,7 @@
 - [AIだけが仕事する会社｜通販サイトの運営・システム開発・販売管理・マーケティング・財務会計・総務を、チャットでAIに指示するだけにした業務自動化の事例](articles/2026-12-06-author-ai-ai.md) — unverified / 記事に記載された全業務の自動化や効果は著者の報告であり、独立した実機検証は未確認。
 - [AIだけが働く会社になるまでの半年｜20年分より多くのシステムを、経営者1人とAIで作った2026年の記録](articles/2026-12-25-author-ai-20-1-ai-2026.md) — unverified / 記事本文の一次URLは取得できず、著者が述べる開発数や運用状況を記事本文で確認できていない。記事一覧と同社の紹介ページにある概要を確認した範囲での登録であり、記載された成果・効果は独立検証されていない（unverified）。
 - [AIでCloudflare Pagesと独自ドメインを設定した事例と、作業後の学び方](articles/2026-08-25-author-ai-cloudflare-pages.md) — unverified / AIのみで完了したという記述と、ELI5 Skillsの日本語での使い勝手は投稿者の報告であり、独立した動作確認はない。Cloudflare公式資料ではGit連携と独自ドメイン設定の手順・要件を確認できるが、投稿の個別環境や操作結果までは裏付けない。
+- [AIでドーピングしたコンサルの実力は　使わない人材との能力差、BCG約500人で検証](articles/2026-11-25-author-ai-bcg-500.md) — unverified / 元論文の出版社ページは直接取得できず、論文の詳細は記事と検索結果で確認した範囲に限る。
 - [AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md) — unverified / AI導入の障壁や効果、筆者の会社での作業量に関する記述は筆者の経験・見解として述べられており、記事内で独立した調査や実測条件は示されていない。
 - [AIで作ったLINEスタンプ、12月の売上は260円でした｜実績報告①](articles/2026-12-26-author-ai-line-12-260.md) — unverified / 制作時間、修正回数、売上などの数値は記事内の作者報告。独立した実測や再現確認は行っていない。売上は販売中の全スタンプ分で、作者自身の購入を含むと記事に記載されている。
 - [AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由](articles/2026-12-25-author-ai-ai-tidb.md) — unverified / 29秒のブランチ作成時間、無料枠内の費用、個人情報を含まない構成などは記事著者の説明・測定報告であり、独立検証は未実施。著者はブランチ機能がベータ版で、既定の上限は組織あたり5本と記載している。

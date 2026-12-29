@@ -124,7 +124,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14210 件** — リポジトリ 8900, プロンプト 23, リンク集 459, モデル 966, 記事 3862
+**収録 14213 件** — リポジトリ 8900, プロンプト 23, リンク集 459, モデル 966, 記事 3865
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
@@ -132,7 +132,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | プロンプト | 23 |
 | リンク集 | 459 |
 | モデル | 966 |
-| 記事 | 3862 |
+| 記事 | 3865 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
@@ -140,7 +140,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 |---|---:|---|
 | コーディングエージェント | 2219 | `coding-agent` |
 | 3D・モーション | 2067 | `3d-motion` |
-| 用途未判定 | 1794 | `unclassified` |
+| 用途未判定 | 1797 | `unclassified` |
 | Web・UIデザイン | 1308 | `web-ui` |
 | モデル推論・配信 | 1235 | `model-serving` |
 | 言語モデル・自然言語処理 | 1191 | `language` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 12327 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 12328 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。

@@ -1,5 +1,5 @@
 {
-  "count": 14210,
+  "count": 14213,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -73127,6 +73127,27 @@
       ]
     },
     {
+      "name": "AIでドーピングしたコンサルの実力は　使わない人材との能力差、BCG約500人で検証",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元論文の出版社ページは直接取得できず、論文の詳細は記事と検索結果で確認した範囲に限る。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/tetumemo/status/2125741360422834662"
+      ],
+      "fetched_at": "2026-12-29T08:19:26.856426+00:00",
+      "path": "articles/2026-11-25-author-ai-bcg-500.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-shigoto-nakunaru-ningen-ashi-wo-hipparu.html",
@@ -78330,6 +78351,25 @@
       ],
       "fetched_at": "2026-12-27T15:37:46.092409+00:00",
       "path": "articles/2022-08-29-author-bttc-btt.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTTInferGrid Whitepaper",
+      "genre": "article",
+      "url": "https://bttinfergrid.ai/doc/BTTInferGrid-White-Paper.pdf",
+      "published": "2026-04-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2137653514146816072"
+      ],
+      "fetched_at": "2026-12-29T08:06:38.255881+00:00",
+      "path": "articles/2026-04-16-author-bttinfergrid-whitepaper.md",
       "purposes": [
         "unclassified"
       ]
@@ -126672,6 +126712,25 @@
       ],
       "fetched_at": "2026-12-26T22:02:26.984351+00:00",
       "path": "articles/2026-12-26-author-ai-eb2f35ec3de6f905.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/itmedia_news/status/2137744184685871263"
+      ],
+      "fetched_at": "2026-12-29T08:04:49.145357+00:00",
+      "path": "articles/2026-12-29-author-claude-anthropic.md",
       "purposes": [
         "unclassified"
       ]
