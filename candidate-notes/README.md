@@ -625,6 +625,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2137421190344093878)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2137836024185139377)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2137549133695324403)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -1078,6 +1080,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: matsu_vr の投稿](https://x.com/matsu_vr/status/2130304139511132508)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2137843550549426471)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2137572357061652587)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2137542313740222576)
@@ -1863,6 +1867,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/stackia/best-windows-apps>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2130348178113200522)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2125711627349831969)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2125696276066894330)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -1926,6 +1932,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/anthropics/skills>。
 - [X: ashmoTv の投稿](https://x.com/ashmoTv/status/2125628461071188251)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2137864413000442275)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2137548599680458887)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2137547717123400125)
@@ -2675,6 +2683,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2130305144466333886)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2125752646913147227)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2125745097274757426)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2125722448595148889)
@@ -2859,6 +2869,10 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Oluwaphilemon1 の投稿](https://x.com/Oluwaphilemon1/status/2130311323523199275)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2137844855191793958)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2137836816497827843)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2137421782319837346)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA>。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2137394743420272755)
@@ -3570,6 +3584,10 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2130443461635813535)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125752520610132378)
+  - 元画像を確認できず、画像内の内容は未検証です。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125751564187185569)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125749078743306576)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2137654159109431348)
@@ -3622,6 +3640,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AiChinaNews の投稿](https://x.com/AiChinaNews/status/2125667977869598869)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AiAircle34052 の投稿](https://x.com/AiAircle34052/status/2125751422377660418)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AdornCurates の投稿](https://x.com/AdornCurates/status/2125664498661110028)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: Adham__Khaled__ の投稿](https://x.com/Adham__Khaled__/status/2125495149568344071)
@@ -3679,6 +3699,8 @@
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2130452906298278019)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2130452904268214528)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125750390121742723)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125522393569616381)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
