@@ -1,5 +1,5 @@
 {
-  "count": 14053,
+  "count": 14067,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17288,6 +17288,41 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "3D-Tiles-RendererJS-3DGS-Plugin",
+      "genre": "3d-motion",
+      "url": "https://github.com/WilliamLiu-1997/3D-Tiles-RendererJS-3DGS-Plugin",
+      "repo": "WilliamLiu-1997/3D-Tiles-RendererJS-3DGS-Plugin",
+      "license": "Apache-2.0",
+      "stars": 156,
+      "language": "TypeScript",
+      "created": "2026-04-17",
+      "updated": "2026-12-21",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1865262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2130414620800335993"
+      ],
+      "fetched_at": "2026-12-28T23:52:56.777937+00:00",
+      "path": "entries/3d-motion/williamliu-1997-3d-tiles-rendererjs-3dgs-plugin.md",
+      "summary": "Three.jsのシーンに3D Gaussian Splattingタイルを読み込み、WebGPUまたはWebGL2で描画するプラグイン。READMEによると、明示・暗黙3D Tiles、glTF/GLB形式の非圧縮・SPZ圧縮タイル、タイル破棄とメモリ計上、大きなGIS/ECEF座標、TilesFadePlugin遷",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -76597,6 +76632,27 @@
       ]
     },
     {
+      "name": "AshMoTV-H3-StyleSuite：MiniMax H3向け画風転写ノードの構成と設定",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/09/genai-lab-170-ashmotv-h3-stylesuite-training-free-style-transfer-minimax-h3-video-image-28-nodes-shared-attention-style-tokens-auto-style-director-vlm-4-regimes-vfx-mask-stop-motion-frame-hold-anti-re/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ノードの機能・効果、必要条件、設定値は記事がREADMEとdocsに基づいて紹介した内容。記事著者は実測未実施と明記しており、実用性・再現性は未確認。配布先の公式資料との独立照合は確認できていない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130415609079095643"
+      ],
+      "fetched_at": "2026-12-28T23:59:57.533678+00:00",
+      "path": "articles/2026-12-09-author-ashmotv-h3-stylesuite-minimax-h3.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Ashをシミュレーションで学習させ、Jetson搭載の実機ロボットアームで動作させる手順",
       "genre": "article",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -91045,6 +91101,28 @@
       ]
     },
     {
+      "name": "Gemini 4 NeonとAntigravityのフルコース",
+      "genre": "article",
+      "url": "https://x.com/Av1dlive/status/2125637284464873924",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は有料購読者向けで、記事ページでは動画コースを無料視聴できると著者が案内している。コースの手順や機能の効果は独立検証していない。短縮URLの遷移先そのものは確認できず、同じタイトル・内容に合致する著者の記事を確認した。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Av1dlive/status/2125637284464873924"
+      ],
+      "fetched_at": "2026-12-29T00:02:57.808143+00:00",
+      "path": "articles/2026-11-25-author-gemini-4-neon-antigravity.md",
+      "purposes": [
+        "assistant",
+        "automation"
+      ]
+    },
+    {
       "name": "Gemini 4 NeonによるSwiftコード削減の報告",
       "genre": "article",
       "url": "https://x.com/nft_chen/status/2128875537464717441",
@@ -93716,6 +93794,27 @@
       "path": "articles/2026-11-12-aiwarper-h3-image.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "H3 Royaleの同一seed比較とショット・橋方式による長尺動画の手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/09/genai-lab-171-h3-royale-comfyui-render-one-scene-many-ways-same-seeds-arms-sweeps-results-page-side-by-side-rating-long-scenes-shots-then-bridges-no-copy-of-copy-degradation-16-shots-2m34s-clerveu-mit/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の効果・作例・作者の経験談は記事および配布者の説明に基づくもので、独立した実機検証は未確認。特に「橋方式で長尺でも劣化が積まれない」という効果は配布者の説明であり、一般的な性能保証ではない。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130418088097218830"
+      ],
+      "fetched_at": "2026-12-28T23:59:49.169653+00:00",
+      "path": "articles/2026-12-09-author-h3-royale-seed.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -101307,6 +101406,28 @@
       "fetched_at": "2026-12-12T21:21:30.073611+00:00",
       "path": "articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and.md",
       "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "MAGI-2の公開ウェイト、商用ライセンスと実行要件",
+      "genre": "article",
+      "url": "https://insight.tmcnet.com/insight/magi-2-video-model-opens-its-weights-but-limits-commercial-use-575f95",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のHiggsfieldの順位・投票数などの評価情報は提供元による報告であり、独立した性能評価としては確認していない。商用利用には別途書面契約が必要と公式モデルカードに記載されている。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/rtehrani/status/2137688835442024937"
+      ],
+      "fetched_at": "2026-12-29T00:06:17.802863+00:00",
+      "path": "articles/2026-12-28-author-magi-2.md",
+      "purposes": [
+        "tts-audio",
         "model-serving"
       ]
     },
@@ -141050,6 +141171,42 @@
       ]
     },
     {
+      "name": "Barba.js",
+      "genre": "coding-agent",
+      "url": "https://github.com/barbajs/barba",
+      "repo": "barbajs/barba",
+      "license": "MIT",
+      "stars": 13036,
+      "language": "TypeScript",
+      "created": "2015-11-12",
+      "updated": "2024-12-02",
+      "forks": 507,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 31212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130687026361967029"
+      ],
+      "fetched_at": "2026-12-28T23:50:47.538570+00:00",
+      "path": "entries/coding-agent/barbajs-barba.md",
+      "summary": "Webサイトのページ間に滑らかな遷移を作り、サイトをSPAのように動作させるライブラリ。READMEでは、TransitionsとViews向けのライフサイクルフック、遷移ルール、leave/enterフックの同期モード、Viewごとの処理、プラグイン等を機能として挙げている。",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "Modern Web Guidance (Source)",
       "genre": "coding-agent",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
@@ -159355,6 +159512,40 @@
       "fetched_at": "2026-12-20T23:22:29.679923+00:00",
       "path": "entries/coding-agent/nishant-tiwari24-cracked.md",
       "summary": "READMEでは、Claude Code、Codex、Cursor、GitHub Copilot、Gemini CLI向けに、企業別の模擬DSA面接、隠しテストで採点するオンラインアセスメント、システム設計・HR面接、履歴書レビューとATSスコア、弱点に基づく準備計画を提供すると説明しています。これらはREADMEの機",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Lumina SFX",
+      "genre": "coding-agent",
+      "url": "https://github.com/LuminaBench/lumina-sfx",
+      "repo": "LuminaBench/lumina-sfx",
+      "license": "unknown",
+      "stars": 395,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-28",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 60,
+      "size_kb": 80641,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文の効果音数2,853個と、公式READMEの2,882個が一致しません。README記載の2,882個を採用しました。 投稿は編集可能な効果音を2,853個としていますが、READMEは2,882個と記載しています。READMEの要約によると、素材は個人・商用のゲーム、アプリ、動画、デモで使用・改変・公開でき、音声クレジットは不要です。一方、素材コレクションを競合する効果音パック、サンプルライブラリ、学習データセット、エージェントスキルとして再配布することは禁止されています。READMEからコードのライセンス詳細は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125643180863586720"
+      ],
+      "fetched_at": "2026-12-29T00:12:20.131224+00:00",
+      "path": "entries/coding-agent/luminabench-lumina-sfx.md",
+      "summary": "READMEによると、コーディングエージェントが既存の効果音を検索・加工・レイヤー化し、WAVとして書き出したり、ゲームに組み込んだりできます。README記載の編集可能な効果音は2,882個です。これらはREADME上の説明であり、独立した動作確認は行っていません。",
       "purposes": [
         "coding-agent"
       ]
@@ -227201,6 +227392,32 @@
       ]
     },
     {
+      "name": "ALTER",
+      "genre": "link-asset",
+      "url": "https://www.scenario.com/explorations/alter/",
+      "pricing": "unknown",
+      "pricing_detail": "Claude Code向けスキルは無料と記載。Scenario MCP／Scenario利用料金はページに記載なし。",
+      "signup_required": "不明。Claude CodeとScenario MCPへの接続が必要と記載されているが、登録・アカウント要否は明記なし。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スキルの配布は無料と記載。Scenario MCP／Scenarioの利用料金と、登録・アカウント要否はこのページでは確認できない。ページ記載の機能や品質確認手順は独立実測ではない。",
+      "type": "link",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2125572634901430722"
+      ],
+      "fetched_at": "2026-12-29T00:19:06.585937+00:00",
+      "path": "links/link-asset/scenario.com-alter.md",
+      "summary": "Scenarioの動画編集向けエージェントスキル「ALTER」と、そのワークフローを紹介するページ。",
+      "purposes": [
+        "assets",
+        "video-gen",
+        "agent"
+      ]
+    },
+    {
       "name": "Aftershock",
       "genre": "link-asset",
       "url": "https://www.spawn.co/@mattshumer/aftershock",
@@ -285675,6 +285892,42 @@
       ]
     },
     {
+      "name": "AOS (Animate on Scroll)",
+      "genre": "other",
+      "url": "https://github.com/michalsnik/aos",
+      "repo": "michalsnik/aos",
+      "license": "MIT",
+      "stars": 28049,
+      "language": "JavaScript",
+      "created": "2015-07-09",
+      "updated": "2024-03-26",
+      "forks": 2620,
+      "open_issues": 376,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1465,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは aos@next 向けです。READMEは安定版v2を別ページに案内しており、v2での仕様や手順はこの資料から確認していません。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130687026361967029"
+      ],
+      "fetched_at": "2026-12-28T23:50:31.648373+00:00",
+      "path": "entries/other/michalsnik-aos.md",
+      "summary": "スクロール位置に応じてHTML要素にアニメーションを適用できます。READMEには、要素ごとの遅延・継続時間・イージング・トリガー位置の指定、独自アニメーションやイージングの追加、外部CSSアニメーションライブラリとの連携、アニメーション時のイベント通知が記載されています。",
+      "purposes": [
+        "web-ui",
+        "development",
+        "animation"
+      ]
+    },
+    {
       "name": "React Select",
       "genre": "other",
       "url": "https://github.com/JedWatson/react-select",
@@ -288217,6 +288470,38 @@
       "summary": "タブ、2ペイン、アーカイブをフォルダーのように開く機能、Spaceキーでのプレビュー、名前インデックス検索、一括リネーム、取り消し、独自のコピー機能を備えるとREADMEに記載。作者は10万ファイルのフォルダーを約0.1秒で開くなどの速度を掲載しているが、数値は作者の説明で独立検証は未確認。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "React-Motion",
+      "genre": "other",
+      "url": "https://github.com/chenglou/react-motion",
+      "repo": "chenglou/react-motion",
+      "stars": 21914,
+      "forks": 1143,
+      "open_issues": 192,
+      "size_kb": 5349,
+      "language": "JavaScript",
+      "created": "2015-06-11",
+      "updated": "2024-01-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130687026361967029"
+      ],
+      "fetched_at": "2026-12-28T23:51:31.080734+00:00",
+      "path": "entries/other/chenglou-react-motion.md",
+      "summary": "Reactの要素や値をばね設定でアニメーションできます。複数要素の連動アニメーションや、要素のマウント・アンマウント時の遷移を扱うAPIもあります。",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -291058,6 +291343,41 @@
       "purposes": [
         "data",
         "system"
+      ]
+    },
+    {
+      "name": "Velocity",
+      "genre": "other",
+      "url": "https://github.com/julianshapiro/velocity",
+      "repo": "julianshapiro/velocity",
+      "license": "MIT",
+      "stars": 17185,
+      "language": "JavaScript",
+      "created": "2014-04-09",
+      "updated": "2020-10-24",
+      "forks": 1507,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8139,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはvelocityjs.orgのドキュメントがV1向けで、V2 betaの最新情報にはWikiを使うよう案内している。記載の利用企業数や性能比較はREADME内の作者側の説明で、独立確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130687026361967029"
+      ],
+      "fetched_at": "2026-12-28T23:51:25.082607+00:00",
+      "path": "entries/other/julianshapiro-velocity.md",
+      "summary": "READMEでは、VelocityをjQueryの$.animate()に代わる、単体で使えるアニメーションライブラリと説明している。変更履歴には要素単位・全体の一時停止と再開、カスタムtweenやeasingなどが記載されている。これらはREADME上の説明で、ここでは実機で動作確認していない。",
+      "purposes": [
+        "development",
+        "animation"
       ]
     },
     {
@@ -297820,6 +298140,41 @@
       "purposes": [
         "web-ui",
         "hardware"
+      ]
+    },
+    {
+      "name": "lax.js",
+      "genre": "other",
+      "url": "https://github.com/alexfoxy/lax.js",
+      "repo": "alexfoxy/lax.js",
+      "license": "MIT",
+      "stars": 10443,
+      "language": "JavaScript",
+      "created": "2019-03-12",
+      "updated": "2025-05-21",
+      "forks": 478,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5085,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに作者が保守を継続できずプロジェクトをアーカイブした旨が記載されています。作者は当時も動作すると認識している一方、より新しい代替手段がある可能性を述べています。現在の実用性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130687026361967029"
+      ],
+      "fetched_at": "2026-12-28T23:51:09.081589+00:00",
+      "path": "entries/other/alexfoxy-lax.js.md",
+      "summary": "スクロール位置、マウス位置、時刻などの値をドライバーとして、HTML要素のCSSプロパティをアニメーションできます。プリセットの利用、値の補間、イージング、慣性、独自CSSバインディングに対応するとREADMEに記載されています。",
+      "purposes": [
+        "web-ui",
+        "animation"
       ]
     },
     {
@@ -337898,6 +338253,41 @@
       ]
     },
     {
+      "name": "Sollumz",
+      "genre": "other",
+      "url": "https://github.com/Sollumz/Sollumz",
+      "repo": "Sollumz/Sollumz",
+      "license": "GPL-3.0",
+      "stars": 710,
+      "language": "Python",
+      "created": "2020-12-12",
+      "updated": "2026-12-28",
+      "forks": 233,
+      "open_issues": 64,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 61,
+      "size_kb": 7818,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2125637387489587477"
+      ],
+      "fetched_at": "2026-12-28T23:57:21.549341+00:00",
+      "path": "entries/other/sollumz-sollumz.md",
+      "summary": "GTA V向けアセットのインポート、エクスポート、作成に対応。対応形式はYDD、YDR、YFT、YBN、YTYP、YCDと部分対応のYMAP。READMEにはテクスチャの自動読み込み、頂点カラー、ボーンとウェイト、アニメーション、カスタム法線、シェーダー編集、車両や動的プロップの作成・編集も記載されている。",
+      "purposes": [
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "repo": "hahnec/color-matcher",
       "name": "color-matcher",
       "genre": "other",
@@ -339416,6 +339806,41 @@
       "summary": "READMEでは、TVBox設定やJSON配列などから片源を取り込み、設定済みの複数片源を横断して検索する機能を説明している。映画・番組の推薦や自然言語検索、アプリ内再生、再生履歴・続きからの再生、片源の手動測速、局域網機器への投屏なども記載されている。これらはREADMEに記載された機能であり、独立した実機検証結果で",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "bl-mt798x-dhcpd",
+      "genre": "other",
+      "url": "https://github.com/Yuzhii0718/bl-mt798x-dhcpd",
+      "repo": "Yuzhii0718/bl-mt798x-dhcpd",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カスタムBootloaderの書き込みやARMPLL周波数の変更には起動不能などの危険があるとREADMEが警告している。対象機器での実用性・再現性は独立確認していない。READMEではUBI variantsは非対応とし、移行先を別リポジトリとしている。",
+      "stars": 611,
+      "forks": 341,
+      "open_issues": 8,
+      "size_kb": 83267,
+      "language": "C",
+      "created": "2025-04-08",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "GPL-2.0",
+      "commits_30d": 31,
+      "commits_90d": 39,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2130408576061743427"
+      ],
+      "fetched_at": "2026-12-28T23:57:21.576433+00:00",
+      "path": "entries/other/yuzhii0718-bl-mt798x-dhcpd.md",
+      "summary": "READMEによると、MT798x向けU-BootにDHCPDとFailsafe Web UIを追加し、システム情報表示、バックアップ取得、Web terminal、環境変数管理、Flash editor、UBI volume managementなどを提供する。GitHub Actionsでビルドでき、通常版・オーバ",
+      "purposes": [
+        "web-ui",
+        "ops"
       ]
     },
     {
