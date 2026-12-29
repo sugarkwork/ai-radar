@@ -1,5 +1,5 @@
 {
-  "count": 14242,
+  "count": 14260,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49247,6 +49247,40 @@
       ]
     },
     {
+      "name": "VibeSkills",
+      "genre": "agent-framework",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲では、具体的なインストール手順、対応OS、必要な依存関係、入力・出力に使える自然言語を確認できない。ベンチマーク結果は作者の報告であり、独立検証していない。",
+      "repo": "foryourhealth111-pixel/Vibe-Skills",
+      "stars": 3896,
+      "forks": 347,
+      "open_issues": 46,
+      "size_kb": 30854,
+      "language": "Python",
+      "created": "2026-02-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 75,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125757234881745027"
+      ],
+      "fetched_at": "2026-12-29T16:00:59.452346+00:00",
+      "path": "entries/agent-framework/foryourhealth111-pixel-vibe-skills.md",
+      "summary": "READMEによると、インストール済みのローカルSkillからタスクに関連するものを選び、依存関係に沿ってワークフローを構成する。複雑なタスクを検証可能なサブタスクに分けて進める設計として説明されている。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "PenguinHarness",
       "genre": "agent-framework",
       "url": "https://github.com/Prism-Shadow/penguin-harness",
@@ -71051,6 +71085,28 @@
       ]
     },
     {
+      "name": "3D・グラフィックス関連GitHubリポジトリの週間注目動向",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2133725180367385046",
+      "author": "RoundtableSpace",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133725180367385046"
+      ],
+      "fetched_at": "2026-12-29T14:58:14.562899+00:00",
+      "path": "articles/2026-12-18-roundtablespace-3d-github.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "4-Bit Training, Tested on a Real B200",
       "genre": "article",
       "url": "https://4bit.vizuara.ai/",
@@ -78333,6 +78389,50 @@
       ]
     },
     {
+      "name": "AvPlay：映像コンテンツの集約・再生",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2123221719716696573",
+      "author": "bkdgiffug",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123221719716696573"
+      ],
+      "fetched_at": "2026-12-29T15:03:46.738448+00:00",
+      "path": "articles/2026-11-19-bkdgiffug-avplay.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AvPlay：映像作品の視聴向けプレイヤー",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2124672277866533119",
+      "author": "0xGky",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xGky/status/2124672277866533119"
+      ],
+      "fetched_at": "2026-12-29T14:53:25.350566+00:00",
+      "path": "articles/2026-11-23-0xgky-avplay.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AwsAuthManagerのSAMLログイン後に要求ページへ戻れない問題と修正案",
       "genre": "article",
       "url": "https://github.com/apache/airflow/issues/77208",
@@ -78911,6 +79011,27 @@
       "path": "articles/2026-03-06-author-best-practices-to-securely-buy-your-ledger-signer.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Best free speech-to-text APIs and open-source engines (2026)",
+      "genre": "article",
+      "url": "https://www.assemblyai.com/blog/the-top-free-speech-to-text-apis-and-open-source-engines",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料クレジットの有効期限と、185時間・333時間の上限を併用した場合の具体的な消費条件は確認できていない。料金や上限は利用前に公式資料で再確認すること。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/liusha853378/status/2137867475291353299"
+      ],
+      "fetched_at": "2026-12-29T15:30:03.339753+00:00",
+      "path": "articles/2026-11-18-author-best-free-speech-to-text-apis-and-open-source-engines-2026.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -93816,6 +93937,28 @@
       ]
     },
     {
+      "name": "Google One Ultra 5xの無料利用に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2122742178179137945",
+      "author": "NFT_Chen",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122742178179137945"
+      ],
+      "fetched_at": "2026-12-29T14:53:43.266114+00:00",
+      "path": "articles/2026-11-17-nft_chen-google-one-ultra-5x.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Google Pro / Ultra 零额外付费跑 3 大开源视频模型：Colab L4 实测 LTX-2.3、MiniMax-H3 与 Wan 2.2",
       "genre": "article",
       "url": "https://x.com/i/article/2133209893603864576",
@@ -93918,6 +94061,28 @@
       "path": "articles/2026-12-19-author-google-spannercg-ai.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Google Ultra5xの無料利用に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2122705247537877377",
+      "author": "Leviwoyun",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2122705247537877377"
+      ],
+      "fetched_at": "2026-12-29T15:04:18.744623+00:00",
+      "path": "articles/2026-11-17-leviwoyun-google-ultra5x.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -94539,6 +94704,28 @@
       "path": "articles/2026-11-18-author-google.md",
       "purposes": [
         "web-tools"
+      ]
+    },
+    {
+      "name": "Googleトルコ地域の「20x」利用に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/wquguru/status/2124147880491643126",
+      "author": "wquguru",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/wquguru/status/2124147880491643126"
+      ],
+      "fetched_at": "2026-12-29T14:57:39.848743+00:00",
+      "path": "articles/2026-11-21-wquguru-google-20x.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -101664,6 +101851,28 @@
         "eval",
         "agent",
         "training"
+      ]
+    },
+    {
+      "name": "LarpCity：Xbox SeriesゲームをPCで動かす互換レイヤー",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2131652777516638468",
+      "author": "0xGky",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/0xGky/status/2131652777516638468"
+      ],
+      "fetched_at": "2026-12-29T14:53:43.048064+00:00",
+      "path": "articles/2026-12-12-0xgky-larpcity-xbox-series-pc.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -114961,6 +115170,26 @@
       ]
     },
     {
+      "name": "Ruri v2 and v3: Scaling Synthetic Training Data for Japanese Text Embeddings",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45014",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/peony__snow/status/2137852683415658766"
+      ],
+      "fetched_at": "2026-12-29T15:35:35.160127+00:00",
+      "path": "articles/2026-12-28-author-ruri-v2-and-v3-scaling-synthetic-training-data-for-japanese-text-embeddings.md",
+      "purposes": [
+        "rag",
+        "training"
+      ]
+    },
+    {
       "name": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.35479",
@@ -125276,6 +125505,28 @@
       ]
     },
     {
+      "name": "Xbox2Windows：ゲームのPC実行に関する検証状況",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2124997672868168091",
+      "author": "RoundtableSpace",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124997672868168091"
+      ],
+      "fetched_at": "2026-12-29T14:53:25.337463+00:00",
+      "path": "articles/2026-11-23-roundtablespace-xbox2windows-pc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Xindi Zhang Trained AI on Her Own Drawings and the Cities She Left",
       "genre": "article",
       "url": "https://www.thedaringcreatives.com/creator-stories/xindi-zhang-song-of-drifters-comfyui/",
@@ -125922,6 +126173,28 @@
       ]
     },
     {
+      "name": "agy-fast：Google Antigravityのコーディング処理を高速化するプラグイン",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2124429589271429348",
+      "author": "NFT_Chen",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124429589271429348"
+      ],
+      "fetched_at": "2026-12-29T14:53:25.342442+00:00",
+      "path": "articles/2026-11-22-nft_chen-agy-fast-google-antigravity.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "arXiv Changes Rules After Getting Spammed With AI-Generated 'Research' Papers",
       "genre": "article",
       "url": "https://www.404media.co/arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers/",
@@ -126375,6 +126648,28 @@
       ]
     },
     {
+      "name": "gemin Ultraの利用とアクセス権限に関する注意",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2122723616001609928",
+      "author": "Leviwoyun",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2122723616001609928"
+      ],
+      "fetched_at": "2026-12-29T14:57:55.853608+00:00",
+      "path": "articles/2026-11-17-leviwoyun-gemin-ultra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "h3-t6000：16GB M1 ProでMiniMax H3を動かす自作エンジンの技術解説",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/11/genai-lab-180-h3-t6000-bare-metal-minimax-h3-engine-apple-m1-pro-16gb-c11-metal-amx-direct-ane-tri-silicon-no-pytorch-dit-peak-ram-2-6gib-640x384-124f-4-step-w4-451s-end-to-end-10-min-11-29-tflops-3-4/",
@@ -126431,6 +126726,28 @@
       ],
       "fetched_at": "2026-12-25T04:30:02.111124+00:00",
       "path": "articles/2026-11-18-author-icare-study-finds-ai-assisted-discharge-summaries-can-be-more-effective-than-tra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "iDroidなど5件のエミュレーション関連プロジェクトと用途",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2132924906807734515",
+      "author": "RoundtableSpace",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132924906807734515"
+      ],
+      "fetched_at": "2026-12-29T14:57:39.736661+00:00",
+      "path": "articles/2026-12-15-roundtablespace-idroid-5.md",
       "purposes": [
         "unclassified"
       ]
@@ -136066,6 +136383,28 @@
       ],
       "fetched_at": "2026-12-26T02:39:45.667298+00:00",
       "path": "articles/2026-12-15-author-3-12.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "老司机播放器：成人向け動画の検索・視聴",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2130891264442892349",
+      "author": "Manorgw",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/Manorgw/status/2130891264442892349"
+      ],
+      "fetched_at": "2026-12-29T14:57:55.755309+00:00",
+      "path": "articles/2026-12-10-manorgw-264f8387.md",
       "purposes": [
         "unclassified"
       ]
@@ -183187,6 +183526,40 @@
       "fetched_at": "2026-12-29T09:51:19.549669+00:00",
       "path": "entries/coding-agent/dhruv-j11-agentpath.md",
       "summary": "Git上のPlaywrightテスト変更を監査し、skipの追加、検証条件の削除・緩和、ネットワーク応答のスタブ化など、テストを通過しやすくする17種類の変更を報告する。READMEによれば、旧テストを新しいビルドで再実行し、旧版が失敗して新版が成功する場合にPRチェックを失敗させる設定もできる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude Code's trust model",
+      "genre": "coding-agent",
+      "url": "https://github.com/darkfibr/claude-code-trust-model",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに引用されたベンダー回答と再現結果は独立に確認していない。報告対象はClaude Code 2.1.317のLinux x64環境であり、他のバージョンや環境での挙動は不明。",
+      "repo": "darkfibr/claude-code-trust-model",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 11,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-11-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137840219999322319"
+      ],
+      "fetched_at": "2026-12-29T15:14:17.846829+00:00",
+      "path": "entries/coding-agent/darkfibr-claude-code-trust-model.md",
+      "summary": "Claude Codeで信頼済みリポジトリの設定が後から変更された場合の挙動について、作者の再現報告とベンダー回答の引用を確認できる。作者は、プロンプト送信時のフックによるコマンド実行と、設定されたAPI接続先への認証情報・会話内容の送信を報告している。",
       "purposes": [
         "coding-agent"
       ]
@@ -319898,6 +320271,41 @@
       ]
     },
     {
+      "name": "LibrePCB",
+      "genre": "other",
+      "url": "https://github.com/LibrePCB/LibrePCB",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はAIエージェントからRPC経由で操作するMCPサーバーの追加を述べているが、添付READMEにはその機能、利用条件、設定手順の記載がなく確認できない。READMEにはQt 6.2以上という要件とUbuntu 20.04向けのQt 5パッケージ例が併記されており、同環境での対応条件は不明。",
+      "repo": "LibrePCB/LibrePCB",
+      "stars": 3097,
+      "forks": 357,
+      "open_issues": 228,
+      "size_kb": 62349,
+      "language": "C++",
+      "created": "2015-06-19",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 27,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/hsianghui/status/2137847901963620358"
+      ],
+      "fetched_at": "2026-12-29T15:06:16.743328+00:00",
+      "path": "entries/other/librepcb-librepcb.md",
+      "summary": "プリント基板を設計するための無料EDAスイート。元投稿はMCPサーバーによるAIエージェントとの連携を報告しているが、添付READMEでは確認できない。",
+      "purposes": [
+        "agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Dungeon Crawl Stone Soup",
       "genre": "other",
       "url": "https://github.com/crawl/crawl",
@@ -350487,6 +350895,40 @@
       "summary": "2D Vtubingソフトウェアです。READMEではOpenSeeFace（別実行ファイルが必要）と、Wi-Fi経由のTCP接続によるVTubeStudioをトラッカーとして挙げています。また、透過ウィンドウ、調整可能なフィルタリング、多ウィンドウのポップアウト操作を特徴として説明しています。",
       "purposes": [
         "network"
+      ]
+    },
+    {
+      "name": "Umber-Finch-check",
+      "genre": "other",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。作者による判定根拠は主に旧macOS版のコード読解に基づき、旧アプリを実行して記録の生成を観察したものではない。Windows・Linux版の対象コードは作者自身が読んでおらず、判定の実用性や再現性は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LayoutXML/Umber-Finch-check",
+      "stars": 338,
+      "forks": 13,
+      "open_issues": 3,
+      "size_kb": 206,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137844746743865628"
+      ],
+      "fetched_at": "2026-12-29T15:12:42.157399+00:00",
+      "path": "entries/other/layoutxml-umber-finch-check.md",
+      "summary": "作者によると、Claude Desktopのローカル記録とログを読み、Umber Finchの痕跡がないか、処理開始・有効化・レポート受理のどの段階まで進んだかを表示する。対象バージョンのログと時刻も示す。痕跡が見つからなくても、ログのローテーションや記録の削除があるため、実行されなかった証明にはならない。レポートの内",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
