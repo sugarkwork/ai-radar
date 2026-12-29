@@ -1,5 +1,5 @@
 {
-  "count": 14227,
+  "count": 14230,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18325,6 +18325,41 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "SurfacePsycho",
+      "genre": "3d-motion",
+      "url": "https://github.com/RomainGuimbal/SurfacePsycho",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス、対応するBlenderのバージョン・OS、一般利用時のインストール方法と依存関係は添付READMEでは不明。STEP/IGESの完全なインポートはREADME上「実現に近い」段階とされ、対応範囲は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "RomainGuimbal/SurfacePsycho",
+      "stars": 138,
+      "forks": 8,
+      "open_issues": 12,
+      "size_kb": 1002028,
+      "language": "Python",
+      "created": "2023-11-02",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 92,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/dextune/status/2125756428212453596"
+      ],
+      "fetched_at": "2026-12-29T13:42:59.391241+00:00",
+      "path": "entries/3d-motion/romainguimbal-surfacepsycho.md",
+      "summary": "作者によると、Geometry Nodesモディファイアを使ってNURBSの非破壊モデリングをリアルタイムに編集でき、曲面や曲線のトリム、投影、補間、連続性を調整した接続に対応する。STEPへの書き出しと2D形状のSVG書き出しも説明されている。STEP/IGESの完全な取り込みは実現に近い段階と記載されている。",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -38908,6 +38943,40 @@
       "type": "repo",
       "path": "entries/agent-framework/dietrichgebert-ponytail.md",
       "summary": "コードを書く前に「それは既にあるか」をエージェントに確認させるスキル。いきなり実装に入らず、次の順で問い、当てはまった所で止まる。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
+      "name": "AutoGPT",
+      "genre": "agent-framework",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは途中で切れており、AutoGPT Classicの保守状況は確認できない。ホスト版の料金額・試用条件、セルフホストに必要な詳細要件、日本語対応は添付資料では不明。READMEは混合ライセンスを示す一方、取得済みGitHub APIのライセンス値はunknown。各コンポーネントの適用条件は利用前に確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "stars": 188817,
+      "forks": 45749,
+      "open_issues": 760,
+      "size_kb": 773449,
+      "language": "Python",
+      "created": "2023-03-16",
+      "updated": "2026-12-29",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137867473924018200"
+      ],
+      "fetched_at": "2026-12-29T13:45:53.194708+00:00",
+      "path": "entries/agent-framework/significant-gravitas-autogpt.md",
+      "summary": "READMEによると、Ottoが専門役割を持つエージェントへの仕事の割り振りを調整する。既存の専門役割を選ぶか独自に作成でき、指示、コンテキスト、スキル、接続アプリを設定できる。ビジュアルビルダーでブロックや分岐を組み合わせたワークフローを作成できる。これらは公式の機能説明であり、実用性や動作は独立検証していない。",
       "purposes": [
         "agent-framework"
       ]
@@ -404714,6 +404783,40 @@
       "fetched_at": "2026-12-27T09:39:09.512253+00:00",
       "path": "entries/tts-audio/kuraneko1-ace-music-v1-flash-v100.md",
       "summary": "READMEでは、NVIDIA Tesla V100（Volta、sm_70）向けにACE Music V1 Flashを動作させるフォークとして紹介されている。CUDA/C++エンジンのsm_70向け修正、LMとAudioDecoderの最適化、WebUI PWAの追加を記載。README作者は30秒曲や長尺曲の生成",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Live Dub",
+      "genre": "tts-audio",
+      "url": "https://github.com/gouthamganeshm/live-dub",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには非商用限定のモデルが2つ含まれると記載されている。Colabの無料GPUには利用枠の制限があり、利用できない場合がある。日本語への対応は確認できない。",
+      "repo": "gouthamganeshm/live-dub",
+      "stars": 3,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 9882,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137868377918169152"
+      ],
+      "fetched_at": "2026-12-29T13:42:26.608437+00:00",
+      "path": "entries/tts-audio/gouthamganeshm-live-dub.md",
+      "summary": "Chromeのタブで再生する動画の音声を処理し、元の音楽や効果音を残しながら音声を吹き替えることを目指す拡張機能。READMEによると再生は約1分遅れ、早口では音声が急いだり再生が一時停止したりする場合がある。コピー保護された動画は通常録音できない。",
       "purposes": [
         "tts-audio"
       ]
