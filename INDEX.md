@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14290 件 — リポジトリ 8939, リンク集 459, 記事 3899, モデル 970, プロンプト 23 / ⚑ 要確認 12377 件
+収録 14291 件 — リポジトリ 8940, リンク集 459, 記事 3899, モデル 970, プロンプト 23 / ⚑ 要確認 12378 件
 
-## リポジトリ（8939）
+## リポジトリ（8940）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -13673,7 +13673,7 @@
 | [Glance](entries/other/hzqtc-glance.md) ⚑ | 114 | 50 | 毎日 | 53 | 2026-12-14 | 2026-12-26 | 2026-12-29 | unknown |
 | [@vllnt/ui](entries/other/vllnt-ui.md) ⚑ | 14 | 0 | 毎日 | 100+ | 2026-12-21 | 2026-12-26 | 2026-12-29 | MIT |
 
-### 評価・ベンチマーク（305）
+### 評価・ベンチマーク（306）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -13792,6 +13792,7 @@
 | [Awesome 3D Coding](entries/eval/halley-lab-awesome-3d-coding.md) ⚑ | 274 | 34 | 毎日 | 46 | 2026-12-26 | 2026-12-26 | 2026-12-29 | MIT |
 | [Jev Review](entries/eval/niazmorshed2007-jev-review.md) ⚑ | 265 | 27 | 停滞 | 0 | 2026-09-17 | 2026-12-28 | 2026-12-29 | MIT |
 | [NoPeWorld](entries/eval/yuhangdai427-nopeworld.md) ⚑ | 216 | 2 | 月次 | 0 | 2026-11-23 | 2026-12-27 | 2026-12-29 | Apache-2.0 |
+| [Beating Neural Nets with Code](entries/eval/trinkle23897-beating-neural-nets.md) ⚑ | 204 | 12 | 毎日 | 100+ | 2026-12-29 | 2026-12-29 | 2026-12-29 | unknown |
 | [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) ⚑ | 198 | 13 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-29 | MIT |
 | [persona-loop](entries/eval/eas00000n-persona-loop.md) ⚑ | 196 | 22 | 週次 | 14 | 2026-12-07 | 2026-12-28 | 2026-12-29 | MIT |
 | [PrevisWorld](entries/eval/previsworld-previsworld.md) ⚑ | 187 | 5 | 月次 | 3 | 2026-12-02 | 2026-12-06 | 2026-12-29 | unknown |
@@ -35058,6 +35059,7 @@
 - [Awesome 3D Coding](entries/eval/halley-lab-awesome-3d-coding.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Jev Review](entries/eval/niazmorshed2007-jev-review.md) — unverified / Jev APIのトークン上限はREADMEでも未公開情報に基づく概算とされ、変更される可能性があります。料金、無料枠、APIキー取得条件は添付READMEでは確認できません。
 - [NoPeWorld](entries/eval/yuhangdai427-nopeworld.md) — unverified / 74%から16%はREADMEが報告するTask 2の集計値です。独立した再測定はしていません。
+- [Beating Neural Nets with Code](entries/eval/trinkle23897-beating-neural-nets.md) — unverified / リポジトリのライセンスと利用条件は確認できない。各実験の詳細な再実行条件は添付READMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) — unverified / 添付READMEの範囲では、投稿にあるClaude Code 2.1.322での52課題、Fable 5.2の82.7%、Opus 5.5の84.6%、解けた1問あたりの費用比2.80倍を確認できない。これらの比較条件と数値は投稿者の記述であり、独立確認されていない。
 - [persona-loop](entries/eval/eas00000n-persona-loop.md) — unverified / 評価例は作者がREADMEで報告した結果で、モデル reviewer による判定を含み、README記載の実行では真人による評価はありません。例は一つのモデル・役割・言語に限られ、汎化や実用上の効果は独立確認されていません。Claude CodeとCodex以外の対応環境は実測されていないとREADMEに記載されています。
 - [PrevisWorld](entries/eval/previsworld-previsworld.md) — unverified / READMEではライセンスが確認できず、測定値もunknown。利用条件は不明。 GitHub APIでライセンスを確認できていません。

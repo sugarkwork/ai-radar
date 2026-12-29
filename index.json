@@ -1,5 +1,5 @@
 {
-  "count": 14290,
+  "count": 14291,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -193819,6 +193819,40 @@
       "fetched_at": "2026-12-27T18:10:58.664904+00:00",
       "path": "entries/eval/yuhangdai427-nopeworld.md",
       "summary": "凍結した動画ワールドモデルの内部状態を小規模なheadで読み取り、障害物に衝突する動きを安全な動きに置き換える仕組みです。collision modeは現在チャンクの最初のdenoising stepを参照し、prediction modeは前チャンクを参照します。",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
+      "name": "Beating Neural Nets with Code",
+      "genre": "eval",
+      "url": "https://github.com/Trinkle23897/beating-neural-nets",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスと利用条件は確認できない。各実験の詳細な再実行条件は添付READMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Trinkle23897/beating-neural-nets",
+      "stars": 204,
+      "forks": 12,
+      "open_issues": 11,
+      "size_kb": 52257,
+      "language": "HTML",
+      "created": "2026-12-24",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137966486446895532"
+      ],
+      "fetched_at": "2026-12-29T21:45:52.569254+00:00",
+      "path": "entries/eval/trinkle23897-beating-neural-nets.md",
+      "summary": "Atari、MuJoCo、囲碁、ImageNetなどの実験資料と記録済み結果を参照できる。READMEには、記録された数値の検算と囲碁の棋譜再生用コマンドが示されている。スコアは作者が保存した観測結果であり、独立した実測ではない。",
       "purposes": [
         "eval"
       ]
