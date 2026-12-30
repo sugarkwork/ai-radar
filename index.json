@@ -1,5 +1,5 @@
 {
-  "count": 14576,
+  "count": 14584,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -91575,6 +91575,27 @@
       ]
     },
     {
+      "name": "FDE Field Notes | 2026.12.30 — 多机、多模型协同与本地 AI 生产系统",
+      "genre": "article",
+      "url": "https://x.com/sunfend/status/2138173378909647272",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "文中所述的四万余条数据入库验证、模型与视频效果、设备间协同及验收演练均为作者报告，独立复现或测量未确认。X 页面无法通过本次网页工具打开；公开日依据投稿中提供的原文标题日期记录。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sunfend/status/2138173378909647272"
+      ],
+      "fetched_at": "2026-12-30T07:41:36.232733+00:00",
+      "path": "articles/2026-12-30-author-fde-field-notes-2026.12.30-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "FGear Vehicle Physics 2（Unreal Engine版）の機能とFab出品情報",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/fab-unreal-engine-fgear-vehicle-physics-2",
@@ -123460,6 +123481,27 @@
       ]
     },
     {
+      "name": "The deep work routine that changed my life",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125643359721295872",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X Articleの本文を直接取得できず、著者サイトの同名記事を参照しています。対象記事と同内容かは未確認です。1日1時間の集中作業などは著者の提案であり、効果を独立検証したものではありません。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2125819258102034876"
+      ],
+      "fetched_at": "2026-12-30T07:18:14.109543+00:00",
+      "path": "articles/2026-11-25-author-the-deep-work-routine-that-changed-my-life.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The evolution of GraphRAG: Advancing systems and evaluation together",
       "genre": "article",
       "url": "https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/",
@@ -134828,6 +134870,28 @@
       ]
     },
     {
+      "name": "リポストされる動機を16分類して投稿設計に活かす",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2138119174379680159",
+      "author": "okapi_fukugyo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2138119174379680159"
+      ],
+      "fetched_at": "2026-12-30T07:11:58.715959+00:00",
+      "path": "articles/2026-12-30-okapi_fukugyo-16.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "レビュー記録から動作証明の候補を洗い出す方法",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2137994553856802852",
@@ -136736,6 +136800,31 @@
       "path": "articles/2026-11-19-author-04e8c3b1.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "医療AI向けデータの収集・整備で検討したい課題",
+      "genre": "article",
+      "url": "https://x.com/dustzhou/status/2138171981191139524",
+      "author": "dustzhou",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dustzhou/status/2138171981191139524"
+      ],
+      "fetched_at": "2026-12-30T07:44:00.050211+00:00",
+      "path": "articles/2026-12-30-dustzhou-ai.md",
+      "purposes": [
+        "science",
+        "eval",
+        "security",
+        "policy"
       ]
     },
     {
@@ -139184,6 +139273,28 @@
       ]
     },
     {
+      "name": "朝の1時間を自分の目標に充てる提案",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2125819258102034876",
+      "author": "Leviwoyun",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2125819258102034876"
+      ],
+      "fetched_at": "2026-12-30T07:17:02.028654+00:00",
+      "path": "articles/2026-11-26-leviwoyun-1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "朝の光と、図書館への道順。違う台詞の声を「FURU Voice Lens」で比べてみた",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/n500688eb2cb5",
@@ -139800,6 +139911,27 @@
       "path": "articles/2026-11-09-https-x.com-i-article-2117172572655849472.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の投稿数・再生数、削除の経緯、各サービスや関係者の動向について、この記事以外の一次資料による独立確認は行っていない。記事の見解と報告された事例として扱う。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/itmedia_news/status/2138112870093353035"
+      ],
+      "fetched_at": "2026-12-30T07:13:01.235452+00:00",
+      "path": "articles/2026-12-30-author-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -142504,6 +142636,28 @@
       "path": "articles/2026-11-26-ai_hakase-8d4648c2.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "記事とSkillsを悩み別に探す「AI活用ナビ」",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138153170538991845",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138153170538991845"
+      ],
+      "fetched_at": "2026-12-30T07:29:28.426276+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -336807,6 +336961,40 @@
       "summary": "Original Prusa MINI/MINI+、MK3.5、MK3.9、MK4、XL、CORE One向けのファームウェアソースとリリースを収録。プリンターとビルド構成を選び、CMakeを利用してファームウェアをビルドできる。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "lilToon",
+      "genre": "other",
+      "url": "https://github.com/lilxyzw/lilToon",
+      "repo": "lilxyzw/lilToon",
+      "license": "MIT",
+      "stars": 1659,
+      "language": "ShaderLab",
+      "created": "2020-12-26",
+      "updated": "2026-10-20",
+      "forks": 193,
+      "open_issues": 137,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 6519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できた範囲では、対応するUnity版やレンダリングパイプライン、投稿文にある個別機能の詳細は不明。投稿文の機能説明はREADMEで確認できた仕様として扱っていない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2137953427909210175"
+      ],
+      "fetched_at": "2026-12-30T07:20:01.619942+00:00",
+      "path": "entries/other/lilxyzw-liltoon.md",
+      "summary": "READMEで確認できるのは、Unity向けパッケージの導入方法とドキュメントへの案内。シェーダー機能の詳細は、提示されたREADME本文には記載されていない。",
+      "purposes": [
+        "game"
       ]
     },
     {
