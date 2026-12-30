@@ -1,5 +1,5 @@
 {
-  "count": 15130,
+  "count": 15153,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72860,6 +72860,29 @@
       ]
     },
     {
+      "name": "3Dモデル・音声・動作を単一HTMLにまとめるスマホ対応デモの制作案",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138202989945102499",
+      "author": "studio_yebisu",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138202989945102499"
+      ],
+      "fetched_at": "2026-12-30T23:15:36.316923+00:00",
+      "path": "articles/2026-12-30-studio_yebisu-3d-html.md",
+      "purposes": [
+        "3d-motion",
+        "web-ui"
+      ]
+    },
+    {
       "name": "3D・グラフィックス関連GitHubリポジトリの週間注目動向",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2133725180367385046",
@@ -72879,6 +72902,27 @@
       "path": "articles/2026-12-18-roundtablespace-3d-github.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "3つの核心Skillを自環境のルールと照合し、4欄チェッカーを試作した検証記事",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138273046377230377",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "101件というスキル数、読み込み方式、既存ルールとの照合結果、チェッカーのself-test 6/6 PASSは投稿者の報告で、独立確認はできていない。Lauren Tan本人の3 Skill原文との同等性、評価方法、実績数値、チェッカーの実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138273046377230377"
+      ],
+      "fetched_at": "2026-12-30T22:58:17.313319+00:00",
+      "path": "articles/2026-12-30-author-3-skill-4.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -79123,6 +79167,27 @@
       ]
     },
     {
+      "name": "Affinity向け tiedtke. Generative Fill と ComfyUI の連携手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/ccxjvc",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プラグイン自体の利用条件は記事と配布ページの説明から確認できない。記事は生成結果と所要時間を実測していないと明記しており、機能・効果の記述は配布者の説明に基づく。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138105002275357180"
+      ],
+      "fetched_at": "2026-12-30T23:17:00.032393+00:00",
+      "path": "articles/2026-12-21-author-affinity-tiedtke.-generative-fill-comfyui.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Aflac breach exposes personal and health data of more than 22M people",
       "genre": "article",
       "url": "https://siliconangle.com/2025/12/24/aflac-breach-exposes-personal-health-data-22m-people/",
@@ -83471,6 +83536,28 @@
       "path": "articles/2026-08-24-author-blender-to-three.js-and-back-10-tips-for-a-better-workflow.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Blender アドオン Blender DLSS 5 の紹介とビューポート設定手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/dlss",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が案内するGumroad配布ページは今回取得できず、配布物の内容・ライセンス・対応環境・記載された機能を一次資料で確認できていない。記事本文にはBlender版、OS、GPUの記載もない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138101996288958518"
+      ],
+      "fetched_at": "2026-12-30T23:19:54.217750+00:00",
+      "path": "articles/2026-12-21-author-blender-blender-dlss-5.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -97563,6 +97650,28 @@
       ]
     },
     {
+      "name": "GPT-Live接続を使うiPhone通訳アプリの多言語対応と待ち時間の検討",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138219722848243750",
+      "author": "masahirochaen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138219722848243750"
+      ],
+      "fetched_at": "2026-12-30T23:30:01.426964+00:00",
+      "path": "articles/2026-12-30-masahirochaen-gpt-live-iphone.md",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "GPT‑6 Cyber の公式発表",
       "genre": "article",
       "url": "https://openai.com/index/introducing-gpt-6-cyber/",
@@ -98380,6 +98489,28 @@
         "model-serving",
         "language",
         "assistant"
+      ]
+    },
+    {
+      "name": "Gemini CarbonとSkydiveの利用条件を未来予測と分けて検討する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138268230850588791",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138268230850588791"
+      ],
+      "fetched_at": "2026-12-30T23:03:09.735129+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-gemini-carbon-skydive.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -99263,6 +99394,28 @@
       ]
     },
     {
+      "name": "GitHub Actionsの性能低下とランナーグループ更新遅延への備え",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138247757492052146",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138247757492052146"
+      ],
+      "fetched_at": "2026-12-30T23:12:48.332515+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-github-actions-4e48f9e28a9f1bc6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GitHub Actionsを使った公開リポジトリのクロスプラットフォームビルド",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137936806851252429",
@@ -99433,6 +99586,29 @@
       "path": "articles/2026-11-26-roundtablespace-godot.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "Godotエディタ内でシーンやスクリプトを編集するAIプラグインの活用案",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138364248220983530",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138364248220983530"
+      ],
+      "fetched_at": "2026-12-30T23:35:26.831898+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-godot-ai.md",
+      "purposes": [
+        "game",
+        "animation"
       ]
     },
     {
@@ -102126,6 +102302,28 @@
       ]
     },
     {
+      "name": "HiggsfieldとClaude連携でアニメ制作を試す際の確認点",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138270049513111672",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138270049513111672"
+      ],
+      "fetched_at": "2026-12-30T22:59:45.512784+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-higgsfield-claude.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Highlights from Git 2.98",
       "genre": "article",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
@@ -104398,6 +104596,25 @@
       "purposes": [
         "image-gen",
         "prompting"
+      ]
+    },
+    {
+      "name": "Ideogram 4.6 dev 用 Restore LoRA の使い方と制約",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/id4-6-upscale-lora",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138085628281868304"
+      ],
+      "fetched_at": "2026-12-30T23:24:10.615986+00:00",
+      "path": "articles/2026-12-21-author-ideogram-4.6-dev-restore-lora.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -108920,6 +109137,28 @@
       ]
     },
     {
+      "name": "LibreYOLO26の5つの画像認識タスクと導入検討の観点",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138267028016484526",
+      "author": "studio_yebisu",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138267028016484526"
+      ],
+      "fetched_at": "2026-12-30T23:05:16.620944+00:00",
+      "path": "articles/2026-12-30-studio_yebisu-libreyolo26-5.md",
+      "purposes": [
+        "vision"
+      ]
+    },
+    {
       "name": "Life Biosciences: ER-100第I相試験の初期ヒトデータ発表",
       "genre": "article",
       "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
@@ -110210,6 +110449,29 @@
       "path": "articles/2026-02-24-author-minar-mechanistic-interpretability-for-neural-algorithmic-reasoning.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MITの量的金融講義を確率・リスク管理・取引実務の学習候補にする",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2125903642926764084",
+      "author": "RoundtableSpace",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125903642926764084"
+      ],
+      "fetched_at": "2026-12-30T23:02:33.339329+00:00",
+      "path": "articles/2026-11-26-roundtablespace-mit.md",
+      "purposes": [
+        "finance-quant",
+        "data"
       ]
     },
     {
@@ -116461,6 +116723,45 @@
       ]
     },
     {
+      "name": "Nuke用ノード P_FractalNoise：ポジションパスから3Dに貼り付くノイズを作る手順と機能",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-p-fractalnoise",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138082490636177815"
+      ],
+      "fetched_at": "2026-12-30T23:29:15.213713+00:00",
+      "path": "articles/2026-12-21-author-nuke-p_fractalnoise-3d.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
+      "name": "Nuke用ノード TurbulentDisplace：導入手順と歪み設定",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-turbulentdisplace",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138081741315481807"
+      ],
+      "fetched_at": "2026-12-30T23:30:39.817922+00:00",
+      "path": "articles/2026-12-21-author-nuke-turbulentdisplace.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "Nuke用ノードSmartGradeの機能と使い方",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/nukepedia-smartgrade",
@@ -117510,6 +117811,27 @@
       "path": "articles/2026-12-19-author-openai-codex.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "OpenAI: GPT‑Live‑1 APIで自然な音声体験を構築する",
+      "genre": "article",
+      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
+      "published": "2026-09-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる9言語対応、音声送信先、待ち時間の中央値はこの公式記事では確認できず、投稿者の報告として扱う。記事は音声オプションを複数のアクセント・方言・言語に拡張すると説明するが、具体的な対応言語一覧は示していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138219722848243750"
+      ],
+      "fetched_at": "2026-12-30T23:28:21.110562+00:00",
+      "path": "articles/2026-09-10-author-openai-gpt-live-1-api.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -122950,6 +123272,27 @@
       "path": "articles/2026-12-19-author-riemann-8k-mining-a-riemann-hypothesis-formalization-for-high-quality-verified-t.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "Rigify Face Mocap：顔のモーキャプ",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/wnjgx",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アドオンの商品ページは確認を試みたが取得できず、ライセンス・商用利用条件、macOS/Linux対応、依存物の利用条件は確認できていない。記事はZIPの中身や手元での動作を確認していないと記載している。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138100803554676941"
+      ],
+      "fetched_at": "2026-12-30T23:20:43.038769+00:00",
+      "path": "articles/2026-12-21-author-rigify-face-mocap.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -131852,6 +132195,28 @@
       "path": "articles/2026-10-27-author-unity-ui-toolkit.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Unity XRでGaussian Splatを物理操作できるオブジェクトにする活用案",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138349402800689415",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138349402800689415"
+      ],
+      "fetched_at": "2026-12-30T23:38:15.113741+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-unity-xr-gaussian-splat.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -144203,6 +144568,28 @@
       ]
     },
     {
+      "name": "共有テクスチャの一部を編集するGLB向け表面加工ツールの活用",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138334316824510688",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138334316824510688"
+      ],
+      "fetched_at": "2026-12-30T23:39:26.729843+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-glb.md",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
       "name": "内閣府「制度の在り方検討WGとりまとめ（案）」意見募集",
       "genre": "article",
       "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
@@ -147593,6 +147980,29 @@
       "purposes": [
         "learning",
         "documents"
+      ]
+    },
+    {
+      "name": "推論エンジン選定で自社負荷の性能と運用コストを比べる",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138212498511970617",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138212498511970617"
+      ],
+      "fetched_at": "2026-12-30T23:37:27.536456+00:00",
+      "path": "articles/2026-12-30-stretchcloud-bd51f31f.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -153705,6 +154115,28 @@
       ],
       "fetched_at": "2026-12-30T18:14:33.621674+00:00",
       "path": "articles/2026-12-30-oldpann-memgist.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
+      "name": "長時間のAIエージェント作業で決定事項を共有・保持する方法",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138232379391009261",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138232379391009261"
+      ],
+      "fetched_at": "2026-12-30T23:25:00.306916+00:00",
+      "path": "articles/2026-12-30-stretchcloud-ai-7e17896b073c0a99.md",
       "purposes": [
         "agent"
       ]
@@ -168520,6 +168952,43 @@
       "summary": "コードの構造を検査するリンター。READMEでは module-cycle、tangle、field-leak、shallow-module、time-in-test などの指摘例を説明している。--lang で対象言語を指定でき、テキスト・JSON・SARIF出力に対応する記述がある。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Loushang",
+      "genre": "coding-agent",
+      "url": "https://github.com/zhnt/loushang",
+      "repo": "zhnt/loushang",
+      "license": "Apache-2.0",
+      "stars": 2118,
+      "language": "Python",
+      "created": "2026-05-29",
+      "updated": "2026-12-30",
+      "forks": 330,
+      "open_issues": 45,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 69757,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "初期開発段階。README記載の機能・効果は作者側の説明で、独立した動作確認は未実施。利用には選択したプロバイダーの認証情報が必要。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138226224673739153"
+      ],
+      "fetched_at": "2026-12-30T23:24:55.527980+00:00",
+      "path": "entries/coding-agent/zhnt-loushang.md",
+      "summary": "ソフトウェア開発向けのCLIおよびターミナル作業環境 loushang code を提供する。READMEでは、モデルルーティング、永続セッション（再開・分岐・エクスポート・診断）、組み込み・設定可能なツール、プロジェクト単位の拡張フック・カスタムツール・動的リソース・コマンドを挙げている。loushang.ai SD",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "hardware",
+        "system"
       ]
     },
     {
@@ -274164,6 +274633,41 @@
       ]
     },
     {
+      "name": "Mesh2Motion MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/DavideAresta/mesh2motion-mcp",
+      "repo": "DavideAresta/mesh2motion-mcp",
+      "license": "unknown",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-10-23",
+      "updated": "2026-10-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 541,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138394711006314573"
+      ],
+      "fetched_at": "2026-12-30T23:33:30.560986+00:00",
+      "path": "entries/mcp-server/davidearesta-mesh2motion-mcp.md",
+      "summary": "MCPクライアントからMesh2Motionアプリを操作し、静的モデルの読み込み、骨格テンプレートの選択、関節位置の調整、スキンのバインド、アニメーション確認、GLBまたはFBXの書き出しを行えるとREADMEに記載されている。人型リグには178クリップがあるとの説明もある。関節名と座標グリッドを付けたスクリーンショッ",
+      "purposes": [
+        "mcp-server",
+        "animation"
+      ]
+    },
+    {
       "name": "Oryn Works",
       "genre": "mcp-server",
       "url": "https://github.com/orynworks/orynworks",
@@ -274369,6 +274873,38 @@
         "3d-motion",
         "assets",
         "agent"
+      ]
+    },
+    {
+      "name": "HocusPocus",
+      "genre": "mcp-server",
+      "url": "https://github.com/JJ-Ju/hocus-pocus",
+      "repo": "JJ-Ju/hocus-pocus",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-03-09",
+      "updated": "2026-11-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 75127,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138356951566180578"
+      ],
+      "fetched_at": "2026-12-30T23:35:42.407037+00:00",
+      "path": "entries/mcp-server/jj-ju-hocus-pocus.md",
+      "summary": "MCPクライアントからHoudiniのノードネットワーク作成・変更、パラメータ設定、cook、ジオメトリやUSDステージの読み取り、結果の確認、レンダリング、hipファイルのopen・save・mergeを行う。READMEでは、2.0のeditで一連のシーン変更を1回の呼び出し・1つのundo stepにまとめ、in",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
