@@ -1,5 +1,5 @@
 {
-  "count": 14679,
+  "count": 14695,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15275,6 +15275,41 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Vox-Fusion",
+      "genre": "3d-motion",
+      "url": "https://github.com/zju3dv/Vox-Fusion",
+      "repo": "zju3dv/Vox-Fusion",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは評価スクリプトのバグを訂正し、論文の表1・3の姿勢精度に影響したと説明している。README記載のベンチマーク値は著者による報告で、独立実測ではない。GUIは開発中と記載されている。 GitHub APIでライセンスを確認できていません。",
+      "stars": 281,
+      "forks": 24,
+      "open_issues": 10,
+      "size_kb": 5831,
+      "language": "Python",
+      "created": "2022-08-20",
+      "updated": "2025-02-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138160660009660502"
+      ],
+      "fetched_at": "2026-12-30T12:36:25.825899+00:00",
+      "path": "entries/3d-motion/zju3dv-vox-fusion.md",
+      "summary": "RGB-Dデータセットを入力にして、密なトラッキングとボクセルベースのニューラル暗黙表現によるマッピングを実行する研究実装。READMEではReplicaのデモとTUM-RGBDの結果を掲載している。結果は著者の報告であり、独立実測ではない。",
+      "purposes": [
+        "3d-motion",
+        "training"
       ]
     },
     {
@@ -79212,6 +79247,28 @@
       ]
     },
     {
+      "name": "Antigravityで使うデザイン・アクセシビリティ・画像動画制作の提案集",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2138172951455527341",
+      "author": "okapi_fukugyo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2138172951455527341"
+      ],
+      "fetched_at": "2026-12-30T12:36:31.803952+00:00",
+      "path": "articles/2026-12-30-okapi_fukugyo-antigravity.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "Antigravityに、声で操作できるVoice modeが来た",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119433510733877601",
@@ -81762,6 +81819,29 @@
       "purposes": [
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Blender実務能力を測る67課題ベンチマークとゲーム売上動向",
+      "genre": "article",
+      "url": "https://x.com/kkkkk9681/status/2138202249797259536",
+      "author": "kkkkk9681",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kkkkk9681/status/2138202249797259536"
+      ],
+      "fetched_at": "2026-12-30T12:40:52.526765+00:00",
+      "path": "articles/2026-12-30-kkkkk9681-blender-67.md",
+      "purposes": [
+        "3d-motion",
+        "eval"
       ]
     },
     {
@@ -107791,6 +107871,28 @@
       ]
     },
     {
+      "name": "Meshy T3の顔メッシュで口元の調整を検討する",
+      "genre": "article",
+      "url": "https://x.com/omidsaffari/status/2138184339359781251",
+      "author": "omidsaffari",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/omidsaffari/status/2138184339359781251"
+      ],
+      "fetched_at": "2026-12-30T12:26:28.813041+00:00",
+      "path": "articles/2026-12-30-omidsaffari-meshy-t3.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2115534102267093109",
@@ -114501,6 +114603,28 @@
       ]
     },
     {
+      "name": "PLATEAUとBlenderで実データから空撮風都市映像を制作する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138183598801129800",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138183598801129800"
+      ],
+      "fetched_at": "2026-12-30T12:29:11.628330+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-plateau-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "PLATEAUとBlenderで東京駅の静止画を作り、Museで動画化した投稿",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119296103266783672",
@@ -117614,6 +117738,30 @@
       "path": "articles/2026-12-15-author-rtx-5070-ti-2-288.8-tok-s-p2p-qwen4-35b-a3b-tp-2.md",
       "purposes": [
         "language",
+        "model-design"
+      ]
+    },
+    {
+      "name": "RTX 5090でQwen4-35B-A3Bを動かすNVFP4版の構成と検討点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138173495334846543",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138173495334846543"
+      ],
+      "fetched_at": "2026-12-30T12:32:42.841279+00:00",
+      "path": "articles/2026-12-30-ai_hakase-rtx-5090-qwen4-35b-a3b-nvfp4.md",
+      "purposes": [
+        "language",
+        "model-serving",
         "model-design"
       ]
     },
@@ -122334,6 +122482,28 @@
         "translation",
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "Suede Moutonのステッチ追従不具合修正とアセット差し替え",
+      "genre": "article",
+      "url": "https://x.com/tumegurui/status/2138175187560579389",
+      "author": "tumegurui",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tumegurui/status/2138175187560579389"
+      ],
+      "fetched_at": "2026-12-30T12:31:15.016587+00:00",
+      "path": "articles/2026-12-30-tumegurui-suede-mouton.md",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -127176,6 +127346,28 @@
         "3d-motion",
         "model-design",
         "training"
+      ]
+    },
+    {
+      "name": "VMの空きメモリ推移をアプリ開発時の容量検討に生かす",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138179035322884338",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138179035322884338"
+      ],
+      "fetched_at": "2026-12-30T12:30:40.843913+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-vm.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -134351,6 +134543,31 @@
       ]
     },
     {
+      "name": "ゲーム開発エージェントの長時間プレイテストを、再生と証拠共有で検証する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138183322010599642",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138183322010599642"
+      ],
+      "fetched_at": "2026-12-30T12:28:37.326239+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-8ff443bb.md",
+      "purposes": [
+        "game",
+        "agent",
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "ココス客情報１１５万件漏えいか　クレジットカード番号の一部も",
       "genre": "article",
       "url": "https://kumanichi.com/articles/2071509",
@@ -134677,6 +134894,28 @@
       ],
       "fetched_at": "2026-11-10T06:23:19Z",
       "path": "articles/2025-07-13-cnn-cnn-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "スキャン由来CADの接合部を断面比較で点検する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138168209601937848",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138168209601937848"
+      ],
+      "fetched_at": "2026-12-30T12:34:48.699998+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-cad.md",
       "purposes": [
         "unclassified"
       ]
@@ -136314,6 +136553,30 @@
       "path": "articles/2026-10-01-bernat-vadell-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ローカルLLMでクレーンシミュレーターを作成・比較した報告",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138157394781733297",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スコアは投稿者がAstra 6.3で179項目を評価した結果で、独立評価ではない。各設定1回のみで、推論レベルやツールも異なるため量子化単独の効果は判定できない。トークン速度・制作時間・ミッション達成状況は投稿者の報告で、独立再測定はしていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138157394781733297"
+      ],
+      "fetched_at": "2026-12-30T12:38:57.606748+00:00",
+      "path": "articles/2026-12-28-author-llm.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "3d-motion",
+        "web-ui"
       ]
     },
     {
@@ -141278,6 +141541,29 @@
       ]
     },
     {
+      "name": "正面図から360度キャラクター動画を作り、3Dモデル制作の参考にする比較案",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138172735922839883",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138172735922839883"
+      ],
+      "fetched_at": "2026-12-30T12:33:46.343929+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-360-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "歴史的な一夜をタクシー運転手として体験するAIゲームの題材",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2137998336766714308",
@@ -142918,6 +143204,29 @@
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "画像からのゲーム用3D素材生成と軽量化を検討する視点",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138159065562042388",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138159065562042388"
+      ],
+      "fetched_at": "2026-12-30T12:36:37.808421+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -145567,6 +145876,28 @@
         "image-gen",
         "learning",
         "model-design"
+      ]
+    },
+    {
+      "name": "雨夜の舟景を段階的に構築する3D制作の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/SharkGevinBTC/status/2138186163869397361",
+      "author": "SharkGevinBTC",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SharkGevinBTC/status/2138186163869397361"
+      ],
+      "fetched_at": "2026-12-30T12:25:32.534512+00:00",
+      "path": "articles/2026-12-30-sharkgevinbtc-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -322955,6 +323286,43 @@
       ]
     },
     {
+      "name": "Kaiju Engine",
+      "genre": "other",
+      "url": "https://github.com/KaijuEngine/kaiju",
+      "repo": "KaijuEngine/kaiju",
+      "license": "unknown",
+      "stars": 4790,
+      "language": "Go",
+      "created": "2023-11-17",
+      "updated": "2026-12-30",
+      "forks": 220,
+      "open_issues": 27,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 602401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138175761228198321"
+      ],
+      "fetched_at": "2026-12-30T12:30:51.634926+00:00",
+      "path": "entries/other/kaijuengine-kaiju.md",
+      "summary": "Vulkanレンダラーとビジュアルゲームエディタを備えた2D/3Dゲームエンジン。ゲームプレイはGoまたはLuaで記述できる。組み込みMCPサーバーを介してコーディングエージェントを接続し、エディタ内または保存済みプロジェクトへのヘッドレス実行でLuaスクリプトを使ったレベル編集ができる。READMEには、開いたシーン",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "coding-agent",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Awesome OSINT Arsenal",
       "genre": "other",
       "url": "https://github.com/rawfilejson/awesome-osint-arsenal",
@@ -396642,6 +397010,42 @@
         "prompting",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "ResumeSkills",
+      "genre": "prompt-design",
+      "url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "repo": "Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "stars": 3804,
+      "language": "unknown",
+      "created": "2026-01-30",
+      "updated": "2026-06-19",
+      "forks": 311,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 178,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある「2〜3倍の面接」「平均2か月短縮」「1万ドル以上の高いオファー」などの成果は、独立した検証条件や根拠が示されていない作者側の主張。実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138153610328592559"
+      ],
+      "fetched_at": "2026-12-30T12:39:12.817770+00:00",
+      "path": "entries/prompt-design/paramchoudhary-resumeskills.md",
+      "summary": "READMEでは、ATS向け履歴書最適化、実績を意識した箇条書きの改善、求人票分析、求人別の履歴書調整、カバーレター作成、LinkedInプロフィール最適化、面接準備、給与交渉準備など20種類のスキルを案内している。各スキルはAIエージェントに専門知識と作業手順を与えるMarkdownファイルとして説明されている。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
       ]
     },
     {
