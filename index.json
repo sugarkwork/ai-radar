@@ -1,5 +1,5 @@
 {
-  "count": 14695,
+  "count": 14709,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71500,6 +71500,28 @@
       ]
     },
     {
+      "name": "12GB GPUで大規模モデルを動かすオフロード構成と速度検証の観点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138147584698958264",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138147584698958264"
+      ],
+      "fetched_at": "2026-12-30T12:44:22.204657+00:00",
+      "path": "articles/2026-12-30-ai_hakase-12gb-gpu.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "15 things you can do with Grok Bot while you're busy doing something else",
       "genre": "article",
       "url": "https://x.com/XFreeze/status/2113510936242016555",
@@ -71988,6 +72010,31 @@
         "coding-agent",
         "3d-motion",
         "eval"
+      ]
+    },
+    {
+      "name": "3Dゲーム向けキャラクター素材を選ぶ際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/naiwarun/status/2138135251650277849",
+      "author": "naiwarun",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/naiwarun/status/2138135251650277849"
+      ],
+      "fetched_at": "2026-12-30T12:54:26.342986+00:00",
+      "path": "articles/2026-12-30-naiwarun-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "agent",
+        "data"
       ]
     },
     {
@@ -75297,6 +75344,28 @@
       ]
     },
     {
+      "name": "AIサービスの乗り換え前に実利用量と作業コストを測る",
+      "genre": "article",
+      "url": "https://x.com/yc000009/status/2125838863079977151",
+      "author": "yc000009",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/yc000009/status/2125838863079977151"
+      ],
+      "fetched_at": "2026-12-30T12:46:05.030229+00:00",
+      "path": "articles/2026-11-26-yc000009-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIシステム基盤の作り方",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/ai-kiban",
@@ -76119,6 +76188,28 @@
       ],
       "fetched_at": "2026-12-26T23:41:09.644234+00:00",
       "path": "articles/2025-10-06-author-ai-layerx-ceo-2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI時代の自立を考える「碳基生存指南」の問い",
+      "genre": "article",
+      "url": "https://x.com/fhwofjow51260/status/2138246721931182467",
+      "author": "fhwofjow51260",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2138246721931182467"
+      ],
+      "fetched_at": "2026-12-30T12:56:56.605704+00:00",
+      "path": "articles/2026-12-30-fhwofjow51260-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -77595,6 +77686,28 @@
       "purposes": [
         "coding-agent",
         "ops"
+      ]
+    },
+    {
+      "name": "Agent Sprite ForgeのWindows 11動作報告と導入時の確認点",
+      "genre": "article",
+      "url": "https://x.com/XinYaoLabs/status/2138201273564545189",
+      "author": "XinYaoLabs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/XinYaoLabs/status/2138201273564545189"
+      ],
+      "fetched_at": "2026-12-30T12:45:44.042769+00:00",
+      "path": "articles/2026-12-30-xinyaolabs-agent-sprite-forge-windows-11.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -81639,6 +81752,30 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Blenderの白モデルをAIエージェントで仕上げる際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/0xlangeai/status/2138201527843975581",
+      "author": "0xlangeai",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xlangeai/status/2138201527843975581"
+      ],
+      "fetched_at": "2026-12-30T12:43:01.101934+00:00",
+      "path": "articles/2026-12-30-0xlangeai-blender-ai.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "assets"
       ]
     },
     {
@@ -115381,6 +115518,28 @@
       ]
     },
     {
+      "name": "PhysHeadの髪を個別シミュレーションする頭部アバター",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138145560901353800",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138145560901353800"
+      ],
+      "fetched_at": "2026-12-30T12:47:23.303825+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-physhead.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30632",
@@ -138511,6 +138670,28 @@
       ]
     },
     {
+      "name": "参照画像からゲーム素材や3Dプリント用モデルを作る際の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125831946152632465",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125831946152632465"
+      ],
+      "fetched_at": "2026-12-30T12:49:41.820270+00:00",
+      "path": "articles/2026-11-26-tetumemo-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "参考画像から配色や余白を抽出してWebデザインを検討する",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137941167333609654",
@@ -138705,6 +138886,28 @@
       "path": "articles/2026-11-10-author-ai.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "同じ体験への反応でキャラクターの違いを描く",
+      "genre": "article",
+      "url": "https://x.com/rootport/status/2138140568404508869",
+      "author": "rootport",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rootport/status/2138140568404508869"
+      ],
+      "fetched_at": "2026-12-30T12:51:12.717607+00:00",
+      "path": "articles/2026-12-30-rootport-fbf98b69.md",
+      "purposes": [
+        "writing"
       ]
     },
     {
@@ -141798,6 +142001,28 @@
       ]
     },
     {
+      "name": "海外渡航・留学・移住先を検討するための情報サービス3種",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2125800461957583071",
+      "author": "0xGky",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xGky/status/2125800461957583071"
+      ],
+      "fetched_at": "2026-12-30T12:59:07.934607+00:00",
+      "path": "articles/2026-11-26-0xgky-3.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "type": "article",
       "name": "海外版noteで日本語の知識を英語圏に販売するAI活用記事",
       "genre": "article",
@@ -143097,6 +143322,28 @@
       "path": "articles/2026-12-29-kanta13jp1-15787c96.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成中に物体の速度を変える動画生成で物理パズル案を検討する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138138017801888219",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138138017801888219"
+      ],
+      "fetched_at": "2026-12-30T12:53:44.416604+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-47dfa557.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -145507,6 +145754,28 @@
       ],
       "fetched_at": "2026-12-04T11:24:52.285701+00:00",
       "path": "articles/2026-11-19-author-94057dee.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "部分編集と背景透過を活用した画像素材制作の検討",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138193610000760873",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138193610000760873"
+      ],
+      "fetched_at": "2026-12-30T12:47:13.118018+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-8660d399.md",
       "purposes": [
         "unclassified"
       ]
@@ -203071,6 +203340,41 @@
       "purposes": [
         "eval",
         "agent"
+      ]
+    },
+    {
+      "name": "GPU Lab",
+      "genre": "eval",
+      "url": "https://github.com/Dyluhn/gpu-lab",
+      "repo": "Dyluhn/gpu-lab",
+      "license": "Apache-2.0",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-27",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 3215,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではNVIDIA CUDAとIntel Level Zeroは実験的対応で、実機テストは未実施とされている。掲載された性能値はAMD Radeon AI PRO R9700上のローカル実行結果としてREADMEが報告したもので、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138191374440702424"
+      ],
+      "fetched_at": "2026-12-30T12:47:50.907941+00:00",
+      "path": "entries/eval/dyluhn-gpu-lab.md",
+      "summary": "GPUカーネルの比較、トレースからの高コスト処理の特定、編集後の数値参照との照合、推論エンジンの評価、性能回帰チェックを行う。推論エンジンはPython、HTTP、ローカル実行ファイル経由でテストできる。",
+      "purposes": [
+        "eval",
+        "model-serving"
       ]
     },
     {
@@ -365246,6 +365550,41 @@
       "summary": "READMEによると、Android・iOSのシミュレーターと実機をMac上で一覧表示し、画面を最大60 fpsでミラーしてクリック、文字入力、画面回転、ハードウェアボタン操作ができる。ダークモード、文字サイズ、ネットワーク、バッテリー、位置情報、言語などの設定変更、スクリーンショット・画面録画、ログ・クラッシュレポー",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "ESP32 Flight Radar",
+      "genre": "other",
+      "url": "https://github.com/delphicchen/esp32_flight_radar",
+      "repo": "delphicchen/esp32_flight_radar",
+      "license": "unknown",
+      "stars": 224,
+      "language": "C",
+      "created": "2026-07-05",
+      "updated": "2026-12-30",
+      "forks": 24,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 336982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138141782881759275"
+      ],
+      "fetched_at": "2026-12-30T12:49:54.205371+00:00",
+      "path": "entries/other/delphicchen-esp32_flight_radar.md",
+      "summary": "ESPHomeで動作するデスクトップ航空機レーダー。adsb.lol、adsb.fi、airplanes.live、OpenSkyから最大40機を表示するとREADMEに記載されています。機体の詳細、ATC表示、気象レーダー、地図、時計・センサー表示、Home Assistant連携の操作画面とアラーム機能も説明されて",
+      "purposes": [
+        "hardware",
+        "graphics"
       ]
     },
     {
