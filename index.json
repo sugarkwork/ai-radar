@@ -1,5 +1,5 @@
 {
-  "count": 14584,
+  "count": 14597,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75436,6 +75436,28 @@
       ]
     },
     {
+      "name": "AIモデル環境の認証情報侵害で確認事項と未解明点を整理する",
+      "genre": "article",
+      "url": "https://x.com/xavier_zhouW/status/2138164743030308890",
+      "author": "xavier_zhouW",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/xavier_zhouW/status/2138164743030308890"
+      ],
+      "fetched_at": "2026-12-30T07:58:53.406148+00:00",
+      "path": "articles/2026-12-30-xavier_zhouw-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "type": "article",
       "name": "AI作品の売れるコンセプト選定に関する販促記事（本文未取得）",
       "genre": "article",
@@ -76868,6 +76890,28 @@
       "path": "articles/2009-10-07-author-adapter-pattern-tutorial.md",
       "purposes": [
         "learning"
+      ]
+    },
+    {
+      "name": "Adaption LabsのAIクレジットをモデル利用・学習に活用する案内",
+      "genre": "article",
+      "url": "https://x.com/MXS1518662/status/2138167555109920965",
+      "author": "MXS1518662",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/MXS1518662/status/2138167555109920965"
+      ],
+      "fetched_at": "2026-12-30T07:47:45.239049+00:00",
+      "path": "articles/2026-12-30-mxs1518662-adaption-labs-ai.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -84208,6 +84252,29 @@
       ]
     },
     {
+      "name": "ChatGPT Plusで並列エージェントを運用する提案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138111654449799291",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138111654449799291"
+      ],
+      "fetched_at": "2026-12-30T08:20:50.529598+00:00",
+      "path": "articles/2026-12-30-tetumemo-chatgpt-plus.md",
+      "purposes": [
+        "assistant",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "ChatGPT Sitesで作った個人用ジャーナルアプリの紹介",
       "genre": "article",
       "url": "https://x.com/_simonsmith/status/2132617458636767427",
@@ -86543,6 +86610,28 @@
       ]
     },
     {
+      "name": "Cloudflare経由でエージェント同士を接続する構成の検討",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125816875942826278",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125816875942826278"
+      ],
+      "fetched_at": "2026-12-30T08:19:51.948902+00:00",
+      "path": "articles/2026-11-26-tetumemo-cloudflare-9713395e7e19b1ed.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Cloudflare開発者ドキュメントをAIエージェント向けに読む方法",
       "author": "Cloudflare",
       "url": "https://blog.cloudflare.com/agent-readiness/",
@@ -86783,6 +86872,52 @@
       ]
     },
     {
+      "name": "Codexの利用枠が少ない環境で並列エージェントを試す際の着眼点",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138126788484284558",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138126788484284558"
+      ],
+      "fetched_at": "2026-12-30T08:09:34.331473+00:00",
+      "path": "articles/2026-12-30-tetumemo-codex-8ccbd81257b83309.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
+      ]
+    },
+    {
+      "name": "Codexの利用枠が尽きた後の並列エージェント運用を検討する",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138134340286746716",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138134340286746716"
+      ],
+      "fetched_at": "2026-12-30T08:06:52.657554+00:00",
+      "path": "articles/2026-12-30-tetumemo-codex.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
+      ]
+    },
+    {
       "name": "Codexの利用枠が尽きた際の並列エージェント運用の提案",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2137912112861311002",
@@ -86800,6 +86935,29 @@
       ],
       "fetched_at": "2026-12-30T02:29:51.015930+00:00",
       "path": "articles/2026-12-29-tetumemo-codex.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
+      ]
+    },
+    {
+      "name": "Codexの利用枠が尽きた際の並列エージェント運用案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138119240351891777",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138119240351891777"
+      ],
+      "fetched_at": "2026-12-30T08:18:19.016063+00:00",
+      "path": "articles/2026-12-30-tetumemo-codex-41ab5d08641721ba.md",
       "purposes": [
         "coding-agent",
         "assistant"
@@ -95074,6 +95232,31 @@
       "path": "articles/2026-10-06-author-gemma-4-e4b-it-tokenizer-glitch-token-bpe-merge-pruning.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Gemma 4の微調整手法を選び、学習から配備まで検討する",
+      "genre": "article",
+      "url": "https://x.com/TiagerBao/status/2125821026592510193",
+      "author": "TiagerBao",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2125821026592510193"
+      ],
+      "fetched_at": "2026-12-30T07:52:30.117898+00:00",
+      "path": "articles/2026-11-26-tiagerbao-gemma-4.md",
+      "purposes": [
+        "rag",
+        "model-serving",
+        "training",
+        "vision"
       ]
     },
     {
@@ -133262,6 +133445,30 @@
       ]
     },
     {
+      "name": "コード生成によるAIの学習・ロボット制御という提案",
+      "genre": "article",
+      "url": "https://x.com/livermoerR/status/2138165162247074285",
+      "author": "livermoerR",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/livermoerR/status/2138165162247074285"
+      ],
+      "fetched_at": "2026-12-30T07:56:04.844012+00:00",
+      "path": "articles/2026-12-30-livermoerr-ai.md",
+      "purposes": [
+        "coding-agent",
+        "robotics",
+        "development"
+      ]
+    },
+    {
       "name": "サイバーセキュリティ資料集をRAGや学習素材として検討する",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2125789791409385809",
@@ -137920,6 +138127,28 @@
       ]
     },
     {
+      "name": "実景スキャン素材をゲーム・短編映像の背景制作に活用する案",
+      "genre": "article",
+      "url": "https://x.com/noahduck283/status/2138166095882391986",
+      "author": "noahduck283",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/noahduck283/status/2138166095882391986"
+      ],
+      "fetched_at": "2026-12-30T07:50:25.435466+00:00",
+      "path": "articles/2026-12-30-noahduck283-7945c851.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "実機SCC音源のウェーブテーブル切り替えノイズを抑える試み",
       "genre": "article",
       "url": "https://x.com/yuzokoshiro/status/2133215663078637932",
@@ -138512,6 +138741,28 @@
       "purposes": [
         "language",
         "science"
+      ]
+    },
+    {
+      "name": "悩みに合う記事やSkillsを探す「AI活用ナビ」",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138138090996978154",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138138090996978154"
+      ],
+      "fetched_at": "2026-12-30T08:04:52.309715+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai-ed6740f7a061ba12.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -139501,6 +139752,28 @@
       "path": "articles/2026-11-07-mike-gannotti-5de4a7af.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "業務データと会話履歴を使ったローカルモデル調整の提案",
+      "genre": "article",
+      "url": "https://x.com/nxtlvltech/status/2138165790079643942",
+      "author": "nxtlvltech",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nxtlvltech/status/2138165790079643942"
+      ],
+      "fetched_at": "2026-12-30T07:54:14.116946+00:00",
+      "path": "articles/2026-12-30-nxtlvltech-a2ba57c5.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -142438,6 +142711,28 @@
       "purposes": [
         "web-ui",
         "business"
+      ]
+    },
+    {
+      "name": "複数AIエージェントの実行履歴を追跡するStratumの用途",
+      "genre": "article",
+      "url": "https://x.com/TheWallStLogic/status/2138165817493901350",
+      "author": "TheWallStLogic",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TheWallStLogic/status/2138165817493901350"
+      ],
+      "fetched_at": "2026-12-30T07:52:58.325905+00:00",
+      "path": "articles/2026-12-30-thewallstlogic-ai-stratum.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
