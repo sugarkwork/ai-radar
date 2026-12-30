@@ -1,5 +1,5 @@
 {
-  "count": 14800,
+  "count": 14812,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -77281,6 +77281,28 @@
       ]
     },
     {
+      "name": "ANIMA FLAT v1.0のアニメ調画像生成での利用検討",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2125860675260236154",
+      "author": "aiaicreate",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125860675260236154"
+      ],
+      "fetched_at": "2026-12-30T14:42:03.501332+00:00",
+      "path": "articles/2026-11-26-aiaicreate-anima-flat-v1.0.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "ANR 3D Pyro の紹介動画、ロトやキーのアルファから3Dの炎と煙を出す",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-g-f-qim0xzi",
@@ -79857,6 +79879,28 @@
       "path": "articles/2026-12-30-okapi_fukugyo-antigravity.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Antigravityで未知のリポジトリを開く際のワークスペース信頼設定",
+      "genre": "article",
+      "url": "https://x.com/YangXuanhao/status/2138266880133447962",
+      "author": "YangXuanhao",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/YangXuanhao/status/2138266880133447962"
+      ],
+      "fetched_at": "2026-12-30T14:52:27.039403+00:00",
+      "path": "articles/2026-12-30-yangxuanhao-antigravity.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -91787,6 +91831,28 @@
       ]
     },
     {
+      "name": "EAの運用実績を比較するための指標と検索機能",
+      "genre": "article",
+      "url": "https://x.com/ForexDog1968/status/2125853861403566318",
+      "author": "ForexDog1968",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ForexDog1968/status/2125853861403566318"
+      ],
+      "fetched_at": "2026-12-30T14:42:15.909486+00:00",
+      "path": "articles/2026-11-26-forexdog1968-ea.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "EDGE POKERにおけるエクスプロイト戦略AI実現への挑戦",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-edge-poker-exploit/",
@@ -92572,6 +92638,28 @@
       "path": "articles/2026-10-15-author-espalier-2-trellis.2-16-gb-gpu-1536.md",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "Essential MCPサーバーの公開とEar (note)の在庫に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/torharrington/status/2138273957128155411",
+      "author": "torharrington",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/torharrington/status/2138273957128155411"
+      ],
+      "fetched_at": "2026-12-30T14:35:46.589481+00:00",
+      "path": "articles/2026-12-30-torharrington-essential-mcp-ear-note.md",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
@@ -133326,6 +133414,28 @@
       ]
     },
     {
+      "name": "sUSDDのERC-4626対応とDeFi連携を検討する視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138172925589017013",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138172925589017013"
+      ],
+      "fetched_at": "2026-12-30T14:35:46.406589+00:00",
+      "path": "articles/2026-12-30-joejossy_12-susdd-erc-4626-defi.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "say48でNeuTTS Mini 1の音声合成を48kHz出力する際の検討点",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2138116118539608562",
@@ -135390,6 +135500,28 @@
       "purposes": [
         "agent",
         "eval"
+      ]
+    },
+    {
+      "name": "オフラインOCRを表や機密文書の読み取りに使う際の着眼点",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138275162386481154",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138275162386481154"
+      ],
+      "fetched_at": "2026-12-30T14:43:29.217652+00:00",
+      "path": "articles/2026-12-30-manorgw-ocr.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -138197,6 +138329,29 @@
       ]
     },
     {
+      "name": "ローカルMCPコンテナの管理者権限とウォレット認証情報を点検する",
+      "genre": "article",
+      "url": "https://x.com/0xTruse/status/2138272394183671966",
+      "author": "0xTruse",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xTruse/status/2138272394183671966"
+      ],
+      "fetched_at": "2026-12-30T14:52:09.229597+00:00",
+      "path": "articles/2026-12-30-0xtruse-mcp.md",
+      "purposes": [
+        "ops",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "ローカル動画生成に合わせた専用ジェネレーターの検討",
       "genre": "article",
       "url": "https://x.com/dream_in_sanity/status/2125801691660591132",
@@ -140106,6 +140261,29 @@
       ]
     },
     {
+      "name": "印刷・イラストの質感を比較する10種の技法標本",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2138116134104699290",
+      "author": "Leviwoyun",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2138116134104699290"
+      ],
+      "fetched_at": "2026-12-30T14:48:00.265610+00:00",
+      "path": "articles/2026-12-30-leviwoyun-10.md",
+      "purposes": [
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "厚労省委託事業の予約システム「リザエン」不正アクセスと委託先管理",
       "genre": "article",
       "url": "https://act1.co.jp/2026-12-18-08/",
@@ -140594,6 +140772,29 @@
       "path": "articles/2026-12-15-author-ai-engine.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "基盤モデルを継続開発し、複数モデルを製造業・サイバー領域へ展開する構想",
+      "genre": "article",
+      "url": "https://x.com/SakanaAILabs/status/2138162090422780170",
+      "author": "SakanaAILabs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2138162090422780170"
+      ],
+      "fetched_at": "2026-12-30T14:50:48.126268+00:00",
+      "path": "articles/2026-12-30-sakanaailabs-1a67168b.md",
+      "purposes": [
+        "ops",
+        "security"
       ]
     },
     {
@@ -146460,6 +146661,28 @@
       ]
     },
     {
+      "name": "複数のAIコーディングエージェントを一つの作業環境で連携する構想",
+      "genre": "article",
+      "url": "https://x.com/akshat_code/status/2138273926811930647",
+      "author": "akshat_code",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/akshat_code/status/2138273926811930647"
+      ],
+      "fetched_at": "2026-12-30T14:45:52.746858+00:00",
+      "path": "articles/2026-12-30-akshat_code-ai.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "複数のコーディングエージェントで発生した設定・コンテキストの重複コストと整理案",
       "genre": "article",
       "url": "https://x.com/iliakarpenkoai/status/2137167937014239704",
@@ -148140,6 +148363,28 @@
       "path": "articles/2026-12-24-author-3b1a29b6.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "音声と画面認識でデスクトップ操作を支援するMossdiveの紹介",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2138197487911317611",
+      "author": "Leviwoyun",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2138197487911317611"
+      ],
+      "fetched_at": "2026-12-30T14:44:05.215753+00:00",
+      "path": "articles/2026-12-30-leviwoyun-mossdive.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -267698,6 +267943,40 @@
       "purposes": [
         "mcp-server",
         "agent"
+      ]
+    },
+    {
+      "name": "XPower Banq CLI",
+      "genre": "mcp-server",
+      "url": "https://github.com/blackhan-software/xpower-banq-cli",
+      "repo": "blackhan-software/xpower-banq-cli",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2024-08-17",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 1387,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文は提示分で末尾が途中までのため、banq-mcp の接続設定や利用可能なツール詳細は確認できない。投稿者が述べる xpowerbanq との連携動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/notexeditor/status/2138266470509420990"
+      ],
+      "fetched_at": "2026-12-30T14:37:01.991623+00:00",
+      "path": "entries/mcp-server/blackhan-software-xpower-banq-cli.md",
+      "summary": "READMEは banq CLIをXPOW・APOWの供給、借入、返済、償還、ポジション管理、金利照会などに使うと説明する。banq-mcp は読み取り専用MCPサーバーとしてビルドできる。投稿者はローカルの banq-mcp を使い xpowerbanq と連携すると述べているが、具体的な接続設定とツール一覧は提示さ",
+      "purposes": [
+        "mcp-server"
       ]
     },
     {
