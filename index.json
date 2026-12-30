@@ -1,5 +1,5 @@
 {
-  "count": 14812,
+  "count": 14834,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28856,6 +28856,42 @@
       ]
     },
     {
+      "name": "VoxRivet",
+      "genre": "3d-motion",
+      "url": "https://github.com/khalil1250/VoxRivet",
+      "repo": "khalil1250/VoxRivet",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 10754,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による視覚ベンチマークの結果であり、独立した再現確認は未実施。READMEではWindows上のRTX 5080・16 GB VRAM・ComfyUI 0.46.2でローカル生成をテスト済みと記載。LinuxのGPU実行は未検証、macOS Apple Siliconは実験的で、条件によってエクスポートできない場合がある。モデル重みと第三者ソフトウェアには各自のライセンスが適用される。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138159363982307389"
+      ],
+      "fetched_at": "2026-12-30T14:59:39.373742+00:00",
+      "path": "entries/3d-motion/khalil1250-voxrivet.md",
+      "summary": "ComfyUIのTRELLIS.2およびPixal3Dを利用し、参照画像からテクスチャ付きGLBを生成する。バッチ単位で処理し、オブジェクトごとの三角形数目標、処理再開、メッシュ検査、リメッシュに対応。Z-Image-Turboを使う参照画像生成のワークフローもREADMEに案内がある。READMEの比較では、20オブ",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
+        "assets"
+      ]
+    },
+    {
       "name": "bloody3d",
       "genre": "3d-motion",
       "url": "https://github.com/sylvanismm/bloody3d",
@@ -38790,6 +38826,29 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "World Models as Native Latent Action Models",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.30898",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載した評価値は論文著者による特定の評価設定での報告であり、一般的なロボット性能を保証しない。プロジェクトページは今回取得できず、コードはarXivページ上で「coming soon」とされている。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125854317508768000"
+      ],
+      "fetched_at": "2026-12-30T15:01:21.244180+00:00",
+      "path": "articles/2026-11-23-author-world-models-as-native-latent-action-models.md",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "model-design"
       ]
     },
     {
@@ -75295,6 +75354,30 @@
       ]
     },
     {
+      "name": "AIエージェントで欧州のデザイン求人を検索する方法",
+      "genre": "article",
+      "url": "https://x.com/DesignJobsWorld/status/2138272417222893787",
+      "author": "DesignJobsWorld",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/DesignJobsWorld/status/2138272417222893787"
+      ],
+      "fetched_at": "2026-12-30T15:09:08.113691+00:00",
+      "path": "articles/2026-12-30-designjobsworld-ai.md",
+      "purposes": [
+        "agent",
+        "mcp-server",
+        "assistant"
+      ]
+    },
+    {
       "name": "AIエージェントにも使われる前提で運用 CLI を設計する",
       "genre": "article",
       "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
@@ -82097,6 +82180,29 @@
       "purposes": [
         "3d-motion",
         "video-gen"
+      ]
+    },
+    {
+      "name": "Blender MCPを使った一人制作の3Dアニメーション事例",
+      "genre": "article",
+      "url": "https://x.com/CraftLightMagic/status/2138272223492526348",
+      "author": "CraftLightMagic",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CraftLightMagic/status/2138272223492526348"
+      ],
+      "fetched_at": "2026-12-30T15:11:43.413992+00:00",
+      "path": "articles/2026-12-30-craftlightmagic-blender-mcp-3d.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -96980,6 +97086,28 @@
       "path": "articles/2026-12-30-beammeup3d-genesis-9-hdri.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Genesis 9向け写実レンダリングモデルの活用案",
+      "genre": "article",
+      "url": "https://x.com/beammeup3d/status/2138210510810263570",
+      "author": "beammeup3d",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/beammeup3d/status/2138210510810263570"
+      ],
+      "fetched_at": "2026-12-30T15:21:04.266799+00:00",
+      "path": "articles/2026-12-30-beammeup3d-genesis-9.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -113325,6 +113453,29 @@
       ]
     },
     {
+      "name": "NocoDBを使った表形式データ管理とAPI連携の検討",
+      "genre": "article",
+      "url": "https://x.com/BestGithubRepos/status/2138270155570381160",
+      "author": "BestGithubRepos",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/BestGithubRepos/status/2138270155570381160"
+      ],
+      "fetched_at": "2026-12-30T15:13:03.060698+00:00",
+      "path": "articles/2026-12-30-bestgithubrepos-nocodb-api.md",
+      "purposes": [
+        "integration",
+        "mcp-server"
+      ]
+    },
+    {
       "name": "Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages",
       "genre": "article",
       "url": "https://www.securityweek.com/node2shell-brotli-flaw-triggers-patching-across-microsoft-node-js-python-packages/",
@@ -118997,6 +119148,29 @@
         "language",
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "RVCによる音声変換モデルの試用と活用例",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138258551596523794",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138258551596523794"
+      ],
+      "fetched_at": "2026-12-30T15:20:00.756561+00:00",
+      "path": "articles/2026-12-30-manorgw-rvc.md",
+      "purposes": [
+        "tts-audio",
+        "training"
       ]
     },
     {
@@ -127417,6 +127591,28 @@
       ]
     },
     {
+      "name": "Turbo LoRAの低ランク圧縮による容量削減と導入時の検討点",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138133634028576776",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138133634028576776"
+      ],
+      "fetched_at": "2026-12-30T15:06:33.720656+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-turbo-lora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Turbo LoRAの圧縮サイズ比較と画質確認の観点",
       "genre": "article",
       "url": "https://x.com/sep_is_heim/status/2138135993836359954",
@@ -127774,6 +127970,50 @@
       "path": "articles/2026-12-21-author-usdd-psm-officially-integrates-with-uniswap-expanding-dual-chain-liquidity-and-t.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "USDDのチェーン別供給比率を追い、流動性と併せて見る視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138244640486629522",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138244640486629522"
+      ],
+      "fetched_at": "2026-12-30T14:57:24.624238+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-bdd2bcfda480485e.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDDの価格安定性を日次データで点検する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138230458450059300",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138230458450059300"
+      ],
+      "fetched_at": "2026-12-30T14:57:24.734274+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-dc0f8d03b2dbfb75.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -129332,6 +129572,30 @@
       ]
     },
     {
+      "name": "VoxRivetで3D生成からゲーム向けメッシュ整形まで行う際の検討点",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138159363982307389",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138159363982307389"
+      ],
+      "fetched_at": "2026-12-30T15:00:46.813160+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-voxrivet-3d.md",
+      "purposes": [
+        "3d-motion",
+        "image-gen",
+        "assets"
+      ]
+    },
+    {
       "name": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2506.04225",
@@ -130773,6 +131037,28 @@
       "purposes": [
         "image-gen",
         "assistant"
+      ]
+    },
+    {
+      "name": "Why AI Agents Need Autonomous Compute Infrastructure",
+      "genre": "article",
+      "url": "https://io.net/blog/why-ai-agents-need-autonomous-compute-infrastructure",
+      "published": "2026-06-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の手順・仕様・料金例はio.netの説明に基づき、実用性や再現性は独立確認していない。料金・提供条件は変更される可能性があるため利用前に公式情報で再確認が必要。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ionetpakistan/status/2138268742618620220"
+      ],
+      "fetched_at": "2026-12-30T15:16:52.645724+00:00",
+      "path": "articles/2026-06-24-author-why-ai-agents-need-autonomous-compute-infrastructure.md",
+      "purposes": [
+        "agent",
+        "ops"
       ]
     },
     {
@@ -136287,6 +136573,28 @@
       ]
     },
     {
+      "name": "コードリポジトリ資料をAIコーディング支援の検討に使う",
+      "genre": "article",
+      "url": "https://x.com/Definedai/status/2138273907207716960",
+      "author": "Definedai",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Definedai/status/2138273907207716960"
+      ],
+      "fetched_at": "2026-12-30T15:08:04.021604+00:00",
+      "path": "articles/2026-12-30-definedai-ai.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "コード生成AIで小規模ロボット課題を試作・改善する考え方",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2138080493904298116",
@@ -139853,6 +140161,29 @@
       ]
     },
     {
+      "name": "動画からロボット動作を抽出・転用するNative LAMの活用案",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125854317508768000",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125854317508768000"
+      ],
+      "fetched_at": "2026-12-30T15:00:51.821560+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-native-lam.md",
+      "purposes": [
+        "robotics",
+        "video-gen"
+      ]
+    },
+    {
       "name": "動画のモザイク領域を周辺フレームから生成するLoRA",
       "genre": "article",
       "url": "https://x.com/mapte_fireball/status/2125785373901263180",
@@ -142456,6 +142787,28 @@
       "path": "articles/2026-12-29-author-mtt-s180.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "政府統計を使った米国地図のゲーム風可視化案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2125858595275522254",
+      "author": "RoundtableSpace",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125858595275522254"
+      ],
+      "fetched_at": "2026-12-30T15:03:42.130407+00:00",
+      "path": "articles/2026-11-26-roundtablespace-c329af37.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -145549,6 +145902,28 @@
       ]
     },
     {
+      "name": "端侧本地推理：小参数模型的速度与准确率取舍",
+      "genre": "article",
+      "url": "https://x.com/TiagerBao/status/2138229925920530911",
+      "author": "TiagerBao",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138229925920530911"
+      ],
+      "fetched_at": "2026-12-30T14:58:42.430415+00:00",
+      "path": "articles/2026-12-30-tiagerbao-0a47fb27.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "第101号 12/17 VFX・AI・CG日報",
       "genre": "article",
       "url": "https://vfx-desk.com/daily/101",
@@ -146679,6 +147054,29 @@
       "fetched_at": "2026-12-30T14:45:52.746858+00:00",
       "path": "articles/2026-12-30-akshat_code-ai.md",
       "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "複数のGitHubリポジトリを使う3D映像スタジオ制作の進め方",
+      "genre": "article",
+      "url": "https://x.com/0xclayo/status/2138274118374146145",
+      "author": "0xclayo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xclayo/status/2138274118374146145"
+      ],
+      "fetched_at": "2026-12-30T15:05:37.127409+00:00",
+      "path": "articles/2026-12-30-0xclayo-github-3d.md",
+      "purposes": [
+        "3d-motion",
         "coding-agent"
       ]
     },
@@ -148218,6 +148616,28 @@
       "path": "articles/2026-12-14-author-ai-709b53a78b.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "電話番号に紐づく公開情報を見直すプライバシー点検",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138158391562272851",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138158391562272851"
+      ],
+      "fetched_at": "2026-12-30T15:02:46.849686+00:00",
+      "path": "articles/2026-12-30-manorgw-86999085.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -268336,6 +268756,41 @@
       ]
     },
     {
+      "name": "Aethen",
+      "genre": "mcp-server",
+      "url": "https://github.com/aethenguard/aethen",
+      "repo": "aethenguard/aethen",
+      "license": "unknown",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 695,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "支払い保護、記録の完全性、公開インスタンスおよびオンチェーン記録の実用性は独立に確認していない。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aethenguard/status/2138269593466703934"
+      ],
+      "fetched_at": "2026-12-30T15:15:06.713477+00:00",
+      "path": "entries/mcp-server/aethenguard-aethen.md",
+      "summary": "READMEによると、AIエージェントのモデル呼び出しとツール呼び出しをハッシュチェーン上のレシートとして記録し、リスクの高い支払いを所有者のパスキー承認まで保留する。レシートを検証し、疑わしいメモリを除いて判断を再生できるとしている。MCPサーバーはpay_invoiceと読み取り専用のinvoice_statusを",
+      "purposes": [
+        "mcp-server",
+        "agent"
+      ]
+    },
+    {
       "type": "link",
       "name": "ArtCraft Craft Apps",
       "genre": "mcp-server",
@@ -268850,6 +269305,42 @@
       "purposes": [
         "mcp-server",
         "assistant"
+      ]
+    },
+    {
+      "name": "Icebase",
+      "genre": "mcp-server",
+      "url": "https://github.com/frostwire/frostwire-icebase",
+      "repo": "frostwire/frostwire-icebase",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 4012,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/frostwire/status/2138267058324623360"
+      ],
+      "fetched_at": "2026-12-30T15:17:58.130939+00:00",
+      "path": "entries/mcp-server/frostwire-frostwire-icebase.md",
+      "summary": "READMEによると、IcebaseはJavaアプリのクラッシュ・フリーズ報告とリリース監視を行う自ホスト型サーバーです。組み込みMCPサーバーを通じ、coding agentがissueを検索し、スタックを読み、修正後にissueを閉じられると説明されています。クラッシュはまとめてissue化され、新しいビルドでも再",
+      "purposes": [
+        "mcp-server",
+        "coding-agent",
+        "hardware"
       ]
     },
     {
@@ -275630,6 +276121,42 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Marlin",
+      "genre": "model-serving",
+      "url": "https://github.com/simeronAI/marlin",
+      "repo": "simeronAI/marlin",
+      "license": "unknown",
+      "stars": 353,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-30",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 4163,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・ベンチマーク値はREADME記載の作者報告であり、独立検証済みではない。README添付本文が途中で終わっており、依存関係や実行条件の全記述は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138229925920530911"
+      ],
+      "fetched_at": "2026-12-30T14:58:31.905890+00:00",
+      "path": "entries/model-serving/simeronai-marlin.md",
+      "summary": "Marlinは、再帰的なKVメモリを用いる言語モデル向けの公式PyTorchライブラリ、評価スイート、オープンウェイトモデル群。READMEにはMarlin-4B、Marlin-9B、Marlin-4B-Doryが掲載され、Ollamaおよびllama.cppでの利用手順も案内されている。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "development"
       ]
     },
     {
@@ -335962,6 +336489,40 @@
       "summary": "クロスプラットフォームのゲーム開発に利用できるエンジン。READMEにはレベルエディターとサンプルが掲載され、物理と車両のブラウザー向けサンプルへのリンクもある。",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "闲鱼超级管家",
+      "genre": "other",
+      "url": "https://github.com/Mxucc/xianyu-super-butler",
+      "repo": "Mxucc/xianyu-super-butler",
+      "license": "unknown",
+      "stars": 2481,
+      "language": "Python",
+      "created": "2026-03-01",
+      "updated": "2026-07-24",
+      "forks": 409,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6936,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEはMIT Licenseへのリンクを示す一方、同じREADMEの免責文で商用利用を禁止しており、適用される利用条件が食い違っている。 READMEはMIT Licenseへのリンクを掲載する一方、「严禁用于商业用途」（商用利用を厳禁）と記載しています。適用されるライセンス条件は確定できません。README記載の機能・成功率・性能改善は作者の説明であり、独立確認されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125853058424778935"
+      ],
+      "fetched_at": "2026-12-30T15:20:26.789143+00:00",
+      "path": "entries/other/mxucc-xianyu-super-butler.md",
+      "summary": "READMEは、キーワード・商品別・デフォルトの自動返信、AIによる価格交渉、複数規格の商品への自動発送、遅延発送、カード券管理、注文一覧・更新、複数アカウント管理、統計、Excel入出力などを機能として挙げています。スライダー認証の成功率99%という記載もありますが、測定条件や独立した検証は示されていません。",
+      "purposes": [
+        "data"
       ]
     },
     {
