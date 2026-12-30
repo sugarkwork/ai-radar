@@ -1,5 +1,5 @@
 {
-  "count": 14315,
+  "count": 14320,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -127787,6 +127787,27 @@
       ]
     },
     {
+      "name": "s³: Simple Scaling of Swarms via Cooperative Multi-agent RL",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.08615",
+      "published": "2026-11-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2137885111656099853"
+      ],
+      "fetched_at": "2026-12-30T00:14:52.905655+00:00",
+      "path": "articles/2026-11-05-author-s-simple-scaling-of-swarms-via-cooperative-multi-agent-rl.md",
+      "purposes": [
+        "agent",
+        "training",
+        "language"
+      ]
+    },
+    {
       "name": "tela の --preview・OpenAI互換serve・量子化v2とComfyUI-Mie-Tela 0.19.2/0.19.3",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/16/genai-lab-210-tela-master-dec-15-15-commits-after-v0-5-21-native-taeh3-live-preview-9-9mb-int8-unified-preview-flag-openai-images-videos-api-compliance-quant-v2-av-hessian-smoothquant-nvfp4-schur-repl/",
@@ -166171,6 +166192,41 @@
       ]
     },
     {
+      "name": "REVA",
+      "genre": "coding-agent",
+      "url": "https://github.com/EynaExp/reva",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは途中で切れているため、元投稿が挙げたNode.js 22.13以上の要否は確認できない。READMEに記載されたサンドボックスの分離効果や分析結果の正確性は独立検証していない。",
+      "repo": "EynaExp/reva",
+      "stars": 234,
+      "forks": 38,
+      "open_issues": 0,
+      "size_kb": 28007,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 42,
+      "commits_90d": 42,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137890207924142163"
+      ],
+      "fetched_at": "2026-12-29T23:50:11.133918+00:00",
+      "path": "entries/coding-agent/eynaexp-reva.md",
+      "summary": "作者によると、ELF、PE、Mach-O、APK、WebAssembly、ファームウェア、GGUFなどを分析できる。REA MCPとleanreaのツールを使い、逆コンパイル、相互参照や文字列の検索、エントロピー表示などを行う。発見事項をMITRE ATT&CK Enterpriseの技術に対応付け、JSON・Mark",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
+      ]
+    },
+    {
       "name": "Yuan",
       "genre": "coding-agent",
       "url": "https://github.com/shizhilya/yuan",
@@ -196996,6 +197052,39 @@
         "training",
         "language",
         "documents"
+      ]
+    },
+    {
+      "name": "EchoBench",
+      "genre": "eval",
+      "url": "https://github.com/CommonCapital/EchoBench",
+      "repo": "CommonCapital/EchoBench",
+      "stars": 5,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 321,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2137887095666679965"
+      ],
+      "fetched_at": "2026-12-29T23:54:30.014011+00:00",
+      "path": "entries/eval/commoncapital-echobench.md",
+      "summary": "フーリエ特徴と時域ニューラル特徴を、それぞれハッシュ検索とQdrantによるベクトル検索に組み合わせた4方式で比較できる。音声クリップを手元の参照音源と照合するコマンドも用意されている。READMEの合成音源実験では既知クエリ20件中、フーリエ＋ハッシュとニューラル＋Qdrantは各20件、ニューラル＋ハッシュは17件",
+      "purposes": [
+        "eval",
+        "rag"
       ]
     },
     {
@@ -333802,6 +333891,40 @@
       ]
     },
     {
+      "name": "GRH for Dirichlet L-functions, in Lean 4",
+      "genre": "other",
+      "url": "https://github.com/lsernau/grh-lean",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはリーマン予想とディリクレL関数に対する一般化リーマン予想の証明と説明しているが、機械検査のみが行われ、数学者による全体の通読や論文はないとしている。証明の正しさは独立に確認していない。",
+      "repo": "lsernau/grh-lean",
+      "stars": 1401,
+      "forks": 186,
+      "open_issues": 14,
+      "size_kb": 11782,
+      "language": "Lean",
+      "created": "2026-11-25",
+      "updated": "2026-11-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125793845694927182"
+      ],
+      "fetched_at": "2026-12-29T23:53:06.508883+00:00",
+      "path": "entries/other/lsernau-grh-lean.md",
+      "summary": "READMEによると、リーマン予想とディリクレL関数に対する一般化リーマン予想をLean 4で形式化した研究成果物。読みやすさを重視した版とコンパクト版があり、後者には同じ5定理が含まれると説明されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Desigma",
       "genre": "other",
       "url": "https://github.com/deepfounder-ai/desigma",
@@ -399245,6 +399368,39 @@
       "purposes": [
         "rag",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Platonic-Context",
+      "genre": "rag",
+      "url": "https://github.com/bigattichouse/Platonic-Context",
+      "repo": "bigattichouse/Platonic-Context",
+      "stars": 19,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 474,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138034085918367762"
+      ],
+      "fetched_at": "2026-12-30T00:00:52.817412+00:00",
+      "path": "entries/rag/bigattichouse-platonic-context.md",
+      "summary": "固定した因果言語モデルの初期〜中間層のトークン状態を使い、意味に基づく検索を試す研究用コード。READMEは、別モデルからのインデックス検索や、大きなモデルのインデックスを小さなモデルの読み取りに利用する方法も説明している。",
+      "purposes": [
+        "rag",
+        "language"
       ]
     },
     {
