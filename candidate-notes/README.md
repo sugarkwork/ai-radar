@@ -22,6 +22,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2125804708539551761)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: wada_demagenai の投稿](https://x.com/wada_demagenai/status/2138106999951036892)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: vert_ink の投稿](https://x.com/vert_ink/status/2138063243302350988)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: twryunosuke の投稿](https://x.com/twryunosuke/status/2137925893834375562)
@@ -223,6 +225,9 @@
 - [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2125764978464493918)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sept_investor の投稿](https://x.com/sept_investor/status/2137843906008252511)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2138103411841343779)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2125786873318748563)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -519,6 +524,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Rucyinthefire の投稿](https://x.com/Rucyinthefire/status/2125805495277834291)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138088934546555171)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2137960587984539667)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2137953039864459678)
