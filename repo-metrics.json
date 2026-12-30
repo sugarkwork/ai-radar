@@ -1125,13 +1125,13 @@
       "commit_cadence": "daily",
       "commits_30d": 25,
       "commits_90d": 25,
-      "fetched_at": "2026-12-29T08:10:16Z",
-      "forks": 61,
+      "fetched_at": "2026-12-30T16:09:55Z",
+      "forks": 62,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 2,
       "size_kb": 3010,
-      "stars": 409,
+      "stars": 411,
       "updated": "2026-12-22"
     },
     "7788dev/pandatv": {
@@ -4415,14 +4415,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:40:08Z",
-      "forks": 184,
-      "last_release": "v0.9.0",
-      "last_release_at": "2026-12-26",
+      "fetched_at": "2026-12-30T16:10:07Z",
+      "forks": 186,
+      "last_release": "v0.10.0",
+      "last_release_at": "2026-12-30",
       "open_issues": 8,
-      "size_kb": 15075,
-      "stars": 1581,
-      "updated": "2026-12-26"
+      "size_kb": 15601,
+      "stars": 1593,
+      "updated": "2026-12-30"
     },
     "bitwize-music-studio/claude-ai-music-skills": {
       "archived": false,
@@ -5127,16 +5127,16 @@
     "cactus-compute/cactus": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 25,
+      "commits_30d": 21,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:40:19Z",
-      "forks": 1164,
+      "fetched_at": "2026-12-30T16:10:17Z",
+      "forks": 1171,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 10,
-      "size_kb": 5125,
-      "stars": 15714,
-      "updated": "2026-12-23"
+      "size_kb": 5131,
+      "stars": 15729,
+      "updated": "2026-12-29"
     },
     "cadmpeg/cadmpeg": {
       "archived": false,
@@ -9116,17 +9116,17 @@
     },
     "fincept-corporation/finceptterminal": {
       "archived": false,
-      "commit_cadence": "weekly",
-      "commits_30d": 7,
-      "commits_90d": 49,
-      "fetched_at": "2026-12-23T08:39:51Z",
-      "forks": 4997,
-      "last_release": "v4.5.3",
-      "last_release_at": "2026-11-18",
-      "open_issues": 15,
-      "size_kb": 828564,
-      "stars": 35005,
-      "updated": "2026-12-17"
+      "commit_cadence": "daily",
+      "commits_30d": 42,
+      "commits_90d": 78,
+      "fetched_at": "2026-12-30T16:10:02Z",
+      "forks": 5041,
+      "last_release": "v4.5.4",
+      "last_release_at": "2026-12-29",
+      "open_issues": 5,
+      "size_kb": 866347,
+      "stars": 35243,
+      "updated": "2026-12-29"
     },
     "finktheartist/sakuga-vfx": {
       "archived": false,
@@ -11345,14 +11345,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:40:13Z",
+      "fetched_at": "2026-12-30T16:10:12Z",
       "forks": 6,
       "last_release": "v0.2.1",
       "last_release_at": "2026-12-27",
       "open_issues": 2,
-      "size_kb": 24656,
+      "size_kb": 21797,
       "stars": 60,
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     "harness/harness-antigravity": {
       "archived": false,
@@ -12785,16 +12785,16 @@
     "ix-infrastructure/ix": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 39,
+      "commits_30d": 56,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:10:03Z",
-      "forks": 120,
+      "fetched_at": "2026-12-30T16:09:41Z",
+      "forks": 121,
       "last_release": "v0.15.0",
       "last_release_at": "2026-12-08",
-      "open_issues": 113,
-      "size_kb": 16316,
-      "stars": 1369,
-      "updated": "2026-12-29"
+      "open_issues": 105,
+      "size_kb": 16966,
+      "stars": 1371,
+      "updated": "2026-12-30"
     },
     "jacckisback/eclair-skills": {
       "archived": false,
@@ -12899,14 +12899,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:10:12Z",
-      "forks": 96,
+      "fetched_at": "2026-12-30T16:09:51Z",
+      "forks": 98,
       "last_release": "v0.6.2",
       "last_release_at": "2026-11-30",
-      "open_issues": 19,
-      "size_kb": 82334,
-      "stars": 801,
-      "updated": "2026-12-28"
+      "open_issues": 26,
+      "size_kb": 82336,
+      "stars": 831,
+      "updated": "2026-12-30"
     },
     "jakeatx/llamampere": {
       "archived": false,
@@ -15375,15 +15375,15 @@
     "lida-v/3dcharamakeskills-lida": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 43,
+      "commits_30d": 42,
       "commits_90d": 93,
-      "fetched_at": "2026-12-29T08:10:08Z",
+      "fetched_at": "2026-12-30T16:09:47Z",
       "forks": 8,
       "last_release": "v1.16.0",
       "last_release_at": "2026-12-06",
       "open_issues": 0,
       "size_kb": 25067,
-      "stars": 139,
+      "stars": 140,
       "updated": "2026-12-21"
     },
     "lida-v/lidaangeltoon": {
@@ -18777,16 +18777,16 @@
     "nexu-io/openmotion": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 99,
+      "commits_30d": 89,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T08:40:23Z",
-      "forks": 2157,
+      "fetched_at": "2026-12-30T16:10:21Z",
+      "forks": 2190,
       "last_release": "v0.2.1",
       "last_release_at": "2026-11-21",
-      "open_issues": 176,
-      "size_kb": 1006041,
-      "stars": 21327,
-      "updated": "2026-12-29"
+      "open_issues": 179,
+      "size_kb": 1006043,
+      "stars": 21763,
+      "updated": "2026-12-30"
     },
     "ngxson/wllama": {
       "archived": false,
@@ -19701,16 +19701,16 @@
     "oil-oil/oil-ui": {
       "archived": false,
       "commit_cadence": "weekly",
-      "commits_30d": 19,
+      "commits_30d": 17,
       "commits_90d": 100,
-      "fetched_at": "2026-12-23T08:39:24Z",
-      "forks": 287,
-      "last_release": "v0.38.0",
-      "last_release_at": "2026-12-22",
+      "fetched_at": "2026-12-30T16:09:58Z",
+      "forks": 289,
+      "last_release": "v0.39.0",
+      "last_release_at": "2026-12-30",
       "open_issues": 4,
-      "size_kb": 6283,
-      "stars": 4802,
-      "updated": "2026-12-22"
+      "size_kb": 6320,
+      "stars": 4973,
+      "updated": "2026-12-30"
     },
     "ojowwalker77/bonsai": {
       "archived": false,
