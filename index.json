@@ -1,5 +1,5 @@
 {
-  "count": 14739,
+  "count": 14757,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74250,6 +74250,27 @@
       ]
     },
     {
+      "name": "AI-generated tests as ceremony",
+      "genre": "article",
+      "url": "https://x.com/PiGrieco/status/2138273922596630842",
+      "published": "2026-01-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は、LLM生成テストを旧コードで実行して不具合を検出する手順を直接説明しているわけではなく、既存コードを一時的に改変してテストを失敗させる方法と、TDDで失敗を確認する流れを論じている。著者の論考であり、独立した実用性・再現性の検証は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/PiGrieco/status/2138273922596630842"
+      ],
+      "fetched_at": "2026-12-30T14:04:47.951702+00:00",
+      "path": "articles/2026-01-26-author-ai-generated-tests-as-ceremony.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "AI’s Jevons paradox may be losing steam",
       "genre": "article",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
@@ -74614,6 +74635,28 @@
       "path": "articles/2026-12-26-author-ai-line-12-260.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "AIで作ったアプリを自分のクラウド環境へ公開する方法の提案",
+      "genre": "article",
+      "url": "https://x.com/zopdev/status/2138273912794562609",
+      "author": "zopdev",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/zopdev/status/2138273912794562609"
+      ],
+      "fetched_at": "2026-12-30T14:05:53.116180+00:00",
+      "path": "articles/2026-12-30-zopdev-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -79486,6 +79529,28 @@
         "agent",
         "eval",
         "productivity"
+      ]
+    },
+    {
+      "name": "Antigravityでコーディングエージェントの作業を切り替える機能",
+      "genre": "article",
+      "url": "https://x.com/bb833dong/status/2138273919811633619",
+      "author": "bb833dong",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bb833dong/status/2138273919811633619"
+      ],
+      "fetched_at": "2026-12-30T14:05:14.834528+00:00",
+      "path": "articles/2026-12-30-bb833dong-antigravity.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -96434,6 +96499,28 @@
       ]
     },
     {
+      "name": "Genesis 9向けモデルでHDRI照明と関節補正を検討する",
+      "genre": "article",
+      "url": "https://x.com/beammeup3d/status/2138210635054035040",
+      "author": "beammeup3d",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/beammeup3d/status/2138210635054035040"
+      ],
+      "fetched_at": "2026-12-30T13:42:16.344775+00:00",
+      "path": "articles/2026-12-30-beammeup3d-genesis-9-hdri.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Genesis Agent Skillsの公開発表",
       "genre": "article",
       "url": "https://www.energy.gov/science/articles/genesis-agent-skills-release-support-innovation-across-genesis-mission",
@@ -101066,6 +101153,29 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Hummingbot MCP Serverを使った取引操作の自然言語化",
+      "genre": "article",
+      "url": "https://x.com/_hummingbot/status/2138273924505129162",
+      "author": "_hummingbot",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/_hummingbot/status/2138273924505129162"
+      ],
+      "fetched_at": "2026-12-30T14:05:49.095034+00:00",
+      "path": "articles/2026-12-30-hummingbot-hummingbot-mcp-server.md",
+      "purposes": [
+        "mcp-server",
+        "agent"
       ]
     },
     {
@@ -115179,6 +115289,28 @@
       ]
     },
     {
+      "name": "PLATEAU都市モデルを使ったブラウザゲーム制作と軽量化の工夫",
+      "genre": "article",
+      "url": "https://x.com/korodesign/status/2138112187659088327",
+      "author": "korodesign",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/korodesign/status/2138112187659088327"
+      ],
+      "fetched_at": "2026-12-30T13:40:42.617690+00:00",
+      "path": "articles/2026-12-30-korodesign-plateau.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds",
       "genre": "article",
       "url": "https://arxiv.org/html/2611.25500v1",
@@ -124289,6 +124421,29 @@
       ]
     },
     {
+      "name": "TextBeeの2026年機能追加から考えるSMS配信基盤の接続・運用",
+      "genre": "article",
+      "url": "https://x.com/textbeedotdev/status/2138273924764905753",
+      "author": "textbeedotdev",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/textbeedotdev/status/2138273924764905753"
+      ],
+      "fetched_at": "2026-12-30T14:04:35.311710+00:00",
+      "path": "articles/2026-12-30-textbeedotdev-textbee-2026-sms.md",
+      "purposes": [
+        "mcp-server",
+        "development"
+      ]
+    },
+    {
       "name": "Texture Space Material Diffusion",
       "genre": "article",
       "url": "https://nvlabs.github.io/texdiffusion/",
@@ -126770,6 +126925,30 @@
       "path": "articles/2026-12-09-author-uae-launches-ai-powered-nafis-platform-to-boost-emirati-employment.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "UI-TARS・Pulumi MCPサーバーのHTTPモードに関する脆弱性報告",
+      "genre": "article",
+      "url": "https://x.com/realpython/status/2138274246044372995",
+      "author": "realpython",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/realpython/status/2138274246044372995"
+      ],
+      "fetched_at": "2026-12-30T14:04:40.691641+00:00",
+      "path": "articles/2026-12-30-realpython-ui-tars-pulumi-mcp-http.md",
+      "purposes": [
+        "mcp-server",
+        "web-ui",
+        "security"
       ]
     },
     {
@@ -133484,6 +133663,28 @@
       ]
     },
     {
+      "name": "『罗曼蒂克消亡史』の公開版と国際版の上映時間比較",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2138169464659345531",
+      "author": "bkdgiffug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2138169464659345531"
+      ],
+      "fetched_at": "2026-12-30T13:47:26.326991+00:00",
+      "path": "articles/2026-12-30-bkdgiffug-134b54f9.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方",
       "genre": "article",
       "url": "https://x.com/i/article/2109537400099930112",
@@ -137131,6 +137332,28 @@
       ]
     },
     {
+      "name": "ロボット学習で実演収集と仮想試行を比べる視点",
+      "genre": "article",
+      "url": "https://x.com/ner0__chan/status/2138163520177099144",
+      "author": "ner0__chan",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ner0__chan/status/2138163520177099144"
+      ],
+      "fetched_at": "2026-12-30T13:49:42.679399+00:00",
+      "path": "articles/2026-12-30-ner0__chan-872b612c.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順",
       "genre": "article",
       "url": "https://zenn.dev/exapolicy/articles/4adcf0bf86130e",
@@ -138791,6 +139014,28 @@
       "path": "articles/2026-11-26-mapte_fireball-lora.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "動画を複数のSNSへ一括投稿するツールの活用検討",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2138167199437058352",
+      "author": "ruyi3699",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2138167199437058352"
+      ],
+      "fetched_at": "2026-12-30T13:48:41.405363+00:00",
+      "path": "articles/2026-12-30-ruyi3699-sns.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -144136,6 +144381,28 @@
       "path": "articles/2026-11-26-sep_is_heim-comfyui.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "画像拡大モデルの処理時間とタイル処理対応",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2125812509521424440",
+      "author": "mapte_fireball",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125812509521424440"
+      ],
+      "fetched_at": "2026-12-30T13:57:35.207292+00:00",
+      "path": "articles/2026-11-26-mapte_fireball-122890d8.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -233487,6 +233754,34 @@
       ]
     },
     {
+      "name": "Kandinsky ImageSR 2.0",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "license": "mit",
+      "downloads": 17743,
+      "likes": 1502,
+      "created": "2026-11-24",
+      "updated": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の2.78秒・7.80秒・37.5秒は、現行モデルカードの計測値と一致しない。公式カードでは1024²入力の×2が2.86秒、×4が7.96秒、2048²入力から8192²へのコンパイル済みBF16実行が単一H100で19.56秒とされる。投稿値の条件・版は確認できないため、投稿値を掲載根拠として扱わない。モデルカードの速度は作者公表値で独立再測定ではない。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125812509521424440"
+      ],
+      "fetched_at": "2026-12-30T14:00:00+00:00",
+      "path": "models/image-gen/kandinskylab-kandinsky-imagesr-2.0.md",
+      "summary": "画像の原寸強化（×1）および×2・×4の超解像に対応するDiffusersモデル。公式資料は、BF16 transformerに事前計算済みのzero-text conditioningと26 timestep分のvisual modulationを含むと説明している。H100 80GBでの作者公表計測は、1024×1",
+      "purposes": [
+        "image-gen",
+        "model-design"
+      ]
+    },
+    {
       "name": "Kandinsky ImageSR 2.0 Flash",
       "genre": "image-gen",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-Flash",
@@ -248852,6 +249147,30 @@
       ]
     },
     {
+      "name": "AirMore AI",
+      "genre": "link-service",
+      "url": "https://airmore.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページでは毎日5クレジットの無料枠を掲載。クレジット購入は100 creditsがUS$9.90（ページ表示、割引前価格US$39.99）、1000がUS$29.99、3000がUS$65.99。個別ツールの消費量・無料利用条件は異なる。",
+      "signup_required": "ツールにより異なる。公式のツール一覧は無料利用が可能なツールもある一方、一部タスクはログインまたはクレジットが必要と記載。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料枠はツールごとに異なり、一部機能ではログインやクレジットが必要。トップページでは各ツールの個別利用条件までは確定できない。",
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Shyan0p/status/2125802308382691417"
+      ],
+      "fetched_at": "2026-12-30T13:43:53Z",
+      "path": "links/link-service/airmore.ai-airmore-ai.md",
+      "summary": "ブラウザー上で動画・音声・画像・文書などを処理するオンラインツール群。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AlternativeTo",
       "genre": "link-service",
       "url": "https://alternativeto.net/",
@@ -250730,6 +251049,28 @@
       ]
     },
     {
+      "name": "Leonardo.Ai",
+      "genre": "link-service",
+      "url": "https://leonardo.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページではFreeが$0/月、Fast Tokens 150/日。Essentialは$12/月から。有料プランは月額・年額で異なる。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Shyan0p/status/2125802308382691417"
+      ],
+      "fetched_at": "2026-12-30T13:48:38Z",
+      "path": "links/link-service/leonardo.ai-leonardo.ai.md",
+      "summary": "画像生成を中心に、動画やデザインなどの生成機能を提供するAIプラットフォーム。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Locally Uncensored",
       "genre": "link-service",
       "url": "https://locallyuncensored.com/",
@@ -252481,6 +252822,28 @@
       "summary": "音声のクローン作成、音声合成、文字起こし、複数話者の音声コンテンツ制作を行うデスクトップアプリ。公式サイトによるとローカルで動作する。",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Webflow",
+      "genre": "link-service",
+      "url": "https://webflow.com/",
+      "pricing": "freemium",
+      "pricing_detail": "無料Starter Workspace/Siteプランあり。有料SiteプランはBasicが年払いで月額15 USD、Premiumが年払いで月額25 USD。プラン・追加機能により別料金。価格はUSD、税別。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Shyan0p/status/2125802308382691417"
+      ],
+      "fetched_at": "2026-12-30T00:00:00Z",
+      "path": "links/link-service/webflow.com-webflow.md",
+      "summary": "Webサイトをデザイン、構築、公開するためのプラットフォーム。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -273912,6 +274275,41 @@
       ]
     },
     {
+      "name": "Infernix",
+      "genre": "model-serving",
+      "url": "https://github.com/Wallawalla47/Infernix",
+      "repo": "Wallawalla47/Infernix",
+      "license": "Apache-2.0",
+      "stars": 388,
+      "language": "C++",
+      "created": "2026-10-08",
+      "updated": "2026-12-30",
+      "forks": 53,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 148020,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマーク値は作者による報告で、独立した実測ではありません。README自身もAI生成部分を含み、完全性や正確性を保証しないと明記しています。実用・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138173496706392297"
+      ],
+      "fetched_at": "2026-12-30T13:53:10.868806+00:00",
+      "path": "entries/model-serving/wallawalla47-infernix.md",
+      "summary": "READMEでは、単一のNVIDIA RTX 5090上でエージェント向けワークロードを実行するC++/CUDA推論エンジンと説明されています。モデルをローカルで実行し、OpenAI互換・Anthropic互換のAPIを提供するとしています。",
+      "purposes": [
+        "model-serving",
+        "agent"
+      ]
+    },
+    {
       "name": "basal",
       "genre": "model-serving",
       "url": "https://github.com/rkinas/basal",
@@ -288736,6 +289134,35 @@
       "fetched_at": "2026-12-26T13:02:12.968505+00:00",
       "path": "models/model-serving/devparker-qwen4-35b-a3b-mtp-q4-tables-gguf.md",
       "summary": "Qwen4-35B-A3B系チェックポイント向けの投機的生成用ドラフトGGUF。ページには、元のQwen4-35B-A3B UD-IQ4_XS、Heretic SMX4_L、Unbound v1.3 Q4_K_Mとの組み合わせが記載されている。対象モデル本体は別途必要。",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B NVIDIA NVFP4 for Infernix",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/wallawalla47/Qwen4-35B-A3B-NVIDIA-NVFP4-Infernix",
+      "model": "wallawalla47/Qwen4-35B-A3B-NVIDIA-NVFP4-Infernix",
+      "license": "apache-2.0",
+      "downloads": 87,
+      "likes": 1,
+      "created": "2026-12-15",
+      "updated": "2026-12-21",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードが、成果物・変換レシピ・エンジン・カード本文の多くはAI生成であり、不完全または不正確な可能性があると明記。 モデルカードは成果物、変換レシピ、実行エンジン、カード本文の大部分がAI生成で、完全または正確とは限らないと作者が明記。速度・品質値はカード記載の作者測定で、独立検証は未確認。モデルカードの確認時点はInfernix mainのcommit 755e91aa7（2026-12-15）。カードは同版で動作確認したと記す一方、Linuxでは当該モデルを実行していない。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138173496706392297"
+      ],
+      "fetched_at": "2026-12-30T13:51:05.015077+00:00",
+      "path": "models/model-serving/wallawalla47-qwen4-35b-a3b-nvidia-nvfp4-infernix.md",
+      "summary": "Qwen4-35B-A3BのNVIDIA NVFP4量子化をInfernix向けに格納したモデル。カードによると、単一の.infernixファイルにテキストモデル、MTPとDFlash2のドラフター、vision tower、proposal headなどを収録。画像・動画入力には--visionを指定する。カード記載",
       "purposes": [
         "model-serving",
         "language"
