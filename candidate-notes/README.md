@@ -77,6 +77,12 @@
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2137908080222638229)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138138079164797164)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138134328504905811)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138096588023353362)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970866965369088)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970843313668456)
@@ -263,6 +269,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: opensourcelab9 の投稿](https://x.com/opensourcelab9/status/2125756529987211572)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2138119176653082974)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: nft_cheff の投稿](https://x.com/nft_cheff/status/2137948327224246379)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2125760045954810050)
@@ -667,6 +675,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2138008822967116119)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2125816332587569375)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/VaneAILab/status/2125524965894332419>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2125802978699252124)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
