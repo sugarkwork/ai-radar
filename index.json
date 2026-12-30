@@ -1,5 +1,5 @@
 {
-  "count": 14917,
+  "count": 14938,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18805,6 +18805,40 @@
       ]
     },
     {
+      "name": "LiAg",
+      "genre": "3d-motion",
+      "url": "https://github.com/realJustinLee/LiAg",
+      "repo": "realJustinLee/LiAg",
+      "license": "MIT",
+      "stars": 134,
+      "language": "JavaScript",
+      "created": "2019-05-14",
+      "updated": "2026-11-13",
+      "forks": 27,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 78519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125869670955729366"
+      ],
+      "fetched_at": "2026-12-30T17:00:56.736999+00:00",
+      "path": "entries/3d-motion/realjustinlee-liag.md",
+      "summary": "React.jsとWebGLで実装された3Dアバターモデリングソフトウェア。Web上でアバターのモデリングとレンダリングを行い、3Dプリントに利用できるSTLファイルとして書き出せる。READMEにはComponent SelectorとPose Editorの画面例が掲載されている。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Patinel Shader",
       "genre": "3d-motion",
       "url": "https://github.com/egenbearo1986/patinel-shader",
@@ -29610,6 +29644,41 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Film River",
+      "genre": "3d-motion",
+      "url": "https://github.com/jackspiluttini/film-river",
+      "repo": "jackspiluttini/film-river",
+      "license": "MIT",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 22688,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・動作例は作者による報告で、独立検証されていない。作者自身がラフな部分が残ると記載している。MITライセンスはスクリプトとスキルが対象で、映像作品は対象外。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138242369170591744"
+      ],
+      "fetched_at": "2026-12-30T16:55:14.606922+00:00",
+      "path": "entries/3d-motion/jackspiluttini-film-river.md",
+      "summary": "Claude Codeで使うスキルとスクリプトを提供し、地面上を流れる川、泡、飛沫、動く物体の周囲の細かい水をシミュレーションして、Blenderで水面などをレンダリングする。README記載の用途は、地面上を流れる水と水中の移動物体。外洋、コップの水、高い滝向けではない。",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
@@ -71715,6 +71784,28 @@
       ]
     },
     {
+      "name": "10Eros-Max Learnedモデルの推論時間・容量比較",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2125867760345645394",
+      "author": "sep_is_heim",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2125867760345645394"
+      ],
+      "fetched_at": "2026-12-30T16:59:13.710178+00:00",
+      "path": "articles/2026-11-26-sep_is_heim-10eros-max-learned.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料",
       "genre": "article",
       "url": "https://panding.info/fx/market-2026-11-23/",
@@ -71797,6 +71888,29 @@
       "path": "articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "16GB VRAM環境向けローカルLLM推論エンジンの性能主張",
+      "genre": "article",
+      "url": "https://x.com/crazyMLguy/status/2138141354282914128",
+      "author": "crazyMLguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138141354282914128"
+      ],
+      "fetched_at": "2026-12-30T16:54:41.333432+00:00",
+      "path": "articles/2026-12-30-crazymlguy-16gb-vram-llm.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -76597,6 +76711,29 @@
       "path": "articles/2026-11-09-author-ai.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AI動画制作向けSkillの機能と活用案",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2138095477014880420",
+      "author": "0xGky",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xGky/status/2138095477014880420"
+      ],
+      "fetched_at": "2026-12-30T17:19:16.707436+00:00",
+      "path": "articles/2026-12-30-0xgky-ai-skill.md",
+      "purposes": [
+        "video-gen",
+        "coding-agent"
       ]
     },
     {
@@ -86701,6 +86838,28 @@
       "purposes": [
         "coding-agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Claude Codeで未発売PCゲームの起動を支援したという投稿",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2125866342548992240",
+      "author": "RealMarvelX",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125866342548992240"
+      ],
+      "fetched_at": "2026-12-30T16:54:00.111277+00:00",
+      "path": "articles/2026-11-26-realmarvelx-claude-code-pc.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -100669,6 +100828,28 @@
       ]
     },
     {
+      "name": "Home AssistantでCPU動作するローカル音声合成を検討する",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138096744810348669",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138096744810348669"
+      ],
+      "fetched_at": "2026-12-30T16:59:02.408143+00:00",
+      "path": "articles/2026-12-30-ai_hakase-home-assistant-cpu.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Hossein Amini：Screenwriters’ Lecture",
       "genre": "article",
       "url": "https://www.bafta.org/stories/hossein-amini-screenwriters-lecture/",
@@ -113089,6 +113270,28 @@
       ]
     },
     {
+      "name": "NVIDIA GPUの無効化コア復帰を試す際の性能検討",
+      "genre": "article",
+      "url": "https://x.com/crazyMLguy/status/2138131713876439298",
+      "author": "crazyMLguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138131713876439298"
+      ],
+      "fetched_at": "2026-12-30T16:55:08.713002+00:00",
+      "path": "articles/2026-12-30-crazymlguy-nvidia-gpu.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "NVIDIA PRQの低ビット重み形式とllama.cpp対応を調べた投稿",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytkuxg/nvidia_is_adding_1_to_35_bit_weight_formats_to/",
@@ -113107,6 +113310,30 @@
       "path": "articles/2026-12-25-author-nvidia-prq-llama.cpp.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "NVIDIA RTX Kitの描画SDKを場面別に評価する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138092722976100435",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138092722976100435"
+      ],
+      "fetched_at": "2026-12-30T17:16:10.936854+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-nvidia-rtx-kit-sdk.md",
+      "purposes": [
+        "development",
+        "graphics",
+        "assets"
       ]
     },
     {
@@ -120500,6 +120727,28 @@
       "purposes": [
         "coding-agent",
         "animation"
+      ]
+    },
+    {
+      "name": "Remotion系スキルの成果物と依存関係を比較し、短尺動画で試す",
+      "genre": "article",
+      "url": "https://x.com/Haosen9527/status/2125867746739282363",
+      "author": "Haosen9527",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Haosen9527/status/2125867746739282363"
+      ],
+      "fetched_at": "2026-12-30T17:05:46.620334+00:00",
+      "path": "articles/2026-11-26-haosen9527-remotion.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -127971,6 +128220,28 @@
       ]
     },
     {
+      "name": "TotalSegmentatorの肋骨番号誤認と検知法の偽警告を踏まえた評価",
+      "genre": "article",
+      "url": "https://x.com/tokufxug/status/2138095200232968271",
+      "author": "tokufxug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tokufxug/status/2138095200232968271"
+      ],
+      "fetched_at": "2026-12-30T17:00:12.013048+00:00",
+      "path": "articles/2026-12-30-tokufxug-totalsegmentator.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Towards Foundation Decision Models: Drex",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.07854",
@@ -131043,6 +131314,28 @@
       "path": "articles/2026-09-17-author-wevisdoc-from-coverage-to-capability-for-robust-end-to-end-document-parsing.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "WebGPUで顔の表情・体温感・加齢を表現する技術の検討例",
+      "genre": "article",
+      "url": "https://x.com/hiwise_aigc/status/2138107833358934473",
+      "author": "hiwise_aigc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2138107833358934473"
+      ],
+      "fetched_at": "2026-12-30T16:58:07.237497+00:00",
+      "path": "articles/2026-12-30-hiwise_aigc-webgpu.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -140857,6 +141150,28 @@
       ]
     },
     {
+      "name": "光の遅れを影や水面に分けて表現する3D映像の制作発想",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138297930021052680",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138297930021052680"
+      ],
+      "fetched_at": "2026-12-30T17:10:24.431512+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "免费 GPU 算力资源汇总：魔搭、Kaggle 与 Google Colab",
       "genre": "article",
       "url": "https://x.com/mingzi206/status/2122241968839561432",
@@ -141609,6 +141924,30 @@
       "purposes": [
         "tts-audio",
         "agent"
+      ]
+    },
+    {
+      "name": "動的な人体表現の検討に使う3Dポーズ参考ツール",
+      "genre": "article",
+      "url": "https://x.com/hiwise_aigc/status/2138122672035037275",
+      "author": "hiwise_aigc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2138122672035037275"
+      ],
+      "fetched_at": "2026-12-30T16:57:21.527236+00:00",
+      "path": "articles/2026-12-30-hiwise_aigc-3d.md",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -142547,6 +142886,29 @@
       "path": "articles/2026-12-29-stretchcloud-gpu.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "大規模AI学習向けMoore Threads MTT C256スーパーノードの性能主張",
+      "genre": "article",
+      "url": "https://x.com/crazyMLguy/status/2138160213786279994",
+      "author": "crazyMLguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138160213786279994"
+      ],
+      "fetched_at": "2026-12-30T16:53:56.643740+00:00",
+      "path": "articles/2026-12-30-crazymlguy-ai-moore-threads-mtt-c256.md",
+      "purposes": [
+        "training",
+        "hardware"
       ]
     },
     {
@@ -146962,6 +147324,29 @@
       ]
     },
     {
+      "name": "画像・動画プロンプト集を組み合わせたAI動画制作の発想法",
+      "genre": "article",
+      "url": "https://x.com/CY160909/status/2138217537431130376",
+      "author": "CY160909",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2138217537431130376"
+      ],
+      "fetched_at": "2026-12-30T17:16:02.040509+00:00",
+      "path": "articles/2026-12-30-cy160909-ai.md",
+      "purposes": [
+        "video-gen",
+        "prompting"
+      ]
+    },
+    {
       "name": "画像・動画生成サービスの無料枠と商用利用条件を検討する",
       "genre": "article",
       "url": "https://x.com/Amaoamiao/status/2138107823229989136",
@@ -147859,6 +148244,28 @@
       ]
     },
     {
+      "name": "自回帰モデルによる基地局物理層の干渉抑制と無線資源活用の提案",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125867336762876166",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125867336762876166"
+      ],
+      "fetched_at": "2026-12-30T16:55:06.207573+00:00",
+      "path": "articles/2026-11-26-nft_chen-7201afa4.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "自媒体创作不完全指南：如何打造数字人 IP「新手极度友好」",
       "genre": "article",
       "url": "https://x.com/i/article/2122998221798522880",
@@ -148138,6 +148545,27 @@
       ]
     },
     {
+      "name": "華為OSCARの無線スペクトル効率・エネルギー効率に関する解説",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/032/532.htm",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スペクトル効率約30%向上、エネルギー効率約40%向上などは記事がCounterpointまたは華為の説明として伝える主張。記事内の試験は制御された干渉シナリオであり、全網での平均効果や実負荷時の省エネ効果は未確定と記事自身が記載している。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125867342022447292"
+      ],
+      "fetched_at": "2026-12-30T17:03:57.346003+00:00",
+      "path": "articles/2026-11-26-author-oscar.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "蒸気機関車の3Dシーンを4つのAIワークフローで比較",
       "genre": "article",
       "url": "https://x.com/Lummox_eth/status/2119364713930690712",
@@ -148310,6 +148738,28 @@
       "path": "articles/2026-12-30-thewallstlogic-ai-stratum.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "複数AIモデルの料金比較と用途別選定の考え方",
+      "genre": "article",
+      "url": "https://x.com/iameddycryp/status/2138164311927210344",
+      "author": "iameddycryp",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/iameddycryp/status/2138164311927210344"
+      ],
+      "fetched_at": "2026-12-30T17:21:32.728581+00:00",
+      "path": "articles/2026-12-30-iameddycryp-ai.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -405078,6 +405528,43 @@
       ]
     },
     {
+      "name": "Agent Demos",
+      "genre": "prompt-design",
+      "url": "https://github.com/millZach/agent-demos",
+      "repo": "millZach/agent-demos",
+      "license": "MIT",
+      "stars": 58,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-30",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3146720,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文は途中で切れているため、個別プロンプトの内容、実行手順、依存関係、実行条件は確認できない。READMEの説明はリポジトリ作者による記述で、作例の品質や再現性を独立に検証したものではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138297991769604153"
+      ],
+      "fetched_at": "2026-12-30T17:03:22.417336+00:00",
+      "path": "entries/prompt-design/millzach-agent-demos.md",
+      "summary": "READMEによると、公開プロンプト、agent-skill集、モデルの比較用ショーケースを提供する。掲載例にはBlender作品、3Dシーン、レンダー、コーディング作例などがある。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "natural-slides",
       "genre": "prompt-design",
       "url": "https://github.com/yoshitakagiii/natural-slides",
@@ -421209,6 +421696,40 @@
       "fetched_at": "2026-12-29T13:42:26.608437+00:00",
       "path": "entries/tts-audio/gouthamganeshm-live-dub.md",
       "summary": "Chromeのタブで再生する動画の音声を処理し、元の音楽や効果音を残しながら音声を吹き替えることを目指す拡張機能。READMEによると再生は約1分遅れ、早口では音声が急いだり再生が一時停止したりする場合がある。コピー保護された動画は通常録音できない。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "NeuTTS for Home Assistant",
+      "genre": "tts-audio",
+      "url": "https://github.com/al-faheem/ha-neutts",
+      "repo": "al-faheem/ha-neutts",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 60,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138096746190262437"
+      ],
+      "fetched_at": "2026-12-30T17:08:35.756711+00:00",
+      "path": "entries/tts-audio/al-faheem-ha-neutts.md",
+      "summary": "Home Assistant Assist向けに、NeuTTS Mini 1をWyomingサーバーとして動かすローカル音声合成アドオン。READMEはストリーミング再生、テキスト表記どおりの数字・日付等の読み上げ、録音からの音声作成機能を説明している。これらはREADMEの説明であり、独立した実測結果ではない。",
       "purposes": [
         "tts-audio"
       ]
