@@ -17,6 +17,8 @@
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2138095298698453289)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2125897472476324017)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138074071837589654)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2138257657870049383)
@@ -56,6 +58,8 @@
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2138108579978826217)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2138334675869286766)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: gold0_fx の投稿](https://x.com/gold0_fx/status/2125876593952174427)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2125862934773641556)
@@ -63,6 +67,9 @@
 - [X: cnet_japan の投稿](https://x.com/cnet_japan/status/2125868311216840958)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2138108563826573371)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2138335789209494006)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2125860786329563360)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。
