@@ -1,5 +1,5 @@
 {
-  "count": 15058,
+  "count": 15073,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -83500,6 +83500,30 @@
       ]
     },
     {
+      "name": "BlenderとAIでゲーム用アセットを制作し、グレーボックスからレベル化する案",
+      "genre": "article",
+      "url": "https://x.com/LRynski/status/2125901385317105929",
+      "author": "LRynski",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/LRynski/status/2125901385317105929"
+      ],
+      "fetched_at": "2026-12-30T20:59:38.824534+00:00",
+      "path": "articles/2026-11-26-lrynski-blender-ai.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
+      ]
+    },
+    {
       "name": "BlenderとNano Banana 3で複数視点からキャラクターにテクスチャを投影する手順",
       "genre": "article",
       "url": "https://x.com/danikkk_wqs/status/2132375819536228455",
@@ -91983,6 +92007,28 @@
       ]
     },
     {
+      "name": "DeFiの複数操作をまとめるDSProxyの用途と権限確認",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125897350883266744",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125897350883266744"
+      ],
+      "fetched_at": "2026-12-30T20:52:02.607773+00:00",
+      "path": "articles/2026-11-26-joejossy_12-defi-dsproxy.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DeNA AI Link「管理職のための『自分の分身AI』構築ワークショップ」追加開催告知",
       "genre": "article",
       "url": "https://dena-ailink.com/news/20260914",
@@ -97985,6 +98031,28 @@
       ]
     },
     {
+      "name": "Gaussian Splattingの複数視点を保つテキスト編集",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2137994562237002080",
+      "author": "cutetoxicguy",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137994562237002080"
+      ],
+      "fetched_at": "2026-12-30T20:32:20.332014+00:00",
+      "path": "articles/2026-12-29-cutetoxicguy-gaussian-splatting.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円",
       "genre": "article",
       "url": "https://automaton-media.com/articles/newsjp/20261217-485548/",
@@ -99125,6 +99193,28 @@
       "path": "articles/2026-11-15-author-glyphatlas-disentangling-stroke-detail-from-layout-for-scene-text-synthesis.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "Godotでオープンワールド制作を試すための技術候補",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2125896092982051112",
+      "author": "RoundtableSpace",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125896092982051112"
+      ],
+      "fetched_at": "2026-12-30T20:45:49.517794+00:00",
+      "path": "articles/2026-11-26-roundtablespace-godot.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -125307,6 +125397,27 @@
       ]
     },
     {
+      "name": "Sketch2Scene: Automatic Generation of Interactive 3D Game Scenes from User's Casual Sketches",
+      "genre": "article",
+      "url": "https://xrvisionlabs.github.io/Sketch2Scene/",
+      "published": "2024-08-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果は著者らのプロジェクトページ上の説明。実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137987019456561419"
+      ],
+      "fetched_at": "2026-12-30T20:40:19.615033+00:00",
+      "path": "articles/2024-08-08-author-sketch2scene-automatic-generation-of-interactive-3d-game-scenes-from-user-s-casu.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Skill Engineering + Hooks: Why Claude Ignores Your CLAUDE.md and the Fix It Can't Skip",
       "genre": "article",
       "url": "https://x.com/i/article/2126345494188171264",
@@ -129751,6 +129862,28 @@
       ]
     },
     {
+      "name": "TinyASRによる音声の端末内文字起こしの活用案",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2137991700819931233",
+      "author": "NFT_Chen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137991700819931233"
+      ],
+      "fetched_at": "2026-12-30T20:35:10.422869+00:00",
+      "path": "articles/2026-12-29-nft_chen-tinyasr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Token Passを使ったオープンウェイトモデルの利用料金検討",
       "genre": "article",
       "url": "https://x.com/Ethanviann/status/2138082984125440454",
@@ -132648,6 +132781,28 @@
       "path": "articles/2026-08-05-author-winklink-a-decentralized-data-service-network-on-tron.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "WINkLinkの価格フィードを組み込む際の確認観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894906342248482",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894906342248482"
+      ],
+      "fetched_at": "2026-12-30T20:36:51.532913+00:00",
+      "path": "articles/2026-11-26-joejossy_12-winklink.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -142847,6 +143002,28 @@
       ]
     },
     {
+      "name": "低ボラティリティ時の為替自動売買を配信で検証する",
+      "genre": "article",
+      "url": "https://x.com/YURISIMIKASA/status/2125895264036941996",
+      "author": "YURISIMIKASA",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/YURISIMIKASA/status/2125895264036941996"
+      ],
+      "fetched_at": "2026-12-30T20:42:06.747398+00:00",
+      "path": "articles/2026-11-26-yurisimikasa-766630dd.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "低価格API中継のリスクとモデル振り分けの検討",
       "genre": "article",
       "url": "https://x.com/TomaSkyviyr/status/2138086906441433453",
@@ -142944,6 +143121,28 @@
       ],
       "fetched_at": "2026-12-02T17:38:02.907655+00:00",
       "path": "articles/2026-11-27-author-com-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "価格フィードの小数桁移行と変更履歴を管理するための提案",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894775840575769",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894775840575769"
+      ],
+      "fetched_at": "2026-12-30T20:31:13.515724+00:00",
+      "path": "articles/2026-11-26-joejossy_12-3ca96bab.md",
       "purposes": [
         "unclassified"
       ]
@@ -147521,6 +147720,29 @@
       ]
     },
     {
+      "name": "業種分散と複数指標でAI関連株の下落を抑える投資戦略の事例",
+      "genre": "article",
+      "url": "https://x.com/quantX02ge/status/2125896941150286084",
+      "author": "quantX02ge",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/quantX02ge/status/2125896941150286084"
+      ],
+      "fetched_at": "2026-12-30T20:50:36.419674+00:00",
+      "path": "articles/2026-11-26-quantx02ge-ai.md",
+      "purposes": [
+        "finance-quant",
+        "ops"
+      ]
+    },
+    {
       "name": "楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AI駆動のECサイトへ｜AIに対応したKurage Vibe-CartでX-Directの全業務をAIで回す",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-kudo-ec-x-direct-kurage-vibe-cart.html",
@@ -147975,6 +148197,28 @@
       ],
       "fetched_at": "2026-12-30T07:13:01.235452+00:00",
       "path": "articles/2026-12-30-author-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "清算の仕組みを預け手の視点から読む",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125900371297996957",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125900371297996957"
+      ],
+      "fetched_at": "2026-12-30T20:56:34.222088+00:00",
+      "path": "articles/2026-11-26-joejossy_12-301e36d6.md",
       "purposes": [
         "unclassified"
       ]
@@ -149819,6 +150063,28 @@
       ],
       "fetched_at": "2026-12-21T22:08:35.763177+00:00",
       "path": "articles/2026-11-16-author-q3-308-ai-94.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "短い英語ストーリーで聴解と語彙を学ぶ",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2137992297149301163",
+      "author": "Manorgw",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2137992297149301163"
+      ],
+      "fetched_at": "2026-12-30T20:34:18.422664+00:00",
+      "path": "articles/2026-12-29-manorgw-1be1c029.md",
       "purposes": [
         "unclassified"
       ]
@@ -233835,6 +234101,40 @@
       ]
     },
     {
+      "name": "Scumble",
+      "genre": "image-gen",
+      "url": "https://github.com/scumble-app/scumble",
+      "repo": "scumble-app/scumble",
+      "license": "MIT",
+      "stars": 203,
+      "language": "JavaScript",
+      "created": "2026-09-07",
+      "updated": "2026-12-18",
+      "forks": 19,
+      "open_issues": 6,
+      "commits_30d": 96,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 74421,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプロジェクトを若い（0.1.x）と説明し、一部環境について作者自身が未実行と記載。作者による機能説明であり、独立した実機検証結果ではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125899874222707140"
+      ],
+      "fetched_at": "2026-12-30T20:54:22.339761+00:00",
+      "path": "entries/image-gen/scumble-app-scumble.md",
+      "summary": "画像の一部を選択するかキャンバス上にボックスを描き、指示文を付けて生成・編集を実行すると、結果を個別レイヤーとして配置する画像編集アプリ。READMEによると、レイヤーの色合わせ、マスク、消去、ブレンドモード、フィルター、テキスト追加に対応し、PSDはレイヤーとマスクを保ったまま書き出し・再読込でき、OpenRaste",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "PixelMatte",
       "genre": "image-gen",
       "url": "https://github.com/White-YC/pixelmatte",
@@ -246236,6 +246536,43 @@
         "assets",
         "security",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "電子部品 3Dライブラリ",
+      "genre": "link-asset",
+      "url": "https://github.com/sin1n24/electronic-parts-3d",
+      "repo": "sin1n24/electronic-parts-3d",
+      "license": "unknown",
+      "stars": 206,
+      "language": "HTML",
+      "created": "2026-12-27",
+      "updated": "2026-12-30",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 385481,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、ほとんどの部品モデルは実物との照合・測定が未完了とされている。基板・ケース・治具の設計前に、使用する部品の実寸確認が必要。フォルダごとにライセンスが異なるため、利用対象の条件を確認すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2137987015782113791"
+      ],
+      "fetched_at": "2026-12-30T20:43:57.910407+00:00",
+      "path": "entries/link-asset/sin1n24-electronic-parts-3d.md",
+      "summary": "電子部品・基板など514種の3Dデータを配布。README記載の内訳は、公開データシート等から作成した部品252種、M5Stack 64種、Adafruit 70種、Waveshare 20種、Espressif 35種、Arduino 30種、KiCad公式ライブラリ由来33種、LILYGO 2種、SO-ARM100",
+      "purposes": [
+        "assets",
+        "3d-motion",
+        "development",
+        "hardware"
       ]
     },
     {
@@ -421893,6 +422230,41 @@
       "purposes": [
         "tts-audio",
         "video-gen"
+      ]
+    },
+    {
+      "name": "Woosh",
+      "genre": "tts-audio",
+      "url": "https://github.com/SonyResearch/Woosh",
+      "repo": "SonyResearch/Woosh",
+      "license": "Apache-2.0",
+      "stars": 428,
+      "language": "Python",
+      "created": "2025-11-25",
+      "updated": "2026-09-11",
+      "forks": 28,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 501173,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はWoosh-DFlowを蒸留版として説明しているが、添付READMEではその説明を確認できない。コードの大部分はMIT、Woosh-VFlow／Woosh-DVFlowのコードはApache-2.0、公開重みはCC-BY-NCとREADMEに記載されており、リポジトリ全体のライセンス表示Apache-2.0とは対象が異なる。重みの利用条件を確認する際は個別の条件を参照。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137979462566158843"
+      ],
+      "fetched_at": "2026-12-30T20:43:52.231694+00:00",
+      "path": "entries/tts-audio/sonyresearch-woosh.md",
+      "summary": "公式READMEによると、Woosh-AEは音声の潜在表現のエンコード／デコード、Woosh-CLAPはテキストと音声の整合モデル、Woosh-Flow／Woosh-DFlowはテキスト条件付きまたは無条件の音声生成、Woosh-VFlowは任意のテキストプロンプトを加えられる動画からの音声生成に対応する。テストスクリ",
+      "purposes": [
+        "tts-audio",
+        "media"
       ]
     },
     {
