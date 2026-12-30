@@ -1,5 +1,5 @@
 {
-  "count": 14642,
+  "count": 14650,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -99446,6 +99446,28 @@
       ]
     },
     {
+      "name": "How the memory for a million tokens shrank 150,000 times",
+      "genre": "article",
+      "url": "https://three.dev/blog/how-the-memory-for-a-million-tokens-shrank",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が示す各モデルのKVキャッシュ容量や品質影響について、独立した実機測定・検証は確認していない。記事の数値・評価は著者の説明として読むこと。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125805246991499732"
+      ],
+      "fetched_at": "2026-12-30T11:03:43.230855+00:00",
+      "path": "articles/2026-11-24-author-how-the-memory-for-a-million-tokens-shrank-150-000-times.md",
+      "purposes": [
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "How to Build a Second Brain That Viktor Maintains for You (Setup and Prompts)",
       "genre": "article",
       "url": "https://x.com/i/article/2130964332259213312",
@@ -132266,6 +132288,27 @@
       ]
     },
     {
+      "name": "〖2026年総集編〗全51本・258万字を丸ごと振り返る。今の悩みに合う記事とSkillsが3秒で見つかる「AI活用ナビ」を無料配布します",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/e84bd5ba33a9ede5",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文URLは取得できず、ナビの内容・利用条件や記事中の詳しい説明は確認できていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138077712229290314"
+      ],
+      "fetched_at": "2026-12-30T11:11:29.027005+00:00",
+      "path": "articles/2026-12-30-author-2026-51-258-skills-3-ai.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "〖AI副業・全手順〗コードも絵もClaudeに丸投げして、10日でLINEスタンプとゲームを公開した話",
       "genre": "article",
       "url": "https://note.com/showhero0908/n/nf68b18d64821",
@@ -134460,6 +134503,28 @@
       "purposes": [
         "model-design",
         "model-serving"
+      ]
+    },
+    {
+      "name": "テーマ入力で楽しむティア表づくり",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138085211326013567",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138085211326013567"
+      ],
+      "fetched_at": "2026-12-30T10:54:47.909542+00:00",
+      "path": "articles/2026-12-30-tetumemo-4044a846.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -138354,6 +138419,28 @@
       ]
     },
     {
+      "name": "大規模言語モデルのKVキャッシュ要件とメモリ削減技術を調べる視点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125805246991499732",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125805246991499732"
+      ],
+      "fetched_at": "2026-12-30T11:06:06.315803+00:00",
+      "path": "articles/2026-11-26-ai_hakase-kv.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化",
       "genre": "article",
       "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
@@ -139509,6 +139596,29 @@
         "video-gen",
         "agent",
         "media"
+      ]
+    },
+    {
+      "name": "投稿者が紹介したOpus 5.6の疑似ベンチマーク比較",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125820756731072562",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125820756731072562"
+      ],
+      "fetched_at": "2026-12-30T10:45:00.415624+00:00",
+      "path": "articles/2026-11-26-nft_chen-opus-5.6.md",
+      "purposes": [
+        "eval",
+        "assistant"
       ]
     },
     {
@@ -143441,6 +143551,28 @@
       ]
     },
     {
+      "name": "衛星観測と推定を組み合わせたブラウザ雲表現の検討",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138094400794509552",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138094400794509552"
+      ],
+      "fetched_at": "2026-12-30T10:52:45.942785+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-ec6b13b1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统",
       "genre": "article",
       "url": "https://x.com/i/article/2121892496200343552",
@@ -143592,6 +143724,28 @@
       "path": "articles/2026-12-30-xsmryze-claude-code.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "複数写真から人物の一貫性を保った3Dヘッドを生成する研究案",
+      "genre": "article",
+      "url": "https://x.com/Machinedelusion/status/2125795931916476485",
+      "author": "Machinedelusion",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2125795931916476485"
+      ],
+      "fetched_at": "2026-12-30T10:48:37.708180+00:00",
+      "path": "articles/2026-11-26-machinedelusion-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -143788,6 +143942,28 @@
       ],
       "fetched_at": "2026-12-30T09:55:50.242993+00:00",
       "path": "articles/2026-12-30-tetumemo-skills-ai-817ff4d7c038a00c.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "記事やSkillsを悩み別に探すAI活用ナビ",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138077712229290314",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138077712229290314"
+      ],
+      "fetched_at": "2026-12-30T11:14:36.920967+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai-a8713d79ca511a0b.md",
       "purposes": [
         "unclassified"
       ]
