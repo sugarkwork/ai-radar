@@ -294,6 +294,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sept_investor の投稿](https://x.com/sept_investor/status/2137843906008252511)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2138173091490754868)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2138103411841343779)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -363,6 +365,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: lingdujiemi の投稿](https://x.com/lingdujiemi/status/2138064464444526595)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2125835015284285929)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: keyring_media の投稿](https://x.com/keyring_media/status/2138064446396469443)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: keishivmusic の投稿](https://x.com/keishivmusic/status/2125818824830370287)
@@ -517,6 +521,8 @@
 - [X: ax_accomplir の投稿](https://x.com/ax_accomplir/status/2138148365934227683)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ax_accomplir の投稿](https://x.com/ax_accomplir/status/2138128267232129384)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2138185253453984178)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2137933366750265619)
   - 元画像を確認できず、画像内の内容は未検証です。
@@ -773,6 +779,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2137925859763798381)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2138167527687721209)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2138008822967116119)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2125816332587569375)
