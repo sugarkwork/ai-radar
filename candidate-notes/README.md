@@ -24,6 +24,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2138187589488377941)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2138129891006816451)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2125862934773641556)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2138108563826573371)
@@ -51,6 +53,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138158391562272851)
   - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138237195362435405)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138198014233886872)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Engputer の投稿](https://x.com/Engputer/status/2138109798671663452)
