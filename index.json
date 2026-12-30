@@ -1,5 +1,5 @@
 {
-  "count": 15073,
+  "count": 15091,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -73489,6 +73489,27 @@
       ]
     },
     {
+      "name": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46500",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "arXiv掲載の技術報告に記載された初期実験の報告であり、独立した再現確認はしていない。著者の報告と、独立に検証された結果を区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138334006466818216"
+      ],
+      "fetched_at": "2026-12-30T21:19:53.215690+00:00",
+      "path": "articles/2026-12-29-author-a-self-learning-logical-world-model-for-hyperspectral-image-analysis-system-desi.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "A Statement from Cryptography Researchers",
       "genre": "article",
       "url": "https://cryptography-letter.ai/",
@@ -82609,6 +82630,28 @@
       ]
     },
     {
+      "name": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45785",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中の品質比較や改善率は著者らの報告で、独立実測として確認したものではない。手法の実用性・再現性も独立には確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138332047919788034"
+      ],
+      "fetched_at": "2026-12-30T21:27:18.619332+00:00",
+      "path": "articles/2026-12-29-author-basequant-high-fidelity-quantisation-for-local-llm-inference.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "Beal’s conjecture and primes of order three",
       "genre": "article",
       "url": "https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three",
@@ -82646,6 +82689,27 @@
       "path": "articles/2026-12-24-author-beating-neural-nets-with-code.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46864",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らは3モデル・3つのクローズドブック質問応答データセットでの評価結果を報告している。実用環境での再現性や有効性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138331963912028364"
+      ],
+      "fetched_at": "2026-12-30T21:31:09.429036+00:00",
+      "path": "articles/2026-12-29-author-before-words-path-signatures-for-pre-generation-error-prediction-in-language-mod.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -89332,6 +89396,29 @@
       "path": "articles/2007-03-22-author-clustering-and-sharing-incentives-in-bittorrent-systems.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Coarse Semantic Blocks for Efficient Training-Free Sparse Attention",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.04313",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値は著者らがNVIDIA H200上で報告した実験結果で、独立した再現確認はしていない。記載されたモデル・ベンチマーク・設定以外での効果は不明。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138334409203855862"
+      ],
+      "fetched_at": "2026-12-30T21:16:54.424445+00:00",
+      "path": "articles/2026-11-03-author-coarse-semantic-blocks-for-efficient-training-free-sparse-attention.md",
+      "purposes": [
+        "training",
+        "model-design",
+        "language"
       ]
     },
     {
@@ -108070,6 +108157,27 @@
       ]
     },
     {
+      "name": "Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44789",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未査読のプレプリント。実験結果と防御効果は著者らの報告であり、独立実測として確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138335118498361528"
+      ],
+      "fetched_at": "2026-12-30T21:03:46.120073+00:00",
+      "path": "articles/2026-12-28-author-language-as-an-attack-surface-defending-multilingual-rag-against-language-alloca.md",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
       "name": "Laptop-sized open models match frontier 11 months later",
       "genre": "article",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -108954,6 +109062,27 @@
       ]
     },
     {
+      "name": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.42984",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "安定性や速度向上などの数値は著者の論文内報告であり、独立した再現確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138333440273461599"
+      ],
+      "fetched_at": "2026-12-30T21:21:39.129468+00:00",
+      "path": "articles/2026-12-26-author-liveopd-advantage-freshness-governs-stability-in-asynchronous-on-policy-distilla.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "LlamAmpere v0.9のマルチGPU推論、KVキャッシュ、ベンチマークに関する開発者投稿",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yku7yu/llamampere_v09_uncensored_swift_qwen4_890_tps_for/",
@@ -109292,6 +109421,25 @@
       "purposes": [
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45524",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138334608965939705"
+      ],
+      "fetched_at": "2026-12-30T21:15:23.305581+00:00",
+      "path": "articles/2026-12-28-author-looping-in-context-node-classification-with-looped-prior-fitted-networks.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -113197,6 +113345,27 @@
       "path": "articles/2025-03-26-author-monitoring-legacy-systems-with-the-help-of-ultralytics-yolo11.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "Moodist: GPU Collectives as CPU-Driven Compiled Plans",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45769",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者による報告であり、独立した再現・検証は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138332702038241590"
+      ],
+      "fetched_at": "2026-12-30T21:24:48.418404+00:00",
+      "path": "articles/2026-12-29-author-moodist-gpu-collectives-as-cpu-driven-compiled-plans.md",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -132806,6 +132975,28 @@
       ]
     },
     {
+      "name": "WINkLinkを定期観測する5項目のダッシュボード案",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125902104552235061",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125902104552235061"
+      ],
+      "fetched_at": "2026-12-30T21:02:18.528203+00:00",
+      "path": "articles/2026-11-26-joejossy_12-winklink-5.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "WM^MLLM: Turning MLLMs into World Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.24193",
@@ -133340,6 +133531,27 @@
       "path": "articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "What Does a Token Cost? A Mixture-of-Agents Measurement of Sufficient Per-Token Compute",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.02491",
+      "published": "2026-10-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "レイテンシ値は論文記載の投影値で、実運用での測定結果ではありません。評価条件や測定上の限界は論文本文を参照してください。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138335000567205986"
+      ],
+      "fetched_at": "2026-12-30T21:08:07.535428+00:00",
+      "path": "articles/2026-10-01-author-what-does-a-token-cost-a-mixture-of-agents-measurement-of-sufficient-per-token-c.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -136877,6 +137089,28 @@
       "path": "articles/2026-12-21-author-skills.sh-ai-skill.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "ssToken: Self-modulated and Semantic-aware Token Selection for LLM Fine-tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2510.18250",
+      "published": "2025-10-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能向上と学習効率に関する記述は論文著者の実験報告。独立した再現・実用環境での動作は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138332978841362940"
+      ],
+      "fetched_at": "2026-12-30T21:23:47.209760+00:00",
+      "path": "articles/2025-10-21-author-sstoken-self-modulated-and-semantic-aware-token-selection-for-llm-fine-tuning.md",
+      "purposes": [
+        "training",
+        "language"
       ]
     },
     {
@@ -141004,6 +141238,28 @@
       ]
     },
     {
+      "name": "ハイパースペクトル画像分析に向けた自己学習型論理世界モデル",
+      "genre": "article",
+      "url": "https://x.com/arnaudmercier/status/2138334006466818216",
+      "author": "arnaudmercier",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138334006466818216"
+      ],
+      "fetched_at": "2026-12-30T21:21:05.025272+00:00",
+      "path": "articles/2026-12-30-arnaudmercier-991f52e8.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ハザードマップと防災AIチャットボットを作って分かったこと ― 独自データ調査で見えた更新のずれ・住所検索の壁と、国・自治体への提言",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/hazardmap-bousai-ai",
@@ -141810,6 +142066,28 @@
       ],
       "fetched_at": "2026-12-30T02:16:40.832483+00:00",
       "path": "articles/2026-12-29-kanta13jp1-56815256.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "レビュー記録に大胆な目標の記述を見つける語彙ゲート",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138373962472227285",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138373962472227285"
+      ],
+      "fetched_at": "2026-12-30T21:35:30.674732+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-8358f7bd.md",
       "purposes": [
         "unclassified"
       ]
@@ -144244,6 +144522,27 @@
       ]
     },
     {
+      "name": "危うい生成AIの「使い放題」　DMMが115モデルのコストと情報を一元管理",
+      "genre": "article",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "DMM AI Routerの対応モデル数や各機能、運用条件は記事の記述に基づくもので、独立した公式資料では照合できていない。料金は記事中で個別相談とされており、「使い放題」の料金条件や上限は確認できない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138331695661117839"
+      ],
+      "fetched_at": "2026-12-30T21:35:39.833093+00:00",
+      "path": "articles/2026-12-30-author-ai-dmm-115.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "厚労省委託事業の予約システム「リザエン」不正アクセスと委託先管理",
       "genre": "article",
       "url": "https://act1.co.jp/2026-12-18-08/",
@@ -144563,6 +144862,28 @@
       "path": "articles/2026-12-15-author-web.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "周産期ケアに特化した地域薬局の需要を調べる視点",
+      "genre": "article",
+      "url": "https://x.com/arnaudmercier/status/2138332261892133201",
+      "author": "arnaudmercier",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138332261892133201"
+      ],
+      "fetched_at": "2026-12-30T21:26:43.802061+00:00",
+      "path": "articles/2026-12-30-arnaudmercier-56f5b09b.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -147940,6 +148261,28 @@
       ]
     },
     {
+      "name": "段階配信でクラッシュ率を判定するための母数条件",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138368612343947544",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138368612343947544"
+      ],
+      "fetched_at": "2026-12-30T21:38:22.334477+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-83b977fd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "毎月6,000 AI Agentsを捌くためにキーボードを捨てた話",
       "genre": "article",
       "url": "https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce",
@@ -150878,6 +151221,29 @@
       ]
     },
     {
+      "name": "自律型AIエージェントによるモデル学習と微調整の試行",
+      "genre": "article",
+      "url": "https://x.com/bluequbit/status/2138380679058714755",
+      "author": "bluequbit",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bluequbit/status/2138380679058714755"
+      ],
+      "fetched_at": "2026-12-30T21:33:58.228042+00:00",
+      "path": "articles/2026-12-30-bluequbit-ai.md",
+      "purposes": [
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "自民党記事：耐量子計算機暗号（PQC）への早急な移行が不可欠",
       "genre": "article",
       "url": "https://www.jimin.jp/news/information/214845.html",
@@ -151262,6 +151628,28 @@
       "purposes": [
         "web-ui",
         "business"
+      ]
+    },
+    {
+      "name": "複数AIエージェントの並行実行と権限管理で本番リスクを抑える案",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138333042779574710",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138333042779574710"
+      ],
+      "fetched_at": "2026-12-30T21:23:33.628356+00:00",
+      "path": "articles/2026-12-30-stretchcloud-ai-c0973344ef9ae157.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
