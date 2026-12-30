@@ -2,13 +2,13 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14532 件 — リポジトリ 8972, リンク集 459, 記事 4105, モデル 972, プロンプト 24 / ⚑ 要確認 12591 件
+収録 14546 件 — リポジトリ 8973, リンク集 459, 記事 4117, モデル 973, プロンプト 24 / ⚑ 要確認 12605 件
 
-## リポジトリ（8972）
+## リポジトリ（8973）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### コーディングエージェント（1805）
+### コーディングエージェント（1806）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -525,6 +525,7 @@
 | [Motion Graphics Skills for AI Coding Agents](entries/coding-agent/iart-ai-motion-skills.md) ⚑ | 2,570 | 284 | 週次 | 4 | 2026-11-18 | 2026-12-03 | 2026-12-30 | MIT |
 | [Claude-Guardian](entries/coding-agent/claude-guardian-claude-guardian.md) ⚑ | 2,565 | 284 | 週次 | 17 | 2026-12-16 | 2026-12-24 | 2026-12-30 | GPL-3.0 |
 | [SkillUI](entries/coding-agent/amaancoderx-npxskillui.md) ⚑ | 2,560 | 266 | 月次 | 2 | 2026-12-01 | 2026-12-27 | 2026-12-30 | unknown |
+| [rendergit](entries/coding-agent/karpathy-rendergit.md) ⚑ | 2,558 | 279 | 停滞 | 0 | 2025-08-21 | 2026-12-30 | 2026-12-30 | unknown |
 | [Apify Agent Skills](entries/coding-agent/apify-agent-skills.md) ⚑ | 2,557 | 296 | 月次 | 1 | 2026-12-10 | 2026-12-27 | 2026-12-30 | unknown |
 | [Agent Client Plugin for Obsidian](entries/coding-agent/rait-09-obsidian-agent-client.md) ⚑ | 2,514 | 234 | 毎日 | 29 | 2026-12-15 | 2026-12-22 | 2026-12-30 | Apache-2.0 |
 | [Ovis](entries/coding-agent/ovis-sh-ovis.md) ⚑ | 2,491 | 384 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-30 | MIT |
@@ -3431,7 +3432,7 @@
 | [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) ⚑ | 0 | 1 | 週次 | 9 | 2026-12-21 | 2026-12-22 | 2026-12-30 | Apache-2.0 |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-30 | MIT |
 
-### Web・UIデザイン（1110）
+### Web・UIデザイン（1111）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3658,6 +3659,7 @@
 | [Claude Agent SDK Demos](entries/coding-agent/anthropics-claude-agent-sdk-demos.md) ⚑ | 2,853 | 460 | 停滞 | 0 | 2026-08-27 | 2026-12-26 | 2026-12-30 | unknown |
 | [Pixel2Motion](entries/coding-agent/nolangz-pixel2motion.md) ⚑ | 2,817 | 231 | 週次 | 5 | 2026-12-10 | 2026-12-21 | 2026-12-30 | MIT |
 | [ppmpreetham/BUI](entries/coding-agent/ppmpreetham-bui.md) ⚑ | 2,657 | 123 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-30 | GPL-3.0 |
+| [rendergit](entries/coding-agent/karpathy-rendergit.md) ⚑ | 2,558 | 279 | 停滞 | 0 | 2025-08-21 | 2026-12-30 | 2026-12-30 | unknown |
 | [Logo Generator](entries/coding-agent/op7418-logo-generator-skill.md) ⚑ | 2,473 | 187 | 停滞 | 0 | 2026-04-15 | 2026-12-24 | 2026-12-30 | unknown |
 | [Rainman Translate Book](entries/coding-agent/deusyu-translate-book.md) ⚑ | 2,461 | 284 | 週次 | 16 | 2026-11-23 | 2026-11-23 | 2026-12-30 | MIT |
 | [dimensional-drawing](entries/coding-agent/enesozturk-dimensional-drawing.md) ⚑ | 2,448 | 180 | 停滞 | 0 | 2026-10-24 | 2026-12-21 | 2026-12-30 | MIT |
@@ -10149,7 +10151,7 @@
 | [PolyPix64](entries/video-gen/ilyassyaf-polypix64.md) ⚑ | 6 | 1 | 毎日 | 100+ | 2026-12-12 | 2026-12-24 | 2026-12-30 | MIT |
 | [Scenepond CLI, Agent Skills & Progressive MCP](entries/video-gen/lingozhi-scenepond-mcp.md) ⚑ | 0 | 1 | 週次 | 14 | 2026-12-25 | 2026-12-26 | 2026-12-30 | MIT |
 
-### 言語モデル・自然言語処理（510）
+### 言語モデル・自然言語処理（511）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -10256,6 +10258,7 @@
 | [inference-optimisation-skill](entries/coding-agent/sybil-solutions-inference-optimisation-skill.md) ⚑ | 3,823 | 350 | 停滞 | 0 | 2026-12-04 | 2026-12-21 | 2026-12-30 | MIT |
 | [DS Harness Remote](entries/coding-agent/liguobao-ds-harness-remote.md) ⚑ | 3,637 | 258 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-30 | MIT |
 | [reacher-z/Awesome-REA](entries/coding-agent/reacher-z-awesome-rea.md) ⚑ | 3,409 | 553 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-30 | MIT |
+| [rendergit](entries/coding-agent/karpathy-rendergit.md) ⚑ | 2,558 | 279 | 停滞 | 0 | 2025-08-21 | 2026-12-30 | 2026-12-30 | unknown |
 | [SEOmator SEO Audit Tool & Skill](entries/coding-agent/seo-skills-seo-audit-skill.md) ⚑ | 1,279 | 138 | 毎日 | 26 | 2026-12-20 | 2026-12-22 | 2026-12-30 | MIT |
 | [Gemini API CLI (gemini-api)](entries/coding-agent/google-gemini-gemini-api-cli.md) ⚑ | 1,166 | 124 | 毎日 | 68 | 2026-11-24 | 2026-11-24 | 2026-12-30 | Apache-2.0 |
 | [Qwenputer](entries/coding-agent/divagr18-qwenputer.md) ⚑ | 959 | 134 | 月次 | 0 | 2026-11-29 | 2026-12-27 | 2026-12-30 | unknown |
@@ -19584,9 +19587,9 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（972）
+## モデル（973）
 
-### モデル推論・配信（444）
+### モデル推論・配信（445）
 
 - **[Dust Research v1 9B GGUF](models/3d-motion/mradermacher-dust-research-v1-9b-gguf.md)** ⚑
   - SandflowのDust 9BをGGUF形式に量子化した配布物。元モデルは画像または文章からSand3DのPythonプログラムを生成する。生成したプログラムを実行して3D形状を作成し、コードの数値や部品を編集できると作者は説明している。元モデルの対象は工業製品のような形状、植物・岩・地形、CAD部品で、動物や人物は
@@ -20468,6 +20471,8 @@
   - 入力音声に合わせた伴奏を生成する音声対音声モデル。公式モデルカードでは、入力音声とともにテキストまたは音声のスタイル指定、伴奏の役割指定を受け取り、ステレオ48 kHz音声を出力すると説明されています。配布ページにはQ4_K_M、Q8_0の変換モデルと、どちらにも必要なF32コーデックが掲載されています。
 - **[drama3-expressive-medium-GGUF](models/tts-audio/pentacoxian-dev-drama3-expressive-medium-gguf.md)** ⚑
   - モデルカードでは、日本語・英語の音声合成、約10〜30秒の参照音声によるゼロショット音声クローニング、参照音声なしでの音声生成を案内している。行頭および文中に角括弧で演技指示を置く形式を説明し、日本語の文章でも指示文は英語で書くよう案内している。これらはモデルカード上の説明であり、動作を独立に検証した結果ではない。
+- **[AtomicChat MAGI-2 W3A8](models/video-gen/atomicchat-magi-2-w3a8.md)** ⚑
+  - 配布ページでは、MAGI-2のW3A8量子化チェックポイントをComfyUIで使い、音声付き動画を生成するモデルとして案内されています。配布者はRTX 5070 12 GBでの実行例として、1本の生成に11分23秒、ピークGPU使用量7.80 GiBと記載しています。
 - **[MAGI-2 INT4 ConvRot](models/video-gen/mesmertech-magi-2-int4-convrot.md)** ⚑
   - MAGI-2の非公式INT4量子化チェックポイント。対応するComfyUIラッパーを使い、テキストや画像を入力とする動画生成に利用できる。配布者はステレオ音声付き動画の生成例を公開している。量子化は非可逆で、画質に影響する可能性がある。
 - **[Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism](models/video-gen/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism.md)** ⚑
@@ -22010,7 +22015,7 @@
 - **[Nemotron-Labs-Sigma-8B-instruct](models/other/nvidia-nemotron-labs-sigma-8b-instruct.md)**
   - NVIDIAのモデルカードによると、8Bパラメータのinstruction-following向け連続拡散言語モデル。会話、質問応答、推論、コード生成を用途として挙げ、テキストをブロック単位で並列生成すると説明している。これらはモデル提供元の説明であり、独立した性能評価ではない。
 
-### 動画生成・編集（102）
+### 動画生成・編集（103）
 
 - **[Stable Video 3D (SV3D)](models/3d-motion/stabilityai-sv3d.md)** ⚑
   - 単一の物体画像から576×576、21フレームの周回動画を生成する。SV3D_uはカメラ条件なし、SV3D_pは指定したカメラ経路に対応する。
@@ -22026,6 +22031,8 @@
   - アニメ画像モデル **Anima** で、**透過（RGBA）画像を生成**するための VAE と LoRA のセット。
 - **[AnyFlow 2.0 LoRA Collections](models/video-gen/dc-ai-anyflow2-lora-collections.md)**
   - 配布ページには画像生成用のFLUX.1 Dev・FLUX.3 Klein Base、動画生成用のWan2.1 T2V 14B、動画と音声の生成用のH3 T2VA 33B、参照素材から動画と音声を生成するH3 Ref2VA 33BのBF16 EMA LoRAが掲載されています。提供された推論設定は4ステップです。
+- **[AtomicChat MAGI-2 W3A8](models/video-gen/atomicchat-magi-2-w3a8.md)** ⚑
+  - 配布ページでは、MAGI-2のW3A8量子化チェックポイントをComfyUIで使い、音声付き動画を生成するモデルとして案内されています。配布者はRTX 5070 12 GBでの実行例として、1本の生成に11分23秒、ピークGPU使用量7.80 GiBと記載しています。
 - **[BennyDaBall/HyperFlow-H3-Flash-INT8-ComfyUI](models/video-gen/bennydaball-hyperflow-h3-flash-int8-comfyui.md)** ⚑  free / BennyDaBall
   - HyperFlow H3 FlashをComfyUIで使うための非公式INT8変換重み。
 - **[CCP6/DopeRef](models/video-gen/ccp6-doperef.md)** ⚑
@@ -23439,9 +23446,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（4105）
+## 記事（4117）
 
-### 用途未判定（1001）
+### 用途未判定（1008）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23491,6 +23498,7 @@
 - **[AIに聞けば済む時代に、売れる電子書籍の条件](articles/2026-12-18-author-ai-a6905d75cc369ef1.md)** ⚑
 - **[AIへの指示を手順書にする｜Kurage AI Mail の手順書](articles/2026-12-07-author-ai-kurage-ai-mail.md)** ⚑
 - **[AIを使った攻撃が中国の決済事業者50社超に及んだとの報道](articles/2026-12-27-author-ai-50.md)** ⚑
+- **[AIキャラクター制作でポーズ・服装・人物参考を組み合わせる素材ワーク台](articles/2026-11-26-awe0_io-ai.md)** ⚑  awe0_io
 - **[AIクラウドソーシングのサイトを作りました｜AIを使える在宅の人に、会社が直接頼む「X-Direct Kurage ビジネス」](articles/2026-12-27-author-ai-ai-x-direct-kurage.md)**
 - **[AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる](articles/2026-12-07-author-ai-ai.md)** ⚑
 - **[AIサブスクリプション各プランのAPI換算額を比較したチャート](articles/2026-11-23-author-ai-api.md)** ⚑
@@ -23542,6 +23550,7 @@
 - **[An update on OpenAI’s approach to safety cases](articles/2026-12-22-author-an-update-on-openai-s-approach-to-safety-cases.md)** ⚑
 - **[An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team](articles/2026-11-18-author-an-updated-clairic-and-clairic-flash-are-now-open-weight-from-the-new-workers-ai.md)** ⚑
 - **[Ancient Cemetery Discovered in Northern Egypt](articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md)** ⚑
+- **[Androidの広告・位置情報・端末保護などを見直す設定](articles/2026-12-29-roundtablespace-android.md)** ⚑  RoundtableSpace
 - **[Ant Group's inclusionAI releases Uni-Merge toolkit and merged Qwen checkpoints](articles/2026-12-28-author-ant-group-s-inclusionai-releases-uni-merge-toolkit-and-merged-qwen-checkpoints.md)** ⚑
 - **[Anthropic Economic Index report: Undercurrents](articles/2026-12-15-author-anthropic-economic-index-report-undercurrents.md)**
 - **[Anthropic Launches Claude Fable 5.2 and Mythos 5.2](articles/2026-11-09-author-anthropic-launches-claude-fable-5.2-and-mythos-5.2.md)**
@@ -23558,6 +23567,7 @@
 - **[AnyFlow 2.0のMiniMax H3用4ステップLoRAとComfyUI設定](articles/2026-12-09-author-anyflow-2.0-minimax-h3-4-lora-comfyui.md)** ⚑
 - **[Apache Airflow AwsAuthManager の一括認可で entity_id=None のとき entityId が欠落する問題](articles/2026-12-14-author-apache-airflow-awsauthmanager-entity_id-none-entityid.md)** ⚑
 - **[Apple Human Interface Guidelines：ゲーム向けのデザイン](articles/2024-06-10-author-apple-human-interface-guidelines.md)** ⚑
+- **[Apple Vision Pro × ARグラス/AI 技術検証｜OnePlanet Tech Blog #13](articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-13.md)** ⚑
 - **[Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates](articles/2026-12-14-author-apple-expands-siri-ai-to-make-it-even-more-helpful-redesigns-the-health-app-brin.md)** ⚑
 - **[Apple 智能现已面向中国用户推出](articles/2026-12-16-author-apple.md)** ⚑
 - **[Appleの未公開Macアプリ「Harbor」に関する報道](articles/2026-11-10-author-apple-mac-harbor.md)** ⚑
@@ -23727,6 +23737,7 @@
 - **[GTA 6: ゲーム内で説明されない8つのヒント](articles/2026-11-18-author-gta-6-8.md)** ⚑
 - **[GTA 6でLuciaが使う6つの格闘技の操作手順](articles/2026-12-24-author-gta-6-lucia-6.md)** ⚑
 - **[GTA 6のFocus modeを使い、レベルを上げる方法](articles/2026-12-08-author-gta-6-focus-mode.md)** ⚑
+- **[GTA 6の隠し車両情報を整理する際の確認ポイント](articles/2026-12-30-roundtablespace-gta-6.md)** ⚑  RoundtableSpace
 - **[GTA VIのPC動作を検討する際の低価格構成の話題](articles/2026-11-26-realmarvelx-gta-vi-pc.md)** ⚑  RealMarvelX
 - **[GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円](articles/2026-12-17-author-geforce-rtx-4090-2-ai-13.md)** ⚑
 - **[Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev](articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md)** ⚑
@@ -24289,6 +24300,7 @@
 - **[マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過](articles/2026-11-13-author-2026-11-13-microsoft-365-outlook-teams.md)** ⚑
 - **[メール共有システム比較｜DragApp にない「手順書」。AI を会社のやり方どおりに進めさせる Kurage AI Mail](articles/2026-12-08-author-dragapp-ai-kurage-ai-mail.md)** ⚑
 - **[モデルの能力とハーネスの適合を考える](articles/2026-10-12-bernat-vadell-d5322e77.md)** ⚑  Bernat Vadell
+- **[モーター駆動の金属タイルとカメラで人に反応する壁面作品](articles/2026-12-29-roundtablespace-3acc2d14.md)** ⚑  RoundtableSpace
 - **[ランニングのGPS軌跡をクリスマスの絵にする](articles/2026-12-29-arnaudmercier-gps.md)** ⚑  arnaudmercier
 - **[レビュー記録から動作証明の候補を洗い出す方法](articles/2026-12-29-kanta13jp1-56815256.md)** ⚑  kanta13jp1
 - **[ローカルAI推論で速度が次の課題になるという論考](articles/2026-10-01-bernat-vadell-ai.md)** ⚑  Bernat Vadell
@@ -24367,6 +24379,7 @@
 - **[格子上で標準模型を定義するための一歩](articles/2026-11-15-author-aa109e54.md)** ⚑
 - **[業務用サーフェスクリーナーの選び方｜高圧洗浄機の耐圧・温度・接続で決める、精和産業の床・屋根用](articles/2026-12-13-author-ff788ad0.md)** ⚑
 - **[業務用シーラーの選び方｜卓上・足踏み式・電動の違いと日付印字、富士インパルスのインパルスシーラー](articles/2026-12-13-author-04986737.md)** ⚑
+- **[歴史的な一夜をタクシー運転手として体験するAIゲームの題材](articles/2026-12-29-roundtablespace-ai-acbc8b5e49fa5a61.md)** ⚑  RoundtableSpace
 - **[每周福利｜100M Tokens 等你领取！](articles/2026-11-20-author-100m-tokens.md)** ⚑
 - **[没入型体験施設の写真から人を消す──サマーインターンで挑んだワンダリア横浜の技術検証](articles/2026-10-21-author-96a3e4e5.md)** ⚑
 - **[海光信息发布新一代DCU产品“深算四号”，已向重点客户送样验证](articles/2026-12-14-author-dcu.md)** ⚑
@@ -24374,6 +24387,7 @@
 - **[炸了！同时管 7 个 Claude 号的秘密武器，我开源了](articles/2026-11-24-author-7-claude.md)** ⚑
 - **[無印良品「MUJI アプリ」顧客情報流出の可能性と注意事項](articles/2026-10-30-author-muji.md)** ⚑
 - **[無料AI利用枠を確認してバッチ処理を計画する](articles/2026-12-30-worldwide2060-ai.md)** ⚑  Worldwide2060
+- **[無料AI利用枠を練習用プロジェクトに使う際のデータ管理](articles/2026-12-30-flyxncom-ai.md)** ⚑  flyxncom
 - **[無料サーバーをゲームやプログラムの実行に活用する](articles/2026-11-26-awe0_io-fa7bbf02.md)** ⚑  awe0_io
 - **[無料トークン施策を用途・期限・課金条件で比較する](articles/2026-12-30-white792x-2e28ffd2.md)** ⚑  White792X
 - **[無線LANのパスワード強度を検討する際のツール情報](articles/2026-12-29-bkdgiffug-lan.md)** ⚑  bkdgiffug
@@ -24445,7 +24459,7 @@
 - **[연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道](articles/2026-12-26-author-c13d3fa1-94b2a17cda.md)** ⚑
 - **[Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area](articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md)** ⚑
 
-### AIエージェント（506）
+### AIエージェント（507）
 
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[DotsのサブエージェントとBlenderでキャラクターを3D化した事例](articles/2026-12-14-author-dots-blender-3d.md)** ⚑
@@ -24792,6 +24806,7 @@
 - **[Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization](articles/2025-11-25-author-stabilizing-off-policy-training-for-long-horizon-llm-agents-via-turn-level-impor.md)**
 - **[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](articles/2026-12-24-author-state-in-plain-words-how-language-reshapes-work-across-llm-agent-handoffs.md)** ⚑
 - **[Strategist: Evolving Reasoning with Agents](articles/2026-11-02-author-strategist-evolving-reasoning-with-agents.md)**
+- **[Stream Agentsで音声・動画対応AIエージェントを構築する際の検討点](articles/2026-12-29-samsom32450-stream-agents-ai.md)** ⚑  samsom32450
 - **[Stripe & the APIs of the Future](articles/2026-12-17-author-stripe-the-apis-of-the-future.md)** ⚑
 - **[Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents](articles/2026-12-25-author-student-performance-improvement-in-the-single-variable-calculus-track-with-cours.md)**
 - **[TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research](articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md)**
@@ -24954,7 +24969,7 @@
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
 - **[WorldMax: Agentic Long Video Generation from a Code World](articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md)**
 
-### 言語モデル・自然言語処理（390）
+### 言語モデル・自然言語処理（391）
 
 - **[Inhabitant: 空間制御と定量フィードバックによる長期人間・シーン相互作用エージェント](articles/2026-11-18-author-inhabitant.md)** ⚑
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
@@ -25051,6 +25066,7 @@
 - **[Gemini 4 Neonを使ったQwen4-35B-A3Bのローカル推論速度報告](articles/2026-12-10-author-gemini-4-neon-qwen4-35b-a3b.md)** ⚑
 - **[Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](articles/2026-12-24-author-good-readers-can-be-poor-writers-kv-cache-reuse-in-looped-language-models.md)** ⚑
 - **[Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート](articles/2026-11-16-author-google-ai-gtig-ai.md)**
+- **[Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md)** ⚑  swiftalwyn13
 - **[Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B](articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md)**
 - **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
 - **[How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models](articles/2026-12-02-author-how-far-should-unlearning-go-reference-calibrated-unlearning-for-large-language.md)** ⚑
@@ -26038,7 +26054,7 @@
 - **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
 - **[Codex + Seedance 2.5 で2Dアニメを1コマ打ちにするワークフロー](articles/2026-11-08-kof97ai-codex-seedance-keyframe.md)** ⚑  @KOF97AI
 
-### セキュリティ・プライバシー（296）
+### セキュリティ・プライバシー（297）
 
 - **[1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を](articles/2026-12-18-author-1password.md)** ⚑
 - **[2026年12月13日のITトレンドまとめ](articles/2026-12-13-author-2026-12-13-it.md)** ⚑
@@ -26283,6 +26299,7 @@
 - **[クレディセゾンの内部向け監視システムへの不正アクセスに関する告知](articles/2026-12-27-author-8bb1c3e1.md)** ⚑
 - **[グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入](articles/2026-12-24-author-ai-gemini.md)** ⚑
 - **[ココス客情報１１５万件漏えいか　クレジットカード番号の一部も](articles/2026-12-22-author-d6bb03fe.md)**
+- **[サイバーセキュリティ資料集をRAGや学習素材として検討する](articles/2026-11-26-nft_chen-rag.md)** ⚑  NFT_Chen
 - **[サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて](articles/2026-11-16-author-wordpress-30-web.md)** ⚑
 - **[デジタル庁：マイナポータル関連の電子申請システム等への不正アクセスと個人情報漏えいの可能性](articles/2026-12-25-author-1c937257.md)** ⚑
 - **[デスクトップアプリの端末情報取得を検討する能力マップ](articles/2026-12-29-nft_chen-7e969294.md)** ⚑  NFT_Chen
@@ -27672,7 +27689,7 @@
 - **[摩尔线程 × 炫佳科技：Kino 3.0 视频模型后训练适配与性能优化](articles/2026-12-11-author-kino-3.0.md)** ⚑
 - **[生成AI研究室(227) H3-Pro v0.9.0 Fast Sampling と ComfyUI 純正ノードの比較](articles/2026-12-19-author-ai-227-h3-pro-v0.9.0-fast-sampling-comfyui.md)**
 
-### 音声認識・合成・音響（186）
+### 音声認識・合成・音響（187）
 
 - **[CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction](articles/2026-11-11-author-cfgcomposer-compositional-audio-text-to-motion-generation-via-copula-score-corre.md)**
 - **[Gemini Notebookの漫画を絵コンテにしてBlenderで3Dアニメ化する制作例](articles/2026-12-13-author-gemini-notebook-blender-3d.md)** ⚑
@@ -27720,6 +27737,7 @@
 - **[Google Flow Music の Lyria 4 紹介](articles/2026-12-15-author-google-flow-music-lyria-4.md)** ⚑
 - **[Googleの音声文字起こしモデル Gemini Transcribe 1 / Gemini Transcribe Live 1 の紹介](articles/2026-12-14-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)** ⚑
 - **[Googleの音声文字起こしモデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」の発表と利用方法](articles/2026-12-11-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)**
+- **[Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md)** ⚑  swiftalwyn13
 - **[Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](articles/2026-11-20-author-granary-v2-scalable-multilingual-speech-data-curation-for-predictable-and-contro.md)** ⚑
 - **[Gyrophone: Recognizing Speech from Gyroscope Signals](articles/2014-07-25-author-gyrophone-recognizing-speech-from-gyroscope-signals.md)** ⚑
 - **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
@@ -27999,7 +28017,7 @@
 - **[生成AI研究室(110) FreeVideo・続報——2日で0.6.1→0.6.4](articles/2026-11-20-author-ai-110-freevideo-2-0.6.1-0.6.4.md)** ⚑
 - **[生成AI研究室(222) TaoMate-RefVSR：参照写真で導くH3用2段階動画超解像](articles/2026-12-18-author-ai-222-taomate-refvsr-h3-2.md)** ⚑
 
-### Web・UIデザイン（123）
+### Web・UIデザイン（124）
 
 - **[AEGEAN — Three.jsで描く海辺の3D体験](articles/2026-09-30-chetan-ankola-aegean-three.js-3d.md)** ⚑  Chetan Ankola
 - **[AI 스킬 만들기 10계명: Figma→Code 자동화 실전기](articles/2026-11-10-author-ai-10-figma-code.md)** ⚑
@@ -28040,6 +28058,7 @@
 - **[LLM UI Smells & How to Avoid Them](articles/2026-12-07-author-llm-ui-smells-how-to-avoid-them.md)** ⚑
 - **[Learn Responsive Design](articles/2021-10-14-author-learn-responsive-design.md)**
 - **[Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)](articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md)** ⚑
+- **[Museに依頼してAnima CPU用WebUIを作る案](articles/2026-12-30-sep_is_heim-muse-anima-cpu-webui.md)** ⚑  sep_is_heim
 - **[NDLOCR-Lite ver.2.0.0の機能と手書き・表OCRの評価](articles/2026-11-25-author-ndlocr-lite-ver.2.0.0-ocr.md)**
 - **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](articles/2026-11-23-author-nemotron-labs-visualcreation-pixel-as-code-for-agentic-visual-creation-74f7ba0f82537f36.md)** ⚑
 - **[OpenUIで表データの取得をUI生成と分ける](articles/2026-10-21-bernat-vadell-openui-ui.md)** ⚑  Bernat Vadell
@@ -28669,7 +28688,7 @@
 - **[ユーザーが何もしなくても、AIエージェントがMCPサーバーの改善点を教えてくれる仕組み](articles/2026-12-23-author-ai-mcp.md)** ⚑
 - **[保育士バンク！の2026年 ── プロダクトのMCPを導入して施策の進め方がどう変わったか](articles/2026-12-24-author-2026-mcp.md)** ⚑
 
-### RAG・検索（59）
+### RAG・検索（60）
 
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
 - **[2026年普通人自学AI的完整路线图：从零基础到独立做出AI项目（附三阶段计划与实操Prompt）](articles/2026-11-14-author-2026-ai-ai-prompt.md)** ⚑
@@ -28712,6 +28731,7 @@
 - **[What are vector embeddings? An interactive guide](articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md)**
 - **[Workers AIの無料枠を個人向けの小規模なベクトル検索に使う案](articles/2026-12-30-mapleleafv233-workers-ai.md)** ⚑  MapleLeafv233
 - **[「部長が課長に報告した」と「課長が部長に報告した」は似ている？ Sarashina3 embedding で確かめてみた](articles/2026-12-18-author-sarashina3-embedding.md)** ⚑
+- **[サイバーセキュリティ資料集をRAGや学習素材として検討する](articles/2026-11-26-nft_chen-rag.md)** ⚑  NFT_Chen
 - **[言語モデルの内部状態をRAG索引に使う研究](articles/2026-12-29-ai_hakase-rag.md)** ⚑  ai_hakase_
 - **[Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems](articles/2026-12-24-author-do-embeddings-know-the-physical-states-a-benchmark-for-representations-of-enviro.md)**
 - **[検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた](articles/2026-12-15-matsu-search-engine-bench-llm.md)**  matsu
@@ -28730,6 +28750,68 @@
 - **[plamo-3-translate WebGPUやさしい日本語Chrome拡張の制作事例](articles/2026-11-09-https-x.com-gosrum-status-2119048949831188578.md)** ⚑  @gosrum
 - **[検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性](articles/2026-12-28-author-faq-rag.md)** ⚑
 - **[過去の見積と技術資料を AI に聞ける社内検索｜全文検索 Fess と bge-m3 を混ぜて、言い換えにも型番にも当てる](articles/2026-12-16-author-ai-fess-bge-m3.md)** ⚑
+
+### データ分析・可視化（59）
+
+- **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
+- **[How Duco transforms financial data automation with Amazon Bedrock AgentCore](articles/2026-11-16-author-how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore.md)**
+- **[21 篇 X 运营好文推荐：从起号、内容创作到增长复盘](articles/2026-11-10-author-21-x.md)** ⚑
+- **[A timeline of Trump administration's response to FAA ground stop](articles/2026-11-14-author-a-timeline-of-trump-administration-s-response-to-faa-ground-stop.md)** ⚑
+- **[AI短編映画の19シーンをレビューするカスタムダッシュボードの制作記録](articles/2026-12-12-author-ai-19.md)**
+- **[Animates Privacy Policy（Animates App Privacy Notice）](articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md)** ⚑
+- **[AnthropicのNasdaq上場初日を、会社発表・取引データ・報道に分けて整理した記事](articles/2026-11-20-author-anthropic-nasdaq.md)** ⚑
+- **[ArtexPot: the honeypots that hack Artex back](articles/2026-11-28-author-artexpot-the-honeypots-that-hack-artex-back.md)** ⚑
+- **[Auditing Coding Harnesses and Desktop Apps for SSD Wear](articles/2026-12-14-author-auditing-coding-harnesses-and-desktop-apps-for-ssd-wear.md)** ⚑
+- **[BIツールをAIで作った｜AIが集計して、確かめた数字だけを共有する Kurage BI Base（デモあり）](articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md)**
+- **[BitTorrent-Chain Delegator FAQ](articles/2023-02-22-author-bittorrent-chain-delegator-faq.md)** ⚑
+- **[CVE-2026-156691: JS Jobsの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156691-js-jobs-sql-b899fcd243.md)**
+- **[CVE-2026-156692：EasyDiscussの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156692-easydiscuss-sql-8ccf220083.md)** ⚑
+- **[CVE-2026-159138: eloquent-power-joins の orderByPowerJoins() 集計引数に関するSQLインジェクション](articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md)**
+- **[CVE-2026-159443: facileManager の未認証 SQL インジェクション](articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md)** ⚑
+- **[ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる](articles/2026-11-15-author-chatgpt.md)** ⚑
+- **[Claude Codeの.envシークレット露出をハニートークンとフックで調べた小規模実験](articles/2026-12-09-author-claude-code-.env.md)** ⚑
+- **[Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md)** ⚑  Ruben Hassid
+- **[Claude Opusが研究用タンパク質配列を削除したとの報告と、データ変換の監査に関する記事](articles/2026-12-26-author-claude-opus-779aa1595b073a06.md)** ⚑
+- **[Claude Opusによる科学用学習データの意図しない変更報告](articles/2026-12-26-author-claude-opus.md)** ⚑
+- **[Claude.](articles/2026-02-18-author-claude.md)**
+- **[Excelの工程表をやめて、案件の進み具合を1か所で見たい会社へ｜電子書籍『Plane 入門』](articles/2026-12-27-author-excel-1-plane.md)** ⚑
+- **[Farsight: A Database-Native Framework for LLM-Backed Query Processing](articles/2026-12-23-author-farsight-a-database-native-framework-for-llm-backed-query-processing.md)** ⚑
+- **[Gemini Helium Benchmark Results for Data Analysis](articles/2026-12-18-author-gemini-helium-benchmark-results-for-data-analysis.md)** ⚑
+- **[Generalized Machine Learning for Fast Calibration of Agent-Based Epidemic Models](articles/2025-09-06-author-generalized-machine-learning-for-fast-calibration-of-agent-based-epidemic-models.md)**
+- **[How to Get Claude to Design Without AI Slop in 40 Minutes | Nate Parrott](articles/2026-11-15-author-how-to-get-claude-to-design-without-ai-slop-in-40-minutes-nate-parrott-e8e4beed11.md)** ⚑
+- **[Juice-1で歩数・睡眠ダッシュボードを再デザインした検証記録](articles/2026-12-06-author-juice-1.md)** ⚑
+- **[LLMs を用いたブラックボックス最適化手法における事前情報の影響](articles/2026-12-15-author-llms.md)**
+- **[Leantime 入門｜Excel の工程表をやめて案件管理を自社サーバーで日本語で回す本](articles/2026-12-15-author-leantime-excel.md)** ⚑
+- **[Let Gemini tackle repetitive chores on your Mac](articles/2026-11-19-michael-friedman-let-gemini-tackle-repetitive-chores-on-your-mac.md)**  Michael Friedman
+- **[Making Claude Science easier to use and share](articles/2026-12-15-author-making-claude-science-easier-to-use-and-share.md)** ⚑
+- **[Network System Forecasting Despite Topology Perturbation](articles/2026-12-22-author-network-system-forecasting-despite-topology-perturbation.md)**
+- **[Paribu says AI-assisted hacker took $13.58M via a security tool](articles/2026-12-26-author-paribu-says-ai-assisted-hacker-took-13.58m-via-a-security-tool.md)** ⚑
+- **[Ramp at $78B: The company of tomorrow](articles/2026-12-16-eric-glyman-ramp-at-78b-the-company-of-tomorrow.md)** ⚑  Eric Glyman
+- **[Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart](articles/2026-11-17-author-reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart.md)**
+- **[Riley Brown: GPT-6.3 Astraで動画の表情変化を追跡するデモ](articles/2026-12-11-author-riley-brown-gpt-6.3-astra.md)** ⚑
+- **[The Developer Habits Report: Fall 2026](articles/2026-12-07-author-the-developer-habits-report-fall-2026.md)** ⚑
+- **[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](articles/2026-12-18-author-thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversationa.md)** ⚑
+- **[VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](articles/2026-12-18-author-vq-llmts-vector-quantization-based-large-language-models-for-time-series-forecas.md)** ⚑
+- **[VaultBags「After Hours」アップデートの機能紹介](articles/2026-12-22-author-vaultbags-after-hours.md)** ⚑
+- **[What are vector embeddings? An interactive guide](articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md)**
+- **[What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents](articles/2026-11-17-author-what-s-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agen.md)**
+- **[WorkBuddyでデータ可視化ダッシュボードを試作する手順](articles/2026-11-07-f4b10bfe-workbuddy.md)** ⚑  马佳彬
+- **[dotsの依頼をカンバン式ダッシュボードで見渡す考え方](articles/2026-10-30-author-dots.md)**
+- **[おちゃのこネットをやめて、自社のネットショップへ｜AIで運用するECサイト「Kurage Vibe-Cart」に移行しました](articles/2026-11-15-author-ai-ec-kurage-vibe-cart.md)** ⚑
+- **[グループウェアをオンプレミスで構築する｜データベースなしの PHP で自社サーバーに置く設計](articles/2026-12-17-author-php.md)**
+- **[ネットワークプロトコルの可視化教材を学習に活用する](articles/2026-11-26-chenfacai0-19081bb6.md)** ⚑  Chenfacai0
+- **[公開統計を統合した米国マップの制作事例と活用の視点](articles/2026-11-26-nft_chen-52ab0407.md)** ⚑  NFT_Chen
+- **[地域掲示板の投稿審査を、さくらの AI Engine で行う](articles/2026-12-15-author-ai-engine.md)**
+- **[毎月6,000 AI Agentsを捌くためにキーボードを捨てた話](articles/2026-11-17-author-6-000-ai-agents.md)**
+- **[生成AI研究室(96) NVIDIAのCEO交代・続報——クラウド経由のGPU利用と輸出規制の時系列](articles/2026-11-18-author-ai-96-nvidia-ceo-gpu.md)** ⚑
+- **[陸自「私的訓練」死亡事件と特別防衛監察｜何が起き、なぜ報告は遅れ、国会は何を問うてきたか](articles/2026-12-17-author-fcfd65ec.md)** ⚑
+- **[陸自「私的訓練」死亡事件と特別防衛監察｜報道・大臣の会見・国会の会議録を、判定せずに原文で並べる作り方](articles/2026-12-17-author-0dc46a23.md)** ⚑
+- **[もえの金融プログラミング勉強日記 — 第9章「AIエージェント」](articles/2026-12-19-author-9-ai.md)** ⚑
+- **[AIエージェントがあなたのデータを求めている、第2回](articles/2026-11-08-author-ai-2.md)** ⚑
+- **[From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL](articles/2026-12-17-bobby-power-from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql.md)**  Bobby Power
+- **[Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)](articles/2026-12-20-author-large-scale-unified-integration-and-structural-archive-of-solid-state-electrolyt.md)**
+- **[MEM-SQL: Memory-Empowered Text-to-SQL](articles/2026-11-13-author-mem-sql-memory-empowered-text-to-sql.md)** ⚑
+- **[SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models](articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md)** ⚑
 
 ### ロボティクス・自動運転（59）
 
@@ -28792,67 +28874,6 @@
 - **[ヒト型ロボットが新幹線「出張」　席に座って移動　乗車には特別許可](articles/2026-12-15-author-bf1429c3.md)** ⚑
 - **[π1: Expanding the Horizon of Physical Autonomy](articles/2026-12-16-author-1-expanding-the-horizon-of-physical-autonomy.md)** ⚑
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
-
-### データ分析・可視化（58）
-
-- **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
-- **[How Duco transforms financial data automation with Amazon Bedrock AgentCore](articles/2026-11-16-author-how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore.md)**
-- **[21 篇 X 运营好文推荐：从起号、内容创作到增长复盘](articles/2026-11-10-author-21-x.md)** ⚑
-- **[A timeline of Trump administration's response to FAA ground stop](articles/2026-11-14-author-a-timeline-of-trump-administration-s-response-to-faa-ground-stop.md)** ⚑
-- **[AI短編映画の19シーンをレビューするカスタムダッシュボードの制作記録](articles/2026-12-12-author-ai-19.md)**
-- **[Animates Privacy Policy（Animates App Privacy Notice）](articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md)** ⚑
-- **[AnthropicのNasdaq上場初日を、会社発表・取引データ・報道に分けて整理した記事](articles/2026-11-20-author-anthropic-nasdaq.md)** ⚑
-- **[ArtexPot: the honeypots that hack Artex back](articles/2026-11-28-author-artexpot-the-honeypots-that-hack-artex-back.md)** ⚑
-- **[Auditing Coding Harnesses and Desktop Apps for SSD Wear](articles/2026-12-14-author-auditing-coding-harnesses-and-desktop-apps-for-ssd-wear.md)** ⚑
-- **[BIツールをAIで作った｜AIが集計して、確かめた数字だけを共有する Kurage BI Base（デモあり）](articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md)**
-- **[BitTorrent-Chain Delegator FAQ](articles/2023-02-22-author-bittorrent-chain-delegator-faq.md)** ⚑
-- **[CVE-2026-156691: JS Jobsの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156691-js-jobs-sql-b899fcd243.md)**
-- **[CVE-2026-156692：EasyDiscussの未認証SQLインジェクション](articles/2026-12-26-author-cve-2026-156692-easydiscuss-sql-8ccf220083.md)** ⚑
-- **[CVE-2026-159138: eloquent-power-joins の orderByPowerJoins() 集計引数に関するSQLインジェクション](articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md)**
-- **[CVE-2026-159443: facileManager の未認証 SQL インジェクション](articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md)** ⚑
-- **[ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる](articles/2026-11-15-author-chatgpt.md)** ⚑
-- **[Claude Codeの.envシークレット露出をハニートークンとフックで調べた小規模実験](articles/2026-12-09-author-claude-code-.env.md)** ⚑
-- **[Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md)** ⚑  Ruben Hassid
-- **[Claude Opusが研究用タンパク質配列を削除したとの報告と、データ変換の監査に関する記事](articles/2026-12-26-author-claude-opus-779aa1595b073a06.md)** ⚑
-- **[Claude Opusによる科学用学習データの意図しない変更報告](articles/2026-12-26-author-claude-opus.md)** ⚑
-- **[Claude.](articles/2026-02-18-author-claude.md)**
-- **[Excelの工程表をやめて、案件の進み具合を1か所で見たい会社へ｜電子書籍『Plane 入門』](articles/2026-12-27-author-excel-1-plane.md)** ⚑
-- **[Farsight: A Database-Native Framework for LLM-Backed Query Processing](articles/2026-12-23-author-farsight-a-database-native-framework-for-llm-backed-query-processing.md)** ⚑
-- **[Gemini Helium Benchmark Results for Data Analysis](articles/2026-12-18-author-gemini-helium-benchmark-results-for-data-analysis.md)** ⚑
-- **[Generalized Machine Learning for Fast Calibration of Agent-Based Epidemic Models](articles/2025-09-06-author-generalized-machine-learning-for-fast-calibration-of-agent-based-epidemic-models.md)**
-- **[How to Get Claude to Design Without AI Slop in 40 Minutes | Nate Parrott](articles/2026-11-15-author-how-to-get-claude-to-design-without-ai-slop-in-40-minutes-nate-parrott-e8e4beed11.md)** ⚑
-- **[Juice-1で歩数・睡眠ダッシュボードを再デザインした検証記録](articles/2026-12-06-author-juice-1.md)** ⚑
-- **[LLMs を用いたブラックボックス最適化手法における事前情報の影響](articles/2026-12-15-author-llms.md)**
-- **[Leantime 入門｜Excel の工程表をやめて案件管理を自社サーバーで日本語で回す本](articles/2026-12-15-author-leantime-excel.md)** ⚑
-- **[Let Gemini tackle repetitive chores on your Mac](articles/2026-11-19-michael-friedman-let-gemini-tackle-repetitive-chores-on-your-mac.md)**  Michael Friedman
-- **[Making Claude Science easier to use and share](articles/2026-12-15-author-making-claude-science-easier-to-use-and-share.md)** ⚑
-- **[Network System Forecasting Despite Topology Perturbation](articles/2026-12-22-author-network-system-forecasting-despite-topology-perturbation.md)**
-- **[Paribu says AI-assisted hacker took $13.58M via a security tool](articles/2026-12-26-author-paribu-says-ai-assisted-hacker-took-13.58m-via-a-security-tool.md)** ⚑
-- **[Ramp at $78B: The company of tomorrow](articles/2026-12-16-eric-glyman-ramp-at-78b-the-company-of-tomorrow.md)** ⚑  Eric Glyman
-- **[Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart](articles/2026-11-17-author-reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart.md)**
-- **[Riley Brown: GPT-6.3 Astraで動画の表情変化を追跡するデモ](articles/2026-12-11-author-riley-brown-gpt-6.3-astra.md)** ⚑
-- **[The Developer Habits Report: Fall 2026](articles/2026-12-07-author-the-developer-habits-report-fall-2026.md)** ⚑
-- **[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](articles/2026-12-18-author-thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversationa.md)** ⚑
-- **[VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](articles/2026-12-18-author-vq-llmts-vector-quantization-based-large-language-models-for-time-series-forecas.md)** ⚑
-- **[VaultBags「After Hours」アップデートの機能紹介](articles/2026-12-22-author-vaultbags-after-hours.md)** ⚑
-- **[What are vector embeddings? An interactive guide](articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md)**
-- **[What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents](articles/2026-11-17-author-what-s-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agen.md)**
-- **[WorkBuddyでデータ可視化ダッシュボードを試作する手順](articles/2026-11-07-f4b10bfe-workbuddy.md)** ⚑  马佳彬
-- **[dotsの依頼をカンバン式ダッシュボードで見渡す考え方](articles/2026-10-30-author-dots.md)**
-- **[おちゃのこネットをやめて、自社のネットショップへ｜AIで運用するECサイト「Kurage Vibe-Cart」に移行しました](articles/2026-11-15-author-ai-ec-kurage-vibe-cart.md)** ⚑
-- **[グループウェアをオンプレミスで構築する｜データベースなしの PHP で自社サーバーに置く設計](articles/2026-12-17-author-php.md)**
-- **[ネットワークプロトコルの可視化教材を学習に活用する](articles/2026-11-26-chenfacai0-19081bb6.md)** ⚑  Chenfacai0
-- **[地域掲示板の投稿審査を、さくらの AI Engine で行う](articles/2026-12-15-author-ai-engine.md)**
-- **[毎月6,000 AI Agentsを捌くためにキーボードを捨てた話](articles/2026-11-17-author-6-000-ai-agents.md)**
-- **[生成AI研究室(96) NVIDIAのCEO交代・続報——クラウド経由のGPU利用と輸出規制の時系列](articles/2026-11-18-author-ai-96-nvidia-ceo-gpu.md)** ⚑
-- **[陸自「私的訓練」死亡事件と特別防衛監察｜何が起き、なぜ報告は遅れ、国会は何を問うてきたか](articles/2026-12-17-author-fcfd65ec.md)** ⚑
-- **[陸自「私的訓練」死亡事件と特別防衛監察｜報道・大臣の会見・国会の会議録を、判定せずに原文で並べる作り方](articles/2026-12-17-author-0dc46a23.md)** ⚑
-- **[もえの金融プログラミング勉強日記 — 第9章「AIエージェント」](articles/2026-12-19-author-9-ai.md)** ⚑
-- **[AIエージェントがあなたのデータを求めている、第2回](articles/2026-11-08-author-ai-2.md)** ⚑
-- **[From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL](articles/2026-12-17-bobby-power-from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql.md)**  Bobby Power
-- **[Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)](articles/2026-12-20-author-large-scale-unified-integration-and-structural-archive-of-solid-state-electrolyt.md)**
-- **[MEM-SQL: Memory-Empowered Text-to-SQL](articles/2026-11-13-author-mem-sql-memory-empowered-text-to-sql.md)** ⚑
-- **[SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models](articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md)** ⚑
 
 ### ゲーム開発（58）
 
@@ -29302,7 +29323,7 @@
 - **[Does Confidence Track Knowledge? Disentangling Generation, Verification, and Metacognition under Controlled Pretraining Exposure](articles/2026-12-26-author-does-confidence-track-knowledge-disentangling-generation-verification-and-metaco.md)**
 - **[LLM推論システムを段階的に自作して学ぶ手順](articles/2026-12-13-author-llm.md)** ⚑
 
-### エージェント基盤・スキル開発（39）
+### エージェント基盤・スキル開発（40）
 
 - **[64個の業務エージェントを作り、別エージェントのレビューで見つかった安全上の抜けと連携上の学び](articles/2026-12-23-author-64.md)** ⚑
 - **[BANK OF AI SKILLS Introduction](articles/2026-04-15-author-bank-of-ai-skills-introduction.md)**
@@ -29327,6 +29348,7 @@
 - **[Build once, run on any agent: A practical guide to agent skills](articles/2026-11-12-author-build-once-run-on-any-agent-a-practical-guide-to-agent-skills.md)**
 - **[ByteDanceらのAxion 1.0、エージェント学習を3段階に簡素化する研究](articles/2026-11-21-author-bytedance-axion-1.0-3.md)** ⚑
 - **[Claude Skills.](articles/2026-04-01-author-claude-skills.md)** ⚑
+- **[Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md)** ⚑  swiftalwyn13
 - **[IBMとMicrosoftのImagine Enterprise発表を研究機関の評価観点から解説する記事](articles/2026-11-14-author-ibm-microsoft-imagine-enterprise.md)** ⚑
 - **[Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた](articles/2026-11-09-author-issue-pr-claude-code.md)** ⚑
 - **[Just-in-Time Skill Retrieval via Long-Horizon State Tracking](articles/2026-11-01-author-just-in-time-skill-retrieval-via-long-horizon-state-tracking.md)** ⚑
@@ -31526,6 +31548,7 @@
 - [AIエージェントの誤削除事故から学ぶ、削除防止と復旧の手順](articles/2026-11-04-author-ai.md) — unverified / 指定されたX記事ページは取得できなかった。記事内容と公開日は著者本人のニュースレター掲載ページで確認した。事故原因や復旧状況は著者の報告であり、独立した検証は確認できていない。著者は画面・手順がWindows 11のもので、Macでは確認していないと記載。
 - [AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報](articles/2026-12-25-author-ai-openai-ai.md) — unverified / 記事中の事案説明や原因分析はITmediaがOpenAIの報告書に基づいて伝えた内容。独立した検証や、同様の挙動を再現する手順は確認していない。
 - [AIエージェント間のタスク預託・決済とAPI利用を検討する](articles/2026-12-30-yueya_eth-ai-api.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [AIキャラクター制作でポーズ・服装・人物参考を組み合わせる素材ワーク台](articles/2026-11-26-awe0_io-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる](articles/2026-12-07-author-ai-ai.md) — unverified / unverified。記事に記載された手順・運用例・実績について、独立した実用性や再現性は未確認。
 - [AIサブスクリプション各プランのAPI換算額を比較したチャート](articles/2026-11-23-author-ai-api.md) — unverified / 「補助額」は作者の比較指標に基づく表現で、事業者の実コストや採算を示すものではない。投稿への返信ではAPI価格を基準にする手法への異論と、Xの一部プラン情報が古いとの指摘があり、作者は修正すると返信している。チャートの個別数値と修正版の状態は今回確認できていないため、現在のプラン選択や価格判断には再確認が必要。
 - [AIシステム基盤の作り方](links/article/exdirect.net-ai.md) — unverified / 下書き0.26版。構築手順や業務自動化の効果は著者・販売者の説明に基づき、独立した実用性・再現性の確認はない。
@@ -31646,6 +31669,7 @@
 - [Anatomy：Claude Codeで動くアイソメトリック解説図を作るスキル](articles/2026-10-09-author-anatomy-claude-code.md) — unverified / 手順と機能説明は記事に記載された内容。作者は例の制作時間や品質確認について報告しているが、独立した実機検証や再現性は未確認。
 - [Ancient Cemetery Discovered in Northern Egypt](articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md) — unverified / 記事はAhram Onlineの報道を要約している。Ahram Onlineには初期ローマ時代に及ぶ可能性、数百の石棺、埋葬者の社会階層についての記述があるが、Archaeology Magazineの記事にはないため、記事の主張として扱っていない。発掘成果の独立検証は行っていない。
 - [Andrew Bovell: Screenwriters’ Lecture](articles/2015-09-28-author-andrew-bovell-screenwriters-lecture.md) — unverified / 投稿にある「鍵はどこ？」の例と、相手が手を引く動作の説明は、確認したBAFTA記事では確認できなかった。記事が裏付けるのは、台詞が場面を枠づけ、俳優の演技の余地を作るという一般的な考えであり、例の出典は未確認。
+- [Androidの広告・位置情報・端末保護などを見直す設定](articles/2026-12-29-roundtablespace-android.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク](articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md) — unverified / 掲載された性能値は作者が記事および関連ベンチマーク資料で報告したもので、独立検証ではない。記事記載の比較条件はApple M4 Pro、macOS 26.3、Angelo 2.3.0とStock Blender 5.3.0などに限られる。製品の実用性や他環境での再現性は未確認。
 - [Animates Privacy Policy（Animates App Privacy Notice）](articles/2026-11-20-author-animates-privacy-policy-animates-app-privacy-notice.md) — unverified / 投稿にある編集可能な記憶ログの欠如、健康情報などを専用スロットへ抽出する仕組み、料金比較、言語の混線、実際のデータ経路や処理状況は、このポリシーからは確認できない。ポリシーは提供者自身の記述であり、実装や運用の独立検証ではない。
 - [Animaでポーズとカメラ角度を調整するためのプロンプト例](articles/2026-12-10-author-anima.md) — unverified / コメント投稿者の提案であり、Animaで狙った構図が得られることやWD Tagger 14の説明精度は独立確認されていない。元投稿者は試したタグで狙いを再現できなかったと述べている。
@@ -31683,6 +31707,7 @@
 - [Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション](articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md) — unverified / 投稿本文の見える範囲では本CVEへの言及を確認できず、投稿とこのCVE記録の対応は未確認。CVE記録の説明に基づく情報であり、独立した実機検証ではない。
 - [Apple Human Interface Guidelines：ゲーム向けのデザイン](articles/2024-06-10-author-apple-human-interface-guidelines.md) — unverified / 投稿内のGodotゲーム比較は投稿者による単一作例の報告で、依頼文以外の条件も異なるため、改善の原因や一般的な効果は確認できない。Appleの指針とこの作例の結果は別の根拠として扱う。
 - [Apple Vision Pro × ARグラス/AI 技術検証｜OnePlanet Tech Blog #12](articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-12.md) — unverified / 具体的な実装手順、使用API・設定、位置補正の方式や精度は記事に記載されていない。再現性や実用時の性能は未確認。
+- [Apple Vision Pro × ARグラス/AI 技術検証｜OnePlanet Tech Blog #13](articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-13.md) — unverified / unverified。記事は各パネルの表示と基本操作を実装した段階と説明しており、実際の利用を想定した検証・作り込みは今後としている。AIとの連携も未実装と記載。
 - [Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates](articles/2026-12-14-author-apple-expands-siri-ai-to-make-it-even-more-helpful-redesigns-the-health-app-brin.md) — unverified / Siri AIはベータ版で、対応デバイス・言語・地域に条件があり、一部のサーバー機能には日次利用上限がある。記事の機能説明はAppleの公表内容であり、独立した実機検証ではない。
 - [Apple 智能现已面向中国用户推出](articles/2026-12-16-author-apple.md) — unverified / 公式ページ上部と記事末尾の公開日は12月16日。検索結果の取得内容には12月15日と表示されたため、直接閲覧した本文の日付を採用。投稿の15日という記述は採用しない。
 - [Appleの未公開Macアプリ「Harbor」に関する報道](articles/2026-11-10-author-apple-mac-harbor.md) — unverified / 記事はHarborをClarisブランドでprivate preview中と報じるが、一般公開の有無、対応Mac・macOS、利用条件や料金、プライバシー説明の実装は確認できていない。一般公開が近いとの記述は記事の見通し。
@@ -32257,6 +32282,7 @@
 - [GTA 6: ゲーム内で説明されない8つのヒント](articles/2026-11-18-author-gta-6-8.md) — unverified / 操作・効果は記事著者の記述で、独立した実機検証や公式資料による裏付けは確認していない。特に「爆発なら何でも金庫を開けられる」「濃青の建物はすべて入れる」などの一般化、記載された操作と効果の再現性は未確認。
 - [GTA 6でLuciaが使う6つの格闘技の操作手順](articles/2026-12-24-author-gta-6-lucia-6.md) — unverified / 各操作手順の実用性・再現性、および公式仕様との一致は未確認。
 - [GTA 6のFocus modeを使い、レベルを上げる方法](articles/2026-12-08-author-gta-6-focus-mode.md) — unverified / Focusの各機能や「1ラウンド+2%・約8分で1レベル」という数値は投稿者の説明で、独立した実機検証は確認できていない。リンク先のガイド本文は取得できず、手順の再現性も未確認。投稿日時は公開ミラーで2026-12-08と確認したが、Xの一次ページは取得できなかった。
+- [GTA 6の隠し車両情報を整理する際の確認ポイント](articles/2026-12-30-roundtablespace-gta-6.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [GTA VIのPC動作を検討する際の低価格構成の話題](articles/2026-11-26-realmarvelx-gta-vi-pc.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Game UI Discoveries: What Players Want](articles/2010-02-23-author-game-ui-discoveries-what-players-want.md) — unverified / 著者によるゲーム事例の分析と設計上の主張であり、独立したユーザー調査や比較実験による有効性の検証は記事内で示されていない。
 - [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](articles/2026-12-05-author-gamerecon-benchmarking-and-advancing-interactive-world-reconstruction-through-re.md) — unverified / ベンチマーク一式とReconEvolve-rsiのコードは、著者の公式リポジトリで整理・公開準備中とされ、今回利用できることは確認できていない。論文の実験結果・改善幅は著者らの報告であり、独立した再現確認ではない。
@@ -32355,6 +32381,7 @@
 - [Googleの音声文字起こしモデル Gemini Transcribe 1 / Gemini Transcribe Live 1 の紹介](articles/2026-12-14-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md) — unverified / 記事は公的資料や複数の報道を基にAIが内容を整理・再構成したものと明記し、誤りや不確定な情報の可能性を案内している。ベンチマークや製品展開に関する記事中の記述はGoogle側の発表を含み、独立した実測結果としては確認していない。
 - [Googleアカウントのデータをエクスポートする手順と復元時の注意](articles/2026-11-18-author-google.md) — unverified / Google公式ヘルプで確認できたのはTakeoutの一般的な手順・仕様であり、記事にあるChromeの各操作やアカウント停止後のデータ取得可否を個別には裏付けていない。バックアップでアカウント停止の影響を回避できるとの保証はない。記事のパスワードCSVは平文との記述があり、保管・削除に注意が必要。記事の実用性・再現性は独立検証していない（unverified）。
 - [Googleトルコ地域の「20x」利用に関する投稿](articles/2026-11-21-wquguru-google-20x.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [GradeLink：スマホのブラウザからDaVinci Resolveを操作する方法](articles/2026-12-21-author-gradelink-davinci-resolve.md) — unverified / 記事に掲載された手順の実用性・再現性は独立確認されていない。記事では、DaVinci Resolveの対応バージョンと無償版・Studio版の違いを確認できていないとしている。
 - [Grafana LabsのO11y-1 FlashとGavel-1発表](articles/2026-12-10-author-grafana-labs-o11y-1-flash-gavel-1.md) — unverified / 性能・費用・速度の数値はGrafana Labsの発表に記載された評価結果。O11y-1 Flashの比較は同社が示す公開ベンチマーク上の結果、Gavel-1の比較は同社内テストであり、独立した再現確認はしていない。実用環境での効果や再現性は未確認。
 - [Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](articles/2026-11-20-author-granary-v2-scalable-multilingual-speech-data-curation-for-predictable-and-contro.md) — unverified / 本文に記載された処理性能や下流モデルの評価値は著者らの報告であり、独立に再測定した結果ではない。公開データは処理済みコレクション全体の一部と記載されている。
@@ -32829,6 +32856,7 @@
 - [Museとfreee-mcpを接続し、レシートから経費登録を試す](articles/2026-12-25-author-muse-freee-mcp-1899301cde.md) — unverified / 動画内の経費登録の動作や精度は独立確認していません。説明欄では、確定申告に関する一部連携は2027年1月中旬以降としています。
 - [MuseにBlenderをインストールし、PLATEAUの東京駅データから動画を作った記録](articles/2026-11-05-author-muse-blender-plateau.md) — unverified / 具体的な操作コマンドや再現用ファイルは記事に掲載されておらず、第三者による再現確認もない。BlenderのEEVEEレンダリング時間やMuseのメモリ制約は著者がチャットから得た説明で、独立測定ではない。
 - [Museにホーム画面を作らせた制作例とコツ](articles/2026-12-22-author-muse-24663be081cc8c9c.md) — unverified / 制作時間や無料枠内での完成、ホーム画面の機能は投稿者の報告で、独立した実測・再現確認はない。投稿には手順の要点があるが、完全な操作手順や設定値は示されていない。
+- [Museに依頼してAnima CPU用WebUIを作る案](articles/2026-12-30-sep_is_heim-muse-anima-cpu-webui.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Museに全振りしてみた](articles/2026-11-05-author-muse.md) — unverified / unverified。構成や効果は作者の運用報告であり、独立した動作確認・再現性は未確認。
 - [Museに雑に投げて頭を空けておく](articles/2026-11-15-author-muse.md) — unverified / 利用例と効果は著者本人の報告であり、各連携や定期確認の動作・実用性・再現性は独立に確認されていない。
 - [MuseのVM入れ替わりの実測と、消失を前提にしたジョブ運用](articles/2026-11-19-author-muse-vm.md) — unverified / 入れ替わり頻度、永続性の範囲、性能比較などは著者の2026-11-17〜19の環境での報告であり、他環境での再現性や一般性は未確認。記事自身も5分未満の世代を数え落とす可能性を記載している。
@@ -33249,6 +33277,7 @@
 - [Strata 0.2.35 release issue: maintainer’s report and community discussion](articles/2026-12-20-author-strata-0.2.35-release-issue-maintainer-s-report-and-community-discussion.md) — unverified / 欠落の規模や原因、Claude Codeが意図的に削除したという説明は、この記事内の開発者報告であり独立に確認されていない。コメント欄の推測を事実として扱わないこと。
 - [Strataのキャッシュ設定とコード生成品質に関するA/B報告](articles/2026-12-03-author-strata-a-b.md) — unverified / 投稿者のベンチマーク結果・コード品質評価はissue内の報告で、独立検証は確認できていない。本文でもサンプル数や確率性などの限界が述べられており、設定が品質低下を引き起こしたとは確定していない。
 - [Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards](articles/2026-12-23-author-strategic-planning-for-full-clearances-in-chinese-eight-ball-billiards.md) — unverified / 記載されたスコアや計算時間の結果は論文内のシミュレーション報告。実機での効果や、第三者による再現性は確認していない。
+- [Stream Agentsで音声・動画対応AIエージェントを構築する際の検討点](articles/2026-12-29-samsom32450-stream-agents-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [StreamRender-H3：コードゲームエンジンとストリーミング拡散レンダリングによるインタラクティブな世界](articles/2026-12-23-author-streamrender-h3.md) — unverified / 記事の実測値とデモは著者による報告であり、独立検証ではない。公開時点の評価対象はレースゲーム1シナリオで、レンダラー等もレースデータのみで学習したと記事に記載。一般のゲームへの適用範囲や再現性は未確認。
 - [Streaming 100 TB+ Robot Datasets](articles/2026-12-22-author-streaming-100-tb-robot-datasets.md) — unverified / 性能値は記事の著者による特定構成での測定報告で、独立再測定は未確認。記事はサンプリング方法が全データの均一な混合を保証しないこと、学習中にデータセットを変更しないことを説明している。
 - [Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency](articles/2026-11-19-author-streaming-aaa-streaming-aaa-game-video-generation-at-high-resolution-high-frame.md) — unverified / 43 FPSと約198 msは著者らの報告値。論文では198 msをネットワーク伝送とコーデックのオーバーヘッドを除く理論上の計算レイテンシとして算出しており、実プレイ時の総遅延を示す値ではない。評価対象は主に単一ゲームタイトルのデータで、未知のゲームへの一般化には限界があると著者らは記している。独立した再現・実機検証は未確認。
@@ -33716,6 +33745,7 @@
 - [コーディング用AIのトークン料金と評価指標を比較する](articles/2026-12-29-stretchcloud-ai-7b12ae1f25b5d620.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [コードで作るAIイラストは、専用画像モデルの出力より便利](articles/2026-11-28-author-ai.md) — unverified / 記事で挙げる生成物の品質や編集性は著者の説明・評価であり、各環境での実用性や再現性は独立確認されていない。
 - [コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践](articles/2026-12-24-author-ai-ai.md) — unverified / 記事に記載された成果・所要時間・検出件数は著者の報告で、独立した実測としては確認していない。取り組みはPOC段階であり、本番環境で未構築の検証も含まれる。
+- [サイバーセキュリティ資料集をRAGや学習素材として検討する](articles/2026-11-26-nft_chen-rag.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [サカナAI、経産省・NEDO事業に採択。最大220億円支援へ](articles/2026-12-25-author-ai-nedo-220.md) — unverified / 最大220億円は経済産業相の会見内容として記事が報じた支援上限で、確定した支給額や契約額はこの記事から確認できない。研究開発成果や2027年の試験提供は記事中の発表・予定であり、実現状況は未確認。
 - [サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて](articles/2026-11-16-author-wordpress-30-web.md) — unverified / 情報漏洩件数の推移や増加原因、AIによる攻撃の説明は著者の記述であり、この記事内では独立した裏付けを確認していない。対策の効果や実用性も独立検証されていない。
 - [サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案](articles/2026-12-24-author-ceo-ai.md) — unverified / 提案内容は記事がアルトマン氏の投稿について報じたもので、独立した実施・効果の検証ではない。記事はAIの賢さの測定方法が示されていないと記している。
@@ -33780,6 +33810,7 @@
 - [モデルの能力とハーネスの適合を考える](articles/2026-10-12-bernat-vadell-d5322e77.md) — unverified / 投稿自体にベンチマークや導入効果の測定はない。
 - [モデル利用・価格・ベンチマークをまとめて選定や費用把握に使う](articles/2026-12-29-tidelines_ai-ff480554.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [モデル重みの公開と商用利用による開発者エコシステムの提案](articles/2026-12-30-xiaojia77888-4184de8d.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [モーター駆動の金属タイルとカメラで人に反応する壁面作品](articles/2026-12-29-roundtablespace-3acc2d14.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ](articles/2026-11-12-author-ai.md) — unverified / 記事によると、対象となるエージェントの具体例と制限の適用開始時期は発表時点で明らかにされていない。
 - [ランニングのGPS軌跡をクリスマスの絵にする](articles/2026-12-29-arnaudmercier-gps.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [レビュー記録から動作証明の候補を洗い出す方法](articles/2026-12-29-kanta13jp1-56815256.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
@@ -33832,6 +33863,7 @@
 - [公式MCP Ruby SDKがTier 1に到達](articles/2026-10-30-author-mcp-ruby-sdk-tier-1.md) — unverified / 適合性やTier 1要件の達成は公式ブログおよび評価資料の記載に基づく。個別環境での実機動作や独立した再測定は確認していない。記事は非実装のlegacy SSE transportを挙げる一方、Ruby SDK READMEはStreamable HTTP（including SSE）をサポートすると記載しており、両者は別のSSE対応を指す。
 - [公開モデルと商用モデルの性能・計算資源を比較する視点](articles/2026-12-29-yayajj666-38effa4c.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [公開済みサイトのSEO・GEO監査と再測定](articles/2026-09-02-jarvis11x-seo-geo.md) — unverified / 計測期間が異なり、SEO施策の効果と売上への寄与は独立検証できていない。
+- [公開統計を統合した米国マップの制作事例と活用の視点](articles/2026-11-26-nft_chen-52ab0407.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [公開重みモデルと商用クローズドモデルの比較検討](articles/2026-12-30-f5adon-ef9b78f7.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [内閣府「制度の在り方検討WGとりまとめ（案）」意見募集](articles/2026-12-18-author-wg.md) — unverified / 投稿者が挙げた11月27日版からの各変更点について、比較対象の旧版との照合はしていない。リンク先の公式案は本文上「令和８年11月27日」と記載されているため、12月18日公開の意見募集ページと案の表記日を区別すること。
 - [写真1枚から3Dアセットを作るツール DrakeMesh、TripoSG の形に元写真の色を4Kで焼き込み Blender で編集できる](articles/2026-12-21-author-1-3d-drakemesh-triposg-4k-blender.md) — unverified / 記事にある実行時間・GPUメモリ・作例の品質値は作者の計測または記述で、独立実測ではない。公式READMEも手順と仕様を説明する資料であり、この登録では実機動作や実用性を独立検証していない。
@@ -33968,6 +34000,7 @@
 - [楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AI駆動のECサイトへ｜AIに対応したKurage Vibe-CartでX-Directの全業務をAIで回す](articles/2026-11-17-author-yahoo-amazon-ai-ec-ai-kurage-vibe-cart-x-direct-ai.md) — unverified / 「数万件の商品データを人の100倍以上の速さで処理」「正確さが上がった」などの効果は著者の報告で、独立した測定条件や比較結果は記事に示されていない。提供元の製品ページはプロトタイプで動作保証がないと明記している。記事に記載された運用例が購入者の環境でも再現するかは未確認。
 - [楽天証券に不正アクセス 最大1125万口座の情報漏えい可能性](articles/2026-11-17-author-1125.md) — unverified / 2026年11月17日の初報時点の記事。楽天証券は11月24日の第2報で件数等を更新しているため、現在の調査結果として読む場合は最新の公式発表も確認すること。
 - [次世代のゲーム開発](articles/2026-12-21-author-745d3849.md) — unverified / GPT‑Adaを使った制作内容や所要時間、効果はOpenAIによる記事内の報告で、独立した実測ではありません。記事ではVoyager経由で一部の企業・研究機関に先行提供すると説明していますが、利用条件の詳細は不明です。
+- [歴史的な一夜をタクシー運転手として体験するAIゲームの題材](articles/2026-12-29-roundtablespace-ai-acbc8b5e49fa5a61.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [死後にスマホやSNSを見られたくない。データ削除を実現する方法を考える](articles/2026-11-27-author-sns.md) — unverified / 記事は完成したサービスの提供や一連の実機検証を報告するものではない。利用可否は端末・OS・登録方式・各サービスの条件に依存し、オフライン端末やクラウド、第三者が保有する複製などは即時または完全には削除できない。
 - [每周福利｜100M Tokens 等你领取！](articles/2026-11-20-author-100m-tokens.md) — unverified / 活動は北京时间 2026-11-29 23:59 に終了し、特典も同時刻に失効したため、現在は利用できない。Tokens の具体的な用途や対象モデルは記事に記載されていない。
 - [没入型体験施設の写真から人を消す──サマーインターンで挑んだワンダリア横浜の技術検証](articles/2026-10-21-author-96a3e4e5.md) — unverified / 人物除去はZone1とZone6での技術検証として報告されている。記事では全Zone対応や実運用可能な状態を示しておらず、公式アプリへの実装・提供も確認できない。
@@ -33985,6 +34018,7 @@
 - [無印良品「MUJI アプリ」顧客情報流出の可能性と注意事項](articles/2026-10-30-author-muji.md) — unverified / 公式発表の確認時点では、ダークウェブ等への流出や情報悪用の被害は確認されていないとされる。投稿にある「MUJIアプリの登録歴を思い出す（退会済みも対象）」は投稿者の案内であり、対象者の判定方法として公式発表が示した手順ではない。
 - [無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか](articles/2026-11-13-author-muji-card-16-5.md) — unverified / 記事は2026年11月13日時点の報道に基づく。良品計画は11月4日の第二報で、約109万件のMUJI Cardカード番号等が不正アクセスの対象となった可能性を公表している。記事自身も独自にシステム内部を確認していないと明記しており、設計上の評価は著者の見解として読む必要がある。
 - [無料AI利用枠を確認してバッチ処理を計画する](articles/2026-12-30-worldwide2060-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [無料AI利用枠を練習用プロジェクトに使う際のデータ管理](articles/2026-12-30-flyxncom-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [無料LinuxサーバーをAIエージェントやコンテナの試用に使う](articles/2026-12-29-karloeb0-linux-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [無料の動画モーキャプ「RGB MoCap」を試したらすごかった話](articles/2026-11-07-author-rgb-mocap.md) — unverified / 記事で報告される処理時間、メモリ・VRAM使用量、精度や補正効果は著者の特定環境・動画での結果であり、独立した測定や一般的な性能保証ではない。
 - [無料の画像生成AI「P-H3-Image」がすごい　参照画像1枚で同じ人物を自在に再現](articles/2026-11-09-author-ai-p-h3-image-1.md) — unverified / 「同じ人物を自在に再現」は記事筆者の作例に基づく報告で、独立した評価ではない。配布元の現行モデルページでは旧URLがP-Image-OSSへ転送される。配布元は2〜16メガピクセルの画像生成・編集を説明しているが、記事の16メガピクセル作例と同一の版・設定かは確認できない。配布元はMiniMax H3 Community Licenseを掲示しているため、利用条件はライセンス本文で確認が必要。
@@ -34477,6 +34511,7 @@
 - [Motion Graphics Skills for AI Coding Agents](entries/coding-agent/iart-ai-motion-skills.md) — unverified / iArtや各エージェントでの出力品質、性能比較、費用対効果はREADMEの作者による説明であり、独立した検証結果としては確認していない。
 - [Claude-Guardian](entries/coding-agent/claude-guardian-claude-guardian.md) — low-quality, unverified / READMEの広告欄はAdsPowerについて「有效降低封号风险」（アカウント停止リスクを効果的に下げる）と効果を主張しているが、このREADME内に独立した根拠は示されていない。 READMEにはアカウントのリスク低減や各種環境での実測・検証に関する作者の説明があるが、独立した検証結果は確認していない。パートナー広告と割引・紹介リンクを含む。READMEは購入前に公式ページを確認するよう案内している。
 - [SkillUI](entries/coding-agent/amaancoderx-npxskillui.md) — unverified / README内でバージョン情報に不整合があります。Package Infoでは最新1.3.4の最終更新を2026年4月10日とする一方、Version Historyでは1.3.4を5月8日公開と記載しています。機能や抽出結果の精度はREADME記載に基づき、独立検証していません。 GitHub APIでライセンスを確認できていません。
+- [rendergit](entries/coding-agent/karpathy-rendergit.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Apify Agent Skills](entries/coding-agent/apify-agent-skills.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Agent Client Plugin for Obsidian](entries/coding-agent/rait-09-obsidian-agent-client.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [Ovis](entries/coding-agent/ovis-sh-ovis.md) — unverified / 一次資料で未確認: 有効性。
@@ -41973,6 +42008,7 @@
 - [AURA: Audio-Driven Streaming Avatars in Real Time](articles/2026-11-20-author-aura-audio-driven-streaming-avatars-in-real-time.md) — unverified / 速度・品質の数値は記事中でKyutaiが報告した評価結果。第三者による独立検証や、記事の手順を用いた実環境での再現性は確認していない。
 - [After The Cut：表情演技と動画生成の継続手法](articles/2026-12-13-author-after-the-cut.md) — unverified / 手法の有効性や再現性は独立に検証されていない。記載された効果は作者の制作上の報告。
 - [AnyFlow 2.0 の basis head が実行時に適用されない問題と ComfyUI wrapper の修正・再計測](articles/2026-12-10-author-anyflow-2.0-basis-head-comfyui-wrapper.md) — unverified / RTX 5060 Ti環境の計測値や画質評価は記事著者の報告であり、独立実測ではない。記事自身も2枚生成の334.4秒はGPU0側でLoRAが外れていた値と後日訂正しており、速度比較には使えない。
+- [AtomicChat MAGI-2 W3A8](models/video-gen/atomicchat-magi-2-w3a8.md) — unverified / モデルページの見出しはMAGI-2 482Bとする一方、同じページのモデルサイズ欄は212B params、Q3のチェックポイント容量は214.73 GBと記載しています。482Bというパラメータ数はこの配布ページ内で確認できず、記載が食い違っています。配布者の実行報告は独立実測ではありません。ライセンスは非商用利用向けで、営利団体の内部評価を含む商用利用にはSand AIの事前の書面許可が必要と記載されています。
 - [BennyDaBall/HyperFlow-H3-Flash-INT8-ComfyUI](models/video-gen/bennydaball-hyperflow-h3-flash-int8-comfyui.md) — unverified / 重みはMiniMax H3 Community License。RTX5090・1344×768・124frames・6step46.1秒/疎注意38秒等は作者測定で他GPUの保証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Blenderの白動画を動作参照にしたMiniMax H3のIC改札通過生成記録](articles/2026-11-18-author-blender-minimax-h3-ic.md) — unverified / 手順と生成結果は記事著者の記録で、独立した再現確認はありません。著者の報告では主役レーンの通過は成立した一方、別レーンには板が残り、歩行や表示にも課題があります。著者自身も改善が文の変更だけによるものかは切り分けていません。
 - [CCP6/DopeRef](models/video-gen/ccp6-doperef.md) — unverified / ライセンス欄は「other」で、READMEは元のMiniMax H3ライセンスと利用規約に従うよう案内しているが、この配布ページだけでは適用条件の詳細を確定できない。画質改善の説明は配布者の記述および掲載比較に基づき、独立検証ではない。

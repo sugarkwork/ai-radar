@@ -1,5 +1,5 @@
 {
-  "count": 14532,
+  "count": 14546,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74773,6 +74773,28 @@
       ]
     },
     {
+      "name": "AIキャラクター制作でポーズ・服装・人物参考を組み合わせる素材ワーク台",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2125794668646637970",
+      "author": "awe0_io",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/awe0_io/status/2125794668646637970"
+      ],
+      "fetched_at": "2026-12-30T05:50:24.837527+00:00",
+      "path": "articles/2026-11-26-awe0_io-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIクラウドソーシングのサイトを作りました｜AIを使える在宅の人に、会社が直接頼む「X-Direct Kurage ビジネス」",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-27-ai-crowdsourcing-xdirect-kurage-business.html",
@@ -77951,6 +77973,28 @@
       ]
     },
     {
+      "name": "Androidの広告・位置情報・端末保護などを見直す設定",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2137983237469192311",
+      "author": "RoundtableSpace",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137983237469192311"
+      ],
+      "fetched_at": "2026-12-30T05:41:51.249940+00:00",
+      "path": "articles/2026-12-29-roundtablespace-android.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク",
       "genre": "article",
       "url": "https://angelo.studio/whats-new",
@@ -78858,6 +78902,27 @@
       "path": "articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-12.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Apple Vision Pro × ARグラス/AI 技術検証｜OnePlanet Tech Blog #13",
+      "genre": "article",
+      "url": "https://1planet.co.jp/tech-blog/oneplanet-r-and-d-01-14-202611",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事は各パネルの表示と基本操作を実装した段階と説明しており、実際の利用を想定した検証・作り込みは今後としている。AIとの連携も未実装と記載。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tokufxug/status/2125789444045516961"
+      ],
+      "fetched_at": "2026-12-30T05:43:43.049542+00:00",
+      "path": "articles/2026-11-20-author-apple-vision-pro-ar-ai-oneplanet-tech-blog-13.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -94032,6 +94097,28 @@
       ]
     },
     {
+      "name": "GTA 6の隠し車両情報を整理する際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138073834863345968",
+      "author": "RoundtableSpace",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138073834863345968"
+      ],
+      "fetched_at": "2026-12-30T05:43:15.439015+00:00",
+      "path": "articles/2026-12-30-roundtablespace-gta-6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GTA VIのPC動作を検討する際の低価格構成の話題",
       "genre": "article",
       "url": "https://x.com/RealMarvelX/status/2125803300817662154",
@@ -96466,6 +96553,30 @@
       "path": "articles/2026-12-14-author-government-of-canada-launches-free-course-to-help-canadians-understand-and-use-a.md",
       "purposes": [
         "learning"
+      ]
+    },
+    {
+      "name": "Go製リアルタイム音声・映像エージェント基盤の用途検討",
+      "genre": "article",
+      "url": "https://x.com/swiftalwyn13/status/2138001233902489800",
+      "author": "swiftalwyn13",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/swiftalwyn13/status/2138001233902489800"
+      ],
+      "fetched_at": "2026-12-30T05:36:59.031341+00:00",
+      "path": "articles/2026-12-29-swiftalwyn13-go.md",
+      "purposes": [
+        "agent-framework",
+        "tts-audio",
+        "language"
       ]
     },
     {
@@ -109022,6 +109133,28 @@
       ]
     },
     {
+      "name": "Museに依頼してAnima CPU用WebUIを作る案",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138065975715180814",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138065975715180814"
+      ],
+      "fetched_at": "2026-12-30T05:53:33.628785+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-muse-anima-cpu-webui.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Museに全振りしてみた",
       "genre": "article",
       "url": "https://x.com/Daihuku0015/status/2118347320664396269",
@@ -120565,6 +120698,28 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "Stream Agentsで音声・動画対応AIエージェントを構築する際の検討点",
+      "genre": "article",
+      "url": "https://x.com/samsom32450/status/2137999167742185631",
+      "author": "samsom32450",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/samsom32450/status/2137999167742185631"
+      ],
+      "fetched_at": "2026-12-30T05:37:33.525920+00:00",
+      "path": "articles/2026-12-29-samsom32450-stream-agents-ai.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -132723,6 +132878,29 @@
       ]
     },
     {
+      "name": "サイバーセキュリティ資料集をRAGや学習素材として検討する",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125789791409385809",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125789791409385809"
+      ],
+      "fetched_at": "2026-12-30T05:55:30.623835+00:00",
+      "path": "articles/2026-11-26-nft_chen-rag.md",
+      "purposes": [
+        "rag",
+        "security"
+      ]
+    },
+    {
       "name": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ",
       "genre": "article",
       "url": "https://www.neweconomy.jp/posts/637129",
@@ -134242,6 +134420,28 @@
       ]
     },
     {
+      "name": "モーター駆動の金属タイルとカメラで人に反応する壁面作品",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2137990786977603820",
+      "author": "RoundtableSpace",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137990786977603820"
+      ],
+      "fetched_at": "2026-12-30T05:41:00.416559+00:00",
+      "path": "articles/2026-12-29-roundtablespace-3acc2d14.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003127/",
@@ -135493,6 +135693,28 @@
       "path": "articles/2026-09-02-jarvis11x-seo-geo.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "公開統計を統合した米国マップの制作事例と活用の視点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125791308614963667",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125791308614963667"
+      ],
+      "fetched_at": "2026-12-30T05:48:59.561849+00:00",
+      "path": "articles/2026-11-26-nft_chen-52ab0407.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -138863,6 +139085,28 @@
       ]
     },
     {
+      "name": "歴史的な一夜をタクシー運転手として体験するAIゲームの題材",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2137998336766714308",
+      "author": "RoundtableSpace",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2137998336766714308"
+      ],
+      "fetched_at": "2026-12-30T05:38:52.817624+00:00",
+      "path": "articles/2026-12-29-roundtablespace-ai-acbc8b5e49fa5a61.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "死後にスマホやSNSを見られたくない。データ削除を実現する方法を考える",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-27-shigo-smartphone-sns-data-sakujyo.html",
@@ -139247,6 +139491,28 @@
       ],
       "fetched_at": "2026-12-30T04:58:57.946726+00:00",
       "path": "articles/2026-12-30-worldwide2060-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "無料AI利用枠を練習用プロジェクトに使う際のデータ管理",
+      "genre": "article",
+      "url": "https://x.com/flyxncom/status/2138108510021820481",
+      "author": "flyxncom",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/flyxncom/status/2138108510021820481"
+      ],
+      "fetched_at": "2026-12-30T05:39:22.116809+00:00",
+      "path": "articles/2026-12-30-flyxncom-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -155939,6 +156205,42 @@
         "coding-agent",
         "agent-framework",
         "development"
+      ]
+    },
+    {
+      "name": "rendergit",
+      "genre": "coding-agent",
+      "url": "https://github.com/karpathy/rendergit",
+      "repo": "karpathy/rendergit",
+      "license": "unknown",
+      "stars": 2558,
+      "language": "Python",
+      "created": "2025-08-20",
+      "updated": "2025-08-21",
+      "forks": 279,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138123665031971287"
+      ],
+      "fetched_at": "2026-12-30T06:00:15.533377+00:00",
+      "path": "entries/coding-agent/karpathy-rendergit.md",
+      "summary": "GitHubリポジトリを静的HTML 1ページにまとめ、コードの構文ハイライト、README・ドキュメントのMarkdown表示、ディレクトリツリー、ファイル一覧のサイドバーを提供する。Human Viewで閲覧し、LLM Viewではコードベース全体をCXMLテキストとしてコピーできる。バイナリや大きすぎるファイルは",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "web-ui"
       ]
     },
     {
@@ -435841,6 +436143,34 @@
       "path": "articles/2026-12-10-author-anyflow-2.0-basis-head-comfyui-wrapper.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AtomicChat MAGI-2 W3A8",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
+      "model": "AtomicChat/MAGI-2-W3A8",
+      "license": "other",
+      "downloads": 0,
+      "likes": 33,
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルページの見出しはMAGI-2 482Bとする一方、同じページのモデルサイズ欄は212B params、Q3のチェックポイント容量は214.73 GBと記載しています。482Bというパラメータ数はこの配布ページ内で確認できず、記載が食い違っています。配布者の実行報告は独立実測ではありません。ライセンスは非商用利用向けで、営利団体の内部評価を含む商用利用にはSand AIの事前の書面許可が必要と記載されています。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138029793526612218"
+      ],
+      "fetched_at": "2026-12-30T05:46:55Z",
+      "path": "models/video-gen/atomicchat-magi-2-w3a8.md",
+      "summary": "配布ページでは、MAGI-2のW3A8量子化チェックポイントをComfyUIで使い、音声付き動画を生成するモデルとして案内されています。配布者はRTX 5070 12 GBでの実行例として、1本の生成に11分23秒、ピークGPU使用量7.80 GiBと記載しています。",
+      "purposes": [
+        "video-gen",
+        "model-serving"
       ]
     },
     {

@@ -124,30 +124,30 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 14532 件** — リポジトリ 8972, プロンプト 24, リンク集 459, モデル 972, 記事 4105
+**収録 14546 件** — リポジトリ 8973, プロンプト 24, リンク集 459, モデル 973, 記事 4117
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 8972 |
+| リポジトリ | 8973 |
 | プロンプト | 24 |
 | リンク集 | 459 |
-| モデル | 972 |
-| 記事 | 4105 |
+| モデル | 973 |
+| 記事 | 4117 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
-| コーディングエージェント | 2247 | `coding-agent` |
+| コーディングエージェント | 2248 | `coding-agent` |
 | 3D・モーション | 2098 | `3d-motion` |
-| 用途未判定 | 1905 | `unclassified` |
-| Web・UIデザイン | 1325 | `web-ui` |
-| モデル推論・配信 | 1251 | `model-serving` |
-| 言語モデル・自然言語処理 | 1216 | `language` |
-| 動画生成・編集 | 1129 | `video-gen` |
-| AIエージェント | 1027 | `agent` |
-| エージェント基盤・スキル開発 | 980 | `agent-framework` |
-| 音声認識・合成・音響 | 822 | `tts-audio` |
+| 用途未判定 | 1912 | `unclassified` |
+| Web・UIデザイン | 1327 | `web-ui` |
+| モデル推論・配信 | 1252 | `model-serving` |
+| 言語モデル・自然言語処理 | 1218 | `language` |
+| 動画生成・編集 | 1130 | `video-gen` |
+| AIエージェント | 1028 | `agent` |
+| エージェント基盤・スキル開発 | 981 | `agent-framework` |
+| 音声認識・合成・音響 | 823 | `tts-audio` |
 | ソフトウェア開発・テスト | 813 | `development` |
 | 作画・グラフィックデザイン | 805 | `graphics` |
 | 画像生成・編集 | 724 | `image-gen` |
@@ -157,11 +157,11 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 評価・ベンチマーク | 617 | `eval` |
 | モデル学習・調整 | 539 | `training` |
 | モデル設計・研究 | 520 | `model-design` |
-| データ分析・可視化 | 489 | `data` |
-| セキュリティ・プライバシー | 457 | `security` |
+| データ分析・可視化 | 490 | `data` |
+| セキュリティ・プライバシー | 458 | `security` |
 | 金融・クオンツ | 455 | `finance-quant` |
 | 文書処理・資料作成 | 436 | `documents` |
-| RAG・検索 | 351 | `rag` |
+| RAG・検索 | 352 | `rag` |
 | 対話AI・アシスタント | 339 | `assistant` |
 | ゲーム開発 | 336 | `game` |
 | プロンプト設計 | 319 | `prompting` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 12591 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 12605 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
