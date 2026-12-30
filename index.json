@@ -1,5 +1,5 @@
 {
-  "count": 14972,
+  "count": 14991,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75225,6 +75225,28 @@
       ]
     },
     {
+      "name": "AIで均質化する競争で差をつける要素",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138257646528680303",
+      "author": "masahirochaen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138257646528680303"
+      ],
+      "fetched_at": "2026-12-30T18:05:02.158650+00:00",
+      "path": "articles/2026-12-30-masahirochaen-ai-57e400d06f2ae926.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
       "genre": "article",
       "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
@@ -76115,6 +76137,29 @@
       ]
     },
     {
+      "name": "AIエージェント向け開発ワークフローを整える観点",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138192450653151622",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138192450653151622"
+      ],
+      "fetched_at": "2026-12-30T18:22:17.416905+00:00",
+      "path": "articles/2026-12-30-oldpann-ai-b3d9aed041400b05.md",
+      "purposes": [
+        "agent",
+        "development"
+      ]
+    },
+    {
       "name": "AIエージェント系GitHub上位10件を比較する調査の着眼点",
       "genre": "article",
       "url": "https://x.com/kk07082311/status/2138271840799994276",
@@ -76590,6 +76635,28 @@
       "path": "articles/2026-12-30-keyring_media-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AIモデルのコード流出報道を読む際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138234477184974872",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138234477184974872"
+      ],
+      "fetched_at": "2026-12-30T18:10:31.058200+00:00",
+      "path": "articles/2026-12-30-oldpann-ai.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -78472,6 +78539,28 @@
       ]
     },
     {
+      "name": "Adaption Labsの複数モデル提供を比較する際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138256263201067417",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138256263201067417"
+      ],
+      "fetched_at": "2026-12-30T18:06:46.342354+00:00",
+      "path": "articles/2026-12-30-oldpann-adaption-labs.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Adaptionの無料クレジットを使ったデータセット作成・モデル検証の検討",
       "genre": "article",
       "url": "https://x.com/lishishen7i/status/2138163172989108640",
@@ -79625,6 +79714,27 @@
       "path": "articles/2026-12-21-author-an-openai-employee-let-experimental-eim1-agents-online-and-things-took-a-bizarre-70dac89e84.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "An algebraic quantization of gravity from the null cone",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の主張を独立に検証したものではなく、実用性・再現性は未確認。投稿文にあるGPT-6 Astraの関与および約4億トークン使用は、確認したarXiv論文の概要・記載からは確認できない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125880521746174179"
+      ],
+      "fetched_at": "2026-12-30T18:05:35.706469+00:00",
+      "path": "articles/2026-11-25-author-an-algebraic-quantization-of-gravity-from-the-null-cone.md",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -89877,6 +89987,28 @@
       ]
     },
     {
+      "name": "ComfyUIで長尺シーンを生成する際の継続性検証",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2125881674697412679",
+      "author": "sep_is_heim",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2125881674697412679"
+      ],
+      "fetched_at": "2026-12-30T18:18:48.921936+00:00",
+      "path": "articles/2026-11-26-sep_is_heim-comfyui-6fc1bc97b18da16f.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ComfyUIで長尺動画を逐次アップスケールする手順",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/n0f190160e307",
@@ -95815,6 +95947,28 @@
       ],
       "fetched_at": "2026-12-30T17:49:25.364209+00:00",
       "path": "articles/2026-12-14-author-genius-act-occ-signals-readiness-to-accept-applications-and-waiver-requests.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GENIUS Actの施行日程とステーブルコイン情報の確認視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138139839090352319",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138139839090352319"
+      ],
+      "fetched_at": "2026-12-30T17:51:59.938089+00:00",
+      "path": "articles/2026-12-30-joejossy_12-genius-act.md",
       "purposes": [
         "unclassified"
       ]
@@ -106021,6 +106175,29 @@
       "path": "articles/2026-11-27-author-kandinsky-imagesr-2.0-seedvr2-steppe-comfyui.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Kanti Tinyを小型機器のオフライン英語音声案内に使う検討",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138225174893957500",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138225174893957500"
+      ],
+      "fetched_at": "2026-12-30T18:13:24.610083+00:00",
+      "path": "articles/2026-12-30-oldpann-kanti-tiny.md",
+      "purposes": [
+        "tts-audio",
+        "hardware"
       ]
     },
     {
@@ -123524,6 +123701,31 @@
       ]
     },
     {
+      "name": "SculptForgeとBlender、AIエージェントを組み合わせた表情豊かな3Dキャラクター制作",
+      "genre": "article",
+      "url": "https://x.com/maxz600/status/2125880284235366616",
+      "author": "maxz600",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/maxz600/status/2125880284235366616"
+      ],
+      "fetched_at": "2026-12-30T18:02:42.836343+00:00",
+      "path": "articles/2026-11-26-maxz600-sculptforge-blender-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "assets",
+        "animation"
+      ]
+    },
+    {
       "name": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.02036",
@@ -123914,6 +124116,29 @@
       "path": "articles/2026-12-30-manorgw-shadowrocket.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Shared-KVを使った多輪Agent訓練の再計算削減案",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138191093535740212",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138191093535740212"
+      ],
+      "fetched_at": "2026-12-30T18:22:49.200781+00:00",
+      "path": "articles/2026-12-30-oldpann-shared-kv-agent.md",
+      "purposes": [
+        "agent",
+        "hardware"
       ]
     },
     {
@@ -124958,6 +125183,28 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space（WorldFlow）",
+      "genre": "article",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値や品質・編集効果は著者らの実験および説明に基づくもので、独立検証ではない。記事上の動作例・手順についても、こちらで実機再現はしていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138209973360353408"
+      ],
+      "fetched_at": "2026-12-30T18:17:31.994800+00:00",
+      "path": "articles/2026-12-21-author-states-before-pixels-large-scale-text-to-video-generation-in-representation-spac.md",
+      "purposes": [
+        "video-gen",
+        "graphics"
       ]
     },
     {
@@ -150685,6 +150932,28 @@
       ]
     },
     {
+      "name": "長文脈エージェント向けの混合メモリ方式 MemGist",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138214845367689231",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138214845367689231"
+      ],
+      "fetched_at": "2026-12-30T18:14:33.621674+00:00",
+      "path": "articles/2026-12-30-oldpann-memgist.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "長時間稼働するAIエージェントの制作・検証と権限管理",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2137960588387000614",
@@ -150726,6 +150995,29 @@
         "automation",
         "language",
         "security"
+      ]
+    },
+    {
+      "name": "開発者向けAIクレジットをGPU検証や検索エージェントの試作に活用する",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138316417305120887",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138316417305120887"
+      ],
+      "fetched_at": "2026-12-30T18:04:43.011200+00:00",
+      "path": "articles/2026-12-30-oldpann-ai-gpu.md",
+      "purposes": [
+        "agent",
+        "development"
       ]
     },
     {
@@ -212767,6 +213059,28 @@
       ]
     },
     {
+      "name": "J-HARD-TTS-EVAL-v2：高難度日本語音声合成コーパスの構築と大規模システム評価",
+      "genre": "eval",
+      "url": "https://j-hard-tts-eval-v2.wenchinhuang.com/assets/documents/2026NovKenkyukai-paper.pdf",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文PDF本文は取得できず、IEICEの一次資料に掲載された抄録を確認。実用上の再現性やデモの現在の利用条件は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/unilightwf/status/2125828813540245922"
+      ],
+      "fetched_at": "2026-12-30T18:16:28.021626+00:00",
+      "path": "articles/2026-11-18-author-j-hard-tts-eval-v2.md",
+      "purposes": [
+        "eval",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.44913",
@@ -213331,6 +213645,28 @@
       "purposes": [
         "eval",
         "training"
+      ]
+    },
+    {
+      "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.47147",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138194280904815093"
+      ],
+      "fetched_at": "2026-12-30T18:20:49.300504+00:00",
+      "path": "articles/2026-12-29-author-pixelworld-physically-consistent-video-generation-with-pixel-programming.md",
+      "purposes": [
+        "eval",
+        "video-gen",
+        "3d-motion",
+        "language"
       ]
     },
     {
@@ -254106,6 +254442,30 @@
       ]
     },
     {
+      "name": "Claude for Open Source",
+      "genre": "link-service",
+      "url": "https://claude.com/contact-sales/claude-for-oss",
+      "pricing": "freemium",
+      "pricing_detail": "対象者向けにClaude Ultraを6か月無料提供。期間終了時、有料プラン利用者はキャンセルしなければ従来のプランと料金に戻り、無料プラン利用者は無料プランに戻る。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "申請ページは6か月無料を案内していますが、申請の承認条件や利用上限の詳細はこのページに記載されていません。",
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138251499322954233"
+      ],
+      "fetched_at": "2026-12-30T18:07:37Z",
+      "path": "links/link-service/claude.com-claude-for-open-source.md",
+      "summary": "オープンソースへの貢献者を支援する、AnthropicのClaude Ultra 6か月無料プログラム。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Claude for Startups",
       "genre": "link-service",
       "url": "https://claude.com/programs/startups",
@@ -259541,6 +259901,42 @@
       "purposes": [
         "mcp-server",
         "web-ui"
+      ]
+    },
+    {
+      "name": "mcp-use",
+      "genre": "mcp-server",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "repo": "mcp-use/mcp-use",
+      "license": "MIT",
+      "stars": 11119,
+      "language": "TypeScript",
+      "created": "2025-03-28",
+      "updated": "2026-12-29",
+      "forks": 1598,
+      "open_issues": 154,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 149580,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある毎秒10,982操作、公式MCP TypeScript SDK v2比36%増、インストールサイズ82%減、OAuth対応の記述は、添付されたREADMEでは確認できない。投稿本文ではスループット値をechoツールによるプロジェクト側の測定と説明しており、独立検証値ではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138054026730393648"
+      ],
+      "fetched_at": "2026-12-30T18:01:35.006438+00:00",
+      "path": "entries/mcp-server/mcp-use-mcp-use.md",
+      "summary": "MCPサーバーの作成、テスト、デプロイを支援するTypeScriptフレームワーク。READMEでは、ツールにReact Viewを結び付ける例、ブラウザーまたはCLIからのInspector利用、ローカルサーバーをChatGPTやClaudeで試すためのトンネルを紹介している。",
+      "purposes": [
+        "mcp-server",
+        "ops",
+        "assistant"
       ]
     },
     {
@@ -288286,6 +288682,30 @@
       ]
     },
     {
+      "name": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "genre": "model-serving",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文段階の著者報告であり、独立した再現確認は未実施。実用環境での効果や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138306427760640254"
+      ],
+      "fetched_at": "2026-12-30T18:02:41.953559+00:00",
+      "path": "articles/2026-12-29-author-cast-locality-aware-co-location-for-efficient-multi-agent-llm-serving.md",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "Clairvoyance-2b-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/mradermacher/Clairvoyance-2b-GGUF",
@@ -291148,6 +291568,34 @@
       "summary": "モデルカードによると、MemT-1.0-Proはバックボーンの注意機構と並行して動くネイティブメモリ機構を備え、対話履歴をメモリ状態に保持して後続の応答に使う。カードには、履歴をメモリに保存して平文の会話コンテキストを消去する例、メモリ状態を保存・復元する例、通常の平文コンテキストで生成する例がある。これらの機能説明と",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "MiniCPM-o 5.5",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "model": "openbmb/MiniCPM-o-5_5",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語の入力・出力対応範囲は、確認したモデルカードで明記を確認できない。メモリ・遅延の数値とベンチマークはモデル作者の報告で、独立検証は未確認。",
+      "downloads": 702,
+      "likes": 645,
+      "created": "2026-12-28",
+      "updated": "2026-12-30",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138238278436528198"
+      ],
+      "fetched_at": "2026-12-30T18:09:45Z",
+      "path": "models/model-serving/openbmb-minicpm-o-5_5.md",
+      "summary": "作者は、音声とライブ映像を受け取りながら、発話・推論・ツール実行を並行する全二重マルチモーダルモデルと説明している。ツール実行中も会話を続け、ユーザーの割り込みや意図の変化に対応する設計。",
+      "purposes": [
+        "model-serving",
+        "vision"
       ]
     },
     {
