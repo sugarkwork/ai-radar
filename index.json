@@ -1,5 +1,5 @@
 {
-  "count": 14629,
+  "count": 14642,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74389,6 +74389,30 @@
       ]
     },
     {
+      "name": "AIで敵キャラクターを量産し、ゲーム用3D素材へ仕上げる制作工程",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138096505353650330",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138096505353650330"
+      ],
+      "fetched_at": "2026-12-30T10:16:42.430726+00:00",
+      "path": "articles/2026-12-30-tetumemo-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "hardware"
+      ]
+    },
+    {
       "name": "AIで業務効率化・業務自動化を始める電子書籍『AIシステム基盤の作り方』｜X-Direct Kurage Mind で下書きから応援して読める",
       "genre": "article",
       "url": "https://www.exdirect.net/guide/ai-gyomu-kouritsuka-ebook-kurage-mind",
@@ -92870,6 +92894,28 @@
       ]
     },
     {
+      "name": "Flowの月末クレジット管理と歴史映像制作の活用案",
+      "genre": "article",
+      "url": "https://x.com/DDJCXX/status/2138123396580041179",
+      "author": "DDJCXX",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/DDJCXX/status/2138123396580041179"
+      ],
+      "fetched_at": "2026-12-30T10:09:24.632350+00:00",
+      "path": "articles/2026-12-30-ddjcxx-flow.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30512",
@@ -98224,6 +98270,28 @@
       ]
     },
     {
+      "name": "Halationで調整可能な動的背景素材を制作する用途",
+      "genre": "article",
+      "url": "https://x.com/CY160909/status/2125816602390151274",
+      "author": "CY160909",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2125816602390151274"
+      ],
+      "fetched_at": "2026-12-30T10:40:46.222408+00:00",
+      "path": "articles/2026-11-26-cy160909-halation.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Handoff Debt: 中断されたコーディング作業の引き継ぎコスト",
       "genre": "article",
       "url": "https://arxiv.org/abs/2606.02875v2",
@@ -102692,6 +102760,29 @@
       ]
     },
     {
+      "name": "JPEGの古い挿絵を編集可能なベクター作品にするAI活用",
+      "genre": "article",
+      "url": "https://x.com/nekitory/status/2138125771579211983",
+      "author": "nekitory",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nekitory/status/2138125771579211983"
+      ],
+      "fetched_at": "2026-12-30T10:05:33.805692+00:00",
+      "path": "articles/2026-12-30-nekitory-jpeg-ai.md",
+      "purposes": [
+        "graphics",
+        "agent"
+      ]
+    },
+    {
       "name": "JPYC決済の始め方 — AIエージェントが買えるお店にする x402 入門",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/jpycpay",
@@ -104259,6 +104350,28 @@
       "path": "articles/2026-12-14-author-llm-harnessweaver-31.5-56.8.md",
       "purposes": [
         "agent",
+        "language"
+      ]
+    },
+    {
+      "name": "LLMニュース年表と能力スコアの推移を振り返る方法",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138085175439634658",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138085175439634658"
+      ],
+      "fetched_at": "2026-12-30T10:29:42.716745+00:00",
+      "path": "articles/2026-12-30-tetumemo-llm.md",
+      "purposes": [
         "language"
       ]
     },
@@ -109416,6 +109529,29 @@
       "path": "articles/2026-11-21-author-muru.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Muse AI Agentの活用例を領域別に探す",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2125811786414735657",
+      "author": "shenxiankk",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125811786414735657"
+      ],
+      "fetched_at": "2026-12-30T10:26:33.328798+00:00",
+      "path": "articles/2026-11-26-shenxiankk-muse-ai-agent.md",
+      "purposes": [
+        "agent",
+        "automation"
       ]
     },
     {
@@ -115976,6 +116112,28 @@
       "purposes": [
         "training",
         "model-serving"
+      ]
+    },
+    {
+      "name": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44512",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値と性能上の効果は論文著者の報告であり、独立検証は未確認。投稿文のQwen3-4Bの数値は、論文本文の評価設定・表との対応をこの確認では照合できていないため、論文全体の結果として一般化しないこと。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138079919452373097"
+      ],
+      "fetched_at": "2026-12-30T10:33:40.008623+00:00",
+      "path": "articles/2026-12-28-author-queso-storage-assisted-quantization-error-compensation-for-on-device-llm-inferen.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -133764,6 +133922,29 @@
       ]
     },
     {
+      "name": "コード生成AIで小規模ロボット課題を試作・改善する考え方",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138080493904298116",
+      "author": "NFT_Chen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138080493904298116"
+      ],
+      "fetched_at": "2026-12-30T10:34:17.435641+00:00",
+      "path": "articles/2026-12-30-nft_chen-ai.md",
+      "purposes": [
+        "coding-agent",
+        "robotics"
+      ]
+    },
+    {
       "name": "コード生成によるAIの学習・ロボット制御という提案",
       "genre": "article",
       "url": "https://x.com/livermoerR/status/2138165162247074285",
@@ -142152,6 +142333,28 @@
       ]
     },
     {
+      "name": "画面を見て記録し、後から検索するAIアシスタントの活用案",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138079026308579635",
+      "author": "Ryrenz",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138079026308579635"
+      ],
+      "fetched_at": "2026-12-30T10:37:29.123554+00:00",
+      "path": "articles/2026-12-30-ryrenz-ai.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "画面を隠したスマホPIN入力動画でのAI推測テスト",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2133109950696374543",
@@ -143367,6 +143570,28 @@
       "purposes": [
         "coding-agent",
         "graphics"
+      ]
+    },
+    {
+      "name": "複数モデルで分担するClaude Codeの運用案",
+      "genre": "article",
+      "url": "https://x.com/xsmryze/status/2138093530102808770",
+      "author": "xsmryze",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/xsmryze/status/2138093530102808770"
+      ],
+      "fetched_at": "2026-12-30T10:18:42.015721+00:00",
+      "path": "articles/2026-12-30-xsmryze-claude-code.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -317576,6 +317801,40 @@
       ]
     },
     {
+      "name": "Obsidian Prism",
+      "genre": "other",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "repo": "RMvdesi/obsidian-prism",
+      "license": "GPL-3.0",
+      "stars": 6435,
+      "language": "JavaScript",
+      "created": "2026-11-17",
+      "updated": "2026-12-30",
+      "forks": 302,
+      "open_issues": 49,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 50045,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が挙げるTPS/TTFT、10種類のコンテキスト内訳、Swarm監視、セッション移行、CLIのstatusLineなどは、添付READMEの確認範囲では確認できない。投稿記載の機能をこのリポジトリの機能としては扱わない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125825869428265211"
+      ],
+      "fetched_at": "2026-12-30T10:21:56.631724+00:00",
+      "path": "entries/other/rmvdesi-obsidian-prism.md",
+      "summary": "公式READMEでは、Google Antigravity向けに複数テーマのギャラリー、会話・コード表示の調整、クォータ表示、思考内容・ツール要約・セッション名の翻訳、壁紙や拡張機能などを紹介している。クォータ表示については5時間枠と週間枠を表示すると説明している。",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "Slither",
       "genre": "other",
       "url": "https://github.com/crytic/slither",
@@ -320522,6 +320781,41 @@
       "summary": "ポケモン本編シリーズのセーブエディター。READMEによると、セーブデータや個体ファイル、ふしぎなおくりものファイルなどを扱い、表示したデータを編集して保存できる。世代間転送時の形式変換、Pokémon ShowdownのセットやQRコードのインポート／エクスポートにも対応する。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MiniStack",
+      "genre": "other",
+      "url": "https://github.com/ministackorg/ministack",
+      "repo": "ministackorg/ministack",
+      "license": "MIT",
+      "stars": 5282,
+      "language": "Python",
+      "created": "2026-03-24",
+      "updated": "2026-12-30",
+      "forks": 584,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 37559,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには60以上のAWSサービス対応、互換性、起動時間・メモリ使用量などの記述があるが、この審査では独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138089996901143015"
+      ],
+      "fetched_at": "2026-12-30T10:22:23.441806+00:00",
+      "path": "entries/other/ministackorg-ministack.md",
+      "summary": "公式READMEによると、単一ポートで60以上のAWSサービスをエミュレートし、boto3、AWS CLI、Terraform、CDK、Pulumiなどから利用できる。アカウントIDとリージョンごとに状態を分離する機能、実際のPostgres/MySQLコンテナを起動するRDS、Redis/Valkeyを起動するEla",
+      "purposes": [
+        "ops",
+        "data"
       ]
     },
     {
@@ -335490,6 +335784,40 @@
       "purposes": [
         "game",
         "learning"
+      ]
+    },
+    {
+      "name": "Obico Server",
+      "genre": "other",
+      "url": "https://github.com/TheSpaghettiDetective/obico-server",
+      "repo": "TheSpaghettiDetective/obico-server",
+      "license": "AGPL-3.0",
+      "stars": 1972,
+      "language": "Python",
+      "created": "2019-01-02",
+      "updated": "2026-12-28",
+      "forks": 365,
+      "open_issues": 145,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 306252,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには任意の「過去10年以内のPC」で動くとの説明がありますが、具体的な必要スペックはこのREADME内で確認できません。メール通知にはSMTPアクセス可能なアカウントが必要です。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138115311115415763"
+      ],
+      "fetched_at": "2026-12-30T10:14:00.106550+00:00",
+      "path": "entries/other/thespaghettidetective-obico-server.md",
+      "summary": "3Dプリンターのウェブカメラ画像をAIで確認し、スパゲッティ状の失敗やベッドから外れた部品などを検出した際に通知し、印刷を一時停止できます。ブラウザーまたはObicoアプリからの遠隔監視・操作、メール、Telegram、Discord、Slackなどの通知にも対応するとREADMEは説明しています。OctoPrintま",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
