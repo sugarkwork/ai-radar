@@ -1,5 +1,5 @@
 {
-  "count": 15091,
+  "count": 15106,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -82193,6 +82193,27 @@
       ]
     },
     {
+      "name": "Autoregressive Models Represent Multi-Token Numbers as Place-Scaled Helices",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45987",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の相関および活性介入による効果は著者らの報告。独立した再現性や実用性は確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138329116080230614"
+      ],
+      "fetched_at": "2026-12-30T22:01:36.428543+00:00",
+      "path": "articles/2026-12-29-author-autoregressive-models-represent-multi-token-numbers-as-place-scaled-helices.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "AvPlay：映像コンテンツの集約・再生",
       "genre": "article",
       "url": "https://x.com/bkdgiffug/status/2123221719716696573",
@@ -93311,6 +93332,28 @@
       ]
     },
     {
+      "name": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.16354",
+      "published": "2026-08-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と評価結果は論文著者による報告。独立した再現・実用性の確認は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138330848512340089"
+      ],
+      "fetched_at": "2026-12-30T21:50:08.803720+00:00",
+      "path": "articles/2026-08-17-author-drivecache-action-aware-cache-for-efficient-driving-world-model-inference.md",
+      "purposes": [
+        "model-serving",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Dubai commuters can now plan public transport trips, check bus arrival times on ChatGPT",
       "genre": "article",
       "url": "https://www.khaleejtimes.com/uae/transport/dubai-chatgpt-rta-app-plan-public-transport",
@@ -99108,6 +99151,28 @@
       ],
       "fetched_at": "2026-12-30T16:27:18.255506+00:00",
       "path": "articles/2026-11-26-crypto_alpha18-github-actions-telegram-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GitHub Actionsのランナーグループ更新遅延に備える",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138277996100231536",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138277996100231536"
+      ],
+      "fetched_at": "2026-12-30T22:15:44.224920+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-github-actions.md",
       "purposes": [
         "unclassified"
       ]
@@ -124176,6 +124241,27 @@
       ]
     },
     {
+      "name": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46437",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らは複数のモデル群・オプティマイザで学習率の転移を実験したと報告しているが、独立した再現確認はしていない。論文自身が、学習トークン数に応じた規則は導かないこと、有限サイズ効果や一部の未対応命令などの限界を挙げている。利用時は対象プログラムと条件を確認すること。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138330672171249715"
+      ],
+      "fetched_at": "2026-12-30T21:50:57.832017+00:00",
+      "path": "articles/2026-12-29-author-scaling-general-architectures-and-optimizers-with-automatic-parameterization.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Scaling Git at OpenAI",
       "genre": "article",
       "url": "https://openai.com/index/scaling-git-at-openai/",
@@ -124832,6 +124918,27 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "SealSense: Spatially Supervised Seal Text Recognition with Constrained Entity Correction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44173",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・処理時間・導入後の誤認識率低下は論文著者の報告。独立した再現確認はしていない。実運用評価の詳細な条件は本文で確認できた範囲に限りがある。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138329447220629968"
+      ],
+      "fetched_at": "2026-12-30T22:00:09.219852+00:00",
+      "path": "articles/2026-12-28-author-sealsense-spatially-supervised-seal-text-recognition-with-constrained-entity-cor.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -125793,6 +125900,25 @@
       ],
       "fetched_at": "2026-12-30T18:45:56.691609+00:00",
       "path": "articles/2026-12-30-venomz0-smooth-windows-11.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SoK: Economics for Decentralization",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45046",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138331095754043663"
+      ],
+      "fetched_at": "2026-12-30T21:45:10.817265+00:00",
+      "path": "articles/2026-12-28-author-sok-economics-for-decentralization.md",
       "purposes": [
         "unclassified"
       ]
@@ -127570,6 +127696,28 @@
       ],
       "fetched_at": "2026-12-30T02:26:09.824787+00:00",
       "path": "articles/2026-12-29-joejossy_12-tron-1ae276699d91504b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRON上のバーンとWINkLinkの定期開示を点検する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125902122021458379",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125902122021458379"
+      ],
+      "fetched_at": "2026-12-30T21:44:38.526614+00:00",
+      "path": "articles/2026-11-26-joejossy_12-tron-winklink.md",
       "purposes": [
         "unclassified"
       ]
@@ -131569,6 +131717,27 @@
       ],
       "fetched_at": "2026-12-21T17:36:48.263826+00:00",
       "path": "articles/2026-12-18-author-unlearning-mimicry-attack-on-the-limits-of-black-box-unlearning-verification.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Unleashing the Power of Graph Data Augmentation on Covariate Distribution Shift",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2211.02843",
+      "published": "2022-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIAの有効性は著者らが論文中で報告した実験結果に基づく。今回、実装の動作や結果の再現性を独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138330026323898473"
+      ],
+      "fetched_at": "2026-12-30T21:55:09.422894+00:00",
+      "path": "articles/2022-11-05-author-unleashing-the-power-of-graph-data-augmentation-on-covariate-distribution-shift.md",
       "purposes": [
         "unclassified"
       ]
@@ -138798,6 +138967,28 @@
       ]
     },
     {
+      "name": "アプリ更新の段階配信で障害拡大を抑える判断基準",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138368507335393663",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138368507335393663"
+      ],
+      "fetched_at": "2026-12-30T21:39:48.133805+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-daf0f489.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開",
       "genre": "article",
       "url": "https://www.watch.impress.co.jp/docs/news/2155885.html",
@@ -141936,6 +142127,28 @@
       "purposes": [
         "model-serving",
         "training"
+      ]
+    },
+    {
+      "name": "モバイルアプリの署名情報とストア提出手順を集約する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138368395074781257",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138368395074781257"
+      ],
+      "fetched_at": "2026-12-30T21:43:05.706115+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-6748ab08.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -145492,6 +145705,28 @@
         "language",
         "model-serving",
         "training",
+        "model-design"
+      ]
+    },
+    {
+      "name": "大规模MoE训练中，软件优化与机柜互联如何影响吞吐",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138278284727288004",
+      "author": "OLDPANN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138278284727288004"
+      ],
+      "fetched_at": "2026-12-30T22:13:28.012069+00:00",
+      "path": "articles/2026-12-30-oldpann-moe.md",
+      "purposes": [
         "model-design"
       ]
     },
@@ -208388,6 +208623,43 @@
       ]
     },
     {
+      "name": "Laminar",
+      "genre": "eval",
+      "url": "https://github.com/lmnr-ai/lmnr",
+      "repo": "lmnr-ai/lmnr",
+      "license": "Apache-2.0",
+      "stars": 3615,
+      "language": "TypeScript",
+      "created": "2024-08-29",
+      "updated": "2026-12-29",
+      "forks": 276,
+      "open_issues": 239,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 557330,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138293065639182556"
+      ],
+      "fetched_at": "2026-12-30T22:07:06.646412+00:00",
+      "path": "entries/eval/lmnr-ai-lmnr.md",
+      "summary": "AIエージェントのトレース、追跡したい挙動を平易な英語で記述するSignals、ローカルまたはCI/CDでの評価実行、評価結果の可視化、MCP/CLIを介したトレース・スパン・メトリクス・イベントのSQL照会を提供するとREADMEに記載。対応SDKの例としてVercel AI SDK、Browser Use、Stag",
+      "purposes": [
+        "eval",
+        "agent",
+        "development",
+        "ops"
+      ]
+    },
+    {
       "name": "StrykerJS",
       "genre": "eval",
       "url": "https://github.com/stryker-mutator/stryker-js",
@@ -267473,6 +267745,43 @@
         "3d-motion",
         "assets",
         "animation"
+      ]
+    },
+    {
+      "name": "Sculta Rattle",
+      "genre": "mcp-server",
+      "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "repo": "ShuaixinHuang/sculta-rattle",
+      "license": "GPL-3.0",
+      "stars": 359,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-30",
+      "forks": 28,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 171853,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138276896509153654"
+      ],
+      "fetched_at": "2026-12-30T22:16:35.234430+00:00",
+      "path": "entries/mcp-server/shuaixinhuang-sculta-rattle.md",
+      "summary": "MCP経由でAIアシスタントに寸法を指定し、パラメトリック部品を作成できます。READMEは、取付板の穴位置・スロット幅・ポケット深さを指定してSTEP実体とPDF三面図を一度に生成する例、歯車の干渉チェック、機構アニメーション、オフラインStudioでのモデル確認と形式変換を説明しています。これらはREADMEの説明",
+      "purposes": [
+        "mcp-server",
+        "documents",
+        "animation",
+        "assistant"
       ]
     },
     {
@@ -334713,6 +335022,43 @@
       ]
     },
     {
+      "name": "StarVLA",
+      "genre": "other",
+      "url": "https://github.com/starVLA/starVLA",
+      "repo": "starVLA/starVLA",
+      "license": "unknown",
+      "stars": 4061,
+      "language": "Python",
+      "created": "2025-10-09",
+      "updated": "2026-12-26",
+      "forks": 537,
+      "open_issues": 93,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 72838,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づく登録。投稿の「16 simulation benchmark integrations」「62 contributors」およびMITライセンスは、提示されたREADME本文では確認できない。ライセンスは取得済みメタデータでもunknown。READMEはstarMoEについてQwen3-VL-MoEとQwen4-MoEを挙げるが、詳細な依存関係・実行条件はこの資料範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138330950740349242"
+      ],
+      "fetched_at": "2026-12-30T21:48:45.429585+00:00",
+      "path": "entries/other/starvla-starvla.md",
+      "summary": "READMEでは、ロボット研究向けにモデル、データ、trainer、config、evaluationなどを分離したコードベースとして説明している。各要素を差し替えて試作や個別デバッグを行う設計を掲げる。NewsにはstarMoE（Qwen3-VL-MoE、Qwen4-MoE向け）、複数のシミュレーションベンチマーク統",
+      "purposes": [
+        "eval",
+        "language",
+        "development",
+        "robotics"
+      ]
+    },
+    {
       "name": "OpenRewrite",
       "genre": "other",
       "url": "https://github.com/openrewrite/rewrite",
@@ -343923,6 +344269,40 @@
       "summary": "目標コントラスト比を指定して、UI向けの色のスケールを生成する。Webアプリでは基準色と目標比を調整し、URLで設定を共有できる。JavaScriptパッケージは generateContrastColors() を提供する。",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Indra OCR",
+      "genre": "other",
+      "url": "https://github.com/datalab-to/indra",
+      "repo": "datalab-to/indra",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコードのライセンスをApache-2.0、モデルのライセンスをOpenRAIL-Mと区別しています。モデルの利用条件の詳細はREADMEの記載だけでは確認できません。",
+      "stars": 2227,
+      "forks": 228,
+      "open_issues": 14,
+      "size_kb": 10911,
+      "language": "Python",
+      "created": "2026-10-13",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 14,
+      "commits_90d": 33,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138309966150902141"
+      ],
+      "fetched_at": "2026-12-30T22:04:56.022268+00:00",
+      "path": "entries/other/datalab-to-indra.md",
+      "summary": "PDFや画像からMarkdown・テキスト・JSONを出力するOCRパイプラインです。READMEによると、JSONには行やブロックのボックス、ラベル、読み順、信頼度を含められます。手書き、傾いたページ、80以上の言語に対応するとREADMEは説明しています。",
+      "purposes": [
+        "documents"
       ]
     },
     {
