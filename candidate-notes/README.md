@@ -17,6 +17,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138074071837589654)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2138257657870049383)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2125837707159236667)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -42,6 +44,8 @@
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2138098118478467541)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: jasoncoderx_ai の投稿](https://x.com/jasoncoderx_ai/status/2125885684401496480)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2138129891006816451)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2138129802204996049)
@@ -77,6 +81,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2138139161651773615)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2138037387603370124)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138258551596523794)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138224829375631381)
@@ -87,10 +93,14 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138158391562272851)
   - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2138025516313559242)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138237195362435405)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138198014233886872)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: FiniYang の投稿](https://x.com/FiniYang/status/2125888104347410794)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Engputer の投稿](https://x.com/Engputer/status/2138109798671663452)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -104,6 +114,13 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: AnderSon90X の投稿](https://x.com/AnderSon90X/status/2125881014694346877)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AIWarper の投稿](https://x.com/AIWarper/status/2138017943292424252)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125829660537942299)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF>。
 - [X: 0xGky の投稿](https://x.com/0xGky/status/2125885271182922217)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 ## 2026-12-30（日本時間）
