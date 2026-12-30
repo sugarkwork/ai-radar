@@ -1,5 +1,5 @@
 {
-  "count": 14891,
+  "count": 14907,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23864,6 +23864,41 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "turntable-person",
+      "genre": "3d-motion",
+      "url": "https://github.com/kesusugar/turntable-person",
+      "repo": "kesusugar/turntable-person",
+      "license": "MIT",
+      "stars": 41,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 214,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の再現性と新しい人物での成果は独立検証されていない。READMEは実プロジェクトで受け入れられた人物を作成したと述べるが、別プロジェクトでの確認ではない。GNMの重みはリポジトリに含まれず、別途取得が必要。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2138167242881720622"
+      ],
+      "fetched_at": "2026-12-30T16:30:51.309495+00:00",
+      "path": "entries/3d-motion/kesusugar-turntable-person.md",
+      "summary": "体と顔のターンテーブル動画を入力として、人物の近景GLB（骨格、6種類の動作、14種類の表情、まばたき付き）と、最大8,700三角形の遠景用GLBを作る12段階のエージェント向け手順書・ツール群。README記載の目標仕様は近景48,000〜55,000三角形、ファイル最大5.6 MB。",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -72722,6 +72757,29 @@
       ]
     },
     {
+      "name": "8GB RTX 5060で試すComfyUI短編映像制作の構成例",
+      "genre": "article",
+      "url": "https://x.com/hiwise_aigc/status/2138262957951971329",
+      "author": "hiwise_aigc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2138262957951971329"
+      ],
+      "fetched_at": "2026-12-30T16:23:03.630481+00:00",
+      "path": "articles/2026-12-30-hiwise_aigc-8gb-rtx-5060-comfyui.md",
+      "purposes": [
+        "video-gen",
+        "media"
+      ]
+    },
+    {
       "name": "8つのカメラアングルでAI生成の部屋を一貫させる手順",
       "genre": "article",
       "url": "https://www.reddit.com/r/comfyui/comments/1y4cxme/how_i_kept_one_aigenerated_room_consistent_across/",
@@ -74996,6 +75054,29 @@
       ]
     },
     {
+      "name": "AIで紙の説明書をスマホ向けインタラクティブガイドにする提案",
+      "genre": "article",
+      "url": "https://x.com/0xshimei/status/2138180034376446024",
+      "author": "0xshimei",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xshimei/status/2138180034376446024"
+      ],
+      "fetched_at": "2026-12-30T16:23:55.646994+00:00",
+      "path": "articles/2026-12-30-0xshimei-ai.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる",
       "genre": "article",
       "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
@@ -77075,6 +77156,28 @@
       ],
       "fetched_at": "2026-12-30T02:07:02.732756+00:00",
       "path": "articles/2026-12-29-furuyan123456-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI生成物の識別情報規制がモデル公開者に及ぼす影響",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138108208996811146",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138108208996811146"
+      ],
+      "fetched_at": "2026-12-30T16:21:04.808680+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-ai-6a5854dd5bc51ea7.md",
       "purposes": [
         "unclassified"
       ]
@@ -96453,6 +96556,28 @@
       ]
     },
     {
+      "name": "GTA 6の犯罪行動トラッキング説をプレイ計画に活かす観点",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2125865893251174633",
+      "author": "RoundtableSpace",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125865893251174633"
+      ],
+      "fetched_at": "2026-12-30T16:30:01.608985+00:00",
+      "path": "articles/2026-11-26-roundtablespace-gta-6-d142ef164bb8090e.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GTA 6の隠し車両情報を整理する際の確認ポイント",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2138073834863345968",
@@ -97615,6 +97740,28 @@
       "path": "articles/2026-11-26-aiaicreate-ghostpoprockv1.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "GitHub ActionsとTelegramで自選株のAI分析を定期配信する構想",
+      "genre": "article",
+      "url": "https://x.com/Crypto_Alpha18/status/2125865486248562792",
+      "author": "Crypto_Alpha18",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Crypto_Alpha18/status/2125865486248562792"
+      ],
+      "fetched_at": "2026-12-30T16:27:18.255506+00:00",
+      "path": "articles/2026-11-26-crypto_alpha18-github-actions-telegram-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -106352,6 +106499,29 @@
       ]
     },
     {
+      "name": "LabExを使ったLinux・Docker・ネットワークセキュリティの実習案",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2138111583981351188",
+      "author": "0xGky",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xGky/status/2138111583981351188"
+      ],
+      "fetched_at": "2026-12-30T16:31:51.327121+00:00",
+      "path": "articles/2026-12-30-0xgky-labex-linux-docker.md",
+      "purposes": [
+        "ops",
+        "security"
+      ]
+    },
+    {
       "name": "Laddersによる履歴書PDFの抽出評価",
       "genre": "article",
       "url": "https://x.com/cenedella/status/2119193248250188119",
@@ -112748,6 +112918,28 @@
       ],
       "fetched_at": "2026-12-26T17:10:37.614124+00:00",
       "path": "articles/2026-12-25-author-nedo-ai-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "NESの入力端子を外部データ再生に使う『ハムレット』上演企画",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138277596056240478",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138277596056240478"
+      ],
+      "fetched_at": "2026-12-30T16:21:14.133770+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-nes.md",
       "purposes": [
         "unclassified"
       ]
@@ -139692,6 +139884,28 @@
       ]
     },
     {
+      "name": "七牛云 Conatus Freeの無料枠をAPI利用前に確認する",
+      "genre": "article",
+      "url": "https://x.com/hmt6866/status/2138103104361078843",
+      "author": "hmt6866",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hmt6866/status/2138103104361078843"
+      ],
+      "fetched_at": "2026-12-30T16:32:23.129856+00:00",
+      "path": "articles/2026-12-30-hmt6866-conatus-free-api.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "专访苹果企业市场负责人：AI是整个PC行业强大的推动力",
       "genre": "article",
       "url": "https://www.jiemian.com/article/15427211.html",
@@ -143047,6 +143261,28 @@
       ]
     },
     {
+      "name": "小豆と呼ばれるサービスの類似性・クラウド容量を調べる視点",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2125865660702171632",
+      "author": "Leviwoyun",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2125865660702171632"
+      ],
+      "fetched_at": "2026-12-30T16:28:11.238801+00:00",
+      "path": "articles/2026-11-26-leviwoyun-bbf1cd11.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "小豆上手指南：我押它会成为国内最火的个人 AI 助理",
       "genre": "article",
       "url": "https://x.com/i/article/2125453411449733120",
@@ -143108,6 +143344,28 @@
       "path": "articles/2026-12-30-uphash-3d-gaussian-splatting-flowsplat.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "局所的な高解像度計算で川のCGシミュレーションを軽量化する考え方",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138242280821842324",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138242280821842324"
+      ],
+      "fetched_at": "2026-12-30T16:25:22.945755+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-cg.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -143694,6 +143952,28 @@
       "path": "articles/2026-12-29-author-mtt-s180.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "攻撃の手ごたえを高めるヒット反応の検討",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138255292215562636",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138255292215562636"
+      ],
+      "fetched_at": "2026-12-30T16:33:27.914948+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-7a339f1b.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -149190,6 +149470,30 @@
       ]
     },
     {
+      "name": "間取り図から部屋を作り家具を自動配置するBlenderアドオン「InteriorLab」",
+      "genre": "article",
+      "url": "https://x.com/vtuberkaibou/status/2138106303281316007",
+      "author": "vtuberkaibou",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/vtuberkaibou/status/2138106303281316007"
+      ],
+      "fetched_at": "2026-12-30T16:34:55.571247+00:00",
+      "path": "articles/2026-12-30-vtuberkaibou-blender-interiorlab.md",
+      "purposes": [
+        "3d-motion",
+        "documents",
+        "graphics"
+      ]
+    },
+    {
       "name": "闲鱼¥85一套卖了3000单！手把手教你用即梦、豆包做动态表情包接单搞钱，全套提示词+脚本开源！",
       "genre": "article",
       "url": "https://x.com/AYi_AInotes/status/2120089714749263956",
@@ -149863,6 +150167,28 @@
       "purposes": [
         "3d-motion",
         "model-serving"
+      ]
+    },
+    {
+      "name": "高齢者向けスタンプ制作で需要を探る視点",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2138108563826573371",
+      "author": "bkdgiffug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2138108563826573371"
+      ],
+      "fetched_at": "2026-12-30T16:35:09.128367+00:00",
+      "path": "articles/2026-12-30-bkdgiffug-46c2cce9.md",
+      "purposes": [
+        "business"
       ]
     },
     {
@@ -253694,6 +254020,31 @@
       ]
     },
     {
+      "name": "LabEx",
+      "genre": "link-service",
+      "url": "https://labex.io/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは無料ラボと1日3回のVM利用枠。Proは公式料金ページで年額$99.90（ページ上は$79.9の割引表示あり）、2年プランは一括$199（同ページ上は$149の割引表示あり）。価格・割引は確認時点の表示。無料ラボはクレジットカード不要との案内あり。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料利用は1日3回までと案内されている一方、公式FAQでは無料VMの起動回数を過去16時間のローリング枠で数えると説明している。公式の案内間で枠の説明が一致しないため、実際のリセット条件は要確認。",
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xGky/status/2138111583981351188"
+      ],
+      "fetched_at": "2026-12-30T16:29:45Z",
+      "path": "links/link-service/labex.io-labex.md",
+      "summary": "Linux、Docker、DevOps、ネットワークセキュリティなどの技術を、ブラウザー上のラボで実践しながら学ぶサービス。",
+      "purposes": [
+        "ops",
+        "security"
+      ]
+    },
+    {
       "name": "Leonardo.Ai",
       "genre": "link-service",
       "url": "https://leonardo.ai/",
@@ -310653,6 +311004,40 @@
       "purposes": [
         "security",
         "network"
+      ]
+    },
+    {
+      "name": "SymPy",
+      "genre": "other",
+      "url": "https://github.com/sympy/sympy",
+      "repo": "sympy/sympy",
+      "license": "unknown",
+      "stars": 15258,
+      "language": "Python",
+      "created": "2010-04-30",
+      "updated": "2026-12-30",
+      "forks": 6042,
+      "open_issues": 6227,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 198765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138199664637985032"
+      ],
+      "fetched_at": "2026-12-30T16:26:58.059542+00:00",
+      "path": "entries/other/sympy-sympy.md",
+      "summary": "SymPyはPythonで利用する記号数学ライブラリ。READMEの例では、記号変数を使った式の級数展開を実行している。投稿者は、歯車速度の式の導出や機械的制約の記号解法に使えると述べているが、READMEにはその具体例はない。",
+      "purposes": [
+        "development"
       ]
     },
     {
