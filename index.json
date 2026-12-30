@@ -1,5 +1,5 @@
 {
-  "count": 14517,
+  "count": 14532,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34922,6 +34922,29 @@
       "purposes": [
         "3d-motion",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Claude Codeによる『ライフ・オブ・パイ』風のプロシージャルアニメーション制作",
+      "genre": "3d-motion",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1y5fsqo/",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際に使用されたモデルの配信先や設定の組み合わせ、使用した描画環境の詳細は独立に確認できていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125813045243085001"
+      ],
+      "fetched_at": "2026-12-30T05:19:41.939586+00:00",
+      "path": "articles/2026-11-25-author-claude-code.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -74320,6 +74343,28 @@
       ]
     },
     {
+      "name": "AIに引用されるための媒体選びと自社情報の整備",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125809284944642401",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125809284944642401"
+      ],
+      "fetched_at": "2026-12-30T05:13:04.842840+00:00",
+      "path": "articles/2026-11-26-tetumemo-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIに打ち明けた相談は“広告トラッカー”に筒抜け？　ChatGPT、Claude、Gemini含む42サービスを米大が調査",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003241/",
@@ -86393,6 +86438,28 @@
       ],
       "fetched_at": "2026-12-22T04:13:10.350722+00:00",
       "path": "articles/2026-04-16-author-codex-for-almost-everything.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Codexと専門技能を組み合わせた受注・納品の検討",
+      "genre": "article",
+      "url": "https://x.com/Karloeb0/status/2138077609980289082",
+      "author": "Karloeb0",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Karloeb0/status/2138077609980289082"
+      ],
+      "fetched_at": "2026-12-30T05:08:58.135287+00:00",
+      "path": "articles/2026-12-30-karloeb0-codex.md",
       "purposes": [
         "coding-agent"
       ]
@@ -123702,6 +123769,50 @@
       ]
     },
     {
+      "name": "Token Passを使ったオープンウェイトモデルの利用料金検討",
+      "genre": "article",
+      "url": "https://x.com/Ethanviann/status/2138082984125440454",
+      "author": "Ethanviann",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ethanviann/status/2138082984125440454"
+      ],
+      "fetched_at": "2026-12-30T05:00:16.563386+00:00",
+      "path": "articles/2026-12-30-ethanviann-token-pass.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
+      "name": "TokenHubの無料枠を選ぶ際に確認したい資金凍結条件",
+      "genre": "article",
+      "url": "https://x.com/KellyeRhea12709/status/2138082904492458248",
+      "author": "KellyeRhea12709",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KellyeRhea12709/status/2138082904492458248"
+      ],
+      "fetched_at": "2026-12-30T05:02:01.539982+00:00",
+      "path": "articles/2026-12-30-kellyerhea12709-tokenhub.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "TokenSpeedのQwen3.8-Flash-Next推論測定",
       "genre": "article",
       "url": "https://lightseek.org/blog/tokenspeed-qwen3-8-flash-next.html",
@@ -127042,6 +127153,29 @@
       ]
     },
     {
+      "name": "WhatsAppのプライバシーとアカウント保護設定の見直し案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138036085624111220",
+      "author": "RoundtableSpace",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138036085624111220"
+      ],
+      "fetched_at": "2026-12-30T05:30:09.722527+00:00",
+      "path": "articles/2026-12-29-roundtablespace-whatsapp.md",
+      "purposes": [
+        "security",
+        "ops"
+      ]
+    },
+    {
       "name": "What’s next for AI and math",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/06/04/1117753/whats-next-for-ai-and-math/",
@@ -127812,6 +127946,28 @@
       "path": "articles/2026-12-30-dagefacai-workbuddy-hy4-flash.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Workers AIの無料枠を個人向けの小規模なベクトル検索に使う案",
+      "genre": "article",
+      "url": "https://x.com/MapleLeafv233/status/2138108633779191859",
+      "author": "MapleLeafv233",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/MapleLeafv233/status/2138108633779191859"
+      ],
+      "fetched_at": "2026-12-30T05:25:25.825644+00:00",
+      "path": "articles/2026-12-30-mapleleafv233-workers-ai.md",
+      "purposes": [
+        "rag"
       ]
     },
     {
@@ -130404,6 +130560,27 @@
       ]
     },
     {
+      "name": "「YoutubeとnoteはAI対策に強い」を冷静に分析してわかったこと",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125563650442416128",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に掲載されたAI検索順位や問い合わせ増加の数値は著者による報告で、独立検証は確認できていない。順位の調査条件・再現性にも限界がある旨を含め、著者の主張として扱う。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125809297070469502"
+      ],
+      "fetched_at": "2026-12-30T05:34:05.836836+00:00",
+      "path": "articles/2026-11-23-author-youtube-note-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "「くらさぽコネクト」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
       "genre": "article",
       "url": "https://www.n-create.co.jp/pr/news/20261221_info/",
@@ -132352,6 +132529,28 @@
       ]
     },
     {
+      "name": "ゲームサービスの個人情報とAI学習に関する同意・停止設定の検討",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138081384472187054",
+      "author": "RoundtableSpace",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138081384472187054"
+      ],
+      "fetched_at": "2026-12-30T05:04:05.434236+00:00",
+      "path": "articles/2026-12-30-roundtablespace-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ゲームフォントの世界",
       "genre": "article",
       "url": "https://speakerdeck.com/ibushimaru/gemuhuontonoshi-jie",
@@ -133998,6 +134197,28 @@
       ]
     },
     {
+      "name": "モデル利用・価格・ベンチマークをまとめて選定や費用把握に使う",
+      "genre": "article",
+      "url": "https://x.com/Tidelines_ai/status/2138035008501698730",
+      "author": "Tidelines_ai",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Tidelines_ai/status/2138035008501698730"
+      ],
+      "fetched_at": "2026-12-30T05:31:38.219289+00:00",
+      "path": "articles/2026-12-29-tidelines_ai-ff480554.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "モデル重みの公開と商用利用による開発者エコシステムの提案",
       "genre": "article",
       "url": "https://x.com/xiaojia77888/status/2138063146443301232",
@@ -134242,6 +134463,28 @@
       "purposes": [
         "training",
         "learning"
+      ]
+    },
+    {
+      "name": "ローカル画像アップスケーラーの拡大倍率と補完強度を検討",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2125812474847060005",
+      "author": "mapte_fireball",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125812474847060005"
+      ],
+      "fetched_at": "2026-12-30T05:18:03.935635+00:00",
+      "path": "articles/2026-11-26-mapte_fireball-93b2e0e0.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -135520,6 +135763,28 @@
       "path": "articles/2026-12-10-author-2027-ai-6d2240d77f.md",
       "purposes": [
         "science"
+      ]
+    },
+    {
+      "name": "制作管理と自身のAPIを組み合わせるSTAGESの料金体系",
+      "genre": "article",
+      "url": "https://x.com/dustinhollywood/status/2138081393406038439",
+      "author": "dustinhollywood",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dustinhollywood/status/2138081393406038439"
+      ],
+      "fetched_at": "2026-12-30T05:03:16.934338+00:00",
+      "path": "articles/2026-12-30-dustinhollywood-api-stages.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -137884,6 +138149,28 @@
       ]
     },
     {
+      "name": "既存のAIハードウェアを活かす14の設計最適化案",
+      "genre": "article",
+      "url": "https://x.com/drpiyushENT/status/2138022230307352729",
+      "author": "drpiyushENT",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/drpiyushENT/status/2138022230307352729"
+      ],
+      "fetched_at": "2026-12-30T05:33:04.164657+00:00",
+      "path": "articles/2026-12-29-drpiyushent-ai-14.md",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "日本のクリエイティブコミュニティとともに、責任あるAIをつくる取り組み",
       "genre": "article",
       "url": "https://blog.google/intl/ja-jp/company-news/outreach-initiatives/ai-responsible-2026/",
@@ -138940,6 +139227,28 @@
       "path": "articles/2026-11-13-author-muji-card-16-5.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "無料AI利用枠を確認してバッチ処理を計画する",
+      "genre": "article",
+      "url": "https://x.com/Worldwide2060/status/2138083278951420121",
+      "author": "Worldwide2060",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Worldwide2060/status/2138083278951420121"
+      ],
+      "fetched_at": "2026-12-30T04:58:57.946726+00:00",
+      "path": "articles/2026-12-30-worldwide2060-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -365060,6 +365369,40 @@
       "summary": "Minecraftのオーバーワールド地形生成をカスタマイズできます。プリセットを選び、設定をそのまま使うか、設定ページで編集できます。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Loadside",
+      "genre": "other",
+      "url": "https://github.com/HiteshRohira/loadside",
+      "repo": "HiteshRohira/loadside",
+      "license": "MIT",
+      "stars": 130,
+      "language": "Rust",
+      "created": "2026-11-24",
+      "updated": "2026-12-29",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 16489,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある機能・効果は作者の説明に基づくもので、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138043636831203439"
+      ],
+      "fetched_at": "2026-12-30T05:23:12.017027+00:00",
+      "path": "entries/other/hiteshrohira-loadside.md",
+      "summary": "macOS向けのiOSアプリ署名・サイドロード用アプリ。Apple IDで署名し、USBまたはWi-FiでiOS端末にインストールできる。無料アカウントのプロファイル期限前にバックグラウンドで再署名する機能や、GitHub ReleasesからのIPA導入機能もREADMEに記載されている。",
+      "purposes": [
+        "network"
       ]
     },
     {
