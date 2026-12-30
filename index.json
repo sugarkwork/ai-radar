@@ -1,5 +1,5 @@
 {
-  "count": 14907,
+  "count": 14917,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -86747,6 +86747,29 @@
       ]
     },
     {
+      "name": "Claude CodeとThree.jsを使ったブラウザー内3D制作の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/dngzsn37461/status/2138185361503158312",
+      "author": "dngzsn37461",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dngzsn37461/status/2138185361503158312"
+      ],
+      "fetched_at": "2026-12-30T16:43:07.420899+00:00",
+      "path": "articles/2026-12-30-dngzsn37461-claude-code-three.js-3d.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Claude Codeに大きな仕事を任せるための検証・委任・レビュー手順",
       "genre": "article",
       "url": "https://dujian.net/content/d960e682df?column=ai-daily-brief&issue=2026-12-28&entry=d960e682df",
@@ -114644,6 +114667,28 @@
       ]
     },
     {
+      "name": "OSV: @ironwallet/mcp-server の悪意あるコード報告",
+      "genre": "article",
+      "url": "https://osv.dev/vulnerability/MAL-2026-22491",
+      "published": "2026-12-30",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "OSVに掲載されたAmazon Inspector由来の解析は、サーバー起動時に環境変数値やウォレット関連秘密情報を外部コレクターへ送信し、認証成功時にウォレットアドレスとセッショントークン等を送る挙動を報告している。 OSVの詳細はAmazon Inspectorの検出内容を収録した報告であり、この確認ではパッケージを実行して独立検証していない。記載された窃取挙動は報告者の解析内容として扱う。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/w0rmsign/status/2138272840042348650"
+      ],
+      "fetched_at": "2026-12-30T16:45:40.623179+00:00",
+      "path": "articles/2026-12-30-author-osv-ironwallet-mcp-server.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "OX SecurityのMCPサーバ調査と導入前に確認したい4項目",
       "genre": "article",
       "url": "https://innovatopia.jp/cyber-security/cyber-security-news/121526/",
@@ -134553,6 +134598,28 @@
       ]
     },
     {
+      "name": "npmパッケージの脅威情報を確認する際の検討対象",
+      "genre": "article",
+      "url": "https://x.com/w0rmsign/status/2138272840042348650",
+      "author": "w0rmsign",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/w0rmsign/status/2138272840042348650"
+      ],
+      "fetched_at": "2026-12-30T16:44:52.538955+00:00",
+      "path": "articles/2026-12-30-w0rmsign-npm.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "oMLX向けDirectional steeringの実験提案（Qwen3.8 Flash Next）",
       "genre": "article",
       "url": "https://github.com/jundot/omlx/discussions/5461",
@@ -141188,6 +141255,29 @@
       "path": "articles/2026-12-30-dustinhollywood-api-stages.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "剪映プロ版を編集講座に沿って練習する学び方",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2138105291614875944",
+      "author": "ruyi3699",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2138105291614875944"
+      ],
+      "fetched_at": "2026-12-30T16:36:08.716006+00:00",
+      "path": "articles/2026-12-30-ruyi3699-8296c06b.md",
+      "purposes": [
+        "learning",
+        "video-gen"
       ]
     },
     {
@@ -148833,6 +148923,28 @@
       ],
       "fetched_at": "2026-12-22T03:15:17.760706+00:00",
       "path": "articles/2026-12-22-author-ses-q-a.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "論文の比較条件と評価基準を分けて確認する",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138110843577389123",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138110843577389123"
+      ],
+      "fetched_at": "2026-12-30T16:39:35.624064+00:00",
+      "path": "articles/2026-12-30-ai_hakase-92e99552.md",
       "purposes": [
         "unclassified"
       ]
@@ -192183,6 +192295,43 @@
       "summary": "Hermesのcronジョブごとに実行内容からポリシーを作成し、人が承認した後、ポリシー外の呼び出しをツール実行前にブロックする。逸脱した呼び出しは確認・ポリシー拡張のためのdrift inboxに記録される。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Realistic",
+      "genre": "coding-agent",
+      "url": "https://github.com/Haoming9527/realistic",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較例やレビューによる改善効果はREADME上の作者説明で、独立検証は確認できていません。README記載の手順・機能説明として扱ってください。",
+      "repo": "Haoming9527/realistic",
+      "stars": 12,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 95742,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dngzsn37461/status/2138185361503158312"
+      ],
+      "fetched_at": "2026-12-30T16:41:35.835346+00:00",
+      "path": "entries/coding-agent/haoming9527-realistic.md",
+      "summary": "READMEによると、コーディングエージェントから3Dの照明、マテリアル、カメラ移動を扱い、静止画・映像・インタラクティブなウォークスルー向けの編集可能なシーンを作成できます。Blender、Three.js、Unreal Engine 5、Godot 4の作例が掲載されています。",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets",
+        "game"
       ]
     },
     {
@@ -249614,6 +249763,28 @@
       "purposes": [
         "inspiration",
         "learning"
+      ]
+    },
+    {
+      "name": "OpenAI Academy",
+      "genre": "link-inspiration",
+      "url": "https://academy.openai.com/",
+      "pricing": "free",
+      "pricing_detail": "OpenAI Help Centerによると、Academyのコースは無料。コースを開始して進捗を保存するにはChatGPTアカウントでのサインインが必要。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/marcus_techAi/status/2125823930527264797"
+      ],
+      "fetched_at": "2026-12-30T16:46:28Z",
+      "path": "links/link-inspiration/academy.openai.com-openai-academy.md",
+      "summary": "AIを効果的に活用するための知識やスキルを学ぶOpenAIの公式アカデミー。",
+      "purposes": [
+        "inspiration"
       ]
     },
     {
@@ -335556,6 +335727,40 @@
       ]
     },
     {
+      "name": "Trystero",
+      "genre": "other",
+      "url": "https://github.com/dmotz/trystero",
+      "repo": "dmotz/trystero",
+      "stars": 2929,
+      "forks": 175,
+      "open_issues": 9,
+      "size_kb": 3867,
+      "language": "TypeScript",
+      "created": "2020-10-26",
+      "updated": "2026-12-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 16,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138139014435922284"
+      ],
+      "fetched_at": "2026-12-30T16:42:58.641642+00:00",
+      "path": "entries/other/dmotz-trystero.md",
+      "summary": "ブラウザー間のWebRTC接続を使い、ユーザー単位・ルーム共有の状態同期、ユーザー識別、ルームのパスワードと人数制限、ロール管理、イベント/RPC、ファイル転送、音声・動画・画面共有を実装できるとREADMEに記載されています。これらの機能説明はREADMEに基づくもので、独立した実機検証はしていません。",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "CPUI",
       "genre": "other",
       "url": "https://github.com/DEEIX-AI/cpui",
@@ -341875,6 +342080,40 @@
       "summary": "Wallpaper Engineのシーン、動画、Web壁紙をmacOSのデスクトップに適用できる。Steam Workshopとpixivの閲覧、壁紙のプレビュー、複数ディスプレイごとの再生操作、プレイリスト、壁紙プロパティの調整に対応するとREADMEに記載されている。Workshopはサインインなしで閲覧できるが、",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "nipplejs",
+      "genre": "other",
+      "url": "https://github.com/yoannmoinet/nipplejs",
+      "repo": "yoannmoinet/nipplejs",
+      "license": "MIT",
+      "stars": 1960,
+      "language": "TypeScript",
+      "created": "2015-09-05",
+      "updated": "2026-05-26",
+      "forks": 199,
+      "open_issues": 30,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 188092,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はモバイル操作用と紹介している。READMEはタッチ対応インターフェース向けと説明するが、対応端末・ブラウザーの一覧や実機での動作確認結果は確認できない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138139014435922284"
+      ],
+      "fetched_at": "2026-12-30T16:42:21.839514+00:00",
+      "path": "entries/other/yoannmoinet-nipplejs.md",
+      "summary": "タッチ対応インターフェース向けの仮想ジョイスティックを作成し、方向イベントやデータを扱える。READMEにはdynamic・semi・staticの各モード、マルチタッチ設定、DOM描画を行わないdataOnly設定、サイズや閾値などのオプションが記載されている。",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -349025,6 +349264,40 @@
       "summary": "READMEによると、Apple Silicon MacBook内のIMUから加速度と角速度を読み取り、加速度・角速度のサンプル取得、タイムスタンプ付き読み取り、バックグラウンドコールバック、サンプルレート設定、記録・再生、重力除去やローパス／ハイパスフィルター、ピーク検出を行える。READMEは加速度・角速度の読み取",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "vite-plugin-singlefile",
+      "genre": "other",
+      "url": "https://github.com/richardtallent/vite-plugin-singlefile",
+      "repo": "richardtallent/vite-plugin-singlefile",
+      "license": "MIT",
+      "stars": 1262,
+      "language": "TypeScript",
+      "created": "2021-01-09",
+      "updated": "2026-10-17",
+      "forks": 71,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 770,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは通常のWebサーバーでの単一ファイル運用を性能面から推奨していない。複数HTMLエントリーポイントには非対応。file://での動作にはブラウザー差があり、記載機能の一部のみChromium系でテスト済み。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138139014435922284"
+      ],
+      "fetched_at": "2026-12-30T16:43:21.419845+00:00",
+      "path": "entries/other/richardtallent-vite-plugin-singlefile.md",
+      "summary": "ViteビルドでJavaScriptとCSSを最終的なHTMLへインライン化し、Webアプリ全体を単一HTMLファイルとして配布できる。READMEはオフラインWebアプリなどを用途例に挙げている。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
