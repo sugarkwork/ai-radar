@@ -1,5 +1,5 @@
 {
-  "count": 14326,
+  "count": 14329,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13245,6 +13245,38 @@
       "purposes": [
         "3d-motion",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "CardboardXR",
+      "genre": "3d-motion",
+      "url": "https://github.com/brenpoly/CardboardXR",
+      "repo": "brenpoly/CardboardXR",
+      "stars": 429,
+      "forks": 132,
+      "open_issues": 7,
+      "size_kb": 12839,
+      "language": "C#",
+      "created": "2026-10-29",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 7,
+      "commits_90d": 24,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2125781142502777322"
+      ],
+      "fetched_at": "2026-12-30T01:06:45.101259+00:00",
+      "path": "entries/3d-motion/brenpoly-cardboardxr.md",
+      "summary": "Google Cardboard形式のビューワー向けに、レンズ歪み補正付きの左右分割立体視を提供する。READMEによると、ARCoreまたはARKitによる6DoF頭部トラッキング、カメラ映像のパススルー、検出した面へのオブジェクト固定、背面カメラによる手のトラッキングとピンチ・把持・ポインティング操作に対応する。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -368410,6 +368442,41 @@
       ]
     },
     {
+      "name": "Scribble on the brain",
+      "genre": "other",
+      "url": "https://github.com/narasim-teja/scribble",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布済みモデル自体の利用ライセンスはREADMEからは確認できない。コード、学習データ、脳の形状にはそれぞれ異なるライセンスの記載がある。",
+      "repo": "narasim-teja/scribble",
+      "stars": 30,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 863,
+      "language": "TypeScript",
+      "created": "2026-11-22",
+      "updated": "2026-11-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 33,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125788136647106671"
+      ],
+      "fetched_at": "2026-12-30T01:12:38.215486+00:00",
+      "path": "entries/other/narasim-teja-scribble.md",
+      "summary": "PNGに格納された1ビット言語モデルの重みを脳の表面に表示し、ブラシで重みを乱したときの文章生成の変化を、変更していないモデルと比較できる。Healで重みを元に戻せる。",
+      "purposes": [
+        "language",
+        "writing"
+      ]
+    },
+    {
       "name": "citygen",
       "genre": "other",
       "url": "https://github.com/hxtnv/citygen",
@@ -398315,6 +398382,41 @@
         "rag",
         "translation",
         "documents"
+      ]
+    },
+    {
+      "name": "Tavily Python SDK",
+      "genre": "rag",
+      "url": "https://github.com/tavily-ai/tavily-python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キーなし利用の具体的なレート上限、APIの料金・利用条件、対応するPython・OSのバージョンは添付READMEから確認できない。CrawlについてはREADMEに招待制との記載がある。対応する自然言語と日本語の利用可否も不明。",
+      "repo": "tavily-ai/tavily-python",
+      "stars": 1440,
+      "forks": 199,
+      "open_issues": 34,
+      "size_kb": 2420,
+      "language": "Python",
+      "created": "2023-09-01",
+      "updated": "2026-10-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2137909753577914375"
+      ],
+      "fetched_at": "2026-12-30T01:17:03.814339+00:00",
+      "path": "entries/rag/tavily-ai-tavily-python.md",
+      "summary": "Tavily APIをPythonから利用し、Web検索、指定URLの内容抽出、サイトのクロール・構造取得、調査レポートの作成ができる。キーなしモードで利用できるのは検索と抽出のみで、レート制限がある。",
+      "purposes": [
+        "rag",
+        "development"
       ]
     },
     {
