@@ -1,5 +1,5 @@
 {
-  "count": 14834,
+  "count": 14862,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -56618,6 +56618,41 @@
       ]
     },
     {
+      "name": "DSH-Grind",
+      "genre": "agent-framework",
+      "url": "https://github.com/SenmuuuuW/dsh-Grind",
+      "repo": "SenmuuuuW/dsh-Grind",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-30",
+      "forks": 29,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51295,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの既知問題によると、実際のDeepSeekモデルで確認したのは一部の講義機能に限られ、論文読解・教材検索・教材や過去問の処理・大半の実験は作成済みの材料や模擬講師での試行。スキャン資料の認識も実モデル未検証。コース全体の通し確認はMacのみで、Windowsは利用報告、Linuxは未確認。READMEの機能説明と実際の検証範囲を区別して参照すること。",
+      "stars": 573,
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2138123914530234472"
+      ],
+      "fetched_at": "2026-12-30T15:42:04.838243+00:00",
+      "path": "entries/agent-framework/senmuuuuw-dsh-grind.md",
+      "summary": "DeepSeek Harness上で動作する学習プラグイン。学習者の基礎確認と学習計画の作成、白板上で図や式を使う講義、教材・論文・過去問の取り込み、白板上の箇所を指定した質問、講義後の小テストと間隔をあけた復習、学習者が説明してフィードバックを受ける機能をREADMEが紹介している。実験教材や回路図を使った学習機能も",
+      "purposes": [
+        "agent-framework",
+        "learning"
+      ]
+    },
+    {
       "name": "hermes-plugins",
       "genre": "agent-framework",
       "url": "https://github.com/42-evey/hermes-plugins",
@@ -75311,6 +75346,28 @@
       ]
     },
     {
+      "name": "AIを使った養生系公众号記事の企画・制作案",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2138138510699720902",
+      "author": "bkdgiffug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2138138510699720902"
+      ],
+      "fetched_at": "2026-12-30T15:37:33.448992+00:00",
+      "path": "articles/2026-12-30-bkdgiffug-ai.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ",
       "genre": "article",
       "url": "https://note.com/okapi_fukugyo/n/ne9674f8897a6",
@@ -78178,6 +78235,28 @@
       "purposes": [
         "agent",
         "training"
+      ]
+    },
+    {
+      "name": "Agent Reach導入時の配布元確認と利用範囲の確認",
+      "genre": "article",
+      "url": "https://x.com/mingzi206/status/2125854282339749950",
+      "author": "mingzi206",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mingzi206/status/2125854282339749950"
+      ],
+      "fetched_at": "2026-12-30T15:25:32.545612+00:00",
+      "path": "articles/2026-11-26-mingzi206-agent-reach.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -89615,6 +89694,28 @@
       ]
     },
     {
+      "name": "Crane Fiveのモデル比較とシミュレーター活用",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138157396211994791",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138157396211994791"
+      ],
+      "fetched_at": "2026-12-30T15:36:02.435638+00:00",
+      "path": "articles/2026-12-30-ai_hakase-crane-five.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Crawl your own site faster with /crawl",
       "genre": "article",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-crawl-owned-zones/",
@@ -90239,6 +90340,28 @@
       "purposes": [
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "DK「English for Everyone」を英語学習の総合教材候補として検討する",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2138190351890567537",
+      "author": "ruyi3699",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2138190351890567537"
+      ],
+      "fetched_at": "2026-12-30T15:24:24.720387+00:00",
+      "path": "articles/2026-12-30-ruyi3699-dk-english-for-everyone.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -93610,6 +93733,28 @@
       "path": "articles/2026-12-30-ai_parliament-fastapi-mcp.md",
       "purposes": [
         "mcp-server"
+      ]
+    },
+    {
+      "name": "FeatherFly 3D：鳥の飛行ゲームにおける水・羽シェーダーと環境設計",
+      "genre": "article",
+      "url": "https://x.com/b275511/status/2138131679105712394",
+      "author": "b275511",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/b275511/status/2138131679105712394"
+      ],
+      "fetched_at": "2026-12-30T15:42:15.041094+00:00",
+      "path": "articles/2026-12-30-b275511-featherfly-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -104015,6 +104160,28 @@
       ]
     },
     {
+      "name": "InvokeAIのノード型画像生成をコンセプト・人物・製品案に活用する",
+      "genre": "article",
+      "url": "https://x.com/RizeOnline/status/2138121944105169049",
+      "author": "RizeOnline",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RizeOnline/status/2138121944105169049"
+      ],
+      "fetched_at": "2026-12-30T15:43:42.257832+00:00",
+      "path": "articles/2026-12-30-rizeonline-invokeai.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.31308",
@@ -109011,6 +109178,28 @@
       ],
       "fetched_at": "2026-12-29T06:36:55.935623+00:00",
       "path": "articles/2026-12-27-author-meshsync-discoverykey.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "MeshSyncの設定再読み込みを安全に扱う変更",
+      "genre": "article",
+      "url": "https://x.com/samtagon38824/status/2138135813649244211",
+      "author": "samtagon38824",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/samtagon38824/status/2138135813649244211"
+      ],
+      "fetched_at": "2026-12-30T15:40:03.617980+00:00",
+      "path": "articles/2026-12-30-samtagon38824-meshsync.md",
       "purposes": [
         "unclassified"
       ]
@@ -120834,6 +121023,27 @@
       ]
     },
     {
+      "name": "SSDでGPUメモリをペタバイト級に拡張、キオクシアとNVIDIAがAI向けの実証",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2159567.html",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事とKIOXIAの発表は実証の構成・可能性を説明している。独立した性能測定値や本番環境での実用性は確認できず、KIOXIA自身も技術的可能性と性能の評価を続けるとしている。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/pc_watch/status/2125855597858058633"
+      ],
+      "fetched_at": "2026-12-30T15:30:22.840737+00:00",
+      "path": "articles/2026-11-26-author-ssd-gpu-nvidia-ai.md",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "SSE: A Parameter-Efficient Training Recipe for Static Retrieval Embeddings",
       "genre": "article",
       "url": "https://doi.org/10.63211/j.p.26.204501",
@@ -121108,6 +121318,50 @@
       "purposes": [
         "coding-agent",
         "eval"
+      ]
+    },
+    {
+      "name": "Sakana Marlinの戦略リサーチ機能とスライド出力の更新",
+      "genre": "article",
+      "url": "https://x.com/SakanaAILabs/status/2125824400935317763",
+      "author": "SakanaAILabs",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2125824400935317763"
+      ],
+      "fetched_at": "2026-12-30T15:44:55.847601+00:00",
+      "path": "articles/2026-11-26-sakanaailabs-sakana-marlin.md",
+      "purposes": [
+        "documents",
+        "agent"
+      ]
+    },
+    {
+      "name": "Sakana Marlinアップデート：調査の深さと速さを引き上げる新モード「Twilight 2.0」「Midnight 2.0」と、スライド出力の刷新",
+      "genre": "article",
+      "url": "https://sakana.ai/marlin-update-2/",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理時間・出典数・レポート量などの比較値、および調査品質に関する効果はSakana AIの説明であり、独立した実測・検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2125824400935317763"
+      ],
+      "fetched_at": "2026-12-30T15:43:27.340944+00:00",
+      "path": "articles/2026-11-26-author-sakana-marlin-twilight-2.0-midnight-2.0.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -121400,6 +121654,28 @@
       "path": "articles/2026-11-23-author-sarvam-says-its-105b-open-model-now-runs-offline-on-one-96-gb-gpu.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Sassemblyで試すサンスクリット語のAIコーディング",
+      "genre": "article",
+      "url": "https://x.com/sanskritAI/status/2138272321454694408",
+      "author": "sanskritAI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sanskritAI/status/2138272321454694408"
+      ],
+      "fetched_at": "2026-12-30T15:48:25.037851+00:00",
+      "path": "articles/2026-12-30-sanskritai-sassembly-ai.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -122381,6 +122657,28 @@
       ],
       "fetched_at": "2026-12-21T05:11:16.923370+00:00",
       "path": "articles/2025-12-12-author-sergey-brin-google-alphabet-google-origins-and-ai-futures.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Shadowrocketのルール設定を既成構成で効率化する提案",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138175000704131410",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138175000704131410"
+      ],
+      "fetched_at": "2026-12-30T15:26:05.359006+00:00",
+      "path": "articles/2026-12-30-manorgw-shadowrocket.md",
       "purposes": [
         "unclassified"
       ]
@@ -127973,6 +128271,28 @@
       ]
     },
     {
+      "name": "USDDのPSM利用時に確認したい費用と交換上限",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138259187616428228",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138259187616428228"
+      ],
+      "fetched_at": "2026-12-30T15:49:17.656718+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-psm.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "USDDのチェーン別供給比率を追い、流動性と併せて見る視点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138244640486629522",
@@ -128056,6 +128376,28 @@
       ],
       "fetched_at": "2026-12-30T14:32:39.605509+00:00",
       "path": "articles/2026-12-30-joejossy_12-usdd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDD担保比率を一律下落で見る簡易ストレステスト",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138154510363025749",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138154510363025749"
+      ],
+      "fetched_at": "2026-12-30T15:28:53.710686+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-761cda1148d93858.md",
       "purposes": [
         "unclassified"
       ]
@@ -129440,6 +129782,29 @@
       "path": "articles/2026-11-09-author-veritas-a-verifier-generation-harness-for-agent-tasks.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "VideoCaptionerを使った字幕作成・動画翻訳の検討",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138191610554864079",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138191610554864079"
+      ],
+      "fetched_at": "2026-12-30T15:22:21.780661+00:00",
+      "path": "articles/2026-12-30-manorgw-videocaptioner.md",
+      "purposes": [
+        "translation",
+        "media"
       ]
     },
     {
@@ -132167,6 +132532,28 @@
       ],
       "fetched_at": "2026-12-28T03:37:06.192737+00:00",
       "path": "articles/2026-11-24-author-x-saas.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Xの話題追跡と実践型投稿の運用案",
+      "genre": "article",
+      "url": "https://x.com/stevefoaur/status/2125820494578692157",
+      "author": "stevefoaur",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stevefoaur/status/2125820494578692157"
+      ],
+      "fetched_at": "2026-12-30T15:30:45.045719+00:00",
+      "path": "articles/2026-11-26-stevefoaur-x.md",
       "purposes": [
         "unclassified"
       ]
@@ -139530,6 +139917,28 @@
       ]
     },
     {
+      "name": "低VRAM環境での画像生成モデル利用とライセンス確認",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2125831791009509574",
+      "author": "mapte_fireball",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125831791009509574"
+      ],
+      "fetched_at": "2026-12-30T15:48:16.647631+00:00",
+      "path": "articles/2026-11-26-mapte_fireball-vram.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "低価格API中継のリスクとモデル振り分けの検討",
       "genre": "article",
       "url": "https://x.com/TomaSkyviyr/status/2138086906441433453",
@@ -144536,6 +144945,28 @@
       ],
       "fetched_at": "2026-12-30T04:48:26.717507+00:00",
       "path": "articles/2026-12-29-bkdgiffug-lan.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "理財の心構えを学ぶ『金銭の心理学』の読書案内",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2138151596597117291",
+      "author": "ruyi3699",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2138151596597117291"
+      ],
+      "fetched_at": "2026-12-30T15:33:32.739324+00:00",
+      "path": "articles/2026-12-30-ruyi3699-905d81d0.md",
       "purposes": [
         "unclassified"
       ]
@@ -191927,6 +192358,39 @@
       ]
     },
     {
+      "name": "Sassembly（संस्कृतयन्त्रम्）",
+      "genre": "coding-agent",
+      "url": "https://github.com/paramtatv/sassembly",
+      "repo": "paramtatv/sassembly",
+      "license": "AGPL-3.0",
+      "stars": 9,
+      "language": "SAS",
+      "created": "2026-09-25",
+      "updated": "2026-12-21",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 53,
+      "size_kb": 24155,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sanskritAI/status/2138272321454694408"
+      ],
+      "fetched_at": "2026-12-30T15:48:11.757424+00:00",
+      "path": "entries/coding-agent/paramtatv-sassembly.md",
+      "summary": "SassemblyはSanskrit語のキーワードとkāraka sigils（格標識）を使う命令セット／システム言語。コンパイラはSassemblyで書かれ、bare-metal RISC-V RV64を対象とする。READMEは、LinuxおよびmacOSでプログラムをビルド・実行するネイティブパッケージを案内し、",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Stencil",
       "genre": "coding-agent",
       "url": "https://github.com/fav-devs/stencil",
@@ -223436,6 +223900,27 @@
       ]
     },
     {
+      "name": "Swapping USDT and USDD 1:1 in the PSM Uses 209,739–308,692 Energy — but You Normally Pay Only 1% of It",
+      "genre": "finance-quant",
+      "url": "https://blog.trxless.com/posts/usdd-psm-usdt-swap-energy-cost/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引1,000件の集計値やコントラクト状態は記事の著者による報告であり、この確認では独立に再集計・検証していない。サンプル期間は2026-12-13〜16の約67時間で、結果を他の期間や将来の取引に一般化できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138259187616428228"
+      ],
+      "fetched_at": "2026-12-30T15:49:06.641418+00:00",
+      "path": "articles/2026-12-16-author-swapping-usdt-and-usdd-1-1-in-the-psm-uses-209-739-308-692-energy-but-you-normal.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "TRON DAO Arabic: BitTorrentの買戻し・焼却次回分は2027年1月予定",
       "genre": "finance-quant",
       "url": "https://x.com/TronDao_AR/status/2133835690794455122",
@@ -237185,6 +237670,32 @@
       "summary": "画像を入力し、テキスト指示に沿って編集した画像を生成するモデル。公式モデルカードは、人物の特徴の維持、複数人物画像の融合、LoRA効果の統合、工業デザインや幾何学的な補助線生成などを強化点として説明している。これらは提供者の説明であり、独立した実機評価ではない。",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "RD Flow 64",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Retro-Diffusion/rd-flow-64",
+      "model": "Retro-Diffusion/rd-flow-64",
+      "license": "other",
+      "downloads": 16992,
+      "likes": 86,
+      "created": "2026-11-24",
+      "updated": "2026-11-25",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125831791009509574"
+      ],
+      "fetched_at": "2026-12-30T15:46:29Z",
+      "path": "models/image-gen/retro-diffusion-rd-flow-64.md",
+      "summary": "テキストの説明から64×64ピクセルの画像を生成する。公式資料によると、パレットと透明部分を含むRGBA出力に対応し、透過スプライトまたは不透明画像を作れる。公式READMEは、アイテム、キャラクター、クリーチャー、小物、建物、アイコン、小さな風景などを用途例として挙げる一方、文字表現や混み合った場面には限界があるとし",
+      "purposes": [
+        "image-gen",
+        "graphics"
       ]
     },
     {
@@ -254504,6 +255015,30 @@
       "fetched_at": "2026-12-27T21:44:40Z",
       "path": "links/link-service/exdirect.net-x-direct-kurage-mind-8ed5aea6e5ae675d.md",
       "summary": "経営者や著者の想いを本にして届け、読者の応援とAIの力を次の挑戦につなげるという、X-Direct Kurage Mindの考え方を紹介する電子書籍。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "XFeed",
+      "genre": "link-service",
+      "url": "https://xfeed.ai/",
+      "pricing": "paid",
+      "pricing_detail": "公式MCPページ記載のカード料金は¥39/7日、¥99/30日、¥999/365日。通常のサイト閲覧料金は確認できない。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「1,400+人を追跡」という説明はトップページで確認できない。公式MCPページにはXFeedとX榜单を含む収録内容・規模について運営者の説明がある。MCPの料金・利用条件はサイト閲覧と区別する。",
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stevefoaur/status/2125820494578692157"
+      ],
+      "fetched_at": "2026-12-30T15:34:46Z",
+      "path": "links/link-service/xfeed.ai-xfeed.md",
+      "summary": "X上のAI関連クリエイターの最新動向を探すサービス。公式トップページには発見、ツール、提示詞、長文、专题、风向、MCPなどの入口がある。",
       "purposes": [
         "unclassified"
       ]
@@ -275844,6 +276379,42 @@
       ]
     },
     {
+      "name": "Extensa",
+      "genre": "model-serving",
+      "url": "https://github.com/dialectmaterial/extensa",
+      "repo": "dialectmaterial/extensa",
+      "license": "Apache-2.0",
+      "stars": 427,
+      "language": "C++",
+      "created": "2026-12-04",
+      "updated": "2026-12-30",
+      "forks": 52,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値は作者によるv0.8.0の特定環境での報告で、独立実測ではありません。実用性能や再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138121405170356723"
+      ],
+      "fetched_at": "2026-12-30T15:46:24.722952+00:00",
+      "path": "entries/model-serving/dialectmaterial-extensa.md",
+      "summary": "READMEによると、ExtensaはHugging Faceのraw safetensorsからQwen4-35B-A3Bを実行し、OpenAI、Anthropic、Gemini API互換のローカルサーバーを提供します。Pi、Oh My Pi、Claude Code、Codex CLI、OpenCode向けのセット",
+      "purposes": [
+        "model-serving",
+        "coding-agent",
+        "language"
+      ]
+    },
+    {
       "repo": "JakeATX/llamAmpere",
       "name": "llamAmpere",
       "genre": "model-serving",
@@ -283304,6 +283875,42 @@
       "summary": "READMEによると、RadianceをWindows上のWSL2でAMD GPU向けにビルドして実行し、OpenAI互換のAPIサーバーとして提供できます。ROCmランタイムの準備、GPU選択の確認、起動時のウォームアップ、設定用環境変数、既知の問題への対処手順も掲載されています。",
       "purposes": [
         "model-serving",
+        "integration"
+      ]
+    },
+    {
+      "name": "Extensa for Windows: GTX 10系向けQwen4ローカル推論",
+      "genre": "model-serving",
+      "url": "https://github.com/Keoian/windows-gtx-ten-series-qwen-4",
+      "repo": "Keoian/windows-gtx-ten-series-qwen-4",
+      "license": "Apache-2.0",
+      "stars": 4,
+      "language": "C++",
+      "created": "2026-12-17",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8276,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138121405170356723"
+      ],
+      "fetched_at": "2026-12-30T15:46:46.439234+00:00",
+      "path": "entries/model-serving/keoian-windows-gtx-ten-series-qwen-4.md",
+      "summary": "READMEによると、GTX 1070/1080/1080 Ti搭載のWindows PCでQwen4-35B-A3Bをローカル実行し、ブラウザのチャット画面やOpenAI・Anthropic互換APIから利用できる。画像入力、ストリーミング、ツール呼び出し、JSON Schema出力、<think>の分離に対応すると",
+      "purposes": [
+        "model-serving",
+        "language",
         "integration"
       ]
     },
@@ -292755,6 +293362,35 @@
         "language",
         "agent",
         "eval"
+      ]
+    },
+    {
+      "name": "Universal-Qwen4-35B-A3B-DFlash2",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/KyokoTanaami/Universal-Qwen4-35B-A3B-DFlash2",
+      "model": "KyokoTanaami/Universal-Qwen4-35B-A3B-DFlash2",
+      "license": "apache-2.0",
+      "downloads": 336,
+      "likes": 5,
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値と学習費用はモデル作者がモデルカードに記載した報告で、独立した再測定ではありません。RTX 3060以外のGPUでの速度向上は作者の予測であり、そのGPUでの実測結果ではありません。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138147585680449634"
+      ],
+      "fetched_at": "2026-12-30T15:35:23Z",
+      "path": "models/model-serving/kyokotanaami-universal-qwen4-35b-a3b-dflash2.md",
+      "summary": "Qwen4-35B-A3B向けのspeculative decoding drafterモデル。モデルカードにはStage 1とStage 2の重み、学習手順、held-outデータを使った評価表、Strataおよび互換ローダー向けの利用例が掲載されています。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -382467,6 +383103,41 @@
       ]
     },
     {
+      "name": "Meloryn",
+      "genre": "other",
+      "url": "https://github.com/whoashish115/meloryn-world",
+      "repo": "whoashish115/meloryn-world",
+      "license": "Apache-2.0",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-27",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 44,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32238,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FPS、精度、学習時間・費用などの数値はREADME記載の作者報告で、独立実測ではない。README記載の利用条件はApache-2.0。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2138117119443153392"
+      ],
+      "fetched_at": "2026-12-30T15:45:40.285559+00:00",
+      "path": "entries/other/whoashish115-meloryn-world.md",
+      "summary": "READMEによると、過去31フレームとプレイヤー入力から次のフレームを生成し、ゲームエンジンに依存せずプレイ画面を描画する2Dプラットフォーマー向け世界モデル。READMEでは180Mパラメータの拡散トランスフォーマーと1.7Mパラメータのパレットトークナイザーを説明している。ウィンドウまたはブラウザーでの再生、実ゲ",
+      "purposes": [
+        "game",
+        "graphics"
+      ]
+    },
+    {
       "name": "Snow Mud Lab",
       "genre": "other",
       "url": "https://github.com/mrqasuka/godot-snow-mud-ground",
@@ -448649,6 +449320,27 @@
       ],
       "fetched_at": "2026-12-22T16:15:28.273662+00:00",
       "path": "articles/2026-12-15-author-kling-4.5.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "生成AIで制作された103分の『鬼滅の刃』非公式アニメと削除の経緯",
+      "genre": "video-gen",
+      "url": "https://kai-you.net/article/97592",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ツールの使用、素材数、制作期間、削除経緯は記事内の記述・投稿者の説明として確認。各ツールの具体的な使い方や制作物の独立検証は記事にない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KAI_YOU_ed/status/2138159623928689043"
+      ],
+      "fetched_at": "2026-12-30T15:27:19.162692+00:00",
+      "path": "articles/2026-12-30-author-ai-103.md",
       "purposes": [
         "video-gen"
       ]
