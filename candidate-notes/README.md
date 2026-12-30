@@ -74,6 +74,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2125761522156945689)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2137908080222638229)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970866965369088)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970843313668456)
@@ -229,6 +232,8 @@
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2138103411841343779)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2138058835403432413)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2125786873318748563)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: sanzhijimo の投稿](https://x.com/sanzhijimo/status/2138064019642634653)
@@ -410,6 +415,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/NanmiCoder/MediaCrawler>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2125727229879472321)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: axultan の投稿](https://x.com/axultan/status/2138036687083385338)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2137933366750265619)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2137917171527536816)
@@ -485,6 +492,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ahab_developer の投稿](https://x.com/ahab_developer/status/2137910163793449228)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: adilinthewild の投稿](https://x.com/adilinthewild/status/2138041916512194642)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2137925039144018275)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Y0urDumble の投稿](https://x.com/Y0urDumble/status/2137958843980374332)
@@ -526,6 +535,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138088934546555171)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138066285473001917)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138051185466863879)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2137960587984539667)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2137953039864459678)
@@ -689,6 +702,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Ethan_Chan_ai の投稿](https://x.com/Ethan_Chan_ai/status/2137882751856714065)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Cytherea77 の投稿](https://x.com/Cytherea77/status/2138085223560860074)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Creator_Pelsan の投稿](https://x.com/Creator_Pelsan/status/2138062519549972911)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -716,6 +731,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/badxstudio/status/2137262225933124022>。
 - [X: BBQBBU の投稿](https://x.com/BBQBBU/status/2138062481939382446)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2138058423732515225)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125781176204021851)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125779403389153510)
@@ -726,6 +743,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2137941132244115896)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Aurex_Labs23 の投稿](https://x.com/Aurex_Labs23/status/2125812082503200832)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AkterBrist39045 の投稿](https://x.com/AkterBrist39045/status/2125783723572625835)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: AhmadAd89047555 の投稿](https://x.com/AhmadAd89047555/status/2138062558783250573)
