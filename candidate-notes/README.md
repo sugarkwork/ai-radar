@@ -26,6 +26,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: vert_ink の投稿](https://x.com/vert_ink/status/2138063243302350988)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: usagitsukai の投稿](https://x.com/usagitsukai/status/2138151014528336279)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: twryunosuke の投稿](https://x.com/twryunosuke/status/2137925893834375562)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: twryunosuke の投稿](https://x.com/twryunosuke/status/2137913312775962671)
@@ -77,6 +79,8 @@
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2137908080222638229)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138153158715244950)
+  - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138138090996978154)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138138079164797164)
@@ -84,6 +88,21 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138134340286746716)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138134328504905811)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138126776727670883)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138119240351891777)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138119228519789040)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138111642676478137)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138108208510279962)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138108196682338733)
+  - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138104126227832935)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138096588023353362)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -273,6 +292,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: opensourcelab9 の投稿](https://x.com/opensourcelab9/status/2125756529987211572)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2138172953699418335)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2138119176653082974)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: nft_cheff の投稿](https://x.com/nft_cheff/status/2137948327224246379)
