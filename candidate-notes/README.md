@@ -8,6 +8,17 @@
 
 ## 2026-12-31（日本時間）
 
+- [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2138136245469577655)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138147585680449634)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/KyokoTanaami/Universal-Qwen4-35B-A3B-DFlash2>。
+- [X: _akhaliq の投稿](https://x.com/_akhaliq/status/2125858027287036149)
+  - 元リンクと提案された掲載種別が一致しません。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2138258551596523794)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2138191610554864079)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138158391562272851)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: CraftLightMagic の投稿](https://x.com/CraftLightMagic/status/2138272223492526348)
