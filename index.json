@@ -1,5 +1,5 @@
 {
-  "count": 14724,
+  "count": 14739,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71981,6 +71981,30 @@
       ]
     },
     {
+      "name": "3AGameFactory-Motion: 多様な3Dアセット向けエージェント式リギングと複雑モーション生成",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.30013",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文が報告する評価・効果であり、ここでは独立した再現確認をしていない。公開ページから確認できる投稿履歴は2026-11-23初版、2026-11-30改訂版。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125831921645326647"
+      ],
+      "fetched_at": "2026-12-30T13:24:47.123022+00:00",
+      "path": "articles/2026-11-23-author-3agamefactory-motion-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "agent",
+        "eval"
+      ]
+    },
+    {
       "name": "3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.24073",
@@ -74505,6 +74529,31 @@
       ]
     },
     {
+      "name": "AIでの3Dゲーム制作に使うリグ付きキャラクター・アニメーション素材の検討",
+      "genre": "article",
+      "url": "https://x.com/boo2ai/status/2138188842309984503",
+      "author": "boo2ai",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/boo2ai/status/2138188842309984503"
+      ],
+      "fetched_at": "2026-12-30T13:34:39.626000+00:00",
+      "path": "articles/2026-12-30-boo2ai-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "animation",
+        "development"
+      ]
+    },
+    {
       "name": "AIでドーピングしたコンサルの実力は　使わない人材との能力差、BCG約500人で検証",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
@@ -74755,6 +74804,30 @@
       "path": "articles/2026-12-30-macarray-ai-blender-cadquery-3d.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "AIとゲーム制作を進める実践例と改善のヒント",
+      "genre": "article",
+      "url": "https://x.com/MyAlaskaHome/status/2138187422714265967",
+      "author": "MyAlaskaHome",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/MyAlaskaHome/status/2138187422714265967"
+      ],
+      "fetched_at": "2026-12-30T13:34:38.413560+00:00",
+      "path": "articles/2026-12-30-myalaskahome-ai.md",
+      "purposes": [
+        "game",
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -75270,6 +75343,28 @@
       "purposes": [
         "agent",
         "language"
+      ]
+    },
+    {
+      "name": "AIエージェントへの委任範囲を段階的に広げる考え方",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138167304026481084",
+      "author": "masahirochaen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138167304026481084"
+      ],
+      "fetched_at": "2026-12-30T13:38:02.527182+00:00",
+      "path": "articles/2026-12-30-masahirochaen-ai-f2345a37c802eb67.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -79413,6 +79508,28 @@
       "path": "articles/2026-12-30-okapi_fukugyo-antigravity.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AntigravityとBlenderで北京の古都風景を制作するワークフロー",
+      "genre": "article",
+      "url": "https://x.com/marcus_s_deng/status/2138116919194726729",
+      "author": "marcus_s_deng",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/marcus_s_deng/status/2138116919194726729"
+      ],
+      "fetched_at": "2026-12-30T13:30:09.002020+00:00",
+      "path": "articles/2026-12-30-marcus_s_deng-antigravity-blender.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -95570,6 +95687,29 @@
     {
       "name": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
       "genre": "article",
+      "url": "https://mihoyo-gamer.github.io/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の性能・効果の数値は著者側の評価結果で、独立実測ではない。CPT scaling studyのチェックポイントは公開されている一方、Honkai: Star Railのデータと同作のデータで学習・微調整した重みは公開されていないと公式ページに記載。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125839470851236232"
+      ],
+      "fetched_at": "2026-12-30T13:35:34.412228+00:00",
+      "path": "articles/2026-11-13-author-gamer-a-generalist-vision-language-action-foundation-model-for-long-horizon-real-6a946aa6a94cf9f5.md",
+      "purposes": [
+        "agent",
+        "vision",
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "genre": "article",
       "url": "https://arxiv.org/abs/2611.18397",
       "published": "2026-11-13",
       "flags": [],
@@ -106742,6 +106882,28 @@
       ],
       "fetched_at": "2026-12-30T02:44:48.405021+00:00",
       "path": "articles/2026-12-30-vert_ink-magi-2.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "MAGI-2をQTIP 2-bitで動かした際の速度と画質の比較",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138116065574228388",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138116065574228388"
+      ],
+      "fetched_at": "2026-12-30T13:31:55.738059+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-magi-2-qtip-2-bit.md",
       "purposes": [
         "model-serving"
       ]
@@ -126443,6 +126605,28 @@
       ]
     },
     {
+      "name": "Turbo LoRAの圧縮サイズ比較と画質確認の観点",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138135993836359954",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138135993836359954"
+      ],
+      "fetched_at": "2026-12-30T13:25:53.206358+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-turbo-lora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Turbocharge creation on Comfy Cloud with concurrent runs",
       "genre": "article",
       "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
@@ -136092,6 +136276,29 @@
       ]
     },
     {
+      "name": "ネットワーク代理・VPNの基礎と通信制御の仕組みを学ぶ",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2125839002389672167",
+      "author": "0xGky",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xGky/status/2125839002389672167"
+      ],
+      "fetched_at": "2026-12-30T13:32:27.704450+00:00",
+      "path": "articles/2026-11-26-0xgky-vpn.md",
+      "purposes": [
+        "network",
+        "learning"
+      ]
+    },
+    {
       "name": "ネームからAIが漫画を自動制作｜Super FURU AI 4-koma System v8.8.3",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/ndf063558c1f5",
@@ -136384,6 +136591,28 @@
       ],
       "fetched_at": "2026-12-30T03:18:49.020294+00:00",
       "path": "articles/2026-12-29-kof97ai-003c9020.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ブラウザゲームの家具配置で部屋のイメージを作る",
+      "genre": "article",
+      "url": "https://x.com/favorite__me/status/2138117109263773762",
+      "author": "favorite__me",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/favorite__me/status/2138117109263773762"
+      ],
+      "fetched_at": "2026-12-30T13:38:36.630247+00:00",
+      "path": "articles/2026-12-30-favorite__me-b4dcc534.md",
       "purposes": [
         "unclassified"
       ]
@@ -138030,6 +138259,28 @@
       "path": "articles/2026-12-21-author-95e4016f.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "個人発信を商品導線につなぐファネル設計の考え方",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2125841985630310543",
+      "author": "ganfanren_ai",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2125841985630310543"
+      ],
+      "fetched_at": "2026-12-30T13:29:08.807988+00:00",
+      "path": "articles/2026-11-26-ganfanren_ai-915c7250.md",
+      "purposes": [
+        "business"
       ]
     },
     {
@@ -140882,6 +141133,31 @@
       ]
     },
     {
+      "name": "技術説明を分解・操作できる機械ビジュアルにする「Anatomy」",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125821935263109507",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125821935263109507"
+      ],
+      "fetched_at": "2026-12-30T13:24:42.436486+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-anatomy.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "投稿者が紹介したOpus 5.6の疑似ベンチマーク比較",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2125820756731072562",
@@ -143730,6 +144006,29 @@
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "画像からExcelで作るドット絵・ビーズ図案",
+      "genre": "article",
+      "url": "https://x.com/Awed_Urshy/status/2138125621913932234",
+      "author": "Awed_Urshy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2138125621913932234"
+      ],
+      "fetched_at": "2026-12-30T13:27:34.836505+00:00",
+      "path": "articles/2026-12-30-awed_urshy-excel.md",
+      "purposes": [
+        "data",
+        "graphics"
       ]
     },
     {
@@ -416749,6 +417048,40 @@
       ]
     },
     {
+      "name": "say48",
+      "genre": "tts-audio",
+      "url": "https://github.com/arjunindia/say48",
+      "repo": "arjunindia/say48",
+      "license": "unknown",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 2535,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CPUで約0.2 RTF、音質向上、長文時の崩れの軽減などはREADMEにある作者の説明で、独立した実測・検証は未確認。READMEに対応する自然言語の記載はないため不明。READMEの案内ではWindows x86とAVX2対応CPUが必須。記載された配布手順はWindows向けPython 3.12 wheelを使う例で、他のOSや実行条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138116120003449111"
+      ],
+      "fetched_at": "2026-12-30T13:30:18.027969+00:00",
+      "path": "entries/tts-audio/arjunindia-say48.md",
+      "summary": "NeuTTS Mini 1を使うPython APIとCLI。録音から声のベクトルを作って.mtvx形式で保存し、その声で文章を音声合成できる。READMEにはストリーミング実行と、出力音声のアップサンプリング機能も記載されている。これらの機能や音質・速度に関する説明は作者の記述で、独立検証は未確認。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Hermes Face",
       "genre": "tts-audio",
       "url": "https://github.com/jungwoos/hermes-plugin-face",
@@ -442490,6 +442823,33 @@
       "purposes": [
         "video-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "MiniMax H3 Mini Turbo LoRA 軽量版",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/PotatoForge/minimax-h3-mini-turbo-loras",
+      "model": "PotatoForge/minimax-h3-mini-turbo-loras",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceの指定モデルページ本文を取得できず、ライセンス欄はAPI上「other」。適用されるライセンス条項と配布ファイルの詳細は確認できていない。圧縮後の画質・音質や元版との近さは投稿者の報告で、独立検証は未確認。",
+      "downloads": 0,
+      "likes": 8,
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138135993836359954"
+      ],
+      "fetched_at": "2026-12-30T13:24:51.513797+00:00",
+      "path": "models/video-gen/potatoforge-minimax-h3-mini-turbo-loras.md",
+      "summary": "MiniMax H3向けTurbo LoRAの小型版を配布するモデル候補。投稿者の説明では、lightx2v v1.3版は15MB、Silver Dareties v3.1版とlarryvrh v4版は各79MB。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
