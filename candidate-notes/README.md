@@ -32,6 +32,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wifeydoteth の投稿](https://x.com/wifeydoteth/status/2138166969534677307)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: weixiao188 の投稿](https://x.com/weixiao188/status/2125828301323473178)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: wada_demagenai の投稿](https://x.com/wada_demagenai/status/2138106999951036892)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: vert_ink の投稿](https://x.com/vert_ink/status/2138063243302350988)
@@ -327,6 +329,8 @@
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2138119176653082974)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: oboroge9 の投稿](https://x.com/oboroge9/status/2138189844472053849)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nft_cheff の投稿](https://x.com/nft_cheff/status/2137948327224246379)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2125760045954810050)
@@ -390,6 +394,8 @@
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2137994553856802852)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/cursor/plugins>。
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2137901142579503573)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: kamadox の投稿](https://x.com/kamadox/status/2138186632159523059)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2137954594080620858)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -457,9 +463,13 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: gb9886 の投稿](https://x.com/gb9886/status/2138029765038842225)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2125826978339344852)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: dream_in_sanity の投稿](https://x.com/dream_in_sanity/status/2125801691660591132)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2125794201518624868)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: dextune の投稿](https://x.com/dextune/status/2125831923041759529)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2125794172162474074)
   - 元画像を確認できず、画像内の内容は未検証です。
@@ -860,8 +870,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/badxstudio/status/2137262225933124022>。
 - [X: BBQBBU の投稿](https://x.com/BBQBBU/status/2138062481939382446)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2138192516830904422)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2138058423732515225)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125830860222128619)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125781176204021851)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2125779403389153510)
@@ -882,6 +896,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AI_employee_ の投稿](https://x.com/AI_employee_/status/2137865220554952983)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125829658243727637)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125807043873566928)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2125789653253116044)
