@@ -1,5 +1,5 @@
 {
-  "count": 14561,
+  "count": 14576,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34031,6 +34031,28 @@
       "path": "articles/2026-12-17-author-ai-live2d.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "AIエージェントを使った3Dアクションゲームの必殺技制作記録",
+      "genre": "3d-motion",
+      "url": "https://x.com/tetumemo/status/2137541657797222709",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作工程・ゲーム内での実装状況は投稿者の報告であり、手順の再現性や実用性は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138119169543688656"
+      ],
+      "fetched_at": "2026-12-30T06:36:49.017063+00:00",
+      "path": "articles/2026-12-28-author-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -70823,6 +70845,40 @@
       ]
     },
     {
+      "name": "The Accidental CTO",
+      "genre": "article",
+      "url": "https://github.com/subhashchy/The-Accidental-CTO",
+      "repo": "subhashchy/The-Accidental-CTO",
+      "license": "unknown",
+      "stars": 3949,
+      "language": "TypeScript",
+      "created": "2025-09-26",
+      "updated": "2026-12-01",
+      "forks": 312,
+      "open_issues": 18,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 37874,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README describes a book and its topics but provides no detailed implementation steps, usage instructions, or independent verification of the scaling claims. Repository license is unknown. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138124179614421503"
+      ],
+      "fetched_at": "2026-12-30T07:02:04.235631+00:00",
+      "path": "entries/article/subhashchy-the-accidental-cto.md",
+      "summary": "READMEは、Dukaanでの事業成長を振り返る書籍として、アプリケーションのスケーリング、レプリケーション、シャーディング、キャッシュ、キュー、メトリクス・ログ・トレース、サーキットブレーカー、再試行、縮退運転、クラウド費用、分散システムのトレードオフを扱うと説明している。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "dg-ai-notes — Pi-Agent源码解读与二次开发实战",
       "genre": "article",
       "url": "https://github.com/buchidonggua/dg-ai-notes",
@@ -75401,6 +75457,28 @@
       "risk_notes": "18+ / NSFWに関連。露骨な例・本文は転載しない。具体的手法、売上効果、教材内容・価格は未確認で成功例として断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI利用量の急増を切り分ける集計と作業環境の見直し方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138108125542805895",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138108125542805895"
+      ],
+      "fetched_at": "2026-12-30T06:45:39.820037+00:00",
+      "path": "articles/2026-12-30-tetumemo-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -86440,6 +86518,28 @@
       "purposes": [
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Cloudflare無料枠でエージェント向け受付を公開する構想",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125816864144318627",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125816864144318627"
+      ],
+      "fetched_at": "2026-12-30T07:04:26.901907+00:00",
+      "path": "articles/2026-11-26-tetumemo-cloudflare.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -119343,6 +119443,28 @@
       ]
     },
     {
+      "name": "Search Consoleの生成AI流入を比較・改善・計測する実践案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138111594555171113",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138111594555171113"
+      ],
+      "fetched_at": "2026-12-30T06:40:57.037663+00:00",
+      "path": "articles/2026-12-30-tetumemo-search-console-ai.md",
+      "purposes": [
+        "integration"
+      ]
+    },
+    {
       "name": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
       "genre": "article",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
@@ -135034,6 +135156,30 @@
       ]
     },
     {
+      "name": "世界初公開｜「#拡散の科学」なぜ人はリツイートするのか？",
+      "genre": "article",
+      "url": "https://marketing.x.com/ja/insights/kakusan",
+      "pricing": "free",
+      "pricing_detail": "記事内で「無料ダウンロード（登録不要）」と案内。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページ本文は資料を全148ページと記載する一方、投稿者は全168ページと述べており、ページ数に食い違いがある。PDF本体は確認できなかったため、配布ファイルの現行ページ数と投稿者が述べる個別の投稿例の内容は未確認。ページ内の分析結果や効果の説明はX Marketing側の記述として扱う。",
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2138119176653082974"
+      ],
+      "fetched_at": "2026-12-30T00:00:00Z",
+      "path": "links/article/marketing.x.com.md",
+      "summary": "X Marketing公式記事が、Twitter上でのリツイート拡散をマーケティングやクリエイティブ企画に活用するための分析と設計の考え方を紹介する。",
+      "purposes": [
+        "business"
+      ]
+    },
+    {
       "name": "中国、米国の半導体輸出法案成立なら対抗措置を表明",
       "genre": "article",
       "url": "https://www.tradingview.com/news/seekingalpha:dbc266e57094b:0-china-pledges-retaliatory-measures-if-u-s-enacts-chip-export-bill/",
@@ -137663,6 +137809,28 @@
       ]
     },
     {
+      "name": "実事故から学ぶ大規模サービスのシステム運用",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138124178871947446",
+      "author": "Ryrenz",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138124178871947446"
+      ],
+      "fetched_at": "2026-12-30T06:35:14.213530+00:00",
+      "path": "articles/2026-12-30-ryrenz-a3fdc97a.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "実機SCC音源のウェーブテーブル切り替えノイズを抑える試み",
       "genre": "article",
       "url": "https://x.com/yuzokoshiro/status/2133215663078637932",
@@ -138342,6 +138510,30 @@
       ]
     },
     {
+      "name": "手動編集とAI支援を組み合わせる動画編集ソフトの紹介",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2125819369154351480",
+      "author": "RealMarvelX",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125819369154351480"
+      ],
+      "fetched_at": "2026-12-30T06:54:59.014684+00:00",
+      "path": "articles/2026-11-26-realmarvelx-ai.md",
+      "purposes": [
+        "video-gen",
+        "agent",
+        "media"
+      ]
+    },
+    {
       "name": "招行 Visa と Apple Pay、米国 Apple Gift Card を使ったサブスクリプション手順",
       "genre": "article",
       "url": "https://x.com/app_sail/status/2011642544468434981",
@@ -138632,6 +138824,28 @@
       "path": "articles/2026-12-29-drpiyushent-ai-14.md",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "既存素材を組み合わせてアクションゲームの必殺技を設計する",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138126717940359520",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138126717940359520"
+      ],
+      "fetched_at": "2026-12-30T06:34:54.226374+00:00",
+      "path": "articles/2026-12-30-tetumemo-49c56380.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -142708,6 +142922,28 @@
       ]
     },
     {
+      "name": "赤系5色で宿泊サービスの画面や夕景を彩る配色案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138104054501044233",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138104054501044233"
+      ],
+      "fetched_at": "2026-12-30T06:52:45.518584+00:00",
+      "path": "articles/2026-12-30-tetumemo-5.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "超詳細｜GPT-6.3 + Google Pro零成本做数字人：中文 4 步、英文 3 步、5 种翻车",
       "genre": "article",
       "url": "https://x.com/i/article/2132100686636883969",
@@ -143218,6 +143454,28 @@
         "image-gen",
         "learning",
         "model-design"
+      ]
+    },
+    {
+      "name": "雪夜の冷たさと温かい飲み物を対比する短編動画の演出案",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125817856948666761",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/superfang119/status/2125817856948666761"
+      ],
+      "fetched_at": "2026-12-30T06:37:13.927577+00:00",
+      "path": "articles/2026-11-26-superfang119-80d294ac.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -259327,6 +259585,41 @@
       ]
     },
     {
+      "name": "OpenPeach",
+      "genre": "mcp-server",
+      "url": "https://github.com/Indosaram/openpeach",
+      "repo": "Indosaram/openpeach",
+      "license": "MIT",
+      "stars": 46,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-30",
+      "forks": 8,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 126446,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMCPサーバーのアクセシビリティ検査・タップ・PNG撮影の詳細は、提供されたREADME本文では確認できません。静的バンドルのビルド・共有手順は確認できます。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138107556635820180"
+      ],
+      "fetched_at": "2026-12-30T06:48:24.206213+00:00",
+      "path": "entries/mcp-server/indosaram-openpeach.md",
+      "summary": "READMEでは、React Native/Expo、SwiftUI、Capacitor、Flutterのアプリをブラウザー上でプレビューできると説明しています。buildでHTML/JavaScript/Wasmの静的プレビューを出力し、share --serveで共有用に配信する手順も掲載されています。",
+      "purposes": [
+        "mcp-server",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Tripo Studio MCP",
       "genre": "mcp-server",
       "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
@@ -275414,6 +275707,40 @@
         "tts-audio",
         "rag",
         "integration"
+      ]
+    },
+    {
+      "name": "NimbleChonk",
+      "genre": "model-serving",
+      "url": "https://github.com/hamb1y/nimblechonk",
+      "repo": "hamb1y/nimblechonk",
+      "license": "unknown",
+      "language": "C++",
+      "stars": 22,
+      "created": "2026-12-27",
+      "updated": "2026-12-29",
+      "forks": 1,
+      "open_issues": 3,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 17809,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値・品質比較・キャッシュ効果は作者の報告で、独立検証は未確認。READMEはNVIDIA Blackwell向けにのみテスト・保守していると明記。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138110576823881877"
+      ],
+      "fetched_at": "2026-12-30T06:43:24.430431+00:00",
+      "path": "entries/model-serving/hamb1y-nimblechonk.md",
+      "summary": "Linux上でMistral 5 Nano 95B-A7B向けの推論エンジンとOpenAI互換サーバーを提供する。READMEには、16 GB GPUと30–32 GB RAMでの実行、画像入力を扱うCPUビジョン経路、コンソールとJSONテレメトリAPIが説明されている。最大213.4 tok/sなどの数値はREAD",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -373695,6 +374022,40 @@
       ]
     },
     {
+      "name": "STEP 三视图工程图工具包",
+      "genre": "other",
+      "url": "https://github.com/wyhqyhyyzyq/step-three-view-toolkit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README自身の説明では出力は確認用ドラフトで、版、重要寸法、図面レイアウトの確認が必要。SLDPRT対応はProfessional版に限られ、README記載の公開サンプル試験でも未解決の確認項目が残る。ライセンスはGitHub APIで不明。README添付本文が途中で切れているため、末尾の依存関係・手順は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "wyhqyhyyzyq/step-three-view-toolkit",
+      "stars": 30,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 25970,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 66,
+      "commits_90d": 66,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2138100510427140289"
+      ],
+      "fetched_at": "2026-12-30T06:54:14.304277+00:00",
+      "path": "entries/other/wyhqyhyyzyq-step-three-view-toolkit.md",
+      "summary": "READMEによると、STEP/STPのソリッドから第一角法の正面・上面・左側面図を生成し、形状に応じて断面図や詳細図を追加する。編集可能なDXF、A3 PDF、PNGプレビュー、確認レポートを出力する。Professional版は対応するSLDPRT部品も入力できる。READMEは、アセンブリや図面形式は読み込まず、",
+      "purposes": [
+        "documents"
+      ]
+    },
+    {
       "name": "Scribble on the brain",
       "genre": "other",
       "url": "https://github.com/narasim-teja/scribble",
@@ -376061,6 +376422,40 @@
       "purposes": [
         "language",
         "assistant"
+      ]
+    },
+    {
+      "name": "Snow Mud Lab",
+      "genre": "other",
+      "url": "https://github.com/mrqasuka/godot-snow-mud-ground",
+      "repo": "mrqasuka/godot-snow-mud-ground",
+      "license": "MIT",
+      "stars": 16,
+      "language": "GDShader",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2604,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの動作確認はWindows 11・NVIDIA RTX 4080 SUPER・Forward+の1台のみ。地面は平面で、Compatibilityでは飛沫が表示されないなど既知の制限あり。コードはMIT、同梱アセットはCC0とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138122913094275125"
+      ],
+      "fetched_at": "2026-12-30T06:36:27.031317+00:00",
+      "path": "entries/other/mrqasuka-godot-snow-mud-ground.md",
+      "summary": "雪と泥が混在する平面地面に、キャラクターの足跡を残すGodot用アドオン。デモには三人称キャラクター、降雪、水たまりの波紋と飛沫、キャラクターの身体に付着する雪・泥が含まれる。足跡のブートトレッド表示は新しい64個まで。",
+      "purposes": [
+        "game"
       ]
     },
     {
