@@ -1,5 +1,5 @@
 {
-  "count": 14709,
+  "count": 14724,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19284,6 +19284,40 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Photohuman",
+      "genre": "3d-motion",
+      "url": "https://github.com/super3/photohuman",
+      "repo": "super3/photohuman",
+      "license": "MIT",
+      "stars": 124,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-30",
+      "forks": 24,
+      "open_issues": 33,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 413942,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではGLBをBlender 4.5、Godot 4.3、three.jsで試したと記載。UnityとUnrealについては利用報告を募っており、対応状況はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138122916323524901"
+      ],
+      "fetched_at": "2026-12-30T13:10:27.031935+00:00",
+      "path": "entries/3d-motion/super3-photohuman.md",
+      "summary": "顔写真をブラウザに読み込み、人物の顔や体形を合わせて、髪型、肌、目、アクセサリー、服、照明などを調整できます。まばたき、呼吸、視線、表情の動作があり、英語の台詞を入力すると音声と口の動きを表示します。画面上の人物を、24関節の骨格と52個のARKit顔形状を含むglTF 2.0形式のGLBとして保存できます。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -81489,6 +81523,29 @@
       ]
     },
     {
+      "name": "Blender 3Dアセットを個人プロジェクトに活用する",
+      "genre": "article",
+      "url": "https://x.com/ubermensch097/status/2138123642869289360",
+      "author": "ubermensch097",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ubermensch097/status/2138123642869289360"
+      ],
+      "fetched_at": "2026-12-30T13:09:08.142778+00:00",
+      "path": "articles/2026-12-30-ubermensch097-blender-3d-b47e7d79766b7a26.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Blender 5.3 と Nuke 18 など17本の更新を追うまとめ動画",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-fw8psbdyzto",
@@ -81665,6 +81722,29 @@
       ]
     },
     {
+      "name": "Blenderで制作した3Dアセットを個人プロジェクトに活用する",
+      "genre": "article",
+      "url": "https://x.com/ubermensch097/status/2138123786025078866",
+      "author": "ubermensch097",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ubermensch097/status/2138123786025078866"
+      ],
+      "fetched_at": "2026-12-30T13:08:58.033925+00:00",
+      "path": "articles/2026-12-30-ubermensch097-blender-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Blenderで視差マッピングを使った眼球表現を検討する",
       "genre": "article",
       "url": "https://x.com/logmaycom/status/2138191050208403734",
@@ -81729,6 +81809,28 @@
       "path": "articles/2026-12-30-qinshihuang818-blender-ai.md",
       "purposes": [
         "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "BlenderのプリビズからAI動画を制作する工程案",
+      "genre": "article",
+      "url": "https://x.com/startvoyager/status/2125835464615567380",
+      "author": "startvoyager",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/startvoyager/status/2125835464615567380"
+      ],
+      "fetched_at": "2026-12-30T13:00:59.613648+00:00",
+      "path": "articles/2026-11-26-startvoyager-blender-ai.md",
+      "purposes": [
         "3d-motion"
       ]
     },
@@ -95376,6 +95478,28 @@
       ]
     },
     {
+      "name": "GTX 1070搭載Windows PCでの大規模MoEモデル実行を検討する",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138121403358466340",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138121403358466340"
+      ],
+      "fetched_at": "2026-12-30T13:11:38.951733+00:00",
+      "path": "articles/2026-12-30-ai_hakase-gtx-1070-windows-pc-moe.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "Game UI Discoveries: What Players Want",
       "genre": "article",
       "url": "https://www.gamedeveloper.com/design/game-ui-discoveries-what-players-want",
@@ -104184,6 +104308,28 @@
       ]
     },
     {
+      "name": "Kimi K3.1 Proの技術・セキュリティ研究向け利用提案",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2125844068009676944",
+      "author": "RealMarvelX",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125844068009676944"
+      ],
+      "fetched_at": "2026-12-30T13:17:37.121031+00:00",
+      "path": "articles/2026-11-26-realmarvelx-kimi-k3.1-pro.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Kimi K3.2 Flash now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
@@ -109293,6 +109439,28 @@
       ]
     },
     {
+      "name": "MiniMax H3向け高速化LoRAの軽量化情報",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138133604681285948",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138133604681285948"
+      ],
+      "fetched_at": "2026-12-30T13:05:37.835095+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-minimax-h3-lora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MiniMax Plan 全档位上线自托管 DeepSeek Flash：按 DeepSeek 官方牌价计费，自报组合 token 成本降约 72%",
       "genre": "article",
       "url": "https://www.arex-research.com/articles/a4c4e629-c320-4e56-ad8d-264f9572e249",
@@ -110192,6 +110360,28 @@
       "path": "articles/2026-12-08-author-muse-ember-1.1.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Muse Glimmer 1.5 V2のGGUF版を試す際の比較観点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138128702231781751",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138128702231781751"
+      ],
+      "fetched_at": "2026-12-30T13:06:31.426675+00:00",
+      "path": "articles/2026-12-30-ai_hakase-muse-glimmer-1.5-v2-gguf.md",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -130250,6 +130440,27 @@
       ]
     },
     {
+      "name": "X68000 SUPERまでの機種でRAMを12MBにすると起動時にFD挿入画面が出ない不具合",
+      "genre": "article",
+      "url": "https://stdkmd.net/bugsx68k/#rom_bffffc",
+      "published": "2018-04-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の説明・回避手順を掲載。独立した実機検証や再現性は未確認。記事の原因説明によると、RAM 12MB環境で不具合のあるROM起動ハンドルから無意味なアドレスへジャンプする。記事はSCSI起動設定またはSRAM内の値を書き換える回避策を示す。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kamadox/status/2138175156262683082"
+      ],
+      "fetched_at": "2026-12-30T12:58:50.340669+00:00",
+      "path": "articles/2018-04-19-author-x68000-super-ram-12mb-fd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "XEiJのG_XWP描画モードをテストプログラムとX68030実機で照合した記録",
       "genre": "article",
       "url": "https://x.com/kamadox/status/2124408346107367873",
@@ -130606,6 +130817,28 @@
       ],
       "fetched_at": "2026-12-28T03:37:06.192737+00:00",
       "path": "articles/2026-11-24-author-x-saas.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Xアカウントのコンテンツ・アカウントラベルを確認する方法",
+      "genre": "article",
+      "url": "https://x.com/jarvis11x/status/2138130100960776581",
+      "author": "jarvis11x",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/jarvis11x/status/2138130100960776581"
+      ],
+      "fetched_at": "2026-12-30T13:20:26.301450+00:00",
+      "path": "articles/2026-12-30-jarvis11x-x.md",
       "purposes": [
         "unclassified"
       ]
@@ -132114,6 +132347,29 @@
       "path": "articles/2026-12-22-author-pymilvus-compromised-on-pypi-version-3.0.6-ships-a-credential-stealer-through-th.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "say48でNeuTTS Mini 1の音声合成を48kHz出力する際の検討点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138116118539608562",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138116118539608562"
+      ],
+      "fetched_at": "2026-12-30T13:15:51.220627+00:00",
+      "path": "articles/2026-12-30-ai_hakase-say48-neutts-mini-1-48khz.md",
+      "purposes": [
+        "tts-audio",
+        "image-gen"
       ]
     },
     {
@@ -142072,6 +142328,29 @@
       ]
     },
     {
+      "name": "港や物流倉庫の背景に使う産業用コンテナ3D素材",
+      "genre": "article",
+      "url": "https://x.com/jenovia_w/status/2138142236399563085",
+      "author": "jenovia_w",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/jenovia_w/status/2138142236399563085"
+      ],
+      "fetched_at": "2026-12-30T13:21:47.105703+00:00",
+      "path": "articles/2026-12-30-jenovia_w-3d.md",
+      "purposes": [
+        "3d-motion",
+        "ops"
+      ]
+    },
+    {
       "name": "演奏収録を起点にした映像制作パイプライン",
       "genre": "article",
       "url": "https://x.com/AIWarper/status/2115923826362183764",
@@ -144887,6 +145166,28 @@
       "purposes": [
         "coding-agent",
         "graphics"
+      ]
+    },
+    {
+      "name": "複数の画風を領域ごとに分けて画像・動画へ反映する検討",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138113361422205384",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138113361422205384"
+      ],
+      "fetched_at": "2026-12-30T13:17:32.524207+00:00",
+      "path": "articles/2026-12-30-ai_hakase-e234a531.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -359794,6 +360095,40 @@
       ]
     },
     {
+      "name": "Patternflow",
+      "genre": "other",
+      "url": "https://github.com/engmung/Patternflow",
+      "repo": "engmung/Patternflow",
+      "license": "unknown",
+      "stars": 391,
+      "forks": 28,
+      "open_issues": 3,
+      "size_kb": 441329,
+      "language": "TypeScript",
+      "created": "2026-01-24",
+      "updated": "2026-12-28",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138116364795605007"
+      ],
+      "fetched_at": "2026-12-30T13:14:52.229946+00:00",
+      "path": "entries/other/engmung-patternflow.md",
+      "summary": "4つのノブでLEDパターンを操作するオープンソースの機器。ブラウザーのLive Editorでハードウェアなしにパターンを作成・再生でき、Pattern Labからパターンを調整して対応機器へ送る手順も案内されています。READMEはパターンをJavaScriptと説明しています。",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "cadmpeg",
       "genre": "other",
       "url": "https://github.com/cadmpeg/cadmpeg",
@@ -430336,6 +430671,41 @@
       "summary": "HyperFramesをレンダリング核とする動画動效テンプレート集です。READMEによると、27個の情報テンプレートで4種類の画風を利用でき、文案・数値・色などをパラメータで変更できます。対応テンプレートでは横画面と縦画面を切り替えられます。バッチ工作台ではmotion-plan.jsonを読み込み、タスクの編集や順",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AbsentMotion",
+      "genre": "video-gen",
+      "url": "https://github.com/Comett1225/AbsentMotion",
+      "repo": "Comett1225/AbsentMotion",
+      "license": "Apache-2.0",
+      "stars": 321,
+      "language": "Kotlin",
+      "created": "2026-10-18",
+      "updated": "2026-12-29",
+      "forks": 94,
+      "open_issues": 63,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 196370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEはExport節の見出し途中で終わっているため、動画/GIF書き出しとAlight Motionプロジェクト読み込みの具体的な条件・制限は確認できない。機能説明はREADMEに記載された作者側の説明であり、独立した実機検証を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125839468942757947"
+      ],
+      "fetched_at": "2026-12-30T13:07:23.142295+00:00",
+      "path": "entries/video-gen/comett1225-absentmotion.md",
+      "summary": "レイヤー／タイムライン型のモーショングラフィックス・アニメーション・動画編集アプリ。形状、テキスト、画像、動画、音声などを扱い、パラメーターにキーフレームとイージングを設定できる。READMEは動画の速度ランプ、モーショントラッキング、写真・動画の背景除去なども機能として説明している。Alight Motionプロジェ",
+      "purposes": [
+        "video-gen",
+        "animation"
       ]
     },
     {
