@@ -124,7 +124,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 15046 件** — リポジトリ 9052, プロンプト 24, リンク集 469, モデル 983, 記事 4518
+**収録 15058 件** — リポジトリ 9052, プロンプト 24, リンク集 469, モデル 983, 記事 4530
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
@@ -132,22 +132,22 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | プロンプト | 24 |
 | リンク集 | 469 |
 | モデル | 983 |
-| 記事 | 4518 |
+| 記事 | 4530 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
 | コーディングエージェント | 2296 | `coding-agent` |
-| 3D・モーション | 2189 | `3d-motion` |
-| 用途未判定 | 2026 | `unclassified` |
+| 3D・モーション | 2190 | `3d-motion` |
+| 用途未判定 | 2033 | `unclassified` |
 | Web・UIデザイン | 1343 | `web-ui` |
 | モデル推論・配信 | 1286 | `model-serving` |
-| 言語モデル・自然言語処理 | 1251 | `language` |
+| 言語モデル・自然言語処理 | 1252 | `language` |
 | 動画生成・編集 | 1166 | `video-gen` |
-| AIエージェント | 1082 | `agent` |
+| AIエージェント | 1084 | `agent` |
 | エージェント基盤・スキル開発 | 990 | `agent-framework` |
-| 音声認識・合成・音響 | 844 | `tts-audio` |
+| 音声認識・合成・音響 | 845 | `tts-audio` |
 | 作画・グラフィックデザイン | 837 | `graphics` |
 | ソフトウェア開発・テスト | 833 | `development` |
 | 画像生成・編集 | 747 | `image-gen` |
@@ -158,7 +158,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | モデル学習・調整 | 558 | `training` |
 | モデル設計・研究 | 533 | `model-design` |
 | データ分析・可視化 | 497 | `data` |
-| セキュリティ・プライバシー | 474 | `security` |
+| セキュリティ・プライバシー | 475 | `security` |
 | 金融・クオンツ | 461 | `finance-quant` |
 | 文書処理・資料作成 | 443 | `documents` |
 | ゲーム開発 | 362 | `game` |
@@ -177,7 +177,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 翻訳・多言語化 | 164 | `translation` |
 | API連携・サービス統合 | 150 | `integration` |
 | 作例・アイデア収集 | 142 | `inspiration` |
-| 作業効率化 | 136 | `productivity` |
+| 作業効率化 | 137 | `productivity` |
 | ブラウザ・Web活用 | 126 | `web-tools` |
 | 科学・医療研究 | 100 | `science` |
 | ネットワーク・通信 | 99 | `network` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 13090 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 13102 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。

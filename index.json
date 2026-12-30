@@ -1,5 +1,5 @@
 {
-  "count": 15046,
+  "count": 15058,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38741,6 +38741,29 @@
       ]
     },
     {
+      "name": "SpatialGrammar: A Domain-Specific Language for LLM-Based 3D Indoor Scene Generation",
+      "genre": "3d-motion",
+      "url": "https://xgrids-3d.github.io/SpatialGrammar/",
+      "published": "2026-04-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページではコード公開が「Coming Soon」とされており、記載された手順や機能の実用性・再現性は未確認。ベンチマーク上の性能向上や通常2〜3回での修正完了は著者らの報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138001860195725691"
+      ],
+      "fetched_at": "2026-12-30T20:23:55.847572+00:00",
+      "path": "articles/2026-04-30-author-spatialgrammar-a-domain-specific-language-for-llm-based-3d-indoor-scene-generati.md",
+      "purposes": [
+        "3d-motion",
+        "language",
+        "agent"
+      ]
+    },
+    {
       "name": "Stable Video 3D (SV3D)",
       "genre": "3d-motion",
       "url": "https://huggingface.co/stabilityai/sv3d",
@@ -75551,6 +75574,28 @@
       ]
     },
     {
+      "name": "AIで自作した統合型の個人向け効率ツールと設計の工夫",
+      "genre": "article",
+      "url": "https://x.com/KOF97AI/status/2138211855482966189",
+      "author": "KOF97AI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KOF97AI/status/2138211855482966189"
+      ],
+      "fetched_at": "2026-12-30T19:48:04.736423+00:00",
+      "path": "articles/2026-12-30-kof97ai-ai.md",
+      "purposes": [
+        "productivity"
+      ]
+    },
+    {
       "name": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる",
       "genre": "article",
       "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
@@ -76198,6 +76243,28 @@
       "purposes": [
         "agent",
         "business"
+      ]
+    },
+    {
+      "name": "AIエージェントの操作を独立監視で確認する設計",
+      "genre": "article",
+      "url": "https://x.com/NVIDIAAI/status/2137998967174783134",
+      "author": "NVIDIAAI",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2137998967174783134"
+      ],
+      "fetched_at": "2026-12-30T20:27:02.335888+00:00",
+      "path": "articles/2026-12-29-nvidiaai-ai.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -80245,6 +80312,28 @@
       "path": "articles/2026-12-29-roundtablespace-android.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Android端末でのオフライン音声合成・声の複製",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2125893579956457538",
+      "author": "Ryrenz",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125893579956457538"
+      ],
+      "fetched_at": "2026-12-30T19:50:14.751826+00:00",
+      "path": "articles/2026-11-26-ryrenz-android.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -123193,6 +123282,28 @@
       ]
     },
     {
+      "name": "SUNの収益連動型トークンと買い戻し・バーンの見方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125893117098213649",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125893117098213649"
+      ],
+      "fetched_at": "2026-12-30T19:45:57.446725+00:00",
+      "path": "articles/2026-11-26-joejossy_12-sun.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "SViM3D: Stable Video Material Diffusion for Single Image 3D Generation",
       "genre": "article",
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Engelhardt_SViM3D_Stable_Video_Material_Diffusion_for_Single_Image_3D_Generation_ICCV_2025_paper.html",
@@ -141972,6 +142083,28 @@
       ]
     },
     {
+      "name": "上司の自律支援的な対話と職場の離脱思考を考える",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138142789011648564",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138142789011648564"
+      ],
+      "fetched_at": "2026-12-30T19:53:25.327504+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-98e34235.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "专访苹果企业市场负责人：AI是整个PC行业强大的推动力",
       "genre": "article",
       "url": "https://www.jiemian.com/article/15427211.html",
@@ -142811,6 +142944,28 @@
       ],
       "fetched_at": "2026-12-02T17:38:02.907655+00:00",
       "path": "articles/2026-11-27-author-com-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "価格フィードを採用する際の設計・文書・変更履歴の確認観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894095235166609",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894095235166609"
+      ],
+      "fetched_at": "2026-12-30T19:53:19.514851+00:00",
+      "path": "articles/2026-11-26-joejossy_12-8ba08b07.md",
       "purposes": [
         "unclassified"
       ]
@@ -146090,6 +146245,28 @@
       ]
     },
     {
+      "name": "手描きスキンと入力連動を備えたデスクトップ猫の試作案",
+      "genre": "article",
+      "url": "https://x.com/KOF97AI/status/2138125657758715987",
+      "author": "KOF97AI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KOF97AI/status/2138125657758715987"
+      ],
+      "fetched_at": "2026-12-30T19:54:51.846675+00:00",
+      "path": "articles/2026-12-30-kof97ai-1d84d64d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "技術者向けプロフィール帳の活用案",
       "genre": "article",
       "url": "https://x.com/peony__snow/status/2138115475594936750",
@@ -146157,6 +146334,28 @@
       "purposes": [
         "eval",
         "assistant"
+      ]
+    },
+    {
+      "name": "担保比率と清算ラインを手計算で確認する考え方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894331106292159",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894331106292159"
+      ],
+      "fetched_at": "2026-12-30T20:26:51.425022+00:00",
+      "path": "articles/2026-11-26-joejossy_12-f3e146ef.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -146495,6 +146694,28 @@
       "path": "articles/2026-12-21-author-fbfa8123.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "新年の目標を続けるための介入と月次振り返りの検討",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138127689525387526",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138127689525387526"
+      ],
+      "fetched_at": "2026-12-30T19:54:46.220127+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-28c11fd5.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -148168,6 +148389,28 @@
       ],
       "fetched_at": "2026-12-30T04:48:26.717507+00:00",
       "path": "articles/2026-12-29-bkdgiffug-lan.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "焼き栗の殻むきを体験する無料ウェブゲーム",
+      "genre": "article",
+      "url": "https://x.com/KOF97AI/status/2138180992422531441",
+      "author": "KOF97AI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/KOF97AI/status/2138180992422531441"
+      ],
+      "fetched_at": "2026-12-30T19:51:58.734310+00:00",
+      "path": "articles/2026-12-30-kof97ai-642e4476.md",
       "purposes": [
         "unclassified"
       ]
@@ -151413,6 +151656,28 @@
       "path": "articles/2026-11-18-author-7463dd39.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "認証情報漏えいの可能性に備える確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138247335276843349",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138247335276843349"
+      ],
+      "fetched_at": "2026-12-30T19:48:42.941951+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-bac372b9.md",
+      "purposes": [
+        "security"
       ]
     },
     {
