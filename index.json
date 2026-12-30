@@ -1,5 +1,5 @@
 {
-  "count": 14546,
+  "count": 14561,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41808,6 +41808,43 @@
       ]
     },
     {
+      "name": "NanoClaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/nanocoai/nanoclaw",
+      "repo": "nanocoai/nanoclaw",
+      "license": "MIT",
+      "stars": 31373,
+      "language": "TypeScript",
+      "created": "2026-01-31",
+      "updated": "2026-12-30",
+      "forks": 12527,
+      "open_issues": 1076,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 39731,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力された元投稿本文の抜粋だけでは、NanoClawが紹介された20件のプロジェクトの一つか、投稿者がどのように位置づけているかを確認できない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138123665031971287"
+      ],
+      "fetched_at": "2026-12-30T06:06:49.823718+00:00",
+      "path": "entries/agent-framework/nanocoai-nanoclaw.md",
+      "summary": "公式READMEによると、NanoClawはエージェントをLinuxコンテナで実行するAIアシスタント。エージェントごとのコンテナとファイルシステム分離を提供すると説明している。既定の実行環境はAnthropicのClaude Agent SDKで、セットアップ時にCodex、Cursor、OpenCodeも選択可能。",
+      "purposes": [
+        "agent-framework",
+        "coding-agent",
+        "development",
+        "ops"
+      ]
+    },
+    {
       "name": "Harness²",
       "genre": "agent-framework",
       "url": "https://github.com/google-research/harness2",
@@ -42432,6 +42469,41 @@
       "summary": "専門知識や作業手順を、エージェント向けのスキルとしてまとめて再利用できます。スキルにはSKILL.mdのほか、任意でスクリプト、参照資料、テンプレートなどを含められます。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "LLM Council",
+      "genre": "agent-framework",
+      "url": "https://github.com/karpathy/llm-council",
+      "repo": "karpathy/llm-council",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで作者はサポートを行わず、現状のまま提供すると述べている。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 28045,
+      "forks": 4659,
+      "open_issues": 150,
+      "size_kb": 262,
+      "language": "Python",
+      "created": "2025-11-22",
+      "updated": "2025-11-22",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138123665031971287"
+      ],
+      "fetched_at": "2026-12-30T06:07:43.114775+00:00",
+      "path": "entries/agent-framework/karpathy-llm-council.md",
+      "summary": "複数のLLMに同じ質問を送り、各回答を表示する。続いて各LLMが他の回答を匿名で評価・順位付けし、指定したChairmanモデルが最終回答をまとめる。",
+      "purposes": [
+        "agent-framework",
+        "language"
       ]
     },
     {
@@ -60587,6 +60659,42 @@
       "summary": "複数のキャラクターが記憶、目標、予定を持ち、移動や会話を行う世界を構築する。観察や任意のキャラクターとしての参加、地図編集、グループチャット、Discord連携が可能とREADMEに記載。管理役のARONAに世界や人物の作成を依頼できる。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Tahoe UI",
+      "genre": "agent-framework",
+      "url": "https://github.com/bravohenry/tahoeui",
+      "repo": "bravohenry/tahoeui",
+      "license": "MIT",
+      "stars": 142,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 8,
+      "open_issues": 2,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 2030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できた動作条件はReact 19、Tailwind CSS 4、Node.js 20.11以上です。エージェント連携には別途アプリ側の実装が必要で、コンポーネントを導入しただけではモデルに接続されません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2138132974944055502"
+      ],
+      "fetched_at": "2026-12-30T06:30:58.810303+00:00",
+      "path": "entries/agent-framework/bravohenry-tahoeui.md",
+      "summary": "人とエージェントが同じReactインターフェースのコントロールを操作するためのUIコンポーネントを提供します。READMEは26コンポーネントを案内し、タブの選択状態を人の操作とエージェントのアクションで共通のsetterに接続する例を掲載しています。UI SDKはエージェントが画面上の同じコントロールを操作するための",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "development"
       ]
     },
     {
@@ -85931,6 +86039,28 @@
       ]
     },
     {
+      "name": "Claudeアプリの端末チェック騒動から考える、テスト告知とデータ利用の透明性",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138138031161029103",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138138031161029103"
+      ],
+      "fetched_at": "2026-12-30T06:27:50.126846+00:00",
+      "path": "articles/2026-12-30-tetumemo-claude.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Claude・ChatGPT・Geminiを、スマホ1画面一斉指揮。無料OSS「T3 Code」で始めるAI並列オーケストレーション",
       "genre": "article",
       "url": "https://x.com/i/article/2132453920454885376",
@@ -86287,6 +86417,29 @@
       "path": "articles/2026-12-23-author-cloudflare-workers-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "CloudflareのAIエージェント向けサイト検索機能を使う際の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125816840190570719",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125816840190570719"
+      ],
+      "fetched_at": "2026-12-30T06:33:55.017705+00:00",
+      "path": "articles/2026-11-26-tetumemo-cloudflare-ai.md",
+      "purposes": [
+        "agent",
+        "web-ui"
       ]
     },
     {
@@ -116892,6 +117045,29 @@
       ]
     },
     {
+      "name": "RemotionとClaude Codeで作るアニメーション動画の段階的な進め方",
+      "genre": "article",
+      "url": "https://x.com/swordBluesy/status/2125815778498814452",
+      "author": "swordBluesy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/swordBluesy/status/2125815778498814452"
+      ],
+      "fetched_at": "2026-12-30T06:27:48.822184+00:00",
+      "path": "articles/2026-11-26-swordbluesy-remotion-claude-code.md",
+      "purposes": [
+        "coding-agent",
+        "animation"
+      ]
+    },
+    {
       "name": "RenderのAIエージェント向けドキュメント設計",
       "genre": "article",
       "url": "https://x.com/brendenvonhouse/status/2119180828576268318",
@@ -117095,6 +117271,28 @@
       ],
       "fetched_at": "2026-12-23T04:01:57.123042+00:00",
       "path": "articles/2026-12-21-author-retrieval-augmented-generation-rag.md",
+      "purposes": [
+        "rag",
+        "language"
+      ]
+    },
+    {
+      "name": "Retrieval as a Local Gradient Step for Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44519",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未検証。記載された性能は論文著者の報告であり、独立した再現性や実用環境での効果は確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138145558694899791"
+      ],
+      "fetched_at": "2026-12-30T06:25:17.832892+00:00",
+      "path": "articles/2026-12-28-author-retrieval-as-a-local-gradient-step-for-language-models.md",
       "purposes": [
         "rag",
         "language"
@@ -131974,6 +132172,28 @@
       ]
     },
     {
+      "name": "イラストから自作3Dゲームへ：AIを使ったキャラクター制作と実装の分担例",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138134269243597179",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138134269243597179"
+      ],
+      "fetched_at": "2026-12-30T06:29:40.851045+00:00",
+      "path": "articles/2026-12-30-tetumemo-3d-ai.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "イラストを漫画原稿風に。MangaScreenを日本語化し、入力画像のサイズで出力できるようにしました",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/n5c89a250fb82",
@@ -137800,6 +138020,28 @@
       "path": "articles/2026-12-15-author-final-aip2.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "工程のボトルネックを見つけ、削除から自動化まで順に見直す方法",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138145583290519972",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138145583290519972"
+      ],
+      "fetched_at": "2026-12-30T06:26:11.830632+00:00",
+      "path": "articles/2026-12-30-tetumemo-364fe28b.md",
+      "purposes": [
+        "automation"
       ]
     },
     {
@@ -186361,6 +186603,43 @@
       ]
     },
     {
+      "name": "paper-pixel-rts",
+      "genre": "coding-agent",
+      "url": "https://github.com/ChinaCaesar/paper-pixel-rts",
+      "repo": "ChinaCaesar/paper-pixel-rts",
+      "license": "unknown",
+      "stars": 9,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 33276,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順はリポジトリ作者の説明に基づき、独立した動作確認はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138138017655128133"
+      ],
+      "fetched_at": "2026-12-30T06:28:06.206504+00:00",
+      "path": "entries/coding-agent/chinacaesar-paper-pixel-rts.md",
+      "summary": "READMEによると、四方向の参照画像を高さごとに切り分けて水平スライスにし、ブラウザー上で積み重ねて回転・展開するピクセルアート風ユニットを作れる。リポジトリにはデモと、AIプログラミング助手向けのskillが含まれる。作者は3Dモデルを使わない方式と説明している。",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "development",
+        "graphics"
+      ]
+    },
+    {
       "name": "pi-openai-compat",
       "genre": "coding-agent",
       "url": "https://github.com/BillJr99/pi-openai-compat",
@@ -224284,6 +224563,42 @@
       ]
     },
     {
+      "name": "CreativeField",
+      "genre": "image-gen",
+      "url": "https://github.com/rhymeas/Creativefield",
+      "repo": "rhymeas/Creativefield",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるFotoFieldのmagic eraser、selections、アカウント不要、データがローカルに留まる条件はREADMEで確認できない。READMEではWeb版の画像・動画生成に利用者自身のComfy API keyが必要と説明されている。Macアプリでは画像・動画生成を未検証。投稿記載の機能詳細や効果は独立検証されていない。",
+      "stars": 99,
+      "forks": 19,
+      "open_issues": 1,
+      "size_kb": 522578,
+      "language": "TypeScript",
+      "created": "2026-10-22",
+      "updated": "2026-12-28",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 80,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125816823396569439"
+      ],
+      "fetched_at": "2026-12-30T06:32:31.424459+00:00",
+      "path": "entries/image-gen/rhymeas-creativefield.md",
+      "summary": "ComfyUIを基盤に、画像・動画・3D制作を行うデスクトップスタジオ。READMEは、画像のアニメーション化、視点変更、再照明、バリエーション生成、背景除去、動画のトリミング、FotoFieldのレイヤー編集、Film Studioのキーフレームや3Dモデル対応を紹介している。これらは作者による機能説明で、独立した動",
+      "purposes": [
+        "image-gen",
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "LiteCa",
       "genre": "image-gen",
       "url": "https://github.com/samynhn/LiteCa",
@@ -245199,6 +245514,29 @@
       "summary": "Browserbaseの公開技術資料を探す。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "CS50: Harvardのコンピュータサイエンス入門コース",
+      "genre": "link-service",
+      "url": "https://cs50.harvard.edu/",
+      "pricing": "free",
+      "pricing_detail": "OpenCourseWareでの独習は無料。edXで提出物のフィードバックを受ける場合はアカウントが必要。検証済み証明書は有料。",
+      "signup_required": "独習には不要。提出物へのフィードバックにはedXアカウントが必要。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/IsabellaA60913/status/2125780758438826486"
+      ],
+      "fetched_at": "2026-12-30T00:00:00Z",
+      "path": "links/link-service/cs50.harvard.edu-cs50-harvard.md",
+      "summary": "Harvard Universityのコンピュータサイエンスとプログラミングの入門コース。",
+      "purposes": [
+        "learning",
+        "development"
       ]
     },
     {
@@ -322929,6 +323267,40 @@
       ]
     },
     {
+      "name": "reader3",
+      "genre": "other",
+      "url": "https://github.com/karpathy/reader3",
+      "repo": "karpathy/reader3",
+      "license": "unknown",
+      "stars": 3947,
+      "language": "Python",
+      "created": "2025-11-18",
+      "updated": "2025-11-18",
+      "forks": 495,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 271,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は本プロジェクトをサポートせず、現状のまま提供すると明記。READMEには依存関係の詳細・対応OS・実行条件の説明がない。元投稿の説明と対象リポジトリの内容は一致しない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138123665031971287"
+      ],
+      "fetched_at": "2026-12-30T06:01:17.911796+00:00",
+      "path": "entries/other/karpathy-reader3.md",
+      "summary": "EPUB書籍を章ごとに読み進められる、軽量なセルフホスト型リーダー。章の本文をコピーしてLLMに渡し、読書しながら内容についてやりとりする用途をREADMEが説明している。",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Storyboarder",
       "genre": "other",
       "url": "https://github.com/wonderunit/storyboarder",
@@ -349499,6 +349871,41 @@
       "summary": "公式READMEによると、iPhoneを有線または無線でAndroid車機にCarPlay接続し、iPhone側のCarPlay対応アプリを車機で利用できます。ナビゲーションと音楽操作をダッシュボードに同時表示でき、画面適応、画面方向、音声バッファ、ステアリングホイールボタン、ライト／ダーク表示の設定があります。実際に",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "HN Time Capsule",
+      "genre": "other",
+      "url": "https://github.com/karpathy/hn-time-capsule",
+      "repo": "karpathy/hn-time-capsule",
+      "license": "unknown",
+      "stars": 705,
+      "language": "Python",
+      "created": "2025-12-10",
+      "updated": "2025-12-10",
+      "forks": 77,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 554,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の説明と対象リポジトリのREADMEの内容が一致しません。READMEでは、Hacker Newsの過去記事・コメントをLLMで分析するプロジェクトと説明されています。作者はサポート予定がないと記載しています。READMEの手順や機能の独立した実行確認はしていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138123665031971287"
+      ],
+      "fetched_at": "2026-12-30T06:08:42.709524+00:00",
+      "path": "entries/other/karpathy-hn-time-capsule.md",
+      "summary": "READMEによると、指定日のHacker Newsフロントページを取得し、各記事本文とコメントを集め、LLMで過去の予測を分析してHTMLレポートを生成する。コメント投稿者への評価を抽出・集計する機能も説明されている。",
+      "purposes": [
+        "language",
+        "web-ui"
       ]
     },
     {
@@ -434080,6 +434487,40 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "ComfyUI-MAGI2-Mamad",
+      "genre": "video-gen",
+      "url": "https://github.com/mamad8c/ComfyUI-MAGI2-Mamad",
+      "repo": "mamad8c/ComfyUI-MAGI2-Mamad",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 40090,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには「Non-commercial use only」とある。Windowsでの動作は未確認。リポジトリのライセンス情報は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138130463113806269"
+      ],
+      "fetched_at": "2026-12-30T06:31:12.731022+00:00",
+      "path": "entries/video-gen/mamad8c-comfyui-magi2-mamad.md",
+      "summary": "MAGI-2を使った音声付き動画生成をComfyUI上で実行するノード。テキストからの生成、複数クリップの同時生成、入力音声や画像の利用などの手順がREADMEからリンクされている。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
