@@ -1,5 +1,5 @@
 {
-  "count": 14862,
+  "count": 14891,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3354,6 +3354,41 @@
         "3d-motion",
         "assets",
         "vision"
+      ]
+    },
+    {
+      "name": "OpenSfM",
+      "genre": "3d-motion",
+      "url": "https://github.com/mapillary/OpenSfM",
+      "repo": "mapillary/OpenSfM",
+      "license": "BSD-2-Clause",
+      "stars": 3837,
+      "language": "Python",
+      "created": "2014-11-12",
+      "updated": "2026-12-08",
+      "forks": 900,
+      "open_issues": 235,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 77439,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このリポジトリはREADMEで開発終了とされ、新しいOpenSfMリポジトリの利用を案内している。ここでは新リポジトリの仕様を対象リポジトリへ流用していない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125862124622889411"
+      ],
+      "fetched_at": "2026-12-30T16:04:43.045505+00:00",
+      "path": "entries/3d-motion/mapillary-opensfm.md",
+      "summary": "複数画像からカメラ姿勢と3Dシーンを再構成するStructure from Motionライブラリ／処理パイプライン。特徴検出・マッチングと最小ソルバーを含み、GPSや加速度計などの外部センサー測定値を地理的な位置合わせや頑健性のために統合する。JavaScript viewerでモデルをプレビューし、パイプラインをデ",
+      "purposes": [
+        "3d-motion",
+        "development"
       ]
     },
     {
@@ -34369,6 +34404,28 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Animus3D: Motion Score Distillationによるテキスト駆動3Dアニメーション",
+      "genre": "3d-motion",
+      "url": "https://qiisun.github.io/animus3d_page/",
+      "published": "2025-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138107835649036786"
+      ],
+      "fetched_at": "2026-12-30T16:01:13.134962+00:00",
+      "path": "articles/2025-12-15-author-animus3d-motion-score-distillation-3d.md",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "animation",
+        "data"
       ]
     },
     {
@@ -71794,6 +71851,28 @@
       ]
     },
     {
+      "name": "1枚絵から作る2D配信アバターの活用案",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2125861067880624541",
+      "author": "aiaicreate",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125861067880624541"
+      ],
+      "fetched_at": "2026-12-30T15:59:45.634977+00:00",
+      "path": "articles/2026-11-26-aiaicreate-1-2d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "1通貨から取引できるFX会社4社比較｜松井証券FX・SBI FXトレードなど",
       "genre": "article",
       "url": "https://snowkeyfx.com/fxcompany-comparison/22052/",
@@ -75368,6 +75447,28 @@
       ]
     },
     {
+      "name": "AIを活用したマンハッタン島のブラウザー向けピクセル風ゲーム制作例",
+      "genre": "article",
+      "url": "https://x.com/Chenfacai0/status/2138104285120418015",
+      "author": "Chenfacai0",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138104285120418015"
+      ],
+      "fetched_at": "2026-12-30T16:05:36.549348+00:00",
+      "path": "articles/2026-12-30-chenfacai0-ai.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ",
       "genre": "article",
       "url": "https://note.com/okapi_fukugyo/n/ne9674f8897a6",
@@ -76976,6 +77077,28 @@
       "path": "articles/2026-12-29-furuyan123456-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI画像・動画制作向けのポーズ資料庫を探す視点",
+      "genre": "article",
+      "url": "https://x.com/Yongongx/status/2125860812636278996",
+      "author": "Yongongx",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Yongongx/status/2125860812636278996"
+      ],
+      "fetched_at": "2026-12-30T15:58:14.311317+00:00",
+      "path": "articles/2026-11-26-yongongx-ai.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -80300,6 +80423,29 @@
       "path": "articles/2026-12-14-author-apache-airflow-awsauthmanager-entity_id-none-entityid.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Apache ArrowのOSS修正タスクでエージェントを評価する",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138104296491171899",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138104296491171899"
+      ],
+      "fetched_at": "2026-12-30T16:03:28.036531+00:00",
+      "path": "articles/2026-12-30-ai_hakase-apache-arrow-oss.md",
+      "purposes": [
+        "agent",
+        "training"
       ]
     },
     {
@@ -92592,6 +92738,27 @@
       ]
     },
     {
+      "name": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44509",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記載された評価値・速度は著者らの論文内報告であり、独立した実機検証は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138168208410460167"
+      ],
+      "fetched_at": "2026-12-30T15:55:44.415459+00:00",
+      "path": "articles/2026-12-28-author-eliminating-classifier-free-guidance-in-diffusion-transformers-with-one-linear-l.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "genre": "article",
       "url": "https://hexagonmath.org/2612.02490v1",
@@ -97429,6 +97596,28 @@
       ]
     },
     {
+      "name": "GhostpoprockV1を使った高速アニメ調イラストの試行",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2125860768235323438",
+      "author": "aiaicreate",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125860768235323438"
+      ],
+      "fetched_at": "2026-12-30T15:54:03.117003+00:00",
+      "path": "articles/2026-11-26-aiaicreate-ghostpoprockv1.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "GitHub Actionsを使った公開リポジトリのクロスプラットフォームビルド",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137936806851252429",
@@ -97599,6 +97788,27 @@
       "purposes": [
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138277678373593428"
+      ],
+      "fetched_at": "2026-12-30T16:06:52.833446+00:00",
+      "path": "articles/2026-12-28-author-goodrua-a-practical-recipe-for-efficient-post-training-of-robot-use-agents.md",
+      "purposes": [
+        "agent",
+        "training",
+        "robotics"
       ]
     },
     {
@@ -106798,6 +107008,29 @@
       ]
     },
     {
+      "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45385",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の数値は異なる評価条件をまとめている。論文ではQwen2.5-1.5B-BaseとH100 80GBを使った表4で、16K→256Kエントリ時に総学習パラメータが69.9M→840.6M、GPUピークメモリが61.2→63.8 GiB、スループットが約25.6K supervised tokens/sと報告されている。一方、72.28%は合成人物QAでのLoRA r=128、88.76%はLexA 128Kの比較値であり、同じ表4のメモリ拡張と一組の評価結果ではない。数値はいずれも論文著者の実験報告で、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138187081986027776"
+      ],
+      "fetched_at": "2026-12-30T16:16:33.536993+00:00",
+      "path": "articles/2026-12-28-author-lexa-scaling-language-model-adaptation-beyond-gpu-memory.md",
+      "purposes": [
+        "language",
+        "training",
+        "hardware"
+      ]
+    },
+    {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
       "genre": "article",
       "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
@@ -107448,6 +107681,26 @@
       "purposes": [
         "vision",
         "image-gen"
+      ]
+    },
+    {
+      "name": "LossSlice: Shared-KV Transformerで文脈参照とトークン更新を分離する学習手法",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46746",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138270129662366140"
+      ],
+      "fetched_at": "2026-12-30T15:51:28.421632+00:00",
+      "path": "articles/2026-12-29-author-lossslice-shared-kv-transformer.md",
+      "purposes": [
+        "model-design",
+        "agent"
       ]
     },
     {
@@ -108365,6 +108618,28 @@
       "path": "articles/2026-12-21-author-machines-i-built-in-my-sleep.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MacでClaude CodeとCodexのセッション・利用量をまとめて扱う方法",
+      "genre": "article",
+      "url": "https://x.com/TiagerBao/status/2138115084547403798",
+      "author": "TiagerBao",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138115084547403798"
+      ],
+      "fetched_at": "2026-12-30T16:19:18.471376+00:00",
+      "path": "articles/2026-12-30-tiagerbao-mac-claude-code-codex.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -111076,6 +111351,25 @@
       "purposes": [
         "agent",
         "business"
+      ]
+    },
+    {
+      "name": "ModuleFit: Preserving Module Composition in Model Merge",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44671",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138277677727678918"
+      ],
+      "fetched_at": "2026-12-30T16:19:41.924354+00:00",
+      "path": "articles/2026-12-28-author-modulefit-preserving-module-composition-in-model-merge.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -123042,6 +123336,28 @@
       ]
     },
     {
+      "name": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44826",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者による報告で、独立した再現・実機での検証は確認していない。評価はQwen3.5-9BおよびDeepSeek-V4-Flashを用い、AppWorld、GAIA、BFCL-V3、τ²-benchで行われたと記載されている。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138255029333373195"
+      ],
+      "fetched_at": "2026-12-30T15:51:27.621751+00:00",
+      "path": "articles/2026-12-28-author-skillmonitor-applicability-driven-dynamic-skill-injection-for-llm-agents.md",
+      "purposes": [
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "Skin Deepの制作事例：Houdiniの髪束IDをAlembic経由でBlenderのシェーディングに利用",
       "genre": "article",
       "url": "https://80.lv/articles/this-blender-animated-smoking-girl-looks-like-real-life-bratz-doll",
@@ -129785,6 +130101,50 @@
       ]
     },
     {
+      "name": "ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26389",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある推論時約30 GBのGPUメモリ要件は、確認した論文ページとプロジェクトページでは確認できない。成功率の数値は著者らが特定のベンチマーク条件で報告した結果であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125847026885881889"
+      ],
+      "fetched_at": "2026-12-30T16:11:28.718244+00:00",
+      "path": "articles/2026-11-19-author-videcide-teaching-video-diffusion-models-to-reason-and-plan-step-by-step.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
+      "name": "ViDecideによる制約付きパズル・ロボット操作の視覚計画",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125847026885881889",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125847026885881889"
+      ],
+      "fetched_at": "2026-12-30T16:09:33.949249+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-videcide.md",
+      "purposes": [
+        "robotics",
+        "model-design"
+      ]
+    },
+    {
       "name": "VideoCaptionerを使った字幕作成・動画翻訳の検討",
       "genre": "article",
       "url": "https://x.com/Manorgw/status/2138191610554864079",
@@ -136219,6 +136579,30 @@
       ]
     },
     {
+      "name": "オープンソースモデルの選定からRAG・Agent構築まで学ぶ資料の活用案",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2125863639420682431",
+      "author": "Ryrenz",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2125863639420682431"
+      ],
+      "fetched_at": "2026-12-30T16:08:51.845927+00:00",
+      "path": "articles/2026-11-26-ryrenz-rag-agent.md",
+      "purposes": [
+        "agent",
+        "rag",
+        "ops"
+      ]
+    },
+    {
       "name": "オープンモデル推論サービス事業者のGPU採算と市場動向に関する投稿",
       "genre": "article",
       "url": "https://x.com/deedydas/status/2114195317860266432",
@@ -136427,6 +136811,28 @@
       ]
     },
     {
+      "name": "カリフォルニア州のAI生成物規制がローカルモデル配布に及ぼす影響の確認",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138108177749262786",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138108177749262786"
+      ],
+      "fetched_at": "2026-12-30T16:02:39.146261+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ガバメントソリューションサービスのファイル共有サービスにおけるファイル漏えいの可能性（続報）",
       "genre": "article",
       "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
@@ -136445,6 +136851,28 @@
       "path": "articles/2026-12-28-author-81f667b3.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "キャラクター動画生成の機能と実行環境を検討する",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138186689289892131",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138186689289892131"
+      ],
+      "fetched_at": "2026-12-30T15:52:57.021535+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-ef95a79c.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -137026,6 +137454,29 @@
         "coding-agent",
         "robotics",
         "development"
+      ]
+    },
+    {
+      "name": "コード生成の3D造形を評価・修正し、Blenderでリグを組む制作例",
+      "genre": "article",
+      "url": "https://x.com/tricko3D/status/2138103316714234342",
+      "author": "tricko3D",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tricko3D/status/2138103316714234342"
+      ],
+      "fetched_at": "2026-12-30T16:05:43.238687+00:00",
+      "path": "articles/2026-12-30-tricko3d-3d-blender.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
@@ -140526,6 +140977,28 @@
       ]
     },
     {
+      "name": "劇場の人物肖像から動画へつなぐ生成プロンプトの構成",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125862217820353002",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/superfang119/status/2125862217820353002"
+      ],
+      "fetched_at": "2026-12-30T16:09:59.527441+00:00",
+      "path": "articles/2026-11-26-superfang119-9e99f958.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "動くLINEスタンプ、気になっているけど時間が取れない方へ。Claude CodeやCodexで、絵を1枚も描かずに作る制作Skillsキットを配布します",
       "genre": "article",
       "url": "https://tetumemo.m-newsletter.com/posts/b4c10af22ea52731?promo=B94083",
@@ -142248,6 +142721,31 @@
       "path": "articles/2026-12-16-author-scc.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "実運用に近いLLM推論ベンチマークの報告項目と計測条件",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138110084446077230",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138110084446077230"
+      ],
+      "fetched_at": "2026-12-30T15:58:18.256751+00:00",
+      "path": "articles/2026-12-30-ai_hakase-llm.md",
+      "purposes": [
+        "eval",
+        "language",
+        "model-serving",
+        "hardware"
       ]
     },
     {
@@ -144228,6 +144726,28 @@
         "game",
         "3d-motion",
         "prompting"
+      ]
+    },
+    {
+      "name": "歌劇場の練習風景を短い生成動画で表現する着想",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125862113394688286",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/superfang119/status/2125862113394688286"
+      ],
+      "fetched_at": "2026-12-30T16:03:23.736843+00:00",
+      "path": "articles/2026-11-26-superfang119-ddf83d96.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -210589,6 +211109,27 @@
       ]
     },
     {
+      "name": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.44913",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は著者らが論文で報告した評価結果で、独立した再現確認はしていない。H200・SGLangでの結果を他のGPU、モデル、負荷条件に一般化できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138198414890336277"
+      ],
+      "fetched_at": "2026-12-30T15:53:09.717382+00:00",
+      "path": "articles/2026-12-28-author-kv-kashin-codebook-free-two-bit-kv-cache-compression.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
       "name": "Kotoba音声モデルの性能を「グッドアンサー」で比較した投稿",
       "genre": "eval",
       "url": "https://x.com/hirok10ka/status/2123665461619605855",
@@ -237641,6 +238182,27 @@
       ],
       "fetched_at": "2026-12-25T08:15:53.428611+00:00",
       "path": "articles/2026-12-11-author-qwen-image-2.1-a-general-fast-and-strong-open-image-generation-foundation-model.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "genre": "image-gen",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "100回を超える編集での一貫性、生成品質、対応言語の範囲などはQwenの説明・作例に基づく主張で、独立した実測や再現性は確認していない。投稿にある価格情報は記事本文で確認できなかったため記載しない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/jun1228909/status/2138187589488377941"
+      ],
+      "fetched_at": "2026-12-30T16:12:28.020580+00:00",
+      "path": "articles/2026-12-30-author-qwen-image-3.5-from-generation-to-the-100th-edit-cc2ba2dde7.md",
       "purposes": [
         "image-gen"
       ]
@@ -363584,6 +364146,40 @@
       ]
     },
     {
+      "name": "Keshin2D（化身 2D）",
+      "genre": "other",
+      "url": "https://github.com/rotejin/Keshin2D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自分のキャラクターを作る手順は、READMEによると手順書を直した後に新しいキャラクターで最初から通し直しておらず、再現性は未確認です。OBSブラウザソース上の動作も未確認です。",
+      "repo": "rotejin/Keshin2D",
+      "stars": 382,
+      "forks": 37,
+      "open_issues": 2,
+      "size_kb": 95455,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 43,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2125861091175694633"
+      ],
+      "fetched_at": "2026-12-30T16:15:21.815323+00:00",
+      "path": "entries/other/rotejin-keshin2d.md",
+      "summary": "READMEによると、パーツに分けた絵をWebGL2でメッシュ変形し、顔の向き・視線・まばたき・表情・口・髪や飾りの揺れをブラウザで描画します。マウス・Webカメラ・自動演技で動かせ、表情、手の身ぶり、演技、チビへの変身、OBS向け透過表示、合図による操作に対応すると説明されています。画像1枚から新しいキャラクターを作",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "bevy_voxel_world",
       "genre": "other",
       "url": "https://github.com/splashdust/bevy_voxel_world",
@@ -436920,6 +437516,40 @@
       ]
     },
     {
+      "name": "YiMu v1",
+      "genre": "video-gen",
+      "url": "https://github.com/YiMu-VidGen/YiMu",
+      "repo": "YiMu-VidGen/YiMu",
+      "license": "Apache-2.0",
+      "stars": 100,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-30",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 28294,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「専用LoRAは4.15GB」「公式リアルタイム生成は8-way並列処理とFP8で実績」という記述は、添付READMEでは確認できません。家庭用GPU 1枚での動作も未確認です。READMEはローカル実行例と60秒動画の生成例を記載しています。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138186689289892131"
+      ],
+      "fetched_at": "2026-12-30T15:54:28.311445+00:00",
+      "path": "entries/video-gen/yimu-vidgen-yimu.md",
+      "summary": "参照画像、音声参照、テキスト指示から、同期した音声と動画を生成するモデル群です。READMEでは、声の特徴の選択、発話や身体動作の指示、物体との相互作用、生成中のシーン編集を説明しています。付属例では60秒動画を生成します。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "repo": "zysen1/batch-video-plugin",
       "name": "batch-video-plugin",
       "genre": "video-gen",
@@ -440571,6 +441201,42 @@
       "purposes": [
         "video-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "ViDecide",
+      "genre": "video-gen",
+      "url": "https://github.com/Kevin-thu/ViDecide",
+      "repo": "Kevin-thu/ViDecide",
+      "license": "unknown",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 23356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率83.8%などの性能値はREADMEに記載された著者側の報告で、ここでは独立に検証していない。README末尾が途中で切れているため、評価条件の続きは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125847026885881889"
+      ],
+      "fetched_at": "2026-12-30T16:11:25.237437+00:00",
+      "path": "entries/video-gen/kevin-thu-videcide.md",
+      "summary": "Wan2.2-TI2V-5Bを使うSFT/CFT学習と推論、DiT-Bのスクラッチ学習、ベンチマークの厳密ルール検証、データ構築用スクリプトを含む。READMEは著者側の報告として、複数のゲーム・計画課題・ロボット計画ベンチマークで平均strict success rate 83.8%と記載している。",
+      "purposes": [
+        "video-gen",
+        "eval",
+        "robotics"
       ]
     },
     {
@@ -448772,6 +449438,33 @@
       "purposes": [
         "video-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "YiMu-v1",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1",
+      "model": "YiMu-VidGen/YiMu-v1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEは3つのチェックポイントに約140 GiBの容量を案内しているが、GPUメモリ要件は記載していない。論文のリアルタイム性能は8-way並列処理と低精度推論を用いた著者報告で、単一GPUでの動作は確認されていない。",
+      "downloads": 0,
+      "likes": 62,
+      "created": "2026-12-18",
+      "updated": "2026-12-30",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138186689289892131"
+      ],
+      "fetched_at": "2026-12-30T15:54:24Z",
+      "path": "models/video-gen/yimu-vidgen-yimu-v1.md",
+      "summary": "参照画像、声の参照音声、テキスト指示から、音声と同期したアバター動画を生成するLoRA。公式READMEは、声の特徴、発話、身体動作、物体との相互作用、生成中のシーン編集を指示できると説明している。README掲載の例では60秒動画を生成する。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
