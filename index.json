@@ -1,5 +1,5 @@
 {
-  "count": 14320,
+  "count": 14326,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33707,6 +33707,41 @@
       "purposes": [
         "3d-motion",
         "eval"
+      ]
+    },
+    {
+      "name": "Whetstone",
+      "genre": "3d-motion",
+      "url": "https://github.com/galaxygaming9999-hub/whetstone",
+      "repo": "galaxygaming9999-hub/whetstone",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 268634,
+      "language": "JavaScript",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138062511425409173"
+      ],
+      "fetched_at": "2026-12-30T00:34:02.443451+00:00",
+      "path": "entries/3d-motion/galaxygaming9999-hub-whetstone.md",
+      "summary": "作者によると、地形ブラシや配置・編集機能を備えたブラウザー用3Dゲームエンジン。.glb／.gltfモデルの読み込み、物理、手続き的な音響、Web向け書き出しに対応する。コマンドラインツールとMCPツールでシーンの作成・検査・描画・テストができると説明されている。実用性と動作は未検証。",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "game",
+        "development"
       ]
     },
     {
@@ -76926,6 +76961,27 @@
       ]
     },
     {
+      "name": "An Interactive Capability Map of Umber Finch, Claude’s Spyware",
+      "genre": "article",
+      "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個々の端末での実行状況、実際に要求・保存された項目、アカウント制限への影響は不明。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2137921189976867059"
+      ],
+      "fetched_at": "2026-12-30T00:25:35.526033+00:00",
+      "path": "articles/2026-12-29-author-an-interactive-capability-map-of-umber-finch-claude-s-spyware.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
       "genre": "article",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4weDZJWDdvelQ3X1hwQWpBV2IycldxaTRMUHVYUGlBdGtEdTJINEg0WHVIZzNvQ1QzS2Y3eS1pNHIzWDFhSzkxbTIxWFF5ekliWFRXMWNOSEFPQS1KVGxhUVR0NFZ5TElrQnJJWGk3bG1aWDRSVS1Z?oc=5",
@@ -79258,6 +79314,25 @@
       "path": "articles/2026-12-15-author-beal-s-conjecture-and-primes-of-order-three.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Beating Neural Nets with Code",
+      "genre": "article",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sjtuaiquant/status/2138062664765153648"
+      ],
+      "fetched_at": "2026-12-30T00:45:29.326716+00:00",
+      "path": "articles/2026-12-24-author-beating-neural-nets-with-code.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -96079,6 +96154,27 @@
       ]
     },
     {
+      "name": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+      "genre": "article",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の数学的成果や証明の正しさは独立に検証していない。リンク先の行列乗算に関するPDFは本文を取得できず、記事の主張との照合はできていない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125798428546658320"
+      ],
+      "fetched_at": "2026-12-30T00:47:49.113365+00:00",
+      "path": "articles/2026-11-25-author-holy-shit-holy-shit-holy-shit-holy-shit-c5b4f3d1a2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "HSBC、第三者AIエージェントによる口座アクセスを認めず",
       "genre": "article",
       "url": "https://aifrontierpost.com/articles/hsbc-blocks-third-party-ai-agents-accounts-dec16/",
@@ -96097,6 +96193,25 @@
       "path": "articles/2026-12-18-author-hsbc-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "HTI-5 Rolls Back U.S. Healthcare AI Transparency Rules",
+      "genre": "article",
+      "url": "https://insight.tmcnet.com/insight/hti-5-rolls-back-us-healthcare-ai-transparency-rules-1a48a3",
+      "published": "2026-12-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/StarNoseAI/status/2138062887465664665"
+      ],
+      "fetched_at": "2026-12-30T00:44:22.027853+00:00",
+      "path": "articles/2026-12-27-author-hti-5-rolls-back-u.s.-healthcare-ai-transparency-rules.md",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -397565,6 +397680,42 @@
         "rag",
         "language",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "AnakinScraper OSS",
+      "genre": "rag",
+      "url": "https://github.com/Anakin-Inc/anakin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEのclone先は確認済みの対象URLとは異なる https://github.com/Anakin-Inc/anakinscraper-oss.git であり、両URLの関係は未確認。対応自然言語と日本語対応は不明。",
+      "repo": "Anakin-Inc/anakin",
+      "stars": 3727,
+      "forks": 133,
+      "open_issues": 83,
+      "size_kb": 300,
+      "language": "Go",
+      "created": "2026-03-17",
+      "updated": "2026-08-18",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2125796183977185383"
+      ],
+      "fetched_at": "2026-12-30T00:22:43.499807+00:00",
+      "path": "entries/rag/anakin-inc-anakin.md",
+      "summary": "READMEによると、Webページを取得してMarkdownに変換し、Geminiを使って構造化JSONを抽出できる。同期・非同期・最大10 URLのバッチ処理に対応し、Web管理画面も備える。Geminiによる抽出には利用者自身のAPIキーが必要。",
+      "purposes": [
+        "rag",
+        "web-ui",
+        "web-tools"
       ]
     },
     {
