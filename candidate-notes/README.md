@@ -19,18 +19,36 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2138178523982430541)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: jun1228909 の投稿](https://x.com/jun1228909/status/2138187589488377941)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2125862934773641556)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2125860786329563360)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138147585680449634)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/KyokoTanaami/Universal-Qwen4-35B-A3B-DFlash2>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138104297887826375)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: _akhaliq の投稿](https://x.com/_akhaliq/status/2125858027287036149)
   - 元リンクと提案された掲載種別が一致しません。
+- [X: PixVerse の投稿](https://x.com/PixVerse/status/2138274034441961601)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138258551596523794)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138191610554864079)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138158391562272851)
   - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138198014233886872)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Engputer の投稿](https://x.com/Engputer/status/2138109798671663452)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2138114099519107365)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: Eason__08 の投稿](https://x.com/Eason__08/status/2138195075331174896)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: CraftLightMagic の投稿](https://x.com/CraftLightMagic/status/2138272223492526348)
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 ## 2026-12-30（日本時間）
