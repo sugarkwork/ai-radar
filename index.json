@@ -1,5 +1,5 @@
 {
-  "count": 14938,
+  "count": 14972,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19287,6 +19287,40 @@
       ]
     },
     {
+      "name": "softbodies",
+      "genre": "3d-motion",
+      "url": "https://github.com/holtsetio/softbodies",
+      "repo": "holtsetio/softbodies",
+      "license": "MIT",
+      "stars": 126,
+      "language": "JavaScript",
+      "created": "2025-01-21",
+      "updated": "2025-06-16",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9207,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による体積補正の改造と測定値は、このREADMEでは確認できていない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138225879490912367"
+      ],
+      "fetched_at": "2026-12-30T17:47:32.341365+00:00",
+      "path": "entries/3d-motion/holtsetio-softbodies.md",
+      "summary": "READMEによると、three.jsのWebGPURendererを使い、衝突を扱う軟体シミュレーションをブラウザー上でリアルタイムに実行する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Motion Puzzle: Arbitrary Motion Style Transfer by Body Part",
       "genre": "3d-motion",
       "url": "https://github.com/DK-Jang/motion_puzzle",
@@ -31155,6 +31189,42 @@
       ]
     },
     {
+      "name": "glb2pixel",
+      "genre": "3d-motion",
+      "url": "https://github.com/CodeByPinar/glb2pixel",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・効果と掲載デモは作者による記述で、独立した動作確認は未実施。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "CodeByPinar/glb2pixel",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 124542,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138062761800458699"
+      ],
+      "fetched_at": "2026-12-30T17:47:29.590341+00:00",
+      "path": "entries/3d-motion/codebypinar-glb2pixel.md",
+      "summary": "READMEによると、リグ付きGLB、FBX、BlenderモデルをBlenderで複数方向からレンダリングし、共通パレットのピクセルアート素材に変換する。アトラス、クリップ別シート、JSON、プレビューGIFなどを出力でき、Godot 4向けのSpriteFramesリソース、キャラクターシーン、移動スクリプトも生成",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "graphics"
+      ]
+    },
+    {
       "name": "pixel-diorama",
       "genre": "3d-motion",
       "url": "https://github.com/Zyl857857/pixel-diorama",
@@ -32137,6 +32207,42 @@
         "agent",
         "training",
         "robotics"
+      ]
+    },
+    {
+      "name": "Reevee",
+      "genre": "3d-motion",
+      "url": "https://github.com/Lacuno/reevee",
+      "repo": "Lacuno/reevee",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "updated": "2026-12-30",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 1253,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138077618754949608"
+      ],
+      "fetched_at": "2026-12-30T17:42:27.541048+00:00",
+      "path": "entries/3d-motion/lacuno-reevee.md",
+      "summary": "Blenderのアニメーションシーンをレンダリングし、フレームごとに画像を書き出す。READMEによると、30種類のBlenderマテリアルノード、反射、透過、法線マップ、画像テクスチャ、カメラのモーションブラー、被写界深度に対応。JPEGまたはEXRで出力できる。動く物体自体にはモーションブラーがなく、ボリューム、髪",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "animation"
       ]
     },
     {
@@ -37829,6 +37935,27 @@
       "fetched_at": "2026-12-29T03:50:05.020003+00:00",
       "path": "entries/3d-motion/vkfolio-proscenium-blender.md",
       "summary": "READMEによると、テキストプロンプトやキーポーズからフレーム範囲のモーションを生成し、現在フレームの単一ポーズも生成できる。タイムライン上のプロンプトブロック、キャラクターの経路、手足の固定を指定でき、生成結果をプレビューして採用または却下できる。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "RISE：単一画像からのインタラクティブな3Dシーン再構成",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.38588",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法の効果は論文著者の報告。実用上の再現性や実環境での動作は未確認。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138077623729479999"
+      ],
+      "fetched_at": "2026-12-30T17:41:34.239850+00:00",
+      "path": "articles/2026-12-23-author-rise-3d.md",
       "purposes": [
         "3d-motion"
       ]
@@ -56811,6 +56938,43 @@
       "purposes": [
         "agent-framework",
         "learning"
+      ]
+    },
+    {
+      "name": "GodotMaker",
+      "genre": "agent-framework",
+      "url": "https://github.com/RandallLiuXin/GodotMaker",
+      "repo": "RandallLiuXin/GodotMaker",
+      "license": "unknown",
+      "stars": 570,
+      "language": "Python",
+      "created": "2026-04-13",
+      "updated": "2026-10-23",
+      "forks": 51,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 74149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはフレームワークのライセンス表示をBUSL 1.1としていますが、提供された資料では具体的な利用条件を確認できません。README記載の小規模プロトタイプの実行時間は作者の説明で、独立した実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138062517637194172"
+      ],
+      "fetched_at": "2026-12-30T17:48:07.335239+00:00",
+      "path": "entries/agent-framework/randallliuxin-godotmaker.md",
+      "summary": "READMEによると、ゲーム案からGDD.md、タスク、シーン、システム、アセット、受け入れ基準を組み立て、Godotで実装します。実装中にgdUnit4のユニットテストとゲームを操作するE2Eテストを作成し、ゲーム実行とスクリーンショット取得、GDDとの照合、問題の修正を行うと説明されています。生成物はソース、シーン",
+      "purposes": [
+        "agent-framework",
+        "game",
+        "assets",
+        "development"
       ]
     },
     {
@@ -84246,6 +84410,28 @@
       ]
     },
     {
+      "name": "CGの柔らかい物体を押しつぶす変形を球実験で検討する",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138225879490912367",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138225879490912367"
+      ],
+      "fetched_at": "2026-12-30T17:47:04.940064+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-cg-5fd99a7dfd060fbf.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "CIDER: Causal Diffusion for Extreme Super-Resolution in Interactive Games",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.26963",
@@ -85658,6 +85844,28 @@
       "path": "articles/2026-06-02-author-cadence-chipstack-ai-super-agent-nvidia-openshell.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Caladanによる画像・LiDARの同一3Dシーン生成",
+      "genre": "article",
+      "url": "https://x.com/tokufxug/status/2138086617973944400",
+      "author": "tokufxug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tokufxug/status/2138086617973944400"
+      ],
+      "fetched_at": "2026-12-30T17:31:32.313601+00:00",
+      "path": "articles/2026-12-30-tokufxug-caladan-lidar-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -89580,6 +89788,50 @@
       "path": "articles/2026-12-09-author-comfyui-kandinsky-sr-2.0.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "ComfyUIでMAGI-2の音声付き動画生成を試すための環境・設定選び",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138082857197445489",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138082857197445489"
+      ],
+      "fetched_at": "2026-12-30T17:34:04.709591+00:00",
+      "path": "articles/2026-12-30-aiaicreate-comfyui-magi-2.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "ComfyUIでYOLO検出による自動モザイクとプロンプト生成を行うノード集",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138083323755049046",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138083323755049046"
+      ],
+      "fetched_at": "2026-12-30T17:33:25.650723+00:00",
+      "path": "articles/2026-12-30-aiaicreate-comfyui-yolo.md",
+      "purposes": [
+        "prompting"
       ]
     },
     {
@@ -95544,6 +95796,49 @@
       "purposes": [
         "agent",
         "web-ui"
+      ]
+    },
+    {
+      "name": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+      "genre": "article",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「最終規則が2026年10月23日公布」という記述は、この資料では確認できない。OCCの別の最終規則告知は2026年10月21日付。USDDの担保・Smart Allocatorに関する主張は本記事の対象外で、ここでは検証していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138141056956801480"
+      ],
+      "fetched_at": "2026-12-30T17:49:25.364209+00:00",
+      "path": "articles/2026-12-14-author-genius-act-occ-signals-readiness-to-accept-applications-and-waiver-requests.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GENIUS法案の規制日程とステーブルコインの透明性を考える",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138141056956801480",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138141056956801480"
+      ],
+      "fetched_at": "2026-12-30T17:49:54.739778+00:00",
+      "path": "articles/2026-12-30-joejossy_12-genius.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -103436,6 +103731,30 @@
       ]
     },
     {
+      "name": "InfernixのWindows更新：同時プロンプト処理とローカル推論の検討点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138080649764307087",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138080649764307087"
+      ],
+      "fetched_at": "2026-12-30T17:37:04.824670+00:00",
+      "path": "articles/2026-12-30-ai_hakase-infernix-windows.md",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "documents"
+      ]
+    },
+    {
       "name": "InfiniDream — From Finite Code to Infinite Worlds",
       "genre": "article",
       "url": "https://yichuanh.github.io/infinidream-page/",
@@ -108355,6 +108674,28 @@
       ]
     },
     {
+      "name": "MAGI-2のキャラ保存・再利用を試す際の環境要件",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138081761011933342",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138081761011933342"
+      ],
+      "fetched_at": "2026-12-30T17:34:48.337134+00:00",
+      "path": "articles/2026-12-30-aiaicreate-magi-2.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MAGI-2の低ビット量子化版を用いた動画生成の実行例",
       "genre": "article",
       "url": "https://x.com/sep_is_heim/status/2138101694911361419",
@@ -110846,6 +111187,29 @@
       ]
     },
     {
+      "name": "MiniCPM-o 5.5による画面・音声認識と外部AI連携の提案",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138078033399677171",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138078033399677171"
+      ],
+      "fetched_at": "2026-12-30T17:38:17.022956+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-minicpm-o-5.5-ai.md",
+      "purposes": [
+        "tts-audio",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "MiniMax Code: Harness Engineering for Agent Efficiency",
       "genre": "article",
       "url": "https://arxiv.org/html/2612.13801v1",
@@ -111241,6 +111605,28 @@
       ],
       "fetched_at": "2026-12-30T13:05:37.835095+00:00",
       "path": "articles/2026-12-30-mapte_fireball-minimax-h3-lora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "MiniMax H3対応「Lip Bite」LoRAの構図と解像度の検討",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138081652366799340",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138081652366799340"
+      ],
+      "fetched_at": "2026-12-30T17:35:33.847315+00:00",
+      "path": "articles/2026-12-30-aiaicreate-minimax-h3-lip-bite-lora.md",
       "purposes": [
         "unclassified"
       ]
@@ -111682,6 +112068,28 @@
       "purposes": [
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "ModalのGPU無料枠を大容量モデルや生成AIの検証に活用する案",
+      "genre": "article",
+      "url": "https://x.com/makemoney_DaNiu/status/2138164897275871283",
+      "author": "makemoney_DaNiu",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/makemoney_DaNiu/status/2138164897275871283"
+      ],
+      "fetched_at": "2026-12-30T17:41:56.946754+00:00",
+      "path": "articles/2026-12-30-makemoney_daniu-modal-gpu-ai.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -113205,6 +113613,28 @@
       "path": "articles/2026-12-25-author-nii-sakana-ai-llm-jp-sakana-fugu-ai.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "NORAの実機アクション映像をロボットの身体動作・演出の事例として見る",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138061526682726683",
+      "author": "masahirochaen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138061526682726683"
+      ],
+      "fetched_at": "2026-12-30T17:48:26.142264+00:00",
+      "path": "articles/2026-12-29-masahirochaen-nora.md",
+      "purposes": [
+        "robotics"
       ]
     },
     {
@@ -114891,6 +115321,29 @@
       "purposes": [
         "agent",
         "training"
+      ]
+    },
+    {
+      "name": "OSSをつないだ3D制作から映像書き出しまでの工程案",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138055225563029682",
+      "author": "studio_yebisu",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138055225563029682"
+      ],
+      "fetched_at": "2026-12-30T17:49:44.162030+00:00",
+      "path": "articles/2026-12-29-studio_yebisu-oss-3d.md",
+      "purposes": [
+        "3d-motion",
+        "media"
       ]
     },
     {
@@ -138276,6 +138729,28 @@
       ]
     },
     {
+      "name": "スマホ動画の反復撮影による交差点3Dマップ化の用途",
+      "genre": "article",
+      "url": "https://x.com/tokufxug/status/2138088080569696519",
+      "author": "tokufxug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tokufxug/status/2138088080569696519"
+      ],
+      "fetched_at": "2026-12-30T17:29:39.311731+00:00",
+      "path": "articles/2026-12-30-tokufxug-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと",
       "genre": "article",
       "url": "https://www.docswell.com/s/DeNA_Tech/5X2N6P-2026-09-30-123841",
@@ -138637,6 +139112,28 @@
       ]
     },
     {
+      "name": "デザイン・画像編集・コード作業を一つのキャンバスで進めるBleedの活用案",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138082311820427556",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138082311820427556"
+      ],
+      "fetched_at": "2026-12-30T17:34:23.651813+00:00",
+      "path": "articles/2026-12-30-aiaicreate-bleed.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "デジタルゲームの体験への生成AI実装の動向とELSI（倫理的・法的・社会的課題）の論点整理",
       "genre": "article",
       "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/107290/ELSI_NOTE_78.pdf",
@@ -138770,6 +139267,29 @@
       ]
     },
     {
+      "name": "デスクトップAIの端末情報収集と権限範囲を確認する視点",
+      "genre": "article",
+      "url": "https://x.com/TiagerBao/status/2138069369897078953",
+      "author": "TiagerBao",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138069369897078953"
+      ],
+      "fetched_at": "2026-12-30T17:45:07.064543+00:00",
+      "path": "articles/2026-12-30-tiagerbao-ai.md",
+      "purposes": [
+        "security",
+        "system"
+      ]
+    },
+    {
       "name": "デスクトップの黒猫と入力作業を楽しむKuroCat",
       "genre": "article",
       "url": "https://x.com/Ryrenz/status/2125802985540276685",
@@ -138855,6 +139375,29 @@
       "path": "articles/2026-12-15-author-c4bd6c28.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "トルコ語対応の軽量音声合成モデルとローカル利用の検討点",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138056982040920072",
+      "author": "ai_hakase_",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138056982040920072"
+      ],
+      "fetched_at": "2026-12-30T17:49:12.869404+00:00",
+      "path": "articles/2026-12-29-ai_hakase-e8a4d48e.md",
+      "purposes": [
+        "tts-audio",
+        "training"
       ]
     },
     {
@@ -140287,6 +140830,28 @@
       ]
     },
     {
+      "name": "世界モデルの活用案：インタラクティブ制作とロボット訓練",
+      "genre": "article",
+      "url": "https://x.com/jarvis11x/status/2138076389299667209",
+      "author": "jarvis11x",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/jarvis11x/status/2138076389299667209"
+      ],
+      "fetched_at": "2026-12-30T17:42:42.732931+00:00",
+      "path": "articles/2026-12-30-jarvis11x-b46ed7b5.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "世界初公開｜「#拡散の科学」なぜ人はリツイートするのか？",
       "genre": "article",
       "url": "https://marketing.x.com/ja/insights/kakusan",
@@ -140875,6 +141440,28 @@
       "path": "articles/2026-12-27-author-github-google-workspace-microsoft-365.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "会話型AIと動画生成プラグインでアニメの冒頭を試作・編集する方法",
+      "genre": "article",
+      "url": "https://x.com/Maxdkhye/status/2138278655076032987",
+      "author": "Maxdkhye",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2138278655076032987"
+      ],
+      "fetched_at": "2026-12-30T17:35:58.818871+00:00",
+      "path": "articles/2026-12-30-maxdkhye-ai.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -142483,6 +143070,28 @@
       ]
     },
     {
+      "name": "固定条件が限られるロボット操作をコードの反復改善で試す事例",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138071927344496940",
+      "author": "NFT_Chen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138071927344496940"
+      ],
+      "fetched_at": "2026-12-30T17:44:59.651085+00:00",
+      "path": "articles/2026-12-30-nft_chen-e4421535.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "国会ファクトを作りました｜こくみんファクトの発想に学び、政策の疑問に国会の会議録の原文で答える",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-14-kokkai-fact-seisaku-kaigiroku.html",
@@ -143342,6 +143951,28 @@
       ],
       "fetched_at": "2026-12-30T06:35:14.213530+00:00",
       "path": "articles/2026-12-30-ryrenz-a3fdc97a.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "実写の髪を二次元風の髪パーツに変換する制作案",
+      "genre": "article",
+      "url": "https://x.com/0xCheshire/status/2138251344125587939",
+      "author": "0xCheshire",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xCheshire/status/2138251344125587939"
+      ],
+      "fetched_at": "2026-12-30T17:44:50.360133+00:00",
+      "path": "articles/2026-12-30-0xcheshire-0416411b.md",
       "purposes": [
         "unclassified"
       ]
@@ -144339,6 +144970,28 @@
       "path": "articles/2026-12-09-author-4a383599.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "拼音入力の候補に訳語を表示する入力法の学習活用",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138091953782698439",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Manorgw/status/2138091953782698439"
+      ],
+      "fetched_at": "2026-12-30T17:24:25.951967+00:00",
+      "path": "articles/2026-12-30-manorgw-02e1cfd9.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -147501,6 +148154,29 @@
       ]
     },
     {
+      "name": "画面外も動く4D動画生成の研究紹介と評価の見方",
+      "genre": "article",
+      "url": "https://x.com/tokufxug/status/2138092644945498393",
+      "author": "tokufxug",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tokufxug/status/2138092644945498393"
+      ],
+      "fetched_at": "2026-12-30T17:23:05.313820+00:00",
+      "path": "articles/2026-12-30-tokufxug-4d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "画面外熬夜玩 GTA 6，画面里督促主角健身早睡：我用本地开源 AI，给自己搭了套现实版健康面板",
       "genre": "article",
       "url": "https://x.com/i/article/2125062803132502016",
@@ -147836,6 +148512,27 @@
       "path": "articles/2026-11-12-author-alice-huang-cnn.md",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "米財務省：GENIUS Actの州規制制度に関する最終規則",
+      "genre": "article",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この記事は財務省による規則の概要説明。投稿文にあるOCC・FDICの規則日程やUSDDの担保・供給・収益データの主張は、この記事では確認していない。投稿者はUSDDコミュニティ大使と明記している。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138141056956801480"
+      ],
+      "fetched_at": "2026-12-30T17:49:40.454975+00:00",
+      "path": "articles/2026-12-23-author-genius-act.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -196291,6 +196988,42 @@
       "summary": "READMEによると、Hermes AgentからLAN経由でAnycubic KobraのLAN Mode、Bambu Lab X1/P1/A1系、Klipper/Moonraker対応プリンターの状態確認、ファイル一覧・送信、印刷開始、停止・一時停止・再開、カメラスナップショット取得を行う。STL/3MF/OBJを",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Prop-Maker",
+      "genre": "coding-agent",
+      "url": "https://github.com/Zoro1202/Prop-Maker",
+      "repo": "Zoro1202/Prop-Maker",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 42744,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、掲載画像がレビュー・調整済みレシピの例であり、単一プロンプトの生成結果は異なり得ると説明しています。小型または能力の低いAIモデルでは比率やエッジループ、パーツ分離を誤る場合があります。AIモデル別の品質や、記載手順の実用性・再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/CY160909/status/2138066208653971731"
+      ],
+      "fetched_at": "2026-12-30T17:45:58.940183+00:00",
+      "path": "entries/coding-agent/zoro1202-prop-maker.md",
+      "summary": "Blenderで編集可能なゲーム用小物を作るAgent Skillです。Claude Code、Codexなど対応エージェントで利用でき、Pythonレシピは端末からも実行できます。READMEは、Python 3.10以降で寸法・接続の検証や基本MTL色付きOBJ形状の下書き出力、Blender 4.5 LTS / ",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -313412,6 +314145,42 @@
       ]
     },
     {
+      "name": "OOMWOO",
+      "genre": "other",
+      "url": "https://github.com/makerspet/oomwoo",
+      "repo": "makerspet/oomwoo",
+      "license": "Apache-2.0",
+      "stars": 13519,
+      "language": "Python",
+      "created": "2026-06-10",
+      "updated": "2026-12-28",
+      "forks": 847,
+      "open_issues": 6,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 4845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機はまだ製作可能な状態ではなく、READMEでは部品表を実機で検証した後に組立手順を公開するとしている。README記載の機能・進捗はプロジェクト側の説明で、実機での動作確認を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125877229951263080"
+      ],
+      "fetched_at": "2026-12-30T17:46:59.133058+00:00",
+      "path": "entries/other/makerspet-oomwoo.md",
+      "summary": "READMEによると、OOMWOOはRaspberry Pi、3Dプリント部品、Home Assistant、Arduino、ROS 2を使うオープンソースの家庭用ロボット掃除機プロジェクト。2D LiDARによるマッピングと自律ナビゲーション、ROS 2/Nav2、ローカル制御を目標としている。READMEはGaze",
+      "purposes": [
+        "3d-motion",
+        "robotics",
+        "hardware"
+      ]
+    },
+    {
       "name": "FMHY",
       "genre": "other",
       "url": "https://github.com/fmhy/edit",
@@ -359620,6 +360389,40 @@
       ]
     },
     {
+      "name": "Koreplay",
+      "genre": "other",
+      "url": "https://github.com/ingriddaleusag-dotcom/Koreplay",
+      "repo": "ingriddaleusag-dotcom/Koreplay",
+      "license": "AGPL-3.0",
+      "stars": 636,
+      "language": "Kotlin",
+      "created": "2026-10-12",
+      "updated": "2026-12-30",
+      "forks": 171,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 186566,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Android 8.0+」に対し、READMEのセットアップ条件はAndroid 8.0以上のARM端末（ARM32/ARM64）です。スマートな片頭・片尾スキップはTMDB連携と第三者への情報送信が必要とREADMEに記載されています。投稿で触れられた機能の独立した動作確認はありません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2138099754991013903"
+      ],
+      "fetched_at": "2026-12-30T17:29:12.755010+00:00",
+      "path": "entries/other/ingriddaleusag-dotcom-koreplay.md",
+      "summary": "公式READMEによると、TVBox設定に対応したAndroid向けメディアプレイヤーです。点播・ライブ配信、短劇、字幕、DLNA投屏、再生記録や再生失敗時の切替に対応すると説明されています。片頭・片尾のスマートスキップはTMDB連携を有効にした場合の機能で、対象情報を第三者へ送信するとREADMEに記載されています。",
+      "purposes": [
+        "media"
+      ]
+    },
+    {
       "name": "Cale Experimentation",
       "genre": "other",
       "url": "https://github.com/ParkingSoman/Cale_Experimentation",
@@ -373648,6 +374451,40 @@
         "image-gen",
         "ops",
         "graphics"
+      ]
+    },
+    {
+      "name": "RosePanel Bot",
+      "genre": "other",
+      "url": "https://github.com/mango0114/rose-panel-bot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や効果の記述は作者によるREADME上の説明で、独立した動作確認は未実施です。実用性・再現性は未確認です。",
+      "repo": "mango0114/rose-panel-bot",
+      "stars": 149,
+      "forks": 123,
+      "open_issues": 0,
+      "size_kb": 84008,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 17,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2138077861411991765"
+      ],
+      "fetched_at": "2026-12-30T17:38:20.933723+00:00",
+      "path": "entries/other/mango0114-rose-panel-bot.md",
+      "summary": "READMEによると、Telegram Bot経由で訪問者の私信を受け取り、Mini Appのパネルから会話を確認して文字や画像を送信し、双方のメッセージを撤回できます。5種類の認証方式、広告対策、誤検出したメッセージの復元機能も案内されています。これらは作者の説明であり、独立した実測結果ではありません。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -388461,6 +389298,41 @@
         "agent",
         "web-ui",
         "security"
+      ]
+    },
+    {
+      "name": "Hamlet on the NES",
+      "genre": "other",
+      "url": "https://github.com/hoodbroskillson/hamlet-nes",
+      "repo": "hoodbroskillson/hamlet-nes",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 106,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "参照実行はNTSCタイミングのRatNESで確認されており、物理NESでの再生は未確認。新規ビルドでは音声合成の差によりポーリング数が変わる場合がある。生成物にはメディアが含まれ、READMEは出力ディレクトリを非公開に保つよう記載している。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138278073187627110"
+      ],
+      "fetched_at": "2026-12-30T17:50:36.455560+00:00",
+      "path": "entries/other/hoodbroskillson-hamlet-nes.md",
+      "summary": "READMEによると、ローカルのROM、テキスト、音声モデル、プレイヤーのチェックアウトを使い、台詞の合成・タイミング調整・音声ミックス・舞台描画を行い、コントローラー入力ストリームなどの出力を作成できる。--renderを付けるとRatNESによるキャプチャ、検証、映像のmuxも行う。",
+      "purposes": [
+        "tts-audio",
+        "graphics"
       ]
     },
     {
