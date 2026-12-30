@@ -1,5 +1,5 @@
 {
-  "count": 15025,
+  "count": 15046,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11504,6 +11504,40 @@
       "fetched_at": "2026-12-24T08:45:02.921910+00:00",
       "path": "entries/3d-motion/yyfz-pi4.md",
       "summary": "単一画像、順不同の画像集合、カメラ校正情報のない動画を入力し、共有3Dシーン表現、カメラ姿勢、点トラックなどを推定するモデルとしてREADMEで紹介されている。READMEによると、モデルは約0.5Bパラメータで、形状と動きを1回のforward passで処理する。これらはREADME上の説明であり、独立した実測結果",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Neural RGB-D Surface Reconstruction",
+      "genre": "3d-motion",
+      "url": "https://github.com/dazinovic/neural-rgbd-surface-reconstruction",
+      "repo": "dazinovic/neural-rgbd-surface-reconstruction",
+      "license": "unknown",
+      "stars": 634,
+      "language": "Python",
+      "created": "2021-04-07",
+      "updated": "2025-08-04",
+      "forks": 57,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 30046,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立に実行確認していません。コードのライセンスはGitHub APIで不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138032312969580738"
+      ],
+      "fetched_at": "2026-12-30T19:27:34.311576+00:00",
+      "path": "entries/3d-motion/dazinovic-neural-rgbd-surface-reconstruction.md",
+      "summary": "論文「Neural RGB-D Surface Reconstruction」のコードを公開するリポジトリです。READMEは、暗黙的な表面表現とニューラル放射場を組み合わせた3D再構成手法と説明しています。RGB画像と深度画像を使い、最適化を実行できます。",
       "purposes": [
         "3d-motion"
       ]
@@ -33881,6 +33915,42 @@
         "3d-motion",
         "video-gen",
         "rag"
+      ]
+    },
+    {
+      "name": "FluidNet",
+      "genre": "3d-motion",
+      "url": "https://github.com/ohmatheus/FluidNet",
+      "repo": "ohmatheus/FluidNet",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2025-12-09",
+      "updated": "2026-02-19",
+      "forks": 1,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24267,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値、長時間ロールアウトの安定性、品質評価は作者の報告で、独立検証されていません。公開利用向けに未パッケージで、事前学習済み重みは将来公開予定とされています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138017211415425421"
+      ],
+      "fetched_at": "2026-12-30T19:35:50.314843+00:00",
+      "path": "entries/3d-motion/ohmatheus-fluidnet.md",
+      "summary": "Blender Mantaflowの3D流体シミュレーションを2Dの密度・速度フィールドとエミッター／コライダーマスクに変換して学習データを作成し、UNetで次フレームを予測します。推論モデルはONNX形式で出力され、C++エンジンから実行できます。エンジンには密度注入、力の適用、障害物の配置などの操作機能があるとRE",
+      "purposes": [
+        "3d-motion",
+        "training",
+        "language"
       ]
     },
     {
@@ -72416,6 +72486,30 @@
       ]
     },
     {
+      "name": "2027年のAI予測を事業計画と権限設計に生かす視点",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138006722296029574",
+      "author": "masahirochaen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138006722296029574"
+      ],
+      "fetched_at": "2026-12-30T19:42:13.421875+00:00",
+      "path": "articles/2026-12-29-masahirochaen-2027-ai.md",
+      "purposes": [
+        "automation",
+        "robotics",
+        "science"
+      ]
+    },
+    {
       "name": "21 篇 X 运营好文推荐：从起号、内容创作到增长复盘",
       "genre": "article",
       "url": "https://x.com/i/article/2120091731236630528",
@@ -73157,6 +73251,28 @@
       "purposes": [
         "language",
         "model-serving"
+      ]
+    },
+    {
+      "name": "96GB VRAM搭載GPUのゲーム・AI用途を検討する際の確認点",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138010416793981100",
+      "author": "stretchcloud",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138010416793981100"
+      ],
+      "fetched_at": "2026-12-30T19:40:02.135164+00:00",
+      "path": "articles/2026-12-29-stretchcloud-96gb-vram-gpu-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -77904,6 +78020,29 @@
       "purposes": [
         "development",
         "agent"
+      ]
+    },
+    {
+      "name": "AI開発環境の侵入報道を読む際の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138038967350243737",
+      "author": "masahirochaen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138038967350243737"
+      ],
+      "fetched_at": "2026-12-30T19:12:31.800351+00:00",
+      "path": "articles/2026-12-29-masahirochaen-ai.md",
+      "purposes": [
+        "development",
+        "security"
       ]
     },
     {
@@ -90263,6 +90402,30 @@
       ]
     },
     {
+      "name": "Concatの字幕・オフライン利用と中国語音声生成を試す際の検討点",
+      "genre": "article",
+      "url": "https://x.com/hippo_7213/status/2125888598163734631",
+      "author": "hippo_7213",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hippo_7213/status/2125888598163734631"
+      ],
+      "fetched_at": "2026-12-30T19:26:26.918488+00:00",
+      "path": "articles/2026-11-26-hippo_7213-concat.md",
+      "purposes": [
+        "tts-audio",
+        "media",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Concord Music Groupほか v. Anthropic 第三次修正訴状",
       "genre": "article",
       "url": "https://torrentfreak.com/images/concord-anthropic-tac.pdf",
@@ -91305,6 +91468,30 @@
       "path": "articles/2008-01-31-author-dht-protocol-bep-5.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "DJI Mic 3のボタンをMacの音声入力・送信操作に割り当てる発想",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138031331129069902",
+      "author": "masahirochaen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138031331129069902"
+      ],
+      "fetched_at": "2026-12-30T19:30:05.826527+00:00",
+      "path": "articles/2026-12-29-masahirochaen-dji-mic-3-mac.md",
+      "purposes": [
+        "tts-audio",
+        "coding-agent",
+        "productivity"
       ]
     },
     {
@@ -98203,6 +98390,28 @@
       ]
     },
     {
+      "name": "Geminiの公式認定を履歴書で活用する案",
+      "genre": "article",
+      "url": "https://x.com/Chenfacai0/status/2138020986783986064",
+      "author": "Chenfacai0",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138020986783986064"
+      ],
+      "fetched_at": "2026-12-30T19:35:57.216752+00:00",
+      "path": "articles/2026-12-29-chenfacai0-gemini.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Gemma 4 E4B-it tokenizer の glitch token を BPE merge pruning で修正する提案",
       "genre": "article",
       "url": "https://huggingface.co/google/gemma-4-E4B-it/discussions/50",
@@ -98657,6 +98866,25 @@
       "path": "articles/2026-11-26-crypto_alpha18-github-actions-telegram-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "GitHub Actionsのランナーグループ設定更新遅延",
+      "genre": "article",
+      "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+      "published": "2026-12-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138308326848942304"
+      ],
+      "fetched_at": "2026-12-30T19:42:48.614027+00:00",
+      "path": "articles/2026-12-30-author-github-actions.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -103858,6 +104086,29 @@
       ]
     },
     {
+      "name": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46019",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値とロボット試行の結果は著者らの報告で、独立再現は確認していません。提案されたイベント前後1秒の保護ルールは学習に使った検証がなく、論文自身も単一ロボット・単一ポリシー系列・2タスクの小規模な試行と限界を記しています。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138336049038229537"
+      ],
+      "fetched_at": "2026-12-30T19:29:57.810570+00:00",
+      "path": "articles/2026-12-29-author-idle-frame-removal-can-erase-gripper-events-a-data-export-pitfall-in-vision-lang.md",
+      "purposes": [
+        "training",
+        "vision",
+        "learning"
+      ]
+    },
+    {
       "name": "Ignite 2026: Microsoft AI Announces 7 New Models",
       "genre": "article",
       "url": "https://www.thurrott.com/a-i/microsoft-ai/343999/ignite-2026-microsoft-ai-announces-7-new-models",
@@ -107421,6 +107672,29 @@
       ]
     },
     {
+      "name": "LLMエージェントによる層別ニューロン枝刈りの検討",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138032312218718462",
+      "author": "rS_alonewolf",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138032312218718462"
+      ],
+      "fetched_at": "2026-12-30T19:29:27.314535+00:00",
+      "path": "articles/2026-12-29-rs_alonewolf-llm.md",
+      "purposes": [
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "LLMエージェントの継続的自己改善 HarnessWeaver：モデルか配線かを切り分けて初回成功率31.5%→56.8%",
       "genre": "article",
       "url": "https://note.com/sort5691/n/n65dd1e3e60cf",
@@ -108329,6 +108603,28 @@
       "path": "articles/2026-10-07-author-limits.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Linuxの文字コード処理に関する脆弱性主張と更新確認の観点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138028790685270378",
+      "author": "NFT_Chen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138028790685270378"
+      ],
+      "fetched_at": "2026-12-30T19:31:38.629983+00:00",
+      "path": "articles/2026-12-29-nft_chen-linux.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -109243,6 +109539,29 @@
       "fetched_at": "2026-12-30T02:44:48.405021+00:00",
       "path": "articles/2026-12-30-vert_ink-magi-2.md",
       "purposes": [
+        "model-serving"
+      ]
+    },
+    {
+      "name": "MAGI-2の量子化と低ステップLoRAによるローカル動画生成の検討",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138035964979363964",
+      "author": "mapte_fireball",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138035964979363964"
+      ],
+      "fetched_at": "2026-12-30T19:24:25.606674+00:00",
+      "path": "articles/2026-12-29-mapte_fireball-magi-2-lora.md",
+      "purposes": [
+        "video-gen",
         "model-serving"
       ]
     },
@@ -118017,6 +118336,28 @@
       ]
     },
     {
+      "name": "PSMの交換機能と利用時に確認したい手数料・上限",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125891310968291376",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125891310968291376"
+      ],
+      "fetched_at": "2026-12-30T19:36:23.232026+00:00",
+      "path": "articles/2026-11-26-joejossy_12-psm.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "PS保険のWeb申込関連サーバーへの不正アクセスと情報漏えいの可能性に関するお知らせ",
       "genre": "article",
       "url": "https://pshoken.co.jp/imp/261222.html",
@@ -119744,6 +120085,30 @@
       "path": "articles/2026-12-24-author-pymilvus-3.0.6-3.1.0rc122.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "PyTorchで小規模言語モデルの学習工程を試す",
+      "genre": "article",
+      "url": "https://x.com/mingzi206/status/2125891144219562106",
+      "author": "mingzi206",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mingzi206/status/2125891144219562106"
+      ],
+      "fetched_at": "2026-12-30T19:32:56.224346+00:00",
+      "path": "articles/2026-11-26-mingzi206-pytorch.md",
+      "purposes": [
+        "training",
+        "language",
+        "vision"
       ]
     },
     {
@@ -124268,6 +124633,28 @@
       ]
     },
     {
+      "name": "SeedWorld 1.0の動的世界生成とロボット訓練への活用案",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138022993788035171",
+      "author": "NFT_Chen",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138022993788035171"
+      ],
+      "fetched_at": "2026-12-30T19:33:36.517012+00:00",
+      "path": "articles/2026-12-29-nft_chen-seedworld-1.0.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "Seedance 2.6、2.5 与 HappyWan 十大场景横测：提示词与创作测试记录",
       "genre": "article",
       "url": "https://mp.weixin.qq.com/s/JxaM9RVe2G2sCkldd9li7Q",
@@ -127746,6 +128133,27 @@
       "purposes": [
         "language",
         "policy"
+      ]
+    },
+    {
+      "name": "The Expressive Power of Low-Rank Adaptation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2310.17513",
+      "published": "2023-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "理論上の結果を扱う論文であり、個別モデルや実運用での有効性・再現性はこの資料だけでは確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138336217011732887"
+      ],
+      "fetched_at": "2026-12-30T19:15:34.403810+00:00",
+      "path": "articles/2023-10-26-author-the-expressive-power-of-low-rank-adaptation.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -141072,6 +141480,28 @@
       "path": "articles/2026-12-29-arnaudmercier-gps.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "リアルタイム音声・映像エージェントの導入検討と重み公開の見分け方",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138015449917034590",
+      "author": "stretchcloud",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138015449917034590"
+      ],
+      "fetched_at": "2026-12-30T19:37:19.814963+00:00",
+      "path": "articles/2026-12-29-stretchcloud-e65c446d.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -290807,6 +291237,36 @@
       ]
     },
     {
+      "name": "Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "model": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は安全フィルタリングが大幅に低減され、安全性の最適化が十分でないと説明している。出力品質や安全性の独立評価、および各量子化版の実行環境要件は確認できていない。",
+      "downloads": 1538595,
+      "likes": 409,
+      "created": "2026-10-11",
+      "updated": "2026-11-09",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125829660537942299"
+      ],
+      "fetched_at": "2026-12-30T19:12:34Z",
+      "path": "models/model-serving/huihui-ai-huihui-qwen3.8-flash-next-abliterated-v2-gguf.md",
+      "summary": "Qwen3.8-Flash-Nextを基に拒否応答を減らすabliterationを施したと作者が説明するGGUFモデル。小説執筆・プログラミングに適すると作者は記載しているが、独立した性能評価は確認していない。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "eval",
+        "writing"
+      ]
+    },
+    {
       "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
@@ -290860,6 +291320,33 @@
       "purposes": [
         "model-serving",
         "vision"
+      ]
+    },
+    {
+      "name": "Hy4-flash Uncensored GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/alesha-pro/Hy4-flash-Uncensored-GGUF",
+      "model": "alesha-pro/Hy4-flash-Uncensored-GGUF",
+      "license": "other",
+      "downloads": 50668,
+      "likes": 43,
+      "created": "2026-11-19",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はこのページをlegacy Hy4.0 packとし、新しいHy4.1 packを案内している。性能・拒否数・必要メモリなどは配布者の報告で、独立検証は未確認。技術文書ではRTX 3090のみで試験したと記載されており、他環境での再現性は不明。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2125829660537942299"
+      ],
+      "fetched_at": "2026-12-30T19:20:01+00:00",
+      "path": "models/model-serving/alesha-pro-hy4-flash-uncensored-gguf.md",
+      "summary": "配布者の説明では、Tencent Hy4-flashをGGUF量子化したモデルで、画像入力と最大262144トークンのコンテキストに対応し、拒否方向ベクトルを設定で有効化できる。これらの機能説明および性能・効果は配布者の記述で、独立検証は未確認。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -356479,6 +356966,41 @@
       "summary": "Zustandのストアにtemporalミドルウェアを追加し、undo、redo、履歴消去を使える。履歴に含める状態の選択、保存件数の上限、状態比較関数などを設定できる。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Foster",
+      "genre": "other",
+      "url": "https://github.com/FosterFramework/Foster",
+      "repo": "FosterFramework/Foster",
+      "license": "MIT",
+      "stars": 904,
+      "language": "C#",
+      "created": "2023-08-19",
+      "updated": "2026-12-15",
+      "forks": 73,
+      "open_issues": 3,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 34,
+      "size_kb": 113763,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発途上で、頻繁な破壊的変更の可能性があると説明している。独立した実行検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125892323141623890"
+      ],
+      "fetched_at": "2026-12-30T19:39:08.536894+00:00",
+      "path": "entries/other/fosterframework-foster.md",
+      "summary": "C#でクロスプラットフォームの2Dゲームを構築するためのフレームワーク。SDL_GPUで描画し、2D描画用の組み込みシェーダーを備える。アプリケーション実行時に使用するグラフィックスデバイスを選択できる。独自シェーダーを使う場合は、対象Rendererに対応する形式のシェーダーを用意する必要がある。",
+      "purposes": [
+        "graphics",
+        "hardware"
       ]
     },
     {
