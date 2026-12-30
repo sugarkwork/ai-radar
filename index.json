@@ -1,5 +1,5 @@
 {
-  "count": 14650,
+  "count": 14663,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38571,6 +38571,27 @@
       ]
     },
     {
+      "name": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+      "genre": "3d-motion",
+      "url": "https://vamana4d.github.io/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページ自体は今回取得できなかったため、著者が同ページへリンクしているarXiv掲載論文を一次資料として確認。論文中の性能・機能説明は著者らの報告であり、独立検証ではない。再現用コードや実用環境での再現性は今回確認していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138198413686497780"
+      ],
+      "fetched_at": "2026-12-30T11:43:25.306007+00:00",
+      "path": "articles/2026-12-28-author-vamana4d-compact-4d-gaussian-splatting-from-casual-videos.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "VG3R",
       "genre": "3d-motion",
       "url": "https://huggingface.co/Jingong/VG3R",
@@ -66122,6 +66143,43 @@
       ]
     },
     {
+      "name": "Blender AI Plugin",
+      "genre": "agent-framework",
+      "url": "https://github.com/proyecto26/blender-ai-plugin",
+      "repo": "proyecto26/blender-ai-plugin",
+      "stars": 16,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 17185,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138213528427167776"
+      ],
+      "fetched_at": "2026-12-30T11:31:39.003154+00:00",
+      "path": "entries/agent-framework/proyecto26-blender-ai-plugin.md",
+      "summary": "READMEによると、Blender Lab MCPを通じてモデリング、UV展開、マテリアル、ライティング、検証、ゲームエンジン向け書き出しを行うエージェント用スキルとbpyスクリプトを収録。例としてベベル、Geometry Nodesによる散布、PBRマテリアル設定、UV確認、マップ焼き込み、トポロジー・リグ検査、タ",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "assets",
+        "game"
+      ]
+    },
+    {
       "name": "CYMONIA",
       "genre": "agent-framework",
       "url": "https://github.com/SignalLayerLabs/CYMONIA",
@@ -72174,6 +72232,29 @@
       "path": "articles/2026-12-08-author-531-websites-try-to-trick-ai-coding-agents-into-handing-over-entire-git-reposito.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "64×64のドット絵素材生成に特化したモデルの活用案",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2125831736194122063",
+      "author": "mapte_fireball",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2125831736194122063"
+      ],
+      "fetched_at": "2026-12-30T11:45:52.909929+00:00",
+      "path": "articles/2026-11-26-mapte_fireball-64-64.md",
+      "purposes": [
+        "graphics",
+        "game"
       ]
     },
     {
@@ -81215,6 +81296,29 @@
       ]
     },
     {
+      "name": "Blender Pythonによる手続き型3Dアバター制作の用途",
+      "genre": "article",
+      "url": "https://x.com/HYP6dev/status/2138206610485125309",
+      "author": "HYP6dev",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/HYP6dev/status/2138206610485125309"
+      ],
+      "fetched_at": "2026-12-30T11:35:46.447298+00:00",
+      "path": "articles/2026-12-30-hyp6dev-blender-python-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Blender on Tablet: Path to Release",
       "genre": "article",
       "url": "https://code.blender.org/2026/11/tablet-path-to-release/",
@@ -81473,6 +81577,31 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Blender制作エージェントを動きまで評価するベンチマークの活用",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138205962431348898",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138205962431348898"
+      ],
+      "fetched_at": "2026-12-30T11:36:09.314086+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-blender.md",
+      "purposes": [
+        "3d-motion",
+        "agent",
+        "eval",
+        "animation"
       ]
     },
     {
@@ -94570,6 +94699,29 @@
       ]
     },
     {
+      "name": "GPUDock：桌面端调用云端 GPU 与批处理 AI 音视频任务",
+      "genre": "article",
+      "url": "https://x.com/linlin454136/status/2125830974311117146",
+      "author": "linlin454136",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/linlin454136/status/2125830974311117146"
+      ],
+      "fetched_at": "2026-12-30T11:43:12.181404+00:00",
+      "path": "articles/2026-11-26-linlin454136-gpudock-gpu-ai.md",
+      "purposes": [
+        "video-gen",
+        "media"
+      ]
+    },
+    {
       "name": "GPUを持たないMuseに、無料GPUを与えて最強にする",
       "genre": "article",
       "url": "https://x.com/Eris_Create_Lab/status/2118155326981816718",
@@ -107433,6 +107585,28 @@
       ]
     },
     {
+      "name": "Meshy T3のクアッドメッシュをBlenderでポーズ検証するヒント",
+      "genre": "article",
+      "url": "https://x.com/loftsman_ai/status/2138208355407532536",
+      "author": "loftsman_ai",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/loftsman_ai/status/2138208355407532536"
+      ],
+      "fetched_at": "2026-12-30T11:34:51.838585+00:00",
+      "path": "articles/2026-12-30-loftsman_ai-meshy-t3-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2115534102267093109",
@@ -116898,6 +117072,28 @@
       ]
     },
     {
+      "name": "Qwen音声合成モデルの評価情報と導入検討の観点",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138212329506640071",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138212329506640071"
+      ],
+      "fetched_at": "2026-12-30T11:33:26.727873+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-qwen.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "RAGへの文書登録とEmbedding処理の解説",
       "genre": "article",
       "url": "https://x.com/k_koga555/status/2136933190908694928",
@@ -124831,6 +125027,29 @@
       "purposes": [
         "3d-motion",
         "development"
+      ]
+    },
+    {
+      "name": "Three.jsで3Dゲームの描画条件を指定するプロンプトのヒント",
+      "genre": "article",
+      "url": "https://x.com/nero3692/status/2138202715587326054",
+      "author": "nero3692",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nero3692/status/2138202715587326054"
+      ],
+      "fetched_at": "2026-12-30T11:40:57.702429+00:00",
+      "path": "articles/2026-12-30-nero3692-three.js-3d.md",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -133771,6 +133990,28 @@
       ]
     },
     {
+      "name": "ゲームの宝箱で木材と黄銅のPBR表現を調整する",
+      "genre": "article",
+      "url": "https://x.com/lichanglong6/status/2138213114743046414",
+      "author": "lichanglong6",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/lichanglong6/status/2138213114743046414"
+      ],
+      "fetched_at": "2026-12-30T11:32:32.009595+00:00",
+      "path": "articles/2026-12-30-lichanglong6-pbr.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ゲームサービスの個人情報とAI学習に関する同意・停止設定の検討",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2138081384472187054",
@@ -138262,6 +138503,28 @@
       "path": "articles/2026-11-04-author-32-app.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "多言語ASR・音声合成・リアルタイム対話に向けたQwen-Audio-3.1の紹介",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125818110087495827",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125818110087495827"
+      ],
+      "fetched_at": "2026-12-30T11:20:13.018637+00:00",
+      "path": "articles/2026-11-26-nft_chen-asr-qwen-audio-3.1.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -143419,6 +143682,28 @@
       "path": "articles/2026-12-30-ryrenz-a8cd3b62.md",
       "purposes": [
         "learning"
+      ]
+    },
+    {
+      "name": "英語音声合成の自然さとボイスクローンを比較する評価の見方",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138212416102244584",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138212416102244584"
+      ],
+      "fetched_at": "2026-12-30T11:32:57.315287+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-8b2f11c1.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -163219,6 +163504,40 @@
       "purposes": [
         "coding-agent",
         "writing"
+      ]
+    },
+    {
+      "name": "TaroBird",
+      "genre": "coding-agent",
+      "url": "https://github.com/cloveric/tarobird",
+      "repo": "cloveric/tarobird",
+      "license": "AGPL-3.0",
+      "stars": 1015,
+      "language": "TypeScript",
+      "created": "2026-11-05",
+      "updated": "2026-12-30",
+      "forks": 121,
+      "open_issues": 22,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 377541,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「最大12会話の同時実行」と、チャット履歴・ファイルが自分のホストに保存されるという具体的な説明は、提示されたREADME本文では確認できない。READMEはmacOS・Windows・Linux・iOS・Android・Webを案内しているが、各環境の詳細な実行条件はこの本文だけでは不明。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2138198909482909932"
+      ],
+      "fetched_at": "2026-12-30T11:43:57.937804+00:00",
+      "path": "entries/coding-agent/cloveric-tarobird.md",
+      "summary": "公式READMEによると、Codex、Claude Code、DeepSeekなどのエージェントとの会話をメッセージアプリのように管理し、PCで始めた会話をスマートフォンで続けられる。複数のコンピューターを接続し、Bot同士で依頼や結果をやり取りする機能や、複数の会話をつなぐTeam workワークフローも説明されてい",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
