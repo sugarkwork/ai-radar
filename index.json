@@ -1,5 +1,5 @@
 {
-  "count": 14663,
+  "count": 14679,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71978,6 +71978,28 @@
       ]
     },
     {
+      "name": "3Dモデルの部位単位編集で形状案を比較する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138190861565603925",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138190861565603925"
+      ],
+      "fetched_at": "2026-12-30T11:57:47.119820+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "3Dモデルも、解説動画も、Astraが作った",
       "genre": "article",
       "url": "https://x.com/manaimovie/status/2132791365281120381",
@@ -74598,6 +74620,28 @@
       ]
     },
     {
+      "name": "AIとBlender・CadQueryで鉄道車両の3D展示を制作する着眼点",
+      "genre": "article",
+      "url": "https://x.com/MacArray/status/2138193605953290408",
+      "author": "MacArray",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/MacArray/status/2138193605953290408"
+      ],
+      "fetched_at": "2026-12-30T11:49:35.917062+00:00",
+      "path": "articles/2026-12-30-macarray-ai-blender-cadquery-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた",
       "genre": "article",
       "url": "https://zenn.dev/nao_u/articles/92ac9436844a16",
@@ -76633,6 +76677,29 @@
       "path": "articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AMD GPUのカーネル最適化と推論性能を比較・検証する方法",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138191372997857594",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138191372997857594"
+      ],
+      "fetched_at": "2026-12-30T11:53:28.336023+00:00",
+      "path": "articles/2026-12-30-ai_hakase-amd-gpu.md",
+      "purposes": [
+        "model-serving",
+        "development"
       ]
     },
     {
@@ -81428,6 +81495,28 @@
       ]
     },
     {
+      "name": "Blenderで視差マッピングを使った眼球表現を検討する",
+      "genre": "article",
+      "url": "https://x.com/logmaycom/status/2138191050208403734",
+      "author": "logmaycom",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/logmaycom/status/2138191050208403734"
+      ],
+      "fetched_at": "2026-12-30T11:54:06.325506+00:00",
+      "path": "articles/2026-12-30-logmaycom-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "BlenderとNano Banana 3で複数視点からキャラクターにテクスチャを投影する手順",
       "genre": "article",
       "url": "https://x.com/danikkk_wqs/status/2132375819536228455",
@@ -81451,6 +81540,29 @@
       ]
     },
     {
+      "name": "Blenderのコード制作とAI動画生成を長尺映像で比較する視点",
+      "genre": "article",
+      "url": "https://x.com/qinshihuang818/status/2138216458865807836",
+      "author": "qinshihuang818",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/qinshihuang818/status/2138216458865807836"
+      ],
+      "fetched_at": "2026-12-30T12:05:53.422482+00:00",
+      "path": "articles/2026-12-30-qinshihuang818-blender-ai.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blenderの灰色モデルをLTXで仕上げるスキル",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/blender-ltx-layout-to-render",
@@ -81470,6 +81582,31 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Blenderの表情アニメーションを動画生成に活用する制作案",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138205174539911588",
+      "author": "Jackmudr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138205174539911588"
+      ],
+      "fetched_at": "2026-12-30T12:14:21.809349+00:00",
+      "path": "articles/2026-12-30-jackmudr-blender.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "animation",
+        "coding-agent"
       ]
     },
     {
@@ -94549,6 +94686,31 @@
       ]
     },
     {
+      "name": "GPT-6.3を使った3Dウェブゲーム制作の全工程とワークフロー化",
+      "genre": "article",
+      "url": "https://x.com/HaileyAILabs/status/2138204237326672101",
+      "author": "HaileyAILabs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/HaileyAILabs/status/2138204237326672101"
+      ],
+      "fetched_at": "2026-12-30T12:23:45.905051+00:00",
+      "path": "articles/2026-12-30-haileyailabs-gpt-6.3-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "assistant",
+        "writing"
+      ]
+    },
+    {
       "name": "GPT-Adaによるゲーム開発の事例",
       "genre": "article",
       "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
@@ -106538,6 +106700,28 @@
       ]
     },
     {
+      "name": "MPX68K iOS版でROMなし再生を目指すMIDI互換音源の検討",
+      "genre": "article",
+      "url": "https://x.com/Awed_Urshy/status/2138225893877366954",
+      "author": "Awed_Urshy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2138225893877366954"
+      ],
+      "fetched_at": "2026-12-30T11:51:37.809418+00:00",
+      "path": "articles/2026-12-30-awed_urshy-mpx68k-ios-rom-midi.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MS-SWIFT 5.0の非同期RL・TrainBenchとModelScopeリモートLoRA学習",
       "genre": "article",
       "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
@@ -114338,6 +114522,28 @@
       ]
     },
     {
+      "name": "PLATEAUと現地写真を使ったAIの長時間Blender制作事例",
+      "genre": "article",
+      "url": "https://x.com/SLT_OFFICIAL_JP/status/2138195822135423298",
+      "author": "SLT_OFFICIAL_JP",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SLT_OFFICIAL_JP/status/2138195822135423298"
+      ],
+      "fetched_at": "2026-12-30T11:48:03.523992+00:00",
+      "path": "articles/2026-12-30-slt_official_jp-plateau-ai-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "PLATEAU都市モデルとBlenderによる空撮風映像の制作検証",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2137901142579503573",
@@ -116676,6 +116882,28 @@
       "purposes": [
         "image-gen",
         "model-design"
+      ]
+    },
+    {
+      "name": "Qwen-Image-3.5の画像生成・編集機能と利用検討のポイント",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138193584260366812",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138193584260366812"
+      ],
+      "fetched_at": "2026-12-30T11:50:44.304962+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-qwen-image-3.5.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -130096,6 +130324,28 @@
       ]
     },
     {
+      "name": "YiMu v1のリアルタイムAI動画演出と単一GPU最適化への期待",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138186660563112146",
+      "author": "mapte_fireball",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138186660563112146"
+      ],
+      "fetched_at": "2026-12-30T12:02:58.620560+00:00",
+      "path": "articles/2026-12-30-mapte_fireball-yimu-v1-ai-gpu.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger",
       "genre": "article",
       "url": "https://kohsukeide.github.io/blog/posts/weight-edit-files/",
@@ -131172,6 +131422,29 @@
       "path": "articles/2026-12-20-author-iphone-mac-taildrop.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "iPhone上での大規模MoEモデル動作と端末内AIの検討",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125799656437453218",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125799656437453218"
+      ],
+      "fetched_at": "2026-12-30T12:16:29.899497+00:00",
+      "path": "articles/2026-11-26-nft_chen-iphone-moe-ai.md",
+      "purposes": [
+        "model-design",
+        "model-serving"
       ]
     },
     {
@@ -134250,6 +134523,31 @@
         "coding-agent",
         "robotics",
         "development"
+      ]
+    },
+    {
+      "name": "コード生成の短編映像制作で試す夜景・音響の段階的な調整",
+      "genre": "article",
+      "url": "https://x.com/toolroam/status/2138196246280237331",
+      "author": "toolroam",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/toolroam/status/2138196246280237331"
+      ],
+      "fetched_at": "2026-12-30T11:46:48.716279+00:00",
+      "path": "articles/2026-12-30-toolroam-b0ae5797.md",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "coding-agent",
+        "graphics"
       ]
     },
     {
@@ -140327,6 +140625,28 @@
       ]
     },
     {
+      "name": "日本語の短い指示から場面を組み立てる画像生成プロンプトの工夫",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138188378893877299",
+      "author": "ai_hakase_",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138188378893877299"
+      ],
+      "fetched_at": "2026-12-30T12:01:55.725058+00:00",
+      "path": "articles/2026-12-30-ai_hakase-3cf4c778.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "日本語組版処理の要件（JLReq）",
       "genre": "article",
       "url": "https://w3c.github.io/jlreq/",
@@ -141667,6 +141987,30 @@
       "path": "articles/2026-11-17-author-ai-7-4-ai-309.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AIでゲーム用3D小物を軽量化する制作例と検討点",
+      "genre": "article",
+      "url": "https://x.com/nowlovepan/status/2138190891751964840",
+      "author": "nowlovepan",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nowlovepan/status/2138190891751964840"
+      ],
+      "fetched_at": "2026-12-30T11:55:14.705519+00:00",
+      "path": "articles/2026-12-30-nowlovepan-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "assets"
       ]
     },
     {
@@ -243708,6 +244052,27 @@
       "purposes": [
         "inspiration",
         "business"
+      ]
+    },
+    {
+      "name": "2007年4月のTwitterブームを振り返る",
+      "genre": "link-inspiration",
+      "url": "https://blog.livedoor.jp/manamerit/archives/65242724.html",
+      "published": "2010-04-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のブームの評価や著者のフォロワー構成に関する説明は著者の記述。掲載された個々のリンク先の現存状況や記述内容は、この確認では検証していない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/HolyGrail/status/2125826228364222622"
+      ],
+      "fetched_at": "2026-12-30T12:04:48.931796+00:00",
+      "path": "articles/2010-04-02-author-2007-4-twitter.md",
+      "purposes": [
+        "inspiration"
       ]
     },
     {
