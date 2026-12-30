@@ -1,5 +1,5 @@
 {
-  "count": 15106,
+  "count": 15130,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -88547,6 +88547,28 @@
       ]
     },
     {
+      "name": "Claude remote sessions are GOATED",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y5f3jh/claude_remote_sessions_are_goated/",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リソース構成と利用料金・使用量に関する記述は投稿者の報告で、独立確認できていない。本文には「完全無料」「ローカルと同じ使用量」とあるが、公式資料で条件を確認できなかったため、一般的な料金・使用量の説明として扱わない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TiagerBao/status/2125902895325577278"
+      ],
+      "fetched_at": "2026-12-30T22:39:56.736454+00:00",
+      "path": "articles/2026-11-25-author-claude-remote-sessions-are-goated.md",
+      "purposes": [
+        "coding-agent",
+        "development"
+      ]
+    },
+    {
       "name": "Claude 認定・AWS 認定の無料問題集を公開：全10試験、100問ずつ",
       "genre": "article",
       "url": "https://zenn.dev/akito1212/articles/claude-aws-cert-free-questions",
@@ -91858,6 +91880,28 @@
       "path": "articles/2026-12-16-author-dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "DSAR削除を複数データストアに行き渡らせる運用設計",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138337826827812867",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138337826827812867"
+      ],
+      "fetched_at": "2026-12-30T22:48:29.026305+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-dsar.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -99173,6 +99217,28 @@
       ],
       "fetched_at": "2026-12-30T22:15:44.224920+00:00",
       "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-github-actions.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GitHub Actionsのランナーグループ更新遅延に関する状況共有",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138268175514890461",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138268175514890461"
+      ],
+      "fetched_at": "2026-12-30T22:26:41.536356+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-github-actions-7d78756ee0b853a6.md",
       "purposes": [
         "unclassified"
       ]
@@ -120525,6 +120591,28 @@
       ]
     },
     {
+      "name": "Pythonで水盤の波紋・光紋・水音を縮小再現する検討例",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138278547861143975",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138278547861143975"
+      ],
+      "fetched_at": "2026-12-30T22:57:17.516002+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-python.md",
+      "purposes": [
+        "science"
+      ]
+    },
+    {
       "name": "P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.03953",
@@ -127462,6 +127550,28 @@
       ]
     },
     {
+      "name": "TRON Vaultの担保率を読む際の集計値と個別リスク",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125903560093106580",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125903560093106580"
+      ],
+      "fetched_at": "2026-12-30T22:53:18.323929+00:00",
+      "path": "articles/2026-11-26-joejossy_12-tron-vault.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRON completed Coin Burn of 1 billion TRX",
       "genre": "article",
       "url": "https://medium.com/tron-foundation/tron-completed-coin-burn-of-1-billion-trx-d64e1317a308",
@@ -131226,6 +131336,28 @@
       ]
     },
     {
+      "name": "USDDのチェーン別供給量とVault比率をAPIで追う方法",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125903564404920580",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125903564404920580"
+      ],
+      "fetched_at": "2026-12-30T22:56:19.808794+00:00",
+      "path": "articles/2026-11-26-joejossy_12-usdd-vault-api.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "USDDの価格安定性を日次データで点検する観点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138230458450059300",
@@ -131287,6 +131419,28 @@
       ],
       "fetched_at": "2026-12-30T14:32:39.605509+00:00",
       "path": "articles/2026-12-30-joejossy_12-usdd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDD担保オークションの設定値を読む視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125903390488383841",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125903390488383841"
+      ],
+      "fetched_at": "2026-12-30T22:46:20.408592+00:00",
+      "path": "articles/2026-11-26-joejossy_12-usdd.md",
       "purposes": [
         "unclassified"
       ]
@@ -137217,6 +137371,28 @@
       ]
     },
     {
+      "name": "sUSDDのチェーン別供給状況と保有前の確認点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125903555882070173",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125903555882070173"
+      ],
+      "fetched_at": "2026-12-30T22:50:36.815836+00:00",
+      "path": "articles/2026-11-26-joejossy_12-susdd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "say48でNeuTTS Mini 1の音声合成を48kHz出力する際の検討点",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2138116118539608562",
@@ -138778,6 +138954,28 @@
       ]
     },
     {
+      "name": "まず形にして持ち帰る：デモで示す主体的な進め方",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138350161235742720",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138350161235742720"
+      ],
+      "fetched_at": "2026-12-30T22:37:47.220336+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-2cfea000.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "めーぷるのMuseライフログ構成を紹介する投稿",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2120649023715733741",
@@ -139301,6 +139499,28 @@
       ],
       "fetched_at": "2026-12-30T02:57:11.510818+00:00",
       "path": "articles/2026-11-26-wquguru-4dc866d9.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
+      "name": "エージェント向け非構造テキスト監査の段階設計と記録語彙ゲート",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138359198668976552",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138359198668976552"
+      ],
+      "fetched_at": "2026-12-30T22:35:37.124872+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-6b7d5454.md",
       "purposes": [
         "agent"
       ]
@@ -139978,6 +140198,28 @@
       "purposes": [
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "ゲーム映像の高精細化・深度推定・再レンダリングを組み合わせる動画制作案",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2125836109984707037",
+      "author": "RealMarvelX",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125836109984707037"
+      ],
+      "fetched_at": "2026-12-30T22:55:49.023451+00:00",
+      "path": "articles/2026-11-26-realmarvelx-40873ac4.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -142306,6 +142548,28 @@
       ]
     },
     {
+      "name": "レビュー記録を語彙で集計する目標言い換えゲート",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138343336591425623",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138343336591425623"
+      ],
+      "fetched_at": "2026-12-30T22:42:34.221418+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-e3d9fb08.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "ロボット学習で実演収集と仮想試行を比べる視点",
       "genre": "article",
       "url": "https://x.com/ner0__chan/status/2138163520177099144",
@@ -142748,6 +143012,28 @@
       "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-98e34235.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "不変ログと削除要求の両立を考える暗号鍵破棄",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138337905739431994",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138337905739431994"
+      ],
+      "fetched_at": "2026-12-30T22:45:33.412987+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-b6cd5e21.md",
+      "purposes": [
+        "ops"
       ]
     },
     {
@@ -144670,6 +144956,28 @@
       ]
     },
     {
+      "name": "匿名化データの再識別リスクを評価する視点",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138378746038231192",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138378746038231192"
+      ],
+      "fetched_at": "2026-12-30T22:43:46.036708+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-33c02452.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "単一パス動画生成でループを作る時間位置エンコーディング案",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1yuy2s4/been_working_on_a_way_to_get_perfect_looping/",
@@ -144688,6 +144996,28 @@
       "path": "articles/2026-12-27-author-cc6bc881.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "単方向イベント配信でSSEを検討する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138367938516394079",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138367938516394079"
+      ],
+      "fetched_at": "2026-12-30T22:33:13.011319+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-sse.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -146287,6 +146617,28 @@
       ]
     },
     {
+      "name": "対話の前に目標と課題の理解を言い換えて確認する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138345844646834335",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138345844646834335"
+      ],
+      "fetched_at": "2026-12-30T22:39:57.734972+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-102779dc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "対話画面からXの話題やキーワードを調査する検索スキル",
       "genre": "article",
       "url": "https://x.com/shenxiankk/status/2125764978464493918",
@@ -146695,6 +147047,28 @@
       "purposes": [
         "security",
         "finance-quant"
+      ]
+    },
+    {
+      "name": "役割別ボット運用を記録から点検する分類チェッカー",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138365979168239829",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138365979168239829"
+      ],
+      "fetched_at": "2026-12-30T22:36:14.325211+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-f24c48f5.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -148146,6 +148520,28 @@
       "path": "articles/2026-12-30-inkeaglevision-ai.md",
       "purposes": [
         "web-tools"
+      ]
+    },
+    {
+      "name": "検証可能な証拠を軸に自動化ループを設計する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138347209632747820",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138347209632747820"
+      ],
+      "fetched_at": "2026-12-30T22:39:12.710940+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-87c8140d.md",
+      "purposes": [
+        "automation"
       ]
     },
     {
@@ -150646,6 +151042,28 @@
       ]
     },
     {
+      "name": "目標スコア付き共有と推移グラフを加えた非同期対戦ゲームの改善案",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138287134398427313",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138287134398427313"
+      ],
+      "fetched_at": "2026-12-30T22:55:04.211476+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-2c83f055.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "短い英語ストーリーで聴解と語彙を学ぶ",
       "genre": "article",
       "url": "https://x.com/Manorgw/status/2137992297149301163",
@@ -151365,6 +151783,30 @@
         "learning",
         "coding-agent",
         "automation"
+      ]
+    },
+    {
+      "name": "自前コードによる15秒の機械式カメラ映像生成を検証",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138285726710317462",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138285726710317462"
+      ],
+      "fetched_at": "2026-12-30T22:55:07.623232+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-15.md",
+      "purposes": [
+        "video-gen",
+        "media",
+        "graphics"
       ]
     },
     {
@@ -153132,6 +153574,28 @@
       ]
     },
     {
+      "name": "長寿命接続サーバーの再起動時に再接続集中を避ける設計のヒント",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138368186466893882",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138368186466893882"
+      ],
+      "fetched_at": "2026-12-30T22:32:24.324674+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-fe0d7c86.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "長尺動画対応ツールの導入環境と制約を検討する",
       "genre": "article",
       "url": "https://x.com/mapte_fireball/status/2125785395409666196",
@@ -153779,6 +154243,29 @@
       "path": "articles/2026-12-30-aegis_reborn-4330df79.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "静的JSONと再利用可能なセレクターでエージェントの反復読み込みを減らす",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138270127997190434",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138270127997190434"
+      ],
+      "fetched_at": "2026-12-30T22:24:10.752850+00:00",
+      "path": "articles/2026-12-30-stretchcloud-json.md",
+      "purposes": [
+        "agent",
+        "web-ui"
       ]
     },
     {
@@ -435576,6 +436063,41 @@
       ]
     },
     {
+      "name": "ComfyUI-VideoHelperSuite",
+      "genre": "video-gen",
+      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+      "repo": "Kosinkadink/ComfyUI-VideoHelperSuite",
+      "license": "GPL-3.0",
+      "stars": 1991,
+      "language": "Python",
+      "created": "2023-09-23",
+      "updated": "2026-12-17",
+      "forks": 418,
+      "open_issues": 360,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 809,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125836109984707037"
+      ],
+      "fetched_at": "2026-12-30T22:38:56.860887+00:00",
+      "path": "entries/video-gen/kosinkadink-comfyui-videohelpersuite.md",
+      "summary": "動画や画像シーケンスを読み込み、フレームレート変更、サイズ調整、フレーム数上限、先頭からのスキップ、一定間隔での選択を設定できます。画像群を動画にまとめ、任意の音声入力を付けたり、ループや往復再生を設定したりできます。潜在表現や画像のバッチ分割・結合などのユーティリティノードも含まれます。",
+      "purposes": [
+        "video-gen",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "VideoClaw",
       "genre": "video-gen",
       "url": "https://github.com/HITsz-TMG/VideoClaw",
@@ -436504,6 +437026,40 @@
         "video-gen",
         "tts-audio",
         "animation"
+      ]
+    },
+    {
+      "name": "Enhancing Photorealism Enhancement",
+      "genre": "video-gen",
+      "url": "https://github.com/isl-org/PhotorealismEnhancement",
+      "repo": "isl-org/PhotorealismEnhancement",
+      "license": "unknown",
+      "stars": 1333,
+      "language": "Python",
+      "created": "2021-05-10",
+      "updated": "2024-09-02",
+      "forks": 110,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 61117,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README冒頭でIntelによる開発・保守・更新の終了を告知している。GitHubの測定値ではライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125836109984707037"
+      ],
+      "fetched_at": "2026-12-30T22:33:24.236318+00:00",
+      "path": "entries/video-gen/isl-org-photorealismenhancement.md",
+      "summary": "READMEは、GTA（Playing For Data）の映像をCityscapesおよびMapillary Vistasへ変換した結果を掲載し、論文・比較ページ・動画を案内している。変換品質や実用性について、READMEに記された範囲を超える評価は確認できない。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
