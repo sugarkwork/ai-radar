@@ -1,5 +1,5 @@
 {
-  "count": 14611,
+  "count": 14622,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75562,6 +75562,28 @@
       ]
     },
     {
+      "name": "AI制作ツールを使った3Dアクションゲーム制作の分担分析",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2137050845166350499",
+      "published": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・制作時間・品質評価は著者による紹介と分析であり、独立した再現確認はない。ゲームや素材の配布先は記事内で確認できない。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138096552451477677"
+      ],
+      "fetched_at": "2026-12-30T09:01:49.136185+00:00",
+      "path": "articles/2026-12-27-author-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
       "name": "AI動画のショット間の連続性を保つための確認・プロンプト手順",
       "genre": "article",
       "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ygjoqo/this_higgsfield_film_looks_amazing_shot_by_shot/",
@@ -86949,6 +86971,29 @@
       "path": "articles/2026-12-30-karloeb0-codex.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Codexの利用枠が切れた際の並列エージェント運用案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138096576224784608",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138096576224784608"
+      ],
+      "fetched_at": "2026-12-30T08:53:21.214288+00:00",
+      "path": "articles/2026-12-30-tetumemo-codex-63c255c1b5c4ace9.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
       ]
     },
     {
@@ -125086,6 +125131,28 @@
       ]
     },
     {
+      "name": "Tripo製モデル9種類の敵をゲーム用に骨入れする制作工程",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138096540631908410",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138096540631908410"
+      ],
+      "fetched_at": "2026-12-30T09:05:33.134647+00:00",
+      "path": "articles/2026-12-30-tetumemo-tripo-9.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "Trump administration to name Nvidia, other AI firms as US “national champions,” WSJ reports",
       "genre": "article",
       "url": "https://www.investing.com/news/stock-market-news/trump-administration-to-name-nvidia-other-ai-firms-as-us-national-champions-wsj-reports-5028349",
@@ -135383,6 +135450,31 @@
       ]
     },
     {
+      "name": "ローカルLLMの追加学習と長い文脈を生かした筆運び生成の検討",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138112871360041240",
+      "author": "studio_yebisu",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138112871360041240"
+      ],
+      "fetched_at": "2026-12-30T08:56:41.033867+00:00",
+      "path": "articles/2026-12-30-studio_yebisu-llm.md",
+      "purposes": [
+        "model-serving",
+        "training",
+        "language",
+        "graphics"
+      ]
+    },
+    {
       "name": "ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/aiplus/article/2611/09/2000002916/",
@@ -138811,6 +138903,29 @@
       ]
     },
     {
+      "name": "従業員認証情報を介したAIモデルコード流出報告と確認項目",
+      "genre": "article",
+      "url": "https://x.com/wifeydoteth/status/2138166969534677307",
+      "author": "wifeydoteth",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/wifeydoteth/status/2138166969534677307"
+      ],
+      "fetched_at": "2026-12-30T09:23:40.631438+00:00",
+      "path": "articles/2026-12-30-wifeydoteth-ai.md",
+      "purposes": [
+        "security",
+        "assistant"
+      ]
+    },
+    {
       "name": "微信短剧发布审核新规：单集不足1分钟不过审，AI剧需提交制作证明",
       "genre": "article",
       "url": "https://feng.ifeng.com/c/8yDYymBJV4L",
@@ -141866,6 +141981,29 @@
       ]
     },
     {
+      "name": "画像素材を再利用しやすくする編集機能の検討",
+      "genre": "article",
+      "url": "https://x.com/SarcasticIsabel/status/2138117987622060476",
+      "author": "SarcasticIsabel",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/SarcasticIsabel/status/2138117987622060476"
+      ],
+      "fetched_at": "2026-12-30T08:52:28.819700+00:00",
+      "path": "articles/2026-12-30-sarcasticisabel-79d157f6.md",
+      "purposes": [
+        "image-gen",
+        "graphics"
+      ]
+    },
+    {
       "name": "画面を隠したスマホPIN入力動画でのAI推測テスト",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2133109950696374543",
@@ -141905,6 +142043,28 @@
       "path": "articles/2026-11-24-author-gta-6-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "画面部品の名前を指定してAIへのUI依頼を明確にする",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2125825228995736026",
+      "author": "awe0_io",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/awe0_io/status/2125825228995736026"
+      ],
+      "fetched_at": "2026-12-30T08:56:45.733513+00:00",
+      "path": "articles/2026-11-26-awe0_io-ai-ui.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -142324,6 +142484,28 @@
       ],
       "fetched_at": "2026-12-30T02:45:12.801948+00:00",
       "path": "articles/2026-11-26-aiexplorertim-aef6f7ee.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "羊毛フェルト風の表現を制作の参考にする",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2125819937591857417",
+      "author": "Leviwoyun",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2125819937591857417"
+      ],
+      "fetched_at": "2026-12-30T09:18:57.610464+00:00",
+      "path": "articles/2026-11-26-leviwoyun-084a9937.md",
       "purposes": [
         "unclassified"
       ]
@@ -142754,6 +142936,28 @@
       "path": "articles/2026-10-19-author-knowledge-tracing.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "英語学習リソースを技能や教材の種類から探す",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138093510209270074",
+      "author": "Ryrenz",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138093510209270074"
+      ],
+      "fetched_at": "2026-12-30T09:00:01.206358+00:00",
+      "path": "articles/2026-12-30-ryrenz-a8cd3b62.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -144330,6 +144534,28 @@
       "path": "articles/2026-12-21-author-125-40.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "静止画を配信風に演出する画像加工ツールの用途",
+      "genre": "article",
+      "url": "https://x.com/Aegis_Reborn/status/2138117327602524486",
+      "author": "Aegis_Reborn",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Aegis_Reborn/status/2138117327602524486"
+      ],
+      "fetched_at": "2026-12-30T08:54:29.645154+00:00",
+      "path": "articles/2026-12-30-aegis_reborn-4330df79.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -263200,6 +263426,43 @@
       "purposes": [
         "mcp-server",
         "data"
+      ]
+    },
+    {
+      "name": "spritemcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/GrimmReaper0/spritemcp",
+      "repo": "GrimmReaper0/spritemcp",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 916,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2138092715992903728"
+      ],
+      "fetched_at": "2026-12-30T09:01:05.120763+00:00",
+      "path": "entries/mcp-server/grimmreaper0-spritemcp.md",
+      "summary": "READMEによると、list_archetypes と list_palettes で組み込み素材の一覧を取得し、render_spritesheet でスプライトシートPNGとJSONフレームアトラスを書き出せる。READMEは6種のアニメーション状態、計28フレーム、3種のキャラクターアーキタイプ、7種のパレット",
+      "purposes": [
+        "mcp-server",
+        "graphics",
+        "animation",
+        "hardware"
       ]
     },
     {
