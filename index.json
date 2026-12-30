@@ -1,5 +1,5 @@
 {
-  "count": 14622,
+  "count": 14629,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -60073,6 +60073,43 @@
       ]
     },
     {
+      "name": "Agentic Workflow Firewall (AWF)",
+      "genre": "agent-framework",
+      "url": "https://github.com/github/gh-aw-firewall",
+      "repo": "github/gh-aw-firewall",
+      "license": "MIT",
+      "stars": 182,
+      "language": "TypeScript",
+      "created": "2025-10-16",
+      "updated": "2026-12-30",
+      "forks": 94,
+      "open_issues": 38,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 74775,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、v0.25.21〜v0.25.39は課金に影響するバグのため廃止されています。これらのバージョンを使用中の場合は最新版への更新が案内されています。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/hsianghui/status/2138132588158177347"
+      ],
+      "fetched_at": "2026-12-30T09:54:06.706513+00:00",
+      "path": "entries/agent-framework/github-gh-aw-firewall.md",
+      "summary": "コマンドをDockerサンドボックス内で実行し、Squidプロキシで送信HTTP/HTTPSのドメインを許可リストに制限します。APIプロキシのサイドカーがLLM APIキーを保持し、エージェントのプロセスに渡さない構成です。READMEにはドメイン・URL制御、DLPスキャン、APIプロキシ、ログ確認などの機能が挙げ",
+      "purposes": [
+        "agent-framework",
+        "language",
+        "ops",
+        "integration"
+      ]
+    },
+    {
       "repo": "RUC-NLPIR/CoworkOS",
       "name": "CoworkOS",
       "genre": "agent-framework",
@@ -76283,6 +76320,28 @@
       ]
     },
     {
+      "name": "AI開発サービスの無料枠を確認する際の注意点",
+      "genre": "article",
+      "url": "https://x.com/feihanfei/status/2138164197917958575",
+      "author": "feihanfei",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/feihanfei/status/2138164197917958575"
+      ],
+      "fetched_at": "2026-12-30T09:41:11.111989+00:00",
+      "path": "articles/2026-12-30-feihanfei-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった",
       "genre": "article",
       "url": "https://zenn.dev/charge0315/articles/ai-dev-environment-42-ade",
@@ -77012,6 +77071,28 @@
       ],
       "fetched_at": "2026-12-30T07:47:45.239049+00:00",
       "path": "articles/2026-12-30-mxs1518662-adaption-labs-ai.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
+      "name": "Adaptionの無料クレジットを使ったデータセット作成・モデル検証の検討",
+      "genre": "article",
+      "url": "https://x.com/lishishen7i/status/2138163172989108640",
+      "author": "lishishen7i",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/lishishen7i/status/2138163172989108640"
+      ],
+      "fetched_at": "2026-12-30T09:46:38.424912+00:00",
+      "path": "articles/2026-12-30-lishishen7i-adaption.md",
       "purposes": [
         "training"
       ]
@@ -134008,6 +134089,29 @@
       ]
     },
     {
+      "name": "タトゥー用ステンシル準備の自動化と動画発信の事例",
+      "genre": "article",
+      "url": "https://x.com/ilanginc/status/2138126285427601487",
+      "author": "ilanginc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ilanginc/status/2138126285427601487"
+      ],
+      "fetched_at": "2026-12-30T09:51:20.305712+00:00",
+      "path": "articles/2026-12-30-ilanginc-3fe4e448.md",
+      "purposes": [
+        "automation",
+        "business"
+      ]
+    },
+    {
       "name": "タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-tamahome-hokenkin-fusei-seikyu-kasai-hoken.html",
@@ -138774,6 +138878,28 @@
       ]
     },
     {
+      "name": "少数視点から生成し、用途に応じて点数を選ぶ3D Gaussian Splatting「FlowSplat」",
+      "genre": "article",
+      "url": "https://x.com/uphash/status/2138163584454865097",
+      "author": "uphash",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/uphash/status/2138163584454865097"
+      ],
+      "fetched_at": "2026-12-30T09:44:12.916972+00:00",
+      "path": "articles/2026-12-30-uphash-3d-gaussian-splatting-flowsplat.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "山桜削り出しとfinalの技術支援を紹介する有線イヤホン「AIP2」開発記事",
       "genre": "article",
       "url": "https://www.dtmstation.com/archives/82131.html",
@@ -139266,6 +139392,28 @@
       "purposes": [
         "learning",
         "documents"
+      ]
+    },
+    {
+      "name": "描画を省いたゲーム環境でAIを大量訓練し、自動テストへ応用する着想",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138135659038773435",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138135659038773435"
+      ],
+      "fetched_at": "2026-12-30T09:49:44.330633+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-ai.md",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -143393,6 +143541,28 @@
       ],
       "fetched_at": "2026-12-30T08:29:59.005181+00:00",
       "path": "articles/2026-12-30-tetumemo-skills-ai-f3ecb2706b1386b3.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "記事とSkillsを探す「AI活用ナビ」の案内",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138145619269259410",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138145619269259410"
+      ],
+      "fetched_at": "2026-12-30T09:55:50.242993+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai-817ff4d7c038a00c.md",
       "purposes": [
         "unclassified"
       ]
