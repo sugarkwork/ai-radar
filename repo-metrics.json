@@ -1347,16 +1347,16 @@
     "aandrew-me/ytdownloader": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 44,
-      "commits_90d": 90,
-      "fetched_at": "2026-12-29T10:39:29Z",
+      "commits_30d": 47,
+      "commits_90d": 94,
+      "fetched_at": "2026-12-30T18:09:38Z",
       "forks": 958,
       "last_release": "v4.3.0",
       "last_release_at": "2026-12-13",
-      "open_issues": 14,
-      "size_kb": 9370,
-      "stars": 10937,
-      "updated": "2026-12-29"
+      "open_issues": 13,
+      "size_kb": 9544,
+      "stars": 10946,
+      "updated": "2026-12-30"
     },
     "aaryan-kapoor/it": {
       "archived": false,
@@ -15921,16 +15921,16 @@
     "luc-github/esp3d": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 32,
+      "commits_30d": 25,
       "commits_90d": 41,
-      "fetched_at": "2026-12-29T10:39:39Z",
-      "forks": 505,
+      "fetched_at": "2026-12-30T18:09:43Z",
+      "forks": 506,
       "last_release": "v3.1.3",
       "last_release_at": "2026-07-22",
       "open_issues": 8,
-      "size_kb": 142559,
+      "size_kb": 142576,
       "stars": 2025,
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     "lucas-martinic/polyfork-catalog": {
       "archived": false,
@@ -17363,15 +17363,15 @@
     "mifsopo1/mifblender": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 39,
+      "commits_30d": 28,
       "commits_90d": 51,
-      "fetched_at": "2026-12-29T10:12:17Z",
+      "fetched_at": "2026-12-30T18:09:30Z",
       "forks": 45,
       "last_release": "v1.5.8",
       "last_release_at": "2026-12-27",
       "open_issues": 2,
       "size_kb": 62803,
-      "stars": 432,
+      "stars": 435,
       "updated": "2026-12-27"
     },
     "mikan-919/octoling": {
@@ -19059,14 +19059,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T10:11:42Z",
-      "forks": 63739,
+      "fetched_at": "2026-12-30T18:09:01Z",
+      "forks": 63921,
       "last_release": "v1.1.2",
       "last_release_at": "2026-12-28",
-      "open_issues": 58412,
-      "size_kb": 1918231,
-      "stars": 277107,
-      "updated": "2026-12-29"
+      "open_issues": 58211,
+      "size_kb": 1936744,
+      "stars": 278050,
+      "updated": "2026-12-30"
     },
     "novusgfx/retro-design-system": {
       "archived": false,
@@ -19115,14 +19115,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T10:12:04Z",
-      "forks": 115,
+      "fetched_at": "2026-12-30T18:09:18Z",
+      "forks": 116,
       "last_release": "v0.8.0",
       "last_release_at": "2026-12-28",
-      "open_issues": 534,
-      "size_kb": 221709,
-      "stars": 1207,
-      "updated": "2026-12-29"
+      "open_issues": 359,
+      "size_kb": 224217,
+      "stars": 1227,
+      "updated": "2026-12-30"
     },
     "nullmoth/daisy": {
       "archived": false,
@@ -19143,14 +19143,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T10:12:08Z",
-      "forks": 13187,
+      "fetched_at": "2026-12-30T18:09:22Z",
+      "forks": 13201,
       "last_release": "v2.6.0",
       "last_release_at": "2026-12-28",
-      "open_issues": 2251,
-      "size_kb": 190075,
-      "stars": 33800,
-      "updated": "2026-12-28"
+      "open_issues": 2219,
+      "size_kb": 190136,
+      "stars": 33794,
+      "updated": "2026-12-30"
     },
     "nutllwhy/hyperframes-motion-library": {
       "archived": false,
@@ -20387,16 +20387,16 @@
     "opengeoscience/geojs": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 36,
-      "commits_90d": 52,
-      "fetched_at": "2026-12-29T10:39:25Z",
-      "forks": 79,
-      "last_release": "v1.23.1",
-      "last_release_at": "2026-12-09",
-      "open_issues": 46,
-      "size_kb": 130196,
+      "commits_30d": 41,
+      "commits_90d": 58,
+      "fetched_at": "2026-12-30T18:09:34Z",
+      "forks": 80,
+      "last_release": "v1.23.2",
+      "last_release_at": "2026-12-30",
+      "open_issues": 44,
+      "size_kb": 130237,
       "stars": 473,
-      "updated": "2026-12-28"
+      "updated": "2026-12-30"
     },
     "openhands/openhands": {
       "archived": false,
@@ -20779,15 +20779,15 @@
     "panniantong/agent-reach": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 47,
+      "commits_30d": 46,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T10:11:46Z",
-      "forks": 11641,
+      "fetched_at": "2026-12-30T18:09:07Z",
+      "forks": 11758,
       "last_release": "v1.6.3",
       "last_release_at": "2026-12-22",
-      "open_issues": 306,
+      "open_issues": 328,
       "size_kb": 3625,
-      "stars": 129438,
+      "stars": 131135,
       "updated": "2026-12-28"
     },
     "paperclipai/paperclip": {
@@ -21089,14 +21089,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T10:12:12Z",
-      "forks": 4619,
-      "last_release": "2.20.1",
-      "last_release_at": "2026-12-28",
-      "open_issues": 921,
-      "size_kb": 462302,
-      "stars": 63905,
-      "updated": "2026-12-29"
+      "fetched_at": "2026-12-30T18:09:26Z",
+      "forks": 4627,
+      "last_release": "2.19.6",
+      "last_release_at": "2026-12-29",
+      "open_issues": 920,
+      "size_kb": 463563,
+      "stars": 63950,
+      "updated": "2026-12-30"
     },
     "penrose/penrose": {
       "archived": false,
