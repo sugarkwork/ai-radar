@@ -1,5 +1,5 @@
 {
-  "count": 14500,
+  "count": 14517,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18939,6 +18939,41 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "Bone 2D",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamgatz/Bone-2D",
+      "repo": "iamgatz/Bone-2D",
+      "stars": 128,
+      "forks": 23,
+      "open_issues": 3,
+      "size_kb": 3660,
+      "language": "TypeScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125809270381760567"
+      ],
+      "fetched_at": "2026-12-30T04:37:07.033008+00:00",
+      "path": "entries/3d-motion/iamgatz-bone-2d.md",
+      "summary": "ボーン、ウェイト付きメッシュ、スキン、IKを使った2Dリグの作成と、ドープシートやベジェ曲線によるアニメーション編集ができる。PhotoshopやOpenRasterの読み込み、Spine 4.3形式、GIF、PNG連番、動画、プレイヤー用ページへの書き出しに対応するとREADMEは説明している。アニメーション入りHT",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -74671,6 +74706,28 @@
       ]
     },
     {
+      "name": "AIエージェント間のタスク預託・決済とAPI利用を検討する",
+      "genre": "article",
+      "url": "https://x.com/yueya_eth/status/2138109422224458143",
+      "author": "yueya_eth",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/yueya_eth/status/2138109422224458143"
+      ],
+      "fetched_at": "2026-12-30T04:36:41.891803+00:00",
+      "path": "articles/2026-12-30-yueya_eth-ai-api.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AIクラウドソーシングのサイトを作りました｜AIを使える在宅の人に、会社が直接頼む「X-Direct Kurage ビジネス」",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-27-ai-crowdsourcing-xdirect-kurage-business.html",
@@ -75082,6 +75139,28 @@
       ]
     },
     {
+      "name": "AIモデルの試作と複数事業者への接続に使うAPIサービス",
+      "genre": "article",
+      "url": "https://x.com/zzy_btc/status/2138086795107508703",
+      "author": "zzy_btc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/zzy_btc/status/2138086795107508703"
+      ],
+      "fetched_at": "2026-12-30T04:49:21.318825+00:00",
+      "path": "articles/2026-12-30-zzy_btc-ai-api.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "AIモデルの重みとアクセスを守るための検討",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2137985250848608476",
@@ -75101,6 +75180,28 @@
       "path": "articles/2026-12-29-stretchcloud-ai-c8096f7f1f25f8ac.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "AIモデル・音声サービスの無料枠を試用する際の確認点",
+      "genre": "article",
+      "url": "https://x.com/xinbeok/status/2138086204985733604",
+      "author": "xinbeok",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/xinbeok/status/2138086204985733604"
+      ],
+      "fetched_at": "2026-12-30T04:35:39.515823+00:00",
+      "path": "articles/2026-12-30-xinbeok-ai.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -84785,6 +84886,28 @@
         "coding-agent",
         "media",
         "animation"
+      ]
+    },
+    {
+      "name": "Claude Code利用時の支払い方法と追加費用を比較する視点",
+      "genre": "article",
+      "url": "https://x.com/wquguru/status/2125808283810480520",
+      "author": "wquguru",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/wquguru/status/2125808283810480520"
+      ],
+      "fetched_at": "2026-12-30T04:53:59.151870+00:00",
+      "path": "articles/2026-11-26-wquguru-claude-code.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -100370,6 +100493,28 @@
       "path": "articles/2026-11-20-author-inkling-2-mini-unsloth-llama.cpp.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Inkling 2のDSpark対応と高速化提案を検討する",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125773036548722788",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125773036548722788"
+      ],
+      "fetched_at": "2026-12-30T04:53:13.840349+00:00",
+      "path": "articles/2026-11-26-ai_hakase-inkling-2-dspark.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -132783,6 +132928,28 @@
       ]
     },
     {
+      "name": "テレビでのドラマ視聴向け小苹果影视盒子の内蔵版",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2137951276734255451",
+      "author": "ruyi3699",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2137951276734255451"
+      ],
+      "fetched_at": "2026-12-30T04:36:33.819846+00:00",
+      "path": "articles/2026-12-29-ruyi3699-8600c343.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "テンセント、旗艦モデル「Hy4」の重みを公開——770BのMoE、100万トークンに対応",
       "genre": "article",
       "url": "https://luna-lab.jp/ai-robo/tencent-hy4-open-weights/",
@@ -132999,6 +133166,29 @@
       "path": "articles/2026-12-29-nft_chen-7e969294.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "データセット・学習・推論に使えるAIクレジットの案内",
+      "genre": "article",
+      "url": "https://x.com/FutureLabAI/status/2138101500811579561",
+      "author": "FutureLabAI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/FutureLabAI/status/2138101500811579561"
+      ],
+      "fetched_at": "2026-12-30T04:48:02.034594+00:00",
+      "path": "articles/2026-12-30-futurelabai-ai.md",
+      "purposes": [
+        "training",
+        "development"
       ]
     },
     {
@@ -134812,6 +135002,28 @@
       ]
     },
     {
+      "name": "低価格API中継のリスクとモデル振り分けの検討",
+      "genre": "article",
+      "url": "https://x.com/TomaSkyviyr/status/2138086906441433453",
+      "author": "TomaSkyviyr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/TomaSkyviyr/status/2138086906441433453"
+      ],
+      "fetched_at": "2026-12-30T04:34:11.073910+00:00",
+      "path": "articles/2026-12-30-tomaskyviyr-api.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "住友生命「Vitalityコイン専用サイト」委託先システムへの不正アクセスに関するお詫びとお知らせ",
       "genre": "article",
       "url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
@@ -135416,6 +135628,28 @@
       ],
       "fetched_at": "2026-11-10T12:05:03+09:00",
       "path": "articles/2026-10-14-jarvis11x-2dae9ce2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "動画ナレーションの費用を抑えるオンライン音声制作ツール",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2137941210325234000",
+      "author": "ruyi3699",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2137941210325234000"
+      ],
+      "fetched_at": "2026-12-30T04:42:11.630687+00:00",
+      "path": "articles/2026-12-29-ruyi3699-2d19abfb.md",
       "purposes": [
         "unclassified"
       ]
@@ -138796,6 +139030,28 @@
       ]
     },
     {
+      "name": "無料トークン施策を用途・期限・課金条件で比較する",
+      "genre": "article",
+      "url": "https://x.com/White792X/status/2138089437234155569",
+      "author": "White792X",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/White792X/status/2138089437234155569"
+      ],
+      "fetched_at": "2026-12-30T04:29:09.852324+00:00",
+      "path": "articles/2026-12-30-white792x-2e28ffd2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "無料トークン枠を使ったモデルの効果・費用の試算",
       "genre": "article",
       "url": "https://x.com/Th0mf7/status/2138101039714721803",
@@ -138818,6 +139074,28 @@
       ]
     },
     {
+      "name": "無料モデルを使った記事執筆の補助",
+      "genre": "article",
+      "url": "https://x.com/koffuxu/status/2138104825753858234",
+      "author": "koffuxu",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/koffuxu/status/2138104825753858234"
+      ],
+      "fetched_at": "2026-12-30T04:43:49.717230+00:00",
+      "path": "articles/2026-12-30-koffuxu-07c60bf6.md",
+      "purposes": [
+        "writing"
+      ]
+    },
+    {
       "name": "無料枠を使った音声文字起こし・GPU処理・複数モデルの試作",
       "genre": "article",
       "url": "https://x.com/wiwi_wangci/status/2138106888063688725",
@@ -138837,6 +139115,28 @@
       "path": "articles/2026-12-30-wiwi_wangci-gpu.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "無線LANのパスワード強度を検討する際のツール情報",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2137912774550241387",
+      "author": "bkdgiffug",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137912774550241387"
+      ],
+      "fetched_at": "2026-12-30T04:48:26.717507+00:00",
+      "path": "articles/2026-12-29-bkdgiffug-lan.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -139977,6 +140277,28 @@
       ]
     },
     {
+      "name": "短編動画の音声制作に使うローカル実行型AI吹き替えソフト",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2137915541536837858",
+      "author": "ruyi3699",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2137915541536837858"
+      ],
+      "fetched_at": "2026-12-30T04:45:37.725035+00:00",
+      "path": "articles/2026-12-29-ruyi3699-ai.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "程序员鱼皮：全网免费 AI 额度汇总与重置监控介绍",
       "genre": "article",
       "url": "https://developer.aliyun.com/article/1797947",
@@ -140677,6 +140999,28 @@
       ]
     },
     {
+      "name": "自然言語によるMuseのカスタマイズ",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138084279594991790",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138084279594991790"
+      ],
+      "fetched_at": "2026-12-30T04:37:56.906554+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-muse.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "花火の光跡を放射状のモチーフに見立てる発想",
       "genre": "article",
       "url": "https://x.com/daaihq/status/2125791330991571130",
@@ -140931,6 +141275,28 @@
       "purposes": [
         "web-ui",
         "business"
+      ]
+    },
+    {
+      "name": "複数のAIと人がチームとして働くための発想",
+      "genre": "article",
+      "url": "https://x.com/wada_demagenai/status/2138106999951036892",
+      "author": "wada_demagenai",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/wada_demagenai/status/2138106999951036892"
+      ],
+      "fetched_at": "2026-12-30T04:40:27.307279+00:00",
+      "path": "articles/2026-12-30-wada_demagenai-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -230397,6 +230763,31 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-raphael.app.md",
       "summary": "テキストから画像を生成するRaphael AI。一覧では無料・無制限として紹介された。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Refrain",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/0ppxnhximxr/Refrain",
+      "license": "other",
+      "model": "0ppxnhximxr/Refrain",
+      "downloads": 0,
+      "likes": 27,
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138105291564523956"
+      ],
+      "fetched_at": "2026-12-30T04:39:58Z",
+      "path": "models/image-gen/0ppxnhximxr-refrain.md",
+      "summary": "SnapRefの参照機能を内蔵した画像生成モデル。最大8枚の参照画像を使い、2人のキャラクターや画風を指定できる。作者の評価には衣装変更のケースも含まれる。作者による自動評価では、自由配置・BF16・1パスの条件で両キャラクターが一致したのは74/80例で、Anima Base v1.0＋SnapRef v3は62/8",
       "purposes": [
         "image-gen"
       ]
