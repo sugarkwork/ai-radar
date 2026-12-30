@@ -1,5 +1,5 @@
 {
-  "count": 14597,
+  "count": 14611,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26510,6 +26510,40 @@
       "fetched_at": "2026-12-27T19:54:42.939793+00:00",
       "path": "entries/3d-motion/stages-ai-lens-lab.md",
       "summary": "BlenderのNサイドバーで、カメラのDolly・Orbit・Jibリグ、レンズ・絞り・フォーカス、センサー形式、フィルム／プリント／デジタルの色調設定や光学効果を操作する。READMEは69のカメラ形式、441のレンズ選択肢、147のフィルム・プリント・デジタルプロファイルを掲載。カメラ移動と設定をUSD、Afte",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "SplatCraft",
+      "genre": "3d-motion",
+      "url": "https://github.com/fabianfreund/SplatCraft",
+      "repo": "fabianfreund/SplatCraft",
+      "license": "MIT",
+      "stars": 23,
+      "language": "TypeScript",
+      "created": "2026-11-18",
+      "updated": "2026-11-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 9847,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindowsとLinuxは実装済みだが未テスト。macOSもApple Siliconでのテスト報告に限られる。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/dextune/status/2125824370497011765"
+      ],
+      "fetched_at": "2026-12-30T08:45:31.939769+00:00",
+      "path": "entries/3d-motion/fabianfreund-splatcraft.md",
+      "summary": "写真または動画を取り込み、フレーム抽出・フィルタリング、カメラ整列、Gaussian Splatの学習とライブプレビュー、エクスポートを行うデスクトップアプリ。整列できなかったフレームを示し、複数フレーム上の対応点をクリックしてCOLMAPの追加マッチを作成できる。各工程はプラグインとして構成され、同じ入力・出力を扱う",
       "purposes": [
         "3d-motion"
       ]
@@ -74632,6 +74666,28 @@
       ]
     },
     {
+      "name": "AIへの指示を判断基準・成功条件・検証方針で設計する",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138167287790346378",
+      "author": "masahirochaen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138167287790346378"
+      ],
+      "fetched_at": "2026-12-30T08:50:56.156249+00:00",
+      "path": "articles/2026-12-30-masahirochaen-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIへの指示を手順書にする｜Kurage AI Mail の手順書",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-07-ai-tejunsho-mail-kurage-ai-mail.html",
@@ -75862,6 +75918,30 @@
       "path": "articles/2026-12-26-author-ai-pryv.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI活用で押さえたいトークン、文脈長、RAG、エージェントの基礎",
+      "genre": "article",
+      "url": "https://x.com/04Sakshii/status/2138163366376165885",
+      "author": "04Sakshii",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/04Sakshii/status/2138163366376165885"
+      ],
+      "fetched_at": "2026-12-30T08:34:59.327843+00:00",
+      "path": "articles/2026-12-30-04sakshii-ai-rag.md",
+      "purposes": [
+        "agent",
+        "rag",
+        "training"
       ]
     },
     {
@@ -111891,6 +111971,28 @@
       ]
     },
     {
+      "name": "Obsidianのノートを複数のAIエージェントで共有する活用案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125824382211940544",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2125824382211940544"
+      ],
+      "fetched_at": "2026-12-30T08:50:05.828612+00:00",
+      "path": "articles/2026-11-26-tetumemo-obsidian-ai.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
       "genre": "article",
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -116353,6 +116455,29 @@
       ],
       "fetched_at": "2026-12-27T03:29:31.037391+00:00",
       "path": "articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B向けUnsloth Dynamic v3.5 GGUFのアブレーション検討",
+      "genre": "article",
+      "url": "https://x.com/support_huihui/status/2138100717143605292",
+      "author": "support_huihui",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/support_huihui/status/2138100717143605292"
+      ],
+      "fetched_at": "2026-12-30T08:45:15.736480+00:00",
+      "path": "articles/2026-12-30-support_huihui-qwen4-35b-a3b-unsloth-dynamic-v3.5-gguf.md",
       "purposes": [
         "model-serving",
         "language"
@@ -125830,6 +125955,28 @@
       ]
     },
     {
+      "name": "Unsloth Dynamic 3.5 GGUFs：Qwen4-35B-A3Bの量子化とベンチマーク",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/support_huihui/status/2138100717143605292"
+      ],
+      "fetched_at": "2026-12-30T08:48:14.213556+00:00",
+      "path": "articles/2026-12-28-author-unsloth-dynamic-3.5-ggufs-qwen4-35b-a3b.md",
+      "purposes": [
+        "eval",
+        "model-serving",
+        "language",
+        "agent"
+      ]
+    },
+    {
       "name": "Unsloth says it can train Qwen4 adapters on roughly 1-bit GGUF files",
       "genre": "article",
       "url": "https://maccus.fr/en/unsloth-gguf-training/",
@@ -128712,6 +128859,30 @@
         "eval",
         "video-gen",
         "3d-motion"
+      ]
+    },
+    {
+      "name": "WorldClaw 2.0の対話型3D環境生成をゲーム・ロボットシミュレーションに検討する",
+      "genre": "article",
+      "url": "https://x.com/samsom32450/status/2138134824665952315",
+      "author": "samsom32450",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/samsom32450/status/2138134824665952315"
+      ],
+      "fetched_at": "2026-12-30T08:49:32.412692+00:00",
+      "path": "articles/2026-12-30-samsom32450-worldclaw-2.0-3d.md",
+      "purposes": [
+        "3d-motion",
+        "robotics",
+        "game"
       ]
     },
     {
@@ -137524,6 +137695,29 @@
       ]
     },
     {
+      "name": "場面ごとの指示で3D空間音響を生成する制作案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138153134233133187",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138153134233133187"
+      ],
+      "fetched_at": "2026-12-30T08:24:07.018793+00:00",
+      "path": "articles/2026-12-30-tetumemo-3d.md",
+      "purposes": [
+        "tts-audio",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "士業向けAIエージェント活用と守秘情報の扱い方",
       "genre": "article",
       "url": "https://chaen.ai/stories/20261208-honors/",
@@ -138528,6 +138722,28 @@
       "path": "articles/2026-12-30-tetumemo-364fe28b.md",
       "purposes": [
         "automation"
+      ]
+    },
+    {
+      "name": "巨大ロボの砲撃を重く見せる反動演出の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/nagi_aiwatch/status/2138150999043026946",
+      "author": "nagi_aiwatch",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2138150999043026946"
+      ],
+      "fetched_at": "2026-12-30T08:44:18.038821+00:00",
+      "path": "articles/2026-12-30-nagi_aiwatch-fbfe1599.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -142951,6 +143167,50 @@
       ],
       "fetched_at": "2026-12-30T07:29:28.426276+00:00",
       "path": "articles/2026-12-30-tetumemo-skills-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "記事とSkillsを悩み別に探す「AI活用ナビ」の紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138108208510279962",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138108208510279962"
+      ],
+      "fetched_at": "2026-12-30T08:29:59.005181+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai-f3ecb2706b1386b3.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "記事を漫画と解説アニメにする制作フローの紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138104138273800446",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/tetumemo/status/2138104138273800446"
+      ],
+      "fetched_at": "2026-12-30T08:31:25.418858+00:00",
+      "path": "articles/2026-12-30-tetumemo-749b0186.md",
       "purposes": [
         "unclassified"
       ]
@@ -232289,6 +232549,34 @@
       "summary": "配布者の説明では、Qwen-Image-2.1用の画像編集LoRA。2:1の正距円筒図法（ERP）キャンバスに配置した写真をもとに、緑色の領域を補完して360°パノラマを作り、左右の端がつながる出力を目指す。配布者のテストでは、ベースモデル単体でも緑色領域は補完でき、このLoRAの主な効果は左右の継ぎ目をより自然につな",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "Qwen-Image-2.1 Text Encoder (Heretic) — GGUF · FP8 · bf16",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/pottokao/Qwen-Image-2.1-Text-Encoder-Heretic-GGUF",
+      "model": "pottokao/Qwen-Image-2.1-Text-Encoder-Heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 82092,
+      "likes": 376,
+      "created": "2026-09-20",
+      "updated": "2026-09-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「拒否率95%減」「通常プロンプトで品質低下なし」「参照画像最大10枚」「透過画像生成」は投稿本文の主張。確認したモデルカードには拒否率の測定値（5/100）とbf16版での別スクリプト再確認（0/20）が記載されているが、独立検証ではない。投稿の品質・参照枚数・透過生成の各主張を独立には確認していない。",
+      "type": "model",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/0xSWYAM/status/2138163388119486686"
+      ],
+      "fetched_at": "2026-12-30T08:30:40.708027+00:00",
+      "path": "models/image-gen/pottokao-qwen-image-2.1-text-encoder-heretic-gguf.md",
+      "summary": "Qwen-Image-2.1のテキストエンコーダー差し替え用モデル。作者は拒否動作を抑える目的でHeretic directional ablationを適用したと説明している。GGUF版はComfyUI-GGUFと追加ノードを使う構成で利用でき、Q4_K_M、Q6_K、Q8_0を収録。",
+      "purposes": [
+        "image-gen",
+        "model-serving"
       ]
     },
     {
@@ -352551,6 +352839,40 @@
       ]
     },
     {
+      "name": "Oathburn",
+      "genre": "other",
+      "url": "https://github.com/Oathbreaker-AI/oathburn",
+      "repo": "Oathbreaker-AI/oathburn",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・所要時間は作者側の記述。個別モデルでの効果や再現性は独立確認していない。",
+      "stars": 585,
+      "forks": 153,
+      "open_issues": 3,
+      "size_kb": 3712,
+      "language": "Python",
+      "created": "2026-11-28",
+      "updated": "2026-12-30",
+      "archived": false,
+      "commits_30d": 35,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/mingzi206/status/2138149490783867269"
+      ],
+      "fetched_at": "2026-12-30T08:51:21.009506+00:00",
+      "path": "entries/other/oathbreaker-ai-oathburn.md",
+      "summary": "公式READMEは、言語モデルの拒否応答抑制を既定動作として説明し、設定例としてslop、ユーモア、迎合的な応答の抑制、感情的な傾向の変更、応答の短縮を挙げている。設定ファイルのほか、独自のscorer pluginを使える。作者の説明する機能であり、個別モデルでの効果は独立確認していない。",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Obsidian Developer Docs",
       "genre": "other",
       "url": "https://github.com/obsidianmd/obsidian-developer-docs",
@@ -410631,6 +410953,40 @@
       "purposes": [
         "tts-audio",
         "development"
+      ]
+    },
+    {
+      "name": "Stem Fission",
+      "genre": "tts-audio",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "repo": "facebookresearch/stem-fission",
+      "license": "MIT",
+      "stars": 608,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-29",
+      "forks": 53,
+      "open_issues": 4,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 31,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの品質評価や速度に関する記述は作者側の説明で、独立した実測として確認していない。投稿本文の聴取評価値と約150万曲に関する説明は、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138153117707300999"
+      ],
+      "fetched_at": "2026-12-30T08:41:51.608053+00:00",
+      "path": "entries/tts-audio/facebookresearch-stem-fission.md",
+      "summary": "楽曲からボーカル、ドラム、ベース、その他の楽器を分離する。孤立したボーカル音源を入力してリバーブを分離するモデルも含む。v1-Largeとv1-Smallは4ステムを出力し、dereverb-v1-Largeはボーカルとリバーブを出力する。READMEではv1-Smallを小型モデルとして説明し、v1-Largeのおよ",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {

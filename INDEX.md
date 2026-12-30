@@ -2,9 +2,9 @@
 
 掲載形式ごとに用途別で掲載。同じ項目が複数の用途に登場します。
 
-収録 14597 件 — リポジトリ 8987, リンク集 461, 記事 4152, モデル 973, プロンプト 24 / ⚑ 要確認 12655 件
+収録 14611 件 — リポジトリ 8990, リンク集 461, 記事 4162, モデル 974, プロンプト 24 / ⚑ 要確認 12668 件
 
-## リポジトリ（8987）
+## リポジトリ（8990）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1821,7 +1821,7 @@
 | [OpenMontage](entries/video-gen/viganr-openmontage.md) ⚑ | 6 | 0 | 停滞 | 0 | 2026-04-13 | 2026-12-16 | 2026-12-30 | AGPL-3.0 |
 | [Voxelogue](entries/video-gen/rmncore-voxelogue.md) | 2 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-26 | 2026-12-30 | MIT |
 
-### 3D・モーション（1610）
+### 3D・モーション（1611）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2579,6 +2579,7 @@
 | [Cozywater](entries/3d-motion/leanentropy-cozywater.md) | 23 | 3 | 毎日 | 42 | 2026-12-21 | 2026-12-26 | 2026-12-30 | MIT |
 | [Polymour](entries/3d-motion/xirtus-polymour.md) ⚑ | 23 | 1 | 週次 | 6 | 2026-12-09 | 2026-12-20 | 2026-12-30 | GPL-3.0 |
 | [STAGES Lens Lab](entries/3d-motion/stages-ai-lens-lab.md) ⚑ | 23 | 2 | 週次 | 5 | 2026-12-24 | 2026-12-27 | 2026-12-30 | GPL-3.0 |
+| [SplatCraft](entries/3d-motion/fabianfreund-splatcraft.md) ⚑ | 23 | 2 | 月次 | 0 | 2026-11-22 | 2026-12-30 | 2026-12-30 | MIT |
 | [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) ⚑ | 23 | 6 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-30 | MIT |
 | [pixel-stack-skill](entries/3d-motion/nativejie-pixel-stack-skill.md) ⚑ | 23 | 2 | 週次 | 6 | 2026-12-15 | 2026-12-25 | 2026-12-30 | MIT |
 | [BrickFlow](entries/3d-motion/kulits-brickflow.md) ⚑ | 22 | 5 | 停滞 | 0 | 2026-11-16 | 2026-12-23 | 2026-12-30 | MIT |
@@ -10169,7 +10170,7 @@
 | [PolyPix64](entries/video-gen/ilyassyaf-polypix64.md) ⚑ | 6 | 1 | 毎日 | 100+ | 2026-12-12 | 2026-12-24 | 2026-12-30 | MIT |
 | [Scenepond CLI, Agent Skills & Progressive MCP](entries/video-gen/lingozhi-scenepond-mcp.md) ⚑ | 0 | 1 | 週次 | 14 | 2026-12-25 | 2026-12-26 | 2026-12-30 | MIT |
 
-### 言語モデル・自然言語処理（514）
+### 言語モデル・自然言語処理（515）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -10576,6 +10577,7 @@
 | [LLM architecture from scratch](entries/other/yeonwoosung-llm-architecture-from-scratch.md) ⚑ | 737 | 3 | 週次 | 6 | 2026-12-22 | 2026-12-28 | 2026-12-30 | BSD-3-Clause |
 | [HN Time Capsule](entries/other/karpathy-hn-time-capsule.md) ⚑ | 705 | 77 | 停滞 | 0 | 2025-12-10 | 2026-12-30 | 2026-12-30 | unknown |
 | [Cale Experimentation](entries/other/parkingsoman-cale_experimentation.md) ⚑ | 630 | 81 | 毎日 | 100+ | 2026-12-25 | 2026-12-28 | 2026-12-30 | MIT |
+| [Oathburn](entries/other/oathbreaker-ai-oathburn.md) ⚑ | 585 | 153 | 毎日 | 35 | 2026-12-30 | 2026-12-30 | 2026-12-30 | AGPL-3.0 |
 | [AI 通识课 · AI Essentials](entries/other/buynao-aipath.md) ⚑ | 553 | 64 | 停滞 | 0 | 2026-07-02 | 2026-12-11 | 2026-12-30 | unknown |
 | [WeChat Local Viewer](entries/other/ops120-wechat-local-viewer.md) ⚑ | 437 | 197 | 月次 | 0 | 2026-10-15 | 2026-12-25 | 2026-12-30 | MIT |
 | [Garlic LLM](entries/other/leonardo-alegria-garlic-llm.md) ⚑ | 418 | 57 | 毎日 | 61 | 2026-12-06 | 2026-12-16 | 2026-12-30 | GPL-3.0 |
@@ -10688,7 +10690,7 @@
 | [H3LiveChat](entries/video-gen/dragonsn-h3livechat.md) ⚑ | 1 | 0 | 週次 | 15 | 2026-12-21 | 2026-12-21 | 2026-12-30 | Apache-2.0 |
 | [VideoTurn](entries/video-gen/yoya9933-autovideos.md) ⚑ | 1 | 0 | 週次 | 7 | 2026-12-14 | 2026-12-22 | 2026-12-30 | unknown |
 
-### 音声認識・合成・音響（506）
+### 音声認識・合成・音響（507）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -11039,6 +11041,7 @@
 | [free-voice-clone](entries/tts-audio/0xsojalsec-free-voice-clone.md) ⚑ | 666 | 97 | 停滞 | 0 | 2026-04-09 | 2026-12-16 | 2026-12-30 | unknown |
 | [Phonon (ptts)](entries/tts-audio/gradium-ai-xn-ptts.md) ⚑ | 659 | 87 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-30 | Apache-2.0 |
 | [Signalsmith Stretch](entries/tts-audio/signalsmith-audio-signalsmith-stretch.md) | 624 | 75 | 停滞 | 0 | 2026-10-22 | 2026-12-25 | 2026-12-30 | MIT |
+| [Stem Fission](entries/tts-audio/facebookresearch-stem-fission.md) ⚑ | 608 | 53 | 月次 | 3 | 2026-12-29 | 2026-12-30 | 2026-12-30 | MIT |
 | [Hojo-TTS-Light](entries/tts-audio/hojoai-hojo-tts-light.md) ⚑ | 582 | 9 | 月次 | 0 | 2026-11-05 | 2026-12-25 | 2026-12-30 | Apache-2.0 |
 | [Audiobook Creator](entries/tts-audio/prakharsr-audiobook-creator.md) ⚑ | 565 | 56 | 毎日 | 100+ | 2026-12-18 | 2026-12-25 | 2026-12-30 | unknown |
 | [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) ⚑ | 547 | 94 | 週次 | 13 | 2026-11-04 | 2026-11-10 | 2026-12-30 | MIT |
@@ -19620,9 +19623,9 @@
 - **[Local Multimodal LLM](links/link-asset/fab.com-local-multimodal-llm.md)** ⚑  free
   - Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。
 
-## モデル（973）
+## モデル（974）
 
-### モデル推論・配信（445）
+### モデル推論・配信（446）
 
 - **[Dust Research v1 9B GGUF](models/3d-motion/mradermacher-dust-research-v1-9b-gguf.md)** ⚑
   - SandflowのDust 9BをGGUF形式に量子化した配布物。元モデルは画像または文章からSand3DのPythonプログラムを生成する。生成したプログラムを実行して3D形状を作成し、コードの数値や部品を編集できると作者は説明している。元モデルの対象は工業製品のような形状、植物・岩・地形、CAD部品で、動物や人物は
@@ -19732,6 +19735,8 @@
   - MiniMax-H3-Imageの画像生成用DiTを量子化したモデルを配布。モデルカードは、DiffusersのDiffusionPipeline.from_pretrainedを使う生成例を掲載している。
 - **[PaperAvocado-9B-GGUF](models/image-gen/mradermacher-paperavocado-9b-gguf.md)**
   - PaperAvocado-9BのGGUF量子化ファイルを配布。上流論文は、手法説明から編集可能な学術図のSVGを生成するモデルとして説明している。
+- **[Qwen-Image-2.1 Text Encoder (Heretic) — GGUF · FP8 · bf16](models/image-gen/pottokao-qwen-image-2.1-text-encoder-heretic-gguf.md)** ⚑
+  - Qwen-Image-2.1のテキストエンコーダー差し替え用モデル。作者は拒否動作を抑える目的でHeretic directional ablationを適用したと説明している。GGUF版はComfyUI-GGUFと追加ノードを使う構成で利用でき、Q4_K_M、Q6_K、Q8_0を収録。
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
 - **[ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md)** ⚑
@@ -21389,7 +21394,7 @@
 - **[Roblox MPEG Diffusion](models/video-gen/roblox-mpeg-diffusion.md)** ⚑
   - 高解像度の被写体領域と低解像度の背景領域を組み合わせて動画を生成する、Wan2.1ベースのmixed-resolution方式。モデルカードには14B版（704×1280）と1.3B版（480×832）の重みが掲載されている。これは配布元の説明であり、生成品質を独立に実測した結果ではない。
 
-### 画像生成・編集（111）
+### 画像生成・編集（112）
 
 - **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
   - 単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。
@@ -21553,6 +21558,8 @@
   - 公式モデルカードでは、テキストからの画像生成、画像編集、透明背景を含むRGBA画像生成に対応すると説明されている。また、最大10枚の参照画像を使う編集や、円・注釈・マスクによる局所編集も記載されている。これらは提供元の説明であり、独立評価としては扱わない。
 - **[Qwen-Image-2.1 360° Panorama Outpaint LoRA v0.1](models/image-gen/nomadoor-qwen-image-2.1-360-panorama-outpaint-lora.md)** ⚑
   - 配布者の説明では、Qwen-Image-2.1用の画像編集LoRA。2:1の正距円筒図法（ERP）キャンバスに配置した写真をもとに、緑色の領域を補完して360°パノラマを作り、左右の端がつながる出力を目指す。配布者のテストでは、ベースモデル単体でも緑色領域は補完でき、このLoRAの主な効果は左右の継ぎ目をより自然につな
+- **[Qwen-Image-2.1 Text Encoder (Heretic) — GGUF · FP8 · bf16](models/image-gen/pottokao-qwen-image-2.1-text-encoder-heretic-gguf.md)** ⚑
+  - Qwen-Image-2.1のテキストエンコーダー差し替え用モデル。作者は拒否動作を抑える目的でHeretic directional ablationを適用したと説明している。GGUF版はComfyUI-GGUFと追加ノードを使う構成で利用でき、Q4_K_M、Q6_K、Q8_0を収録。
 - **[Qwen-Image-Edit-2511](models/image-gen/qwen-qwen-image-edit-2511.md)** ⚑
   - 画像を入力し、テキスト指示に沿って編集した画像を生成するモデル。公式モデルカードは、人物の特徴の維持、複数人物画像の融合、LoRA効果の統合、工業デザインや幾何学的な補助線生成などを強化点として説明している。これらは提供者の説明であり、独立した実機評価ではない。
 - **[RMBG-3.0-Comfy](models/image-gen/briaai-rmbg-3.0-comfy.md)** ⚑
@@ -23479,9 +23486,9 @@
 - **[Chroma1-HD](models/image-gen/lodestones-chroma1-hd.md)** ⚑
   - テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。
 
-## 記事（4152）
+## 記事（4162）
 
-### 用途未判定（1021）
+### 用途未判定（1025）
 
 - **[10 years: From a landmark paper to one million AI eye screenings](articles/2026-12-11-author-10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings.md)** ⚑
 - **[11月23日 ドル円・ユーロドル・ゴールドの見通しとEA稼働時の相場材料](articles/2026-11-23-author-11-23-ea.md)** ⚑
@@ -23529,6 +23536,7 @@
 - **[AIによる計算量研究の進展と暗号への影響を検討する](articles/2026-11-26-nft_chen-ai.md)** ⚑  NFT_Chen
 - **[AIに引用されるための媒体選びと自社情報の整備](articles/2026-11-26-tetumemo-ai.md)** ⚑  tetumemo
 - **[AIに聞けば済む時代に、売れる電子書籍の条件](articles/2026-12-18-author-ai-a6905d75cc369ef1.md)** ⚑
+- **[AIへの指示を判断基準・成功条件・検証方針で設計する](articles/2026-12-30-masahirochaen-ai.md)** ⚑  masahirochaen
 - **[AIへの指示を手順書にする｜Kurage AI Mail の手順書](articles/2026-12-07-author-ai-kurage-ai-mail.md)** ⚑
 - **[AIを使った攻撃が中国の決済事業者50社超に及んだとの報道](articles/2026-12-27-author-ai-50.md)** ⚑
 - **[AIキャラクター制作でポーズ・服装・人物参考を組み合わせる素材ワーク台](articles/2026-11-26-awe0_io-ai.md)** ⚑  awe0_io
@@ -24396,6 +24404,7 @@
 - **[小豆上手指南：我押它会成为国内最火的个人 AI 助理](articles/2026-11-25-author-ai.md)** ⚑
 - **[小鳥遊ねむさんの作例から分かる、Museの「スペース」で作ると便利なものの選び方](articles/2026-11-08-author-muse.md)** ⚑
 - **[山桜削り出しとfinalの技術支援を紹介する有線イヤホン「AIP2」開発記事](articles/2026-12-15-author-final-aip2.md)** ⚑
+- **[巨大ロボの砲撃を重く見せる反動演出の検討ポイント](articles/2026-12-30-nagi_aiwatch-fbfe1599.md)** ⚑  nagi_aiwatch
 - **[希平のX投稿運用・コンテンツ検証メモ](articles/2026-11-22-author-x.md)** ⚑
 - **[店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査](articles/2026-10-27-author-ai-65.2-spinno.md)** ⚑
 - **[微信短剧发布审核新规：单集不足1分钟不过审，AI剧需提交制作证明](articles/2026-11-21-author-1-ai.md)** ⚑
@@ -24483,6 +24492,8 @@
 - **[複数端末の投稿運用で通信障害に備えるネットワーク構成](articles/2026-12-29-kof97ai-d2a277d8.md)** ⚑  KOF97AI
 - **[見積管理システムを2日で作る｜見積から出荷まで「いま誰待ちか」が分かる Kurage Order Desk、AIがメールから記録](articles/2026-12-03-author-2-kurage-order-desk-ai.md)** ⚑
 - **[記事とSkillsを悩み別に探す「AI活用ナビ」](articles/2026-12-30-tetumemo-skills-ai.md)** ⚑  tetumemo
+- **[記事とSkillsを悩み別に探す「AI活用ナビ」の紹介](articles/2026-12-30-tetumemo-skills-ai-f3ecb2706b1386b3.md)** ⚑  tetumemo
+- **[記事を漫画と解説アニメにする制作フローの紹介](articles/2026-12-30-tetumemo-749b0186.md)** ⚑  tetumemo
 - **[設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）](articles/2026-12-08-author-qr-kurage.md)** ⚑
 - **[認知負荷の減らし方 ～開発にも日常業務にも活かせるノウハウ～](articles/2026-11-18-author-7463dd39.md)** ⚑
 - **[請負と準委任の違い・SES契約・ベンダーロックイン｜システム外注の疑問Q&Aの作り方](articles/2026-12-22-author-ses-q-a.md)** ⚑
@@ -24505,7 +24516,7 @@
 - **[연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道](articles/2026-12-26-author-c13d3fa1-94b2a17cda.md)** ⚑
 - **[Tesla Confirms $5 Cybercab Rides Across Its Miami Service Area](articles/2026-12-10-author-tesla-confirms-5-cybercab-rides-across-its-miami-service-area.md)** ⚑
 
-### AIエージェント（512）
+### AIエージェント（515）
 
 - **[AIエージェントを使った3Dアクションゲームの必殺技制作記録](articles/2026-12-28-author-ai-3d.md)** ⚑
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
@@ -24550,6 +24561,7 @@
 - **[AIエージェント間のタスク預託・決済とAPI利用を検討する](articles/2026-12-30-yueya_eth-ai-api.md)** ⚑  yueya_eth
 - **[AIマニアックス：OpenAI・Microsoft・NVIDIA・Notionの「Interoperable Context」公開書簡を解説](articles/2026-12-09-author-ai-openai-microsoft-nvidia-notion-interoperable-context.md)** ⚑
 - **[AI時代の最低限セキュリティ](articles/2026-12-11-author-ai-574e333f57d8a3cd.md)** ⚑
+- **[AI活用で押さえたいトークン、文脈長、RAG、エージェントの基礎](articles/2026-12-30-04sakshii-ai-rag.md)** ⚑  04Sakshii
 - **[AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった](articles/2026-12-26-author-ai-42-ide-cli-ade.md)**
 - **[AI駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す──サンタさん、そのおもちゃ本当に欲しかったものですか？](articles/2026-12-25-author-ai-53160d16193cfa61.md)** ⚑
 - **[AMD and Unsloth Bring NPU Support to 100+ Agentic AI Applications](articles/2026-11-19-author-amd-and-unsloth-bring-npu-support-to-100-agentic-ai-applications.md)** ⚑
@@ -24810,6 +24822,7 @@
 - **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](articles/2026-12-23-author-neutrino-2-frontier-26b-reasoning-in-4.8-gb.md)** ⚑
 - **[Nous Research partners with Microsoft to bring Hermes Agent to the enterprise](articles/2026-11-18-author-nous-research-partners-with-microsoft-to-bring-hermes-agent-to-the-enterprise.md)** ⚑
 - **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](articles/2026-12-08-author-oscp-ordered-state-change-prediction-for-reinforcement-learning-of-agents.md)** ⚑
+- **[Obsidianのノートを複数のAIエージェントで共有する活用案](articles/2026-11-26-tetumemo-obsidian-ai.md)** ⚑  tetumemo
 - **[Omni-Agent: Harnessing Agents for Any Modality](articles/2026-12-21-author-omni-agent-harnessing-agents-for-any-modality.md)**
 - **[Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent](articles/2026-11-12-author-only-as-safe-as-the-weakest-agent-a-break-that-appears-only-when-the-system-is-m-a9dc2e0dbf2f6419.md)**
 - **[Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent](articles/2026-11-12-author-only-as-safe-as-the-weakest-agent-a-break-that-appears-only-when-the-system-is-m.md)** ⚑
@@ -24880,6 +24893,7 @@
 - **[Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](articles/2026-12-08-author-twin-in-the-loop-digital-twins-as-persistent-shared-state-for-multi-agent-video.md)** ⚑
 - **[Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](articles/2026-12-14-author-uni-stereox-metric-point-clouds-as-shared-state-for-robot-use-agents.md)** ⚑
 - **[UniCredit、ElevenLabs AIエージェントで銀行アプリ内の音声・チャット対応](articles/2026-12-11-author-unicredit-elevenlabs-ai.md)** ⚑
+- **[Unsloth Dynamic 3.5 GGUFs：Qwen4-35B-A3Bの量子化とベンチマーク](articles/2026-12-28-author-unsloth-dynamic-3.5-ggufs-qwen4-35b-a3b.md)**
 - **[VS Code: four MCP and agent flaws let a hostile server run code](articles/2026-11-12-author-vs-code-four-mcp-and-agent-flaws-let-a-hostile-server-run-code.md)** ⚑
 - **[VaultBags「After Hours」アップデートの機能紹介](articles/2026-12-22-author-vaultbags-after-hours.md)** ⚑
 - **[Vercel AI GatewayでMuse Ember 1.1を利用する公式告知](articles/2026-12-08-author-vercel-ai-gateway-muse-ember-1.1.md)** ⚑
@@ -25020,7 +25034,7 @@
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
 - **[WorldMax: Agentic Long Video Generation from a Code World](articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md)**
 
-### 言語モデル・自然言語処理（393）
+### 言語モデル・自然言語処理（395）
 
 - **[Inhabitant: 空間制御と定量フィードバックによる長期人間・シーン相互作用エージェント](articles/2026-11-18-author-inhabitant.md)** ⚑
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
@@ -25218,6 +25232,7 @@
 - **[Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md)** ⚑
 - **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md)** ⚑
 - **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md)** ⚑
+- **[Qwen4-35B-A3B向けUnsloth Dynamic v3.5 GGUFのアブレーション検討](articles/2026-12-30-support_huihui-qwen4-35b-a3b-unsloth-dynamic-v3.5-gguf.md)** ⚑  support_huihui
 - **[Qwen4-35b: enable_thinking `false` is honestly underrated](articles/2026-12-11-author-qwen4-35b-enable_thinking-false-is-honestly-underrated.md)** ⚑
 - **[Qwen4-Max now available on AI Gateway](articles/2026-11-15-author-qwen4-max-now-available-on-ai-gateway.md)** ⚑
 - **[Qwen4-Max: Your New Teammate Has Arrived](articles/2026-11-16-author-qwen4-max-your-new-teammate-has-arrived-0bcef1caf0.md)** ⚑
@@ -25288,6 +25303,7 @@
 - **[Unbundling Multimodal Vision Encoding](articles/2026-11-12-author-unbundling-multimodal-vision-encoding.md)** ⚑
 - **[Understanding Positional Embeddings in Modern LLMs](articles/2026-11-15-author-understanding-positional-embeddings-in-modern-llms.md)** ⚑
 - **[Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](articles/2026-11-23-author-unlocking-the-power-of-loops-in-pretrained-llms-with-loop-residuals.md)**
+- **[Unsloth Dynamic 3.5 GGUFs：Qwen4-35B-A3Bの量子化とベンチマーク](articles/2026-12-28-author-unsloth-dynamic-3.5-ggufs-qwen4-35b-a3b.md)**
 - **[Unsloth says it can train Qwen4 adapters on roughly 1-bit GGUF files](articles/2026-12-08-author-unsloth-says-it-can-train-qwen4-adapters-on-roughly-1-bit-gguf-files.md)** ⚑
 - **[Unslothで独自のDecision Modelを学習するガイド](articles/2026-10-07-author-unsloth-decision-model.md)** ⚑
 - **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
@@ -25416,7 +25432,7 @@
 - **[WavJourney：LLMで構成するストーリー音声生成の研究デモページ](articles/2023-07-26-author-wavjourney-llm.md)**
 - **[生成AI研究室(127) MiniMax H3の条件づけをQwen3.5-9Bで置き換えるComfyUIノード](articles/2026-11-26-author-ai-127-minimax-h3-qwen3.5-9b-comfyui.md)** ⚑
 
-### 3D・モーション（389）
+### 3D・モーション（391）
 
 - **[3D用の参考キャラ画像を仕上げた5工程の記録](articles/2026-12-21-author-3d-5.md)** ⚑
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
@@ -25753,6 +25769,7 @@
 - **[WebSfM: photogrammetry in a browser tab](articles/2026-12-18-author-websfm-photogrammetry-in-a-browser-tab.md)**
 - **[Windowsアプリ「SAM3D-HMR」：SAM 3D Bodyで画像からポーズ付き人体を作り、Blender・C4D・Dazへ送る](articles/2026-12-18-author-windows-sam3d-hmr-sam-3d-body-blender-c4d-daz.md)** ⚑
 - **[WorldAtlas: World Generation toward World Intelligence の統一ベンチマーク](articles/2026-12-17-author-worldatlas-world-generation-toward-world-intelligence.md)** ⚑
+- **[WorldClaw 2.0の対話型3D環境生成をゲーム・ロボットシミュレーションに検討する](articles/2026-12-30-samsom32450-worldclaw-2.0-3d.md)** ⚑  samsom32450
 - **[WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence-910aae2237d99053.md)** ⚑
 - **[WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md)** ⚑
 - **[WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](articles/2026-12-09-author-worldscape-3.0-reality-grounded-agentic-world-models-for-open-ended-interaction.md)** ⚑
@@ -25776,6 +25793,7 @@
 - **[反復型Transformerによる長い推論と大規模コード改修への応用](articles/2026-12-30-ownyourcompute-transformer.md)** ⚑  OwnYourCompute
 - **[只花 4.55 CU！我用 Blender + Colab G4 MiniMax-H3 做出超写实《纽约城市全貌》大片（附全链路工作流）](articles/2026-11-23-author-4.55-cu-blender-colab-g4-minimax-h3.md)** ⚑
 - **[国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ](articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md)** ⚑
+- **[場面ごとの指示で3D空間音響を生成する制作案](articles/2026-12-30-tetumemo-3d.md)** ⚑  tetumemo
 - **[字节Seed3D 3.0上线：AI 3D生成再提速 “直接上岗”仍差临门一脚](articles/2026-12-15-author-seed3d-3.0-ai-3d.md)** ⚑
 - **[実景スキャン素材をゲーム・短編映像の背景制作に活用する案](articles/2026-12-30-noahduck283-7945c851.md)** ⚑  noahduck283
 - **[対話的な3Dトポロジー最適化アプリの検討](articles/2026-11-26-tokufxug-3d.md)** ⚑  tokufxug
@@ -26711,7 +26729,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 評価・ベンチマーク（219）
+### 評価・ベンチマーク（220）
 
 - **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](articles/2026-11-06-author-boxbox-recursive-harness-self-improvement-for-long-running-performance-optimizat.md)**
 - **[3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク](articles/2026-11-18-author-3d-gamedev-arena-3d.md)**
@@ -26801,6 +26819,7 @@
 - **[ThinkingCap: Qwen4-35B-A3B — 出力トークンを最大47%、平均29%削減したという評価](articles/2026-12-09-author-thinkingcap-qwen4-35b-a3b-47-29.md)** ⚑
 - **[TinkerBench-AA：AIエージェントによる小型モデル微調整の評価](articles/2026-12-18-author-tinkerbench-aa-ai.md)** ⚑
 - **[TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks](articles/2026-12-18-author-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks.md)** ⚑
+- **[Unsloth Dynamic 3.5 GGUFs：Qwen4-35B-A3Bの量子化とベンチマーク](articles/2026-12-28-author-unsloth-dynamic-3.5-ggufs-qwen4-35b-a3b.md)**
 - **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
 - **[We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.](articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md)** ⚑
 - **[WeLM-Image: A Unified Image Generation Model towards Visual Intelligence](articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md)** ⚑
@@ -26933,7 +26952,7 @@
 - **[PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md)** ⚑
 - **[生成AI研究室(186) tela v0.5.20——RTX 20番台対応、ControlNet-Union v2、潜在2段拡大と第三者ベンチマーク](articles/2026-12-15-author-ai-186-tela-v0.5.20-rtx-20-controlnet-union-v2-2.md)** ⚑
 
-### モデル推論・配信（217）
+### モデル推論・配信（219）
 
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
 - **[16GBのGPUで一番賢いローカルLLMはどれか——Hugging Face Local LLM LeaderboardをVRAM別に整理](articles/2026-12-24-author-16gb-gpu-llm-hugging-face-local-llm-leaderboard-vram.md)** ⚑
@@ -27037,6 +27056,7 @@
 - **[Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md)** ⚑
 - **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md)** ⚑
 - **[Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md)** ⚑
+- **[Qwen4-35B-A3B向けUnsloth Dynamic v3.5 GGUFのアブレーション検討](articles/2026-12-30-support_huihui-qwen4-35b-a3b-unsloth-dynamic-v3.5-gguf.md)** ⚑  support_huihui
 - **[RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較](articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md)** ⚑
 - **[Radeon 780M／890M向けAMD Loomプログラムの作成と性能比較](articles/2026-12-15-author-radeon-780m-890m-amd-loom.md)** ⚑
 - **[Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md)** ⚑
@@ -27057,6 +27077,7 @@
 - **[Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](articles/2026-12-10-author-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous.md)** ⚑
 - **[TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks](articles/2026-05-16-author-triaxialkv-toward-extreme-low-precision-kv-cache-quantization-for-agentic-infere.md)** ⚑
 - **[Ultralytics YOLO26とSAHIによるスライス推論ガイド](articles/2023-11-12-author-ultralytics-yolo26-sahi.md)** ⚑
+- **[Unsloth Dynamic 3.5 GGUFs：Qwen4-35B-A3Bの量子化とベンチマーク](articles/2026-12-28-author-unsloth-dynamic-3.5-ggufs-qwen4-35b-a3b.md)**
 - **[Unsloth says it can train Qwen4 adapters on roughly 1-bit GGUF files](articles/2026-12-08-author-unsloth-says-it-can-train-qwen4-adapters-on-roughly-1-bit-gguf-files.md)** ⚑
 - **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
 - **[UnslothのQwen4ファインチューニングガイド](articles/2026-12-04-author-unsloth-qwen4.md)** ⚑
@@ -27153,7 +27174,7 @@
 - **[生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6](articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md)** ⚑
 - **[生成AI研究室(215): tela v0.5.23のSpectral TracingとMiniMax-H3-Singularity INT4/NVFP4](articles/2026-12-18-author-ai-215-tela-v0.5.23-spectral-tracing-minimax-h3-singularity-int4-nvfp4.md)** ⚑
 
-### モデル学習・調整（216）
+### モデル学習・調整（217）
 
 - **[DreamFusion: Text-to-3D using 2D Diffusion](articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md)** ⚑
 - **[FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](articles/2026-12-09-author-form-hoi-a-large-scale-4d-dataset-and-markerless-pipeline-for-human-object-inter.md)** ⚑
@@ -27164,6 +27185,7 @@
 - **[A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model](articles/2026-12-10-author-a-bag-of-tricks-for-training-a-frontier-llm-based-1b-asr-model.md)**
 - **[A harmonised multiscale dataset of human and Earth systems across political jurisdictions](articles/2026-12-23-author-a-harmonised-multiscale-dataset-of-human-and-earth-systems-across-political-juri.md)**
 - **[AIの「学習オフ」だけでは防げない情報流出　法人向け生成AIサービスで不正アクセス](articles/2026-12-22-author-ai-ai-04fc7e85c5af6c78.md)** ⚑
+- **[AI活用で押さえたいトークン、文脈長、RAG、エージェントの基礎](articles/2026-12-30-04sakshii-ai-rag.md)** ⚑  04Sakshii
 - **[AI規制・Anthropicのロビー活動をめぐる投稿](articles/2026-12-20-author-ai-anthropic.md)** ⚑
 - **[Adaption LabsのAIクレジットをモデル利用・学習に活用する案内](articles/2026-12-30-mxs1518662-adaption-labs-ai.md)** ⚑  MXS1518662
 - **[Adaptive Entropy-Sparing for Efficient Reasoning](articles/2026-11-09-author-adaptive-entropy-sparing-for-efficient-reasoning.md)**
@@ -27572,6 +27594,197 @@
 - **[Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片](articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md)** ⚑
 - **[用国产AI破解了GPT-6.3 Astra 9种神级玩法，一口气全公开](articles/2026-12-26-author-ai-gpt-6.3-astra-9.md)** ⚑
 
+### 音声認識・合成・音響（188）
+
+- **[CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction](articles/2026-11-11-author-cfgcomposer-compositional-audio-text-to-motion-generation-via-copula-score-corre.md)**
+- **[Gemini Notebookの漫画を絵コンテにしてBlenderで3Dアニメ化する制作例](articles/2026-12-13-author-gemini-notebook-blender-3d.md)** ⚑
+- **[A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model](articles/2026-12-10-author-a-bag-of-tricks-for-training-a-frontier-llm-based-1b-asr-model.md)**
+- **[A new AI translation system for headphones clones multiple voices simultaneously](articles/2025-05-09-author-a-new-ai-translation-system-for-headphones-clones-multiple-voices-simultaneously.md)** ⚑
+- **[AI text-to-speech programs could one day unlearn](articles/2025-07-15-author-ai-text-to-speech-programs-could-one-day-unlearn.md)**
+- **[AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md)** ⚑
+- **[AIモデル・音声サービスの無料枠を試用する際の確認点](articles/2026-12-30-xinbeok-ai.md)** ⚑  xinbeok
+- **[AI専用APIを分類・音声処理に使い分ける検討](articles/2026-12-29-oldpann-ai-api.md)** ⚑  OLDPANN
+- **[AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず](articles/2026-12-21-author-ai-notta.md)** ⚑
+- **[AI生成動画『熱病の忍者』制作の舞台裏：制作者インタビュー](articles/2026-05-22-author-ai-9f2dcc4615.md)** ⚑
+- **[API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0-c28231050f8207b2.md)** ⚑
+- **[ATLAS: Agentic ASR Tuning for Research Labor Scaling](articles/2026-12-10-author-atlas-agentic-asr-tuning-for-research-labor-scaling.md)**
+- **[Alexa will soon be able to read the news just like a professional](articles/2018-11-20-author-alexa-will-soon-be-able-to-read-the-news-just-like-a-professional.md)** ⚑
+- **[Announcing Cohere Transcribe 2 and Transcribe 2 Nano](articles/2026-12-07-author-announcing-cohere-transcribe-2-and-transcribe-2-nano.md)** ⚑
+- **[Art of the Cut: Editing Barry Jenkins’ “The Underground Railroad”](articles/2021-06-24-author-art-of-the-cut-editing-barry-jenkins-the-underground-railroad.md)** ⚑
+- **[Audio to MIDI with Velocity: Meet Audio-to-MIDI 2](articles/2026-12-11-author-audio-to-midi-with-velocity-meet-audio-to-midi-2.md)** ⚑
+- **[AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining](articles/2023-08-10-author-audioldm-2-learning-holistic-audio-generation-with-self-supervised-pretraining.md)** ⚑
+- **[Bernat Vadellによる音声エージェント構築の実践メモ](articles/2026-11-06-author-bernat-vadell.md)**
+- **[Best free speech-to-text APIs and open-source engines (2026)](articles/2026-11-18-author-best-free-speech-to-text-apis-and-open-source-engines-2026.md)** ⚑
+- **[CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた](articles/2026-12-15-author-cpu-ai-kanaria-v1.0-parakeet.md)**
+- **[CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing](articles/2026-12-22-author-crows-a-multilingual-speech-corpus-and-a-curation-framework-for-adversarially-in.md)** ⚑
+- **[CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性](articles/2026-12-23-author-cve-2026-158924-mitel-micollab-awv-318be09440.md)**
+- **[Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](articles/2026-12-18-author-capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service.md)**
+- **[ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に](articles/2026-12-24-author-chatgpt-codex-ai-bgm.md)** ⚑
+- **[Claude Codeをスマホから音声入力で使う｜メーラー内に「AIに頼む」画面を作った Kurage AI Mail](articles/2026-12-07-author-claude-code-ai-kurage-ai-mail.md)** ⚑
+- **[Claude Desktop Quick Writeの使い方](articles/2026-12-17-author-claude-desktop-quick-write.md)**
+- **[Cohere Transcribe 2の公開と音声認識ベンチマークを紹介する記事](articles/2026-12-07-author-cohere-transcribe-2-867b20b23fc7fc25.md)** ⚑
+- **[Cohere Transcribe 2を使ったライブ文字起こしWebアプリ](articles/2026-12-07-author-cohere-transcribe-2-web.md)** ⚑
+- **[Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md)** ⚑
+- **[DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化](articles/2026-12-17-author-dena-tts-irodori-tts-7.4.md)**
+- **[Deep Learning for Siri’s Voice: On-device Deep Mixture Density Networks for Hybrid Unit Selection Synthesis](articles/2017-08-06-author-deep-learning-for-siri-s-voice-on-device-deep-mixture-density-networks-for-hybri.md)** ⚑
+- **[DeepSeek API に音声と検索、1時間の文字起こしは約12セント](articles/2026-11-14-author-deepseek-api-1-12.md)** ⚑
+- **[DeepSeek opens its full app toolkit to developers through its API](articles/2026-11-13-author-deepseek-opens-its-full-app-toolkit-to-developers-through-its-api.md)**
+- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device-87a65869a6235791.md)** ⚑
+- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device.md)** ⚑
+- **[Edit Descript projects inside ChatGPT](articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md)**
+- **[ElevenAI: Building for the hybrid workforce](articles/2026-12-09-author-elevenai-building-for-the-hybrid-workforce.md)** ⚑
+- **[ElevenLabsの吹き替えは無料でどこまで？日本語動画→英語を実測](articles/2026-11-15-author-elevenlabs.md)** ⚑
+- **[EmbeddingGemma 2を使ったオンデバイス英語文字起こし](articles/2026-10-12-shahir-embeddinggemma-2.md)** ⚑  Shahir
+- **[Fable 5.2 从建模到 FPS 游戏完整教程](articles/2026-11-11-author-fable-5.2-fps.md)** ⚑
+- **[Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent](articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md)** ⚑
+- **[Fock Ball — Claude Codeで構築した架空スポーツリーグ](articles/2026-11-17-u-mitchthunder-fock-ball-claude-code.md)**  u/MitchThunder
+- **[GPU不要！SLM・BERTによる音声対話向け高速ターン検出モデル](articles/2026-09-30-author-gpu-slm-bert.md)** ⚑
+- **[Google Flow Music の Lyria 4 紹介](articles/2026-12-15-author-google-flow-music-lyria-4.md)** ⚑
+- **[Googleの音声文字起こしモデル Gemini Transcribe 1 / Gemini Transcribe Live 1 の紹介](articles/2026-12-14-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)** ⚑
+- **[Googleの音声文字起こしモデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」の発表と利用方法](articles/2026-12-11-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)**
+- **[Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md)** ⚑  swiftalwyn13
+- **[Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](articles/2026-11-20-author-granary-v2-scalable-multilingual-speech-data-curation-for-predictable-and-contro.md)** ⚑
+- **[Gyrophone: Recognizing Speech from Gyroscope Signals](articles/2014-07-25-author-gyrophone-recognizing-speech-from-gyroscope-signals.md)** ⚑
+- **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
+- **[How to make a short film with an AI agent in 7 steps, using Muse Video 2.0 on Higgsfield](articles/2026-12-16-author-how-to-make-a-short-film-with-an-ai-agent-in-7-steps-using-muse-video-2.0-on-hig.md)** ⚑
+- **[Ignite 2026: Microsoft AI Announces 7 New Models](articles/2026-11-17-author-ignite-2026-microsoft-ai-announces-7-new-models.md)**
+- **[India launches indigenous Chariot-1 Foundation Models](articles/2026-11-26-author-india-launches-indigenous-chariot-1-foundation-models.md)** ⚑
+- **[IndiaAI-backed Chariot launches speech AI model that understands context across 12 languages](articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md)** ⚑
+- **[Introducing Audio Effects in ElevenCreative](articles/2026-12-07-author-introducing-audio-effects-in-elevencreative.md)** ⚑
+- **[Introducing Familiar-1: Converting text LLMs to duplex models without compromising intelligence](articles/2026-12-08-author-introducing-familiar-1-converting-text-llms-to-duplex-models-without-compromisin.md)** ⚑
+- **[Irodori-TTS v4.1-Smallで声を設計・固定する手順とWindows実測記録](articles/2026-11-17-author-irodori-tts-v4.1-small-windows.md)** ⚑
+- **[Irodori-TTS v5のDeNA PDD 4-step版をRTX 5060 Tiで試した記録と蒸留手法の解説](articles/2026-12-18-author-irodori-tts-v5-dena-pdd-4-step-rtx-5060-ti.md)** ⚑
+- **[Krisp Voice Isolation APIの紹介とベンチマーク手順](articles/2026-12-19-author-krisp-voice-isolation-api.md)** ⚑
+- **[LiquidCodec: High-Fidelity Audio Tokenization Optimized for Speed](articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md)**
+- **[MAGI-2の公開ウェイト、商用ライセンスと実行要件](articles/2026-12-28-author-magi-2.md)** ⚑
+- **[MAS and Future of Finance Institute Set Out Initiatives in Support of National AI Missions for Financial Services](articles/2026-11-18-author-mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-a.md)**
+- **[MOSS-TTSの音声合成APIを試すための登録情報](articles/2026-12-29-mingzi206-moss-tts-api.md)** ⚑  mingzi206
+- **[Magenta RealTime 3: A Full-Duplex Live Accompaniment Model](articles/2026-12-08-author-magenta-realtime-3-a-full-duplex-live-accompaniment-model.md)**
+- **[Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models](articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md)** ⚑
+- **[Mistral launches Voxtral 3.1 transcription and voice models](articles/2026-12-21-author-mistral-launches-voxtral-3.1-transcription-and-voice-models.md)** ⚑
+- **[Mitel MiCollab コマンドインジェクション脆弱性アドバイザリ MISA-2026-0006](articles/2026-07-22-author-mitel-micollab-misa-2026-0006.md)** ⚑
+- **[Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network](articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md)** ⚑
+- **[NDLOCR-Lite ver.2.0.0の機能と手書き・表OCRの評価](articles/2026-11-25-author-ndlocr-lite-ver.2.0.0-ocr.md)**
+- **[NeuDecide: A tiny decision model that turns speech into actions](articles/2026-10-08-author-neudecide-a-tiny-decision-model-that-turns-speech-into-actions.md)** ⚑
+- **[NotebookLMのAudio Overviewをクイズ番組形式にする手順](articles/2026-12-27-author-notebooklm-audio-overview.md)** ⚑
+- **[On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery](articles/2026-11-10-author-on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery.md)**
+- **[OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby](articles/2026-11-20-author-openai-brings-gpt-live-1.1-to-api-with-cheaper-standby.md)**
+- **[Podcast: AI finds its voice](articles/2021-04-28-author-podcast-ai-finds-its-voice.md)** ⚑
+- **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](articles/2026-12-10-author-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to.md)** ⚑
+- **[Qwen-Audio-3.1-Captioner Technical Report](articles/2026-12-09-author-qwen-audio-3.1-captioner-technical-report.md)** ⚑
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation-a6e85ac5d8.md)**
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation.md)**
+- **[Qwen4 35B A3B Voice-Chat（音声チャット実験）](articles/2026-12-08-author-qwen4-35b-a3b-voice-chat.md)** ⚑
+- **[Researchers hijack Hugging Face account for popular Kokoro AI model](articles/2026-11-17-author-researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model.md)**
+- **[Running Cohere Transcribe 2.0 at 137× on a Laptop NPU, 115× on Zen 5, and 742× on an RTX 5090 (With Zero Word Loss)](articles/2026-12-08-author-running-cohere-transcribe-2.0-at-137-on-a-laptop-npu-115-on-zen-5-and-742-on-an.md)** ⚑
+- **[Running usable 30B and working 120B models on iOS—plus Kokoro TTS and Whisper STT over a local OpenAI-compatible API](articles/2026-11-16-author-running-usable-30b-and-working-120b-models-on-ios-plus-kokoro-tts-and-whisper-st.md)** ⚑
+- **[Runway Dev changelog: Muse Video 2で参照動画・音声に対応](articles/2026-12-21-author-runway-dev-changelog-muse-video-2.md)**
+- **[Salesforce SOV-Transcribe-1 ローンチ記事](articles/2026-11-12-author-salesforce-sov-transcribe-1.md)** ⚑
+- **[Shizuku-Duplex：自然な間合いで話す日本語 Full-Duplex モデル](articles/2026-11-08-author-shizuku-duplex-full-duplex.md)** ⚑
+- **[Shotcut「Subtitles > Speech To Text」](articles/2024-10-31-author-shotcut-subtitles-speech-to-text.md)** ⚑
+- **[Sound System Card](articles/2026-12-23-author-sound-system-card.md)** ⚑
+- **[Soungyun Park・Woojin Park『MUTE』制作と、短い動作指示で演技を組み立てる方法](articles/2026-12-11-author-soungyun-park-woojin-park-mute.md)** ⚑
+- **[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](articles/2026-12-08-author-speak-early-commit-late-an-anchor-producer-architecture-for-thinking-while-speak.md)**
+- **[Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning](articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md)** ⚑
+- **[Subtitle Edit: 翻訳音声が長くなる行の処理改善](articles/2026-12-27-author-subtitle-edit.md)** ⚑
+- **[Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)](articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md)** ⚑
+- **[Techmeme: Meta、Muse Realtime Voiceを開発者向けAPIで提供](articles/2026-12-17-author-techmeme-meta-muse-realtime-voice-api.md)** ⚑
+- **[Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す](articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md)** ⚑
+- **[Watch: 4 Ways 'The Babadook' Brilliantly Uses Classic Techniques to Create Suspense](articles/2018-06-18-author-watch-4-ways-the-babadook-brilliantly-uses-classic-techniques-to-create-suspense.md)** ⚑
+- **[Webアプリにすぐ組み込める小さな音声認識モデルを作りました！](articles/2026-12-21-author-web.md)** ⚑
+- **[Whisperを使った音声・動画の文字起こしと検索可能化](articles/2026-12-29-everydevai-whisper.md)** ⚑  EveryDevAi
+- **[Wispr Flow Canto-2 の辞書語彙を使った音声入力](articles/2026-11-24-author-wispr-flow-canto-2.md)** ⚑
+- **[Xing-Audio Technical Report](articles/2026-12-09-author-xing-audio-technical-report.md)** ⚑
+- **[open-cascadeとGemma-4-31B-Persona-Voiceによる音声会話構成と作者報告](articles/2026-12-11-author-open-cascade-gemma-4-31b-persona-voice.md)** ⚑
+- **[やり方がわからなくても目的を完遂できる、めちゃくちゃヤバいAIツール](articles/2026-12-19-author-ai.md)** ⚑
+- **[カスケード型音声対話で宿泊予約の電話応対デモを作る 〜投機的実行で待ち時間を減らす〜](articles/2026-10-20-author-49209eef.md)**
+- **[スマートフォン上で動く小型音声認識モデルの検討](articles/2026-12-29-stretchcloud-c102f6e3.md)** ⚑  stretchcloud
+- **[フランス政府のAI導入計画「Notre IA」6か月後の進捗と新施策](articles/2026-12-04-author-ai-notre-ia-6.md)** ⚑
+- **[メッセージアプリの音声データ保護と音声モデルの学習データを検討する](articles/2026-12-29-shmlkv-6abb0c0d.md)** ⚑  shmlkv
+- **[ローカルAIをデスクトップのアイコン3つから使う構成例：ComfyUI・Open WebUI・音声ツール](articles/2026-12-14-author-ai-3-comfyui-open-webui.md)** ⚑
+- **[ワイヤレスマイクのボタンを使った音声コーディング操作](articles/2026-12-29-stretchcloud-ced7ae6d.md)** ⚑  stretchcloud
+- **[人気音声合成AI「Kokoro」のHugging Face公開アカウントが乗っ取り可能な状態に](articles/2026-11-18-author-ai-kokoro-hugging-face.md)** ⚑
+- **[会議や動画の文字起こしに音声認識APIを検討する](articles/2026-12-29-tetumemo-api.md)** ⚑  tetumemo
+- **[充分利用 GPT Pro 订阅：让 6.3 Astra 来智能转写](articles/2026-12-26-author-gpt-pro-6.3-astra.md)** ⚑
+- **[動画配音や音声エージェント向けMOSS-TTSの利用検討](articles/2026-12-29-mingzi206-moss-tts.md)** ⚑  mingzi206
+- **[同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」の公開](articles/2026-12-22-author-llm-jp-moshi-v1.1.md)**
+- **[場面ごとの指示で3D空間音響を生成する制作案](articles/2026-12-30-tetumemo-3d.md)** ⚑  tetumemo
+- **[文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点](articles/2026-11-03-author-ai-haas-ja-v1.0.md)** ⚑
+- **[日本の音声AIスタートアップKotoba Technologies、イレブンラボに参画](articles/2026-11-17-author-ai-kotoba-technologies.md)** ⚑
+- **[無料枠を使った音声文字起こし・GPU処理・複数モデルの試作](articles/2026-12-30-wiwi_wangci-gpu.md)** ⚑  wiwi_wangci
+- **[生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録](articles/2026-12-13-author-ai-193-1tb-13-rtx-5060-ti-16gb-2-ram-64gb.md)** ⚑
+- **[生成AI研究室(201) tela v0.5.21——動画延長・音声生成・guidance・ComfyUI連携の手順](articles/2026-12-16-author-ai-201-tela-v0.5.21-guidance-comfyui.md)** ⚑
+- **[豆包工作 Seed 2.2 Preview 新增音频输入](articles/2026-12-14-author-seed-2.2-preview-4be390b7e139c10d.md)** ⚑
+- **[豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强](articles/2026-12-14-author-seed-2.2-preview.md)** ⚑
+- **[零度博客：MiniMax H3 の h3-ncnn-vulkan ローカル導入手順](articles/2026-12-03-author-minimax-h3-h3-ncnn-vulkan.md)** ⚑
+- **[音声モデルによる配音と話者を区別した録音の文字起こし](articles/2026-12-30-rongzhou798456-36caf6b9.md)** ⚑  RongZhou798456
+- **[音声対話モデルの選定で分/分単価だけを見ないためのTCO試算](articles/2026-11-20-author-tco.md)** ⚑
+- **[카카오 Kanana-2-o-1.3b 개발기: 온디바이스 옴니モーダルモデルの学習・推論最適化](articles/2026-12-11-author-kanana-2-o-1.3b.md)** ⚑
+- **[ＤＮホールディングス株式会社×ちょる子氏対談動画文字起こし（2026年12月25日公開）（3）](articles/2026-12-25-author-2026-12-25-3.md)** ⚑
+- **[8BitDo Microと音声入力でClaude Codeを操作する設定・運用例](articles/2026-12-24-author-8bitdo-micro-claude-code.md)**
+- **[FA-Bench: 強制アライメントとASRの単語・音素タイムスタンプ精度ベンチマーク](articles/2026-09-26-author-fa-bench-asr.md)**
+- **[Kotoba音声モデルの性能を「グッドアンサー」で比較した投稿](articles/2026-11-20-author-kotoba.md)** ⚑
+- **[RateAD: Supporting Audio Description Quality Control through Structured Review](articles/2026-11-16-author-ratead-supporting-audio-description-quality-control-through-structured-review.md)** ⚑
+- **[26,435 numbers: how small a neural voice can get](articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md)**
+- **[A 32MB Voice Model Points to a More Private AI Future](articles/2026-11-23-author-a-32mb-voice-model-points-to-a-more-private-ai-future.md)** ⚑
+- **[ACE Music V1 Flash：ループ型Transformerによるローカル歌入り音楽生成の解説](articles/2026-12-14-author-ace-music-v1-flash-transformer.md)** ⚑
+- **[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](articles/2026-12-18-author-arabic-asr-with-nvidia-nemotron-3.5-transcribe-why-the-prompt-language-matters.md)**
+- **[Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md)** ⚑
+- **[DeepSeek API：TTS・ASR公式ガイド](articles/2026-11-13-author-deepseek-api-tts-asr.md)** ⚑
+- **[DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](articles/2026-12-17-author-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode.md)**
+- **[Fish Audio Automatic Turn Detection Technical Report](articles/2026-12-14-author-fish-audio-automatic-turn-detection-technical-report.md)** ⚑
+- **[Gemini Notebook の Immersive Audio Overviews](articles/2026-12-16-author-gemini-notebook-immersive-audio-overviews.md)** ⚑
+- **[Gemini Transcribe 1 / Gemini Transcribe Live 1 公式紹介](articles/2026-12-10-author-gemini-transcribe-1-gemini-transcribe-live-1.md)** ⚑
+- **[Google AI StudioでGemini Liveに英語の誤りを会話中に直させる実演](articles/2026-12-24-author-google-ai-studio-gemini-live-3490909524.md)**
+- **[Interspeech 2026でDeNAの音声開発者が見た音声技術の最前線](articles/2026-11-17-author-interspeech-2026-dena.md)**
+- **[Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md)** ⚑
+- **[Introducing OhanTTS: Armenian Text-to-Speech](articles/2026-11-20-author-introducing-ohantts-armenian-text-to-speech.md)** ⚑
+- **[Introducing Realtime STT-1.5](articles/2026-12-17-author-introducing-realtime-stt-1.5.md)**
+- **[Irodori-TTS Fast-Decoder の RTX 5060 Ti・CPU 実測と導入時の注意](articles/2026-12-20-author-irodori-tts-fast-decoder-rtx-5060-ti-cpu.md)** ⚑
+- **[Irodori-TTS decoderの蒸留手順と評価](articles/2026-12-16-author-irodori-tts-decoder.md)**
+- **[Irodori-TTS v5 Technical Report](articles/2026-12-12-author-irodori-tts-v5-technical-report.md)**
+- **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
+- **[Memory Efficient Audio Synthesis with Decoupled Temporal Depth Diffusion Transformers](articles/2026-11-02-author-memory-efficient-audio-synthesis-with-decoupled-temporal-depth-diffusion-transfo.md)** ⚑
+- **[Meta has created a way to watermark AI-generated speech](articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md)** ⚑
+- **[Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md)** ⚑  @memuringo7544
+- **[Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md)** ⚑  @Eris_Create_Lab
+- **[Muse内Irodori音声ライブラリ制作事例](articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md)** ⚑  @memuringo7544
+- **[No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices](articles/2026-11-16-author-no-shot-text-to-speech-limitations-of-zero-shot-tts-and-its-evaluation-methods-i.md)**
+- **[Now you can chat with ChatGPT using your voice](articles/2023-09-25-author-now-you-can-chat-with-chatgpt-using-your-voice.md)** ⚑
+- **[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](articles/2026-12-16-author-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live.md)**
+- **[Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md)** ⚑
+- **[Qwen3-TTSの休眠ニューロンを増幅する手法](articles/2026-11-14-author-qwen3-tts.md)** ⚑
+- **[Sopro V2: private, fast, on-device text-to-speech](articles/2026-08-27-author-sopro-v2-private-fast-on-device-text-to-speech.md)** ⚑
+- **[TTS前に小型モデルで読み上げ用テキストを整える提案](articles/2026-11-11-author-tts.md)** ⚑
+- **[Tencent LIVoice-Simul-4B：日英中韓のストリーミング音声同時通訳を整理](articles/2026-12-16-author-tencent-livoice-simul-4b.md)** ⚑
+- **[The music industry’s new virtual reality: Behind the making of K-pop's chart-topping AI ballad](articles/2026-12-03-author-the-music-industry-s-new-virtual-reality-behind-the-making-of-k-pop-s-chart-topp.md)**
+- **[Voxtral 3.1 audio model family in Public Preview](articles/2026-12-21-author-voxtral-3.1-audio-model-family-in-public-preview.md)** ⚑
+- **[WavJourney：LLMで構成するストーリー音声生成の研究デモページ](articles/2023-07-26-author-wavjourney-llm.md)**
+- **[Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](articles/2026-12-19-author-web.md)** ⚑
+- **[Xiaomi MiMo API 按量计费与 V2.5 TTS 限时免费说明](articles/2026-11-18-author-xiaomi-mimo-api-v2.5-tts.md)** ⚑
+- **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
+- **[ZONOS3-Mini: 100M-Parameter TTS That Runs in a Browser](articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md)** ⚑
+- **[ZONOS3-Mini: Open-Source Real-Time Voice Cloning & Steerable TTS in 100M Active Parameters](articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md)** ⚑
+- **[ZONOS3-Small: Advanced TTS, ASR and Omni Model](articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md)** ⚑
+- **[ZONOS3-Smallの機能・評価・推論要件をまとめた解説](articles/2026-12-23-author-zonos3-small.md)** ⚑
+- **[v6.1 and v6.1-wild: crisper vocals and more control](articles/2026-12-14-author-v6.1-and-v6.1-wild-crisper-vocals-and-more-control.md)**
+- **[エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた](articles/2026-12-27-author-tts-m5stack-corep4x.md)** ⚑
+- **[サエラちゃん開発日記（12/13：2回目）— Irodori-TTS v5で音声応答を短縮した報告](articles/2026-12-13-author-12-13-2-irodori-tts-v5.md)** ⚑
+- **[劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応](articles/2026-12-16-author-irodori-tts-2-4-v5-small.md)** ⚑
+- **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
+- **[日本語TTSはこれ一択にしてる。Irodori-TTSの導入と使い方、色褪せない理由まで](articles/2026-11-19-author-tts-irodori-tts.md)** ⚑
+- **[日本語ナレーションを相談・手動で作る｜Irodori・Qwen・Gemini・ElevenLabs](articles/2026-09-15-author-irodori-qwen-gemini-elevenlabs.md)** ⚑
+- **[昆仑万维天工配音台：短剧译制与配音工作流](articles/2026-12-10-author-9c16439f.md)** ⚑
+- **[生成AI研究室(101) Irodori-TTS v4.1-SmallのVoice DesignとSpeaker Inversion](articles/2026-11-17-author-ai-101-irodori-tts-v4.1-small-voice-design-speaker-inversion.md)** ⚑
+- **[生成AI研究室(219)：Gradium Phonon小型TTSモデルの比較・仕組み・導入手順](articles/2026-12-17-author-ai-219-gradium-phonon-tts.md)** ⚑
+- **[生成AI研究室(232) Irodori-TTS Fast-Decoder の比較と導入条件](articles/2026-12-20-author-ai-232-irodori-tts-fast-decoder.md)**
+- **[生成AI研究室(239) Irodori-TTS の Fast-Decoder を 5060 Ti で当方実測](articles/2026-12-20-author-ai-239-irodori-tts-fast-decoder-5060-ti.md)** ⚑
+- **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
+- **[API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md)** ⚑
+- **[AURA: Audio-Driven Streaming Avatars in Real Time](articles/2026-11-20-author-aura-audio-driven-streaming-avatars-in-real-time.md)** ⚑
+- **[FLUX 3.1 Video: AI video generator with image, video and audio references](articles/2026-12-09-author-flux-3.1-video-ai-video-generator-with-image-video-and-audio-references.md)**
+- **[MiniMax H3系のボイスLoRA／キャプション運用メモ](articles/2026-11-07-ai_1610-h3-voice-lora-memo.md)** ⚑  @ai_1610
+
 ### モデル設計・研究（187）
 
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
@@ -27761,196 +27974,6 @@
 - **[PhysAnimator: Physics-Guided Generative Cartoon Animation](articles/2025-01-27-author-physanimator-physics-guided-generative-cartoon-animation.md)** ⚑
 - **[摩尔线程 × 炫佳科技：Kino 3.0 视频模型后训练适配与性能优化](articles/2026-12-11-author-kino-3.0.md)** ⚑
 - **[生成AI研究室(227) H3-Pro v0.9.0 Fast Sampling と ComfyUI 純正ノードの比較](articles/2026-12-19-author-ai-227-h3-pro-v0.9.0-fast-sampling-comfyui.md)**
-
-### 音声認識・合成・音響（187）
-
-- **[CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction](articles/2026-11-11-author-cfgcomposer-compositional-audio-text-to-motion-generation-via-copula-score-corre.md)**
-- **[Gemini Notebookの漫画を絵コンテにしてBlenderで3Dアニメ化する制作例](articles/2026-12-13-author-gemini-notebook-blender-3d.md)** ⚑
-- **[A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model](articles/2026-12-10-author-a-bag-of-tricks-for-training-a-frontier-llm-based-1b-asr-model.md)**
-- **[A new AI translation system for headphones clones multiple voices simultaneously](articles/2025-05-09-author-a-new-ai-translation-system-for-headphones-clones-multiple-voices-simultaneously.md)** ⚑
-- **[AI text-to-speech programs could one day unlearn](articles/2025-07-15-author-ai-text-to-speech-programs-could-one-day-unlearn.md)**
-- **[AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md)** ⚑
-- **[AIモデル・音声サービスの無料枠を試用する際の確認点](articles/2026-12-30-xinbeok-ai.md)** ⚑  xinbeok
-- **[AI専用APIを分類・音声処理に使い分ける検討](articles/2026-12-29-oldpann-ai-api.md)** ⚑  OLDPANN
-- **[AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず](articles/2026-12-21-author-ai-notta.md)** ⚑
-- **[AI生成動画『熱病の忍者』制作の舞台裏：制作者インタビュー](articles/2026-05-22-author-ai-9f2dcc4615.md)** ⚑
-- **[API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0-c28231050f8207b2.md)** ⚑
-- **[ATLAS: Agentic ASR Tuning for Research Labor Scaling](articles/2026-12-10-author-atlas-agentic-asr-tuning-for-research-labor-scaling.md)**
-- **[Alexa will soon be able to read the news just like a professional](articles/2018-11-20-author-alexa-will-soon-be-able-to-read-the-news-just-like-a-professional.md)** ⚑
-- **[Announcing Cohere Transcribe 2 and Transcribe 2 Nano](articles/2026-12-07-author-announcing-cohere-transcribe-2-and-transcribe-2-nano.md)** ⚑
-- **[Art of the Cut: Editing Barry Jenkins’ “The Underground Railroad”](articles/2021-06-24-author-art-of-the-cut-editing-barry-jenkins-the-underground-railroad.md)** ⚑
-- **[Audio to MIDI with Velocity: Meet Audio-to-MIDI 2](articles/2026-12-11-author-audio-to-midi-with-velocity-meet-audio-to-midi-2.md)** ⚑
-- **[AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining](articles/2023-08-10-author-audioldm-2-learning-holistic-audio-generation-with-self-supervised-pretraining.md)** ⚑
-- **[Bernat Vadellによる音声エージェント構築の実践メモ](articles/2026-11-06-author-bernat-vadell.md)**
-- **[Best free speech-to-text APIs and open-source engines (2026)](articles/2026-11-18-author-best-free-speech-to-text-apis-and-open-source-engines-2026.md)** ⚑
-- **[CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた](articles/2026-12-15-author-cpu-ai-kanaria-v1.0-parakeet.md)**
-- **[CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing](articles/2026-12-22-author-crows-a-multilingual-speech-corpus-and-a-curation-framework-for-adversarially-in.md)** ⚑
-- **[CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性](articles/2026-12-23-author-cve-2026-158924-mitel-micollab-awv-318be09440.md)**
-- **[Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](articles/2026-12-18-author-capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service.md)**
-- **[ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に](articles/2026-12-24-author-chatgpt-codex-ai-bgm.md)** ⚑
-- **[Claude Codeをスマホから音声入力で使う｜メーラー内に「AIに頼む」画面を作った Kurage AI Mail](articles/2026-12-07-author-claude-code-ai-kurage-ai-mail.md)** ⚑
-- **[Claude Desktop Quick Writeの使い方](articles/2026-12-17-author-claude-desktop-quick-write.md)**
-- **[Cohere Transcribe 2の公開と音声認識ベンチマークを紹介する記事](articles/2026-12-07-author-cohere-transcribe-2-867b20b23fc7fc25.md)** ⚑
-- **[Cohere Transcribe 2を使ったライブ文字起こしWebアプリ](articles/2026-12-07-author-cohere-transcribe-2-web.md)** ⚑
-- **[Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md)** ⚑
-- **[DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化](articles/2026-12-17-author-dena-tts-irodori-tts-7.4.md)**
-- **[Deep Learning for Siri’s Voice: On-device Deep Mixture Density Networks for Hybrid Unit Selection Synthesis](articles/2017-08-06-author-deep-learning-for-siri-s-voice-on-device-deep-mixture-density-networks-for-hybri.md)** ⚑
-- **[DeepSeek API に音声と検索、1時間の文字起こしは約12セント](articles/2026-11-14-author-deepseek-api-1-12.md)** ⚑
-- **[DeepSeek opens its full app toolkit to developers through its API](articles/2026-11-13-author-deepseek-opens-its-full-app-toolkit-to-developers-through-its-api.md)**
-- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device-87a65869a6235791.md)** ⚑
-- **[Earshot: speech to text that stays on your device](articles/2026-12-08-author-earshot-speech-to-text-that-stays-on-your-device.md)** ⚑
-- **[Edit Descript projects inside ChatGPT](articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md)**
-- **[ElevenAI: Building for the hybrid workforce](articles/2026-12-09-author-elevenai-building-for-the-hybrid-workforce.md)** ⚑
-- **[ElevenLabsの吹き替えは無料でどこまで？日本語動画→英語を実測](articles/2026-11-15-author-elevenlabs.md)** ⚑
-- **[EmbeddingGemma 2を使ったオンデバイス英語文字起こし](articles/2026-10-12-shahir-embeddinggemma-2.md)** ⚑  Shahir
-- **[Fable 5.2 从建模到 FPS 游戏完整教程](articles/2026-11-11-author-fable-5.2-fps.md)** ⚑
-- **[Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent](articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md)** ⚑
-- **[Fock Ball — Claude Codeで構築した架空スポーツリーグ](articles/2026-11-17-u-mitchthunder-fock-ball-claude-code.md)**  u/MitchThunder
-- **[GPU不要！SLM・BERTによる音声対話向け高速ターン検出モデル](articles/2026-09-30-author-gpu-slm-bert.md)** ⚑
-- **[Google Flow Music の Lyria 4 紹介](articles/2026-12-15-author-google-flow-music-lyria-4.md)** ⚑
-- **[Googleの音声文字起こしモデル Gemini Transcribe 1 / Gemini Transcribe Live 1 の紹介](articles/2026-12-14-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)** ⚑
-- **[Googleの音声文字起こしモデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」の発表と利用方法](articles/2026-12-11-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md)**
-- **[Go製リアルタイム音声・映像エージェント基盤の用途検討](articles/2026-12-29-swiftalwyn13-go.md)** ⚑  swiftalwyn13
-- **[Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](articles/2026-11-20-author-granary-v2-scalable-multilingual-speech-data-curation-for-predictable-and-contro.md)** ⚑
-- **[Gyrophone: Recognizing Speech from Gyroscope Signals](articles/2014-07-25-author-gyrophone-recognizing-speech-from-gyroscope-signals.md)** ⚑
-- **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
-- **[How to make a short film with an AI agent in 7 steps, using Muse Video 2.0 on Higgsfield](articles/2026-12-16-author-how-to-make-a-short-film-with-an-ai-agent-in-7-steps-using-muse-video-2.0-on-hig.md)** ⚑
-- **[Ignite 2026: Microsoft AI Announces 7 New Models](articles/2026-11-17-author-ignite-2026-microsoft-ai-announces-7-new-models.md)**
-- **[India launches indigenous Chariot-1 Foundation Models](articles/2026-11-26-author-india-launches-indigenous-chariot-1-foundation-models.md)** ⚑
-- **[IndiaAI-backed Chariot launches speech AI model that understands context across 12 languages](articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md)** ⚑
-- **[Introducing Audio Effects in ElevenCreative](articles/2026-12-07-author-introducing-audio-effects-in-elevencreative.md)** ⚑
-- **[Introducing Familiar-1: Converting text LLMs to duplex models without compromising intelligence](articles/2026-12-08-author-introducing-familiar-1-converting-text-llms-to-duplex-models-without-compromisin.md)** ⚑
-- **[Irodori-TTS v4.1-Smallで声を設計・固定する手順とWindows実測記録](articles/2026-11-17-author-irodori-tts-v4.1-small-windows.md)** ⚑
-- **[Irodori-TTS v5のDeNA PDD 4-step版をRTX 5060 Tiで試した記録と蒸留手法の解説](articles/2026-12-18-author-irodori-tts-v5-dena-pdd-4-step-rtx-5060-ti.md)** ⚑
-- **[Krisp Voice Isolation APIの紹介とベンチマーク手順](articles/2026-12-19-author-krisp-voice-isolation-api.md)** ⚑
-- **[LiquidCodec: High-Fidelity Audio Tokenization Optimized for Speed](articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md)**
-- **[MAGI-2の公開ウェイト、商用ライセンスと実行要件](articles/2026-12-28-author-magi-2.md)** ⚑
-- **[MAS and Future of Finance Institute Set Out Initiatives in Support of National AI Missions for Financial Services](articles/2026-11-18-author-mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-a.md)**
-- **[MOSS-TTSの音声合成APIを試すための登録情報](articles/2026-12-29-mingzi206-moss-tts-api.md)** ⚑  mingzi206
-- **[Magenta RealTime 3: A Full-Duplex Live Accompaniment Model](articles/2026-12-08-author-magenta-realtime-3-a-full-duplex-live-accompaniment-model.md)**
-- **[Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models](articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md)** ⚑
-- **[Mistral launches Voxtral 3.1 transcription and voice models](articles/2026-12-21-author-mistral-launches-voxtral-3.1-transcription-and-voice-models.md)** ⚑
-- **[Mitel MiCollab コマンドインジェクション脆弱性アドバイザリ MISA-2026-0006](articles/2026-07-22-author-mitel-micollab-misa-2026-0006.md)** ⚑
-- **[Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network](articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md)** ⚑
-- **[NDLOCR-Lite ver.2.0.0の機能と手書き・表OCRの評価](articles/2026-11-25-author-ndlocr-lite-ver.2.0.0-ocr.md)**
-- **[NeuDecide: A tiny decision model that turns speech into actions](articles/2026-10-08-author-neudecide-a-tiny-decision-model-that-turns-speech-into-actions.md)** ⚑
-- **[NotebookLMのAudio Overviewをクイズ番組形式にする手順](articles/2026-12-27-author-notebooklm-audio-overview.md)** ⚑
-- **[On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery](articles/2026-11-10-author-on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery.md)**
-- **[OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby](articles/2026-11-20-author-openai-brings-gpt-live-1.1-to-api-with-cheaper-standby.md)**
-- **[Podcast: AI finds its voice](articles/2021-04-28-author-podcast-ai-finds-its-voice.md)** ⚑
-- **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](articles/2026-12-10-author-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to.md)** ⚑
-- **[Qwen-Audio-3.1-Captioner Technical Report](articles/2026-12-09-author-qwen-audio-3.1-captioner-technical-report.md)** ⚑
-- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation-a6e85ac5d8.md)**
-- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](articles/2026-12-09-author-qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation.md)**
-- **[Qwen4 35B A3B Voice-Chat（音声チャット実験）](articles/2026-12-08-author-qwen4-35b-a3b-voice-chat.md)** ⚑
-- **[Researchers hijack Hugging Face account for popular Kokoro AI model](articles/2026-11-17-author-researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model.md)**
-- **[Running Cohere Transcribe 2.0 at 137× on a Laptop NPU, 115× on Zen 5, and 742× on an RTX 5090 (With Zero Word Loss)](articles/2026-12-08-author-running-cohere-transcribe-2.0-at-137-on-a-laptop-npu-115-on-zen-5-and-742-on-an.md)** ⚑
-- **[Running usable 30B and working 120B models on iOS—plus Kokoro TTS and Whisper STT over a local OpenAI-compatible API](articles/2026-11-16-author-running-usable-30b-and-working-120b-models-on-ios-plus-kokoro-tts-and-whisper-st.md)** ⚑
-- **[Runway Dev changelog: Muse Video 2で参照動画・音声に対応](articles/2026-12-21-author-runway-dev-changelog-muse-video-2.md)**
-- **[Salesforce SOV-Transcribe-1 ローンチ記事](articles/2026-11-12-author-salesforce-sov-transcribe-1.md)** ⚑
-- **[Shizuku-Duplex：自然な間合いで話す日本語 Full-Duplex モデル](articles/2026-11-08-author-shizuku-duplex-full-duplex.md)** ⚑
-- **[Shotcut「Subtitles > Speech To Text」](articles/2024-10-31-author-shotcut-subtitles-speech-to-text.md)** ⚑
-- **[Sound System Card](articles/2026-12-23-author-sound-system-card.md)** ⚑
-- **[Soungyun Park・Woojin Park『MUTE』制作と、短い動作指示で演技を組み立てる方法](articles/2026-12-11-author-soungyun-park-woojin-park-mute.md)** ⚑
-- **[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](articles/2026-12-08-author-speak-early-commit-late-an-anchor-producer-architecture-for-thinking-while-speak.md)**
-- **[Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning](articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md)** ⚑
-- **[Subtitle Edit: 翻訳音声が長くなる行の処理改善](articles/2026-12-27-author-subtitle-edit.md)** ⚑
-- **[Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)](articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md)** ⚑
-- **[Techmeme: Meta、Muse Realtime Voiceを開発者向けAPIで提供](articles/2026-12-17-author-techmeme-meta-muse-realtime-voice-api.md)** ⚑
-- **[Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す](articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md)** ⚑
-- **[Watch: 4 Ways 'The Babadook' Brilliantly Uses Classic Techniques to Create Suspense](articles/2018-06-18-author-watch-4-ways-the-babadook-brilliantly-uses-classic-techniques-to-create-suspense.md)** ⚑
-- **[Webアプリにすぐ組み込める小さな音声認識モデルを作りました！](articles/2026-12-21-author-web.md)** ⚑
-- **[Whisperを使った音声・動画の文字起こしと検索可能化](articles/2026-12-29-everydevai-whisper.md)** ⚑  EveryDevAi
-- **[Wispr Flow Canto-2 の辞書語彙を使った音声入力](articles/2026-11-24-author-wispr-flow-canto-2.md)** ⚑
-- **[Xing-Audio Technical Report](articles/2026-12-09-author-xing-audio-technical-report.md)** ⚑
-- **[open-cascadeとGemma-4-31B-Persona-Voiceによる音声会話構成と作者報告](articles/2026-12-11-author-open-cascade-gemma-4-31b-persona-voice.md)** ⚑
-- **[やり方がわからなくても目的を完遂できる、めちゃくちゃヤバいAIツール](articles/2026-12-19-author-ai.md)** ⚑
-- **[カスケード型音声対話で宿泊予約の電話応対デモを作る 〜投機的実行で待ち時間を減らす〜](articles/2026-10-20-author-49209eef.md)**
-- **[スマートフォン上で動く小型音声認識モデルの検討](articles/2026-12-29-stretchcloud-c102f6e3.md)** ⚑  stretchcloud
-- **[フランス政府のAI導入計画「Notre IA」6か月後の進捗と新施策](articles/2026-12-04-author-ai-notre-ia-6.md)** ⚑
-- **[メッセージアプリの音声データ保護と音声モデルの学習データを検討する](articles/2026-12-29-shmlkv-6abb0c0d.md)** ⚑  shmlkv
-- **[ローカルAIをデスクトップのアイコン3つから使う構成例：ComfyUI・Open WebUI・音声ツール](articles/2026-12-14-author-ai-3-comfyui-open-webui.md)** ⚑
-- **[ワイヤレスマイクのボタンを使った音声コーディング操作](articles/2026-12-29-stretchcloud-ced7ae6d.md)** ⚑  stretchcloud
-- **[人気音声合成AI「Kokoro」のHugging Face公開アカウントが乗っ取り可能な状態に](articles/2026-11-18-author-ai-kokoro-hugging-face.md)** ⚑
-- **[会議や動画の文字起こしに音声認識APIを検討する](articles/2026-12-29-tetumemo-api.md)** ⚑  tetumemo
-- **[充分利用 GPT Pro 订阅：让 6.3 Astra 来智能转写](articles/2026-12-26-author-gpt-pro-6.3-astra.md)** ⚑
-- **[動画配音や音声エージェント向けMOSS-TTSの利用検討](articles/2026-12-29-mingzi206-moss-tts.md)** ⚑  mingzi206
-- **[同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」の公開](articles/2026-12-22-author-llm-jp-moshi-v1.1.md)**
-- **[文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点](articles/2026-11-03-author-ai-haas-ja-v1.0.md)** ⚑
-- **[日本の音声AIスタートアップKotoba Technologies、イレブンラボに参画](articles/2026-11-17-author-ai-kotoba-technologies.md)** ⚑
-- **[無料枠を使った音声文字起こし・GPU処理・複数モデルの試作](articles/2026-12-30-wiwi_wangci-gpu.md)** ⚑  wiwi_wangci
-- **[生成AI研究室(193)：1TB向け候補13モデルをRTX 5060 Ti 16GB×2・RAM 64GBで試した記録](articles/2026-12-13-author-ai-193-1tb-13-rtx-5060-ti-16gb-2-ram-64gb.md)** ⚑
-- **[生成AI研究室(201) tela v0.5.21——動画延長・音声生成・guidance・ComfyUI連携の手順](articles/2026-12-16-author-ai-201-tela-v0.5.21-guidance-comfyui.md)** ⚑
-- **[豆包工作 Seed 2.2 Preview 新增音频输入](articles/2026-12-14-author-seed-2.2-preview-4be390b7e139c10d.md)** ⚑
-- **[豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强](articles/2026-12-14-author-seed-2.2-preview.md)** ⚑
-- **[零度博客：MiniMax H3 の h3-ncnn-vulkan ローカル導入手順](articles/2026-12-03-author-minimax-h3-h3-ncnn-vulkan.md)** ⚑
-- **[音声モデルによる配音と話者を区別した録音の文字起こし](articles/2026-12-30-rongzhou798456-36caf6b9.md)** ⚑  RongZhou798456
-- **[音声対話モデルの選定で分/分単価だけを見ないためのTCO試算](articles/2026-11-20-author-tco.md)** ⚑
-- **[카카오 Kanana-2-o-1.3b 개발기: 온디바이스 옴니モーダルモデルの学習・推論最適化](articles/2026-12-11-author-kanana-2-o-1.3b.md)** ⚑
-- **[ＤＮホールディングス株式会社×ちょる子氏対談動画文字起こし（2026年12月25日公開）（3）](articles/2026-12-25-author-2026-12-25-3.md)** ⚑
-- **[8BitDo Microと音声入力でClaude Codeを操作する設定・運用例](articles/2026-12-24-author-8bitdo-micro-claude-code.md)**
-- **[FA-Bench: 強制アライメントとASRの単語・音素タイムスタンプ精度ベンチマーク](articles/2026-09-26-author-fa-bench-asr.md)**
-- **[Kotoba音声モデルの性能を「グッドアンサー」で比較した投稿](articles/2026-11-20-author-kotoba.md)** ⚑
-- **[RateAD: Supporting Audio Description Quality Control through Structured Review](articles/2026-11-16-author-ratead-supporting-audio-description-quality-control-through-structured-review.md)** ⚑
-- **[26,435 numbers: how small a neural voice can get](articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md)**
-- **[A 32MB Voice Model Points to a More Private AI Future](articles/2026-11-23-author-a-32mb-voice-model-points-to-a-more-private-ai-future.md)** ⚑
-- **[ACE Music V1 Flash：ループ型Transformerによるローカル歌入り音楽生成の解説](articles/2026-12-14-author-ace-music-v1-flash-transformer.md)** ⚑
-- **[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](articles/2026-12-18-author-arabic-asr-with-nvidia-nemotron-3.5-transcribe-why-the-prompt-language-matters.md)**
-- **[Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md)** ⚑
-- **[DeepSeek API：TTS・ASR公式ガイド](articles/2026-11-13-author-deepseek-api-tts-asr.md)** ⚑
-- **[DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](articles/2026-12-17-author-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode.md)**
-- **[Fish Audio Automatic Turn Detection Technical Report](articles/2026-12-14-author-fish-audio-automatic-turn-detection-technical-report.md)** ⚑
-- **[Gemini Notebook の Immersive Audio Overviews](articles/2026-12-16-author-gemini-notebook-immersive-audio-overviews.md)** ⚑
-- **[Gemini Transcribe 1 / Gemini Transcribe Live 1 公式紹介](articles/2026-12-10-author-gemini-transcribe-1-gemini-transcribe-live-1.md)** ⚑
-- **[Google AI StudioでGemini Liveに英語の誤りを会話中に直させる実演](articles/2026-12-24-author-google-ai-studio-gemini-live-3490909524.md)**
-- **[Interspeech 2026でDeNAの音声開発者が見た音声技術の最前線](articles/2026-11-17-author-interspeech-2026-dena.md)**
-- **[Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md)** ⚑
-- **[Introducing OhanTTS: Armenian Text-to-Speech](articles/2026-11-20-author-introducing-ohantts-armenian-text-to-speech.md)** ⚑
-- **[Introducing Realtime STT-1.5](articles/2026-12-17-author-introducing-realtime-stt-1.5.md)**
-- **[Irodori-TTS Fast-Decoder の RTX 5060 Ti・CPU 実測と導入時の注意](articles/2026-12-20-author-irodori-tts-fast-decoder-rtx-5060-ti-cpu.md)** ⚑
-- **[Irodori-TTS decoderの蒸留手順と評価](articles/2026-12-16-author-irodori-tts-decoder.md)**
-- **[Irodori-TTS v5 Technical Report](articles/2026-12-12-author-irodori-tts-v5-technical-report.md)**
-- **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
-- **[Memory Efficient Audio Synthesis with Decoupled Temporal Depth Diffusion Transformers](articles/2026-11-02-author-memory-efficient-audio-synthesis-with-decoupled-temporal-depth-diffusion-transfo.md)** ⚑
-- **[Meta has created a way to watermark AI-generated speech](articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md)** ⚑
-- **[Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md)** ⚑  @memuringo7544
-- **[Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md)** ⚑  @Eris_Create_Lab
-- **[Muse内Irodori音声ライブラリ制作事例](articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md)** ⚑  @memuringo7544
-- **[No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices](articles/2026-11-16-author-no-shot-text-to-speech-limitations-of-zero-shot-tts-and-its-evaluation-methods-i.md)**
-- **[Now you can chat with ChatGPT using your voice](articles/2023-09-25-author-now-you-can-chat-with-chatgpt-using-your-voice.md)** ⚑
-- **[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](articles/2026-12-16-author-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live.md)**
-- **[Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md)** ⚑
-- **[Qwen3-TTSの休眠ニューロンを増幅する手法](articles/2026-11-14-author-qwen3-tts.md)** ⚑
-- **[Sopro V2: private, fast, on-device text-to-speech](articles/2026-08-27-author-sopro-v2-private-fast-on-device-text-to-speech.md)** ⚑
-- **[TTS前に小型モデルで読み上げ用テキストを整える提案](articles/2026-11-11-author-tts.md)** ⚑
-- **[Tencent LIVoice-Simul-4B：日英中韓のストリーミング音声同時通訳を整理](articles/2026-12-16-author-tencent-livoice-simul-4b.md)** ⚑
-- **[The music industry’s new virtual reality: Behind the making of K-pop's chart-topping AI ballad](articles/2026-12-03-author-the-music-industry-s-new-virtual-reality-behind-the-making-of-k-pop-s-chart-topp.md)**
-- **[Voxtral 3.1 audio model family in Public Preview](articles/2026-12-21-author-voxtral-3.1-audio-model-family-in-public-preview.md)** ⚑
-- **[WavJourney：LLMで構成するストーリー音声生成の研究デモページ](articles/2023-07-26-author-wavjourney-llm.md)**
-- **[Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](articles/2026-12-19-author-web.md)** ⚑
-- **[Xiaomi MiMo API 按量计费与 V2.5 TTS 限时免费说明](articles/2026-11-18-author-xiaomi-mimo-api-v2.5-tts.md)** ⚑
-- **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
-- **[ZONOS3-Mini: 100M-Parameter TTS That Runs in a Browser](articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md)** ⚑
-- **[ZONOS3-Mini: Open-Source Real-Time Voice Cloning & Steerable TTS in 100M Active Parameters](articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md)** ⚑
-- **[ZONOS3-Small: Advanced TTS, ASR and Omni Model](articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md)** ⚑
-- **[ZONOS3-Smallの機能・評価・推論要件をまとめた解説](articles/2026-12-23-author-zonos3-small.md)** ⚑
-- **[v6.1 and v6.1-wild: crisper vocals and more control](articles/2026-12-14-author-v6.1-and-v6.1-wild-crisper-vocals-and-more-control.md)**
-- **[エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた](articles/2026-12-27-author-tts-m5stack-corep4x.md)** ⚑
-- **[サエラちゃん開発日記（12/13：2回目）— Irodori-TTS v5で音声応答を短縮した報告](articles/2026-12-13-author-12-13-2-irodori-tts-v5.md)** ⚑
-- **[劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応](articles/2026-12-16-author-irodori-tts-2-4-v5-small.md)** ⚑
-- **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
-- **[日本語TTSはこれ一択にしてる。Irodori-TTSの導入と使い方、色褪せない理由まで](articles/2026-11-19-author-tts-irodori-tts.md)** ⚑
-- **[日本語ナレーションを相談・手動で作る｜Irodori・Qwen・Gemini・ElevenLabs](articles/2026-09-15-author-irodori-qwen-gemini-elevenlabs.md)** ⚑
-- **[昆仑万维天工配音台：短剧译制与配音工作流](articles/2026-12-10-author-9c16439f.md)** ⚑
-- **[生成AI研究室(101) Irodori-TTS v4.1-SmallのVoice DesignとSpeaker Inversion](articles/2026-11-17-author-ai-101-irodori-tts-v4.1-small-voice-design-speaker-inversion.md)** ⚑
-- **[生成AI研究室(219)：Gradium Phonon小型TTSモデルの比較・仕組み・導入手順](articles/2026-12-17-author-ai-219-gradium-phonon-tts.md)** ⚑
-- **[生成AI研究室(232) Irodori-TTS Fast-Decoder の比較と導入条件](articles/2026-12-20-author-ai-232-irodori-tts-fast-decoder.md)**
-- **[生成AI研究室(239) Irodori-TTS の Fast-Decoder を 5060 Ti で当方実測](articles/2026-12-20-author-ai-239-irodori-tts-fast-decoder-5060-ti.md)** ⚑
-- **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
-- **[API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md)** ⚑
-- **[AURA: Audio-Driven Streaming Avatars in Real Time](articles/2026-11-20-author-aura-audio-driven-streaming-avatars-in-real-time.md)** ⚑
-- **[FLUX 3.1 Video: AI video generator with image, video and audio references](articles/2026-12-09-author-flux-3.1-video-ai-video-generator-with-image-video-and-audio-references.md)**
-- **[MiniMax H3系のボイスLoRA／キャプション運用メモ](articles/2026-11-07-ai_1610-h3-voice-lora-memo.md)** ⚑  @ai_1610
 
 ### 画像生成・編集（135）
 
@@ -28701,12 +28724,13 @@
 - **[AI短剧怎么做？用星映从零制作第一集](articles/2026-12-24-author-ai-04a82781377ef154.md)** ⚑
 - **[Tuto anime studio + tuto à ne pas reproduire](articles/2026-12-21-madamet3ch-tuto-anime-studio-tuto-ne-pas-reproduire.md)**  madamet3ch
 
-### RAG・検索（62）
+### RAG・検索（63）
 
 - **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
 - **[2026年普通人自学AI的完整路线图：从零基础到独立做出AI项目（附三阶段计划与实操Prompt）](articles/2026-11-14-author-2026-ai-ai-prompt.md)** ⚑
 - **[40+ 开源 Skill、6 大核心场景：把 Muse 搭成全能工作站，看这一篇就够了（附 3 套最小装机单）](articles/2026-12-21-author-40-skill-6-muse-3.md)** ⚑
 - **[AI 答得不对味？从 Prompt 到记忆，6 招教你调好它](articles/2026-12-19-author-ai-prompt-6.md)** ⚑
+- **[AI活用で押さえたいトークン、文脈長、RAG、エージェントの基礎](articles/2026-12-30-04sakshii-ai-rag.md)** ⚑  04Sakshii
 - **[Atto: Rethinking Compact Embedding Models](articles/2026-11-19-author-atto-rethinking-compact-embedding-models.md)** ⚑
 - **[BAD-VA: Bi-level Alignment Disruption Visual Attack for Multimodal Retrieval Augmented Generation](articles/2025-11-19-author-bad-va-bi-level-alignment-disruption-visual-attack-for-multimodal-retrieval-augm.md)** ⚑
 - **[Better Agent Memory Starts Before Retrieval](articles/2026-12-17-author-better-agent-memory-starts-before-retrieval.md)**
@@ -28830,7 +28854,7 @@
 - **[ユーザーが何もしなくても、AIエージェントがMCPサーバーの改善点を教えてくれる仕組み](articles/2026-12-23-author-ai-mcp.md)** ⚑
 - **[保育士バンク！の2026年 ── プロダクトのMCPを導入して施策の進め方がどう変わったか](articles/2026-12-24-author-2026-mcp.md)** ⚑
 
-### ロボティクス・自動運転（60）
+### ロボティクス・自動運転（61）
 
 - **[AfterMath: Predicting 3D World Motion from Human and Robot Actions](articles/2026-12-02-author-aftermath-predicting-3d-world-motion-from-human-and-robot-actions.md)**
 - **[FreeForward4D: Annotation-Free Feed-Forward 4D Reconstruction of Driving Scenes](articles/2026-11-18-author-freeforward4d-annotation-free-feed-forward-4d-reconstruction-of-driving-scenes.md)** ⚑
@@ -28880,6 +28904,7 @@
 - **[Unfolding Robotics: The Open-Source Recipe for Teaching a Robot to Fold Your Clothes](articles/2026-12-21-author-unfolding-robotics-the-open-source-recipe-for-teaching-a-robot-to-fold-your-clot.md)** ⚑
 - **[Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](articles/2026-12-14-author-uni-stereox-metric-point-clouds-as-shared-state-for-robot-use-agents.md)** ⚑
 - **[Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](articles/2026-12-21-author-where-low-bit-vla-policies-fail-layer-isolation-and-conditional-recovery-on-libe.md)**
+- **[WorldClaw 2.0の対話型3D環境生成をゲーム・ロボットシミュレーションに検討する](articles/2026-12-30-samsom32450-worldclaw-2.0-3d.md)** ⚑  samsom32450
 - **[〖2026/12/21〜12/28〗週刊AIニュース](articles/2026-12-28-author-2026-12-21-12-28-ai.md)** ⚑
 - **[コード生成によるAIの学習・ロボット制御という提案](articles/2026-12-30-livermoerr-ai.md)** ⚑  livermoerR
 - **[人型ロボットに人間の動きを学習させるためのAI「GR00T 2」をNVIDIAが発表、数回のお手本からタスクを学べる](articles/2026-11-17-author-ai-gr00t-2-nvidia.md)** ⚑
@@ -28955,6 +28980,68 @@
 - **[MEM-SQL: Memory-Empowered Text-to-SQL](articles/2026-11-13-author-mem-sql-memory-empowered-text-to-sql.md)** ⚑
 - **[SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models](articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md)** ⚑
 
+### ゲーム開発（59）
+
+- **[Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md)** ⚑
+- **[Blenderで愛猫を3D再現し、Unreal Engineで動かす際の制作メモ](articles/2026-12-26-author-blender-3d-unreal-engine.md)** ⚑
+- **[BlenderとClaudeで2,538アセットの街を制作し、Unreal Engineで映像化する手順](articles/2026-11-28-author-blender-claude-2-538-unreal-engine.md)** ⚑
+- **[Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md)** ⚑
+- **[Rumba 3.0のノードベース・リギングとUnreal連携](articles/2026-12-17-author-rumba-3.0-unreal.md)** ⚑
+- **[軍艦島の3D再現とUEの描画・歩行カメラ調整メモ](articles/2026-12-14-author-3d-ue.md)** ⚑
+- **[100万Wishlistのゲームから学ぶ、AI時代を生き残るマーケティング戦略](articles/2026-12-08-author-100-wishlist-ai.md)** ⚑
+- **[3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク](articles/2026-11-18-author-3d-gamedev-arena-3d.md)**
+- **[5.9での Unreal Engine EULA の変更点](articles/2026-12-10-author-5.9-unreal-engine-eula-c9f4d8b711.md)**
+- **[AI in Blender — Build and Edit 3D Game Assets from Chat](articles/2026-10-26-author-ai-in-blender-build-and-edit-3d-game-assets-from-chat.md)** ⚑
+- **[AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md)** ⚑
+- **[AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた](articles/2026-03-29-author-ai-20.md)**
+- **[Android XR Extensions for Unity のパフォーマンス設定ガイド](articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md)**
+- **[Android XRとは？できること・Gemini AI・対応デバイス・XREAL AURAとは？・価格とアプリ開発を解説](articles/2026-12-24-author-android-xr-gemini-ai-xreal-aura.md)**
+- **[Build a UE5 Swamp Town with GPT-6.3 Astra and Tripo](articles/2026-12-13-author-build-a-ue5-swamp-town-with-gpt-6.3-astra-and-tripo.md)** ⚑
+- **[Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5](articles/2026-12-22-author-build-highly-detailed-worlds-with-comfy-tatami-and-comfy-for-unreal-engine-5.md)**
+- **[Building games with Astra](articles/2026-09-04-author-building-games-with-astra.md)** ⚑
+- **[ClaudeとUnreal EngineでGTA Manilaを試作した記録](articles/2026-11-18-author-claude-unreal-engine-gta-manila.md)**
+- **[Claudeを使ったゲーム制作ワークフロー：The Backwave](articles/2026-12-05-author-claude-the-backwave.md)** ⚑
+- **[ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds](articles/2026-11-19-author-contextrenderer-dynamic-context-video-generation-for-interactive-game-worlds.md)**
+- **[Daniel Zambriniの「動画からプレイ可能なゲームへ」ワークフロー](articles/2026-12-25-author-daniel-zambrini.md)**
+- **[DeepSeek Harnessで複数エージェントを使った3Dボクセルゲーム制作の報告](articles/2026-12-14-author-deepseek-harness-3d.md)** ⚑
+- **[Efficient Multimodal Agents for Auditing 3D Worlds](articles/2026-11-19-author-efficient-multimodal-agents-for-auditing-3d-worlds.md)** ⚑
+- **[FGear Vehicle Physics 2（Unreal Engine版）の機能とFab出品情報](articles/2026-12-17-author-fgear-vehicle-physics-2-unreal-engine-fab.md)** ⚑
+- **[FabのアセットをAIエージェントで検索・導入する方法](articles/2026-12-15-author-fab-ai.md)** ⚑
+- **[GPT-6.3 Astra: how to build a realistic 3D Studio (full prompting course)](articles/2026-12-19-author-gpt-6.3-astra-how-to-build-a-realistic-3d-studio-full-prompting-course.md)** ⚑
+- **[GPT-Adaによるゲーム開発の事例](articles/2026-12-21-author-gpt-ada.md)**
+- **[GPT-Ada：Unreal Engine製ゲーム2本の制作事例と3Dアセット作例](articles/2026-12-23-author-gpt-ada-unreal-engine-2-3d.md)** ⚑
+- **[Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md)** ⚑
+- **[How I steered Claude agents to build a 3D robot from one piece of concept art](articles/2026-12-10-author-how-i-steered-claude-agents-to-build-a-3d-robot-from-one-piece-of-concept-art.md)** ⚑
+- **[How to Make Real Pixel Art Games with AI](articles/2026-12-11-author-how-to-make-real-pixel-art-games-with-ai.md)** ⚑
+- **[How two people and a team of AI agents made Take One: The Last Cut in four days](articles/2026-11-15-author-how-two-people-and-a-team-of-ai-agents-made-take-one-the-last-cut-in-four-days.md)** ⚑
+- **[Introducing OpenAI Voyager — GPT‑Adaと初期評価](articles/2026-12-21-author-introducing-openai-voyager-gpt-ada.md)** ⚑
+- **[LensArt：Unreal EngineでComfyUIの生成画像をメッシュに投影する手順](articles/2026-12-18-author-lensart-unreal-engine-comfyui.md)** ⚑
+- **[Nano Banana 3の一枚絵から欄間メッシュを作り、UE 5.9で透かしの影を出す手順](articles/2026-12-12-author-nano-banana-3-ue-5.9.md)** ⚑
+- **[Neushade：リアルタイム神経パストレーシングの開発者投稿](articles/2026-12-25-author-neushade.md)** ⚑
+- **[OROCHI5 v5.3.0 一般公開と利用開始手順](articles/2026-12-15-author-orochi5-v5.3.0.md)**
+- **[OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開](articles/2026-12-22-author-openai-3d-ai-gpt-ada-2-2.md)** ⚑
+- **[OpenTide UE5.8用の水と泡のプラグイン](articles/2026-12-21-author-opentide-ue5.8.md)** ⚑
+- **[Rumba 3.0 リグ機能と Unreal 連携](articles/2026-12-18-author-rumba-3.0-unreal.md)** ⚑
+- **[ShikharのAI活用ゲーム制作ワークフロー（Sumiro）](articles/2026-11-04-author-shikhar-ai-sumiro.md)** ⚑
+- **[Starlift：実プレイヤーのデータでGodotゲームを計測・改善した事例](articles/2026-10-27-author-starlift-godot.md)** ⚑
+- **[StreamRender-H3：コードゲームエンジンとストリーミング拡散レンダリングによるインタラクティブな世界](articles/2026-12-23-author-streamrender-h3.md)** ⚑
+- **[The next generation of game development](articles/2026-12-21-author-the-next-generation-of-game-development.md)** ⚑
+- **[TreeGen Studio 2.20.0 | ブラウザで樹木の生成から森づくりまでできる無料＆オープンソースの3Dツール](articles/2026-12-20-ymt3d-3dnchu-treegen-studio-2.20.0-3d.md)** ⚑  Ymt3D -3dnchu-
+- **[Unreal Engine 5.9 is now available](articles/2026-12-10-author-unreal-engine-5.9-is-now-available-c22a1a8700.md)** ⚑
+- **[Unreal Engine 5.9：新機能とEULA変更の解説](articles/2026-12-11-author-unreal-engine-5.9-eula.md)** ⚑
+- **[WorldClaw 2.0の対話型3D環境生成をゲーム・ロボットシミュレーションに検討する](articles/2026-12-30-samsom32450-worldclaw-2.0-3d.md)** ⚑  samsom32450
+- **[Xogot AI: Godot Tools for Coding Agents](articles/2026-12-09-author-xogot-ai-godot-tools-for-coding-agents.md)** ⚑
+- **[[UE5] MaterialのCustomOutputの使い方](articles/2026-12-12-author-ue5-material-customoutput.md)** ⚑
+- **[〖UE5〗Camera Occlusion | キャラクターがオブジェクトに隠れた時の見せ方について](articles/2026-12-27-author-ue5-camera-occlusion.md)** ⚑
+- **[オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md)** ⚑
+- **[ゲーム制作で専門音效ライブラリを選ぶ際の用途と確認点](articles/2026-12-29-beyondtheboxcn-52ec1eb3.md)** ⚑  BeyondTheBoxCN
+- **[吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る](articles/2026-11-10-author-ai.md)** ⚑
+- **[国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ](articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md)** ⚑
+- **[新一代游戏开发方式](articles/2026-12-21-author-fbfa8123.md)**
+- **[次世代のゲーム開発](articles/2026-12-21-author-745d3849.md)** ⚑
+- **[언리얼 엔진 5.9 수채화풍 나무의 셰이딩·그림자·바람·거리별 잎 구성](articles/2026-12-26-author-5.9.md)** ⚑
+- **[Unreal Engine 5.9: エージェント連携と制作機能](articles/2026-12-10-author-unreal-engine-5.9.md)** ⚑
+
 ### 作画・グラフィックデザイン（59）
 
 - **[Blenderで軽量化・ベイクし、WebGL2で描くミニチュア配達ゲームの制作記録](articles/2026-12-23-author-blender-webgl2.md)** ⚑
@@ -29016,67 +29103,6 @@
 - **[Muse×PixAI APIで画像一括生成・キャラクターLoRA作成・AI漫画制作を進める手順](articles/2026-11-20-author-muse-pixai-api-lora-ai.md)** ⚑
 - **[Codex + Seedance 2.5 で2Dアニメを1コマ打ちにするワークフロー](articles/2026-11-08-kof97ai-codex-seedance-keyframe.md)** ⚑  @KOF97AI
 - **[実写→1980s OVA調スタイルLoRAの学習レシピ（MiniMax H3 / AI Toolkit）](articles/2026-11-07-julienaiart-1980s-ova-lora.md)** ⚑  @JulienAIArt
-
-### ゲーム開発（58）
-
-- **[Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md)** ⚑
-- **[Blenderで愛猫を3D再現し、Unreal Engineで動かす際の制作メモ](articles/2026-12-26-author-blender-3d-unreal-engine.md)** ⚑
-- **[BlenderとClaudeで2,538アセットの街を制作し、Unreal Engineで映像化する手順](articles/2026-11-28-author-blender-claude-2-538-unreal-engine.md)** ⚑
-- **[Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md)** ⚑
-- **[Rumba 3.0のノードベース・リギングとUnreal連携](articles/2026-12-17-author-rumba-3.0-unreal.md)** ⚑
-- **[軍艦島の3D再現とUEの描画・歩行カメラ調整メモ](articles/2026-12-14-author-3d-ue.md)** ⚑
-- **[100万Wishlistのゲームから学ぶ、AI時代を生き残るマーケティング戦略](articles/2026-12-08-author-100-wishlist-ai.md)** ⚑
-- **[3D GameDev Arena：3Dブラウザゲーム開発コーディングエージェントのベンチマーク](articles/2026-11-18-author-3d-gamedev-arena-3d.md)**
-- **[5.9での Unreal Engine EULA の変更点](articles/2026-12-10-author-5.9-unreal-engine-eula-c9f4d8b711.md)**
-- **[AI in Blender — Build and Edit 3D Game Assets from Chat](articles/2026-10-26-author-ai-in-blender-build-and-edit-3d-game-assets-from-chat.md)** ⚑
-- **[AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md)** ⚑
-- **[AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた](articles/2026-03-29-author-ai-20.md)**
-- **[Android XR Extensions for Unity のパフォーマンス設定ガイド](articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md)**
-- **[Android XRとは？できること・Gemini AI・対応デバイス・XREAL AURAとは？・価格とアプリ開発を解説](articles/2026-12-24-author-android-xr-gemini-ai-xreal-aura.md)**
-- **[Build a UE5 Swamp Town with GPT-6.3 Astra and Tripo](articles/2026-12-13-author-build-a-ue5-swamp-town-with-gpt-6.3-astra-and-tripo.md)** ⚑
-- **[Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5](articles/2026-12-22-author-build-highly-detailed-worlds-with-comfy-tatami-and-comfy-for-unreal-engine-5.md)**
-- **[Building games with Astra](articles/2026-09-04-author-building-games-with-astra.md)** ⚑
-- **[ClaudeとUnreal EngineでGTA Manilaを試作した記録](articles/2026-11-18-author-claude-unreal-engine-gta-manila.md)**
-- **[Claudeを使ったゲーム制作ワークフロー：The Backwave](articles/2026-12-05-author-claude-the-backwave.md)** ⚑
-- **[ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds](articles/2026-11-19-author-contextrenderer-dynamic-context-video-generation-for-interactive-game-worlds.md)**
-- **[Daniel Zambriniの「動画からプレイ可能なゲームへ」ワークフロー](articles/2026-12-25-author-daniel-zambrini.md)**
-- **[DeepSeek Harnessで複数エージェントを使った3Dボクセルゲーム制作の報告](articles/2026-12-14-author-deepseek-harness-3d.md)** ⚑
-- **[Efficient Multimodal Agents for Auditing 3D Worlds](articles/2026-11-19-author-efficient-multimodal-agents-for-auditing-3d-worlds.md)** ⚑
-- **[FGear Vehicle Physics 2（Unreal Engine版）の機能とFab出品情報](articles/2026-12-17-author-fgear-vehicle-physics-2-unreal-engine-fab.md)** ⚑
-- **[FabのアセットをAIエージェントで検索・導入する方法](articles/2026-12-15-author-fab-ai.md)** ⚑
-- **[GPT-6.3 Astra: how to build a realistic 3D Studio (full prompting course)](articles/2026-12-19-author-gpt-6.3-astra-how-to-build-a-realistic-3d-studio-full-prompting-course.md)** ⚑
-- **[GPT-Adaによるゲーム開発の事例](articles/2026-12-21-author-gpt-ada.md)**
-- **[GPT-Ada：Unreal Engine製ゲーム2本の制作事例と3Dアセット作例](articles/2026-12-23-author-gpt-ada-unreal-engine-2-3d.md)** ⚑
-- **[Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md)** ⚑
-- **[How I steered Claude agents to build a 3D robot from one piece of concept art](articles/2026-12-10-author-how-i-steered-claude-agents-to-build-a-3d-robot-from-one-piece-of-concept-art.md)** ⚑
-- **[How to Make Real Pixel Art Games with AI](articles/2026-12-11-author-how-to-make-real-pixel-art-games-with-ai.md)** ⚑
-- **[How two people and a team of AI agents made Take One: The Last Cut in four days](articles/2026-11-15-author-how-two-people-and-a-team-of-ai-agents-made-take-one-the-last-cut-in-four-days.md)** ⚑
-- **[Introducing OpenAI Voyager — GPT‑Adaと初期評価](articles/2026-12-21-author-introducing-openai-voyager-gpt-ada.md)** ⚑
-- **[LensArt：Unreal EngineでComfyUIの生成画像をメッシュに投影する手順](articles/2026-12-18-author-lensart-unreal-engine-comfyui.md)** ⚑
-- **[Nano Banana 3の一枚絵から欄間メッシュを作り、UE 5.9で透かしの影を出す手順](articles/2026-12-12-author-nano-banana-3-ue-5.9.md)** ⚑
-- **[Neushade：リアルタイム神経パストレーシングの開発者投稿](articles/2026-12-25-author-neushade.md)** ⚑
-- **[OROCHI5 v5.3.0 一般公開と利用開始手順](articles/2026-12-15-author-orochi5-v5.3.0.md)**
-- **[OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開](articles/2026-12-22-author-openai-3d-ai-gpt-ada-2-2.md)** ⚑
-- **[OpenTide UE5.8用の水と泡のプラグイン](articles/2026-12-21-author-opentide-ue5.8.md)** ⚑
-- **[Rumba 3.0 リグ機能と Unreal 連携](articles/2026-12-18-author-rumba-3.0-unreal.md)** ⚑
-- **[ShikharのAI活用ゲーム制作ワークフロー（Sumiro）](articles/2026-11-04-author-shikhar-ai-sumiro.md)** ⚑
-- **[Starlift：実プレイヤーのデータでGodotゲームを計測・改善した事例](articles/2026-10-27-author-starlift-godot.md)** ⚑
-- **[StreamRender-H3：コードゲームエンジンとストリーミング拡散レンダリングによるインタラクティブな世界](articles/2026-12-23-author-streamrender-h3.md)** ⚑
-- **[The next generation of game development](articles/2026-12-21-author-the-next-generation-of-game-development.md)** ⚑
-- **[TreeGen Studio 2.20.0 | ブラウザで樹木の生成から森づくりまでできる無料＆オープンソースの3Dツール](articles/2026-12-20-ymt3d-3dnchu-treegen-studio-2.20.0-3d.md)** ⚑  Ymt3D -3dnchu-
-- **[Unreal Engine 5.9 is now available](articles/2026-12-10-author-unreal-engine-5.9-is-now-available-c22a1a8700.md)** ⚑
-- **[Unreal Engine 5.9：新機能とEULA変更の解説](articles/2026-12-11-author-unreal-engine-5.9-eula.md)** ⚑
-- **[Xogot AI: Godot Tools for Coding Agents](articles/2026-12-09-author-xogot-ai-godot-tools-for-coding-agents.md)** ⚑
-- **[[UE5] MaterialのCustomOutputの使い方](articles/2026-12-12-author-ue5-material-customoutput.md)** ⚑
-- **[〖UE5〗Camera Occlusion | キャラクターがオブジェクトに隠れた時の見せ方について](articles/2026-12-27-author-ue5-camera-occlusion.md)** ⚑
-- **[オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md)** ⚑
-- **[ゲーム制作で専門音效ライブラリを選ぶ際の用途と確認点](articles/2026-12-29-beyondtheboxcn-52ec1eb3.md)** ⚑  BeyondTheBoxCN
-- **[吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る](articles/2026-11-10-author-ai.md)** ⚑
-- **[国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ](articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md)** ⚑
-- **[新一代游戏开发方式](articles/2026-12-21-author-fbfa8123.md)**
-- **[次世代のゲーム開発](articles/2026-12-21-author-745d3849.md)** ⚑
-- **[언리얼 엔진 5.9 수채화풍 나무의 셰이딩·그림자·바람·거리별 잎 구성](articles/2026-12-26-author-5.9.md)** ⚑
-- **[Unreal Engine 5.9: エージェント連携と制作機能](articles/2026-12-10-author-unreal-engine-5.9.md)** ⚑
 
 ### 制作素材・アセット（56）
 
@@ -30346,6 +30372,7 @@
 - [3D Style Atlas](entries/3d-motion/az9713-fable-5.2-3d-animations.md) — unverified / ライセンスは不明。コードや生成素材の利用・再配布条件は確認できない。README記載のテスト結果は作者の報告。 GitHub APIでライセンスを確認できていません。
 - [Polymour](entries/3d-motion/xirtus-polymour.md) — unverified / READMEにある機能・性能の説明は作者側の記述であり、独立した動作確認や性能測定は未確認。
 - [STAGES Lens Lab](entries/3d-motion/stages-ai-lens-lab.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [SplatCraft](entries/3d-motion/fabianfreund-splatcraft.md) — unverified / READMEによるとWindowsとLinuxは実装済みだが未テスト。macOSもApple Siliconでのテスト報告に限られる。
 - [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) — unverified / エージェント別の導入とスキル読込、生成コードの動作、スキル有無による品質差、対応バージョンは未検証。閲覧した公開リリース一覧には掲載がなかったが、最新リリースのAPI確認は未実施。
 - [pixel-stack-skill](entries/3d-motion/nativejie-pixel-stack-skill.md) — unverified / 作者が一通りの動作を確認した環境はClaude Codeのみ。Codexなど他のエージェントでの動作はREADME上で未確認。作者は人物の顔がブロック状になりやすいと説明している。
 - [BrickFlow](entries/3d-motion/kulits-brickflow.md) — unverified / 隠れた部品を含む全配置の正確性は未確認。100万件ではなく1億件という記述はPT学習用データの件数を指す。
@@ -31625,6 +31652,7 @@
 - [AIに聞けば済む時代に、売れる電子書籍の条件](articles/2026-12-18-author-ai-a6905d75cc369ef1.md) — unverified / 公開ページは電子書籍の紹介で、本文全体は購入者限定。検索件数や自社検索データは著者側の報告であり、独立検証は未実施。売上や販売成功を保証する資料ではない。
 - [AIに自分を改善させたら、テストが本体の9倍に膨らんだ話 ── 細かいルールより原則で1.0へ](articles/2026-12-09-author-ai-9-1.0.md) — unverified / テスト量などの数値と改善効果は著者が社内環境で計測・報告した内容で、記事内に独立した再現確認は示されていない。
 - [AIの「学習オフ」だけでは防げない情報流出　法人向け生成AIサービスで不正アクセス](articles/2026-12-22-author-ai-ai-04fc7e85c5af6c78.md) — unverified / 記事が紹介するKeepMIRAIの機能や情報漏えい件数は運営会社の発表に基づく。会社はファイル内容を確認できておらず、その他の情報への影響と不正アクセスの原因も調査中としている。記事中の保存に関するIPAの説明は個人向けサービスを例としており、KeepMIRAIの保存期間や管理方法を示すものではない。
+- [AIへの指示を判断基準・成功条件・検証方針で設計する](articles/2026-12-30-masahirochaen-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [AIへの指示を手順書にする｜Kurage AI Mail の手順書](articles/2026-12-07-author-ai-kurage-ai-mail.md) — unverified / 記事で説明されている機能・デモの動作は著者による説明で、独立した実用性・再現性の確認はしていない。
 - [AIを使った3DダンスMV制作の実践](articles/2026-12-29-tetumemo-ai-3d-mv.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [AIを使ったSEOと動画サイトの収益報告](articles/2026-10-23-jarvis11x-ai-seo.md) — unverified / 収益は自己申告。決済原票、施策の詳細と因果関係は未確認。
@@ -31679,6 +31707,7 @@
 - [AI時代の最低限セキュリティ](articles/2026-12-11-author-ai-574e333f57d8a3cd.md) — unverified / AWS Systems Managerのjust-in-time node accessは、公式資料上では有効化後30日間の無料期間を経て課金される。料金額や記事記載のVPS比「数倍」はこの記事・確認資料から独立には確定できない。記事はTailscaleやAWSの設定例・実行結果を示さず、著者もセキュリティ専門家ではないと明記しているため、個別環境での実用性・再現性は未確認。
 - [AI時代の経営論：LayerX CEO・福島良典が語る「残り2年の猶予」で勝負を決める戦略的意思決定](articles/2025-10-06-author-ai-layerx-ceo-2.md) — unverified / 競争環境や将来のARRに関する見通し、およびLayerX社内の取り組みの効果は、記事中の福島氏の説明・見解として掲載されており、独立した実証結果ではない。
 - [AI法改正・罰則案と意見募集の手順をまとめたPryvの記事](articles/2026-12-26-author-ai-pryv.md) — unverified / unverified。記事の提出手順・制度説明は掲載時点の記載であり、実用性や再現性を独立検証していない。法的判断や提出前には内閣府・e-Govの最新一次資料を確認すること。
+- [AI活用で押さえたいトークン、文脈長、RAG、エージェントの基礎](articles/2026-12-30-04sakshii-ai-rag.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [AI漫剧导演 有人为圆梦卖房 有人三个月就得转型](articles/2026-12-14-author-ai.md) — unverified / 制作手順と時間配分は記事中で泫九が紹介した本人の方法・説明であり、独立検証はありません。再現性や他の制作環境での実用性は未確認です。
 - [AI漫画制作に使えるGitHubツール20選とCodexへの環境構築依頼例](articles/2026-12-21-author-ai-github-20-codex.md) — unverified / 無料で公開されていることや、制作の品質・効率が大幅に向上することは投稿者の主張で、20件すべての料金・利用条件・効果を確認したものではない。紹介されたツールは個別の環境や設定に依存し、実用性・再現性は未確認。
 - [AI無料利用枠の期限管理と切り替え準備](articles/2026-12-30-headlinethtr-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
@@ -33044,6 +33073,7 @@
 - [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](articles/2026-12-08-author-oscp-ordered-state-change-prediction-for-reinforcement-learning-of-agents.md) — unverified / 実験結果と推論時コストに関する記述は著者らの報告。独立した再現・実用環境での有効性は未確認。論文の対象実験はALFWorld、WebShop、ScienceWorldのテキスト環境であり、GUIや実ウェブ環境への適用結果は示されていない。
 - [OX SecurityのMCPサーバ調査と導入前に確認したい4項目](articles/2026-11-24-author-ox-security-mcp-4.md) — unverified / OX Securityの調査対象数・要注意判定の基準や、22%・16%それぞれの指標別母数は公開資料で確認できない。記事の調査数値は同社による観測結果で、市場全体の統計や独立検証済みの結果を意味しない。
 - [Oakland workers bargained for AI protections](articles/2026-11-15-author-oakland-workers-bargained-for-ai-protections.md) — unverified / オークランド市の資料はtentative agreement（暫定合意）として掲載されている。条項は再教育または再配置を述べるが、賃金維持や研修時間などの条件は確認できない。許可申請の処理時間を例にした説明は記事上の仮例であり、実際の導入事例や効果を示すものではない。
+- [Obsidianのノートを複数のAIエージェントで共有する活用案](articles/2026-11-26-tetumemo-obsidian-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Old photo restorers compared: which one keeps the real face? (ComfyUI)](articles/2026-12-18-author-old-photo-restorers-compared-which-one-keeps-the-real-face-comfyui.md) — unverified / unverified。比較結果は作者の報告。実用性・再現性は未確認。顔の一致スコアの測定条件や統計的な一般性は十分に確認できない。
 - [Omaha cyberattack: ransomware and data theft confirmed](articles/2026-12-23-author-omaha-cyberattack-ransomware-and-data-theft-confirmed.md) — unverified / 盗まれたデータの種類・量・関係機関は記事公開時点で調査中。記事は、露出したサーバーのmachine keysを置き換える助言をWizに帰属させているが、個別環境での適用可否や効果は確認されていない。INCグループの関与は未確認と記事中で明記されている。
 - [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q](articles/2026-12-19-author-on-the-birch-and-swinnerton-dyer-conjecture-for-elliptic-curves-over-q.md) — unverified / rank equalityの証明は著者（OpenAI）の主張であり、独立した数学的検証の完了はこの確認では確かめていない。強いBSD公式の証明を示すものとしては扱わない。
@@ -33211,6 +33241,7 @@
 - [Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較](articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md) — unverified / 77.1〜81.2 tok/s、GPUメモリ約14GB、ロード13.4秒、2ファイルのSHA-256一致は記事著者の報告で、独立検証は未実施。速度比較は記載された日本語3問の範囲で、記事自身も精度比較ではないとしている。配布元評価の再現、長文・コード・思考あり、16GB GPU 1枚での動作は確認されていない。記事の表示日付には2026-12-20と2026-12-15の両方があるため、公開日は本文中の2026-12-15を採用。
 - [Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かした記録と、NVMe初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-nvme-ollama.md) — unverified / Qwen4の速度・VRAM等の数値は著者による各プロンプト1回の簡易測定で、独立した再現確認はない。記事も思考モード有効時、64K以上の文脈、1 GPU指定での比較や品質評価は未実施としている。記事の手順・測定結果はunverified。
 - [Qwen4-35B-A3BをRTX 5060 Ti 16GB×2で動かす実測と、SSD初期化・Ollamaモデル移行手順](articles/2026-12-13-author-qwen4-35b-a3b-rtx-5060-ti-16gb-2-ssd-ollama.md) — unverified / 実測は著者の環境（Windows、RTX 5060 Ti 16GB×2、Ollama 0.40.22）で各プロンプト1回の簡易測定。独立した再現確認はない。SSD初期化は選択したディスクのデータを消去し得るため、記事もディスク番号と容量の確認を案内している。
+- [Qwen4-35B-A3B向けUnsloth Dynamic v3.5 GGUFのアブレーション検討](articles/2026-12-30-support_huihui-qwen4-35b-a3b-unsloth-dynamic-v3.5-gguf.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Qwen4-35b: enable_thinking `false` is honestly underrated](articles/2026-12-11-author-qwen4-35b-enable_thinking-false-is-honestly-underrated.md) — unverified / 作業時間が50–75%短縮したという数値とベンチマーク値は投稿者の記述で、独立検証されていない。ベンチマーク値の対応関係も投稿本文だけでは明確でない。公式資料は切替機能を説明しているが、この投稿の速度・品質上の効果を裏付けてはいない。
 - [Qwen4-Max now available on AI Gateway](articles/2026-11-15-author-qwen4-max-now-available-on-ai-gateway.md) — unverified / 料金、無料枠、利用上限、アカウント・APIキー・カードの要否はこの記事では確認できない。Blender等での利用例は著者の説明であり、独立した動作検証ではない。
 - [Qwen4-Max: Your New Teammate Has Arrived](articles/2026-11-16-author-qwen4-max-your-new-teammate-has-arrived-0bcef1caf0.md) — unverified / 公式記事ではQwen4-27Bの公開予定、16GB RAMでの動作条件、必要な実行環境を確認できない。投稿中のこれらの主張は未確認。
@@ -33668,6 +33699,7 @@
 - [Workers AIの無料枠を個人向けの小規模なベクトル検索に使う案](articles/2026-12-30-mapleleafv233-workers-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Working with AI](articles/2026-11-23-author-working-with-ai.md) — unverified / 記事はAnthropicの顧客58社への定性的インタビューに基づき、無作為または体系的な代表サンプルではないと明記されている。投稿にある「来年採用予定の審査担当者を9割削減」という個別の話と、週10時間を犬の散歩に使うという引用は、確認した記事本文では確認できなかった。
 - [WorldAtlas: World Generation toward World Intelligence の統一ベンチマーク](articles/2026-12-17-author-worldatlas-world-generation-toward-world-intelligence.md) — unverified / 論文に記載された評価結果・効果は著者らの報告であり、独立した再現や実用性は未確認。公式READMEにはLinux、NVIDIA GPU、Python 3.10以上などの条件や手順があるが、こちらでは実行確認していない。
+- [WorldClaw 2.0の対話型3D環境生成をゲーム・ロボットシミュレーションに検討する](articles/2026-12-30-samsom32450-worldclaw-2.0-3d.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence-910aae2237d99053.md) — unverified / 機能やカタログ数は論文の記載に基づく。独立した実機検証や性能比較の裏付けとしては扱わない。
 - [WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md) — unverified / 論文の抽象部は再現可能な比較や「測定可能な世界知能」への前進を主張しているが、それらの有効性を独立に検証したものではない。リポジトリの推論にはLinux・NVIDIA CUDA GPU等が推奨・要求され、モデルごとにチェックポイント、依存環境、VRAM等の条件が異なる。
 - [WorldLatent: A Unified 4D Latent Space for World Perception and Generation](articles/2026-11-23-author-worldlatent-a-unified-4d-latent-space-for-world-perception-and-generation.md) — unverified / 性能値や生成品質は論文著者による実験報告で、独立した再現確認ではない。確認した論文・プロジェクトページには重みや推論コードの配布案内を確認できなかった。
@@ -34022,6 +34054,7 @@
 - [国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ](articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md) — unverified / 試行結果とモデルへの評価は記事著者の報告で、独立した再現確認はない。配布元はモデルを研究プレビューとし、本番利用向けに検証していないと説明している。記事著者のNemotron系アーキテクチャに関する因果推定は、配布元資料で確認された結論ではない。
 - [国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え](articles/2026-12-28-author-llm-llm-jp-4.2-8b-33b.md) — unverified / 比較スコアはLLMCによる評価として記事と公式資料に記載されている。独立した再現結果ではなく、記事だけでは評価条件の詳細を確認できない。
 - [国立情報学研究所とSakana AIがAI開発に向けた協定書を締結](articles/2026-12-25-author-sakana-ai-ai.md) — unverified / 記事は協定と今後の開発計画を発表したもので、連携システムの完成や性能・安全性は確認されていない。試験提供は2027年の予定として記載されている。
+- [場面ごとの指示で3D空間音響を生成する制作案](articles/2026-12-30-tetumemo-3d.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [士業向けAIエージェント活用と守秘情報の扱い方](articles/2026-12-08-author-ai.md) — unverified / 具体的なCLAUDE.mdの記述例や設定手順は記事本文には掲載されておらず、講演で示したとの著者の説明にとどまる。著者の実践・効果の記述や情報分類の助言は独立検証されていないため、実用性・再現性および各事務所への適用可否は未確認。
 - [复旦大学中国研究院发布《AI与公共交通：平台技术赋能行业转型》调研报告](articles/2026-12-10-author-ai.md) — unverified / 記事は調査報告の概要と研究院による紹介。記載された運行実績・効果は報告内の主張として扱い、独立した実測結果とは区別する。
 - [外部AI APIの遅延・制限に備えた運用設計](articles/2026-12-29-kanta13jp1-ai-api.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
@@ -34064,6 +34097,7 @@
 - [小鳥遊ねむさんの作例から分かる、Museの「スペース」で作ると便利なものの選び方](articles/2026-11-08-author-muse.md) — unverified / HTML/CSS/JavaScript対応、スペースごとのデータベース、別端末で同じデータを見られるという投稿内の説明は、確認したMeta公式資料では技術仕様まで裏付けられなかった。投稿者の説明として扱う。実用性・再現性は独立確認していない（unverified）。
 - [山桜削り出しとfinalの技術支援を紹介する有線イヤホン「AIP2」開発記事](articles/2026-12-15-author-final-aip2.md) — unverified / 価格・予約状況・発売予定は記事公開時点の情報であり、現在の販売状況や価格はこの記事から確認できない。音質や試作5台の測定結果は記事中の取材対象者および著者の報告で、独立した再測定は確認していない。
 - [工程のボトルネックを見つけ、削除から自動化まで順に見直す方法](articles/2026-12-30-tetumemo-364fe28b.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [巨大ロボの砲撃を重く見せる反動演出の検討ポイント](articles/2026-12-30-nagi_aiwatch-fbfe1599.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [希平のX投稿運用・コンテンツ検証メモ](articles/2026-11-22-author-x.md) — unverified / 投稿者が述べる各テーマの投稿数・閲覧数や、方法を借りた他者の成果は本人の報告であり、独立した実測として確認していない。XpandMaxの配布元ページはフォロワー数表示を説明しているが、表示の正確性や選題・閲覧数への効果は確認していない。
 - [店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査](articles/2026-10-27-author-ai-65.2-spinno.md) — unverified / 対象は「生成AI」という言葉を知り、月2～3回以上実店舗を利用する23～65歳の男女224名へのインターネット調査。実際に見た販促物で生成AIが使われていたかは確認していない。結果を消費者全体の意見や、AI利用への拒否感が多数派でなくなったことの証明として一般化できるかは、この資料だけでは確認できない。
 - [当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）](articles/2026-12-18-author-2.md) — unverified / 第2報では12月18日に確認した複数サーバーへの不正アクセスの影響範囲と再開時期は未確定。
@@ -34248,6 +34282,8 @@
 - [言語モデルの内部状態をRAG索引に使う研究](articles/2026-12-29-ai_hakase-rag.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [言語モデルの重みの破損を視覚的に体験する実験](articles/2026-11-26-ai_hakase-8d4648c2.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [記事とSkillsを悩み別に探す「AI活用ナビ」](articles/2026-12-30-tetumemo-skills-ai.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [記事とSkillsを悩み別に探す「AI活用ナビ」の紹介](articles/2026-12-30-tetumemo-skills-ai-f3ecb2706b1386b3.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
+- [記事を漫画と解説アニメにする制作フローの紹介](articles/2026-12-30-tetumemo-749b0186.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）](links/article/exbridge.jp-qr-kurage.md) — unverified / 記事は2026年12月8日付。作者は関連商品の配布ページでプロトタイプとし、サーバー環境によっては動かない可能性があると説明している。記事中の機能・効果や利用条件は作者の記述として扱い、実用性・再現性は独立確認していない。
 - [設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）](articles/2026-12-08-author-qr-kurage.md) — unverified / 記事の公開日は2026-12-08。機能・保存先・データ送信等は著者の記述であり、独立確認していない。
 - [設定画1枚から3D紹介動画を作る工程の紹介](articles/2026-12-06-author-1-3d.md) — unverified / 投稿者の報告では24.6秒のフルHD動画を作成したとしているが、成果物や各工程の詳細設定はこの確認では独立検証していない。投稿本文にある「モデルの形が1ミリも崩れない」などの効果も投稿者の主張として扱う。投稿の公開日は検索で確認できた投稿アーカイブ表示に基づくため、X上の一次表示では確認できていない。
@@ -36668,6 +36704,7 @@
 - [Qwen-Image 2.1 (ComfyUI Repackaged)](models/image-gen/comfy-org-qwen-image-2.1.md) — unverified / 投稿はfp8重みと述べるが、配布カードの主要モデル一覧はbf16とint8_convrot。fp8の配布は同カードで確認できないため記載を除いた。商用利用には別途ライセンスが必要。
 - [Qwen-Image 2.1 Direct Pixel Head](models/image-gen/pocis-qwen-image-2.1-pixelhead.md) — unverified / 元投稿の5.55 ms・1024→2048約12 ms・67倍という数値は、確認したモデルカードのベンチマークに見当たらず、版や測定条件を確認できません。カード掲載の速度・画質値は配布者の報告であり、独立実測ではありません。
 - [Qwen-Image-2.1 360° Panorama Outpaint LoRA v0.1](models/image-gen/nomadoor-qwen-image-2.1-360-panorama-outpaint-lora.md) — unverified / LoRAは単一の学習実行による中間チェックポイントで、配布者は一部の場面で継ぎ目が崩れること、人物の歪み、通常のスナップ写真では配置が難しいこと、写実以外のスタイルは未テストと記載。投稿者の別LoRAとの比較評価も独立検証ではない。
+- [Qwen-Image-2.1 Text Encoder (Heretic) — GGUF · FP8 · bf16](models/image-gen/pottokao-qwen-image-2.1-text-encoder-heretic-gguf.md) — unverified / 「拒否率95%減」「通常プロンプトで品質低下なし」「参照画像最大10枚」「透過画像生成」は投稿本文の主張。確認したモデルカードには拒否率の測定値（5/100）とbf16版での別スクリプト再確認（0/20）が記載されているが、独立検証ではない。投稿の品質・参照枚数・透過生成の各主張を独立には確認していない。
 - [Qwen-Image-Edit-2511](models/image-gen/qwen-qwen-image-edit-2511.md) — unverified / 投稿者が挙げた24～32GB VRAM環境での実行可否は、公式モデルカードに記載がなく未確認。公式カードの掲載モデルは20Bパラメータ、BF16。量子化版など別配布物の条件はこの登録では確認していない。
 - [RMBG-3.0-Comfy](models/image-gen/briaai-rmbg-3.0-comfy.md) — unverified / 配布リポジトリのREADMEにはComfyUIの版、必要ノード、具体的な実行手順、VRAM要件の記載がありません。元モデル公式カードにある32 GB以上というGPU要件は、ComfyUI用再梱包版の実行条件として確認できていません。配布リポジトリのライセンス表示はCC BY-NC 4.0です。元モデル公式カードは非商用利用向けと記載しています。
 - [Raphael AI](links/image-gen/https-raphael.app.md) — unverified / 紹介リンクのraphael.aiは原チェック時接続不能。無制限は低速側の条件であり、すべての生成が無料・無制限ではない。現在の有料条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -39901,6 +39938,7 @@
 - [Robotic](entries/other/lexuge-robotic.md) — unverified / ライセンスは確認できず。既知の送信元のみが対象で、全通信の遮断は保証されない。 GitHub APIでライセンスを確認できていません。
 - [PartCAD](entries/other/partcad-partcad.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [crate](entries/other/oneamendez-crate-ios.md) — unverified / 無料Appleアカウントでの署名が7日間有効という投稿の条件は、READMEで確認できない。
+- [Oathburn](entries/other/oathbreaker-ai-oathburn.md) — unverified / READMEが説明する機能・所要時間は作者側の記述。個別モデルでの効果や再現性は独立確認していない。
 - [Obsidian Developer Docs](entries/other/obsidianmd-obsidian-developer-docs.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [人间防骗指南](entries/other/qerssd-howtoavoidscams.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文の405篇・1,601件・刑責フィルター144篇という記載に対し、READMEは470篇・1,859件・181篇と記載。集計時点や条件の差は確認できない。 投稿文は405篇・1,601件・刑責フィルター144篇と述べるが、添付READMEは470篇・1,859件・181篇と記載。対象時点や集計条件の説明はREADME内で確認できないため、掲載数はREADMEの記載として扱う。防犯・法律上の説明や効果は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [KIKUmap](entries/other/tang1693-kikumap.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
@@ -41450,6 +41488,7 @@
 - [ACE Music V1 Flash](entries/tts-audio/ace-music-ace-music-v1-flash.md) — unverified / READMEはApple silicon/Linux x86-64向けシェル導入、Windows向けPowerShell導入を案内している。8 GB GPUメモリ等のハードウェア条件やベンチマーク結果はREADMEの記述であり、独立した実機検証は未確認。
 - [free-voice-clone](entries/tts-audio/0xsojalsec-free-voice-clone.md) — unverified / README記載のモデル情報や性能・機能の主張は、リンク先の各一次資料との照合や実用・再現性の確認をしていない。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [Phonon (ptts)](entries/tts-audio/gradium-ai-xn-ptts.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Stem Fission](entries/tts-audio/facebookresearch-stem-fission.md) — unverified / READMEの品質評価や速度に関する記述は作者側の説明で、独立した実測として確認していない。投稿本文の聴取評価値と約150万曲に関する説明は、添付READMEでは確認できない。
 - [Hojo-TTS-Light](entries/tts-audio/hojoai-hojo-tts-light.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はV2のストリーミング実行手順を案内しているが、READMEではストリーミング対応が未完了のロードマップ項目にある。 投稿はストリーミング実行手順を案内しているが、READMEではストリーミング対応は未完了。具体的な実行コマンドと日本語対応は不明。
 - [Audiobook Creator](entries/tts-audio/prakharsr-audiobook-creator.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) — unverified / 最新リリースのタグと公開日時は確認できなかった。スキルの起動、生成音の品質・所要時間、個別API機能の課金条件と生成物の商用利用条件は未検証。
