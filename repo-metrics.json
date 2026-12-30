@@ -775,14 +775,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:39:02Z",
+      "fetched_at": "2026-12-30T10:40:28Z",
       "forks": 1,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 14738,
+      "size_kb": 14859,
       "stars": 7,
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     "21ar/open-ui": {
       "archived": false,
@@ -4275,14 +4275,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:38:50Z",
+      "fetched_at": "2026-12-30T10:40:08Z",
       "forks": 60,
       "last_release": "v3.16.0-mac",
       "last_release_at": "2026-12-28",
-      "open_issues": 7,
-      "size_kb": 154053,
+      "open_issues": 10,
+      "size_kb": 336810,
       "stars": 625,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "benjitaylor/skills": {
       "archived": false,
@@ -4429,14 +4429,14 @@
       "commit_cadence": "daily",
       "commits_30d": 24,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:38:52Z",
+      "fetched_at": "2026-12-30T10:40:14Z",
       "forks": 167,
       "last_release": "v0.108.0",
       "last_release_at": "2026-12-15",
-      "open_issues": 7,
-      "size_kb": 11818,
-      "stars": 812,
-      "updated": "2026-12-23"
+      "open_issues": 1,
+      "size_kb": 12769,
+      "stars": 814,
+      "updated": "2026-12-30"
     },
     "bkingfilm/lapian-notes": {
       "archived": false,
@@ -4609,16 +4609,16 @@
     "bluemap-minecraft/bluemap": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 41,
-      "commits_90d": 86,
-      "fetched_at": "2026-12-29T01:39:08Z",
-      "forks": 268,
+      "commits_30d": 46,
+      "commits_90d": 93,
+      "fetched_at": "2026-12-30T10:40:41Z",
+      "forks": 271,
       "last_release": "v5.31",
       "last_release_at": "2026-12-09",
-      "open_issues": 19,
-      "size_kb": 8619,
-      "stars": 2895,
-      "updated": "2026-12-28"
+      "open_issues": 18,
+      "size_kb": 8593,
+      "stars": 2897,
+      "updated": "2026-12-30"
     },
     "bmoscon/cryptofeed": {
       "archived": false,
@@ -5087,14 +5087,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:39:11Z",
-      "forks": 12470,
+      "fetched_at": "2026-12-30T10:40:47Z",
+      "forks": 12552,
       "last_release": "v2.2.0",
       "last_release_at": "2026-11-04",
-      "open_issues": 1226,
-      "size_kb": 135959,
-      "stars": 87133,
-      "updated": "2026-12-29"
+      "open_issues": 926,
+      "size_kb": 139128,
+      "stars": 87622,
+      "updated": "2026-12-30"
     },
     "bytedance/latentsync": {
       "archived": false,
@@ -18065,14 +18065,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:38:55Z",
-      "forks": 37592,
+      "fetched_at": "2026-12-30T10:40:18Z",
+      "forks": 37621,
       "last_release": "r188",
       "last_release_at": "2026-12-21",
-      "open_issues": 417,
-      "size_kb": 1719244,
-      "stars": 123237,
-      "updated": "2026-12-29"
+      "open_issues": 414,
+      "size_kb": 1719754,
+      "stars": 123447,
+      "updated": "2026-12-30"
     },
     "mrexodia/ida-pro-mcp": {
       "archived": false,
@@ -19129,13 +19129,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-29T01:38:58Z",
-      "forks": 81,
+      "fetched_at": "2026-12-30T10:40:23Z",
+      "forks": 82,
       "last_release": "v1.3",
       "last_release_at": "2026-12-09",
       "open_issues": 94,
       "size_kb": 12129,
-      "stars": 1377,
+      "stars": 1382,
       "updated": "2026-12-09"
     },
     "numpy/numpy": {
@@ -20709,9 +20709,9 @@
     "oxylabs/web-api-skills": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 43,
+      "commits_30d": 42,
       "commits_90d": 72,
-      "fetched_at": "2026-12-29T01:39:05Z",
+      "fetched_at": "2026-12-30T10:40:34Z",
       "forks": 3,
       "last_release": "",
       "last_release_at": "",
