@@ -1,5 +1,5 @@
 {
-  "count": 14485,
+  "count": 14500,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75213,6 +75213,28 @@
       ]
     },
     {
+      "name": "AI動画生成ツールの無料枠を選ぶ際の確認点",
+      "genre": "article",
+      "url": "https://x.com/qinshihuang818/status/2138095354188791896",
+      "author": "qinshihuang818",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/qinshihuang818/status/2138095354188791896"
+      ],
+      "fetched_at": "2026-12-30T04:26:44.556540+00:00",
+      "path": "articles/2026-12-30-qinshihuang818-ai.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "AI専用APIを分類・音声処理に使い分ける検討",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137885325104234541",
@@ -75357,6 +75379,28 @@
       ],
       "fetched_at": "2026-12-21T14:48:26.816559+00:00",
       "path": "articles/2026-12-21-author-ai-windows-os-kora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI時代の七つの課題を整理し個人の対応策を記録する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138010770877415905",
+      "author": "kanta13jp1",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138010770877415905"
+      ],
+      "fetched_at": "2026-12-30T03:56:03.415080+00:00",
+      "path": "articles/2026-12-29-kanta13jp1-ai-fcc4dbc6a115249c.md",
       "purposes": [
         "unclassified"
       ]
@@ -75509,6 +75553,28 @@
       ]
     },
     {
+      "name": "AI無料利用枠の期限管理と切り替え準備",
+      "genre": "article",
+      "url": "https://x.com/HeadlineThtr/status/2138099267218903358",
+      "author": "HeadlineThtr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/HeadlineThtr/status/2138099267218903358"
+      ],
+      "fetched_at": "2026-12-30T04:24:33.259809+00:00",
+      "path": "articles/2026-12-30-headlinethtr-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI生成コードと障害対応をめぐる逸話",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2113584267141734746",
@@ -75634,6 +75700,28 @@
       "path": "articles/2026-12-21-author-ai-9cc9d3d36fd945c8.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI短編ドラマ制作におけるキャラクター・場面・絵コンテ生成",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2137988019093205336",
+      "author": "bkdgiffug",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2137988019093205336"
+      ],
+      "fetched_at": "2026-12-30T04:08:04.186541+00:00",
+      "path": "articles/2026-12-29-bkdgiffug-ai.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -104794,6 +104882,29 @@
       ]
     },
     {
+      "name": "MAGI-2の低ビット量子化版を用いた動画生成の実行例",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138101694911361419",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138101694911361419"
+      ],
+      "fetched_at": "2026-12-30T03:52:53.962509+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-magi-2.md",
+      "purposes": [
+        "video-gen",
+        "model-serving"
+      ]
+    },
+    {
       "name": "MAGI-2の公開ウェイト、商用ライセンスと実行要件",
       "genre": "article",
       "url": "https://insight.tmcnet.com/insight/magi-2-video-model-opens-its-weights-but-limits-commercial-use-575f95",
@@ -112706,6 +112817,28 @@
       "path": "articles/2026-11-16-author-pan-2-comfyui.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "PC向けWPSの買い切りライセンスを検討する際の情報",
+      "genre": "article",
+      "url": "https://x.com/ruyi3699/status/2138073834368725447",
+      "author": "ruyi3699",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/ruyi3699/status/2138073834368725447"
+      ],
+      "fetched_at": "2026-12-30T04:06:08.080333+00:00",
+      "path": "articles/2026-12-30-ruyi3699-pc-wps.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -129533,6 +129666,28 @@
       ]
     },
     {
+      "name": "n8nと無料APIを使った動画企画候補の自動収集",
+      "genre": "article",
+      "url": "https://x.com/AINoSleep/status/2138102559936315398",
+      "author": "AINoSleep",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/AINoSleep/status/2138102559936315398"
+      ],
+      "fetched_at": "2026-12-30T03:52:55.400301+00:00",
+      "path": "articles/2026-12-30-ainosleep-n8n-api.md",
+      "purposes": [
+        "automation"
+      ]
+    },
+    {
       "name": "oMLX向けDirectional steeringの実験提案（Qwen3.8 Flash Next）",
       "genre": "article",
       "url": "https://github.com/jundot/omlx/discussions/5461",
@@ -130965,6 +131120,25 @@
       "path": "articles/2026-10-24-author-com.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "これから10年で人類が全勝しなければならないAI時代の7つの戦い",
+      "genre": "article",
+      "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138010770877415905"
+      ],
+      "fetched_at": "2026-12-30T03:55:11.183856+00:00",
+      "path": "articles/2026-12-28-author-10-ai-7.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -134237,6 +134411,28 @@
       ]
     },
     {
+      "name": "人物写真と羊毛フェルト風フィギュアの対照ポスター制作",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2125807175327236258",
+      "author": "Leviwoyun",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2125807175327236258"
+      ],
+      "fetched_at": "2026-12-30T03:49:26.406610+00:00",
+      "path": "articles/2026-11-26-leviwoyun-6576f187.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "人生进阶指南：一个普通人的失败、恢复与重新学习",
       "genre": "article",
       "url": "https://byoungd.github.io/up/",
@@ -136135,6 +136331,28 @@
       ]
     },
     {
+      "name": "大規模モデルの生成時にメモリ使用量を観察する",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2138102718657171827",
+      "author": "sep_is_heim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2138102718657171827"
+      ],
+      "fetched_at": "2026-12-30T03:52:15.076798+00:00",
+      "path": "articles/2026-12-30-sep_is_heim-4323559b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
       "genre": "article",
       "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
@@ -137932,6 +138150,28 @@
       ]
     },
     {
+      "name": "検索と本文取得をAIの企画・事実確認に活用する",
+      "genre": "article",
+      "url": "https://x.com/InkEagleVision/status/2138092712238682515",
+      "author": "InkEagleVision",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/InkEagleVision/status/2138092712238682515"
+      ],
+      "fetched_at": "2026-12-30T04:28:29.299279+00:00",
+      "path": "articles/2026-12-30-inkeaglevision-ai.md",
+      "purposes": [
+        "web-tools"
+      ]
+    },
+    {
       "name": "業務エージェントの共通基盤と用途別テンプレート",
       "genre": "article",
       "url": "https://x.com/i/article/2119183829785305088",
@@ -138553,6 +138793,28 @@
       "path": "articles/2026-11-26-awe0_io-fa7bbf02.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "無料トークン枠を使ったモデルの効果・費用の試算",
+      "genre": "article",
+      "url": "https://x.com/Th0mf7/status/2138101039714721803",
+      "author": "Th0mf7",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Th0mf7/status/2138101039714721803"
+      ],
+      "fetched_at": "2026-12-30T03:55:59.466032+00:00",
+      "path": "articles/2026-12-30-th0mf7-5ac43677.md",
+      "purposes": [
+        "vision"
       ]
     },
     {
@@ -139583,6 +139845,28 @@
       "path": "articles/2026-11-17-author-d1.2-d1.2-ultra.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "画像・動画生成サービスの無料枠と商用利用条件を検討する",
+      "genre": "article",
+      "url": "https://x.com/Amaoamiao/status/2138107823229989136",
+      "author": "Amaoamiao",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Amaoamiao/status/2138107823229989136"
+      ],
+      "fetched_at": "2026-12-30T04:03:46.774623+00:00",
+      "path": "articles/2026-12-30-amaoamiao-3b27cda3.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -141976,6 +142260,28 @@
       "path": "articles/2026-12-24-author-3b1a29b6.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "音声モデルによる配音と話者を区別した録音の文字起こし",
+      "genre": "article",
+      "url": "https://x.com/RongZhou798456/status/2138102772621054112",
+      "author": "RongZhou798456",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/RongZhou798456/status/2138102772621054112"
+      ],
+      "fetched_at": "2026-12-30T03:48:39.867847+00:00",
+      "path": "articles/2026-12-30-rongzhou798456-36caf6b9.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -429968,6 +430274,40 @@
       "purposes": [
         "video-gen",
         "graphics"
+      ]
+    },
+    {
+      "name": "Video Light Transfer",
+      "genre": "video-gen",
+      "url": "https://github.com/gokayfem/video-light-transfer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サンプル動画と深度モデルはコードのMITライセンスの対象外であり、それぞれの利用条件は未確認。",
+      "repo": "gokayfem/video-light-transfer",
+      "stars": 39,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 2851,
+      "language": "Python",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2137958574781305015"
+      ],
+      "fetched_at": "2026-12-30T04:27:52.561810+00:00",
+      "path": "entries/video-gen/gokayfem-video-light-transfer.md",
+      "summary": "一方の動画から変化する光の信号を推定し、もう一方の動画の既存画素に照明を適用する。READMEによると、対象動画の動きや質感を使い、音声があれば出力に含める。通常のRGB動画だけでは照明や材質を一意に復元できず、元の照明が残る場合がある。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
