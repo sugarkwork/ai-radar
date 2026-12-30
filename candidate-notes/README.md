@@ -106,6 +106,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2138096588023353362)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138096576224784608)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2138096552451477677)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/i/status/2136751477247082503>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970866965369088)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2137970843313668456)
@@ -467,6 +472,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ax_accomplir の投稿](https://x.com/ax_accomplir/status/2138168530868543661)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ax_accomplir の投稿](https://x.com/ax_accomplir/status/2138148365934227683)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ax_accomplir の投稿](https://x.com/ax_accomplir/status/2138128267232129384)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2137933366750265619)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2137917171527536816)
@@ -619,6 +628,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2137893846113513729)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2125819444001661000)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2125803300817662154)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RachidSettas の投稿](https://x.com/RachidSettas/status/2125764972584059145)
@@ -724,6 +735,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2137900192313823524)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2138091263295660430)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2137827637108023730)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2137946978915070331)
@@ -765,6 +778,8 @@
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2137915794889785816)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Evernote_Lab の投稿](https://x.com/Evernote_Lab/status/2137877070751637742)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: EvelynnBailey の投稿](https://x.com/EvelynnBailey/status/2138170264341172527)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Ethan_Chan_ai の投稿](https://x.com/Ethan_Chan_ai/status/2137882751856714065)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
