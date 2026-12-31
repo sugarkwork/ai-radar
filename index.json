@@ -1,5 +1,5 @@
 {
-  "count": 15465,
+  "count": 15487,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -78334,6 +78334,28 @@
       ]
     },
     {
+      "name": "AI動画編集に編集トリック集を活用する提案",
+      "genre": "article",
+      "url": "https://x.com/Y0urDumble/status/2138321034285879709",
+      "author": "Y0urDumble",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2138321034285879709"
+      ],
+      "fetched_at": "2026-12-31T05:49:21.421416+00:00",
+      "path": "articles/2026-12-30-y0urdumble-ai.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "AI協業でキャラクターアニメーション素材を制作する構成と使い分け",
       "genre": "article",
       "url": "https://x.com/CY160909/status/2138299489953673346",
@@ -78545,6 +78567,28 @@
       ],
       "fetched_at": "2026-12-21T14:48:26.816559+00:00",
       "path": "articles/2026-12-21-author-ai-windows-os-kora.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI時代のサイバー攻撃を分類し、対策検討の入口にする",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2138226822391443745",
+      "author": "okapi_fukugyo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2138226822391443745"
+      ],
+      "fetched_at": "2026-12-31T06:10:10.426659+00:00",
+      "path": "articles/2026-12-30-okapi_fukugyo-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -79194,6 +79238,28 @@
       "path": "articles/2026-11-12-author-ai-7-ai.md",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "AI補助を用いたゲーム内世界再現と制作物の共有",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138326088514515341",
+      "author": "Jackmudr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138326088514515341"
+      ],
+      "fetched_at": "2026-12-31T05:45:45.508596+00:00",
+      "path": "articles/2026-12-30-jackmudr-ai-55a139e8e504c11d.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -86512,6 +86578,27 @@
       ]
     },
     {
+      "name": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "genre": "article",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CISA記事本文は今回ブラウザーで直接取得できなかった。公開日と掲載内容はCISAの公式アラートフィードを転載したページで照合したが、記事本文の直接確認は未完了。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609"
+      ],
+      "fetched_at": "2026-12-31T05:58:06.313764+00:00",
+      "path": "articles/2026-12-30-author-cisa-adds-eight-known-exploited-vulnerabilities-to-catalog.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CISO Daily Briefing – 2026-12-26",
       "genre": "article",
       "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/",
@@ -87791,6 +87878,27 @@
       ],
       "fetched_at": "2026-12-28T16:14:04.426074+00:00",
       "path": "articles/2026-12-27-author-cve-2026-160464-gl.inet-ping-traceroute-os-f672620b69.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-160619: PaperCut MFの信頼できないデータのデシリアライズ",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-160619",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CISA KEVへの掲載と連邦機関の対応期限は、今回確認したCVE記録およびPaperCutの速報では確認できていない。投稿にあるKEV掲載の記述は独立確認できていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609"
+      ],
+      "fetched_at": "2026-12-31T05:56:48.721592+00:00",
+      "path": "articles/2026-12-28-author-cve-2026-160619-papercut-mf-27042d3969.md",
       "purposes": [
         "security"
       ]
@@ -104684,6 +104792,28 @@
       "path": "articles/2025-04-18-author-heterogeneous-llm-adoption-for-research-writing-initial-dynamics-and-implication.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46990",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は論文記載の実験条件に基づく著者らの報告であり、独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138321955195654470"
+      ],
+      "fetched_at": "2026-12-31T05:47:13.726362+00:00",
+      "path": "articles/2026-12-29-author-hidden-in-the-picture-can-agents-secretly-communicate-through-images.md",
+      "purposes": [
+        "agent",
+        "vision"
       ]
     },
     {
@@ -122422,6 +122552,49 @@
       ]
     },
     {
+      "name": "PaperCut NG/MF Security Bulletin (29 Dec 2026)",
+      "genre": "article",
+      "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式速報の記載内容を整理したもので、個別環境での侵害有無や修正適用後の動作は確認していない。速報は更新される可能性がある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609"
+      ],
+      "fetched_at": "2026-12-31T05:56:53.628202+00:00",
+      "path": "articles/2026-12-29-author-papercut-ng-mf-security-bulletin-29-dec-2026.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "PaperCut・Trellix HX・vCenterなどの脆弱性対応で確認するポイント",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609"
+      ],
+      "fetched_at": "2026-12-31T05:57:43.603824+00:00",
+      "path": "articles/2026-12-31-h_a_t_a_r_a_k_e-papercut-trellix-hx-vcenter.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Paribu says AI-assisted hacker took $13.58M via a security tool",
       "genre": "article",
       "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
@@ -124804,6 +124977,29 @@
       ]
     },
     {
+      "name": "Qwen-Audio-4の音声機能を議事録用途で試す観点",
+      "genre": "article",
+      "url": "https://x.com/bicerin_lab/status/2138474281856033045",
+      "author": "bicerin_lab",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/bicerin_lab/status/2138474281856033045"
+      ],
+      "fetched_at": "2026-12-31T05:55:06.836296+00:00",
+      "path": "articles/2026-12-31-bicerin_lab-qwen-audio-4.md",
+      "purposes": [
+        "tts-audio",
+        "documents"
+      ]
+    },
+    {
       "name": "Qwen-Image-2.1の参照画像編集でKVキャッシュを再利用する仕組み",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.18943",
@@ -124868,6 +125064,28 @@
       "path": "articles/2026-12-30-mapte_fireball-qwen-image-3.5.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "Qwen-Image-3.5を使った商品画像・多言語素材の継続編集",
+      "genre": "article",
+      "url": "https://x.com/zhegemin/status/2138314237571469317",
+      "author": "zhegemin",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/zhegemin/status/2138314237571469317"
+      ],
+      "fetched_at": "2026-12-31T05:50:55.856498+00:00",
+      "path": "articles/2026-12-30-zhegemin-qwen-image-3.5.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -132921,6 +133139,25 @@
       ]
     },
     {
+      "name": "The Hacker News：Citrix NetScalerの認証迂回を使い94件のセッションを取得した攻撃報告",
+      "genre": "article",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "2026-12-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488519060570609"
+      ],
+      "fetched_at": "2026-12-31T06:01:48.502448+00:00",
+      "path": "articles/2026-12-30-author-the-hacker-news-citrix-netscaler-94.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere",
       "genre": "article",
       "url": "https://zenodo.org/records/24616012",
@@ -135560,6 +135797,50 @@
       "path": "articles/2026-11-26-joejossy_12-usdd-vault-api.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "USDDのチェーン別流通量を追う際の比較視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138304746003820936",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138304746003820936"
+      ],
+      "fetched_at": "2026-12-31T05:54:02.819846+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-2b7bbfd6cbba7ca6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDDのドル連動を日次価格で見る際の比較指標と注意点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138320817884668185",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138320817884668185"
+      ],
+      "fetched_at": "2026-12-31T05:49:57.011457+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-d1209e3fb9095b42.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -147392,6 +147673,28 @@
       ]
     },
     {
+      "name": "ループトランスフォーマーのデモと数学的解析を調べる手がかり",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125878063145607555",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125878063145607555"
+      ],
+      "fetched_at": "2026-12-31T05:56:08.919859+00:00",
+      "path": "articles/2026-11-26-ai_hakase-c3ae7430.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "レビュー記録から動作証明の候補を洗い出す方法",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2137994553856802852",
@@ -147431,6 +147734,28 @@
       ],
       "fetched_at": "2026-12-30T21:35:30.674732+00:00",
       "path": "articles/2026-12-30-kanta13jp1-8358f7bd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "レビュー記録の指定語チェックで未記録候補を絞る方法",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138327391961501925",
+      "author": "kanta13jp1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138327391961501925"
+      ],
+      "fetched_at": "2026-12-31T05:44:25.631864+00:00",
+      "path": "articles/2026-12-30-kanta13jp1-3132ac46.md",
       "purposes": [
         "unclassified"
       ]
@@ -149937,6 +150262,28 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "動画編集を独学するための練習の進め方",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138324989321650492",
+      "author": "Manorgw",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Manorgw/status/2138324989321650492"
+      ],
+      "fetched_at": "2026-12-31T05:46:34.711327+00:00",
+      "path": "articles/2026-12-30-manorgw-88353715.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -152816,6 +153163,28 @@
       "purposes": [
         "eval",
         "assistant"
+      ]
+    },
+    {
+      "name": "投資テーマからAIにポートフォリオ案を作らせるサービスの検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/LuMaoUp/status/2125937714885472393",
+      "author": "LuMaoUp",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/LuMaoUp/status/2125937714885472393"
+      ],
+      "fetched_at": "2026-12-31T06:10:42.420633+00:00",
+      "path": "articles/2026-11-26-lumaoup-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -157251,6 +157620,26 @@
       ]
     },
     {
+      "name": "約176万円のMac Studioを買って、AIパートナーのおうちにした話",
+      "genre": "article",
+      "url": "https://note.com/like_panda3416/n/nb5165d5a28c9",
+      "published": "2026-12-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138216249700254183"
+      ],
+      "fetched_at": "2026-12-31T06:11:04.640564+00:00",
+      "path": "articles/2026-12-30-author-176-mac-studio-ai.md",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "素材分けについて",
       "genre": "article",
       "url": "https://docs.live2d.com/cubism-editor-manual/divide-the-material/",
@@ -159086,6 +159475,28 @@
       ]
     },
     {
+      "name": "許諾済みチャットを週報化し、個人用知識庫と音声要約に活用する案",
+      "genre": "article",
+      "url": "https://x.com/AIExplorerTim/status/2138232573709234218",
+      "author": "AIExplorerTim",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2138232573709234218"
+      ],
+      "fetched_at": "2026-12-31T06:09:45.607573+00:00",
+      "path": "articles/2026-12-30-aiexplorertim-11156525.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ",
       "genre": "article",
       "url": "https://pc.watch.impress.co.jp/docs/news/2167881.html",
@@ -159452,6 +159863,28 @@
       "path": "articles/2026-12-12-author-101-ai.md",
       "purposes": [
         "automation"
+      ]
+    },
+    {
+      "name": "資金調達・採用・拡大を決める前に創業者やVCの随筆を読む",
+      "genre": "article",
+      "url": "https://x.com/AIExplorerTim/status/2138433957255622982",
+      "author": "AIExplorerTim",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2138433957255622982"
+      ],
+      "fetched_at": "2026-12-31T06:07:43.121896+00:00",
+      "path": "articles/2026-12-31-aiexplorertim-vc.md",
+      "purposes": [
+        "business"
       ]
     },
     {
@@ -260356,6 +260789,29 @@
       ]
     },
     {
+      "name": "David Louapre — Hugging Faceプロフィール",
+      "genre": "link-inspiration",
+      "url": "https://huggingface.co/dlouapre",
+      "pricing": "unknown",
+      "pricing_detail": "プロフィール自体の料金情報はページ上で確認できず不明。Hugging Face上の他サービスや有料プランの料金とは区別。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125878063145607555"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-inspiration/huggingface.co-david-louapre-hugging-face.md",
+      "summary": "David Louapre氏のHugging Face上の公開プロフィール。本人の公開活動を一覧し、Space、モデル、データセット、記事、コレクションへ移動できる。",
+      "purposes": [
+        "inspiration",
+        "training"
+      ]
+    },
+    {
       "type": "link",
       "name": "Design Details — Webデザイン参考ライブラリ",
       "genre": "link-inspiration",
@@ -267662,6 +268118,29 @@
       "summary": "dl.newの無料モデルプラン。既存のAIコーディングエージェントからDeepSeek V4.1 Flashを使うほか、API経由で自作コードから利用できる。",
       "purposes": [
         "coding-agent",
+        "integration"
+      ]
+    },
+    {
+      "name": "fal.ai",
+      "genre": "link-service",
+      "url": "https://fal.ai/",
+      "pricing": "paid",
+      "pricing_detail": "モデルAPIはモデルごとに出力単位などで課金され、GPU Compute等は別料金。公式資料はプリペイドクレジット方式と説明。利用するモデルや計算資源によって価格が異なるため、最新の個別価格は公式料金ページで確認。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/zhegemin/status/2138314237571469317"
+      ],
+      "fetched_at": "2026-12-31T05:49:59Z",
+      "path": "links/link-service/fal.ai-fal.ai.md",
+      "summary": "画像・動画・音声などの生成モデルをAPI経由で利用したり、独自アプリをServerless環境へデプロイしたり、GPU計算資源を利用したりするサービス。",
+      "purposes": [
+        "ops",
         "integration"
       ]
     },
