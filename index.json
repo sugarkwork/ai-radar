@@ -1,5 +1,5 @@
 {
-  "count": 15182,
+  "count": 15204,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41415,6 +41415,40 @@
       ]
     },
     {
+      "name": "Cherry Studio",
+      "genre": "agent-framework",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "repo": "CherryHQ/cherry-studio",
+      "license": "AGPL-3.0",
+      "stars": 54984,
+      "language": "TypeScript",
+      "created": "2024-05-24",
+      "updated": "2026-12-31",
+      "forks": 5505,
+      "open_issues": 4300,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1252055,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2138261068363579635"
+      ],
+      "fetched_at": "2026-12-31T00:34:39.123883+00:00",
+      "path": "entries/agent-framework/cherryhq-cherry-studio.md",
+      "summary": "Windows・macOS・Linux向けのAIワークステーション。複数モデルとの会話、エージェントによるファイルやツールを使った複数段階のタスク、Skills・MCPによる拡張、スケジュール実行、メッセージングプラットフォームとの連携に対応するとREADMEに記載。ファイル・フォルダー・Webページからのナレッジベー",
+      "purposes": [
+        "agent-framework",
+        "web-ui",
+        "web-tools"
+      ]
+    },
+    {
       "name": "AIRI",
       "genre": "agent-framework",
       "url": "https://github.com/moeru-ai/airi",
@@ -76957,6 +76991,29 @@
       ]
     },
     {
+      "name": "AIスキルでナレーション付き解説動画を作る活用案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2125873442943570273",
+      "author": "RoundtableSpace",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2125873442943570273"
+      ],
+      "fetched_at": "2026-12-31T00:48:01.631451+00:00",
+      "path": "articles/2026-11-26-roundtablespace-ai.md",
+      "purposes": [
+        "video-gen",
+        "learning"
+      ]
+    },
+    {
       "name": "AIセキュリティ短信 2026年12月号",
       "genre": "article",
       "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf",
@@ -77443,6 +77500,28 @@
       ]
     },
     {
+      "name": "AI動画で自然な歩行と微笑みを指示するプロンプト設計のヒント",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138230708728631362",
+      "author": "Phantom_202601",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138230708728631362"
+      ],
+      "fetched_at": "2026-12-31T00:45:34.508701+00:00",
+      "path": "articles/2026-12-30-phantom_202601-ai.md",
+      "purposes": [
+        "prompting"
+      ]
+    },
+    {
       "name": "AI動画のショット間の連続性を保つための確認・プロンプト手順",
       "genre": "article",
       "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ygjoqo/this_higgsfield_film_looks_amazing_shot_by_shot/",
@@ -77780,6 +77859,28 @@
       ],
       "fetched_at": "2026-12-26T23:41:09.644234+00:00",
       "path": "articles/2025-10-06-author-ai-layerx-ceo-2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI時代の職務棚卸しと13週間のキャリア計画をAIと検討する",
+      "genre": "article",
+      "url": "https://x.com/Karloeb0/status/2138263836688089371",
+      "author": "Karloeb0",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Karloeb0/status/2138263836688089371"
+      ],
+      "fetched_at": "2026-12-31T00:33:07.937437+00:00",
+      "path": "articles/2026-12-30-karloeb0-ai-13-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -90136,6 +90237,29 @@
       ]
     },
     {
+      "name": "Codex・反重力・Museを使った抖音向けAI活用の検討",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138180156405785085",
+      "author": "yttySs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/yttySs/status/2138180156405785085"
+      ],
+      "fetched_at": "2026-12-31T00:57:47.718591+00:00",
+      "path": "articles/2026-12-30-yttyss-codex-muse-ai.md",
+      "purposes": [
+        "coding-agent",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Coding Agent Index v2.0: Claude Opus 5.5 Leads at 61.7",
       "genre": "article",
       "url": "https://cellcog.ai/blog/artificial-analysis-coding-agent-index/",
@@ -94756,6 +94880,27 @@
       "path": "articles/2025-10-16-author-equipping-agents-for-the-real-world-with-agent-skills.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Eri Dervishi：Godot自然场景的迭代式渲染检查",
+      "genre": "article",
+      "url": "https://x.com/eridots/status/2137648192338428291",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者对场景制作和迭代流程的描述未独立验证；帖子未提供工程文件、着色器代码或可复现步骤。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138213519350964384"
+      ],
+      "fetched_at": "2026-12-31T00:52:52.827433+00:00",
+      "path": "articles/2026-12-28-author-eri-dervishi-godot.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -101648,6 +101793,28 @@
       ]
     },
     {
+      "name": "Grok Botの業務設計・自動化・運用を検討するための実践案",
+      "genre": "article",
+      "url": "https://x.com/Karloeb0/status/2138233638273831369",
+      "author": "Karloeb0",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Karloeb0/status/2138233638273831369"
+      ],
+      "fetched_at": "2026-12-31T00:43:28.833696+00:00",
+      "path": "articles/2026-12-30-karloeb0-grok-bot.md",
+      "purposes": [
+        "automation"
+      ]
+    },
+    {
       "name": "Grok Botの週間利用上限倍増告知をめぐる適用範囲の不一致",
       "genre": "article",
       "url": "https://hk.news.yahoo.com/grok-bot-%E5%80%8B%E4%BA%BA%E6%96%B9%E6%A1%88-%E6%AF%8F%E9%80%B1%E7%94%A8%E9%87%8F%E9%99%90%E6%99%82%E5%80%8D%E5%A2%9E%E8%87%B3-1-100820480.html",
@@ -102526,6 +102693,28 @@
       "path": "articles/2026-11-23-author-head-anything-correspondence-guided-joint-generation-of-3d-heads-from-few-images.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Headshot 3で写真や頭部メッシュから表情付きキャラクターを作る",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138221061892133160",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138221061892133160"
+      ],
+      "fetched_at": "2026-12-31T00:50:22.052491+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-headshot-3.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -108234,6 +108423,28 @@
       ]
     },
     {
+      "name": "Krea 2派生モデルでLoRA調整を省いて写実表現を試す",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138239090265108773",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138239090265108773"
+      ],
+      "fetched_at": "2026-12-31T00:41:11.513169+00:00",
+      "path": "articles/2026-12-30-aiaicreate-krea-2-lora.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Krisp Voice Isolation APIの紹介とベンチマーク手順",
       "genre": "article",
       "url": "https://krisp.ai/blog/introducing-voice-isolation-api/",
@@ -111830,6 +112041,25 @@
         "training",
         "ops",
         "model-design"
+      ]
+    },
+    {
+      "name": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.27973",
+      "published": "2026-11-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125862119853953492"
+      ],
+      "fetched_at": "2026-12-31T00:45:36.541195+00:00",
+      "path": "articles/2026-11-20-author-memonce-a-scalable-memory-architecture-for-large-language-models.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -140023,6 +140253,28 @@
       ]
     },
     {
+      "name": "アプリ審査前の拒否リスクを点検する自動チェックの活用",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125877232174321716",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125877232174321716"
+      ],
+      "fetched_at": "2026-12-31T00:53:22.933204+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-edd614bf.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "アプリ更新の段階配信で障害拡大を抑える判断基準",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2138368507335393663",
@@ -143226,6 +143478,28 @@
       "path": "articles/2026-12-29-tidelines_ai-ff480554.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "モデル自身による重み編集を検討する研究事例",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125869920873333228",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125869920873333228"
+      ],
+      "fetched_at": "2026-12-31T00:28:50.123868+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-563d637d.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -146867,6 +147141,28 @@
       "purposes": [
         "training",
         "hardware"
+      ]
+    },
+    {
+      "name": "大規模な戦闘シミュレーションで独自物理核と商用エンジンを組み合わせる考え方",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138190857681481922",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138190857681481922"
+      ],
+      "fetched_at": "2026-12-31T00:57:32.241807+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-002d7af6.md",
+      "purposes": [
+        "graphics"
       ]
     },
     {
@@ -153763,6 +154059,29 @@
       ]
     },
     {
+      "name": "計算資源と反蒸留策が大規模言語モデルの公開時期に与える影響",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125907314574344382",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125907314574344382"
+      ],
+      "fetched_at": "2026-12-31T00:51:58.513278+00:00",
+      "path": "articles/2026-11-26-nft_chen-260e725a.md",
+      "purposes": [
+        "training",
+        "language"
+      ]
+    },
+    {
       "name": "記事とSkillsを悩み別に探す「AI活用ナビ」",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138153170538991845",
@@ -154420,6 +154739,28 @@
       ]
     },
     {
+      "name": "軽量シェーダーと照明調整でゲーム画面の奥行きを高める",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138205956270076251",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138205956270076251"
+      ],
+      "fetched_at": "2026-12-31T00:53:57.808061+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-cadc0b5a.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "软件正在变得短暂、即时生成且只供需求者使用",
       "genre": "article",
       "url": "https://x.com/levelsio/status/2137130869139931146",
@@ -154498,6 +154839,31 @@
       "purposes": [
         "assistant",
         "agent"
+      ]
+    },
+    {
+      "name": "運動アプリの種目表示に使える3Dエクササイズ素材集",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138239476795363442",
+      "author": "aiaicreate",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138239476795363442"
+      ],
+      "fetched_at": "2026-12-31T00:40:31.434216+00:00",
+      "path": "articles/2026-12-30-aiaicreate-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "training",
+        "animation"
       ]
     },
     {
@@ -154584,6 +154950,29 @@
         "coding-agent",
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "重み共有とループ構造を使う言語モデル設計の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125878061757243703",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125878061757243703"
+      ],
+      "fetched_at": "2026-12-31T00:54:03.533315+00:00",
+      "path": "articles/2026-11-26-ai_hakase-80c4e91c.md",
+      "purposes": [
+        "language",
+        "model-design"
       ]
     },
     {
@@ -154765,6 +155154,28 @@
       "path": "articles/2026-12-30-stretchcloud-ai-7e17896b073c0a99.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "長時間の自律コーディングを評価する観点",
+      "genre": "article",
+      "url": "https://x.com/flxrnc/status/2138216690655605083",
+      "author": "flxrnc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/flxrnc/status/2138216690655605083"
+      ],
+      "fetched_at": "2026-12-31T00:51:00.111083+00:00",
+      "path": "articles/2026-12-30-flxrnc-f6266912.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -185016,6 +185427,42 @@
       "purposes": [
         "coding-agent",
         "language"
+      ]
+    },
+    {
+      "name": "Three.js Game Starter Kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/vibegameengine/web-starter-kit",
+      "repo": "vibegameengine/web-starter-kit",
+      "license": "unknown",
+      "stars": 153,
+      "language": "Python",
+      "created": "2026-07-04",
+      "updated": "2026-11-11",
+      "forks": 29,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 55684,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「10 roles」と「72 composable skills」はプロジェクトの記載。本文後半の一覧には「70 agent skills」とあり、skills数の表記が一致しないため確定できない。README記載の5.2 MB→0.7 MBもプロジェクトの例示で、独立測定ではない。リポジトリのライセンスは取得済み情報でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138228615133188314"
+      ],
+      "fetched_at": "2026-12-31T00:46:55.418765+00:00",
+      "path": "entries/coding-agent/vibegameengine-web-starter-kit.md",
+      "summary": "READMEでは、Vite 8・React 19・TypeScript・Three.jsを使うブラウザーゲーム向けスターターと説明している。コーディングエージェント向けの役割・スキル、Blenderのモデリング、マテリアル、照明、リギング、書き出しを扱う同梱ワークフロー、GLB/glTFのテクスチャ変換やジオメトリ・ア",
+      "purposes": [
+        "coding-agent",
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -259962,6 +260409,30 @@
       ]
     },
     {
+      "name": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "genre": "link-service",
+      "url": "https://clare-nie.github.io/MemOnce/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金の記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1Mトークン時のキャッシュ削減・速度などの性能値は公式ページの著者報告。独立した実測や一般環境での再現性は未確認。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125862119853953492"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-service/clare-nie.github.io-memonce-a-scalable-memory-architecture-for-large-language-mo.md",
+      "summary": "長い文脈を扱う言語モデルで、過去情報の保持に伴うKVキャッシュの負荷を抑えることを目指す研究アーキテクチャ。",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Microsoft 365 家庭版免费试用",
       "genre": "link-service",
       "url": "https://www.microsoft.com/zh-cn/microsoft-365/try",
@@ -271636,6 +272107,41 @@
       "purposes": [
         "mcp-server",
         "development"
+      ]
+    },
+    {
+      "name": "Substance Designer MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/matthieuhuguet/substance-designer-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順・対応条件は作者の説明に基づき、独立した実機検証はしていません。Substance 3D Designer 15.x（15.0.3でテストと記載）、ブリッジ用Python 3.12以上、uv、MCP対応クライアントが必要です。",
+      "repo": "matthieuhuguet/substance-designer-mcp",
+      "stars": 79,
+      "forks": 16,
+      "open_issues": 1,
+      "size_kb": 141,
+      "language": "Python",
+      "created": "2026-02-19",
+      "updated": "2026-05-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138236161277771878"
+      ],
+      "fetched_at": "2026-12-31T00:41:18.726619+00:00",
+      "path": "entries/mcp-server/matthieuhuguet-substance-designer-mcp.md",
+      "summary": "READMEによると、MCP対応AIクライアントからSubstance 3D Designerのグラフを調べ、作成・編集できます。ノードの作成、接続、パラメータ設定、PBR素材グラフやハイトマップ専用グラフの一括作成、既存グラフへのレシピ適用に対応すると説明されています。レシピは79種と記載されています。",
+      "purposes": [
+        "mcp-server",
+        "3d-motion"
       ]
     },
     {
@@ -286855,6 +287361,42 @@
         "model-serving",
         "language",
         "model-design"
+      ]
+    },
+    {
+      "name": "MemOnce",
+      "genre": "model-serving",
+      "url": "https://github.com/Clare-Nie/MemOnce",
+      "repo": "Clare-Nie/MemOnce",
+      "license": "Apache-2.0",
+      "stars": 48,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-27",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 34,
+      "size_kb": 4515,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1M contextでの性能値や比較結果はREADMEの報告であり、独立実測として確認していない。実行条件の詳細はREADME抜粋から確認できず、対応言語も不明。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125862119853953492"
+      ],
+      "fetched_at": "2026-12-31T00:45:05.543776+00:00",
+      "path": "entries/model-serving/clare-nie-memonce.md",
+      "summary": "長文脈言語モデル向けのメモリ構成を実装し、チェックポイントとベースのQwen3.5-4Bを使った推論を行う。READMEにはJSONL入力によるバッチ推論と組み込みデモの手順がある。",
+      "purposes": [
+        "model-serving",
+        "language",
+        "hardware"
       ]
     },
     {
