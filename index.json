@@ -1,5 +1,5 @@
 {
-  "count": 16197,
+  "count": 16245,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16259,6 +16259,43 @@
       ]
     },
     {
+      "name": "Text-To-VRMA",
+      "genre": "3d-motion",
+      "url": "https://github.com/Kirakun0328/text-to-vrma",
+      "repo": "Kirakun0328/text-to-vrma",
+      "license": "MIT",
+      "stars": 239,
+      "language": "JavaScript",
+      "created": "2026-07-14",
+      "updated": "2026-11-17",
+      "forks": 28,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 25983,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明は作者による記載。独立した実機検証は確認していない。ARDYエンジンは任意の追加セットアップが必要で、README記載では約20GBのダウンロードが必要。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138065781544059352"
+      ],
+      "fetched_at": "2026-12-31T12:39:27.412895+00:00",
+      "path": "entries/3d-motion/kirakun0328-text-to-vrma.md",
+      "summary": "テキストの指示からVRMキャラクター向けのモーションを生成し、VRMA（.vrma）ファイルとして保存できるWebアプリ。READMEにはLLMキーフレームとNVIDIA ARDYの2種類の生成エンジン、VRM 0.x／1.0の読み込み、再生、GIF・動画書き出しが記載されている。生成モーションの品質補助については、幾",
+      "purposes": [
+        "3d-motion",
+        "language",
+        "web-ui",
+        "animation"
+      ]
+    },
+    {
       "name": "AnyWater",
       "genre": "3d-motion",
       "url": "https://github.com/apekshik/anywater",
@@ -21030,6 +21067,42 @@
       "summary": "Tripoの3D生成機能をBlenderに統合し、テキスト、単一画像、複数視点画像から3Dモデルを生成するとREADMEは説明している。生成の進捗を表示する機能も記載されている。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "IZANAGI",
+      "genre": "3d-motion",
+      "url": "https://github.com/KarimElHannouti/IZANAGI",
+      "repo": "KarimElHannouti/IZANAGI",
+      "license": "unknown",
+      "stars": 93,
+      "language": "Python",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "forks": 11,
+      "open_issues": 1,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 23231,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは末尾が「TAPNext++ (Google DeepMind) and Depth Anything V2 Small are und」で途切れているため、追加依存のライセンス条件を確認できない。IZANAGI本体は非商用利用のみ。ActionMesh V2とSuperAnimalも非商用等の独自条件があり、Advanced Skeletonは業務利用に別ライセンスが必要。性能値・動作例はREADMEに記載された限られたクリップでの作者報告で、独立検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2138591013304496445"
+      ],
+      "fetched_at": "2026-12-31T12:49:14.113430+00:00",
+      "path": "entries/3d-motion/karimelhannouti-izanagi.md",
+      "summary": "動画からMaya用のリグ付きキャラクターを作成するツール。READMEによると、入力動画またはActionMesh V2で生成した動くメッシュから、関節・スキンウェイトを推定し、UV付きのクアッドメッシュ、動画の色を使ったテクスチャ、Advanced SkeletonのIK/FKコントロール、編集可能なアニメーションカ",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "animation"
       ]
     },
     {
@@ -27104,6 +27177,40 @@
       ]
     },
     {
+      "name": "Heuristic Code Field",
+      "genre": "3d-motion",
+      "url": "https://github.com/henry123-boy/heuristic-code-field",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PSNR値や比較結果はREADMEに記載された作者側の評価で、独立した再測定は未確認。学習にはCUDAが必要と記載されているが、具体的な対応GPUや環境別の再現性はREADMEから確認できない。",
+      "repo": "henry123-boy/heuristic-code-field",
+      "stars": 24,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 22195,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2138575894663082227"
+      ],
+      "fetched_at": "2026-12-31T12:50:41.332602+00:00",
+      "path": "entries/3d-motion/henry123-boy-heuristic-code-field.md",
+      "summary": "各world.pyが、問い合わせ点に対する表面値とRGBを返す短いNumPyプログラムとして3Dシーンを表現する。共通のBlenderレンダラーでプレビューでき、公開済みフィールドの再生はCPUで可能とREADMEに記載。新しいシーンのフィッティング、表現の比較、バイト数とPSNRの評価手順も掲載されている。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Meridian",
       "genre": "3d-motion",
       "url": "https://github.com/Naxela/Meridian",
@@ -30002,6 +30109,41 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "GameCrafter",
+      "genre": "3d-motion",
+      "url": "https://github.com/YeyingLab/GameCrafter",
+      "repo": "YeyingLab/GameCrafter",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-09-24",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 781433,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成サービスはアカウント固有のアクセスが必要で、READMEの記録環境はWindows、Python 3.12、Blender 5.2.1、Unreal Engine 5.8、Visual Studio 2022。ネイティブ統合の再現には別途ツール、対応モーション資産、サービスアクセスが必要。READMEは新規実行で生成物が同一になることを保証せず、プロセスと受け入れ条件の再現を説明している。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2138560818388324598"
+      ],
+      "fetched_at": "2026-12-31T12:53:40.336749+00:00",
+      "path": "entries/3d-motion/yeyinglab-gamecrafter.md",
+      "summary": "テキストプロンプトと任意の参照画像から、探索と近接ボス戦が共存する編集可能なUnreal Engineプロジェクトを生成するフレームワーク。READMEは、プレイヤーとボスのメッシュ、スキニング、モーションのリターゲット、3種類のカメラ視点、RGB・深度・セマンティックID・スケルトン・構造的ホワイトボックスの同期出力",
+      "purposes": [
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -54861,6 +55003,40 @@
       ]
     },
     {
+      "name": "Memory OS",
+      "genre": "agent-framework",
+      "url": "https://github.com/ClaudioDrews/memory-os",
+      "repo": "ClaudioDrews/memory-os",
+      "license": "MIT",
+      "stars": 1457,
+      "language": "Python",
+      "created": "2026-05-31",
+      "updated": "2026-12-23",
+      "forks": 136,
+      "open_issues": 12,
+      "commits_30d": 57,
+      "commit_cadence": "daily",
+      "commits_90d": 57,
+      "size_kb": 844,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された実行検証はUbuntu 24.04、Hermes v1.0.0と特定のモデル・設定に限られます。他のLLMプロバイダー、モデル、メッセージングプラットフォームでの動作は未確認とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138122932907843841"
+      ],
+      "fetched_at": "2026-12-31T12:32:46.520966+00:00",
+      "path": "entries/agent-framework/claudiodrews-memory-os.md",
+      "summary": "Hermes Agentに、会話履歴の検索、構造化された事実の保存・検索、WikiやFabricの記憶、セッションへの関連コンテキスト注入を追加する。READMEでは、会話履歴をQdrantに10分ごとに索引化し、意味検索とキーワード検索を行うと説明しています。",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Claude-Skills",
       "genre": "agent-framework",
       "url": "https://github.com/borghei/Claude-Skills",
@@ -63131,6 +63307,40 @@
       ]
     },
     {
+      "name": "jev-use",
+      "genre": "agent-framework",
+      "url": "https://github.com/savka777/jev-use",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順について、実機での動作や再現性は独立に確認していません。投稿にある「135星」は取得時点の値で、現在値を示すものではありません。",
+      "repo": "savka777/jev-use",
+      "stars": 135,
+      "forks": 19,
+      "open_issues": 1,
+      "size_kb": 274,
+      "language": "Swift",
+      "created": "2026-09-19",
+      "updated": "2026-09-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138266638034018400"
+      ],
+      "fetched_at": "2026-12-31T12:28:11.833225+00:00",
+      "path": "entries/agent-framework/savka777-jev-use.md",
+      "summary": "macOSで音声またはテキストによるPC操作を行うアプリ。READMEによると、前面アプリのアクセシビリティツリーから画面要素を読み取り、Jevが次の操作と対象を選択し、macOS上で実行します。実行後に画面を再読込して結果を確認し、DONE・BLOCKED・WAITまで処理を繰り返す構成です。スクリーンショットは使わ",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "DreamVerse Harness",
       "genre": "agent-framework",
       "url": "https://github.com/fastvideo-project/dreamverse-harness",
@@ -65763,6 +65973,40 @@
       ]
     },
     {
+      "name": "hermes-afterthought",
+      "genre": "agent-framework",
+      "url": "https://github.com/MrNutellaKeks/hermes-afterthought",
+      "repo": "MrNutellaKeks/hermes-afterthought",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-30",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 626,
+      "archived": false,
+      "stars": 60,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138122932907843841"
+      ],
+      "fetched_at": "2026-12-31T12:32:31.716566+00:00",
+      "path": "entries/agent-framework/mrnutellakeks-hermes-afterthought.md",
+      "summary": "Hermes Agentの会話が途切れた後、約束・保留中の決定・レビュー待ちPR・日付などのスレッドを追跡し、期限時にGitHub、ウェブ、以前の会話やメモリを確認して通知要否を判断する。PRのマージや在庫状況などの定期確認、長時間続くcronジョブやPRチェックの失敗調査、任意のGmail・Google Calend",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "pi-fusion",
       "genre": "agent-framework",
       "url": "https://github.com/synthetic-recon/pi-fusion",
@@ -66038,6 +66282,41 @@
       "summary": "名前付きのAIエージェントが会話・メモリ・スケジュールを保持し、共有コンピューター上のブラウザー、シェル、ファイルシステムを使う。ツール実行の承認、エージェント間の引き継ぎ、グループスレッド、ルーチン、ACP対応エディターとの接続機能をREADMEが説明している。",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "Hermes Guide",
+      "genre": "agent-framework",
+      "url": "https://github.com/iap/hermes-guide",
+      "repo": "iap/hermes-guide",
+      "license": "MIT",
+      "stars": 52,
+      "language": "Python",
+      "created": "2026-08-17",
+      "updated": "2026-12-31",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 95,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4421,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138122932907843841"
+      ],
+      "fetched_at": "2026-12-31T12:33:32.209303+00:00",
+      "path": "entries/agent-framework/iap-hermes-guide.md",
+      "summary": "Hermes Agent向けのコミュニティ製ガイド。プラグインは /hermes-doctor または hermes guide から設定、コンテキスト、MCP、スキル、コマンド、フック、プラグイン、メモリ、セッション、ストレージ、ダッシュボード、更新、ゲートウェイ、表示を読み取り専用で診断する。別途、各領域のトラブル",
+      "purposes": [
+        "agent-framework",
+        "data"
       ]
     },
     {
@@ -67229,6 +67508,40 @@
         "eval",
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "jevMail",
+      "genre": "agent-framework",
+      "url": "https://github.com/ilyamk/jev-gmail-ai-spam-filter-and-labeling",
+      "repo": "ilyamk/jev-gmail-ai-spam-filter-and-labeling",
+      "license": "MIT",
+      "stars": 28,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-11-11",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 16100,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・価格・データ取り扱いに関する説明は作者の記述です。独立した実機検証は行っていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138266638034018400"
+      ],
+      "fetched_at": "2026-12-31T12:28:49.711555+00:00",
+      "path": "entries/agent-framework/ilyamk-jev-gmail-ai-spam-filter-and-labeling.md",
+      "summary": "Google Apps Scriptプロジェクトとして自分のGoogleアカウント内で動かし、Gmailのメッセージを設定した最大12個のラベルへ分類します。最初にヘッダーとGmail snippetをJevへ送り、信頼度がしきい値未満の場合やアーカイブに強い根拠が必要な場合は本文テキストを取得して再分類します。プレビ",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -79504,6 +79817,28 @@
       ]
     },
     {
+      "name": "AIエージェント群の監視記録を用いた評価と監督上の論点",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138587224031768929",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138587224031768929"
+      ],
+      "fetched_at": "2026-12-31T12:51:53.834043+00:00",
+      "path": "articles/2026-12-31-tetumemo-ai-76e4de92c909896f.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AIエージェント開発を無料で学ぶための資料構成と4週間の学習案",
       "genre": "article",
       "url": "https://x.com/hellboy_code/status/2138566717441757474",
@@ -80967,6 +81302,28 @@
       ]
     },
     {
+      "name": "AI応募文と大量案出しが競争に与える影響の見方",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2138257658931253704",
+      "author": "masahirochaen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138257658931253704"
+      ],
+      "fetched_at": "2026-12-31T12:29:36.825136+00:00",
+      "path": "articles/2026-12-30-masahirochaen-ai-6a3d8ff4a4008755.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI推論市場の利用量と経済活動を区別する見方",
       "genre": "article",
       "url": "https://x.com/davewardonline/status/2138062178351477113",
@@ -82138,6 +82495,28 @@
       "path": "articles/2026-12-20-author-ai-anthropic.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "AI調査エージェント構築の参考リポジトリ5件",
+      "genre": "article",
+      "url": "https://x.com/Shoumya23/status/2125921618501505485",
+      "author": "Shoumya23",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Shoumya23/status/2125921618501505485"
+      ],
+      "fetched_at": "2026-12-31T12:36:42.908194+00:00",
+      "path": "articles/2026-11-26-shoumya23-ai-5.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -86538,6 +86917,27 @@
       ]
     },
     {
+      "name": "Astra 6.3 struggles hard in long-horizon, multi-day phased build",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/codex/comments/1yw99us/astra_63_struggles_hard_in_longhorizon_multiday/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の個別環境での報告であり、モデル一般の性能や原因を示す独立検証ではない。コメントの運用案についても効果は確認されていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138224174191820943"
+      ],
+      "fetched_at": "2026-12-31T12:30:24.731560+00:00",
+      "path": "articles/2026-12-29-author-astra-6.3-struggles-hard-in-long-horizon-multi-day-phased-build.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Astraで三線の物理モデル音源を試作する",
       "genre": "article",
       "url": "https://x.com/Awed_Urshy/status/2138518911054438518",
@@ -87408,6 +87808,50 @@
       "path": "articles/2026-12-30-joejossy_12-btt-72f1939e31a24e47.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "BTT関連指標を公告前に記録し、後日比較する方法",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138100847783419936",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138100847783419936"
+      ],
+      "fetched_at": "2026-12-31T12:44:05.307444+00:00",
+      "path": "articles/2026-12-30-joejossy_12-btt-dcdaaab3ba3108c7.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTT関連指標を公告前後で比較するための基準値保存",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138100619080605985",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138100619080605985"
+      ],
+      "fetched_at": "2026-12-31T12:46:40.136560+00:00",
+      "path": "articles/2026-12-30-joejossy_12-btt-b74b556f8389c0db.md",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -96612,6 +97056,28 @@
       ]
     },
     {
+      "name": "ComfyUIで静止画と一言から映像・音声を生成する制作例",
+      "genre": "article",
+      "url": "https://x.com/DreamErislia/status/2138081912178495604",
+      "author": "DreamErislia",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/DreamErislia/status/2138081912178495604"
+      ],
+      "fetched_at": "2026-12-31T12:38:44.732891+00:00",
+      "path": "articles/2026-12-30-dreamerislia-comfyui.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ComfyUIで音源を4トラックに分離するカスタムノードの活用検討",
       "genre": "article",
       "url": "https://x.com/aiaicreate/status/2138308347288068381",
@@ -97205,6 +97671,27 @@
       ]
     },
     {
+      "name": "Could Chinese IP theft destroy the US AI lead?",
+      "genre": "article",
+      "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結論はAI企業の知財流出や計算資源などに関する仮定に強く依存し、著者自身も分析を推測的で不確実性が高いとしている。記事中の推定値は独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/lunkertw/status/2138107006003433978"
+      ],
+      "fetched_at": "2026-12-31T12:40:14.823259+00:00",
+      "path": "articles/2026-12-30-author-could-chinese-ip-theft-destroy-the-us-ai-lead.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Covert underperformance on safety research tasks",
       "genre": "article",
       "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
@@ -97439,6 +97926,28 @@
       "purposes": [
         "3d-motion",
         "training"
+      ]
+    },
+    {
+      "name": "CubicleでAIエージェントにGitHubプロジェクトの作業を割り当てる",
+      "genre": "article",
+      "url": "https://x.com/dextune/status/2138606108633698782",
+      "author": "dextune",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2138606108633698782"
+      ],
+      "fetched_at": "2026-12-31T12:48:47.020541+00:00",
+      "path": "articles/2026-12-31-dextune-cubicle-ai-github.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -104204,6 +104713,28 @@
       ]
     },
     {
+      "name": "GPT-6.3 Astra System Card: Model Safety and Behavior",
+      "genre": "article",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が報告した400問の作成経緯、問題品質、他ユーザーの類似事例は独立に確認していない。公式カードの評価結果は特定の評価条件でのモデル挙動を示すもので、投稿者の個別事例を検証したものではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138224174191820943"
+      ],
+      "fetched_at": "2026-12-31T12:30:16.520329+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-system-card-model-safety-and-behavior.md",
+      "purposes": [
+        "assistant",
+        "agent"
+      ]
+    },
+    {
       "name": "GPT-6.3 Astra for Professional Musicians",
       "genre": "article",
       "url": "https://x.com/i/article/2131455583412965376",
@@ -108924,6 +109455,29 @@
       "path": "articles/2026-12-30-karloeb0-grok-bot.md",
       "purposes": [
         "automation"
+      ]
+    },
+    {
+      "name": "Grok Botの活用例：ブックマーク整理から中古品販売まで",
+      "genre": "article",
+      "url": "https://x.com/GitTrend0x/status/2138198752665960469",
+      "author": "GitTrend0x",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138198752665960469"
+      ],
+      "fetched_at": "2026-12-31T12:30:59.027919+00:00",
+      "path": "articles/2026-12-30-gittrend0x-grok-bot.md",
+      "purposes": [
+        "web-tools",
+        "business"
       ]
     },
     {
@@ -114859,6 +115413,28 @@
         "agent",
         "robotics",
         "animation"
+      ]
+    },
+    {
+      "name": "Jevを使ったメール分類・音声操作・コメント検査・表分析・ブラウザー自動化の用途例",
+      "genre": "article",
+      "url": "https://x.com/GitTrend0x/status/2138266638034018400",
+      "author": "GitTrend0x",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138266638034018400"
+      ],
+      "fetched_at": "2026-12-31T12:29:30.831026+00:00",
+      "path": "articles/2026-12-30-gittrend0x-jev.md",
+      "purposes": [
+        "automation"
       ]
     },
     {
@@ -140524,6 +141100,27 @@
       ]
     },
     {
+      "name": "The Paradox of Cheap Compute: How AI and Human Effort Interact in Contests",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.31648",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "理論研究であり、著者らも今後の実証研究を課題として挙げている。Freelancer.com研究の51%低下は別研究の結果で、本論文の実証結果ではない。投稿文の「過去の実績との相関が22%上昇」は別研究の版・指標に依存するため、本論文の主張としては扱わない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/masahirochaen/status/2138257658931253704"
+      ],
+      "fetched_at": "2026-12-31T12:29:11.523484+00:00",
+      "path": "articles/2026-12-18-author-the-paradox-of-cheap-compute-how-ai-and-human-effort-interact-in-contests.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The Price of Noise in Online Imitation Learning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.38141",
@@ -141905,6 +142502,29 @@
       "path": "articles/2026-12-30-stretchcloud-tinyasr.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "TinyASRを使った端末内音声文字起こしの活用案",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138275247032091115",
+      "author": "Jackmudr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138275247032091115"
+      ],
+      "fetched_at": "2026-12-31T12:28:15.511576+00:00",
+      "path": "articles/2026-12-30-jackmudr-tinyasr.md",
+      "purposes": [
+        "tts-audio",
+        "media"
       ]
     },
     {
@@ -144168,6 +144788,30 @@
       "path": "articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Unsloth Creative Studioでローカル画像・動画・音声生成を検討する",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138355282275361070",
+      "author": "NFT_Chen",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138355282275361070"
+      ],
+      "fetched_at": "2026-12-31T12:27:50.106268+00:00",
+      "path": "articles/2026-12-30-nft_chen-unsloth-creative-studio.md",
+      "purposes": [
+        "tts-audio",
+        "image-gen",
+        "video-gen"
       ]
     },
     {
@@ -154969,6 +155613,29 @@
       ]
     },
     {
+      "name": "セキュリティ公告の編集差分から欠落を見つけるAdvisoryGuardの活用",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138608358437384212",
+      "author": "Ryrenz",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138608358437384212"
+      ],
+      "fetched_at": "2026-12-31T12:46:53.614999+00:00",
+      "path": "articles/2026-12-31-ryrenz-advisoryguard.md",
+      "purposes": [
+        "security",
+        "hardware"
+      ]
+    },
+    {
       "name": "ソフトウェアエンジニアの仕事を「段」で捉える見取り図",
       "genre": "article",
       "url": "https://x.com/poteto/status/2130810986537885779",
@@ -155329,6 +155996,29 @@
       "path": "articles/2026-12-30-aiaicreate-bleed.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "デザイン制作の参考探しに使う10種のWebサイト集",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2138557316106494447",
+      "author": "RealMarvelX",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138557316106494447"
+      ],
+      "fetched_at": "2026-12-31T12:38:01.709499+00:00",
+      "path": "articles/2026-12-31-realmarvelx-10-web.md",
+      "purposes": [
+        "web-ui",
+        "3d-motion"
       ]
     },
     {
@@ -161586,6 +162276,28 @@
       ]
     },
     {
+      "name": "回転見本との重ね合わせで3Dキャラクターの斜め顔を調整する",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138608183795228673",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138608183795228673"
+      ],
+      "fetched_at": "2026-12-31T12:50:51.936762+00:00",
+      "path": "articles/2026-12-31-tetumemo-3d-b7ba8bf32101484c.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "固定条件が限られるロボット操作をコードの反復改善で試す事例",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2138071927344496940",
@@ -165213,6 +165925,27 @@
       ]
     },
     {
+      "name": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/049/101.htm",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は日経中文網やReutersなどの報道・発表を引用している。元記事が示す独立した訓練規模・性能データは確認できず、記載された数値や企業動向を独立検証済みの事実として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/lunkertw/status/2138107006003433978"
+      ],
+      "fetched_at": "2026-12-31T12:40:19.821939+00:00",
+      "path": "articles/2026-12-29-author-ai-97-200.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "日常の不便を解く小さな道具の題材例",
       "genre": "article",
       "url": "https://x.com/twryunosuke/status/2138124698378711284",
@@ -167731,6 +168464,28 @@
         "hardware",
         "agent",
         "writing"
+      ]
+    },
+    {
+      "name": "生成AI研究の論文監査で確認するデータ・評価・再現性",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138568527929917745",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138568527929917745"
+      ],
+      "fetched_at": "2026-12-31T12:52:40.590368+00:00",
+      "path": "articles/2026-12-31-nft_chen-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -170685,6 +171440,29 @@
       ]
     },
     {
+      "name": "自律型AIで株式売買コードのデータリーク検出用学習データを作る際の工程管理",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138224174191820943",
+      "author": "rS_alonewolf",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138224174191820943"
+      ],
+      "fetched_at": "2026-12-31T12:30:16.819668+00:00",
+      "path": "articles/2026-12-30-rs_alonewolf-ai.md",
+      "purposes": [
+        "training",
+        "finance-quant"
+      ]
+    },
+    {
       "name": "自律型AIにコード改修を任せる際の変更確認と監視",
       "genre": "article",
       "url": "https://x.com/Jackmudr/status/2138311167319875604",
@@ -172504,6 +173282,28 @@
       ],
       "fetched_at": "2026-12-30T16:39:35.624064+00:00",
       "path": "articles/2026-12-30-ai_hakase-92e99552.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "論文を引用する前に確認事項・再現記録・反証を調べる",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138577370608963989",
+      "author": "Ryrenz",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138577370608963989"
+      ],
+      "fetched_at": "2026-12-31T12:49:57.114009+00:00",
+      "path": "articles/2026-12-31-ryrenz-de29fcb9.md",
       "purposes": [
         "unclassified"
       ]
@@ -209509,6 +210309,38 @@
       ]
     },
     {
+      "name": "Pi Maestro",
+      "genre": "coding-agent",
+      "url": "https://github.com/emilioSp/pi-maestro",
+      "repo": "emilioSp/pi-maestro",
+      "license": "AGPL-3.0",
+      "stars": 63,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-12-21",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 9436,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138168389990334577"
+      ],
+      "fetched_at": "2026-12-31T12:32:00.930461+00:00",
+      "path": "entries/coding-agent/emiliosp-pi-maestro.md",
+      "summary": "Pi用拡張として、変更仕様と受け入れ基準を作成し、仕様作成だけで終了するか、承認した仕様に基づいて実装まで進める。実装後はverifierによる基準ごとの独立確認、simplifierによる振る舞いを変えない整理、scorerによる評価を個別に有効化できる。scorerの評価は正しさの証明ではない。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "ArchLayers",
       "genre": "coding-agent",
       "url": "https://github.com/wei-yuming/archlayers-skill",
@@ -212831,6 +213663,40 @@
       ]
     },
     {
+      "name": "pi-workspace-history",
+      "genre": "coding-agent",
+      "url": "https://github.com/wcldyx/pi-workspace-history",
+      "repo": "wcldyx/pi-workspace-history",
+      "license": "MIT",
+      "stars": 35,
+      "language": "TypeScript",
+      "created": "2026-04-28",
+      "updated": "2026-12-19",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 12228,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値は作者による測定結果で、独立した実測ではありません。復元対象外のパスや、履歴に保存されない変更の制約を確認してください。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138168389990334577"
+      ],
+      "fetched_at": "2026-12-31T12:31:52.310862+00:00",
+      "path": "entries/coding-agent/wcldyx-pi-workspace-history.md",
+      "summary": "Piのプロンプト単位でワークスペースのファイル状態と会話位置を記録し、/undoで直前の操作前へ戻せます。/redoで戻した操作を再適用し、/treeまたは二重Escapeで会話内の位置を選び、対応するファイル状態も復元できます。/diff [n]は変更差分の表示、/checkpoint [label]は現在のファイル",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "PixelForge — 2D Pixel Art & Game Asset Agent Skill",
       "genre": "coding-agent",
       "url": "https://github.com/ervareza/agent-skill-pixel-art",
@@ -213880,6 +214746,40 @@
       ]
     },
     {
+      "name": "pi-condense",
+      "genre": "coding-agent",
+      "url": "https://github.com/jjuraszek/pi-condense",
+      "repo": "jjuraszek/pi-condense",
+      "license": "MIT",
+      "stars": 28,
+      "language": "TypeScript",
+      "created": "2026-05-26",
+      "updated": "2026-12-16",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 49,
+      "size_kb": 2716,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実際の節約量や対応する実行環境・Piのバージョンを明記していません。コストや小型モデルを長く使えるという効果はREADMEにある作者の説明で、独立実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138168389990334577"
+      ],
+      "fetched_at": "2026-12-31T12:31:18.932228+00:00",
+      "path": "entries/coding-agent/jjuraszek-pi-condense.md",
+      "summary": "完了したツール呼び出しの出力を短い要約に置き換え、元の出力はセッションファイルに保持して参照から取得できる、とREADMEは説明しています。context_tree_queryで要約された元データを呼び戻せます。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "uni-slides",
       "genre": "coding-agent",
       "url": "https://github.com/lalalalulu2/uni-slides",
@@ -214301,6 +215201,41 @@
         "coding-agent",
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "PlayJev",
+      "genre": "coding-agent",
+      "url": "https://github.com/filedcom/playjev",
+      "repo": "filedcom/playjev",
+      "license": "MIT",
+      "stars": 25,
+      "language": "TypeScript",
+      "created": "2026-09-20",
+      "updated": "2026-12-20",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 491,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはEvals節の途中で切れており、末尾の仕様は確認できない。プロジェクトはexperimentalで、README自身が本番安定版ではないと説明している。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138266638034018400"
+      ],
+      "fetched_at": "2026-12-31T12:29:26.812280+00:00",
+      "path": "entries/coding-agent/filedcom-playjev.md",
+      "summary": "既存のPlaywrightページを自然言語で操作し、クリック、ページ遷移、フォーム入力、ページ状態の確認や選択を行うTypeScriptライブラリ。act()は対象を採点して操作を選び、Playwright経由で実行後に結果を検証する。check()、choose()、rate()も提供する。READMEでは、Jevが",
+      "purposes": [
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -215945,6 +216880,42 @@
       "summary": "READMEによると、ウェブデザイン、生画像、生動画、モーション、デザインシステムなどのCodex / Agent Skillsを集めたリポジトリ。収録スキル数はREADME記載時点で536。",
       "purposes": [
         "coding-agent",
+        "web-ui"
+      ]
+    },
+    {
+      "name": "Game Design Tokens",
+      "genre": "coding-agent",
+      "url": "https://github.com/Imeamangryang/GameDesignTokens",
+      "repo": "Imeamangryang/GameDesignTokens",
+      "license": "MIT",
+      "stars": 16,
+      "language": "TypeScript",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 3147,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/CY160909/status/2138579326165557391"
+      ],
+      "fetched_at": "2026-12-31T12:49:25.527920+00:00",
+      "path": "entries/coding-agent/imeamangryang-gamedesigntokens.md",
+      "summary": "AIに指示してゲームUIのシアン、画面モックアップ、実装ガイドを作成する。選んだシアンから色・フォント・間隔・動き・音のデザイントークンと、ボタンやタブなどの共用部品を作成し、ブラウザーで確認・編集できる画面HTMLを生成する。READMEでは51種類の画面候補と画面ごとの実装ガイド生成を案内している。",
+      "purposes": [
+        "coding-agent",
+        "assets",
         "web-ui"
       ]
     },
@@ -224679,6 +225650,28 @@
         "coding-agent",
         "assistant",
         "prompting"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astraの完了報告・制約逸脱と利用量に関する報告",
+      "genre": "coding-agent",
+      "url": "https://github.com/openai/codex/issues/68912",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された挙動とトークン集計は投稿者およびコメント投稿者の報告で、独立検証済みの製品全般の性質ではない。別コメントの利用量に関する数値も、投稿者自身が独立監査できていないと述べている。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138224174191820943"
+      ],
+      "fetched_at": "2026-12-31T12:30:07.229045+00:00",
+      "path": "articles/2026-12-17-author-gpt-6.3-astra-4a1406c7385b1cdf.md",
+      "purposes": [
+        "coding-agent",
+        "assistant"
       ]
     },
     {
@@ -270872,6 +271865,30 @@
       ]
     },
     {
+      "name": "Hugeicons",
+      "genre": "link-asset",
+      "url": "https://hugeicons.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式トップページにはFree $0、Pro $99/年、Pro Plus $1,197/一回払いと表示。Proの表示には席数選択があり、料金は席数等により異なる場合がある。",
+      "signup_required": "不明",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138557316106494447"
+      ],
+      "fetched_at": "2026-12-31T12:41:02.531846+00:00",
+      "path": "links/link-asset/hugeicons.com-hugeicons.md",
+      "summary": "Webサイト、アプリ、デザイン制作向けのアイコン素材を探して利用するための公式ライブラリ。",
+      "purposes": [
+        "assets",
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "Iris",
       "genre": "link-asset",
       "url": "https://www.framer.com/marketplace/templates/iris/",
@@ -276131,6 +277148,29 @@
       ]
     },
     {
+      "name": "The Component Gallery",
+      "genre": "link-inspiration",
+      "url": "https://component.gallery/",
+      "pricing": "free",
+      "pricing_detail": "公式ページに利用料金の記載は見当たらず、閲覧できる公開リファレンスとして提供されている。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138557316106494447"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-inspiration/component.gallery-the-component-gallery.md",
+      "summary": "実際のデザインシステムにあるUIコンポーネントを調べ、インターフェース設計の参考にする。",
+      "purposes": [
+        "inspiration",
+        "web-ui"
+      ]
+    },
+    {
       "type": "link",
       "added": "2026-11-03",
       "source_post": "https://x.com/RealMarvelX/status/2117497881108021605",
@@ -279937,6 +280977,30 @@
       "fetched_at": "2026-12-28T00:00:00Z",
       "path": "links/link-service/community.ibm.com-ibm-linuxone-community-cloud.md",
       "summary": "IBM LinuxONE上でLinux仮想サーバーを利用し、オープンソースアプリケーションの開発・テスト・実行などを行うためのクラウド環境。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ISIC（International Student Identity Card）",
+      "genre": "link-service",
+      "url": "https://www.isic.org/",
+      "pricing": "paid",
+      "pricing_detail": "公式カード案内では発行国により4〜25 EUR。国・発行元ごとの実際の料金は要確認。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が示す「学校メールがなくても海外ソフトウェアの学生割引に使える」という個別条件や、対象ソフトウェア・地域別の利用可否は確認できていない。ISICカードの申請には全日制学生の在籍証明が必要で、カード料金は発行国により異なる。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138366009861943368"
+      ],
+      "fetched_at": "2026-12-31T12:27:22Z",
+      "path": "links/link-service/isic.org-isic-international-student-identity-card.md",
+      "summary": "ISICカードで学生資格を証明し、各地の学生向け割引や特典を探すための公式サービス。",
       "purposes": [
         "unclassified"
       ]
@@ -292253,6 +293317,43 @@
       "purposes": [
         "mcp-server",
         "game"
+      ]
+    },
+    {
+      "name": "Forage",
+      "genre": "mcp-server",
+      "url": "https://github.com/aldemaroc/forage",
+      "repo": "aldemaroc/forage",
+      "license": "AGPL-3.0",
+      "stars": 97,
+      "language": "Python",
+      "created": "2026-08-06",
+      "updated": "2026-12-23",
+      "forks": 9,
+      "open_issues": 3,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 450,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138122932907843841"
+      ],
+      "fetched_at": "2026-12-31T12:32:30.106397+00:00",
+      "path": "entries/mcp-server/aldemaroc-forage.md",
+      "summary": "ForageはAIエージェントやアプリ向けのセルフホスト型HTTPサービスです。内蔵検索エンジンまたは既存のSearXNGを使った検索と、WebページやPDF、DOCX、XLSX、PPTX、RTFからのMarkdown抽出を提供します。REST、MCP over HTTP/stdio、Hermesプラグイン、Firec",
+      "purposes": [
+        "mcp-server",
+        "agent",
+        "rag",
+        "documents"
       ]
     },
     {
@@ -306130,6 +307231,42 @@
       "summary": "作者の説明では、動画を継続的に監視し、指定条件が成立した際に応答する。複数の依頼を維持して指示変更に合わせて更新し、情報不足時には確認や具体的な操作をユーザーに求める。",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "TurboFit",
+      "genre": "model-serving",
+      "url": "https://github.com/SouthpawIN/turbofit",
+      "repo": "SouthpawIN/turbofit",
+      "license": "MIT",
+      "stars": 143,
+      "language": "Python",
+      "created": "2026-06-22",
+      "updated": "2026-12-23",
+      "forks": 28,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29455,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある性能値、対応環境、動作結果は作者の記載。独立した再現確認はしていない。未テストと明記されたプラットフォーム構成もある。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138122932907843841"
+      ],
+      "fetched_at": "2026-12-31T12:33:14.926228+00:00",
+      "path": "entries/model-serving/southpawin-turbofit.md",
+      "summary": "READMEでは、TurboFitをHermes Agent向けのローカル推論プロバイダー兼マルチエンジン調整ツールと説明している。ハードウェアを調べて適合するモデルを選び、取得して起動するほか、GPUの負荷に応じてコンテキスト、モデルクラス、モデル全体の順に退避し、負荷が下がると復帰するとしている。対応エンジンとして",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "hardware"
       ]
     },
     {
@@ -396844,6 +397981,40 @@
       ]
     },
     {
+      "name": "GTOpen",
+      "genre": "other",
+      "url": "https://github.com/MatthewPDingle/GTOpen",
+      "repo": "MatthewPDingle/GTOpen",
+      "license": "Apache-2.0",
+      "stars": 259,
+      "language": "Python",
+      "created": "2026-06-13",
+      "updated": "2026-12-31",
+      "forks": 80,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1142566,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/lunkertw/status/2138107006003433978"
+      ],
+      "fetched_at": "2026-12-31T12:41:39.433440+00:00",
+      "path": "entries/other/matthewpdingle-gtopen.md",
+      "summary": "READMEによると、ノーリミット・ホールデムのGTOソルバー。ヘッズアップのフロップ・ターン・リバーを解き、2〜9人のプリフロップ、ノードロック、プレイヤーモデル、集計レポート、ハンド履歴の検査、ICMに対応すると説明されています。3人ポストフロップと4人ターン・リバーはベータ版です。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Pokémon Studio",
       "genre": "other",
       "url": "https://github.com/PokemonWorkshop/PokemonStudio",
@@ -419326,6 +420497,41 @@
       ]
     },
     {
+      "name": "Alloy",
+      "genre": "other",
+      "url": "https://github.com/Lanerra/alloy",
+      "repo": "Lanerra/alloy",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付本文は「SFTv5 subsequently added 44M supervised tar」で途切れているため、それ以降の記述は未確認。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138252271599112390"
+      ],
+      "fetched_at": "2026-12-31T12:29:48.729347+00:00",
+      "path": "entries/other/lanerra-alloy.md",
+      "summary": "再帰型言語モデルをゼロから学習し、アーキテクチャを変更してHugging Face Transformers向けにエクスポートできる。READMEには67M・161M構成、独自テキストでの学習、チェックポイントからの再開、エクスポート後の生成例がある。",
+      "purposes": [
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "ApplyZen",
       "genre": "other",
       "url": "https://github.com/Jyndr/ApplyZen",
@@ -420876,6 +422082,40 @@
       ]
     },
     {
+      "name": "PlotVeil",
+      "genre": "other",
+      "url": "https://github.com/Dearest/plotveil",
+      "repo": "Dearest/plotveil",
+      "license": "MIT",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-09-21",
+      "updated": "2026-10-11",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 21709,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの評価は英語・中国語・日本語を含む合成サンプル10件での回帰確認であり、本番の多言語精度や一般的な有効性を示すものではありません。Chrome Web Store掲載は審査中と記載されています。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138266638034018400"
+      ],
+      "fetched_at": "2026-12-31T12:29:16.026843+00:00",
+      "path": "entries/other/dearest-plotveil.md",
+      "summary": "YouTubeコメントを、視聴中の動画タイトルや利用者が保護対象にしたタイトルと照合し、具体的な筋書きの出来事、登場人物の運命、結末、どんでん返し、試合結果を明かす内容か判定します。判定中はコメントを覆い、該当判定のときは覆いを維持します。通信エラー、クォータ拒否、形式不正の回答でも覆いを維持し、表示は利用者が明示的に",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "RattleFX",
       "genre": "other",
       "url": "https://github.com/codejunkie99/rattlefx",
@@ -421800,6 +423040,63 @@
       "summary": "Codex、Antigravity、Muse Code、Claudeの利用枠やリセット時刻、Codexのクレジット残高をWindowsの小型ウィンドウで表示します。サービスの折りたたみ・並べ替え、小型HUD表示、トレイの残量表示にも対応するとREADMEは説明しています。",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Alloy-161M-Base-Preview",
+      "genre": "other",
+      "url": "https://huggingface.co/Lantern-Field/Alloy-161M-Base-Preview",
+      "model": "Lantern-Field/Alloy-161M-Base-Preview",
+      "license": "apache-2.0",
+      "downloads": 159,
+      "likes": 0,
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象のHugging Faceモデルカードは取得できず、配布重みの内容やモデル固有の推論例・評価結果は確認できていない。GitHub READMEは、公開スコアや学習コストとの一致を保証しないと説明している。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138252271599112390"
+      ],
+      "fetched_at": "2026-12-31T12:30:20Z",
+      "path": "models/other/lantern-field-alloy-161m-base-preview.md",
+      "summary": "公式READMEによると、Alloyの構成を使った言語モデルの学習、構成の変更、Hugging Face Transformers向けのエクスポートと推論ができる。READMEには161M構成の学習例と、エクスポート済みモデルをTransformersから読み込んで生成する例がある。",
+      "purposes": [
+        "training",
+        "language",
+        "model-design"
+      ]
+    },
+    {
+      "name": "Alloy-161M-Preview",
+      "genre": "other",
+      "url": "https://huggingface.co/Lantern-Field/Alloy-161M-Preview",
+      "model": "Lantern-Field/Alloy-161M-Preview",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルカードを直接取得できず、カード内のチャットテンプレート例と対象版固有の推論条件は確認できていない。以下の手順・条件は公式リポジトリREADMEに記載された内容。",
+      "downloads": 150,
+      "likes": 0,
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138252271599112390"
+      ],
+      "fetched_at": "2026-12-31T12:29:33.006678+00:00",
+      "path": "models/other/lantern-field-alloy-161m-preview.md",
+      "summary": "161M構成の言語モデル重み。公式READMEはBaseチェックポイントの後にSFTv5で教師ありターゲットとリプレイ学習を追加したモデルとして対象Previewを挙げている。READMEには、公開重みをTransformers形式へexportして生成する例もある。",
+      "purposes": [
+        "language",
+        "model-design"
       ]
     },
     {
@@ -443148,6 +444445,42 @@
       "purposes": [
         "rag",
         "coding-agent",
+        "data"
+      ]
+    },
+    {
+      "name": "pi-local-rag",
+      "genre": "rag",
+      "url": "https://github.com/vahidkowsari/pi-local-rag",
+      "repo": "vahidkowsari/pi-local-rag",
+      "license": "MIT",
+      "stars": 38,
+      "language": "TypeScript",
+      "created": "2026-04-05",
+      "updated": "2026-12-27",
+      "forks": 12,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 654,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは埋め込みモデルは初回ダウンロード後にオフラインで動作すると説明されている。OCRはpdftoppmとtesseractが別途必要。README記載の実用効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2138168389990334577"
+      ],
+      "fetched_at": "2026-12-31T12:32:25.227467+00:00",
+      "path": "entries/rag/vahidkowsari-pi-local-rag.md",
+      "summary": "Piのローカルファイルをインデックス化し、SQLite FTS5のBM25検索とsqlite-vecによるベクトル類似度検索を組み合わせて検索する。関連チャンクの自動注入、手動の検索・再インデックス・更新、インデックス状態の確認を提供する。テキスト、ソースコード、Markdown、JSON、YAMLに加え、PDF、DO",
+      "purposes": [
+        "rag",
+        "documents",
         "data"
       ]
     },
