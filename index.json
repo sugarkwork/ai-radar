@@ -1,5 +1,5 @@
 {
-  "count": 15395,
+  "count": 15439,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7224,6 +7224,40 @@
       "last_release_at": "2026-10-21",
       "path": "entries/3d-motion/pmndrs-react-postprocessing.md",
       "summary": "React Three Fiber 向けの postprocessing ラッパー。READMEにはBloom、DepthOfField、Noise、VignetteをEffectComposer内で組み合わせる例がある。READMEは、複雑なエフェクトのオーケストレーションを目的としたものではないと説明している。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "TalktoFit 3D Exercises",
+      "genre": "3d-motion",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "repo": "cihataykas/talktofit-3d-exercises",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の「682 exercises」とREADMEの「684 exercises」が一致しない。掲載する件数はREADME記載の684種とした。 READMEの説明に基づく掲載で、独立した実機検証は未実施。作者は速度をエミュレーターでのみ測定したと記載。動作はキーポーズから計算され、速いリフトが柔らかく見えることや、身体が器具・床・自身に数センチめり込む場合があることも既知の制限として記載されている。元投稿は682種と述べるが、READMEは684種と記載。",
+      "stars": 1727,
+      "forks": 317,
+      "open_issues": 21,
+      "size_kb": 190159,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-29",
+      "archived": false,
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138398474542440697"
+      ],
+      "fetched_at": "2026-12-31T05:18:08.220958+00:00",
+      "path": "entries/3d-motion/cihataykas-talktofit-3d-exercises.md",
+      "summary": "READMEによると、3Dエクササイズの動作を再生し、身体を回転させたり速度を落としたり、対象の筋肉を表示したり、正しいフォームとよくある誤りを切り替えたりできる。Web、iPhone、Android向けプレイヤーが用意されている。",
       "purposes": [
         "3d-motion"
       ]
@@ -76663,6 +76697,30 @@
       ]
     },
     {
+      "name": "AIを使った小規模ビジネス案10種と初期顧客獲得の検討",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138244441643339969",
+      "author": "Jackmudr",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138244441643339969"
+      ],
+      "fetched_at": "2026-12-31T04:41:30.611484+00:00",
+      "path": "articles/2026-12-30-jackmudr-ai-10.md",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "automation"
+      ]
+    },
+    {
       "name": "AIを使った攻撃が中国の決済事業者50社超に及んだとの報道",
       "genre": "article",
       "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
@@ -78342,6 +78400,28 @@
       ]
     },
     {
+      "name": "AI支援の機械学習実験でコードと評価条件を検証する観点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125932424249180675",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125932424249180675"
+      ],
+      "fetched_at": "2026-12-31T04:43:04.615987+00:00",
+      "path": "articles/2026-11-26-nft_chen-ai-96a9f57f7b4668ed.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "AI支援開発と従来型開発の速度・コスト・品質比較",
       "genre": "article",
       "url": "https://www.krishaweb.com/blog/ai-assisted-vs-traditional-software-development/",
@@ -79626,6 +79706,28 @@
       "path": "articles/2026-11-13-author-artex-and-beyond-ai-enabled-penetration-testing-platforms.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ARTEXの脆弱性情報を受けた更新・公開範囲の確認",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138488700745170954",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488700745170954"
+      ],
+      "fetched_at": "2026-12-31T05:01:41.022795+00:00",
+      "path": "articles/2026-12-31-h_a_t_a_r_a_k_e-artex.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -84232,6 +84334,28 @@
       ]
     },
     {
+      "name": "Beyond Superficial Unlearning: Sharpness-Aware Robust Erasure of Hallucinations in Multimodal LLMs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2601.16527",
+      "published": "2026-01-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果は論文著者らの実験報告に基づく。独立した再現・実機検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138464927476064541"
+      ],
+      "fetched_at": "2026-12-31T04:59:38.710646+00:00",
+      "path": "articles/2026-01-23-author-beyond-superficial-unlearning-sharpness-aware-robust-erasure-of-hallucinations-i.md",
+      "purposes": [
+        "language",
+        "vision"
+      ]
+    },
+    {
       "name": "Beyond permission prompts: making Claude Code more secure and autonomous",
       "genre": "article",
       "url": "https://www.anthropic.com/research/claude-code-sandboxing",
@@ -87626,6 +87750,48 @@
       ]
     },
     {
+      "name": "CVE-2026-162808：BaaRai ARTEXのIPv6アドレス切替によるログイン試行制限回避",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-162808",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEレコードはCVSS v4.0を9.2（Critical）とする一方、BaaRaiのGitHub AdvisoryはModerateと記載し、同ページには「No known CVE」と表示されています。評価と公開時点の表示に食い違いがあるため、深刻度の判断はCVEレコードとベンダーAdvisoryを分けて確認してください。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488700745170954"
+      ],
+      "fetched_at": "2026-12-31T05:03:49.826498+00:00",
+      "path": "articles/2026-12-31-author-cve-2026-162808-baarai-artex-ipv6-5e70258dc9.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "CVE-2026-162819: BaaRai ARTEX 共有ブラウザ経由のサンドボックス脱出",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-162819",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録はARTEX 0.7.2を対象、0.7.3を修正版と記載しCVSS v4.0を9.3と評価。一方、作者のGitHubアドバイザリは本文で影響範囲を「unreleased main」と説明し、CVSS 3.1を8.2と記載している。対象版・評価の差があるため、CVE記録と作者アドバイザリを併せて確認すること。脆弱性の独立した再現確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488700745170954"
+      ],
+      "fetched_at": "2026-12-31T04:59:37.815704+00:00",
+      "path": "articles/2026-12-31-author-cve-2026-162819-baarai-artex-bba6c719bd.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "CVE-2026-55802: MinIO AIStor の複数 OIDC プロバイダー間の issuer 検証不備",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-55802",
@@ -90972,6 +91138,28 @@
       ],
       "fetched_at": "2026-12-22T04:13:10.350722+00:00",
       "path": "articles/2026-04-16-author-codex-for-almost-everything.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Codexで複数エージェントを使う開発体制の組み立て方",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138474458084266436",
+      "author": "Jackmudr",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138474458084266436"
+      ],
+      "fetched_at": "2026-12-31T04:55:48.319573+00:00",
+      "path": "articles/2026-12-31-jackmudr-codex.md",
       "purposes": [
         "coding-agent"
       ]
@@ -98798,6 +98986,27 @@
       ]
     },
     {
+      "name": "GMO不正アクセスに関連する不審なXアカウントとマルウェア分析の報道",
+      "genre": "article",
+      "url": "https://www.nikkansports.com/general/news/202612300001171.html",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "共同通信と専門家による分析として報じられた内容で、記事中にマルウェアの技術仕様、再現手順、検証データの公開先は示されていない。関与主体の帰属は記事でも「可能性が高い」「疑いが強まった」とされており、確定事実として扱わない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488649306243364"
+      ],
+      "fetched_at": "2026-12-31T05:16:28.913168+00:00",
+      "path": "articles/2026-12-30-author-gmo-x.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "GMO熊谷代表の会見まとめ：お名前.com デスクトップクラウド不正アクセスで認めたこと・補償・未回答事項",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-02-gmo-kumagai-kaiken-matome.html",
@@ -104260,6 +104469,27 @@
       ]
     },
     {
+      "name": "Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2504.13629",
+      "published": "2025-04-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文が捉えるのはLLM利用そのものではなく、生成した改稿例に基づく分類器が検出した文章上の特徴。著者も実際の編集判断やプロンプトは観測できないと説明しているため、利用率・採用傾向は直接観測値として解釈できない。記載された分析結果は著者らの報告であり、独立検証済みではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138456807404081440"
+      ],
+      "fetched_at": "2026-12-31T05:09:59.700170+00:00",
+      "path": "articles/2025-04-18-author-heterogeneous-llm-adoption-for-research-writing-initial-dynamics-and-implication.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Hierarchical Skill Evolution for Coding Agents",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.35616",
@@ -109442,6 +109672,28 @@
       ]
     },
     {
+      "name": "Karada Poseをブラウザで試すという案内",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138443792223203669",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138443792223203669"
+      ],
+      "fetched_at": "2026-12-31T05:14:26.598892+00:00",
+      "path": "articles/2026-12-31-tetumemo-karada-pose.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Karman IndustriesのCO₂データセンター冷却装置とシリーズB調達",
       "genre": "article",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -110834,6 +111086,27 @@
       "path": "articles/2026-07-14-graham-weaver-stanford-graduate-school-of-business-last-lecture-series-how-to-win-without-f6d1f4ee42.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "Latent Space Programming",
+      "genre": "article",
+      "url": "https://latent-space-programming.github.io/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Physics-IQ Verifiedなどの数値はプロジェクトページに記載された研究チームの報告。独立した再現結果はこの確認では確認できず、ページには論文全文は近日公開予定とある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488417935864226"
+      ],
+      "fetched_at": "2026-12-31T04:54:19.298472+00:00",
+      "path": "articles/2026-12-29-author-latent-space-programming.md",
+      "purposes": [
+        "language"
       ]
     },
     {
@@ -113497,6 +113770,27 @@
       ]
     },
     {
+      "name": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38135",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成果や参加者数は論文著者らの報告であり、この確認では数学的成果の独立検証を行っていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138460280245912005"
+      ],
+      "fetched_at": "2026-12-31T05:04:37.026271+00:00",
+      "path": "articles/2026-12-23-author-massively-collaborative-mathematics-in-the-ai-era-open-communities-as-a-path-to.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Material Painterを使った部分編集の報告",
       "genre": "article",
       "url": "https://x.com/heyhaigh/status/2119221188404855014",
@@ -115043,6 +115337,29 @@
       "path": "articles/2026-11-25-author-migrating-our-messages-api-to-rust.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Ming-Image-0.2-Designの画像制作・編集用途",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125933975696990457",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125933975696990457"
+      ],
+      "fetched_at": "2026-12-31T04:45:05.823407+00:00",
+      "path": "articles/2026-11-26-nft_chen-ming-image-0.2-design.md",
+      "purposes": [
+        "image-gen",
+        "web-ui"
       ]
     },
     {
@@ -118881,6 +119198,27 @@
       ]
     },
     {
+      "name": "Nonverbal Interaction Detection",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2407.08133",
+      "published": "2024-07-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者による実験報告で、ここでは独立再現していない。論文ページは2026-12-26にv3へ改訂されているため、記載内容は版により異なる場合がある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138466563812430170"
+      ],
+      "fetched_at": "2026-12-31T04:58:30.471294+00:00",
+      "path": "articles/2024-07-11-author-nonverbal-interaction-detection.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "Nostos: Towards Place Permanence in Interactive World Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.04759",
@@ -122604,6 +122942,28 @@
       ]
     },
     {
+      "name": "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.21514",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の評価は、2つの制御されたPython修復タスクと記載モデル設定に基づく。一般のリポジトリや実運用で同じ成功率・傾向になるかは論文内の実験では確認されていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138458728290464033"
+      ],
+      "fetched_at": "2026-12-31T05:07:25.012916+00:00",
+      "path": "articles/2026-10-15-author-poison-valleys-diagnosing-path-dependent-failure-in-llm-code-repair.md",
+      "purposes": [
+        "language",
+        "agent"
+      ]
+    },
+    {
       "name": "Popular to-do app Things now works with ChatGPT and Claude",
       "genre": "article",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
@@ -123001,6 +123361,28 @@
       "path": "articles/2026-12-09-author-pretraining-data-can-play-a-large-role-in-misalignment.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "PrivFedTalk: Local Personalization, Temporal Calibration, and Privacy Analysis for Audio-Driven Talking-Head Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2604.08037",
+      "published": "2026-04-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の実験結果や手法の有効性は独立検証していない。著者らは、旧版の実験結果に無効なものが含まれていたため現行版では使用していないと記載している。また、32人の評価対象選定を完全には再構成できないとも報告している。実装・再現性と現行版の主張は読者側で要確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138458590012653615"
+      ],
+      "fetched_at": "2026-12-31T05:07:52.499115+00:00",
+      "path": "articles/2026-04-09-author-privfedtalk-local-personalization-temporal-calibration-and-privacy-analysis-for.md",
+      "purposes": [
+        "tts-audio",
+        "security"
       ]
     },
     {
@@ -124089,6 +124471,28 @@
       ],
       "fetched_at": "2026-12-31T04:06:11.605232+00:00",
       "path": "articles/2026-12-31-aipressdesk-qwen-audio-4.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Qwen-Audio-4の音声対話・多言語処理を検討する観点",
+      "genre": "article",
+      "url": "https://x.com/joinmorigraph/status/2138463014063849836",
+      "author": "joinmorigraph",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joinmorigraph/status/2138463014063849836"
+      ],
+      "fetched_at": "2026-12-31T05:03:06.603832+00:00",
+      "path": "articles/2026-12-31-joinmorigraph-qwen-audio-4.md",
       "purposes": [
         "tts-audio"
       ]
@@ -126396,6 +126800,25 @@
       ]
     },
     {
+      "name": "R³L: 相対空間関係から3Dレイアウトを推論する研究論文",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2605.06758",
+      "published": "2026-05-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138470417773801743"
+      ],
+      "fetched_at": "2026-12-31T04:42:45.505784+00:00",
+      "path": "articles/2026-05-07-author-r-l-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "S2Arm v0.5.0 リリースノート",
       "genre": "article",
       "url": "https://s2arm.com/en/news/v0.5.0",
@@ -127410,6 +127833,27 @@
       "path": "articles/2026-12-30-sanskritai-sassembly-ai.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Scaling Attention via Feature Sparsity",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.22300",
+      "published": "2026-03-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上やベンチマーク結果は論文著者らの報告であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138461664542343677"
+      ],
+      "fetched_at": "2026-12-31T05:03:51.900079+00:00",
+      "path": "articles/2026-03-17-author-scaling-attention-via-feature-sparsity.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -129136,6 +129580,26 @@
       "path": "articles/2026-12-10-author-sok-shadow-it-shadow-ai-and-the-shift-from-artefact-centred-to-execution-path-as.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Soft Spatial Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.38717",
+      "published": "2026-09-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138466802334146797"
+      ],
+      "fetched_at": "2026-12-31T04:57:25.218538+00:00",
+      "path": "articles/2026-09-30-author-soft-spatial-reasoning.md",
+      "purposes": [
+        "language",
+        "vision"
       ]
     },
     {
@@ -131157,6 +131621,28 @@
       ]
     },
     {
+      "name": "TalentXの採用管理サービスから応募者情報が漏えい、ソニーや日立も　消したはずのデータはなぜ残っていたのか",
+      "genre": "article",
+      "url": "https://coki.jp/article/column/105272/",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各社の対象数は単位や確度が異なり、記事は12月30日時点の情報を含む。TalentXによる全体人数や侵入経路の詳細、削除済みデータが残った仕組みの全容は記事中で未公表・確認中とされている。記事に記載の問い合わせ先や状況は更新される可能性がある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488778176258122"
+      ],
+      "fetched_at": "2026-12-31T04:48:18.424878+00:00",
+      "path": "articles/2026-12-31-author-talentx.md",
+      "purposes": [
+        "security",
+        "data"
+      ]
+    },
+    {
       "name": "Taming Reward Seeking in Inkling 2 Small and Mini",
       "genre": "article",
       "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
@@ -131910,6 +132396,27 @@
       "path": "articles/2026-01-29-author-the-complete-guide-to-building-skills-for-claude.md",
       "purposes": [
         "agent-framework"
+      ]
+    },
+    {
+      "name": "The Depth of Neural Plasticity: When Must Neural Networks Change What They Have Learned?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2607.22748",
+      "published": "2026-07-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果は論文著者による報告であり、ここでは独立した再現・実機検証を確認していない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138464894340977145"
+      ],
+      "fetched_at": "2026-12-31T04:59:51.002957+00:00",
+      "path": "articles/2026-07-23-author-the-depth-of-neural-plasticity-when-must-neural-networks-change-what-they-have-l.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -133697,6 +134204,27 @@
       ]
     },
     {
+      "name": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.40269",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中のデータ件数やベンチマーク結果は著者らの報告であり、独立した再現・実用性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138472050243121328"
+      ],
+      "fetched_at": "2026-12-31T04:41:25.412783+00:00",
+      "path": "articles/2026-12-24-author-tracecraft-synthesizing-and-verifying-agent-trajectories-in-executable-environme.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
       "genre": "article",
       "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
@@ -134618,6 +135146,28 @@
       ]
     },
     {
+      "name": "USDDの仕組みを調べるための公式資料の読み進め方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125931073674633224",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125931073674633224"
+      ],
+      "fetched_at": "2026-12-31T04:40:56.512998+00:00",
+      "path": "articles/2026-11-26-joejossy_12-usdd-8a6a4a83d36495af.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "USDDの価格安定性を日次データで点検する観点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138230458450059300",
@@ -135370,6 +135920,30 @@
       "path": "articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "Unsloth Creative Studioを使ったローカルでの画像・動画・音声制作",
+      "genre": "article",
+      "url": "https://x.com/zawe6hWtCAEkHHe/status/2138468249318871088",
+      "author": "zawe6hWtCAEkHHe",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/zawe6hWtCAEkHHe/status/2138468249318871088"
+      ],
+      "fetched_at": "2026-12-31T04:58:02.025298+00:00",
+      "path": "articles/2026-12-31-zawe6hwtcaekhhe-unsloth-creative-studio.md",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "tts-audio"
       ]
     },
     {
@@ -138015,6 +138589,26 @@
       ]
     },
     {
+      "name": "Whisper-CD: Accurate Long-Form Speech Recognition using Multi-Negative Contrastive Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.06193",
+      "published": "2026-03-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138454895074115820"
+      ],
+      "fetched_at": "2026-12-31T05:12:09.015775+00:00",
+      "path": "articles/2026-03-06-author-whisper-cd-accurate-long-form-speech-recognition-using-multi-negative-contrastiv.md",
+      "purposes": [
+        "tts-audio",
+        "model-design"
+      ]
+    },
+    {
       "name": "Whisperを使った音声・動画の文字起こしと検索可能化",
       "genre": "article",
       "url": "https://x.com/EveryDevAi/status/2137915794889785816",
@@ -139630,6 +140224,46 @@
       "path": "articles/2026-11-20-author-zing-1.0-a-playable-world-system-built-on-controllable-rendering.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "genre": "article",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "published": "2026-12-31",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488778176258122"
+      ],
+      "fetched_at": "2026-12-31T04:49:22.331329+00:00",
+      "path": "articles/2026-12-31-author-zoho-confirms-hackers-stole-customer-data-after-compromising-two-employee-accoun.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Zohoの顧客情報に関するセキュリティインシデント通知",
+      "genre": "article",
+      "url": "https://www.zoho.com/blog/general/security-notice.html",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響を受けた顧客数や、個々の顧客について実際にコピーされた情報の範囲は、記事で公表されていません。調査は継続中とZohoが記載しています。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488778176258122"
+      ],
+      "fetched_at": "2026-12-31T04:48:56.808440+00:00",
+      "path": "articles/2026-12-30-author-zoho.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -145505,6 +146139,27 @@
       ]
     },
     {
+      "name": "バリューブックス情報漏えい：66,587人の会員情報と注文履歴",
+      "genre": "article",
+      "url": "https://breachhistory.com/blog/value-books-data-breach-december-2026",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "フィッシング例や店舗向けの監視・データ保存に関する記述はBreachHistoryによる説明・提案であり、公式告知では確認できない。記事内の「注文1件あたり平均約2件」という説明は、会員数と注文数の比率を指す概算で、個々の会員の注文数を示すものではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488649306243364"
+      ],
+      "fetched_at": "2026-12-31T05:11:38.233571+00:00",
+      "path": "articles/2026-12-30-author-66-587.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "バングラデシュ銀行がサイバー攻撃を受けた14機関を公表",
       "genre": "article",
       "url": "https://www.tbsnews.net/economy/banking/bb-shares-names-14-entities-including-banks-and-nagad-hit-cyberattacks-1640201",
@@ -149941,6 +150596,28 @@
       ]
     },
     {
+      "name": "夜のポートレートで柔らかな顔の光と背景の色を組み合わせる",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125933217106870429",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/superfang119/status/2125933217106870429"
+      ],
+      "fetched_at": "2026-12-31T04:44:03.912070+00:00",
+      "path": "articles/2026-11-26-superfang119-4d4dae13.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "大きなログファイルを開くためのデスクトップエディター",
       "genre": "article",
       "url": "https://x.com/Ryrenz/status/2137913790062633369",
@@ -151472,6 +152149,28 @@
       "path": "articles/2026-12-21-author-aa21fee6-8472dba89b.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "情報漏えい報道を受けた対象確認と不審連絡への備え",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138488778176258122",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488778176258122"
+      ],
+      "fetched_at": "2026-12-31T04:49:00.328480+00:00",
+      "path": "articles/2026-12-31-h_a_t_a_r_a_k_e-a5b00cd3.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -157195,6 +157894,28 @@
       ]
     },
     {
+      "name": "複数のAIエージェントを束ねる開発管理レイヤーの設計観点",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138406024533127484",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138406024533127484"
+      ],
+      "fetched_at": "2026-12-31T05:15:54.511248+00:00",
+      "path": "articles/2026-12-30-stretchcloud-ai-65df1d280b0e3a1e.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "複数のAIコーディングエージェントでモデル接続先を切り替えるMagpie",
       "genre": "article",
       "url": "https://x.com/cutetoxicguy/status/2125885523562516688",
@@ -159060,6 +159781,27 @@
       ]
     },
     {
+      "name": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "genre": "article",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TTSのArtificial Analysis首位、ASRの153言語、評価値やAPI料金などは記事中の阿里提供情報として記載されている。今回確認した公式Model Studioのリリース一覧では、順位・153言語・料金を独立に確認できていない。ベンチマーク条件や実用時の性能も未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/EthanMuskty/status/2138468795668680845"
+      ],
+      "fetched_at": "2026-12-31T04:45:16.099023+00:00",
+      "path": "articles/2026-12-30-author-qwen-audio-4-129393eb2048a22f.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "陸自「私的訓練」死亡事件と特別防衛監察｜何が起き、なぜ報告は遅れ、国会は何を問うてきたか",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/rikuji-kunren",
@@ -159334,6 +160076,28 @@
       "path": "articles/2026-12-30-manorgw-86999085.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "青と金で描く冬の夜のAIポートレート",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125932975682617657",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/superfang119/status/2125932975682617657"
+      ],
+      "fetched_at": "2026-12-31T04:43:47.029571+00:00",
+      "path": "articles/2026-11-26-superfang119-ai-19759875d8a1bb73.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -159657,6 +160421,28 @@
       "path": "articles/2026-12-24-author-mac-ai-hover.md",
       "purposes": [
         "automation"
+      ]
+    },
+    {
+      "name": "音声駆動トーキングヘッド生成のローカル個人化とプライバシー検討",
+      "genre": "article",
+      "url": "https://x.com/arnaudmercier/status/2138458590012653615",
+      "author": "arnaudmercier",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138458590012653615"
+      ],
+      "fetched_at": "2026-12-31T05:09:07.724932+00:00",
+      "path": "articles/2026-12-31-arnaudmercier-10843991.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -234192,6 +234978,26 @@
       ]
     },
     {
+      "name": "Deep Reinforcement Learning Framework for Diversified Portfolio Management Across Global Equity Markets",
+      "genre": "finance-quant",
+      "url": "https://arxiv.org/abs/2605.17307",
+      "published": "2026-05-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138463321502146853"
+      ],
+      "fetched_at": "2026-12-31T05:01:38.608786+00:00",
+      "path": "articles/2026-05-17-author-deep-reinforcement-learning-framework-for-diversified-portfolio-management-acros.md",
+      "purposes": [
+        "finance-quant",
+        "model-design"
+      ]
+    },
+    {
       "name": "EA開発再開と、AI注文生成トレードの現在地",
       "genre": "finance-quant",
       "url": "https://note.com/mabo_fx_ai/n/n19b1d1950675",
@@ -264076,6 +264882,30 @@
       "summary": "Kaisarは、公式説明によると、取引シグナル用の計算を参加者のマシンで実行し、他のマシンによるサンプル再計算などで結果を検証するネットワーク。公式サイトでは、Kaisar NodeのProviderが計算を実行し、Checkerが結果の一部を再確認すると説明している。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Karada Pose",
+      "genre": "link-service",
+      "url": "https://hanageruge.github.io/karada-pose/",
+      "pricing": "free",
+      "pricing_detail": "公式READMEに無料で利用可能と記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEの機能・数量・操作説明は作者による記載で、独立した実機検証は未実施。作者は姿勢と形を絵・デザイン向けの推定とし、医療測定値ではないと明記。肩や指の形に既知の制約あり。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138443792223203669"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-service/hanageruge.github.io-karada-pose.md",
+      "summary": "ブラウザ上で3D人物にポーズを付け、絵やデザインの参考にする。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -373471,6 +374301,42 @@
       ]
     },
     {
+      "name": "Training an LLM from scratch: a pre-training handbook",
+      "genre": "other",
+      "url": "https://github.com/hmason/pretraining-handbook",
+      "repo": "hmason/pretraining-handbook",
+      "license": "unknown",
+      "stars": 466,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 118,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 348,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは内容が機械生成であると作者が説明している。記載された手順や結果の実用性・再現性は独立確認していない。README上でライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138456076500578506"
+      ],
+      "fetched_at": "2026-12-31T05:11:14.931879+00:00",
+      "path": "entries/other/hmason-pretraining-handbook.md",
+      "summary": "READMEが案内する章・ラボを通じ、LLMの事前学習、トークナイザーやアーキテクチャの設計比較、学習のデバッグ、学習後のモデル実行、評価・配信・リリースを学べる。単体GPU、Mac Studio、レンタルNVIDIAクラスターを対象とする構成が記載されている。",
+      "purposes": [
+        "training",
+        "language",
+        "development"
+      ]
+    },
+    {
       "name": "Zigzag",
       "genre": "other",
       "url": "https://github.com/ZigaoWang/zigzag",
@@ -376489,6 +377355,42 @@
       "purposes": [
         "graphics",
         "animation"
+      ]
+    },
+    {
+      "name": "Kestray",
+      "genre": "other",
+      "url": "https://github.com/Ciao1019/kestray",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能の説明は公式READMEの記載に基づく。独立した実機検証は未実施。対応自然言語はREADMEから確認できない。",
+      "repo": "Ciao1019/kestray",
+      "stars": 350,
+      "forks": 11,
+      "open_issues": 2,
+      "size_kb": 11700,
+      "language": "Go",
+      "created": "2026-12-18",
+      "updated": "2026-12-29",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138441337154179419"
+      ],
+      "fetched_at": "2026-12-31T05:14:12.020511+00:00",
+      "path": "entries/other/ciao1019-kestray.md",
+      "summary": "公式READMEでは、ファイル名・文書本文・画像内文字・意味検索・録音の文字起こし・動画字幕を対象にしたローカルデスクトップ検索として説明されています。検索機能として、中国語の拼音検索、文書抽出とOCR、画像による検索、音声文字起こし、動画字幕検索、読み取り専用CLI/MCPを挙げています。これらはREADMEの説明で",
+      "purposes": [
+        "tts-audio",
+        "documents",
+        "media"
       ]
     },
     {
@@ -386823,6 +387725,42 @@
         "3d-motion",
         "mcp-server",
         "automation"
+      ]
+    },
+    {
+      "name": "Sprite stack animation",
+      "genre": "other",
+      "url": "https://github.com/loktar00/sprite-stack-animation",
+      "repo": "loktar00/sprite-stack-animation",
+      "license": "MIT",
+      "stars": 98,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-21",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 18798,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2125937620597493782"
+      ],
+      "fetched_at": "2026-12-31T04:45:57.411629+00:00",
+      "path": "entries/other/loktar00-sprite-stack-animation.md",
+      "summary": "PNGの各スライスをHTML Canvasに描画し、スプライトスタックのキャラクターを歩かせる。距離を基準に歩行を進め、接地中の足をワールド上の固定点に保ち、二本ボーンIKで膝と肘を解く。キャラクター設定の変更、PNGストリップの手描き、表示・歩行パラメータの調整、GIF/MP4出力の手順がREADMEにある。",
+      "purposes": [
+        "animation",
+        "web-ui",
+        "graphics"
       ]
     },
     {
@@ -400730,6 +401668,41 @@
       "purposes": [
         "graphics",
         "data",
+        "animation"
+      ]
+    },
+    {
+      "name": "Pixel Studio",
+      "genre": "other",
+      "url": "https://github.com/suzu28/pixel-studio",
+      "repo": "suzu28/pixel-studio",
+      "license": "MIT",
+      "stars": 3,
+      "language": "HTML",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 866,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/dextune/status/2138243716842455355"
+      ],
+      "fetched_at": "2026-12-31T04:42:11.005382+00:00",
+      "path": "entries/other/suzu28-pixel-studio.md",
+      "summary": "ドット絵の描画・編集とフレームアニメーションを行うブラウザエディタ。READMEでは、レイヤー、パレット、タイムライン、浮遊・ジャンプ・呼吸・風揺れの動きプリセット、フレーム複製と残像表示による手描き、作品JSONの保存、透過GIFと横一列のPNGスプライトシートへの書き出しを案内している。",
+      "purposes": [
+        "graphics",
         "animation"
       ]
     },
@@ -415636,6 +416609,43 @@
         "prompting",
         "web-ui",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "网文工坊 · WebNovel Studio",
+      "genre": "prompt-design",
+      "url": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "repo": "tance-mang/chinese-webnovel-skills",
+      "license": "MIT",
+      "stars": 202,
+      "language": "JavaScript",
+      "created": "2026-06-05",
+      "updated": "2026-12-29",
+      "forks": 28,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 2105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明や効果は作者による記載で、独立した実用性評価ではない。ターミナル版は利用者自身のAPIキーが必要で、料金はサービス提供元による。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125933842552725557"
+      ],
+      "fetched_at": "2026-12-31T04:44:56.010734+00:00",
+      "path": "entries/prompt-design/tance-mang-chinese-webnovel-skills.md",
+      "summary": "READMEによると、中国語・英語の小説、脚本、論理的な文章の作成を支援する。47の技能を掲げ、発想、題名、構成、本文の拡張、連続性確認、推敲、投稿準備などの作業を扱う。Claude Codeプラグインとして使えるほか、README記載の互換モデルや独自のAPIに接続するターミナル版、ブラウザ上の創作ワークベンチも案内",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "coding-agent",
+        "writing"
       ]
     },
     {
@@ -459696,6 +460706,33 @@
       "purposes": [
         "video-gen",
         "training"
+      ]
+    },
+    {
+      "name": "MovieRoll",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/yunyangge/MovieRoll",
+      "model": "yunyangge/MovieRoll",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のRTX 5060でのRAM使用量・生成時間・Windows上の回避策は独立確認できていない。公式モデルカードはネイティブ実行にGPUメモリ96 GBが必要でCPU offload未対応と記載しており、投稿の8 GB環境に関する条件とは前提が異なる。Tencent Hunyuan Community LicenseはEU・英国・韓国を対象地域から除外し、利用条件への同意と認証が必要。",
+      "downloads": 0,
+      "likes": 48,
+      "created": "2026-11-12",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2138447552169304458"
+      ],
+      "fetched_at": "2026-12-31T05:12:11.903538+00:00",
+      "path": "models/video-gen/yunyangge-movieroll.md",
+      "summary": "テキストからの動画生成（T2V）と画像からの動画生成（I2V）に対応するMovieRollのBaseおよびDistilledモデル重みを配布。公式モデルカードの例では、distilled/t2vを使い単一GPUで30秒の動画を生成する手順が掲載されている。",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
