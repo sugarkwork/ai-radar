@@ -113,6 +113,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2138240418009825435)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2125910798816137682)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2125860786329563360)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138147585680449634)
@@ -135,6 +137,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: TianciZhutc の投稿](https://x.com/TianciZhutc/status/2138375599605612936)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/AtomicBot-ai/Atomic-Chat>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138443771905769835)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2125911192158056714)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Its_Faid/status/2125324217314869435>。
 - [X: PixVerse の投稿](https://x.com/PixVerse/status/2138274034441961601)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2138242503304466728)
@@ -147,6 +153,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2138037387603370124)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2138291770656162150)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138258551596523794)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2138224829375631381)
@@ -180,6 +188,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: DailyRabbitFeed の投稿](https://x.com/DailyRabbitFeed/status/2138373721442451892)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Crypto_TownHall の投稿](https://x.com/Crypto_TownHall/status/2138311961699864830)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: CraftLightMagic の投稿](https://x.com/CraftLightMagic/status/2138272223492526348)
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: CodebyNihan の投稿](https://x.com/CodebyNihan/status/2125874580845940900)
