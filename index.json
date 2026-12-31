@@ -1,5 +1,5 @@
 {
-  "count": 15239,
+  "count": 15252,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -78345,6 +78345,28 @@
       ]
     },
     {
+      "name": "AI生成の横顔と3Dモデルを重ねて調整し、猫の振り向き・手振りを作る",
+      "genre": "article",
+      "url": "https://x.com/soma_to_boku/status/2138107821216432218",
+      "author": "soma_to_boku",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/soma_to_boku/status/2138107821216432218"
+      ],
+      "fetched_at": "2026-12-31T02:09:46.815882+00:00",
+      "path": "articles/2026-12-30-soma_to_boku-ai-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "AI生成コードと障害対応をめぐる逸話",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2113584267141734746",
@@ -111232,6 +111254,29 @@
       ]
     },
     {
+      "name": "MAGI-2をローカル実行する際のメモリ・ストレージ要件と用途の見極め",
+      "genre": "article",
+      "url": "https://x.com/BIANHAI123/status/2138113798917775722",
+      "author": "BIANHAI123",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BIANHAI123/status/2138113798917775722"
+      ],
+      "fetched_at": "2026-12-31T02:06:11.624247+00:00",
+      "path": "articles/2026-12-30-bianhai123-magi-2.md",
+      "purposes": [
+        "model-serving",
+        "video-gen"
+      ]
+    },
+    {
       "name": "MAGI-2を使ったミステリー作品制作と実行環境の検討",
       "genre": "article",
       "url": "https://x.com/carolletta/status/2138062521923682631",
@@ -111846,6 +111891,28 @@
       "path": "articles/2026-11-19-author-mac-phosphene-minimax-h3.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Mac向け画面キャプチャーツールの用途案：長尺撮影・OCR・マスキング",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138110691815137768",
+      "author": "yttySs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/yttySs/status/2138110691815137768"
+      ],
+      "fetched_at": "2026-12-31T02:05:59.127070+00:00",
+      "path": "articles/2026-12-30-yttyss-mac-ocr.md",
+      "purposes": [
+        "documents"
       ]
     },
     {
@@ -115833,6 +115900,28 @@
       ],
       "fetched_at": "2026-12-23T01:55:21.178917+00:00",
       "path": "articles/2026-12-22-author-muse.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Museアカウントの認証要求に備えたデータ保全の提案",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138125048615411789",
+      "author": "yttySs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/yttySs/status/2138125048615411789"
+      ],
+      "fetched_at": "2026-12-31T02:00:57.615986+00:00",
+      "path": "articles/2026-12-30-yttyss-muse.md",
       "purposes": [
         "unclassified"
       ]
@@ -132735,6 +132824,28 @@
       ]
     },
     {
+      "name": "USDD Vaultの種類を担保比率・手数料・上限で比較する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125909934030159959",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125909934030159959"
+      ],
+      "fetched_at": "2026-12-31T02:09:46.428778+00:00",
+      "path": "articles/2026-11-26-joejossy_12-usdd-vault-c2f20f871e1a02d0.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "USDDのPSM利用時に確認したい費用と交換上限",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138259187616428228",
@@ -141507,6 +141618,28 @@
       ]
     },
     {
+      "name": "キャラクターの顔立ちを数値パラメータで調整するヒント",
+      "genre": "article",
+      "url": "https://x.com/ai3d_anime_lab/status/2138115923924103287",
+      "author": "ai3d_anime_lab",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai3d_anime_lab/status/2138115923924103287"
+      ],
+      "fetched_at": "2026-12-31T02:04:33.123048+00:00",
+      "path": "articles/2026-12-30-ai3d_anime_lab-27f33bf4.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "キャラクター動画生成の機能と実行環境を検討する",
       "genre": "article",
       "url": "https://x.com/mapte_fireball/status/2138186689289892131",
@@ -145019,6 +145152,28 @@
       ]
     },
     {
+      "name": "人物ポーズ参考画像集を検索・構図検討に活用する",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2125863628301566386",
+      "author": "shenxiankk",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125863628301566386"
+      ],
+      "fetched_at": "2026-12-31T02:02:19.215387+00:00",
+      "path": "articles/2026-11-26-shenxiankk-ac82e862.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "人物写真と羊毛フェルト風フィギュアの対照ポスター制作",
       "genre": "article",
       "url": "https://x.com/Leviwoyun/status/2125807175327236258",
@@ -146816,6 +146971,28 @@
       ]
     },
     {
+      "name": "単眼動画を使った体感ダンスゲームの編譜支援",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138107837519691857",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138107837519691857"
+      ],
+      "fetched_at": "2026-12-31T02:08:26.628590+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-5943d6dc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "卧槽，终于找到把随手拍变大片的办法了：乱拍十几秒就是素材",
       "genre": "article",
       "url": "https://x.com/i/article/2133140983709630464",
@@ -146897,6 +147074,28 @@
       "path": "articles/2026-12-18-author-7ac6af6c.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "参照画像から3D試作を改善する際の優先順位づけ",
+      "genre": "article",
+      "url": "https://x.com/fftfantt/status/2138108518825922777",
+      "author": "fftfantt",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/fftfantt/status/2138108518825922777"
+      ],
+      "fetched_at": "2026-12-31T02:07:37.518822+00:00",
+      "path": "articles/2026-12-30-fftfantt-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -149770,6 +149969,28 @@
       ],
       "fetched_at": "2026-12-30T06:34:54.226374+00:00",
       "path": "articles/2026-12-30-tetumemo-49c56380.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "日常の記録を端末内で整理し、相手と往復する個人向けタイムラインアプリ案",
+      "genre": "article",
+      "url": "https://x.com/TiagerBao/status/2125909391996284957",
+      "author": "TiagerBao",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/TiagerBao/status/2125909391996284957"
+      ],
+      "fetched_at": "2026-12-31T01:53:22.126696+00:00",
+      "path": "articles/2026-11-26-tiagerbao-b2206b1f.md",
       "purposes": [
         "unclassified"
       ]
@@ -154218,6 +154439,29 @@
       ]
     },
     {
+      "name": "衛星画像と生成ビジュアルを組み合わせた都市飛行映像の制作案",
+      "genre": "article",
+      "url": "https://x.com/himanshum1447/status/2138128443586015362",
+      "author": "himanshum1447",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/himanshum1447/status/2138128443586015362"
+      ],
+      "fetched_at": "2026-12-31T01:55:56.029953+00:00",
+      "path": "articles/2026-12-30-himanshum1447-587eaf86.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "衛星観測でAIデータセンターの窒素酸化物排出を調べる",
       "genre": "article",
       "url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/",
@@ -154303,6 +154547,28 @@
       "purposes": [
         "web-ui",
         "business"
+      ]
+    },
+    {
+      "name": "複数AIエージェントとLeanを使った数学証明の公開検討",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125909620157997427",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125909620157997427"
+      ],
+      "fetched_at": "2026-12-31T01:58:45.964427+00:00",
+      "path": "articles/2026-11-26-nft_chen-ai-lean.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -251033,6 +251299,30 @@
       "signup_required": false,
       "path": "links/link-asset/aicameramovements-com.md",
       "summary": "AI 動画の「カメラが止まって見える」問題を、動きの名前と定型プロンプトで解決する。動きの違いを並べて比較してから選べる。",
+      "purposes": [
+        "assets"
+      ]
+    },
+    {
+      "name": "AI Pose Gallery｜中国語版ポーズ・キャラクター参考ギャラリー",
+      "genre": "link-asset",
+      "url": "https://ai-pose-gallery.anhao.app/",
+      "pricing": "unknown",
+      "pricing_detail": "公式READMEは公開ギャラリーとして案内しているが、料金の明記は確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページ本文の直接取得はできず、記載内容は作者の公式READMEで確認。READMEによると姿勢画像の著作権は原作者ギアに帰属し、ミラー画像・データはMITライセンス対象外。READMEは画像の商用利用条件を明確に許諾していないため、画像の利用・再配布条件は要確認。18+分類を含み、既定のSFW設定では非表示とされる。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125863628301566386"
+      ],
+      "fetched_at": "2026-12-31T01:57:11.623981+00:00",
+      "path": "links/link-asset/ai-pose-gallery.anhao.app-ai-pose-gallery.md",
+      "summary": "ポーズ・キャラクター制作の参考画像を探し、表示・ダウンロードするためのオンラインギャラリー。",
       "purposes": [
         "assets"
       ]

@@ -124,28 +124,28 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 15239 件** — リポジトリ 9082, プロンプト 24, リンク集 471, モデル 983, 記事 4679
+**収録 15252 件** — リポジトリ 9082, プロンプト 24, リンク集 472, モデル 983, 記事 4691
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
 | リポジトリ | 9082 |
 | プロンプト | 24 |
-| リンク集 | 471 |
+| リンク集 | 472 |
 | モデル | 983 |
-| 記事 | 4679 |
+| 記事 | 4691 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
-| コーディングエージェント | 2305 | `coding-agent` |
-| 3D・モーション | 2216 | `3d-motion` |
-| 用途未判定 | 2086 | `unclassified` |
+| コーディングエージェント | 2306 | `coding-agent` |
+| 3D・モーション | 2219 | `3d-motion` |
+| 用途未判定 | 2092 | `unclassified` |
 | Web・UIデザイン | 1349 | `web-ui` |
-| モデル推論・配信 | 1296 | `model-serving` |
+| モデル推論・配信 | 1297 | `model-serving` |
 | 言語モデル・自然言語処理 | 1266 | `language` |
-| 動画生成・編集 | 1182 | `video-gen` |
-| AIエージェント | 1094 | `agent` |
+| 動画生成・編集 | 1183 | `video-gen` |
+| AIエージェント | 1095 | `agent` |
 | エージェント基盤・スキル開発 | 994 | `agent-framework` |
 | 音声認識・合成・音響 | 850 | `tts-audio` |
 | ソフトウェア開発・テスト | 841 | `development` |
@@ -153,14 +153,14 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 画像生成・編集 | 758 | `image-gen` |
 | アニメーション・映像合成 | 735 | `animation` |
 | MCPサーバー | 680 | `mcp-server` |
-| 制作素材・アセット | 675 | `assets` |
+| 制作素材・アセット | 676 | `assets` |
 | 評価・ベンチマーク | 637 | `eval` |
 | モデル学習・調整 | 566 | `training` |
 | モデル設計・研究 | 537 | `model-design` |
 | データ分析・可視化 | 502 | `data` |
 | セキュリティ・プライバシー | 476 | `security` |
 | 金融・クオンツ | 464 | `finance-quant` |
-| 文書処理・資料作成 | 445 | `documents` |
+| 文書処理・資料作成 | 446 | `documents` |
 | ゲーム開発 | 373 | `game` |
 | RAG・検索 | 359 | `rag` |
 | 対話AI・アシスタント | 354 | `assistant` |
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 13273 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 13286 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
