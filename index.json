@@ -1,5 +1,5 @@
 {
-  "count": 15204,
+  "count": 15239,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48793,6 +48793,41 @@
       ]
     },
     {
+      "name": "eve",
+      "genre": "agent-framework",
+      "url": "https://github.com/vercel/eve",
+      "repo": "vercel/eve",
+      "license": "Apache-2.0",
+      "stars": 6354,
+      "language": "TypeScript",
+      "created": "2026-06-16",
+      "updated": "2026-12-31",
+      "forks": 727,
+      "open_issues": 551,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 214188,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAIの失敗分析・改善案生成機能は、添付されたREADMEでは確認できません。READMEが説明するのは、ファイルシステムを中心に構成するAIエージェント用フレームワークです。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:43:52.524644+00:00",
+      "path": "entries/agent-framework/vercel-eve.md",
+      "summary": "READMEでは、エージェントの指示、ツール、スキル、MCP・OpenAPI連携、サブエージェント、メッセージチャネル、スケジュールをファイルで構成するフレームワークとして説明されています。初期化、モデル指定、TypeScriptのツール定義、Web Chat追加の例も掲載されています。",
+      "purposes": [
+        "agent-framework",
+        "integration"
+      ]
+    },
+    {
       "name": "Cloudflare Agents",
       "genre": "agent-framework",
       "url": "https://github.com/cloudflare/agents",
@@ -58228,6 +58263,40 @@
       ]
     },
     {
+      "name": "VibeGame",
+      "genre": "agent-framework",
+      "url": "https://github.com/tettethu/VibeGame",
+      "repo": "tettethu/VibeGame",
+      "license": "Apache-2.0",
+      "stars": 422,
+      "language": "Python",
+      "created": "2026-08-12",
+      "updated": "2026-11-21",
+      "forks": 44,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 12865,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2125907429586006389"
+      ],
+      "fetched_at": "2026-12-31T01:29:16.707187+00:00",
+      "path": "entries/agent-framework/tettethu-vibegame.md",
+      "summary": "Claude CodeまたはOpenAI Codexをエージェント実行環境として、ゲーム開発の目標を与えて開発を進められる。READMEではPhaserを標準のゲーム開発ワークフローとアートパイプラインの対象としている。実験的なGodot 4用CLI、ゲーム実行・確認用コマンド、エージェントとのやりとりやゲームプロパテ",
+      "purposes": [
+        "agent-framework",
+        "game",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Factory",
       "genre": "agent-framework",
       "url": "https://github.com/AirsupHQ/factory-skill",
@@ -60681,6 +60750,41 @@
       "purposes": [
         "agent-framework",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "openJiuwen Core Java",
+      "genre": "agent-framework",
+      "url": "https://github.com/openJiuwen-ai/agent-core-java",
+      "repo": "openJiuwen-ai/agent-core-java",
+      "license": "Apache-2.0",
+      "stars": 210,
+      "language": "Java",
+      "created": "2026-04-09",
+      "updated": "2026-12-30",
+      "forks": 17,
+      "open_issues": 96,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 56179,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるツールとスキルの安全管理強化は、添付READMEでは確認できない。READMEに記載がないことを反証とは扱わず、この機能の詳細は不明。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:50:38.638635+00:00",
+      "path": "entries/agent-framework/openjiuwen-ai-agent-core-java.md",
+      "summary": "READMEでは、ReActAgentとWorkflowAgentによるエージェント構築、ワークフローの編成、LLM呼び出しとツール利用、非同期並列グラフ実行を紹介している。コンポーネントの並行実行、ストリーム処理、状態の中断・再開、複数のストレージ方式も記載されている。",
+      "purposes": [
+        "agent-framework",
+        "language"
       ]
     },
     {
@@ -74244,6 +74348,28 @@
       ]
     },
     {
+      "name": "ACE Music V1 Flashを使った楽曲生成の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/likka_ailive/status/2138242699396604267",
+      "author": "likka_ailive",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/likka_ailive/status/2138242699396604267"
+      ],
+      "fetched_at": "2026-12-31T01:41:02.148877+00:00",
+      "path": "articles/2026-12-30-likka_ailive-ace-music-v1-flash.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "ACE Music v1 Flashの音声コードをYuE2でレンダリングする手順",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1yms9uo/you_can_render_ace_music_v1_flash_audio_codes/",
@@ -76053,6 +76179,28 @@
       ]
     },
     {
+      "name": "AIによる職務変化を想定した12か月のキャリア点検",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138166947762327993",
+      "author": "yttySs",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/yttySs/status/2138166947762327993"
+      ],
+      "fetched_at": "2026-12-31T01:50:31.807854+00:00",
+      "path": "articles/2026-12-30-yttyss-ai-12.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AIによる計算量研究の進展と暗号への影響を検討する",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2125798421508587911",
@@ -76396,6 +76544,29 @@
       ]
     },
     {
+      "name": "AIアニメーション制作で顔・髪・服を分けて生成し、部分修正をしやすくする",
+      "genre": "article",
+      "url": "https://x.com/ai3d_anime_lab/status/2138397538696954245",
+      "author": "ai3d_anime_lab",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai3d_anime_lab/status/2138397538696954245"
+      ],
+      "fetched_at": "2026-12-31T01:23:21.918003+00:00",
+      "path": "articles/2026-12-30-ai3d_anime_lab-ai.md",
+      "purposes": [
+        "animation",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ",
       "genre": "article",
       "url": "https://note.com/okapi_fukugyo/n/ne9674f8897a6",
@@ -76415,6 +76586,30 @@
       "path": "articles/2026-10-23-8fa0ce29-ai-0-1.md",
       "purposes": [
         "prompting"
+      ]
+    },
+    {
+      "name": "AIエージェントで2Dゲーム素材と試作ゲームを作る「Agent Sprite Forge」",
+      "genre": "article",
+      "url": "https://x.com/BonoDJblack/status/2138271808038260882",
+      "author": "BonoDJblack",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BonoDJblack/status/2138271808038260882"
+      ],
+      "fetched_at": "2026-12-31T01:47:31.327521+00:00",
+      "path": "articles/2026-12-30-bonodjblack-ai-2d-agent-sprite-forge.md",
+      "purposes": [
+        "game",
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -77650,6 +77845,29 @@
       ]
     },
     {
+      "name": "AI協業でキャラクターアニメーション素材を制作する構成と使い分け",
+      "genre": "article",
+      "url": "https://x.com/CY160909/status/2138299489953673346",
+      "author": "CY160909",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/CY160909/status/2138299489953673346"
+      ],
+      "fetched_at": "2026-12-31T01:48:07.907524+00:00",
+      "path": "articles/2026-12-30-cy160909-ai-1ec542c9d39aa047.md",
+      "purposes": [
+        "animation",
+        "game"
+      ]
+    },
+    {
       "name": "AI専用APIを分類・音声処理に使い分ける検討",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137885325104234541",
@@ -77712,6 +77930,28 @@
       "path": "articles/2026-11-16-author-ai-0.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI操作カメラとBlenderによる3D再現の制作アイデア",
+      "genre": "article",
+      "url": "https://x.com/GenWStudio/status/2138243278881554635",
+      "author": "GenWStudio",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GenWStudio/status/2138243278881554635"
+      ],
+      "fetched_at": "2026-12-31T01:39:57.431740+00:00",
+      "path": "articles/2026-12-30-genwstudio-ai-blender-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -78077,6 +78317,31 @@
       "path": "articles/2026-12-30-headlinethtr-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI生成3Dゲームの試作を保守しやすくする設計のヒント",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138168210381828410",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138168210381828410"
+      ],
+      "fetched_at": "2026-12-31T01:21:53.585387+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "development",
+        "graphics"
       ]
     },
     {
@@ -84110,6 +84375,28 @@
       ],
       "fetched_at": "2026-12-30T13:00:59.613648+00:00",
       "path": "articles/2026-11-26-startvoyager-blender-ai.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Blenderの二次元風3Dキャラクター制作における動作調整と視点別補正",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138160658328043759",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138160658328043759"
+      ],
+      "fetched_at": "2026-12-31T01:52:41.423424+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-blender-3d.md",
       "purposes": [
         "3d-motion"
       ]
@@ -90260,6 +90547,28 @@
       ]
     },
     {
+      "name": "Codex利用上限の一時リセットを開発計画に活用する視点",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138179157574226412",
+      "author": "FURUYAN123456",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138179157574226412"
+      ],
+      "fetched_at": "2026-12-31T01:22:38.931721+00:00",
+      "path": "articles/2026-12-30-furuyan123456-codex.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Coding Agent Index v2.0: Claude Opus 5.5 Leads at 61.7",
       "genre": "article",
       "url": "https://cellcog.ai/blog/artificial-analysis-coding-agent-index/",
@@ -90957,6 +91266,28 @@
       "path": "articles/2026-12-30-aiaicreate-comfyui-yolo.md",
       "purposes": [
         "prompting"
+      ]
+    },
+    {
+      "name": "ComfyUIで会話するキャラクターを作る統合ワークフロー",
+      "genre": "article",
+      "url": "https://x.com/StudioAIAtelier/status/2138250249810665781",
+      "author": "StudioAIAtelier",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/StudioAIAtelier/status/2138250249810665781"
+      ],
+      "fetched_at": "2026-12-31T01:36:29.311732+00:00",
+      "path": "articles/2026-12-30-studioaiatelier-comfyui.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -93210,6 +93541,27 @@
       "path": "articles/2026-12-11-author-deepseek-4.1-flash-vs-hy4-flash-vs-qwen-3.8-flash-next-vs-glm-5.3-flash.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Deliverz.AIが病院・産業キャンパス向けQuailo AIを発表",
+      "genre": "article",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428497/0/en/gix-internet-subsidiary-deliverz-ai-introduces-its-first-agentic-ai-for-physical-operations-in-hospitals-and-industrial-campuses.html",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、導入状況、既存基盤の実績は発表元の説明であり、独立した性能検証は確認していない。9,000件超の配送実績はQuailo AI導入前の基盤に関する記載。初期リリースの操作は人の確認を要し、利用可能性は施設の有効化、権限、データ処理承認に依存する。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:49:30.838773+00:00",
+      "path": "articles/2026-12-30-author-deliverz.ai-quailo-ai.md",
+      "purposes": [
+        "robotics"
       ]
     },
     {
@@ -96125,6 +96477,28 @@
       ]
     },
     {
+      "name": "Flareを用いたDeepSeek系モデルのローカル推論構成と性能検討",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125908812292935680",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125908812292935680"
+      ],
+      "fetched_at": "2026-12-31T01:32:13.316371+00:00",
+      "path": "articles/2026-11-26-ai_hakase-flare-deepseek.md",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30011v1",
@@ -96656,6 +97030,31 @@
       "path": "articles/2026-12-09-author-freeground-unifying-3d-free-space-and-object-grounding-with-gaussian-mixture-mod.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "FreeVideoによるMiniMax H3のローカル音声・映像生成環境",
+      "genre": "article",
+      "url": "https://x.com/qianjinavi6/status/2138253868777587164",
+      "author": "qianjinavi6",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/qianjinavi6/status/2138253868777587164"
+      ],
+      "fetched_at": "2026-12-31T01:35:57.935197+00:00",
+      "path": "articles/2026-12-30-qianjinavi6-freevideo-minimax-h3.md",
+      "purposes": [
+        "video-gen",
+        "image-gen",
+        "automation",
+        "model-serving"
       ]
     },
     {
@@ -110610,6 +111009,28 @@
       ]
     },
     {
+      "name": "MAGI-2で音声付き動画生成を試す際の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/aiart_pam/status/2138420104144757130",
+      "author": "aiart_pam",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aiart_pam/status/2138420104144757130"
+      ],
+      "fetched_at": "2026-12-31T01:38:03.024052+00:00",
+      "path": "articles/2026-12-30-aiart_pam-magi-2.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MAGI-2によるテキスト・参照画像からの動画生成例",
       "genre": "article",
       "url": "https://x.com/ahab_developer/status/2137910163793449228",
@@ -119106,6 +119527,29 @@
       "path": "articles/2026-12-26-author-opus-5.6-apollo-16-john-young.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Opus 5.6を使ったBlender作品制作の所要時間と生成範囲",
+      "genre": "article",
+      "url": "https://x.com/Nostalgic_Dos/status/2138344061211709727",
+      "author": "Nostalgic_Dos",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Nostalgic_Dos/status/2138344061211709727"
+      ],
+      "fetched_at": "2026-12-31T01:30:38.141073+00:00",
+      "path": "articles/2026-12-30-nostalgic_dos-opus-5.6-blender.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -128253,6 +128697,27 @@
       ]
     },
     {
+      "name": "Synscribe Agentic Discovery Playbook",
+      "genre": "article",
+      "url": "https://www.synscribe.com/agentic-discovery",
+      "published": "2026-12-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:46:59.932853+00:00",
+      "path": "articles/2026-12-30-author-synscribe-agentic-discovery-playbook.md",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "assistant"
+      ]
+    },
+    {
       "name": "Syntax ransomware group lists Bolttech, claiming 450,000+ records",
       "genre": "article",
       "url": "https://neononsecurity.com/article/syntax-ransomware-lists-bolttech-global-insurtech",
@@ -132419,6 +132884,28 @@
       ],
       "fetched_at": "2026-12-30T14:32:39.605509+00:00",
       "path": "articles/2026-12-30-joejossy_12-usdd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDDボールトのリスク表示を担保比率と最低条件と合わせて読む",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138275723764760695",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138275723764760695"
+      ],
+      "fetched_at": "2026-12-31T01:33:12.418197+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-674ce03fb5e2d148.md",
       "purposes": [
         "unclassified"
       ]
@@ -136673,6 +137160,27 @@
       ]
     },
     {
+      "name": "Xiaomi-Robotics-2: 実世界向け汎用ロボット基盤モデル",
+      "genre": "article",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "工場での連続稼働や評価値はXiaomiによる報告で、独立検証は確認していない。記事の主張と実環境での再現性は区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:34:29.419079+00:00",
+      "path": "articles/2026-12-30-author-xiaomi-robotics-2.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "Xindi Zhang Trained AI on Her Own Drawings and the Cities She Left",
       "genre": "article",
       "url": "https://www.thedaringcreatives.com/creator-stories/xindi-zhang-song-of-drifters-comfyui/",
@@ -140698,6 +141206,29 @@
       "path": "articles/2026-12-02-author-pop-idc2026.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "オリジナル画像から2Dゲーム素材を作るエージェント活用案",
+      "genre": "article",
+      "url": "https://x.com/summer4vfg/status/2138168458080928136",
+      "author": "summer4vfg",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/summer4vfg/status/2138168458080928136"
+      ],
+      "fetched_at": "2026-12-31T01:46:46.308815+00:00",
+      "path": "articles/2026-12-30-summer4vfg-2d.md",
+      "purposes": [
+        "agent",
+        "animation"
       ]
     },
     {
@@ -144933,6 +145464,28 @@
       ]
     },
     {
+      "name": "低VRAM環境で大規模音声付き動画AIを試す際の構成案",
+      "genre": "article",
+      "url": "https://x.com/ARTJUNKIEinc/status/2138244478486147256",
+      "author": "ARTJUNKIEinc",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ARTJUNKIEinc/status/2138244478486147256"
+      ],
+      "fetched_at": "2026-12-31T01:38:16.626342+00:00",
+      "path": "articles/2026-12-30-artjunkieinc-vram-ai.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "低ボラティリティ時の為替自動売買を配信で検証する",
       "genre": "article",
       "url": "https://x.com/YURISIMIKASA/status/2125895264036941996",
@@ -146216,6 +146769,28 @@
       "path": "articles/2026-12-27-author-cc6bc881.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "単一動画から生成するBlenderシーンを内装設計で評価する視点",
+      "genre": "article",
+      "url": "https://x.com/Kashmirccq/status/2138366711946457305",
+      "author": "Kashmirccq",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Kashmirccq/status/2138366711946457305"
+      ],
+      "fetched_at": "2026-12-31T01:29:52.226292+00:00",
+      "path": "articles/2026-12-30-kashmirccq-blender.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -150899,6 +151474,28 @@
       ]
     },
     {
+      "name": "狭い光で白黒スーツの質感を描き分ける短編映像の着想",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125909158440656943",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/superfang119/status/2125909158440656943"
+      ],
+      "fetched_at": "2026-12-31T01:41:09.514937+00:00",
+      "path": "articles/2026-11-26-superfang119-bea39d11.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "理財の心構えを学ぶ『金銭の心理学』の読書案内",
       "genre": "article",
       "url": "https://x.com/ruyi3699/status/2138151596597117291",
@@ -151091,6 +151688,29 @@
       "path": "articles/2026-12-29-roundtablespace-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AI・ロボットの実務活用を検討する10の視点",
+      "genre": "article",
+      "url": "https://x.com/twryunosuke/status/2138413624540680541",
+      "author": "twryunosuke",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T01:34:47.431072+00:00",
+      "path": "articles/2026-12-30-twryunosuke-ai-10.md",
+      "purposes": [
+        "robotics",
+        "model-serving"
       ]
     },
     {
@@ -152155,6 +152775,28 @@
       ]
     },
     {
+      "name": "画像生成でキャラクターの一貫性を保つ方法の比較",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125908899010126242",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125908899010126242"
+      ],
+      "fetched_at": "2026-12-31T01:35:03.512728+00:00",
+      "path": "articles/2026-11-26-ai_hakase-6f80b45e.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "画像生成で人物の外見を保ちながら服装や場面を変える工夫",
       "genre": "article",
       "url": "https://x.com/AIExplorerTim/status/2125807046062923987",
@@ -152328,6 +152970,30 @@
       "path": "articles/2026-11-26-awe0_io-ai-ui.md",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "白黒ポートレートの画像・動画生成プロンプト設計例",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2125909315186033082",
+      "author": "superfang119",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/superfang119/status/2125909315186033082"
+      ],
+      "fetched_at": "2026-12-31T01:45:56.317428+00:00",
+      "path": "articles/2026-11-26-superfang119-4530e8e6.md",
+      "purposes": [
+        "video-gen",
+        "prompting",
+        "image-gen"
       ]
     },
     {
@@ -155288,6 +155954,28 @@
       "path": "articles/2026-11-10-author-85-3000.md",
       "purposes": [
         "writing"
+      ]
+    },
+    {
+      "name": "闲鱼運営の返信・注文・発送業務をまとめるツールの検討",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2125853058424778935",
+      "author": "bkdgiffug",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125853058424778935"
+      ],
+      "fetched_at": "2026-12-31T01:17:03.528493+00:00",
+      "path": "articles/2026-11-26-bkdgiffug-343a4607.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -195996,6 +196684,42 @@
       ]
     },
     {
+      "name": "Components",
+      "genre": "coding-agent",
+      "url": "https://github.com/AnayDhawan/Components",
+      "repo": "AnayDhawan/Components",
+      "license": "unknown",
+      "stars": 20,
+      "language": "JavaScript",
+      "created": "2026-06-18",
+      "updated": "2026-12-28",
+      "forks": 7,
+      "open_issues": 2,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 16422,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録で、実環境での動作は未確認。投稿文の「39種」に対しREADMEは「42 showpiece effects · 12 plain fallbacks」と記載しているため、掲載数はREADMEの記載に従った。README記載のApache-2.0はこのリポジトリのライセンスであり、取得する各コンポーネントのライセンスは上流ごとに異なる。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/awe0_io/status/2125906887766159462"
+      ],
+      "fetched_at": "2026-12-31T01:46:00.667777+00:00",
+      "path": "entries/coding-agent/anaydhawan-components.md",
+      "summary": "READMEでは、Claude Code向けのスキルとして、希望する演出を伝えると5つのReact＋Tailwindコンポーネントライブラリから該当コンポーネントを取得し、依存関係を導入してブランドトークンに合わせると説明されている。README記載の収録数は42 showpiece effectsと12 plain ",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "Herdway",
       "genre": "coding-agent",
       "url": "https://github.com/Kilbex/Herdway",
@@ -217564,6 +218288,40 @@
       ],
       "fetched_at": "2026-12-28T02:35:00.989410+00:00",
       "path": "articles/2026-12-25-author-lean-rust.md",
+      "purposes": [
+        "eval"
+      ]
+    },
+    {
+      "name": "LexA",
+      "genre": "eval",
+      "url": "https://github.com/woominsong/LexA",
+      "repo": "woominsong/LexA",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「VRAM 61.2→63.8 GiB」「約25,600 tok/s」「LoRA比の正答率72.28%→88.76%」「推論速度低下4.7%」は、添付READMEで同じ条件の結果として確認できない。README掲載の合成伝記ベンチマークでは、GPU常駐アダプターを10.10Mに固定し、バンクを4Kから128Kへ拡大したとき、held-out QA正答率が26.65%から88.76%に上昇したとの記述がある。これはREADME記載の報告であり、独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138187081986027776"
+      ],
+      "fetched_at": "2026-12-31T01:18:22.418790+00:00",
+      "path": "entries/eval/woominsong-lexa.md",
+      "summary": "CPU上にトークン列ごとの学習ベクトルを保持し、GPU上の小型アダプターが必要なベクトルを取得して隠れ状態と組み合わせる。READMEでは、合成伝記ベンチマークでGPU常駐アダプターのパラメーター数を10.10Mに固定し、バンクを4Kから128Kへ拡大した際、held-out QA正答率が26.65%から88.76%に",
       "purposes": [
         "eval"
       ]
@@ -245262,6 +246020,27 @@
       ]
     },
     {
+      "name": "Welcome to Niji 8!",
+      "genre": "image-gen",
+      "url": "https://nijijourney.com/blog/niji-8",
+      "published": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に掲載された機能・品質の説明や作例の再現性は独立検証していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125907422589939928"
+      ],
+      "fetched_at": "2026-12-31T00:59:44.130561+00:00",
+      "path": "articles/2026-11-24-author-welcome-to-niji-8.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Z-Image Turboの絵が崩れるときに見直す設定",
       "genre": "image-gen",
       "url": "https://note.com/iolite377/n/n34c64f9e89c2",
@@ -262277,6 +263056,31 @@
       "summary": "Web上の動画、音声、写真、GIFを保存するためのサービス。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "deliverz.ai Quailo 医療物流オーケストレーション",
+      "genre": "link-service",
+      "url": "https://deliverz.ai/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに価格の記載なし。デモを依頼する案内あり。",
+      "signup_required": "公開ページでは登録条件を確認できない",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格は公式ページに記載がなく、デモ依頼型の提供。登録や利用開始に必要な条件は公開ページから確認できない。投稿にある自然言語指示や既存基盤の9,000件超の配送実績は、確認した公式ページでは裏付けられなかったため掲載情報として採用していない。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138413624540680541"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-service/deliverz.ai-deliverz.ai-quailo.md",
+      "summary": "病院内の物流業務で、自律搬送ロボット、人の搬送チーム、ワークフローを一つのプラットフォームで調整するサービス。",
+      "purposes": [
+        "science",
+        "robotics"
       ]
     },
     {
@@ -438656,6 +439460,40 @@
       ]
     },
     {
+      "name": "SeedVR / SeedVR2",
+      "genre": "video-gen",
+      "url": "https://github.com/ByteDance-Seed/SeedVR",
+      "repo": "ByteDance-Seed/SeedVR",
+      "license": "Apache-2.0",
+      "stars": 1525,
+      "language": "Python",
+      "created": "2025-06-10",
+      "updated": "2026-01-27",
+      "forks": 99,
+      "open_issues": 52,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「ゲーム映像を実写同然にする」という効果はREADMEで確認できない。公式READMEは、重い劣化や大きな動きで不安定になる場合、軽い劣化の映像では過剰にディテールを生成して過度にシャープになる場合があると記載している。実用結果の独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2125836109984707037"
+      ],
+      "fetched_at": "2026-12-31T01:22:17.408878+00:00",
+      "path": "entries/video-gen/bytedance-seed-seedvr.md",
+      "summary": "動画復元を行うSeedVRと、1ステップの動画復元を掲げるSeedVR2を提供する。公式READMEは任意解像度への復元や高解像度動画への対応を説明しているが、重い劣化や大きな動きでは不安定な場合があり、劣化の軽い映像ではディテールを過剰生成することがあると記載している。",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "type": "repo",
       "name": "shinyobjectz/raea",
       "genre": "video-gen",
@@ -453500,6 +454338,41 @@
       "path": "articles/2026-12-22-author-jordan-daniel-chesney-pinch-seedance.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Keyframes to video with MiniMax H3 (ComfyUI)",
+      "genre": "video-gen",
+      "url": "https://github.com/zeins76/h3-keyframe-to-video",
+      "repo": "zeins76/h3-keyframe-to-video",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 20668,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のH3利用条件では、米国・EU・英国・韓国での利用にMiniMaxの別途許可が必要とされている。モデルのライセンスと本リポジトリの利用条件は別途確認が必要。RTX 5090以外の実行条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/SIAxiom/status/2138201248344195204"
+      ],
+      "fetched_at": "2026-12-31T01:45:05.318462+00:00",
+      "path": "entries/video-gen/zeins76-h3-keyframe-to-video.md",
+      "summary": "ComfyUI上で、物語順に並べた静止画を使ってMiniMax H3の動画クリップを生成するワークフロー。サンプルは3枚の画像から2ショットを作り、2ショットで中間画像を共有する。READMEには全11ショットのワークフロー、15枚のキーフレーム、実際のプロンプト・長さ・seedを含む例も案内されている。",
+      "purposes": [
+        "video-gen",
+        "animation"
       ]
     },
     {
