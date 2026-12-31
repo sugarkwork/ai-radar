@@ -1,5 +1,5 @@
 {
-  "count": 16821,
+  "count": 16869,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50200,6 +50200,40 @@
       ]
     },
     {
+      "name": "OpenMinis",
+      "genre": "agent-framework",
+      "url": "https://github.com/OpenMinis/OpenMinis",
+      "repo": "OpenMinis/OpenMinis",
+      "license": "GPL-3.0",
+      "stars": 6915,
+      "language": "Swift",
+      "created": "2026-04-25",
+      "updated": "2026-12-29",
+      "forks": 947,
+      "open_issues": 266,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 69399,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・利用例は作者による記述で、独立した実機検証ではありません。対応モデルの詳細、アカウント/APIキー等の条件はプロバイダーごとにREADME記載の範囲を確認してください。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138042433934172443"
+      ],
+      "fetched_at": "2026-12-31T21:51:52.409388+00:00",
+      "path": "entries/agent-framework/openminis-openminis.md",
+      "summary": "作者のREADMEによると、Claude、GPT、Geminiなどのモデルを自分のAPIキーまたはアカウントサインインで利用し、端末内のサンドボックス化されたAlpine Linux環境でスクリプトや実ファイルを扱えます。ブラウザー操作、Health・Calendar・Reminders等の端末機能との連携、スキル、セ",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Agent Governance Toolkit",
       "genre": "agent-framework",
       "url": "https://github.com/microsoft/agent-governance-toolkit",
@@ -59643,6 +59677,42 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Conductor",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/conductor",
+      "repo": "microsoft/conductor",
+      "license": "MIT",
+      "stars": 538,
+      "language": "Python",
+      "created": "2026-02-02",
+      "updated": "2026-12-31",
+      "forks": 93,
+      "open_issues": 16,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138042433934172443"
+      ],
+      "fetched_at": "2026-12-31T21:53:55.231905+00:00",
+      "path": "entries/agent-framework/microsoft-conductor.md",
+      "summary": "YAMLでマルチエージェントのワークフローを定義し、GitHub Copilot、Anthropic Claude、Claude Agent SDK（experimental）、NousResearch Hermes（experimental）、Azure Container Appsのsandbox実行（experi",
+      "purposes": [
+        "agent-framework",
+        "coding-agent",
+        "development"
       ]
     },
     {
@@ -71098,6 +71168,41 @@
       ]
     },
     {
+      "name": "hark-call",
+      "genre": "agent-framework",
+      "url": "https://github.com/ManasDasri/hark-call",
+      "repo": "ManasDasri/hark-call",
+      "license": "MIT",
+      "stars": 8,
+      "language": "JavaScript",
+      "created": "2026-10-09",
+      "updated": "2026-10-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 6,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Twilioの通話料金や無料トライアル後の費用は、添付READMEだけでは確定できない。READMEの「無料で実行」はApps Script上で動くことを指す記述で、通話費用が恒常的に無料であることの根拠にはならない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138521786081829365"
+      ],
+      "fetched_at": "2026-12-31T21:59:54.412902+00:00",
+      "path": "entries/agent-framework/manasdasri-hark-call.md",
+      "summary": "Google Calendar上の予定を通話リマインダーとして扱い、予定時刻にTwilioから電話して予定の説明文を読み上げる。応答がない、拒否された、または留守番電話と判定された場合は最大3回まで再試行する。Google Apps Scriptの毎分トリガーで動作し、PCが停止中でも実行できるとREADMEは説明して",
+      "purposes": [
+        "agent-framework",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "ArcDirector",
       "genre": "agent-framework",
       "url": "https://github.com/danielsig/ArcDirector",
@@ -77040,6 +77145,29 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "8GB級GPUでのローカル動画生成を検討する際の確認点",
+      "genre": "article",
+      "url": "https://x.com/Crypto_Alpha18/status/2126150883411173553",
+      "author": "Crypto_Alpha18",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Crypto_Alpha18/status/2126150883411173553"
+      ],
+      "fetched_at": "2026-12-31T21:48:43.626668+00:00",
+      "path": "articles/2026-11-27-crypto_alpha18-8gb-gpu.md",
+      "purposes": [
+        "video-gen",
+        "model-serving"
       ]
     },
     {
@@ -83523,6 +83651,29 @@
       ]
     },
     {
+      "name": "AI動画生成サービスを探す際の検索語のヒント",
+      "genre": "article",
+      "url": "https://x.com/AIExplorerTim/status/2126150774086672715",
+      "author": "AIExplorerTim",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2126150774086672715"
+      ],
+      "fetched_at": "2026-12-31T21:47:44.541082+00:00",
+      "path": "articles/2026-11-27-aiexplorertim-ai.md",
+      "purposes": [
+        "video-gen",
+        "rag"
+      ]
+    },
+    {
       "name": "AI動画生成ツールの無料枠を選ぶ際の確認点",
       "genre": "article",
       "url": "https://x.com/qinshihuang818/status/2138095354188791896",
@@ -85063,6 +85214,28 @@
       "path": "articles/2026-11-26-yongongx-ai.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AI画像生成で描く「闇堕ちした自分」との対決シーン",
+      "genre": "article",
+      "url": "https://x.com/onlydoctorswr/status/2126149017889616327",
+      "author": "onlydoctorswr",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/onlydoctorswr/status/2126149017889616327"
+      ],
+      "fetched_at": "2026-12-31T21:40:02.109000+00:00",
+      "path": "articles/2026-11-27-onlydoctorswr-ai.md",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -88313,6 +88486,28 @@
       ]
     },
     {
+      "name": "Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days",
+      "genre": "article",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ant-group-personal-ai-assistant-100600069.html",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1,000万件、79サービスなどの実績値はAnt Groupの発表に基づくもので、独立検証された実測値ではない。タスクの成功数や利用者数を示す値ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138042433934172443"
+      ],
+      "fetched_at": "2026-12-31T21:48:22.914737+00:00",
+      "path": "articles/2026-12-29-author-ant-group-s-personal-ai-assistant-lingguang-surpasses-10-million-delegated-tasks.md",
+      "purposes": [
+        "assistant",
+        "productivity"
+      ]
+    },
+    {
       "name": "Anthropic CEO Amodei denies wanting humanity to ‘surrender’ free will to AI",
       "genre": "article",
       "url": "https://www.aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai",
@@ -90839,6 +91034,27 @@
       ]
     },
     {
+      "name": "BTTCのチェックポイント機構とMerkleハッシュの提出・確認",
+      "genre": "article",
+      "url": "https://doc.bt.io/docs/validator/core-components/checkpoint",
+      "published": "2022-08-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式資料の更新表示は2022-08-29です。投稿者が述べるRootChainManagerのleaf構成、チェックポイント範囲、証明サイズ、およびBitTorrent v2との数値比較は、この資料では確認できません。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138081777415520544"
+      ],
+      "fetched_at": "2026-12-31T21:43:06.623742+00:00",
+      "path": "articles/2022-08-29-author-bttc-merkle.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BTTCの委任者とステーキング集中度を読む",
       "genre": "article",
       "url": "https://doc.bt.io/docs/basics/bttc-basics/who-is-a-delegator",
@@ -93008,6 +93224,28 @@
       "purposes": [
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Blender・Three.jsの3D形状編集を指示する18の用語",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2137874999512015001",
+      "author": "okapi_fukugyo",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2137874999512015001"
+      ],
+      "fetched_at": "2026-12-31T21:43:40.041012+00:00",
+      "path": "articles/2026-12-29-okapi_fukugyo-blender-three.js-3d-18.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -102145,6 +102383,28 @@
       ]
     },
     {
+      "name": "DFly2の推測デコード関連資材と推論環境の検討",
+      "genre": "article",
+      "url": "https://x.com/Rakel076/status/2126153669544477075",
+      "author": "Rakel076",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Rakel076/status/2126153669544477075"
+      ],
+      "fetched_at": "2026-12-31T22:01:24.610243+00:00",
+      "path": "articles/2026-11-27-rakel076-dfly2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "DGX Sparkでの長文脈・並列コーディング推論の検討",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2137898460472836173",
@@ -106453,6 +106713,47 @@
       "path": "articles/2026-12-29-samtagon38824-fastapi-crud.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "FastAPIとPydanticでCRUDの作成・更新・削除を学ぶ",
+      "genre": "article",
+      "url": "https://x.com/samtagon38824/status/2138699210736435232",
+      "author": "samtagon38824",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/samtagon38824/status/2138699210736435232"
+      ],
+      "fetched_at": "2026-12-31T21:42:32.520542+00:00",
+      "path": "articles/2026-12-31-samtagon38824-fastapi-pydantic-crud.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "FastMCPの保存済みOAuthリフレッシュトークン送信先に関するセキュリティ勧告",
+      "genre": "article",
+      "url": "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-fv6q-rxqh-729h",
+      "published": "2026-12-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138042433934172443"
+      ],
+      "fetched_at": "2026-12-31T21:53:39.505405+00:00",
+      "path": "articles/2026-12-28-author-fastmcp-oauth.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -111189,6 +111490,29 @@
       "path": "articles/2026-11-26-mapte_fireball-gigachat-4.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "GigaChat 4の大規模MoE構成と推論・コード生成での検討点",
+      "genre": "article",
+      "url": "https://x.com/Pro_Algorithm/status/2126150454136520728",
+      "author": "Pro_Algorithm",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Pro_Algorithm/status/2126150454136520728"
+      ],
+      "fetched_at": "2026-12-31T21:47:09.435800+00:00",
+      "path": "articles/2026-11-27-pro_algorithm-gigachat-4-moe.md",
+      "purposes": [
+        "coding-agent",
+        "model-design"
       ]
     },
     {
@@ -119477,6 +119801,94 @@
       ]
     },
     {
+      "name": "JSTガバナンスの準備金率がUSDT供給利回りと買い戻し原資に与える影響",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138638808270692430",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138638808270692430"
+      ],
+      "fetched_at": "2026-12-31T21:57:01.419297+00:00",
+      "path": "articles/2026-12-31-joejossy_12-jst-usdt.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
+      "name": "JUSTのTRX・sTRX・JSTをめぐる収益とガバナンスの循環",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138643852995027434",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138643852995027434"
+      ],
+      "fetched_at": "2026-12-31T21:54:49.419232+00:00",
+      "path": "articles/2026-12-31-joejossy_12-just-trx-strx-jst.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
+      "name": "JUSTの利用コスト低下と資源供給者の収益を読む視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138646357955293365",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138646357955293365"
+      ],
+      "fetched_at": "2026-12-31T21:53:33.428351+00:00",
+      "path": "articles/2026-12-31-joejossy_12-just-cf1909fbe534e41b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "JUSTエコシステムの用途別の入口と検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138645099076825406",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138645099076825406"
+      ],
+      "fetched_at": "2026-12-31T21:49:27.634079+00:00",
+      "path": "articles/2026-12-31-joejossy_12-just.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
       "name": "JVN#42431444：JPKI利用者ソフト for Androidの許可リスト設定不備",
       "genre": "article",
       "url": "https://jvn.jp/en/jp/JVN42431444/index.html",
@@ -119961,6 +120373,50 @@
       ],
       "fetched_at": "2026-12-31T12:58:36.909783+00:00",
       "path": "articles/2026-12-30-joejossy_12-justlend-btt.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "JustLendのUSDT利用率と金利変化を追う際の見方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138640065534496929",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138640065534496929"
+      ],
+      "fetched_at": "2026-12-31T21:51:30.534866+00:00",
+      "path": "articles/2026-12-31-joejossy_12-justlend-usdt.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "JustLendの収益鈍化をエネルギー貸出指標と照合する見方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138642582955536796",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138642582955536796"
+      ],
+      "fetched_at": "2026-12-31T21:50:59.631582+00:00",
+      "path": "articles/2026-12-31-joejossy_12-justlend.md",
       "purposes": [
         "unclassified"
       ]
@@ -126939,6 +127395,28 @@
       "purposes": [
         "tts-audio",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "MiniCPM-o 5.5のリアルタイム対話と画面監視を活用する案",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138057980004213043",
+      "author": "Jackmudr",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138057980004213043"
+      ],
+      "fetched_at": "2026-12-31T21:45:52.910059+00:00",
+      "path": "articles/2026-12-29-jackmudr-minicpm-o-5.5.md",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -144188,6 +144666,30 @@
       ]
     },
     {
+      "name": "Stitch MCPサーバー向けAgent Skillsの利用を検討する",
+      "genre": "article",
+      "url": "https://x.com/aoi_ai_hack/status/2126149809619042639",
+      "author": "aoi_ai_hack",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aoi_ai_hack/status/2126149809619042639"
+      ],
+      "fetched_at": "2026-12-31T21:37:31.010559+00:00",
+      "path": "articles/2026-11-27-aoi_ai_hack-stitch-mcp-agent-skills.md",
+      "purposes": [
+        "agent",
+        "mcp-server",
+        "development"
+      ]
+    },
+    {
       "name": "Stop Picking Models and Spend Less with Viktor (Full Guide)",
       "genre": "article",
       "url": "https://x.com/i/article/2121163751709626368",
@@ -145257,6 +145759,28 @@
       ]
     },
     {
+      "name": "TRONでのアドレスポイズニングを避ける送金先確認の習慣",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138651529674371259",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138651529674371259"
+      ],
+      "fetched_at": "2026-12-31T21:48:06.706081+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-c417317e1adb57ae.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRONでスマートコントラクトの作成日時と作成者を照合する方法",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2137947331735781424",
@@ -145276,6 +145800,94 @@
       "path": "articles/2026-12-29-joejossy_12-tron-65f8759f2f734433.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "TRONのAIエージェントID譲渡と評判の継承を検討する視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138639310656287038",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138639310656287038"
+      ],
+      "fetched_at": "2026-12-31T21:50:42.325945+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-ai-id.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
+      "name": "TRONのEnergy利用で送金・レンタル・ステーキングを比較する視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138641323976773983",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138641323976773983"
+      ],
+      "fetched_at": "2026-12-31T21:59:23.110642+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-energy.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRONのUSDT送金でGasFreeとエネルギー租借を比較する損益分岐の考え方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138636295085990237",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138636295085990237"
+      ],
+      "fetched_at": "2026-12-31T21:55:45.625775+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-usdt-gasfree.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRONのオンチェーン統計を比率と時系列で読むための5段階",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138645154164535456",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138645154164535456"
+      ],
+      "fetched_at": "2026-12-31T21:49:46.430485+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-5.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -145323,6 +145935,28 @@
       ]
     },
     {
+      "name": "TRONのステーキング後に残高・資源・投票を確認する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138649458531352838",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138649458531352838"
+      ],
+      "fetched_at": "2026-12-31T21:45:58.626318+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRONのブロック内取引をJSON-RPCで調べる",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2137935391772516772",
@@ -145342,6 +145976,28 @@
       "path": "articles/2026-12-29-joejossy_12-tron-json-rpc.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "TRONの利用状況を指標で継続評価する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138645943947862257",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138645943947862257"
+      ],
+      "fetched_at": "2026-12-31T21:49:24.339956+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-4514d2dca42e91ec.md",
+      "purposes": [
+        "policy"
       ]
     },
     {
@@ -145582,6 +146238,50 @@
       ],
       "fetched_at": "2026-12-30T02:15:47.524024+00:00",
       "path": "articles/2026-12-29-joejossy_12-tron-d067726ab9258697.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRON送金の確定段階を見分け、二重送信を防ぐ確認の考え方",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138647799956734433",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138647799956734433"
+      ],
+      "fetched_at": "2026-12-31T21:46:41.516334+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-48e06a7099f40c64.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRON送金前にアドレス履歴を確認する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138652004758999282",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138652004758999282"
+      ],
+      "fetched_at": "2026-12-31T21:48:02.584078+00:00",
+      "path": "articles/2026-12-31-joejossy_12-tron-8fdb44db100a328b.md",
       "purposes": [
         "unclassified"
       ]
@@ -149996,6 +150696,28 @@
       ]
     },
     {
+      "name": "USDDの複数チェーン間の流通量変化を読む視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138647218148053295",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138647218148053295"
+      ],
+      "fetched_at": "2026-12-31T21:51:55.709941+00:00",
+      "path": "articles/2026-12-31-joejossy_12-usdd.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "USDDの貸出利息モデルを評価する観点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138364897595478460",
@@ -150101,6 +150823,28 @@
       ],
       "fetched_at": "2026-12-31T04:20:02.902320+00:00",
       "path": "articles/2026-11-26-joejossy_12-usdd-fe6e7745f0985ee0.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "USDD利用者向けTRON用語集の活用と確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138650154139791369",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138650154139791369"
+      ],
+      "fetched_at": "2026-12-31T21:49:08.223072+00:00",
+      "path": "articles/2026-12-31-joejossy_12-usdd-tron.md",
       "purposes": [
         "unclassified"
       ]
@@ -151335,6 +152079,29 @@
         "model-serving",
         "eval",
         "training"
+      ]
+    },
+    {
+      "name": "VRAM容量別にローカルLLMの量子化候補と実測値を比較する",
+      "genre": "article",
+      "url": "https://x.com/ren_ai_coach/status/2138060204101042642",
+      "author": "ren_ai_coach",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138060204101042642"
+      ],
+      "fetched_at": "2026-12-31T21:40:48.216614+00:00",
+      "path": "articles/2026-12-29-ren_ai_coach-vram-llm.md",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -156824,6 +157591,30 @@
       ]
     },
     {
+      "name": "llama.cppのCPU・GPU性能比較に使うベンチマーク情報",
+      "genre": "article",
+      "url": "https://x.com/Gamingallin8/status/2126150306413330542",
+      "author": "Gamingallin8",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Gamingallin8/status/2126150306413330542"
+      ],
+      "fetched_at": "2026-12-31T21:37:53.930781+00:00",
+      "path": "articles/2026-11-27-gamingallin8-llama.cpp-cpu-gpu.md",
+      "purposes": [
+        "eval",
+        "model-serving",
+        "hardware"
+      ]
+    },
+    {
       "name": "llama.cppのQ2_0向けAVX-VNNI最適化に関する報告",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xx0fqn/cpuonly_boost_for_q2_0_on_avxvnni_pull_request",
@@ -157212,6 +158003,28 @@
       ]
     },
     {
+      "name": "sTRXの利回り変動をステーキング報酬とEnergyレンタルに分けて考える",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138637551065874640",
+      "author": "joejossy_12",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138637551065874640"
+      ],
+      "fetched_at": "2026-12-31T21:55:20.025560+00:00",
+      "path": "articles/2026-12-31-joejossy_12-strx-energy.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "sUSDDのERC-4626対応とDeFi連携を検討する視点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138172925589017013",
@@ -157518,6 +158331,29 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "vLLM・Ollama向け評価ツールでモデルの同時負荷を確認する",
+      "genre": "article",
+      "url": "https://x.com/TwilightRua/status/2126151167726191101",
+      "author": "TwilightRua",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/TwilightRua/status/2126151167726191101"
+      ],
+      "fetched_at": "2026-12-31T21:57:33.720969+00:00",
+      "path": "articles/2026-11-27-twilightrua-vllm-ollama.md",
+      "purposes": [
+        "eval",
+        "model-serving"
       ]
     },
     {
@@ -159938,6 +160774,29 @@
       ]
     },
     {
+      "name": "エージェント生成コードとスキルのセキュリティ確認に使えるツール",
+      "genre": "article",
+      "url": "https://x.com/neil_xbt/status/2126152028691017778",
+      "author": "neil_xbt",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/neil_xbt/status/2126152028691017778"
+      ],
+      "fetched_at": "2026-12-31T21:51:42.819586+00:00",
+      "path": "articles/2026-11-27-neil_xbt-6ef055f2.md",
+      "purposes": [
+        "agent",
+        "security"
+      ]
+    },
+    {
       "name": "エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告",
       "genre": "article",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -162137,6 +162996,29 @@
       "path": "articles/2026-12-29-ymt3d-cea73255.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "システム設計の基礎をアニメーションで学ぶ面接準備のヒント",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2126152783971660170",
+      "author": "shenxiankk",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2126152783971660170"
+      ],
+      "fetched_at": "2026-12-31T21:58:04.218530+00:00",
+      "path": "articles/2026-11-27-shenxiankk-32145a93.md",
+      "purposes": [
+        "animation",
+        "data"
       ]
     },
     {
@@ -169342,6 +170224,30 @@
       ]
     },
     {
+      "name": "医用画像解析と3D解剖・生体力学シミュレーションの活用候補",
+      "genre": "article",
+      "url": "https://x.com/thegreatest_sv/status/2125976371600257533",
+      "author": "thegreatest_sv",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2125976371600257533"
+      ],
+      "fetched_at": "2026-12-31T22:01:22.909015+00:00",
+      "path": "articles/2026-11-26-thegreatest_sv-3d.md",
+      "purposes": [
+        "3d-motion",
+        "science",
+        "animation"
+      ]
+    },
+    {
       "name": "医療AI向けデータの収集・整備で検討したい課題",
       "genre": "article",
       "url": "https://x.com/dustzhou/status/2138171981191139524",
@@ -172441,6 +173347,28 @@
       ],
       "fetched_at": "2026-12-28T02:02:20.918708+00:00",
       "path": "articles/2026-11-08-author-muse.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "少ないフォロワーから投稿の反応を伸ばすための運用案",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2137867102161629466",
+      "author": "Leviwoyun",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2137867102161629466"
+      ],
+      "fetched_at": "2026-12-31T21:44:58.925803+00:00",
+      "path": "articles/2026-12-29-leviwoyun-c0998abe.md",
       "purposes": [
         "unclassified"
       ]
@@ -178733,6 +179661,29 @@
         "image-gen",
         "prompting",
         "graphics"
+      ]
+    },
+    {
+      "name": "画像生成モデルのベンチマーク比較と手元環境での評価",
+      "genre": "article",
+      "url": "https://x.com/myz1627404/status/2126152783833243960",
+      "author": "myz1627404",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/myz1627404/status/2126152783833243960"
+      ],
+      "fetched_at": "2026-12-31T21:56:09.841588+00:00",
+      "path": "articles/2026-11-27-myz1627404-8ff36238.md",
+      "purposes": [
+        "image-gen",
+        "eval"
       ]
     },
     {
@@ -237320,6 +238271,34 @@
       ]
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-Nagi-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
+      "model": "nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
+      "license": "apache-2.0",
+      "downloads": 33257,
+      "likes": 36,
+      "created": "2026-12-23",
+      "updated": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや量子化品質の数値は配布者による評価で、独立した再測定は確認していない。配布元のNAGI-VCQ推奨は10–12GB VRAMまたは16GB MacBook・16K contextであり、16GB VRAM推奨とは確認できない。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138060204101042642"
+      ],
+      "fetched_at": "2026-12-31T21:38:25+00:00",
+      "path": "models/coding-agent/nagisanzeninz-muse-glimmer-1.5-30b-nagi-gguf.md",
+      "summary": "Muse-Glimmer 1.5 30Bを量子化したGGUFモデル。配布元はエージェントおよびコーディング用途を掲げ、NAGI-VCQ版について7.72 GiB・2.381 bpwと記載している。llama.cppでのローカル実行例が掲載されている。",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
+      ]
+    },
+    {
       "name": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -261868,6 +262847,27 @@
       "purposes": [
         "finance-quant",
         "agent"
+      ]
+    },
+    {
+      "name": "BTC perpetual depth comparison and order-book liquidity",
+      "genre": "finance-quant",
+      "url": "https://x.com/joejossy_12/status/2138639023241297980",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較数値はBingXの2026-11-13記事に掲載され、CoinGlassのスナップショットが出典とされている。CoinGlass側の該当時点データは独立に確認できていない。表示された注文量は変化し、実際の約定条件を保証しない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138639023241297980"
+      ],
+      "fetched_at": "2026-12-31T21:52:11.517311+00:00",
+      "path": "articles/2026-12-31-author-btc-perpetual-depth-comparison-and-order-book-liquidity.md",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -334542,6 +335542,32 @@
       ]
     },
     {
+      "name": "T-Qwen3.8-Flash-Next-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/TernaryNet/T-Qwen3.8-Flash-Next-GGUF",
+      "model": "TernaryNet/T-Qwen3.8-Flash-Next-GGUF",
+      "license": "other",
+      "downloads": 15078,
+      "likes": 13,
+      "created": "2026-12-13",
+      "updated": "2026-12-26",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138060204101042642"
+      ],
+      "fetched_at": "2026-12-31T21:41:45Z",
+      "path": "models/model-serving/ternarynet-t-qwen3.8-flash-next-gguf.md",
+      "summary": "Qwen3.8-Flash-NextをGGUF形式に変換したモデル。モデルカードは262,144トークンのコンテキストと画像入力への対応を説明している。精度、速度、メモリ使用量の数値は配布者による測定・評価の報告。",
+      "purposes": [
+        "model-serving",
+        "language"
+      ]
+    },
+    {
       "name": "Tarmac",
       "genre": "model-serving",
       "url": "https://github.com/gkgy/tarmac",
@@ -360005,6 +361031,39 @@
       ]
     },
     {
+      "name": "MONAI",
+      "genre": "other",
+      "url": "https://github.com/Project-MONAI/MONAI",
+      "repo": "Project-MONAI/MONAI",
+      "license": "Apache-2.0",
+      "stars": 8943,
+      "language": "Python",
+      "created": "2019-10-11",
+      "updated": "2026-12-20",
+      "forks": 1817,
+      "open_issues": 647,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 93,
+      "size_kb": 73978,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2125976371600257533"
+      ],
+      "fetched_at": "2026-12-31T21:57:23.920979+00:00",
+      "path": "entries/other/project-monai-monai.md",
+      "summary": "PyTorchベースの医療画像向け深層学習フレームワーク。多次元医療画像の前処理、ネットワーク・損失・評価指標などの領域特化実装、既存ワークフローに統合しやすいAPI、複数GPU・複数ノードのデータ並列処理を提供するとREADMEに記載されている。",
+      "purposes": [
+        "eval",
+        "science"
+      ]
+    },
+    {
       "name": "RapidOCR",
       "genre": "other",
       "url": "https://github.com/RapidAI/RapidOCR",
@@ -381216,6 +382275,40 @@
         "assets",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "3uFPSync",
+      "genre": "other",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "repo": "khanhduytran0/3uFPSync",
+      "license": "MIT",
+      "stars": 2281,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "forks": 381,
+      "open_issues": 3,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはFairPlay認証情報と再パーソナライズ済みIPAの説明があります。認証情報の利用権、対象アプリの権利、第三者端末での利用可否は確認できていません。記載されたテスト端末での導入・起動は作者の報告で、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2138503414976004391"
+      ],
+      "fetched_at": "2026-12-31T22:00:26.232013+00:00",
+      "path": "entries/other/khanhduytran0-3ufpsync.md",
+      "summary": "READMEによると、3uToolsのデバイス登録／AirFair同期サービスを利用し、再パーソナライズしたIPAをiOS端末へ転送する同期フローを実行します。任意の端末UDIDを指定でき、省略時は最初にUSB接続された端末を使うと説明されています。作者はテスト端末でインストールと起動に成功したと記載しています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -439772,6 +440865,61 @@
         "coding-agent",
         "rag",
         "vision"
+      ]
+    },
+    {
+      "name": "Inkling 2 Small Lean (GGUF) v2 / Inkwell",
+      "genre": "other",
+      "url": "https://huggingface.co/nbKPS/Inkling-2-Small-Lean-GGUF",
+      "model": "nbKPS/Inkling-2-Small-Lean-GGUF",
+      "license": "apache-2.0",
+      "downloads": 3693,
+      "likes": 1,
+      "created": "2026-12-09",
+      "updated": "2026-12-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と内部評価は配布者の測定・評価であり、独立検証ではない。配布者は主な用途を英語のコーディング等と説明しているが、他言語の対応範囲は確認できない。Annulの旧ビルドには、保持されたプロンプトを誤読する問題があり得るとモデルカードが注意している。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138060204101042642"
+      ],
+      "fetched_at": "2026-12-31T21:42:04+00:00",
+      "path": "models/other/nbkps-inkling-2-small-lean-gguf.md",
+      "summary": "配布者は、ローカルでの英語のコーディング、ソフトウェアエンジニアリング、エージェント型ツール呼び出し、数学、科学、推論向けと説明している。テキスト専用で、元モデルのビジョンタワーは含まれない。",
+      "purposes": [
+        "model-serving",
+        "agent"
+      ]
+    },
+    {
+      "name": "Inkling-2-Mini 8GB GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF",
+      "model": "drofn/Inkling-2-Mini-8GB-GGUF",
+      "license": "apache-2.0",
+      "downloads": 10231,
+      "likes": 7,
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者の測定はRTX 4060 8GB・Windowsなど記載の環境に限られ、別環境での適合や性能は未確認。量子化ファイルは原モデルと異なる出力を示すことがあり、タスク評価は実施されていない。配布者は公開README上で、同サイズでは別配布者のファイルの方が品質面で優れると記載している。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2138060204101042642"
+      ],
+      "fetched_at": "2026-12-31T21:37:36Z",
+      "path": "models/other/drofn-inkling-2-mini-8gb-gguf.md",
+      "summary": "26.4Bパラメータ（3.4B active）のInkling-2-Miniを、8GB GPUで32K・48K・64Kコンテキスト向けに動かすGGUF量子化ファイルを配布。配布者はRTX 4060 8GBで各設定を測定し、32K版では長い入力後のメモリ使用量や生成速度も掲載している。画像入力用mmprojも別ファイルで",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
