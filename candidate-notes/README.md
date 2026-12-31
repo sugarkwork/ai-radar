@@ -29,6 +29,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2138257657870049383)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: songsong の投稿](https://x.com/songsong/status/2125919647094759661)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2125837707159236667)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -50,6 +52,8 @@
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2138094539533664552)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: multimodalart の投稿](https://x.com/multimodalart/status/2125915792113885455)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mitsuki32k32k の投稿](https://x.com/mitsuki32k32k/status/2138133783924891996)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Tonejs/Tone.js>。
 - [X: marcus_techAi の投稿](https://x.com/marcus_techAi/status/2125823930527264797)
@@ -93,6 +97,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: fleyta88 の投稿](https://x.com/fleyta88/status/2125875105620283757)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2125923358265237560)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: dextune の投稿](https://x.com/dextune/status/2125922611150627095)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: devdef の投稿](https://x.com/devdef/status/2138334869235110031)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: cnet_japan の投稿](https://x.com/cnet_japan/status/2125868311216840958)
@@ -101,6 +109,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2138108563826573371)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2125868661269229812)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: bdsqlsz の投稿](https://x.com/bdsqlsz/status/2138218237917818906)
   - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -139,6 +149,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/AtomicBot-ai/Atomic-Chat>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138443771905769835)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138436223139991690)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Hash7159/status/2138063135969849351>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2138179531391311881)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2125911192158056714)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Its_Faid/status/2125324217314869435>。
 - [X: PixVerse の投稿](https://x.com/PixVerse/status/2138274034441961601)
@@ -212,6 +226,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF>。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2138279054662930738)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: 0xGky の投稿](https://x.com/0xGky/status/2125885271182922217)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 ## 2026-12-30（日本時間）
