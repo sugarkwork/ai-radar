@@ -1,5 +1,5 @@
 {
-  "count": 16150,
+  "count": 16197,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37797,6 +37797,30 @@
       ]
     },
     {
+      "name": "How to Build a Motion Design Studio with Opus 5.6 (Full Guide)",
+      "genre": "3d-motion",
+      "url": "https://x.com/i/article/2135143098682601472",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果の説明は記事著者の記述。独立した実機検証は未確認で、実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/flxrnc/status/2137997187967492404"
+      ],
+      "fetched_at": "2026-12-31T12:23:39.830747+00:00",
+      "path": "articles/2026-12-21-author-how-to-build-a-motion-design-studio-with-opus-5.6-full-guide.md",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "agent",
+        "animation"
+      ]
+    },
+    {
       "name": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2612.34622",
@@ -40076,6 +40100,27 @@
       "signup_required": false,
       "path": "models/3d-motion/linzhan-unimate.md",
       "summary": "[UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.45341",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の平均4.3 MB（16 Mbps）は、63フレーム・30 fpsのクリップに対する結果で、投稿文の約2.1秒という条件とは一致しない。スマートフォン再生性能（iPhone 16、51 fps等）も論文著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138307877454643223"
+      ],
+      "fetched_at": "2026-12-31T12:11:49.615878+00:00",
+      "path": "articles/2026-12-28-author-vamana4d-compact-4d-gaussian-splatting-from-casual-videos-da81395f171dc911.md",
       "purposes": [
         "3d-motion"
       ]
@@ -75911,6 +75956,27 @@
       ]
     },
     {
+      "name": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.44889",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と精度値は論文著者の報告。独立した再現・実用確認は未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138364512252350773"
+      ],
+      "fetched_at": "2026-12-31T11:52:11.004988+00:00",
+      "path": "articles/2026-12-28-author-a-grc-active-geometric-risk-control-for-gui-agent-grounding.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AAuth Protocol 1.0 – draft 00",
       "genre": "article",
       "url": "https://openid.net/specs/aauth-protocol-1_0-00.html",
@@ -83696,6 +83762,28 @@
       ]
     },
     {
+      "name": "Agent-Venusの派生元と実行エンジンに関する投稿メモ",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138575896143593751",
+      "author": "rS_alonewolf",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138575896143593751"
+      ],
+      "fetched_at": "2026-12-31T12:23:19.216744+00:00",
+      "path": "articles/2026-12-31-rs_alonewolf-agent-venus.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
       "genre": "article",
       "url": "https://agentreconarena.github.io/paper/",
@@ -87010,6 +87098,27 @@
       ]
     },
     {
+      "name": "BEP 53: Magnet URIでダウンロード対象のファイルを指定",
+      "genre": "article",
+      "url": "https://www.bittorrent.org/beps/bep_0053.html",
+      "published": "2017-05-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BEP 53の状態はDraft。対応するtorrentクライアントの範囲や実用上の動作は、この資料だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138085851917603208"
+      ],
+      "fetched_at": "2026-12-31T11:59:50.905643+00:00",
+      "path": "articles/2017-05-24-author-bep-53-magnet-uri.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
       "genre": "article",
       "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
@@ -87236,6 +87345,28 @@
       ]
     },
     {
+      "name": "BTTの保有・ステーキング・貸出を価格変動込みで比べる視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138074678526640394",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138074678526640394"
+      ],
+      "fetched_at": "2026-12-31T12:05:38.424428+00:00",
+      "path": "articles/2026-12-30-joejossy_12-btt-de2e0ca9e7f37673.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BTTの焼却量を検証する際の集計範囲の分け方",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138070698199257538",
@@ -87253,6 +87384,28 @@
       ],
       "fetched_at": "2026-12-31T10:40:37.602783+00:00",
       "path": "articles/2026-12-30-joejossy_12-btt-60b63ac968db55fe.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTTの運用案を利回りと価格変動で比較する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138074837859877273",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138074837859877273"
+      ],
+      "fetched_at": "2026-12-31T12:02:41.923654+00:00",
+      "path": "articles/2026-12-30-joejossy_12-btt-72f1939e31a24e47.md",
       "purposes": [
         "unclassified"
       ]
@@ -88054,6 +88207,50 @@
       "purposes": [
         "media",
         "network"
+      ]
+    },
+    {
+      "name": "BitTorrent関連の公開情報を日付・文書・推測に分けて追跡する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138102430780768721",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138102430780768721"
+      ],
+      "fetched_at": "2026-12-31T11:52:43.030457+00:00",
+      "path": "articles/2026-12-30-joejossy_12-bittorrent-68c9cb9a925f4652.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BitTorrent関連の製品・分散推論計画を、日付と確認可能性で整理する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138102569041904016",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138102569041904016"
+      ],
+      "fetched_at": "2026-12-31T11:51:39.805250+00:00",
+      "path": "articles/2026-12-30-joejossy_12-bittorrent-5fcffba77d7c64a3.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -98464,6 +98661,27 @@
       ]
     },
     {
+      "name": "DeepL、より自然なAI音声翻訳「Aure v2」　翻訳の遅延を50%削減",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2159451.html",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遅延・翻訳品質の数値はDeepLの社内ベンチマークに基づく発表者側の結果で、独立検証ではない。公式発表の注記では、10言語ペアを対象に1分間の実音声と人手確認済み文字起こしを使用し、公開APIでテスト、アプリ処理時間は除外、実際の会話では結果が異なる場合があるとしている。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/__su888/status/2126073763154534474"
+      ],
+      "fetched_at": "2026-12-31T12:15:18.723435+00:00",
+      "path": "articles/2026-11-26-author-deepl-ai-aure-v2-50.md",
+      "purposes": [
+        "translation"
+      ]
+    },
+    {
       "name": "DeepL、音声AI翻訳モデル「Aure v2」を発表",
       "genre": "article",
       "url": "https://www.deepl.com/en/press-release/aure-v2",
@@ -108665,6 +108883,28 @@
       ]
     },
     {
+      "name": "Grok Botの役割分担を数字とルールで考える視点",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2126073797195485245",
+      "author": "tetumemo",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2126073797195485245"
+      ],
+      "fetched_at": "2026-12-31T12:16:24.229135+00:00",
+      "path": "articles/2026-11-26-tetumemo-grok-bot.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Grok Botの業務設計・自動化・運用を検討するための実践案",
       "genre": "article",
       "url": "https://x.com/Karloeb0/status/2138233638273831369",
@@ -108960,6 +109200,27 @@
       "path": "articles/2026-11-12-aiwarper-h3-image.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "H3 Re-Time v1——MiniMax H3の動画をフレーム単位で描き直すComfyUIノードの解説",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/27/genai-lab-130-h3-re-time-v1-comfyui-per-frame-latent-1-to-1-instead-of-4-frames-rolling-window-restoration-rank16-lora-305mb-image-vae-temporal-stabilizer-optical-flow-fix-edges-hands-faces-nov-26-202/",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事執筆者は未検証と明記。画質改善の程度、処理時間、VRAM使用量の独立した実測は確認できない。専用LoRAのライセンスはHugging Face上で「other」とされ、利用条件の詳細は不明。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2126045177391558960"
+      ],
+      "fetched_at": "2026-12-31T12:00:20.539012+00:00",
+      "path": "articles/2026-11-27-author-h3-re-time-v1-minimax-h3-comfyui.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -124114,6 +124375,27 @@
       ]
     },
     {
+      "name": "NSAがAI支援の暗号研究で優先移行対象を公表、P-256などを特定",
+      "genre": "article",
+      "url": "https://reut.rs/4gUZJvp",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NSAの公式指針はP-256などをPQC移行の優先対象に挙げているが、この資料だけでは暗号が実際に解読されたことを示さない。Reuters記事も、研究上の進展はP-256への実用的な攻撃には至っていないと報じている。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ReutersJapan/status/2138482950203170983"
+      ],
+      "fetched_at": "2026-12-31T12:08:55.720763+00:00",
+      "path": "articles/2026-12-30-author-nsa-ai-p-256.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI — Live Updates",
       "genre": "article",
       "url": "https://blogs.nvidia.com/ai-day-seoul-2026/",
@@ -131882,6 +132164,30 @@
       ]
     },
     {
+      "name": "Qwen4の長文脈推論でKVキャッシュを省VRAM化する試み",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138445259868983332",
+      "author": "rS_alonewolf",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138445259868983332"
+      ],
+      "fetched_at": "2026-12-31T11:51:10.925857+00:00",
+      "path": "articles/2026-12-31-rs_alonewolf-qwen4-kv-vram.md",
+      "purposes": [
+        "language",
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "QwenAudio4の全二重対話・多言語音声機能と活用案",
       "genre": "article",
       "url": "https://x.com/miyakobito666/status/2138472409053479056",
@@ -132335,6 +132641,28 @@
       "path": "articles/2026-12-12-author-rtx-4070-ti-super-16-gb-moss-image-wan-2.2-i2v.md",
       "purposes": [
         "image-gen"
+      ]
+    },
+    {
+      "name": "RTX 4070でMiniMax H3のpi-H3（DWD）高速化を試す際の参考",
+      "genre": "article",
+      "url": "https://x.com/sep_is_heim/status/2126055341125521906",
+      "author": "sep_is_heim",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2126055341125521906"
+      ],
+      "fetched_at": "2026-12-31T12:14:12.219306+00:00",
+      "path": "articles/2026-11-26-sep_is_heim-rtx-4070-minimax-h3-pi-h3-dwd.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -139775,6 +140103,27 @@
       ]
     },
     {
+      "name": "The BitTorrent Protocol Specification v2 (BEP 52)",
+      "genre": "article",
+      "url": "https://www.bittorrent.org/beps/bep_0052.html",
+      "published": "2008-01-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BEP 52本文のStatusはDraft。Bit Faceのtorrent構成、記載されたデータ件数・容量、クライアント間でのファイル再利用について、この仕様ページは裏付けていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138085851917603208"
+      ],
+      "fetched_at": "2026-12-31T12:04:51.432474+00:00",
+      "path": "articles/2008-01-10-author-the-bittorrent-protocol-specification-v2-bep-52.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text",
       "genre": "article",
       "url": "https://arxiv.org/abs/2506.05209",
@@ -143156,6 +143505,28 @@
       ]
     },
     {
+      "name": "USDD公開APIで供給量・利回り・TVLを確認する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125918993483538906",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125918993483538906"
+      ],
+      "fetched_at": "2026-12-31T12:09:54.822192+00:00",
+      "path": "articles/2026-11-26-joejossy_12-usdd-api-tvl.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "USDD利用時にネットワークごとの機能と契約先を確認する",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2125925033507737644",
@@ -146435,6 +146806,27 @@
       "purposes": [
         "eval",
         "agent"
+      ]
+    },
+    {
+      "name": "When Mismatches Overlap: Concurrent Verification for Speculative Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46503",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スループット46.6〜70.3%向上（評価設定平均57.2%）は論文著者らの報告であり、独立実測ではない。対象モデル群・ベンチマークでの結果で、一般の環境で同じ改善が得られることは確認されていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138596217395527708"
+      ],
+      "fetched_at": "2026-12-31T11:51:44.631606+00:00",
+      "path": "articles/2026-12-29-author-when-mismatches-overlap-concurrent-verification-for-speculative-decoding.md",
+      "purposes": [
+        "model-design"
       ]
     },
     {
@@ -153575,6 +153967,30 @@
       ]
     },
     {
+      "name": "ゲーム開発向けAIエージェント設定を選び、プロジェクト規約に活用する",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138070060338135506",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138070060338135506"
+      ],
+      "fetched_at": "2026-12-31T12:17:28.520709+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-ai-96d6353ef7ae3edd.md",
+      "purposes": [
+        "game",
+        "agent",
+        "development"
+      ]
+    },
+    {
       "name": "ココス客情報１１５万件漏えいか　クレジットカード番号の一部も",
       "genre": "article",
       "url": "https://kumanichi.com/articles/2071509",
@@ -154068,6 +154484,28 @@
       "purposes": [
         "rag",
         "security"
+      ]
+    },
+    {
+      "name": "サイバーパンクのコーディング案を追跡アニメ風の動きある場面に展開する",
+      "genre": "article",
+      "url": "https://x.com/thegreatest_sv/status/2138021211024105753",
+      "author": "thegreatest_sv",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2138021211024105753"
+      ],
+      "fetched_at": "2026-12-31T12:22:07.113968+00:00",
+      "path": "articles/2026-12-29-thegreatest_sv-ff14259f.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -154720,6 +155158,28 @@
       "path": "articles/2026-12-30-aiaicreate-3d-mundus-dev.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "テキスト・画像・参照素材を使う画像・動画生成の活用検討",
+      "genre": "article",
+      "url": "https://x.com/VivideoAI/status/2138467607573397687",
+      "author": "VivideoAI",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VivideoAI/status/2138467607573397687"
+      ],
+      "fetched_at": "2026-12-31T12:25:16.547589+00:00",
+      "path": "articles/2026-12-31-vivideoai-c510f425.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -156255,6 +156715,28 @@
       ],
       "fetched_at": "2026-11-10T13:07:20+09:00",
       "path": "articles/2026-10-12-bernat-vadell-d5322e77.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "モデルカードと配布ファイルを確認し、ボイスプロファイルの保存・再利用を試す",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138056983643127865",
+      "author": "ai_hakase_",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138056983643127865"
+      ],
+      "fetched_at": "2026-12-31T12:18:16.208817+00:00",
+      "path": "articles/2026-12-29-ai_hakase-bb489ad4.md",
       "purposes": [
         "unclassified"
       ]
@@ -158360,6 +158842,31 @@
       "path": "articles/2026-06-19-author-f3824684.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "低VRAM環境での日本語音声合成モデル活用の検討",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138322976999375245",
+      "author": "rS_alonewolf",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138322976999375245"
+      ],
+      "fetched_at": "2026-12-31T11:53:26.328892+00:00",
+      "path": "articles/2026-12-30-rs_alonewolf-vram.md",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -162105,6 +162612,28 @@
       ]
     },
     {
+      "name": "学生・卒業前に確認したいAI・開発ツールの学生向け特典",
+      "genre": "article",
+      "url": "https://x.com/beautysheep1/status/2138366009861943368",
+      "author": "beautysheep1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138366009861943368"
+      ],
+      "fetched_at": "2026-12-31T12:27:00.148400+00:00",
+      "path": "articles/2026-12-30-beautysheep1-ai-0bc871651ce65413.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "学生向けAIコーディング支援と開発用途",
       "genre": "article",
       "url": "https://x.com/Karloeb0/status/2137900192313823524",
@@ -162756,6 +163285,28 @@
       "purposes": [
         "tts-audio",
         "language"
+      ]
+    },
+    {
+      "name": "小容量の多言語音声認識モデルを録音機器や音声入力に活用する検討",
+      "genre": "article",
+      "url": "https://x.com/MaxForAI/status/2138063686925525314",
+      "author": "MaxForAI",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/MaxForAI/status/2138063686925525314"
+      ],
+      "fetched_at": "2026-12-31T12:19:14.529599+00:00",
+      "path": "articles/2026-12-30-maxforai-0e4d819b.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -164589,6 +165140,29 @@
       "purposes": [
         "animation",
         "graphics"
+      ]
+    },
+    {
+      "name": "既存サイトのデザイン仕様をAIコーディングの指示に活用する",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2126058412513603877",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2126058412513603877"
+      ],
+      "fetched_at": "2026-12-31T12:14:44.135857+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-ai.md",
+      "purposes": [
+        "coding-agent",
+        "web-ui"
       ]
     },
     {
@@ -166871,6 +167445,29 @@
       ]
     },
     {
+      "name": "生成AIで映像作品を作る際のモーション用スキル・手順書・プロンプト活用案",
+      "genre": "article",
+      "url": "https://x.com/flxrnc/status/2137997187967492404",
+      "author": "flxrnc",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/flxrnc/status/2137997187967492404"
+      ],
+      "fetched_at": "2026-12-31T12:23:12.112446+00:00",
+      "path": "articles/2026-12-29-flxrnc-ai.md",
+      "purposes": [
+        "video-gen",
+        "animation"
+      ]
+    },
+    {
       "name": "生成AIと日本のクリエイターの未来についての実態調査（回答数24,991件）",
       "genre": "article",
       "url": "https://prtimes.jp/main/html/rd/p/000000012.000142895.html",
@@ -168700,6 +169297,28 @@
       ]
     },
     {
+      "name": "発売前スタンプと先行販売グッズの告知時期を整理する",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138450100208713810",
+      "author": "FURUYAN123456",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138450100208713810"
+      ],
+      "fetched_at": "2026-12-31T12:26:21.028794+00:00",
+      "path": "articles/2026-12-31-furuyan123456-b75591dc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "白モデルの動きで動画生成を導く評価手法と活用のヒント",
       "genre": "article",
       "url": "https://x.com/Ohbr17198/status/2138462208019632376",
@@ -169181,6 +169800,27 @@
       "path": "articles/2026-12-31-tetumemo-3d.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "米スペースＸ、アンソロピックＡＩを秘密裏に「蒸留」　報道",
+      "genre": "article",
+      "url": "https://www.jiji.com/jc/article?k=2026123100153&g=int",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "蒸留の実施状況やアクセス遮断は、時事通信記事がNYTの関係者情報に基づく報道として伝えている内容であり、独立に確認された事実とは区別する。時事通信の原ページは取得できなかったため、記事本文と掲載日時は検索結果に表示された転載ページで確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/jijicom/status/2138439349025001894"
+      ],
+      "fetched_at": "2026-12-31T12:10:04.021372+00:00",
+      "path": "articles/2026-12-31-author-d9849629-b2438fbc86.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -172348,6 +172988,28 @@
       ]
     },
     {
+      "name": "通常動画を自由視点の立体映像に変換するVamana4Dの圧縮手法",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138307877454643223",
+      "author": "rS_alonewolf",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138307877454643223"
+      ],
+      "fetched_at": "2026-12-31T12:12:08.211417+00:00",
+      "path": "articles/2026-12-30-rs_alonewolf-vamana4d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "通販サイトを「売れる場所・本で宣伝できる場所」にするシステム設計｜商品ページ・ショッピングのフィード・メーカーの記事・AI が読める電子書籍（MCP）",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-24-hanro-kaitaku-ureru-basho-sekkei.html",
@@ -173547,6 +174209,29 @@
       ]
     },
     {
+      "name": "電話対応エージェントの人への引き継ぎを決定的に評価する",
+      "genre": "article",
+      "url": "https://x.com/tamang62182/status/2126072761202475511",
+      "author": "tamang62182",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tamang62182/status/2126072761202475511"
+      ],
+      "fetched_at": "2026-12-31T12:15:16.824430+00:00",
+      "path": "articles/2026-11-26-tamang62182-2963cf8f.md",
+      "purposes": [
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "電話番号に紐づく公開情報を見直すプライバシー点検",
       "genre": "article",
       "url": "https://x.com/Manorgw/status/2138158391562272851",
@@ -173801,6 +174486,51 @@
       "path": "articles/2026-12-31-tokufxug-a882aabe.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "音声AIの用途別モデルを選ぶ視点",
+      "genre": "article",
+      "url": "https://x.com/genoneai/status/2138472138910937573",
+      "author": "genoneai",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/genoneai/status/2138472138910937573"
+      ],
+      "fetched_at": "2026-12-31T12:24:18.010738+00:00",
+      "path": "articles/2026-12-31-genoneai-ai.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "音声から音声へ直接翻訳するDeepL Aure v2の活用検討",
+      "genre": "article",
+      "url": "https://x.com/GAZELLE3360/status/2126075538142065069",
+      "author": "GAZELLE3360",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/GAZELLE3360/status/2126075538142065069"
+      ],
+      "fetched_at": "2026-12-31T11:53:32.115742+00:00",
+      "path": "articles/2026-11-26-gazelle3360-deepl-aure-v2.md",
+      "purposes": [
+        "translation",
+        "tts-audio"
       ]
     },
     {
@@ -219774,6 +220504,42 @@
       ]
     },
     {
+      "name": "tsgateway",
+      "genre": "coding-agent",
+      "url": "https://github.com/LORE-AILabs/tsgateway",
+      "repo": "LORE-AILabs/tsgateway",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Go",
+      "created": "2026-12-28",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張に基づく紹介であり、記載されたセキュリティ設計や動作は独立検証していない。/manageは設定により起動時自動有効化が可能で、既定OFFという説明にはこの例外がある。Go 1.27.4以降がビルド要件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/LOREbeginning/status/2138409815005102161"
+      ],
+      "fetched_at": "2026-12-31T11:51:40.923398+00:00",
+      "path": "entries/coding-agent/lore-ailabs-tsgateway.md",
+      "summary": "Windows PC上で動くトレイ常駐型の単一exeゲートウェイ。READMEによると、Tailscale Serve経由で/shell（PowerShell実行・ファイル転送）、/manage（管理操作）、/system（情報取得・再起動）を提供する。ゲートごとのトークン権限、ローカル管理Web UI、監査ログを備え",
+      "purposes": [
+        "coding-agent",
+        "web-ui",
+        "system"
+      ]
+    },
+    {
       "name": "8-bit cutaway: a free skill for Claude Code",
       "genre": "coding-agent",
       "url": "https://github.com/MahmoudEidarous/8bit-cutaway-skill",
@@ -249314,6 +250080,28 @@
       ]
     },
     {
+      "name": "Interest Rate Model — JustLend Documentation",
+      "genre": "finance-quant",
+      "url": "https://docs.justlend.org/developers/supply_and_borrow_market/interest_rate_model/",
+      "published": "2026-10-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿中のBTTステーキングAPR、JustLend各市場のAPY・利用率、担保係数、バリデータ集中度、損益分岐計算は、この文書では確認していない。金利モデルの説明は市場の現行レートや将来の収益を保証しない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138074678526640394"
+      ],
+      "fetched_at": "2026-12-31T12:07:52.209737+00:00",
+      "path": "articles/2026-10-22-author-interest-rate-model-justlend-documentation.md",
+      "purposes": [
+        "finance-quant",
+        "development"
+      ]
+    },
+    {
       "name": "Jev Ledger",
       "genre": "finance-quant",
       "url": "https://github.com/kayyoo-naru/jev-ledger",
@@ -256224,6 +257012,40 @@
       ]
     },
     {
+      "name": "ComfyUI-KandinskySR",
+      "genre": "image-gen",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-KandinskySR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は作者の記載で、独立した実測結果ではありません。添付READMEが途中で切れているため、依存関係、導入手順、詳細な実行条件は確認できません。",
+      "repo": "PedroMarinhoDev/ComfyUI-KandinskySR",
+      "stars": 111,
+      "forks": 13,
+      "open_issues": 6,
+      "size_kb": 22791,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/toyxyz3/status/2126065101879005615"
+      ],
+      "fetched_at": "2026-12-31T12:14:40.415581+00:00",
+      "path": "entries/image-gen/pedromarinhodev-comfyui-kandinskysr.md",
+      "summary": "ComfyUI上でKandinsky 6.0 Video Super-Resolution 2.0とKandinsky ImageSR 2.0を実行するリポジトリ。READMEには、動画のx2・x2.25・x4拡大と画像のx2・x4拡大が記載されています。",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "Mirra",
       "genre": "image-gen",
       "url": "https://github.com/yldm-ai/mirra",
@@ -261908,6 +262730,33 @@
       "purposes": [
         "image-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "Kandinsky-ImageSR-2.0-ComfyUI",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/NidAll/Kandinsky-ImageSR-2.0-ComfyUI",
+      "model": "NidAll/Kandinsky-ImageSR-2.0-ComfyUI",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 28,
+      "created": "2026-11-26",
+      "updated": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "INT8/W4A8の品質・速度やW4A8が4 GB VRAMに収まるという記述は配布者の説明で、独立した実測は確認していない。x1対応には対応版のComfyUI-Kandinsky-ImageSR2が必要とされる。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/realrebelai/status/2126073181001691550"
+      ],
+      "fetched_at": "2026-12-31T12:15:01.029479+00:00",
+      "path": "models/image-gen/nidall-kandinsky-imagesr-2.0-comfyui.md",
+      "summary": "Kandinsky ImageSR 2.0のComfyUI用チェックポイント。モデルカードはx1のネイティブ解像度補正とx2・x4の拡大に対応すると説明している。",
+      "purposes": [
+        "image-gen"
       ]
     },
     {
@@ -293527,6 +294376,41 @@
         "mcp-server",
         "3d-motion",
         "graphics"
+      ]
+    },
+    {
+      "name": "Houdini MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/JTCHE/houdini-mcp",
+      "repo": "JTCHE/houdini-mcp",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-06-17",
+      "updated": "2026-12-29",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはHoudini 20.5、21.0、22.0対応を掲示している。実際の環境での動作は未確認。executeはHoudiniセッション内で任意のPythonを実行するため、READMEは作業の保存を警告している。",
+      "stars": 20,
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2137934170504528034"
+      ],
+      "fetched_at": "2026-12-31T11:55:59.518463+00:00",
+      "path": "entries/mcp-server/jtche-houdini-mcp.md",
+      "summary": "Claude、Codex、Gemini、Cursor、opencode、piなどのエージェントからHoudiniに接続するMCPサーバー。シーン概要、ノード、ジオメトリ、USDステージの確認、ノード編集、パラメータ設定、ノード接続、HDA操作、バッチ処理、cook・render・PDG・playbar・scene fi",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
       ]
     },
     {
@@ -352117,6 +353001,39 @@
       ]
     },
     {
+      "name": "Oat UI",
+      "genre": "other",
+      "url": "https://github.com/knadh/oat",
+      "repo": "knadh/oat",
+      "license": "MIT",
+      "stars": 5787,
+      "language": "CSS",
+      "created": "2026-01-15",
+      "updated": "2026-12-21",
+      "forks": 270,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 451,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126054636977045543"
+      ],
+      "fetched_at": "2026-12-31T12:13:55.130346+00:00",
+      "path": "entries/other/knadh-oat.md",
+      "summary": "READMEでは、HTML + CSSのセマンティックなUIコンポーネントライブラリとして、一般的なコンポーネントや要素を利用できると説明されています。セマンティックなタグと属性はクラスなしで文脈に応じてスタイルされ、一部の動的コンポーネントはWeb Componentsと最小限のJavaScriptを使います。",
+      "purposes": [
+        "web-ui",
+        "development"
+      ]
+    },
+    {
       "name": "DeepSeek chat-demo",
       "genre": "other",
       "url": "https://github.com/deepseek-ai/chat-demo",
@@ -386359,6 +387276,42 @@
       "summary": "作者によると、macOSとWindowsで紅果短劇をエミュレーターなしで再生できる。作品・俳優検索、ランキング、弾幕、連続再生、シリーズの季切替、收藏、視聴位置の保存に対応する。Pキーで現在のフレームと前後各5フレームを最大11枚のJPGとして保存できる。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MxPage",
+      "genre": "other",
+      "url": "https://github.com/ziguishian/MxPage",
+      "repo": "ziguishian/MxPage",
+      "license": "MIT",
+      "stars": 619,
+      "language": "TypeScript",
+      "created": "2026-01-13",
+      "updated": "2026-12-02",
+      "forks": 139,
+      "open_issues": 3,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 36,
+      "size_kb": 63200,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138396208955613534"
+      ],
+      "fetched_at": "2026-12-31T12:27:07.437746+00:00",
+      "path": "entries/other/ziguishian-mxpage.md",
+      "summary": "商品参考画像と既知の商品情報から、商品主图、分镜付き详情页画像、小红书图文を作成できる。既存の商品画像の多言語翻訳、画像編集、分图ZIPや详情长图の出力にも対応するとREADMEに記載。プラットフォーム別の内容・视觉制作を支援するが、商城网站の出力やプラットフォームへの自動投稿は行わない。",
+      "purposes": [
+        "image-gen",
+        "automation",
+        "translation"
       ]
     },
     {
@@ -447039,6 +447992,42 @@
       ]
     },
     {
+      "name": "Lue",
+      "genre": "tts-audio",
+      "url": "https://github.com/paulilaaso/lue",
+      "repo": "paulilaaso/lue",
+      "license": "GPL-3.0",
+      "stars": 828,
+      "language": "Python",
+      "created": "2025-08-16",
+      "updated": "2026-12-08",
+      "forks": 50,
+      "open_issues": 3,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3655,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはEdge TTSを既定としインターネット接続が必要と記載。Kokoroは任意のローカル・オフライン構成だが、追加パッケージとPyTorchの導入が必要。README記載の対応言語数は100+で、個別言語の一覧や日本語対応は提示された本文から確認できない。実用・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138396208955613534"
+      ],
+      "fetched_at": "2026-12-31T12:27:13.536794+00:00",
+      "path": "entries/tts-audio/paulilaaso-lue.md",
+      "summary": "端末でEPUB、PDF、TXT、DOCX、HTML、RTF、Markdownを読み上げ付きで閲覧する。READMEはEdge TTSを既定、Kokoro TTSをローカル・オフラインの選択肢として説明し、読み上げと同期する単語ハイライト、自動スクロール、章移動、読書位置の保存・復元、再生速度調整、キーボード・マウス操作",
+      "purposes": [
+        "tts-audio",
+        "documents",
+        "web-ui"
+      ]
+    },
+    {
       "name": "AudioSeal",
       "genre": "tts-audio",
       "url": "https://github.com/facebookresearch/audioseal",
@@ -451653,6 +452642,33 @@
       ]
     },
     {
+      "name": "GroovaMusic Producer",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/inclusionAI/GroovaMusic",
+      "model": "inclusionAI/GroovaMusic",
+      "license": "other",
+      "downloads": 0,
+      "likes": 52,
+      "created": "2026-12-17",
+      "updated": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の聴取評価値と、序盤・終盤の品質差を報酬に反映した追加学習の詳細は、確認した配布ページとREADMEでは裏付けられません。モデルカードはComposerとエージェント制御部が配布に含まれないと明記しています。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138594263986315550"
+      ],
+      "fetched_at": "2026-12-31T11:57:49Z",
+      "path": "models/tts-audio/inclusionai-groovamusic.md",
+      "summary": "Producerはスタイルプロンプトと構造化した歌詞を入力として、セクション構造を持つ楽曲を48 kHzステレオ音声として生成する。歌詞には [intro]、[verse]、[chorus]、[bridge]、[outro] などのタグを使える。推論時にABC譜による中間計画を有効化できる。配布されるのはProduce",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "type": "model",
       "model": "third-intelligence/Haas-ja-v1.0",
       "name": "Haas-ja-v1.0",
@@ -452885,6 +453901,33 @@
       "fetched_at": "2026-12-24T17:16:40Z",
       "path": "models/tts-audio/neuphonic-neutts-mini-1.md",
       "summary": "テキストから音声を合成する。公式モデルカードには、音声ストリーミング、単語ごとのタイミング出力、短い録音からの音声クローニングが記載されている。音声出力はモノラル24 kHz。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "NeuTTS Mini Turkish",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/ekremcet/neutts-mini-1-tr",
+      "model": "ekremcet/neutts-mini-1-tr",
+      "license": "other",
+      "downloads": 1701,
+      "likes": 12,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス本文ファイルは取得できず、ページ上の「NeuTTS Open License v1.1」という表記以上の利用条件は未確認です。日本語対応はモデルカードに根拠がなく不明です。性能値やベンチマークは配布者の記載で、独立検証ではありません。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138056983643127865"
+      ],
+      "fetched_at": "2026-12-31T12:16:46.307881+00:00",
+      "path": "models/tts-audio/ekremcet-neutts-mini-1-tr.md",
+      "summary": "配布者のモデルカードでは、トルコ語の音声合成、短い参照音声を使ったゼロショット音声クローニング、音声チャンクのストリーミング生成、単語単位のタイムスタンプ出力を案内しています。参照音声と逐語的なトルコ語の書き起こしを add_voice() に渡す例、および infer() で合成する例があります。",
       "purposes": [
         "tts-audio"
       ]
@@ -472264,6 +473307,41 @@
       ]
     },
     {
+      "name": "ComfyUI-MAGI2-Atomic",
+      "genre": "video-gen",
+      "url": "https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic",
+      "repo": "AtomicBot-ai/ComfyUI-MAGI2-Atomic",
+      "license": "unknown",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 4107,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行時間・VRAM・RAM値は作者による測定で、独立検証ではありません。RTX 5070の測定はLinux CUDA、Q3 W3A8、640×352、16 steps、LoRAなし。完全なQ3ファイル一式と付属モデルに約234GBおよび作業用空き容量が必要です。READMEは非商用のみとし、営利組織による内部評価もSand AIの事前書面許可が必要と記載。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138475480970138044"
+      ],
+      "fetched_at": "2026-12-31T11:50:42.719002+00:00",
+      "path": "entries/video-gen/atomicbot-ai-comfyui-magi2-atomic.md",
+      "summary": "READMEでは、量子化したMAGI-2 482Bの重みをRAMとNVMeからストリーミングし、単一のNVIDIA GPUでComfyUIから動画生成すると説明。RTX 5070 12GBの作者測定では、Q3 W3A8、640×352、16 steps、LoRAなしで5.2秒・12.5fps・44.1kHzステレオ音声",
+      "purposes": [
+        "video-gen",
+        "model-serving"
+      ]
+    },
+    {
       "name": "LTA",
       "genre": "video-gen",
       "url": "https://github.com/joon-stack/LTA",
@@ -474871,6 +475949,34 @@
       ]
     },
     {
+      "name": "AnimeGen I2V",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/aidealab/AnimeGen-I2V",
+      "model": "aidealab/AnimeGen-I2V",
+      "license": "apache-2.0",
+      "downloads": 112527,
+      "likes": 54,
+      "created": "2026-06-17",
+      "updated": "2026-07-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の画質・動きの特性や制限は配布者の説明で、独立した実機評価ではありません。READMEは英語プロンプトを推奨していますが、日本語プロンプトの対応範囲は明記されていません。利用時は基盤モデルと依存ライブラリの利用条件も確認してください。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/alfredplpl/status/2138552343704870962"
+      ],
+      "fetched_at": "2026-12-31T12:06:14.024513+00:00",
+      "path": "models/video-gen/aidealab-animegen-i2v.md",
+      "summary": "配布元は、アニメ調の画像から動画を生成するモデルとして説明しています。アニメ調の動画生成、アニメーションのプリビジュアライゼーション、ストーリーボード案やキャラクターの動きの検討などを用途に挙げています。実写風の動画生成を意図したモデルではないとしています。",
+      "purposes": [
+        "video-gen",
+        "animation"
+      ]
+    },
+    {
       "name": "AnyFlow 2.0 LoRA Collections",
       "genre": "video-gen",
       "url": "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
@@ -476811,6 +477917,34 @@
       "purposes": [
         "video-gen",
         "model-serving"
+      ]
+    },
+    {
+      "name": "MAGI-2-ComfyUI-Turbo",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/JonathanColetti/MAGI-2-ComfyUI-Turbo",
+      "model": "JonathanColetti/MAGI-2-ComfyUI-Turbo",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果と性能値は作者のREADMEに記載された測定・評価で、独立検証ではない。対象Hugging Faceページ本文を取得できず、配布ページ固有のファイル一覧や個別ライセンス表示は確認できなかった。作者READMEはMAGI Model Community Licenseの非商用条件を示している。",
+      "downloads": 0,
+      "likes": 15,
+      "created": "2026-12-30",
+      "updated": "2026-12-31",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/toyxyz3/status/2138553697269633053"
+      ],
+      "fetched_at": "2026-12-31T12:03:53Z",
+      "path": "models/video-gen/jonathancoletti-magi-2-comfyui-turbo.md",
+      "summary": "作者のREADMEでは、MAGI-2の混合エキスパート（MoE）から使用頻度の低いエキスパートを除いたComfyUI向けモデルとして説明されている。作者の説明によると、テキストから音声付き動画を生成し、READMEに記載された設定では5秒・640×352の生成を想定する。",
+      "purposes": [
+        "video-gen",
+        "model-design"
       ]
     },
     {
@@ -480867,6 +482001,28 @@
       "path": "articles/2026-11-26-author-ai-129-5.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "生成AI研究室(131) ComfyUI H3 Video Upsampler——潜在アップスケーラとタイル再描画で完成動画を拡大する手順",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/27/genai-lab-131-comfyui-h3-video-upsampler-finished-minimax-h3-clip-to-1080p-latent-upscaler-open-h3-regenerate-2k-tiled-redraw-3-steps-redraw-start-0-6-ic-mode-ref2va-face-pass-file-to-file-low-memory/",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・設定は作者の記述とリポジトリREADMEで確認できるが、記事作者は自身の環境で未検証としており、こちらでも実機での動作・画質・処理時間・VRAMを確認していない。16GB環境での可否や効果の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2126049126811066750"
+      ],
+      "fetched_at": "2026-12-31T12:10:56.211673+00:00",
+      "path": "articles/2026-11-27-author-ai-131-comfyui-h3-video-upsampler.md",
+      "purposes": [
+        "video-gen",
+        "graphics"
       ]
     },
     {
