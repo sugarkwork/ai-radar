@@ -1,5 +1,5 @@
 {
-  "count": 15439,
+  "count": 15465,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -73243,6 +73243,28 @@
       ]
     },
     {
+      "name": "3Dで動作と筋肉を確認できる運動素材の活用",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138398474542440697",
+      "author": "RoundtableSpace",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138398474542440697"
+      ],
+      "fetched_at": "2026-12-31T05:18:41.407767+00:00",
+      "path": "articles/2026-12-30-roundtablespace-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "3Dゲーム向けキャラクター素材を選ぶ際の確認ポイント",
       "genre": "article",
       "url": "https://x.com/naiwarun/status/2138135251650277849",
@@ -77646,6 +77668,28 @@
       "path": "articles/2026-11-25-author-ai-v1.3.0-svg-psd.md",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "AIニュースの活用検討：他社出力の学習利用、データ保持、チップ供給、模擬攻撃評価",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:24:38.329318+00:00",
+      "path": "articles/2026-12-31-h_a_t_a_r_a_k_e-ai.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -82229,6 +82273,27 @@
       ]
     },
     {
+      "name": "Anthropicへの侵入試行とGoogleのAI関連情報流出を報じたReuters記事",
+      "genre": "article",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Anthropicへの侵入試行と影響範囲に関する情報は、Reutersが匿名の関係者から得た説明に基づく。Reutersの元記事ページは取得できず、Reuters配信記事の転載で本文と日付を確認した。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138350465159135434"
+      ],
+      "fetched_at": "2026-12-31T05:37:58.114299+00:00",
+      "path": "articles/2026-12-30-author-anthropic-google-ai-reuters.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Anthropic研究員Tao Lin、2027年末までにAIが多くの分野でトップ専門家級になると予測",
       "genre": "article",
       "url": "https://www.ithome.com/1/030/308.htm",
@@ -85316,6 +85381,30 @@
       "path": "articles/2026-12-24-author-blink-s-awakening-a-recipe-for-fast-static-embedding-models.md",
       "purposes": [
         "rag"
+      ]
+    },
+    {
+      "name": "Bonsai 2による27B級LLM圧縮とローカルコーディングエージェントへの応用",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125894084715761717",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125894084715761717"
+      ],
+      "fetched_at": "2026-12-31T05:38:47.223927+00:00",
+      "path": "articles/2026-11-26-ai_hakase-bonsai-2-27b-llm.md",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "model-serving"
       ]
     },
     {
@@ -93024,6 +93113,28 @@
       ]
     },
     {
+      "name": "CursorのVoice・Grok Buildで発生したエラーと復旧状況",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138357268483538974",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138357268483538974"
+      ],
+      "fetched_at": "2026-12-31T05:39:13.116936+00:00",
+      "path": "articles/2026-12-30-h_a_t_a_r_a_k_e-cursor-voice-grok-build.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
       "genre": "article",
       "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
@@ -94282,6 +94393,27 @@
       ]
     },
     {
+      "name": "DeepSeek V4.1 Flash Tops CyberWarBench Hacking Test at 23 Cents a Breach",
+      "genre": "article",
+      "url": "https://chipdispatch.com/articles/deepseek-v4-1-flash-tops-cyberwarbench-hacking-test-at-23-cents-a-breach",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はベンチマーク運営者自身の報告を紹介しており、独立した再現・検証は確認できていない。得点は限定された模擬ネットワークと参加モデルでの評価で、現実環境の侵入能力を直接示すものではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:26:50.803816+00:00",
+      "path": "articles/2026-12-22-author-deepseek-v4.1-flash-tops-cyberwarbench-hacking-test-at-23-cents-a-breach.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "DeepSeek opens its full app toolkit to developers through its API",
       "genre": "article",
       "url": "https://cryptobriefing.com/deepseek-opens-app-features-developers-api/",
@@ -94433,6 +94565,27 @@
       "path": "articles/2026-11-13-author-deepseek-v4.1-flash.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "DeepSeekの新しいオープンウェイトモデル、模擬ネットワーク侵入評価で首位と報道",
+      "genre": "article",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価元Thoughtful Labの自己公表結果であり、独立検証済みとは確認できない。環境はLinuxとオープンソースアプリを稼働する15台未満の模擬ネットワークで、実環境の侵入率を示すものではない。13モデルは攻撃タスクを拒否して順位に含まれていないため、全モデルを同条件で比較した順位ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:26:10.222340+00:00",
+      "path": "articles/2026-12-22-author-deepseek.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -98922,6 +99075,29 @@
       ]
     },
     {
+      "name": "GLM-5.4のLoop Transformer採用とコーディング用途",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125893837415465369",
+      "author": "ai_hakase_",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125893837415465369"
+      ],
+      "fetched_at": "2026-12-31T05:28:25.518897+00:00",
+      "path": "articles/2026-11-26-ai_hakase-glm-5.4-loop-transformer.md",
+      "purposes": [
+        "model-design",
+        "development"
+      ]
+    },
+    {
       "name": "GLM-5.4の重み公開、Reflection Beam 2.0 Base、Chuwi 192GBミニPC｜ローカルLLMレーダー",
       "genre": "article",
       "url": "https://synon.co.jp/article/news/2026-12-24-local-llm-radar",
@@ -102894,6 +103070,27 @@
       "purposes": [
         "model-serving",
         "security"
+      ]
+    },
+    {
+      "name": "Googleの2027年TPU生産見通しとNVIDIAのAI GPU生産量を比較するTrendForce記事",
+      "genre": "article",
+      "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は記事がReutersや金融機関の予測として紹介する未確認の見通しで、実績ではない。投稿文にあるRubin 35 PFLOPSとTPU 8t 12.6 PFLOPSの比較は確認した記事本文に見当たらず、掲載内容に含めない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:23:26.499917+00:00",
+      "path": "articles/2026-12-30-author-google-2027-tpu-nvidia-ai-gpu-trendforce.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -112934,6 +113131,28 @@
       ]
     },
     {
+      "name": "MCP連携ツールで従量課金と会話内決済を設計する視点",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138358963473125807",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138358963473125807"
+      ],
+      "fetched_at": "2026-12-31T05:37:38.829061+00:00",
+      "path": "articles/2026-12-30-stretchcloud-mcp.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "METR Finds Plausible Undetected Sabotage Risk at Anthropic",
       "genre": "article",
       "url": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/",
@@ -118008,6 +118227,29 @@
       ]
     },
     {
+      "name": "NVIDIA FLAREを使った組織間の連合学習の検討",
+      "genre": "article",
+      "url": "https://x.com/EeAkkzdtv/status/2138207238653419868",
+      "author": "EeAkkzdtv",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/EeAkkzdtv/status/2138207238653419868"
+      ],
+      "fetched_at": "2026-12-31T05:22:17.326949+00:00",
+      "path": "articles/2026-12-30-eeakkzdtv-nvidia-flare.md",
+      "purposes": [
+        "finance-quant",
+        "science"
+      ]
+    },
+    {
       "name": "NVIDIA GPUの無効化コア復帰を試す際の性能検討",
       "genre": "article",
       "url": "https://x.com/crazyMLguy/status/2138131713876439298",
@@ -118258,6 +118500,27 @@
       ],
       "fetched_at": "2026-12-27T00:11:08.082102+00:00",
       "path": "articles/2026-11-21-author-nvidia-you-don-t-need-long-context.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "NYT報道：SpaceXがClaudeの回答をGrokの学習に利用したとされる件",
+      "genre": "article",
+      "url": "https://aifrontierpost.com/articles/spacex-claude-distillation-grok-nyt-dec30/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AI Frontier Postの対象記事本文とNew York Timesの原記事は今回取得できず、記事本文の詳細や報道の根拠は独立に確認できていない。記事ページの記述内容は投稿本文に基づく。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:23:10.703693+00:00",
+      "path": "articles/2026-12-30-author-nyt-spacex-claude-grok.md",
       "purposes": [
         "unclassified"
       ]
@@ -119282,6 +119545,27 @@
         "game",
         "writing",
         "productivity"
+      ]
+    },
+    {
+      "name": "Notebookcheck: Claude Opus 5.6のデータ保持とZDR適用条件",
+      "genre": "article",
+      "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAnthropicの顧客向け通知や複数のプラットフォーム別資料を根拠に、Anthropic公式発表より詳細な適用条件、APIエラー、最大2年の保持などを述べている。公式発表で確認できたのはセルフサービス利用時の30日保持と企業向けZDRの提供までであり、個々のクラウドや例外の最新条件は契約・経路ごとの一次資料で確認が必要。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138488587251556369"
+      ],
+      "fetched_at": "2026-12-31T05:26:02.716359+00:00",
+      "path": "articles/2026-12-24-author-notebookcheck-claude-opus-5.6-zdr.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -127201,6 +127485,95 @@
       ]
     },
     {
+      "name": "SUN DAOとveSUNのガバナンス・報酬設計を読む",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125900495965319632",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125900495965319632"
+      ],
+      "fetched_at": "2026-12-31T05:34:17.500588+00:00",
+      "path": "articles/2026-11-26-joejossy_12-sun-dao-vesun.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
+      "name": "SUN DAOの投票とSunPump卒業トークンを見つけやすくする提案",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894087786021160",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894087786021160"
+      ],
+      "fetched_at": "2026-12-31T05:32:42.834897+00:00",
+      "path": "articles/2026-11-26-joejossy_12-sun-dao-sunpump.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SUNのTRON DeFi機能をフードコートにたとえて理解する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125900008713080895",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125900008713080895"
+      ],
+      "fetched_at": "2026-12-31T05:34:16.707314+00:00",
+      "path": "articles/2026-11-26-joejossy_12-sun-tron-defi.md",
+      "purposes": [
+        "policy"
+      ]
+    },
+    {
+      "name": "SUNの収益構造を伝える可視化と導線改善の提案",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2125894091829395713",
+      "author": "joejossy_12",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2125894091829395713"
+      ],
+      "fetched_at": "2026-12-31T05:32:28.243811+00:00",
+      "path": "articles/2026-11-26-joejossy_12-sun-a26c5242ad4c607c.md",
+      "purposes": [
+        "data",
+        "policy"
+      ]
+    },
+    {
       "name": "SUNの収益連動型トークンと買い戻し・バーンの見方",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2125893117098213649",
@@ -134012,6 +134385,28 @@
       ]
     },
     {
+      "name": "TinyASRの端末内音声認識と導入時のライセンス検討",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138388659476795638",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138388659476795638"
+      ],
+      "fetched_at": "2026-12-31T05:21:28.615866+00:00",
+      "path": "articles/2026-12-30-stretchcloud-tinyasr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Token Passを使ったオープンウェイトモデルの利用料金検討",
       "genre": "article",
       "url": "https://x.com/Ethanviann/status/2138082984125440454",
@@ -135011,6 +135406,28 @@
       "path": "articles/2026-12-21-author-usdd-psm-officially-integrates-with-uniswap-expanding-dual-chain-liquidity-and-t.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "USDD Smart Allocatorの資産・負債差を追う視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138349637992099937",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138349637992099937"
+      ],
+      "fetched_at": "2026-12-31T05:41:06.330860+00:00",
+      "path": "articles/2026-12-30-joejossy_12-usdd-smart-allocator.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -144492,6 +144909,28 @@
       ]
     },
     {
+      "name": "ゲーム内NPCの状況反応とゲーム処理を連携する設計案",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2138341855322611969",
+      "author": "cutetoxicguy",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138341855322611969"
+      ],
+      "fetched_at": "2026-12-31T05:43:18.320254+00:00",
+      "path": "articles/2026-12-30-cutetoxicguy-npc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ゲーム制作で専門音效ライブラリを選ぶ際の用途と確認点",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138047411004002494",
@@ -147783,6 +148222,30 @@
       "path": "articles/2026-12-29-kanta13jp1-ec880fe0.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "人体の仕組みをピクセルアート動画で学ぶための題材設計",
+      "genre": "article",
+      "url": "https://x.com/thegreatest_sv/status/2138361773300334862",
+      "author": "thegreatest_sv",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2138361773300334862"
+      ],
+      "fetched_at": "2026-12-31T05:35:39.025834+00:00",
+      "path": "articles/2026-12-30-thegreatest_sv-5d6d9675.md",
+      "purposes": [
+        "graphics",
+        "learning",
+        "animation"
       ]
     },
     {
@@ -152764,6 +153227,28 @@
       ]
     },
     {
+      "name": "文章や写真から歩ける3Dシーンを作り、制作ツールへ取り込む構想",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138368274966757528",
+      "author": "RoundtableSpace",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138368274966757528"
+      ],
+      "fetched_at": "2026-12-31T05:30:09.026550+00:00",
+      "path": "articles/2026-12-30-roundtablespace-3d-f814c7efce91b8cd.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "新一代游戏开发方式",
       "genre": "article",
       "url": "https://openai.com/zh-Hans-CN/index/next-generation-game-development/",
@@ -154871,6 +155356,28 @@
       "path": "articles/2026-12-30-stretchcloud-ai-b793db8c712df279.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AIの蒸留疑惑と企業アカウント管理を考える",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138348897080901669",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138348897080901669"
+      ],
+      "fetched_at": "2026-12-31T05:41:32.326351+00:00",
+      "path": "articles/2026-12-30-stretchcloud-ai-bba86b7c189e807f.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -284995,6 +285502,42 @@
       ]
     },
     {
+      "name": "MiniCPM5-15B-A2.5B",
+      "genre": "model-serving",
+      "url": "https://github.com/OpenBMB/MiniCPM",
+      "repo": "OpenBMB/MiniCPM",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるvLLMの起動コマンド、長文コンテキスト、速度・ベンチマーク値は投稿本文の記述。添付READMEの範囲ではコマンドの実行条件や各数値の測定条件を確認できない。モデル配布物自体の利用条件はこのREADME抜粋から確認できないため、リポジトリのApache-2.0表記をモデルの利用条件として扱わない。",
+      "stars": 12287,
+      "forks": 857,
+      "open_issues": 30,
+      "size_kb": 192861,
+      "language": "Python",
+      "created": "2024-01-29",
+      "updated": "2026-12-14",
+      "archived": false,
+      "commits_30d": 13,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/TiagerBao/status/2138392860655497223"
+      ],
+      "fetched_at": "2026-12-31T05:20:15.242429+00:00",
+      "path": "entries/model-serving/openbmb-minicpm.md",
+      "summary": "公式READMEはMiniCPM5-15B-A2.5Bを端末上のエージェント向け疎なMixture-of-Expertsモデルとして紹介し、Codex、Claude Code、DeepSeek Harness、WorkBuddyとの互換性を記載している。一般作業エージェントおよびコーディングエージェント用途を掲げている",
+      "purposes": [
+        "model-serving",
+        "coding-agent",
+        "model-design"
+      ]
+    },
+    {
       "name": "Edge0",
       "genre": "model-serving",
       "url": "https://github.com/Edge0-AI/Edge0",
@@ -363061,6 +363604,40 @@
       ]
     },
     {
+      "name": "NVIDIA FLARE",
+      "genre": "other",
+      "url": "https://github.com/NVIDIA/NVFlare",
+      "repo": "NVIDIA/NVFlare",
+      "license": "Apache-2.0",
+      "stars": 1077,
+      "language": "Python",
+      "created": "2021-07-23",
+      "updated": "2026-12-31",
+      "forks": 342,
+      "open_issues": 117,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 187318,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある差分プライバシー、同態暗号、認証・権限管理、分散推論、および各フレームワークとの互換性は、提供されたREADMEの範囲では確認できない。README記載の精度はサンプル実行例で、結果は変動するとされている。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/EeAkkzdtv/status/2138207238653419868"
+      ],
+      "fetched_at": "2026-12-31T05:21:27.100347+00:00",
+      "path": "entries/other/nvidia-nvflare.md",
+      "summary": "公式READMEは、組織や地域をまたいで協調するフェデレーテッドコンピューティング用の拡張可能なPython SDKと説明している。各拠点は元データを保持し、外部へ出す結果を管理できる。例として、サーバーがモデルを参加クライアントへ送り、各クライアントがローカルデータで学習し、更新を返し、サーバーが集約する流れを記載。",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Visual Pinball",
       "genre": "other",
       "url": "https://github.com/vpinball/vpinball",
@@ -384489,6 +385066,40 @@
       "purposes": [
         "3d-motion",
         "documents"
+      ]
+    },
+    {
+      "name": "Mundus Dev",
+      "genre": "other",
+      "url": "https://github.com/speridlabs/mundus-dev",
+      "repo": "speridlabs/mundus-dev",
+      "license": "unknown",
+      "stars": 158,
+      "language": "Python",
+      "created": "2026-12-28",
+      "updated": "2026-12-29",
+      "forks": 14,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 5322,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Mundus Dev」ライセンスへのリンクを示していますが、ライセンス本文は入力に含まれていません。利用条件は未確認です。README記載の生成時間・対応環境・出力品質は独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138380582220644552"
+      ],
+      "fetched_at": "2026-12-31T05:27:15.910561+00:00",
+      "path": "entries/other/speridlabs-mundus-dev.md",
+      "summary": "テキスト、1〜4枚の写真、または360°パノラマから3Dシーンを生成するPythonプロジェクト。READMEは、出力をSuperSplatで閲覧でき、PLY形式はBlenderなどに読み込めると説明しています。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
