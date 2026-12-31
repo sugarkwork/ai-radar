@@ -44,6 +44,8 @@
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138614827962843309)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138607002867941398)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/Tesla_Teslaway/status/2138496163514917005>。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138472899459916065)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138446026398953626)
@@ -134,6 +136,7 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138553756237148658)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138550777152970755)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2138550776263811504)
@@ -161,6 +164,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2137895665707680226)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: GitTrend0x の投稿](https://x.com/GitTrend0x/status/2138561054544130248)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/BotDirectoryAI/status/2138065741232357530>。
 - [X: FFrankyy_S の投稿](https://x.com/FFrankyy_S/status/2125945194667266267)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2137896471542583301)
