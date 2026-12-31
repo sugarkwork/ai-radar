@@ -64,6 +64,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138445485136654702)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: soundofrei の投稿](https://x.com/soundofrei/status/2137873485032771660)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: shino_ojisan の投稿](https://x.com/shino_ojisan/status/2138621268694090098)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -96,6 +98,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: report_with_ai の投稿](https://x.com/report_with_ai/status/2126121643743543587)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2138438306761253052)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Xylolabs/hydra-1-flash-GGUF>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2138489071718805742)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
@@ -120,6 +124,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2137901101643170026)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2138075850310328433)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。
 - [X: ichijo_ryuki の投稿](https://x.com/ichijo_ryuki/status/2137877797159022796)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: haku_nicoup の投稿](https://x.com/haku_nicoup/status/2138613455141863606)
@@ -190,10 +197,14 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2137883362010267689)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ahab_developer の投稿](https://x.com/ahab_developer/status/2138164840200049047)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/Duo-1.2-distill-quant>。
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2137901262855438493)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Scobleizer の投稿](https://x.com/Scobleizer/status/2138545701374370165)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/ikkou/status/2138511770075689167>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2126137683902615791)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/chesny/status/2076324063073423652>。
 - [X: RealAstropulse の投稿](https://x.com/RealAstropulse/status/2126119408997466389)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2138365314505335201)
