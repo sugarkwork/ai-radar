@@ -1,5 +1,5 @@
 {
-  "count": 15815,
+  "count": 15862,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14892,6 +14892,40 @@
       ]
     },
     {
+      "name": "Creative Code Reels — Code Sakuraを含むクリエイティブコーディング作品集",
+      "genre": "3d-motion",
+      "url": "https://github.com/Argupta99/creative-code-reels",
+      "repo": "Argupta99/creative-code-reels",
+      "license": "unknown",
+      "stars": 317,
+      "language": "HTML",
+      "created": "2026-12-14",
+      "updated": "2026-12-29",
+      "forks": 169,
+      "open_issues": 9,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 40522,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにリポジトリ全体のライセンス表記はなく、ライセンス欄はunknown。READMEでは利用・改変時にクレジットを「appreciated」としているが、具体的なライセンス条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138492845472260532"
+      ],
+      "fetched_at": "2026-12-31T08:53:01.524332+00:00",
+      "path": "entries/3d-motion/argupta99-creative-code-reels.md",
+      "summary": "Code Sakuraは、コードで成長する3D桜の木を表示する作品。READMEの説明では、光る緑の骨格から木、ピンクの花、落ちる花びらへ変化する。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Direct3D-V3",
       "genre": "3d-motion",
       "url": "https://github.com/DreamTechAI/Direct3D-V3",
@@ -15628,6 +15662,42 @@
         "animation",
         "video-gen",
         "agent-framework"
+      ]
+    },
+    {
+      "name": "unity-procedural-flower",
+      "genre": "3d-motion",
+      "url": "https://github.com/mattatz/unity-procedural-flower",
+      "repo": "mattatz/unity-procedural-flower",
+      "license": "MIT",
+      "stars": 263,
+      "language": "C#",
+      "created": "2017-01-29",
+      "updated": "2017-01-30",
+      "forks": 42,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13543,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138492845472260532"
+      ],
+      "fetched_at": "2026-12-31T08:53:43.415961+00:00",
+      "path": "entries/3d-motion/mattatz-unity-procedural-flower.md",
+      "summary": "Unity向けのプロシージャル花生成。花弁・葉の形状をPFShapeの制御点で編集でき、ProceduralFlowerのアニメーションと、PFCombineによるメッシュ結合に対応する。",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "animation"
       ]
     },
     {
@@ -16431,6 +16501,40 @@
       "fetched_at": "2026-12-25T17:13:26.421359+00:00",
       "path": "entries/3d-motion/paulstarke-phasebetweener.md",
       "summary": "キャラクターの現在姿勢から目標姿勢までのモーションを生成する手法です。READMEによると、周期オートエンコーダーが学習した位相信号で動きを分類し、複数のモーション専門家を組み合わせたネットワークが姿勢列を逐次予測します。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "ProcTree / HappyTree",
+      "genre": "3d-motion",
+      "url": "https://github.com/jarikomppa/proctree",
+      "repo": "jarikomppa/proctree",
+      "license": "unknown",
+      "stars": 219,
+      "language": "C",
+      "created": "2015-01-14",
+      "updated": "2015-10-18",
+      "forks": 40,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2875,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「数桁高速」「UVマッピング修正」はREADMEの作者による主張で、独立した性能・品質検証は確認できない。配布バイナリはWin32向けと記載され、現行環境での動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138492845472260532"
+      ],
+      "fetched_at": "2026-12-31T08:53:19.412601+00:00",
+      "path": "entries/3d-motion/jarikomppa-proctree.md",
+      "summary": "C++の手続き型樹木生成器とHappyTreeエディターを提供する。READMEは、生成器をCの実行時利用向けに作ったと説明している。",
       "purposes": [
         "3d-motion"
       ]
@@ -20227,6 +20331,40 @@
         "agent",
         "documents",
         "assistant"
+      ]
+    },
+    {
+      "name": "GroundsJS",
+      "genre": "3d-motion",
+      "url": "https://github.com/maxliebscher/GroundsJS",
+      "repo": "maxliebscher/GroundsJS",
+      "license": "Apache-2.0",
+      "stars": 106,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "updated": "2026-12-31",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 76435,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの抜粋はQuick startの途中で終わっており、WebGPU対応範囲や制約の詳細は確認できない。投稿にあるClipmap、距離設定、端末別の自動降格は、提示されたREADMEでは裏付けられていない。実用性能・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138100260283265212"
+      ],
+      "fetched_at": "2026-12-31T08:52:12.169278+00:00",
+      "path": "entries/3d-motion/maxliebscher-groundsjs.md",
+      "summary": "Three.js向けに58種類の地表を提供し、height、wetness、wear、footstepデータを扱う。READMEには雪・泥・砂などでのトラック例や、地表の高さ・法線・種類・濡れ具合をサンプリングする例がある。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -72904,6 +73042,29 @@
       ]
     },
     {
+      "name": "12GB GPUでの大規模動画AI実行報告を検討する",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138082632114352515",
+      "author": "Phantom_202601",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138082632114352515"
+      ],
+      "fetched_at": "2026-12-31T08:49:23.308201+00:00",
+      "path": "articles/2026-12-30-phantom_202601-12gb-gpu-ai.md",
+      "purposes": [
+        "video-gen",
+        "hardware"
+      ]
+    },
+    {
       "name": "12GB GPUで大規模モデルを動かすオフロード構成と速度検証の観点",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2138147584698958264",
@@ -76410,6 +76571,28 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "AIで4コマ漫画を制作しBufferで配信する活用例",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138492592291549678",
+      "author": "FURUYAN123456",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138492592291549678"
+      ],
+      "fetched_at": "2026-12-31T09:02:16.911640+00:00",
+      "path": "articles/2026-12-31-furuyan123456-ai-4-buffer.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -80322,6 +80505,28 @@
       ]
     },
     {
+      "name": "AI画像生成のスタイル参照集を使ったビジュアル制作",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2125964543838847264",
+      "author": "shenxiankk",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125964543838847264"
+      ],
+      "fetched_at": "2026-12-31T08:54:27.642220+00:00",
+      "path": "articles/2026-11-26-shenxiankk-ai.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "AI短劇《卿本红尘却相宜》の創作と宋代考証",
       "genre": "article",
       "url": "https://www.bjnews.com.cn/detail/1797807852189932.html",
@@ -81755,6 +81960,28 @@
       "path": "articles/2025-12-24-author-aflac-breach-exposes-personal-and-health-data-of-more-than-22m-people.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "After Effects風のノイズ設定をNukeで扱うFractalNoise",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138081023435100253",
+      "author": "VFXDESK",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138081023435100253"
+      ],
+      "fetched_at": "2026-12-31T08:50:13.723149+00:00",
+      "path": "articles/2026-12-30-vfxdesk-after-effects-nuke-fractalnoise.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -84663,6 +84890,28 @@
       ]
     },
     {
+      "name": "Asset Brain Desktop：5つの無料3Dライブラリを検索するWindowsアプリの解説",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/asset-brain-desktop",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は25ドルからと記載するが、配布ページを確認した時点ではセール価格20ドルから（通常価格25ドルから）と表示されている。価格は変動する。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138105682889179248"
+      ],
+      "fetched_at": "2026-12-31T08:48:18.309903+00:00",
+      "path": "articles/2026-12-21-author-asset-brain-desktop-5-3d-windows.md",
+      "purposes": [
+        "3d-motion",
+        "development"
+      ]
+    },
+    {
       "name": "Astraによる3Dキャラクター初版制作の解説動画",
       "genre": "article",
       "url": "https://x.com/manaimovie/status/2132791365281120381/video/1",
@@ -85297,6 +85546,28 @@
       ],
       "fetched_at": "2026-12-27T11:28:31.862610+00:00",
       "path": "articles/2022-08-29-author-bttc-validator-staking.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "BTTCの手数料をガス価格と使用量で分けて見る方法",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138094246595006665",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138094246595006665"
+      ],
+      "fetched_at": "2026-12-31T08:52:36.001755+00:00",
+      "path": "articles/2026-12-30-joejossy_12-bttc.md",
       "purposes": [
         "unclassified"
       ]
@@ -86118,6 +86389,29 @@
       ]
     },
     {
+      "name": "BitTorrent年费プランを機能と製品系列で比較する観点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138087773223461368",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138087773223461368"
+      ],
+      "fetched_at": "2026-12-31T09:04:33.134528+00:00",
+      "path": "articles/2026-12-30-joejossy_12-bittorrent.md",
+      "purposes": [
+        "media",
+        "network"
+      ]
+    },
+    {
       "name": "Bitter Lessons for Robotics",
       "genre": "article",
       "url": "https://x.com/i/article/2133256195213537281",
@@ -86380,6 +86674,28 @@
       ]
     },
     {
+      "name": "Blender アドオン Surface Blend の使い方",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/jsqgo",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が記す手順は作者の解説動画の自動字幕をもとにしており、記事側で動画の画面・実機動作は確認されていない。記事中にも、マテリアルが乗る方向について動画と商品説明の表現が異なるとの記載がある。効果の独立実測は未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138104119231660235"
+      ],
+      "fetched_at": "2026-12-31T08:51:12.337575+00:00",
+      "path": "articles/2026-12-21-author-blender-surface-blend.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "BlenderFORGE: Blenderシーン編集エージェントの学習フレームワーク",
       "genre": "article",
       "url": "https://sensetime-fvg.github.io/BlenderFORGE/",
@@ -86472,6 +86788,50 @@
       ]
     },
     {
+      "name": "Blenderで岩と地面の境目をなじませるSurface Blendの活用案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138104119231660235",
+      "author": "VFXDESK",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138104119231660235"
+      ],
+      "fetched_at": "2026-12-31T08:51:46.409029+00:00",
+      "path": "articles/2026-12-30-vfxdesk-blender-surface-blend.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Blenderで炎表現を配置できるアドオン「Cinder」の用途",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138086868298465320",
+      "author": "VFXDESK",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138086868298465320"
+      ],
+      "fetched_at": "2026-12-31T09:04:16.837550+00:00",
+      "path": "articles/2026-12-30-vfxdesk-blender-cinder.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blenderで視差マッピングを使った眼球表現を検討する",
       "genre": "article",
       "url": "https://x.com/logmaycom/status/2138191050208403734",
@@ -86489,6 +86849,28 @@
       ],
       "fetched_at": "2026-12-30T11:54:06.325506+00:00",
       "path": "articles/2026-12-30-logmaycom-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Blenderで遠景の森や街並みを軽量化するインポスター活用案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138090259200249918",
+      "author": "VFXDESK",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138090259200249918"
+      ],
+      "fetched_at": "2026-12-31T08:59:15.437287+00:00",
+      "path": "articles/2026-12-30-vfxdesk-blender-812692d129da1a6a.md",
       "purposes": [
         "3d-motion"
       ]
@@ -86538,6 +86920,27 @@
         "image-gen",
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "BlenderのLOD作成 Auto LOD Generator",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/auto-lod-generator",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順・機能の実機での再現性や削減後の品質は未確認。記事は公開日を2026-12-21と表示する一方、商品ページの現在の価格・掲載表示は記事内の取得時情報と異なる場合がある。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138087887191306257"
+      ],
+      "fetched_at": "2026-12-31T09:02:47.217627+00:00",
+      "path": "articles/2026-12-21-author-blender-lod-auto-lod-generator.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -86676,6 +87079,50 @@
         "3d-motion",
         "animation",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Blenderアドオン Cinder、36種の炎と爆発のOpenVDBをベイクなしで置き、色と再生のタイミングを変えられる",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/cinder",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の操作手順は公式配布元の説明に基づくが、記事執筆者および独立した第三者による実機検証は確認できていない。商品ページはWindowsでBlender 5.1および5.3をテストしたと記載。記事の公開日は2026-12-21。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138086868298465320"
+      ],
+      "fetched_at": "2026-12-31T09:04:16.023783+00:00",
+      "path": "articles/2026-12-21-author-blender-cinder-36-openvdb.md",
+      "purposes": [
+        "3d-motion",
+        "development"
+      ]
+    },
+    {
+      "name": "Blenderアドオン N3D Octahedral GTA VI Impostorの機能と森の作成手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/n3d-octahedral-gta-vi-impostor-addon",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順・効果は記事および配布者資料の説明に基づき、アドオンの購入・実行による独立確認はない。掲載された面数は配布ページ画像や動画表示の値で、フレームレートやメモリの改善を示す実測ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138090259200249918"
+      ],
+      "fetched_at": "2026-12-31T08:58:08.527050+00:00",
+      "path": "articles/2026-12-21-author-blender-n3d-octahedral-gta-vi-impostor.md",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -86898,6 +87345,28 @@
       "purposes": [
         "3d-motion",
         "eval"
+      ]
+    },
+    {
+      "name": "Blender用シェーダーノード集 REVEAL FX：25種の出現・消失・変化エフェクト",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/reveal-fx",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の使い方・調整手順は記事本文に記載された内容です。商品ページの動作確認・機能説明は販売者の記述であり、独立実測ではありません。記事はBlender 5.3以降、Eevee/Cycles対応と記載し、商品ページにも同様の要件があります。価格・ライセンスの詳細は配布元の説明に基づき、記事中でもライセンス全文は未確認とされています。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138089031036711323"
+      ],
+      "fetched_at": "2026-12-31T09:01:52.237355+00:00",
+      "path": "articles/2026-12-21-author-blender-reveal-fx-25.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -89589,6 +90058,27 @@
       "path": "articles/2026-11-16-author-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Camera Humanizer — Blenderで手持ちカメラの揺れを加えるアドオンの使い方と仕様",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/blext-camera-humanizer",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-21公開。GitHub READMEは作者による機能説明であり、独立した実機検証ではない。今回、Blender上での動作は確認していない。Blender Extensionsの配布ページは取得できず、公式配布ページ上の公開日・バージョン情報は独立に照合できなかった。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138091186728673378"
+      ],
+      "fetched_at": "2026-12-31T08:57:44.149329+00:00",
+      "path": "articles/2026-12-21-author-camera-humanizer-blender.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -93550,6 +94040,25 @@
       "path": "articles/2026-12-21-author-comfy-tatami-pbr-5.md",
       "purposes": [
         "assets"
+      ]
+    },
+    {
+      "name": "ComfyUI Nemotron Image：WindowsでのCUDA illegal memory accessと修正案",
+      "genre": "article",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image/issues/1",
+      "published": "2026-11-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KazariKokonoe/status/2125966789700116691"
+      ],
+      "fetched_at": "2026-12-31T08:53:56.645948+00:00",
+      "path": "articles/2026-11-26-author-comfyui-nemotron-image-windows-cuda-illegal-memory-access.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -101091,6 +101600,28 @@
       ]
     },
     {
+      "name": "GLM-5.5の公開時期予測と国産GPUでの事前学習計画に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125959483625238831",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125959483625238831"
+      ],
+      "fetched_at": "2026-12-31T08:51:08.423613+00:00",
+      "path": "articles/2026-11-26-nft_chen-glm-5.5-gpu.md",
+      "purposes": [
+        "training"
+      ]
+    },
+    {
       "name": "GMO不正アクセスから考える中小企業ホームページの踏み台化対策",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-10-27-gmo-fusei-access-chusho-homepage-fumidai.html",
@@ -104638,6 +105169,27 @@
         "automation",
         "video-gen",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Google GNM Prediction：顔の画像・動画から3D頭部を推定し、OpenXRブレンドシェイプでリグを動かす手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/google-gnm-prediction-from-imagevideo-to-usable-3d",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のCPU処理時間の目安（24コアCPUで画像約5秒、縮小動画12フレーム約45秒）は記事の記載であり独立実測ではない。この記事と公式資料の確認だけでは、各環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138092213469168098"
+      ],
+      "fetched_at": "2026-12-31T08:56:47.412035+00:00",
+      "path": "articles/2026-12-21-author-google-gnm-prediction-3d-openxr.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -118241,6 +118793,27 @@
       ]
     },
     {
+      "name": "MiniMax H3 Image 用 LoRA、写真1枚を360度パノラマに描き広げる。ComfyUI の標準ノードで生成（148MB）",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/minimax-h3-image-360-erp-lora",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事と配布者の説明に基づく情報で、独立した実機検証は確認していない。作者が示す8画像での評価も独立実測ではない。生成時間・必要VRAM、キャンバス作成用CPUノードの名称と入手先、学習データの出どころは確認できない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138083630035656832"
+      ],
+      "fetched_at": "2026-12-31T08:47:57.940882+00:00",
+      "path": "articles/2026-12-21-author-minimax-h3-image-lora-1-360-comfyui-148mb.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MiniMax H3 Imageをncnn-vulkanで実行する手順と仕様",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/17/genai-lab-103-h3image-ncnn-vulkan-minimax-h3-image-without-cuda-pytorch-python-single-executable-amd-radeon-rx-9060-xt-4-57s-per-step-intel-mac-cpu-10-reference-images-94gb-weights-vram-1gb-streaming/",
@@ -118342,6 +118915,28 @@
       "path": "articles/2026-12-18-author-minimax-h3-temporal-upscaler-v2.0-comfyui.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "MiniMax H3 派生 Singularity V3",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/minimax-h3-singularity-v3",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル作者による6組の比較評価はAI採点で、標本数も限られる。一般的な性能を示す独立評価ではない。モデル重みの利用・再配布にはMiniMax H3 Community Licenseの地域・用途制限が適用されるが、記事では個別条件の詳細までは確認していない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138084829816369277"
+      ],
+      "fetched_at": "2026-12-31T08:47:08.514957+00:00",
+      "path": "articles/2026-12-21-author-minimax-h3-singularity-v3.md",
+      "purposes": [
+        "video-gen",
+        "prompting"
       ]
     },
     {
@@ -118552,6 +119147,28 @@
       "path": "articles/2026-12-15-author-minimax-h3-temporal-upscaler-v2-3-pass.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MiniMax H3向け小型LoRAの検討材料",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138082416770400420",
+      "author": "Phantom_202601",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138082416770400420"
+      ],
+      "fetched_at": "2026-12-31T08:49:54.713693+00:00",
+      "path": "articles/2026-12-30-phantom_202601-minimax-h3-lora.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -122475,6 +123092,27 @@
       ]
     },
     {
+      "name": "Nuke用ノード FractalNoiseの機能と導入手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-fractalnoise",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "After Effectsと同じ単位・初期値という説明は作者の記述。設定をそろえた際の出力一致は資料に記載がなく未確認。配布物の取得や実機での動作確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138081023435100253"
+      ],
+      "fetched_at": "2026-12-31T08:50:10.311541+00:00",
+      "path": "articles/2026-12-21-author-nuke-fractalnoise.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "Nuke用ノード P_FractalNoise：ポジションパスから3Dに貼り付くノイズを作る手順と機能",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/nukepedia-p-fractalnoise",
@@ -124078,6 +124716,29 @@
       "path": "articles/2026-11-26-nft_chen-opencode-ai.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "OpenCodeをブラウザー操作・定期実行・動画生成に使う検討のヒント",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125960269222265291",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125960269222265291"
+      ],
+      "fetched_at": "2026-12-31T08:51:32.118426+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-opencode.md",
+      "purposes": [
+        "video-gen",
+        "automation"
       ]
     },
     {
@@ -126165,6 +126826,29 @@
       "purposes": [
         "3d-motion",
         "vision"
+      ]
+    },
+    {
+      "name": "PoseWear：人物・衣装・ポーズを組み合わせるAI試着素材集の紹介",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2126001033658917221",
+      "author": "shenxiankk",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2126001033658917221"
+      ],
+      "fetched_at": "2026-12-31T08:47:33.325285+00:00",
+      "path": "articles/2026-11-26-shenxiankk-posewear-ai.md",
+      "purposes": [
+        "assets",
+        "image-gen"
       ]
     },
     {
@@ -145634,6 +146318,29 @@
       ]
     },
     {
+      "name": "openGymで運動記録とAIコーチを組み合わせる活用案",
+      "genre": "article",
+      "url": "https://x.com/Chenfacai0/status/2125971086881751520",
+      "author": "Chenfacai0",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2125971086881751520"
+      ],
+      "fetched_at": "2026-12-31T08:56:21.032794+00:00",
+      "path": "articles/2026-11-26-chenfacai0-opengym-ai.md",
+      "purposes": [
+        "development",
+        "animation"
+      ]
+    },
+    {
       "name": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
       "genre": "article",
       "url": "https://hanshengchen.com/blog/pi-h3/",
@@ -151120,6 +151827,28 @@
       ]
     },
     {
+      "name": "ブラウザー3Dゲームの足跡・轍を伴う地形表現と負荷調整",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138100260283265212",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138100260283265212"
+      ],
+      "fetched_at": "2026-12-31T08:51:36.417654+00:00",
+      "path": "articles/2026-12-30-beyondtheboxcn-3d-ceb5a497ed0c39dc.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ブラウザー向けオープンワールドの描画機能と性能段階化",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138175759810216108",
@@ -151160,6 +151889,28 @@
       ],
       "fetched_at": "2026-12-30T03:25:08.400464+00:00",
       "path": "articles/2026-12-29-kof97ai-df1f9691.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ブリッジ停止後のBTT流動性を注文簿と出金条件から見る",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138080174113468725",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138080174113468725"
+      ],
+      "fetched_at": "2026-12-31T09:05:57.119623+00:00",
+      "path": "articles/2026-12-30-joejossy_12-btt.md",
       "purposes": [
         "unclassified"
       ]
@@ -155883,6 +156634,28 @@
       ]
     },
     {
+      "name": "同一画像からの短尺動画生成を比較する検討例",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138080240421548509",
+      "author": "Phantom_202601",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138080240421548509"
+      ],
+      "fetched_at": "2026-12-31T08:50:17.306934+00:00",
+      "path": "articles/2026-12-30-phantom_202601-caa8548b.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」の公開",
       "genre": "article",
       "url": "https://llmc.nii.ac.jp/topics/20261222/",
@@ -158206,6 +158979,28 @@
       ]
     },
     {
+      "name": "悩みに合う記事やSkillsを探すAI活用ナビの配布案内",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138458950463013254",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138458950463013254"
+      ],
+      "fetched_at": "2026-12-31T09:07:28.039509+00:00",
+      "path": "articles/2026-12-31-tetumemo-skills-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "悩みに合う記事やSkillsを探す「AI活用ナビ」",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138138090996978154",
@@ -160100,6 +160895,30 @@
       "path": "articles/2026-12-29-mapte_fireball-0a8359b8.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "構造化出力を目指す画像生成モデルの活用観点",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2125975365994557460",
+      "author": "cutetoxicguy",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2125975365994557460"
+      ],
+      "fetched_at": "2026-12-31T08:55:54.607485+00:00",
+      "path": "articles/2026-11-26-cutetoxicguy-8188ce7a.md",
+      "purposes": [
+        "image-gen",
+        "agent",
+        "web-tools"
       ]
     },
     {
@@ -163513,6 +164332,28 @@
       ]
     },
     {
+      "name": "純C++ソフトウェアレンダラーをグラフィックス学習と事前検証に使う案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138492845472260532",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138492845472260532"
+      ],
+      "fetched_at": "2026-12-31T08:55:07.733057+00:00",
+      "path": "articles/2026-12-31-beyondtheboxcn-c.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "素材分けについて",
       "genre": "article",
       "url": "https://docs.live2d.com/cubism-editor-manual/divide-the-material/",
@@ -166323,6 +167164,28 @@
       ],
       "fetched_at": "2026-12-31T03:29:03.729938+00:00",
       "path": "articles/2026-12-30-roundtablespace-rust.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "遊休GPU計算とモデルの分散配布を比べる視点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2138084044214518239",
+      "author": "joejossy_12",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/joejossy_12/status/2138084044214518239"
+      ],
+      "fetched_at": "2026-12-31T09:05:45.733953+00:00",
+      "path": "articles/2026-12-30-joejossy_12-gpu.md",
       "purposes": [
         "unclassified"
       ]
@@ -243356,6 +244219,30 @@
       ]
     },
     {
+      "name": "The entire math behind quant trading bots",
+      "genre": "finance-quant",
+      "url": "https://openvibes.si/quant-math",
+      "pricing": "free",
+      "pricing_detail": "ページは「Free guide」と表示。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページ掲載のPythonスニペットが「実行済み」とするのは配布者の説明であり、独立した動作確認はしていない。数式は教科書的な前提に基づき、実市場では fat tails、レジーム変化、コストなどにより成り立たない場合があるとページ自身が注意している。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/eng_khairallah1/status/2125973354201117074"
+      ],
+      "fetched_at": "2026-12-31T08:55:18Z",
+      "path": "links/finance-quant/openvibes.si-the-entire-math-behind-quant-trading-bots.md",
+      "summary": "量的取引ボットに関連する数理を順序立てて学ぶための解説。",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "The good, the bad, and latency: exploratory trading on Bybit and Binance",
       "genre": "finance-quant",
       "url": "https://doi.org/10.1080/14697688.2025.2515933",
@@ -254772,6 +255659,41 @@
       ]
     },
     {
+      "name": "GRTecTools",
+      "genre": "image-gen",
+      "url": "https://github.com/GRTecTools/ComfyUI-GRTecTools",
+      "repo": "GRTecTools/ComfyUI-GRTecTools",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モザイク設定の結果はREADME記載の固定24画像テストにおける作者報告で、独立実測ではない。3D設定では不足1件・漏れ1件、2D設定では約5/24件の漏れが報告されている。ComfyUIやPythonの対応バージョン、およびREADME末尾が入力内で途切れているため、LM Studioの実行条件の全容は確認できない。",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 218,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-31",
+      "archived": false,
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138083340976877914"
+      ],
+      "fetched_at": "2026-12-31T08:48:20.536836+00:00",
+      "path": "entries/image-gen/grtectools-comfyui-grtectools.md",
+      "summary": "READMEによると、YOLO検出モデルを指定して画像内の対象を検出し、ピクセル化、ぼかし、塗りつぶし、線などの方式でマスク処理するComfyUIノードを含む。顔や手など、モデルが検出できる対象にも利用可能と説明されている。ほかに、ローカルLM Studioを使った短い指示からのKrea 2向け画像プロンプト生成、逐次",
+      "purposes": [
+        "image-gen",
+        "prompting"
+      ]
+    },
+    {
       "name": "GrabTag",
       "genre": "image-gen",
       "url": "https://github.com/blackll7/MOSS-image-edit-grabtag",
@@ -264094,6 +265016,31 @@
       ]
     },
     {
+      "name": "REVEAL FX — 25 Procedural Reveal, Disappear & Transition Effects",
+      "genre": "link-asset",
+      "url": "https://superhivemarket.com/products/reveal-fx",
+      "pricing": "paid",
+      "pricing_detail": "商品ページ表示価格 $24.99。REVEALFX25 の25%割引は2026年12月31日までと表示。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格は確認時点の表示額。商品ページの説明に基づく登録で、実際の利用・レンダリングは未確認。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138089031036711323"
+      ],
+      "fetched_at": "2026-12-31T09:02:33.336431+00:00",
+      "path": "links/link-asset/superhivemarket.com-reveal-fx-25-procedural-reveal-disappear-transition-effects.md",
+      "summary": "Blenderのマテリアルに出現・消失・変化のシェーダー効果を追加する、25種類のノードアセットを販売するページ。",
+      "purposes": [
+        "assets",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "React Bits",
       "genre": "link-asset",
       "url": "https://reactbits.dev/",
@@ -272861,6 +273808,30 @@
       "purposes": [
         "ops",
         "security"
+      ]
+    },
+    {
+      "name": "Lenny’s Product Pass",
+      "genre": "link-service",
+      "url": "https://www.lennysproductpass.com/",
+      "pricing": "paid",
+      "pricing_detail": "公式ページ表示: Annual $200/年（22特典）、Insider $400/年（35特典、Insider限定特典を含む）。Google AI Proの12か月特典は別途の無料枠ではなく、対象の有料会員プラン加入が必要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "特典コードは在庫切れ・期限切れとなる場合があり、申請時点の利用可否は未確認。Google側の12か月オファーは2026-12-31 00:00 UTC-08:00までに引き換える必要があり、Google Paymentsアカウントと適格な支払方法が必要。終了後は標準月額料金の自動請求が始まる。利用地域・Google One契約状態などの適格条件があり、既存の一部試用や契約が置き換えられる場合がある。Product Pass公式ページには35件とする表示と36件とする検索時表示の差があったため、件数は確定しない。",
+      "type": "link",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/awe0_io/status/2126009994420400391"
+      ],
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "path": "links/link-service/lennysproductpass.com-lenny-s-product-pass.md",
+      "summary": "Lenny’s Newsletterの対象会員が、Product Passに掲載された提携サービスの特典を確認し、各サービスのコードを個別に請求するための会員向けページ。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -324986,6 +325957,41 @@
       "purposes": [
         "agent",
         "media"
+      ]
+    },
+    {
+      "name": "tinyrenderer",
+      "genre": "other",
+      "url": "https://github.com/ssloy/tinyrenderer",
+      "repo": "ssloy/tinyrenderer",
+      "license": "unknown",
+      "stars": 24712,
+      "language": "C++",
+      "created": "2015-01-17",
+      "updated": "2026-07-29",
+      "forks": 2324,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 64049,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは作者の授業で学生がレンダラーを作る目安を通常10〜20時間としているが、独立検証された所要時間ではない。READMEはソースコードを直接使うより自分で実装することを勧めている。ライセンスは提供資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138492845472260532"
+      ],
+      "fetched_at": "2026-12-31T08:54:48.327614+00:00",
+      "path": "entries/other/ssloy-tinyrenderer.md",
+      "summary": "C++でCPU上のソフトウェアレンダラーを段階的に実装する学習資料。三角形メッシュとテクスチャを入力し、画像を出力する。講義項目として線描画、三角形ラスタライズ、バリセントリック座標、隠面除去、カメラ、シェーディング、テクスチャ、接線空間法線マッピング、シャドウマッピング、間接照明、トゥーンシェーディングを挙げる。",
+      "purposes": [
+        "assets",
+        "graphics"
       ]
     },
     {
@@ -382235,6 +383241,43 @@
       ]
     },
     {
+      "name": "Bleed",
+      "genre": "other",
+      "url": "https://github.com/anomalyco/bleed",
+      "repo": "anomalyco/bleed",
+      "license": "MIT",
+      "stars": 475,
+      "language": "unknown",
+      "created": "2026-12-29",
+      "updated": "2026-12-31",
+      "forks": 35,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15671,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138082340496896042"
+      ],
+      "fetched_at": "2026-12-31T08:49:26.835650+00:00",
+      "path": "entries/other/anomalyco-bleed.md",
+      "summary": "ブラウザー上のキャンバスでレイアウト、写真編集、GPUシェーダー、コードを扱うデザインツール。MCPクライアントを接続し、開いているファイルをエージェントと共同編集できる。READMEによると、.bleed、.fig、.psd、.svg、HTML、画像を開き、.bleed、レイヤー付きPSD、SVG、PDF、PNG、J",
+      "purposes": [
+        "agent",
+        "documents",
+        "web-ui",
+        "graphics"
+      ]
+    },
+    {
       "name": "FluentYTDL",
       "genre": "other",
       "url": "https://github.com/SakuraForgot/FluentYTDL",
@@ -414797,6 +415840,33 @@
       ]
     },
     {
+      "name": "GLM-5.3-Flash-Uncensored-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/orcarouter/GLM-5.3-Flash-Uncensored-GGUF",
+      "model": "orcarouter/GLM-5.3-Flash-Uncensored-GGUF",
+      "license": "mit",
+      "downloads": 24358,
+      "likes": 222,
+      "created": "2026-08-31",
+      "updated": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者の説明では安全調整を大幅に除去しており、有害・違法な依頼にも応じうるとされる。配布者は研究用途に限定し、利用者向けに展開する場合は独自の安全対策を加えるよう記載している。JailbreakBenchの拒否率評価は配布者報告で、独立実測ではない。llama.cppの対応には配布ページ記載のPRブランチが必要とされ、通常の古いビルドでは動作しない場合がある。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125893681244782836"
+      ],
+      "fetched_at": "2026-12-31T08:59:34.957245+00:00",
+      "path": "models/other/orcarouter-glm-5.3-flash-uncensored-gguf.md",
+      "summary": "配布者の説明では、Z.ai GLM-5.3-Flashのabliterated重みを2〜6 bitでGGUF量子化したモデル。配布者報告のheld-out JailbreakBench評価では有害プロンプトへの拒否率がベースモデルの約89%から低い十数%に下がり、無害プロンプトへの過剰拒否は0%。配布者自身も拒否は完全",
+      "purposes": [
+        "model-serving"
+      ]
+    },
+    {
       "name": "GLM-5.4 Uncensored GSQ-RCO GGUF",
       "genre": "other",
       "url": "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
@@ -414881,6 +415951,33 @@
         "coding-agent",
         "vision",
         "writing"
+      ]
+    },
+    {
+      "name": "Gemma 4 31B IT Heretic GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/gemma-4-31B-it-heretic-GGUF",
+      "model": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 106674,
+      "likes": 14,
+      "created": "2026-04-04",
+      "updated": "2026-04-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの拒否率（15/100対99/100）とKL divergenceは配布者側の記載であり、独立実測として確認していない。投稿にある「拒否が少ない」「GGUF量子化向け」という表現は掲載時に投稿者の主張として区別する。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125893681244782836"
+      ],
+      "fetched_at": "2026-12-31T08:59:50.217056+00:00",
+      "path": "models/other/mradermacher-gemma-4-31b-it-heretic-gguf.md",
+      "summary": "Gemma 4 31B IT HereticをGGUF形式で配布するモデルリポジトリ。複数の量子化版があり、モデルカードにはllama.cppやOllamaなどでの利用例が掲載されている。",
+      "purposes": [
+        "model-serving"
       ]
     },
     {
@@ -415226,6 +416323,36 @@
       ]
     },
     {
+      "name": "Huihui-Qwen3.8-27B-abliterated",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "model": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はこの実装を粗いproof-of-conceptと説明している。拒否低減の程度や元モデル性能の維持は独立に確認できず、ハードウェア要件と対応言語もモデルカードから確定できない。作者は安全フィルタが大幅に低減されている可能性と、出力の確認を推奨している。",
+      "downloads": 27894,
+      "likes": 960,
+      "created": "2026-08-16",
+      "updated": "2026-08-24",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125893681244782836"
+      ],
+      "fetched_at": "2026-12-31T09:00:00+00:00",
+      "path": "models/other/huihui-ai-huihui-qwen3.8-27b-abliterated.md",
+      "summary": "モデルカードでは、Qwen3.8-27Bをabliterationしたモデルとして紹介され、Transformers経由の利用例とOllamaでの起動例が示されている。モデルカードの記述によると、変更対象はレイヤー18〜51で、MTPと視覚部分は変更していない。拒否の低減量や性能維持の程度を示す独立ベンチマークは確認で",
+      "purposes": [
+        "language",
+        "eval",
+        "model-serving",
+        "model-design"
+      ]
+    },
+    {
       "name": "Huihui-Qwen3.8-27B-abliterated-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -415251,6 +416378,35 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Huihui-Qwen3.8-Flash-Next-abliterated",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "model": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "license": "other",
+      "downloads": 1828,
+      "likes": 69,
+      "created": "2026-09-29",
+      "updated": "2026-10-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの表示は180B paramsですが、ベースモデルの公式カードは125Bに加えてn-gram embedding 51BとMTP 4Bを記載しており、パラメータ数の数え方を確認できません。入力データのlicenseはotherですが、配布ページはqwen-community-1.0と表示しています。配布ページはこのモデルを実験的な概念実証と説明しており、品質・実用性は独立確認されていません。",
+      "type": "model",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125893681244782836"
+      ],
+      "fetched_at": "2026-12-31T08:58:26.825864+00:00",
+      "path": "models/other/huihui-ai-huihui-qwen3.8-flash-next-abliterated.md",
+      "summary": "作者のモデルカードによると、ベースモデルQwen3.8-Flash-Nextにabliterationを適用したモデルです。Hugging Face Transformersでの画像付き入力例と、vLLM・SGLangでサーバーを起動する例が掲載されています。作者は安全フィルタリングが大幅に低減されていると説明し、不適",
+      "purposes": [
+        "language",
+        "model-serving",
+        "model-design"
       ]
     },
     {
