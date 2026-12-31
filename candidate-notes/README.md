@@ -8,6 +8,8 @@
 
 ## 2026-12-31（日本時間）
 
+- [X: zawe6hWtCAEkHHe の投稿](https://x.com/zawe6hWtCAEkHHe/status/2138468249318871088)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: 外部サイト。
 - [X: yttySs の投稿](https://x.com/yttySs/status/2138253367889858719)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: ymt3d の投稿](https://x.com/ymt3d/status/2138330750873428434)
@@ -39,6 +41,8 @@
 - [X: shenxiankk の投稿](https://x.com/shenxiankk/status/2125837707159236667)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: scattqr の投稿](https://x.com/scattqr/status/2138472749907718487)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: satorina_ai の投稿](https://x.com/satorina_ai/status/2138470559789002822)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2138136245469577655)
@@ -65,6 +69,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: multimodalart の投稿](https://x.com/multimodalart/status/2125915792113885455)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: moreeast1899 の投稿](https://x.com/moreeast1899/status/2138462697536856069)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: mitsuki32k32k の投稿](https://x.com/mitsuki32k32k/status/2138133783924891996)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Tonejs/Tone.js>。
 - [X: marcus_techAi の投稿](https://x.com/marcus_techAi/status/2125823930527264797)
@@ -72,6 +78,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2125907421805609084)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: khangnguyen_ai の投稿](https://x.com/khangnguyen_ai/status/2138463882150834570)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2138368287436337480)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2138367855049744791)
@@ -247,6 +255,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF>。
+- [X: 5o2enj の投稿](https://x.com/5o2enj/status/2138469887802511677)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2138279054662930738)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: 0xGky の投稿](https://x.com/0xGky/status/2125885271182922217)
