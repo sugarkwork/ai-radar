@@ -1,5 +1,5 @@
 {
-  "count": 15862,
+  "count": 15910,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24145,6 +24145,40 @@
       ]
     },
     {
+      "name": "Karada Pose",
+      "genre": "3d-motion",
+      "url": "https://github.com/hanageruge/karada-pose",
+      "repo": "hanageruge/karada-pose",
+      "license": "CC0-1.0",
+      "stars": 43,
+      "language": "JavaScript",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 6227,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は無料・商用利用可・クレジット不要と記載。独自コードとポーズはCC0 1.0、同梱Three.js関連ファイルはMITで著作権・許諾表示の保持が必要。人体形状やポーズは作画・デザイン向けの推定値で医療計測ではなく、肩のスキン変形や指の重なりに既知の制約がある。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138443779577413885"
+      ],
+      "fetched_at": "2026-12-31T09:12:22.434176+00:00",
+      "path": "entries/3d-motion/hanageruge-karada-pose.md",
+      "summary": "ブラウザ上で人体3Dモデルを操作してポーズを作り、画像、棒人間、またはポーズ自体を保存できる。README記載ではポーズは1,972件で、日常・スポーツ・ダンス・ジェスチャー・運動を含む。男女2体に骨格が付き、手首をドラッグすると肘・肩も動くモーションモデルを備える。肩甲骨・背骨の連動、足の接地、骨や四肢の貫通を抑える",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "newton-neural",
       "genre": "3d-motion",
       "url": "https://github.com/AnkaChan/newton-neural",
@@ -25639,6 +25673,41 @@
       "summary": "単眼動画から手の姿勢と操作対象物体の軌跡を推定する。カメラ座標系の軌跡、物体の標準形状メッシュ、再構成を重ねた動画を出力する。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "London Fox",
+      "genre": "3d-motion",
+      "url": "https://github.com/petergpt/london-fox",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のビルド確認を独立に再現したものではない。形状の遠側・下面・細かな模様・実寸は推定とREADMEに記載されている。",
+      "repo": "petergpt/london-fox",
+      "stars": 30,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 96603,
+      "language": "C++",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tokufxug/status/2138457074497700275"
+      ],
+      "fetched_at": "2026-12-31T09:09:27.312309+00:00",
+      "path": "entries/3d-motion/petergpt-london-fox.md",
+      "summary": "C++ソフトウェアレンダラーでPNGを生成し、ローカルHTMLのWebGPUビューアーで生成した形状の動作を再生できる。リポジトリには39版のC++コード、調整済み入力、動作トラック、ビューアー、モデルガイドが含まれる。",
+      "purposes": [
+        "3d-motion",
+        "web-ui"
       ]
     },
     {
@@ -42114,6 +42183,40 @@
       ]
     },
     {
+      "name": "AstrBot",
+      "genre": "agent-framework",
+      "url": "https://github.com/AstrBotDevs/AstrBot",
+      "repo": "AstrBotDevs/AstrBot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べるOpenClawの代替という位置づけ、MCP接続、RAG、Agentによるタスク実行は、提供されたREADMEでは確認できない。投稿中のLINE・Telegram・Discord・Slack・Feishu対応やOllama対応はREADMEにも記載があるが、GPT・Claude・Gemini・DeepSeekの対応はREADME記載のサービス名に合わせて扱う。料金・API利用条件はREADMEに記載がなく不明。",
+      "stars": 49036,
+      "forks": 3933,
+      "open_issues": 1420,
+      "size_kb": 97173,
+      "language": "Python",
+      "created": "2022-12-08",
+      "updated": "2026-12-31",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/awe0_io/status/2125978386803876277"
+      ],
+      "fetched_at": "2026-12-31T09:27:08.734959+00:00",
+      "path": "entries/agent-framework/astrbotdevs-astrbot.md",
+      "summary": "公式READMEによると、各種メッセージングアプリ向けにボットを作成・導入し、AIモデルを接続してプラグインで拡張できる。対応先としてQQ、WeChat、Feishu、DingTalk、Telegram、Slack、Discord、LINEなどを列挙。モデルサービスにはOpenAIおよび互換サービス、Anthropic",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official",
       "genre": "agent-framework",
@@ -52693,6 +52796,41 @@
       ]
     },
     {
+      "name": "VideoAgent",
+      "genre": "agent-framework",
+      "url": "https://github.com/HKUDS/VideoAgent",
+      "repo": "HKUDS/VideoAgent",
+      "license": "MIT",
+      "stars": 2279,
+      "language": "Python",
+      "created": "2025-07-16",
+      "updated": "2026-12-25",
+      "forks": 281,
+      "open_issues": 18,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 143299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2125915973354147898"
+      ],
+      "fetched_at": "2026-12-31T09:31:12.944149+00:00",
+      "path": "entries/agent-framework/hkuds-videoagent.md",
+      "summary": "公式READMEは、動画の内容理解・要約・質問応答、クリップの編集、生成技術を使った動画のリメイクを主な機能として説明しています。Light Modeでは自然言語による編集指示、プレビュー、書き出し、動画検索、文字起こしやナレーションを案内しています。これらはREADME記載の機能説明であり、独立した実機評価ではありま",
+      "purposes": [
+        "agent-framework",
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Mediary Scout（巡影）",
       "genre": "agent-framework",
       "url": "https://github.com/fancydirty/mediary-scout",
@@ -57351,6 +57489,41 @@
       "purposes": [
         "agent-framework",
         "coding-agent"
+      ]
+    },
+    {
+      "name": "firecracker-go-sdk",
+      "genre": "agent-framework",
+      "url": "https://github.com/firecracker-microvm/firecracker-go-sdk",
+      "repo": "firecracker-microvm/firecracker-go-sdk",
+      "license": "Apache-2.0",
+      "stars": 680,
+      "language": "Go",
+      "created": "2018-11-10",
+      "updated": "2026-11-10",
+      "forks": 170,
+      "open_issues": 53,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 1340,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、2026年11月10日以降は非保守で、firecracker-containerdの終了に伴いSDKも非推奨となっている。投稿にあるBedrock AgentCore、Lambda MicroVMs、Firecrackerの性能値との関係は、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138287744514490416"
+      ],
+      "fetched_at": "2026-12-31T09:33:34.416945+00:00",
+      "path": "entries/agent-framework/firecracker-microvm-firecracker-go-sdk.md",
+      "summary": "READMEでは、Firecracker APIのOpenAPI生成クライアントを抽象化し、GoプログラムからFirecracker VMを操作するライブラリと説明されている。README記載のCNI例では、CNI設定を使ったネットワークインターフェースをVMに接続し、起動後にSDKのStaticConfigurati",
+      "purposes": [
+        "agent-framework",
+        "development"
       ]
     },
     {
@@ -67642,6 +67815,40 @@
       ]
     },
     {
+      "name": "Rupert",
+      "genre": "agent-framework",
+      "url": "https://github.com/inspectorSlap/Rupert",
+      "repo": "inspectorSlap/Rupert",
+      "license": "Apache-2.0",
+      "stars": 17,
+      "language": "TypeScript",
+      "created": "2026-12-27",
+      "updated": "2026-12-30",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 67,
+      "size_kb": 48473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による利用事例や効果の説明は独立検証されていない。デモではエージェント、データベース、メッセージ連携は動作するが、回答はスクリプトで生成され、モデルは接続されない。実際のモデル応答には利用者自身のキーが必要。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138480841609376079"
+      ],
+      "fetched_at": "2026-12-31T09:35:54.726139+00:00",
+      "path": "entries/agent-framework/inspectorslap-rupert.md",
+      "summary": "個人用のAIエージェント群を構築するオープンソースの枠組み。READMEでは、Life（信号の監視や調査）、PM（メールや記録からのチケット化、返信下書き）、Home（買い物計画など）、Otto（子どもの予定や活動）、Exchange（エージェント間の接続とメッセージ振り分け）を同梱エージェントとして紹介している。各エ",
+      "purposes": [
+        "agent-framework"
+      ]
+    },
+    {
       "name": "Angelo",
       "genre": "agent-framework",
       "url": "https://github.com/call-me-sensei-app/angelo",
@@ -68701,6 +68908,40 @@
       "purposes": [
         "agent-framework",
         "web-ui"
+      ]
+    },
+    {
+      "name": "Helpovi",
+      "genre": "agent-framework",
+      "url": "https://github.com/helpovi/helpovi",
+      "repo": "helpovi/helpovi",
+      "license": "unknown",
+      "stars": 10,
+      "language": "TypeScript",
+      "created": "2026-12-27",
+      "updated": "2026-12-31",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 65257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付本文は「Every Bot has a limit」節の途中で終わっているため、依存関係、実行条件、導入手順の詳細は確認できない。ライセンスはREADMEバッジにPolyForm Noncommercial 1.0.0とある一方、取得済みGitHubメタデータではunknown。LICENSE本文を照合できていないため、利用条件の詳細は未確認。READMEにある機能説明は開発元の記載であり、独立した動作確認ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138480841609376079"
+      ],
+      "fetched_at": "2026-12-31T09:35:44.443955+00:00",
+      "path": "entries/agent-framework/helpovi-helpovi.md",
+      "summary": "READMEによると、Botごとのチャット、ファイル共有、途中での指示変更、Botの作成と編集可能な記憶、複数Botによるグループ会話や最大10分割の計画、別Botによる最大3回のレビュー、共有タスクボード、目標・意思決定の記録、Gmailメールを起点にするルーチンを備える。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -73855,6 +74096,29 @@
       ]
     },
     {
+      "name": "3Dポーズ人形を使った作画・モデル動作の参考資料づくり",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138443779577413885",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138443779577413885"
+      ],
+      "fetched_at": "2026-12-31T09:12:20.410758+00:00",
+      "path": "articles/2026-12-31-tetumemo-3d-d49ca58e7bd82c2e.md",
+      "purposes": [
+        "3d-motion",
+        "graphics"
+      ]
+    },
+    {
       "name": "3Dモデルの見え方をシェーダと照明で比較する",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2137919134226903135",
@@ -76421,6 +76685,27 @@
       ]
     },
     {
+      "name": "AIが壊す学歴社会　「スキルファースト」への脱皮、世界に続け",
+      "genre": "article",
+      "url": "https://www.nikkei.com/article/DGXZQOUD171UN0X11C26A2000000/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は将来推計であり、確定した雇用変化ではない。経済産業省資料では十分な国内投資・産業構造転換を前提に、職種・学歴別のミスマッチが可能性として示されている。投稿者の「事務系ワークフローはAIでskills化しやすい」という見解は、当該推計資料が直接検証したものではない。日経本文は取得できず、記事名と公開日は日経公式一覧で確認した。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138077664535826616"
+      ],
+      "fetched_at": "2026-12-31T09:06:51.015280+00:00",
+      "path": "articles/2026-12-29-author-ai-1bc102117b54ee5b.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html",
@@ -77113,6 +77398,29 @@
       "path": "articles/2026-11-26-yiyedinghuo-ai-mt5.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "AIによるゲーム素材の3D化と原版実行環境を保つリメイク案",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138506432459030529",
+      "author": "Jackmudr",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138506432459030529"
+      ],
+      "fetched_at": "2026-12-31T09:20:41.524981+00:00",
+      "path": "articles/2026-12-31-jackmudr-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "agent"
       ]
     },
     {
@@ -78237,6 +78545,28 @@
       "purposes": [
         "agent",
         "mcp-server"
+      ]
+    },
+    {
+      "name": "AIエージェント向けサンドボックスの分離方式と運用上の検討点",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138287744514490416",
+      "author": "stretchcloud",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138287744514490416"
+      ],
+      "fetched_at": "2026-12-31T09:27:50.803879+00:00",
+      "path": "articles/2026-12-30-stretchcloud-ai-4181daefb6ca3117.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -81337,6 +81667,28 @@
       ]
     },
     {
+      "name": "ARゲームModで実現する等身大キャラクターとの空間共有",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138539546321223731",
+      "author": "Jackmudr",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138539546321223731"
+      ],
+      "fetched_at": "2026-12-31T09:19:11.020332+00:00",
+      "path": "articles/2026-12-31-jackmudr-ar-mod.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ASCS Cloud Free tier guide",
       "genre": "article",
       "url": "https://cloud.ascsonoway.com/docs/free-tier/",
@@ -84120,6 +84472,28 @@
       ]
     },
     {
+      "name": "Antigravityのログイン不調に対するプロキシ設定の確認",
+      "genre": "article",
+      "url": "https://x.com/jarvis11x/status/2125907485722599798",
+      "author": "jarvis11x",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/jarvis11x/status/2125907485722599798"
+      ],
+      "fetched_at": "2026-12-31T09:29:12.415450+00:00",
+      "path": "articles/2026-11-26-jarvis11x-antigravity.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Antigravityの場面別スラッシュコマンドまとめ",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119007018048704541",
@@ -84912,6 +85286,52 @@
       ]
     },
     {
+      "name": "AstrBotでチャットアプリをAIアシスタントの入口にする活用案",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2125978386803876277",
+      "author": "awe0_io",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/awe0_io/status/2125978386803876277"
+      ],
+      "fetched_at": "2026-12-31T09:27:28.128443+00:00",
+      "path": "articles/2026-11-26-awe0_io-astrbot-ai.md",
+      "purposes": [
+        "assistant",
+        "agent",
+        "automation"
+      ]
+    },
+    {
+      "name": "Astraで三線の物理モデル音源を試作する",
+      "genre": "article",
+      "url": "https://x.com/Awed_Urshy/status/2138518911054438518",
+      "author": "Awed_Urshy",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2138518911054438518"
+      ],
+      "fetched_at": "2026-12-31T09:19:41.827170+00:00",
+      "path": "articles/2026-12-31-awed_urshy-astra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Astraによる3Dキャラクター初版制作の解説動画",
       "genre": "article",
       "url": "https://x.com/manaimovie/status/2132791365281120381/video/1",
@@ -85298,6 +85718,28 @@
       ],
       "fetched_at": "2026-12-29T14:53:25.350566+00:00",
       "path": "articles/2026-11-23-0xgky-avplay.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AvPlay：複数の映像リソースを統合するクロスプラットフォーム播放器",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2125898356958298427",
+      "author": "shenxiankk",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/shenxiankk/status/2125898356958298427"
+      ],
+      "fetched_at": "2026-12-31T09:26:51.713764+00:00",
+      "path": "articles/2026-11-26-shenxiankk-avplay.md",
       "purposes": [
         "unclassified"
       ]
@@ -88389,6 +88831,28 @@
       "path": "articles/2024-11-27-author-cat4d-create-anything-in-4d-with-multi-view-video-diffusion-models.md",
       "purposes": [
         "model-design",
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "CC0配布と紹介されたプロシージャル3D素体の活用検討",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138443815677841581",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138443815677841581"
+      ],
+      "fetched_at": "2026-12-31T09:11:22.933378+00:00",
+      "path": "articles/2026-12-31-tetumemo-cc0-3d.md",
+      "purposes": [
         "3d-motion"
       ]
     },
@@ -94457,6 +94921,27 @@
       ],
       "fetched_at": "2026-12-28T20:18:12.257374+00:00",
       "path": "articles/2026-11-25-author-comfyui.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
+      "name": "ComfyUIで持ち込み音声に合わせた口パク動画を作る手順",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2125551353384648726",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "30秒音声、英語、吹き替え、同期や処理時間などの対応・性能は記事中の著者の説明およびテスト報告で、独立確認はしていない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2125908172309164499"
+      ],
+      "fetched_at": "2026-12-31T09:30:27.705918+00:00",
+      "path": "articles/2026-11-25-author-comfyui-557a313ee1581ca6.md",
       "purposes": [
         "video-gen"
       ]
@@ -109253,6 +109738,27 @@
       ]
     },
     {
+      "name": "Hugging FaceのLocal LLM LeaderboardはNVIDIA中心：Apple Siliconと8-bit評価をめぐる議論",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxfaq2/hfs_local_llm_leaderboard_is_staying_nvidiaonly/",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Apple Siliconのベンチマーク予定や8-bit行の追加停止は、投稿者が引用した運営側の返信として記載されている。独立した公式告知との照合は未確認。4-bit量子化による日常利用上の品質低下などは投稿者の主張であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138480841609376079"
+      ],
+      "fetched_at": "2026-12-31T09:34:07.510051+00:00",
+      "path": "articles/2026-12-30-author-hugging-face-local-llm-leaderboard-nvidia-apple-silicon-8-bit.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "Hugging Face上のQwen4無検閲版コピーのダウンロード集計とカウンターの注意点",
       "genre": "article",
       "url": "https://maccus.fr/en/qwen4-uncensored-downloads/",
@@ -119323,6 +119829,30 @@
       ]
     },
     {
+      "name": "MiniMindで小型言語モデルの学習工程を学ぶ",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2125901404862632121",
+      "author": "NFT_Chen",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125901404862632121"
+      ],
+      "fetched_at": "2026-12-31T09:31:38.908706+00:00",
+      "path": "articles/2026-11-26-nft_chen-minimind.md",
+      "purposes": [
+        "training",
+        "language",
+        "agent"
+      ]
+    },
+    {
       "name": "MiniSkydive: リアルタイムPC操作エージェントの技術報告",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.35593",
@@ -122203,6 +122733,28 @@
         "agent",
         "eval",
         "hardware"
+      ]
+    },
+    {
+      "name": "Nemotron Post-Trainingデータセット一覧を調べるための案内",
+      "genre": "article",
+      "url": "https://x.com/ai_hakase_/status/2138429187652296884",
+      "author": "ai_hakase_",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2138429187652296884"
+      ],
+      "fetched_at": "2026-12-31T09:26:25.236583+00:00",
+      "path": "articles/2026-12-31-ai_hakase-nemotron-post-training.md",
+      "purposes": [
+        "training"
       ]
     },
     {
@@ -149570,6 +150122,28 @@
       ]
     },
     {
+      "name": "ゲームの操作感を単一パラメーターの変更で比較する方法",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138485298346487891",
+      "author": "BeyondTheBoxCN",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:13:13.708294+00:00",
+      "path": "articles/2026-12-31-beyondtheboxcn-3b302948.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "ゲームの開始地点や仲間を変更し、BPSパッチとして配布する",
       "genre": "article",
       "url": "https://x.com/dextune/status/2138198407508291635",
@@ -150485,6 +151059,28 @@
       ]
     },
     {
+      "name": "スポーツ動作データを3Dモデルの動作確認に活用する視点",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138277741837574177",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138277741837574177"
+      ],
+      "fetched_at": "2026-12-31T09:32:07.137311+00:00",
+      "path": "articles/2026-12-30-tetumemo-3d-69d214093c3b0016.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "スマホからAIの使用制限・トークン量・コストを確認する活用案",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138455154974478412",
@@ -150527,6 +151123,28 @@
       "purposes": [
         "business",
         "video-gen"
+      ]
+    },
+    {
+      "name": "スマホのチャットからMac上のコードテストを実行する構成",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138455143020704238",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138455143020704238"
+      ],
+      "fetched_at": "2026-12-31T09:10:12.938130+00:00",
+      "path": "articles/2026-12-31-tetumemo-mac.md",
+      "purposes": [
+        "development"
       ]
     },
     {
@@ -158329,6 +158947,28 @@
       ]
     },
     {
+      "name": "将来の人材需給を踏まえたスキル形成の考え方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138077664535826616",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138077664535826616"
+      ],
+      "fetched_at": "2026-12-31T09:08:03.770993+00:00",
+      "path": "articles/2026-12-30-tetumemo-bf249103.md",
+      "purposes": [
+        "robotics"
+      ]
+    },
+    {
       "name": "小容量モデルによるオフライン音声生成の性能主張",
       "genre": "article",
       "url": "https://x.com/crazyMLguy/status/2138045599195037964",
@@ -158979,6 +159619,50 @@
       ]
     },
     {
+      "name": "悩みに合うAI活用記事やSkillsを探す無料ナビの案内",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138277801791021076",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138277801791021076"
+      ],
+      "fetched_at": "2026-12-31T09:30:06.440667+00:00",
+      "path": "articles/2026-12-30-tetumemo-ai-skills.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "悩みに合う記事やSkillsを探すAI活用ナビの紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138436302349676783",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138436302349676783"
+      ],
+      "fetched_at": "2026-12-31T09:12:53.124480+00:00",
+      "path": "articles/2026-12-31-tetumemo-skills-ai-fb9cdf0c0734fecb.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "悩みに合う記事やSkillsを探すAI活用ナビの配布案内",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138458950463013254",
@@ -159003,6 +159687,28 @@
     {
       "name": "悩みに合う記事やSkillsを探す「AI活用ナビ」",
       "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138281560709513429",
+      "author": "tetumemo",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138281560709513429"
+      ],
+      "fetched_at": "2026-12-31T09:29:29.928234+00:00",
+      "path": "articles/2026-12-30-tetumemo-skills-ai-05f56d99b68284b2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "悩みに合う記事やSkillsを探す「AI活用ナビ」",
+      "genre": "article",
       "url": "https://x.com/tetumemo/status/2138138090996978154",
       "author": "tetumemo",
       "published": "2026-12-30",
@@ -159018,6 +159724,28 @@
       ],
       "fetched_at": "2026-12-30T08:04:52.309715+00:00",
       "path": "articles/2026-12-30-tetumemo-skills-ai-ed6740f7a061ba12.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "悩みに合う記事やSkillsを探す「AI活用ナビ」",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138432532677099977",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138432532677099977"
+      ],
+      "fetched_at": "2026-12-31T09:19:46.428493+00:00",
+      "path": "articles/2026-12-31-tetumemo-skills-ai-d9841fca795488eb.md",
       "purposes": [
         "unclassified"
       ]
@@ -161841,6 +162569,28 @@
       ]
     },
     {
+      "name": "照射範囲だけ時間が進むゲーム物理の構想と実装案",
+      "genre": "article",
+      "url": "https://x.com/Jackmudr/status/2138557738422858200",
+      "author": "Jackmudr",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/Jackmudr/status/2138557738422858200"
+      ],
+      "fetched_at": "2026-12-31T09:18:42.354001+00:00",
+      "path": "articles/2026-12-31-jackmudr-00f09287.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "物から人の動機や嘘を読み取る本の紹介",
       "genre": "article",
       "url": "https://x.com/ruyi3699/status/2138251505475911720",
@@ -162080,6 +162830,28 @@
       ]
     },
     {
+      "name": "生成AIによる読切漫画の一貫制作と自動査読の活用",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138469950889288135",
+      "author": "FURUYAN123456",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138469950889288135"
+      ],
+      "fetched_at": "2026-12-31T09:08:11.934638+00:00",
+      "path": "articles/2026-12-31-furuyan123456-ai-78a8e32937a926ef.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "生成AIのデータ保持方針を調達・安全審査で確認する観点",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2138383626089746872",
@@ -162168,6 +162940,28 @@
       ]
     },
     {
+      "name": "生成AIイラストをLINEスタンプ由来のキャラクターグッズに展開する例",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138448155104452720",
+      "author": "FURUYAN123456",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138448155104452720"
+      ],
+      "fetched_at": "2026-12-31T09:11:36.424835+00:00",
+      "path": "articles/2026-12-31-furuyan123456-ai-line.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "生成AI・CAE向け高性能ワークステーションの構成検討",
       "genre": "article",
       "url": "https://x.com/applied_HPC_AI/status/2138530609647468771",
@@ -162234,6 +163028,31 @@
       "purposes": [
         "documents",
         "graphics"
+      ]
+    },
+    {
+      "name": "生成AI活用事例10件：回路設計、ローカル推論、個人AIチーム、知識マップなど",
+      "genre": "article",
+      "url": "https://x.com/twryunosuke/status/2138480841609376079",
+      "author": "twryunosuke",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138480841609376079"
+      ],
+      "fetched_at": "2026-12-31T09:33:12.512985+00:00",
+      "path": "articles/2026-12-31-twryunosuke-ai-10-ai.md",
+      "purposes": [
+        "model-serving",
+        "hardware",
+        "agent",
+        "writing"
       ]
     },
     {
@@ -164123,6 +164942,28 @@
       ]
     },
     {
+      "name": "筋肉と物理計算で歩行・走行を生成するブラウザ内3D表現",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138458878518132816",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/tetumemo/status/2138458878518132816"
+      ],
+      "fetched_at": "2026-12-31T09:09:14.230792+00:00",
+      "path": "articles/2026-12-31-tetumemo-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "米哈游通用游戏AI「Gamer」の研究紹介",
       "genre": "article",
       "url": "https://www.ithome.com/1/028/503.htm",
@@ -164457,6 +165298,28 @@
       "path": "articles/2026-12-30-cutetoxicguy-360.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "絵画の制作過程を記録し、作品の来歴を説明するヒント",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138179379431899141",
+      "author": "FURUYAN123456",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138179379431899141"
+      ],
+      "fetched_at": "2026-12-31T09:26:01.766019+00:00",
+      "path": "articles/2026-12-30-furuyan123456-76bac01d.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -371006,6 +371869,42 @@
       ]
     },
     {
+      "name": "LibreYOLO",
+      "genre": "other",
+      "url": "https://github.com/LibreYOLO/libreyolo",
+      "repo": "LibreYOLO/libreyolo",
+      "license": "MIT",
+      "stars": 1205,
+      "language": "Python",
+      "created": "2025-11-27",
+      "updated": "2026-12-28",
+      "forks": 88,
+      "open_issues": 31,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 33640,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿 excerpt は「GitHub（LibreYOLO26 / Apache 2.0）」と述べていますが、対象リポジトリのREADMEはLibreYOLOをMIT licensedと記載しています。READMEの記載はリポジトリ全体についてで、投稿が指す個別素材の条件までは確定しません。 投稿はLibreYOLO26素材をApache 2.0と説明していますが、公式READMEはLibreYOLOをMIT licensedと記載しています。READMEだけでは投稿が指す個別素材のライセンスを確定できません。READMEにOSやハードウェア要件の明記はありません。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138267029929132537"
+      ],
+      "fetched_at": "2026-12-31T09:35:55.110895+00:00",
+      "path": "entries/other/libreyolo-libreyolo.md",
+      "summary": "公式READMEは、LibreYOLOをコンピュータービジョンモデルの学習・推論・エクスポート用ライブラリと説明しています。対応タスクとして検出、セグメンテーション、分類、姿勢推定、指向性ボックスなどを列挙。推論入力には画像、ウェブカメラ、RTSP、動画、ディレクトリ、YouTube URL、画面キャプチャを挙げていま",
+      "purposes": [
+        "training",
+        "vision",
+        "development"
+      ]
+    },
+    {
       "name": "PicoGK",
       "genre": "other",
       "url": "https://github.com/leap71/PicoGK",
@@ -387448,6 +388347,40 @@
       ]
     },
     {
+      "name": "LibreYOLO26",
+      "genre": "other",
+      "url": "https://github.com/LibreYOLO/libreyolo26",
+      "repo": "LibreYOLO/libreyolo26",
+      "license": "Apache-2.0",
+      "stars": 320,
+      "language": "Python",
+      "created": "2026-12-26",
+      "updated": "2026-12-28",
+      "forks": 19,
+      "open_issues": 5,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 5196,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138267029929132537"
+      ],
+      "fetched_at": "2026-12-31T09:32:04.612040+00:00",
+      "path": "entries/other/libreyolo-libreyolo26.md",
+      "summary": "検出、セグメンテーション、姿勢推定、回転物体検出、分類をサポートするYOLOモデル群。各タスクにn/s/m/l/xlの5サイズがある。",
+      "purposes": [
+        "vision"
+      ]
+    },
+    {
       "name": "BiliFlow（bilibili-downloader）",
       "genre": "other",
       "url": "https://github.com/itsVicOC/bilibili-downloader",
@@ -391719,6 +392652,40 @@
       "purposes": [
         "animation",
         "network"
+      ]
+    },
+    {
+      "name": "Petalwake",
+      "genre": "other",
+      "url": "https://github.com/jjcm/petalwake",
+      "repo": "jjcm/petalwake",
+      "license": "MIT",
+      "stars": 217,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-12",
+      "forks": 48,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 135905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:16:56.019531+00:00",
+      "path": "entries/other/jjcm-petalwake.md",
+      "summary": "花畑や海岸、町並みを低空飛行するブラウザーゲーム。READMEでは、Blenderを使って町の建物を作る工程も説明している。建物ごとのPythonスクリプトで小規模な部品キットを使い、道路に沿った配置、地形の調整、LOD付きチャンクへの梱包などを行う構成。",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -400941,6 +401908,43 @@
       ]
     },
     {
+      "name": "电光四驱 · VOLT 4WD",
+      "genre": "other",
+      "url": "https://github.com/Xzhisan/volt-4wd",
+      "repo": "Xzhisan/volt-4wd",
+      "stars": 51,
+      "forks": 23,
+      "open_issues": 3,
+      "size_kb": 19013,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:14:01.330345+00:00",
+      "path": "entries/other/xzhisan-volt-4wd.md",
+      "summary": "ブラウザーで遊べる3Dアーケードレーシングゲーム。READMEによると、40台、9コース、32のショートカットがあり、ドリフト競走、アイテム戦、タイムアタックを収録。車や塗装、コース、演出、描画、操作、音響などのソースファイルも案内されている。",
+      "purposes": [
+        "tts-audio",
+        "3d-motion",
+        "productivity",
+        "graphics"
+      ]
+    },
+    {
       "name": "KOMOREBI",
       "genre": "other",
       "url": "https://github.com/Leonxlnx/komorebi",
@@ -401144,6 +402148,40 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "Salmon Run",
+      "genre": "other",
+      "url": "https://github.com/petergpt/salmon-run",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる motion.js の値（4.72,11.23から1.5,3）への変更と、ゲーム挙動への効果は添付READMEに記載がなく未確認。",
+      "repo": "petergpt/salmon-run",
+      "stars": 49,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 37288,
+      "language": "JavaScript",
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:14:21.833156+00:00",
+      "path": "entries/other/petergpt-salmon-run.md",
+      "summary": "READMEによると、ブラウザーで遊べるゲーム。ドラッグまたはWASDで操縦し、Shiftでスプリント、Eで潜水、Spaceで跳躍する。Quality設定ではAuto、Smooth、Fullを選べる。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -405038,6 +406076,38 @@
       ]
     },
     {
+      "name": "Spider Simulator",
+      "genre": "other",
+      "url": "https://github.com/marginsystems/spider-simulator",
+      "repo": "marginsystems/spider-simulator",
+      "license": "MIT",
+      "stars": 22,
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-30",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 223290,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:15:58.959883+00:00",
+      "path": "entries/other/marginsystems-spider-simulator.md",
+      "summary": "Three.jsとWebGL 2を使った三人称ブラウザーゲーム。READMEによると、クモのジャンプ、歩行、糸、目は公開研究に基づいて実装されている。キッチン内を探索し、ハエを捕まえたり、他プレイヤーと遊んだりできる。タッチ操作にも対応するとREADMEに記載されている。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Zenith Creator DS",
       "genre": "other",
       "url": "https://github.com/SpiritCursed/Zenith-Creator-DS",
@@ -406037,6 +407107,41 @@
       "summary": "ブラウザー上で城のパーツを配置・削除・移動し、サイズや高さを調整できます。壁、塔、門、橋、窓、建物、控え壁、階段、バルコニー、ドック、地形などを編集でき、同じ城で40種類のスタイルを切り替えられます。クリック前に配置結果をプレビューし、クリックすると確定します。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "DUSTLINE",
+      "genre": "other",
+      "url": "https://github.com/will-decker/dustline",
+      "repo": "will-decker/dustline",
+      "license": "MIT",
+      "stars": 16,
+      "language": "TypeScript",
+      "created": "2026-12-18",
+      "updated": "2026-12-20",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 26313,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる course.ts の GRAVITY 変更（1.62から9.81）と滞空時間の変化は、添付READMEでは確認できていない。投稿記載のゲームプレイ効果は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:13:40.037344+00:00",
+      "path": "entries/other/will-decker-dustline.md",
+      "summary": "Three.jsとRapier 3D physics WASMを含む月面車ゲーム。Chase、Quick run、AI Duelのソロモードをブラウザーまたは単体HTMLでプレイできる。READMEは、地面を離れると照準は安定する一方で操舵できなくなると説明している。",
+      "purposes": [
+        "3d-motion",
+        "web-ui"
       ]
     },
     {
@@ -407077,6 +408182,38 @@
       "summary": "動画から学習した潜在表現を使い、過去の観測と行動をもとに未来を予測する世界モデルのコードと学習レシピを提供する。READMEではWaymoの予測、RECONの計画、ロボットデータで学習したDPC-WAMを扱い、チェックポイントの取得とPythonでのモデル読み込み例も掲載している。性能の比較値はREADMEに記載された",
       "purposes": [
         "robotics"
+      ]
+    },
+    {
+      "name": "High Rinse",
+      "genre": "other",
+      "url": "https://github.com/vkhrystych/highrinse",
+      "repo": "vkhrystych/highrinse",
+      "license": "MIT",
+      "stars": 13,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 750,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:14:11.146493+00:00",
+      "path": "entries/other/vkhrystych-highrinse.md",
+      "summary": "ブラウザーで遊ぶ三人称視点ゲーム。ロープを屋上に結び、建物の外壁を一列ずつ洗浄・高圧洗浄・塗装する。READMEでは、現時点の作業として建物の39枚の窓とホテル壁面の高さ60 mのキリンを挙げている。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -412174,6 +413311,40 @@
       ]
     },
     {
+      "name": "MERIDIAN LINE",
+      "genre": "other",
+      "url": "https://github.com/bop-del/meridian-line",
+      "repo": "bop-del/meridian-line",
+      "license": "MIT",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-09-29",
+      "updated": "2026-10-01",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が紹介する16作品一覧と数値変更例は、対象リポジトリのREADMEから確認できない。README本文が途中で切れているため、末尾に続く仕様は未確認。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:15:00.293006+00:00",
+      "path": "entries/other/bop-del-meridian-line.md",
+      "summary": "READMEでは、three.js (r170) と Vite で作られたブラウザ向けのレール式3D宇宙シューティングゲームと説明されている。3つのレベル、各レベルの複数段階ボス戦、ロックオン攻撃、パルス爆弾、回避ロール、ブースト・ブレーキ、3段階の難易度、ゲームパッド操作、横向きスマートフォン操作を記載。形状・テクス",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Mixtape",
       "genre": "other",
       "url": "https://github.com/iSweat-exe/mixtape",
@@ -412308,6 +413479,38 @@
       "fetched_at": "2026-12-29T03:49:13.581072+00:00",
       "path": "entries/other/predragmilovanovic-relight.md",
       "summary": "1枚の写真から深度を推定して、ブラウザー上で光源を動かし、推定した奥行きに沿った陰影や光の変化を表示する。写真、サンプル画像、Webカメラ画像を利用できる。平面表示、深度・法線表示、視差±13°のレイヤー状3D表示に対応するとREADMEに記載。",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "Saltline",
+      "genre": "other",
+      "url": "https://github.com/mrigankad/saltline",
+      "repo": "mrigankad/saltline",
+      "license": "MIT",
+      "stars": 2,
+      "language": "HTML",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 9125,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:14:42.310783+00:00",
+      "path": "entries/other/mrigankad-saltline.md",
+      "summary": "公式READMEでは、three.js製のセルシェーディング・レースゲームとして紹介されている。クイックレース、3レースのIsland Cup、タイムトライアルがあり、4台の車と3コースを収録。コースの設定例と、コースや車の追加方法を案内する資料もある。",
       "purposes": [
         "3d-motion"
       ]
@@ -412625,6 +413828,40 @@
       ]
     },
     {
+      "name": "Azure Air Club",
+      "genre": "other",
+      "url": "https://github.com/nuntz/planes-game",
+      "repo": "nuntz/planes-game",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8530,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で紹介された16作品や、course.ts の GRAVITY 変更例とこのリポジトリの関連は確認できていない。READMEに記載された実行手順・機能は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:16:09.129445+00:00",
+      "path": "entries/other/nuntz-planes-game.md",
+      "summary": "READMEによると、9つの島・諸島を飛ぶ1人用アーケード飛行ゲーム。飛行、滑走路訪問、他機への接近で機体を集める。飛行学校、フリーフライト、チャレンジ、配達などのモードが記載されている。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Centurion",
       "genre": "other",
       "url": "https://github.com/RobertoDure/centurion",
@@ -412867,6 +414104,40 @@
       ]
     },
     {
+      "name": "Lowtrace",
+      "genre": "other",
+      "url": "https://github.com/ammosu/lowtrace",
+      "repo": "ammosu/lowtrace",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 67212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、ゲーム・ツール・テスト・README・開発記録は2026年12月20日にGPT-6.3 Astraが生成し、その後タッチ端末向け描画設定に変更が加えられた。README記載の測定値は変更前のもの。ゲームの実機動作や説明された操作の再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:16:09.213726+00:00",
+      "path": "entries/other/ammosu-lowtrace.md",
+      "summary": "架空の山岳地帯をウィングスーツで飛び、地形や指定ルート上の特徴物を通過して得点するブラウザーゲーム。READMEにはFlight schoolの練習、複数ルート、操作方法、着地手順が記載されている。ゲーム内の数値や操作説明はゲームについてのもので、実際のウィングスーツ飛行を教えるものではない。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Mario-GPT",
       "genre": "other",
       "url": "https://github.com/logitsml/mario-gpt",
@@ -413001,6 +414272,41 @@
       "summary": "競技プログラミングを含むコード学習ノートを公開している。GitHubの一覧では「Competative programming」ディレクトリを確認できる。",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "Night Shift",
+      "genre": "other",
+      "url": "https://github.com/crepzieee/night-shift",
+      "repo": "crepzieee/night-shift",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 8039,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、npm run buildがゲーム追加前のウェブサイトをdist/index.htmlに書き込み、現在のゲームを削除すると説明されている。ビルド前に現行ファイルを退避する必要がある。",
+      "type": "repo",
+      "added": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138485298346487891"
+      ],
+      "fetched_at": "2026-12-31T09:16:54.721788+00:00",
+      "path": "entries/other/crepzieee-night-shift.md",
+      "summary": "Three.js製のインタラクティブな3Dウェブサイト。スクロール連動の導入シーン、灯台の部屋、天体望遠鏡・ラジオ・ログブック・信号灯などを含む。ゲームにはオープンワールドの航海モードと灯台防衛モードがある。島・船・サメ・小道具はBlenderのPythonスクリプトでモデリングし、コンパクトな頂点データとしてページに",
+      "purposes": [
+        "3d-motion",
+        "web-ui"
       ]
     },
     {
