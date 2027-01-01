@@ -1,5 +1,5 @@
 {
-  "count": 18308,
+  "count": 18350,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5406,6 +5406,42 @@
       ]
     },
     {
+      "name": "DECA: Detailed Expression Capture and Animation",
+      "genre": "3d-motion",
+      "url": "https://github.com/yfeng95/DECA",
+      "repo": "yfeng95/DECA",
+      "license": "unknown",
+      "stars": 2569,
+      "language": "Python",
+      "created": "2020-04-08",
+      "updated": "2023-07-23",
+      "forks": 497,
+      "open_issues": 167,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23507,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードとモデルは非商用の科学研究目的に限定されるとREADMEに記載。具体的な条件はLICENSEで確認が必要。README記載の機能・精度評価は作者の説明であり、独立検証は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:49:01.023949+00:00",
+      "path": "entries/3d-motion/yfeng95-deca.md",
+      "summary": "単一の入力画像から頭部姿勢、形状、詳細な顔形状、照明情報を再構成し、得られた3D頭部モデルをアニメーションできます。READMEには、別画像から表情を転送するデモと、しわ変形を伴うアニメーション機能が記載されています。OBJ出力では入力画像から抽出したテクスチャを含められます。機能・品質の説明は作者による記載です。",
+      "purposes": [
+        "3d-motion",
+        "animation",
+        "assets"
+      ]
+    },
+    {
       "name": "Sverchok",
       "genre": "3d-motion",
       "url": "https://github.com/nortikin/sverchok",
@@ -8950,6 +8986,41 @@
       ]
     },
     {
+      "name": "HaMeR: Hand Mesh Recovery",
+      "genre": "3d-motion",
+      "url": "https://github.com/geopavlakos/hamer",
+      "repo": "geopavlakos/hamer",
+      "license": "MIT",
+      "stars": 1252,
+      "language": "Python",
+      "created": "2023-12-08",
+      "updated": "2026-02-07",
+      "forks": 176,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4006,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではMANOの右手モデルを別途取得するためにMANOサイトへの登録が必要とされている。配布物の個別利用条件は同サイトで確認すること。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:49:08.213222+00:00",
+      "path": "entries/3d-motion/geopavlakos-hamer.md",
+      "summary": "画像から手の3D形状・姿勢を復元するHaMeRのコードリポジトリ。READMEは論文「Reconstructing Hands in 3D with Transformers」の実装として紹介し、デモでメッシュ保存を指定できると記載している。",
+      "purposes": [
+        "3d-motion",
+        "model-design"
+      ]
+    },
+    {
       "name": "SwissGL",
       "genre": "3d-motion",
       "url": "https://github.com/paradigms-of-intelligence/swissgl",
@@ -9019,6 +9090,41 @@
         "3d-motion",
         "training",
         "ops"
+      ]
+    },
+    {
+      "name": "ECON",
+      "genre": "3d-motion",
+      "url": "https://github.com/YuliangXiu/ECON",
+      "repo": "YuliangXiu/ECON",
+      "license": "unknown",
+      "stars": 1229,
+      "language": "Python",
+      "created": "2022-10-02",
+      "updated": "2024-09-17",
+      "forks": 115,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 232482,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上のライセンス表示を確認できず、利用条件は不明。投稿の「1枚の写真から衣服の折り目や体形を保った再構成」という表現の細部は、提供されたREADME記載だけでは個別に確認できない。READMEが示すBlenderアドオンは別リポジトリであり、この登録対象の配布物ではない。実用・再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:48:29.914094+00:00",
+      "path": "entries/3d-motion/yuliangxiu-econ.md",
+      "summary": "カラー画像から衣服を着た人体の高精細な3D再構成を行う研究プロジェクト。READMEは、ゆったりした衣服や難しいポーズへの対応、複数人再構成、SMPL-Xベースのアニメーションを説明している。",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -15870,6 +15976,41 @@
       ]
     },
     {
+      "name": "Gaussian Haircut",
+      "genre": "3d-motion",
+      "url": "https://github.com/eth-ait/GaussianHaircut",
+      "repo": "eth-ait/GaussianHaircut",
+      "license": "unknown",
+      "stars": 307,
+      "language": "Python",
+      "created": "2024-07-16",
+      "updated": "2025-01-16",
+      "forks": 26,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 161112,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のコードライセンスは、3D Gaussian Splatting由来部分がLICENSE_3DGS参照、その他がCC BY-NC-SA 4.0。配布物全体に単一のライセンスを適用できるとは確認できない。READMEは実行環境をCUDA 11.8でのみテストしたとしている。記載された手順の実用性・再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:48:25.519648+00:00",
+      "path": "entries/3d-motion/eth-ait-gaussianhaircut.md",
+      "summary": "公式READMEによると、単眼動画から髪をストランドに沿った3D Gaussianで再構成し、Blenderを使って最終可視化する。",
+      "purposes": [
+        "3d-motion",
+        "data"
+      ]
+    },
+    {
       "name": "TRELLIS.3",
       "genre": "3d-motion",
       "url": "https://github.com/microsoft/TRELLIS.3",
@@ -19097,6 +19238,41 @@
       ]
     },
     {
+      "name": "KeeMap Blender Rig Retargeting Addon",
+      "genre": "3d-motion",
+      "url": "https://github.com/nkeeline/Keemap-Blender-Rig-ReTargeting-Addon",
+      "repo": "nkeeline/Keemap-Blender-Rig-ReTargeting-Addon",
+      "license": "GPL-3.0",
+      "stars": 159,
+      "language": "Python",
+      "created": "2020-10-11",
+      "updated": "2023-02-27",
+      "forks": 28,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8365,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはBlender 3.3.1でテスト済みとしています。より新しいBlender版での互換性は不明です。映画制作パイプラインでの利用実績や対応リグの範囲は作者の記述で、独立確認されていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:49:39.122746+00:00",
+      "path": "entries/3d-motion/nkeeline-keemap-blender-rig-retargeting-addon.md",
+      "summary": "Blender内で、ソースリグのボーンから別のリグのボーンへ位置・回転・スケールを転送するアドオンです。ボーンごとに転送内容やオフセットを設定し、マッピングをファイルに保存・読み込みできます。フレーム範囲とキーフレーム間隔を指定してアニメーションを転送する手順もREADMEにあります。",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "LuaCAD",
       "genre": "3d-motion",
       "url": "https://github.com/ad-si/LuaCAD",
@@ -20646,6 +20822,42 @@
       "summary": "公式READMEによると、ソースメッシュのシェイプキーを1つ以上のターゲットメッシュへ転送できます。全キーを転送するほか、リストで選択したキーだけを転送できます。転送キーをソース側の値とドライバーで連動させる機能、変形のないキーの削除、転送後のキーのスムージングも説明されています。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Goblend Export Addon",
+      "genre": "3d-motion",
+      "url": "https://github.com/Togira123/Goblend-Export-Addon",
+      "repo": "Togira123/Goblend-Export-Addon",
+      "license": "GPL-3.0",
+      "stars": 126,
+      "language": "Python",
+      "created": "2026-02-22",
+      "updated": "2026-12-28",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 31,
+      "size_kb": 999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応するBlender/Godotのバージョン、依存関係、詳細な実行条件、ライセンスの利用条件が記載されていない。機能の実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bubblesoapfairy/status/2138846975852478585"
+      ],
+      "fetched_at": "2027-01-01T12:24:30.415086+00:00",
+      "path": "entries/3d-motion/togira123-goblend-export-addon.md",
+      "summary": "BlenderシーンをGodotへワンクリックで出力するBlender・Godotアドオン。READMEによると、必要に応じたマテリアルのテクスチャへの自動ベイク、ネストしたシーンの出力、素材などの出力設定、Blender内でのプリミティブまたは凸形状のコリジョン設定、基本的なBlenderシェーダーからGodotシェ",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
       ]
     },
     {
@@ -25536,6 +25748,43 @@
       "summary": "ブラウザー上で、3Dモデルから切り出した衣服を新しい体型に合わせたり、切り出した衣服を元に平面パネルから新しい衣服を作成して着せたりできる。布として設定した衣服はドレープし、ブーツやバックルなどSolidに設定した部品は形状を保つ。衣服の穴の補修、手動調整、衣服の書き出しにも対応するとREADMEに記載されている。機能",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Ashen · Studio City",
+      "genre": "3d-motion",
+      "url": "https://github.com/embwl0x/ashen-engine",
+      "repo": "embwl0x/ashen-engine",
+      "license": "Apache-2.0",
+      "stars": 43,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2027-01-01",
+      "forks": 11,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 146273,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:37:21.220613+00:00",
+      "path": "entries/3d-motion/embwl0x-ashen-engine.md",
+      "summary": "READMEでは、エージェントへの自然文指示からシーン構築、カメラ移動、音声追加、動画と編集可能なファイルの生成までを行うローカル実行型の映像制作エンジンと説明されている。コードで形状や街並みを作るほか、モデル・画像の取り込み、キャラクターの動き、複数ショット、音声合成などの項目が案内されている。Blender、God",
+      "purposes": [
+        "3d-motion",
+        "video-gen",
+        "tts-audio",
+        "agent"
       ]
     },
     {
@@ -83051,6 +83300,30 @@
       ]
     },
     {
+      "name": "AIで作るWebサイトのUIを整える5種類の参考資源",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2138344604013363283",
+      "author": "RealMarvelX",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138344604013363283"
+      ],
+      "fetched_at": "2027-01-01T12:32:08.725156+00:00",
+      "path": "articles/2026-12-30-realmarvelx-ai-web-ui-5.md",
+      "purposes": [
+        "web-ui",
+        "assets",
+        "graphics"
+      ]
+    },
+    {
       "name": "AIで作るブラウザー3Dゲームの画作りを改善する5つのレンダリング手法",
       "genre": "article",
       "url": "https://x.com/Jackmudr/status/2138069329254174878",
@@ -89022,6 +89295,30 @@
         "3d-motion",
         "game",
         "agent"
+      ]
+    },
+    {
+      "name": "AI支援のWeb制作でUIコンポーネント集を選び、既存デザインに合わせる",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2138295661669830948",
+      "author": "RealMarvelX",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138295661669830948"
+      ],
+      "fetched_at": "2027-01-01T12:33:03.828215+00:00",
+      "path": "articles/2026-12-30-realmarvelx-ai-web-ui.md",
+      "purposes": [
+        "web-ui",
+        "coding-agent",
+        "animation"
       ]
     },
     {
@@ -113290,6 +113587,27 @@
       ]
     },
     {
+      "name": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値は論文著者らの評価結果であり、独立した再現確認は未実施。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:26:50.715920+00:00",
+      "path": "articles/2026-12-29-author-dory2.0-4b-a-looped-language-model-that-teaches-itself.md",
+      "purposes": [
+        "language"
+      ]
+    },
+    {
       "name": "DotsでGPT-6.3 Astraが起動しない場合の短い応答テスト",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2133712422385168816",
@@ -134447,6 +134765,26 @@
       ]
     },
     {
+      "name": "Less Is More: Grounding Patient Simulators in Real Conversations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.47347",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:27:26.638383+00:00",
+      "path": "articles/2026-12-29-author-less-is-more-grounding-patient-simulators-in-real-conversations.md",
+      "purposes": [
+        "language",
+        "science"
+      ]
+    },
+    {
       "name": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.39602",
@@ -142534,6 +142872,29 @@
       "path": "articles/2026-12-30-disonyyds-muse-x.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "Museにツール・技能・開発支援を加える10種の公開プロジェクトの用途案",
+      "genre": "article",
+      "url": "https://x.com/Karloeb0/status/2138273923934609553",
+      "author": "Karloeb0",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Karloeb0/status/2138273923934609553"
+      ],
+      "fetched_at": "2027-01-01T12:34:59.906940+00:00",
+      "path": "articles/2026-12-30-karloeb0-muse-10.md",
+      "purposes": [
+        "development",
+        "mcp-server"
       ]
     },
     {
@@ -150923,6 +151284,28 @@
       ]
     },
     {
+      "name": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.48936",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GCRなどの数値は著者によるベンチマーク報告です。独立再現や実運用での効果は未確認で、論文もタスク固有のエージェント出力の意味的正しさを保証するものではありません。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:25:56.928136+00:00",
+      "path": "articles/2026-12-30-author-protoguard-safe-and-token-efficient-llm-agent-interaction-through-formal-protoco.md",
+      "purposes": [
+        "agent",
+        "language"
+      ]
+    },
+    {
       "name": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.39302",
@@ -153843,6 +154226,29 @@
       ],
       "fetched_at": "2026-12-31T13:07:07.031492+00:00",
       "path": "articles/2026-12-31-realmarvelx-react-android-flutter-ui.md",
+      "purposes": [
+        "web-ui",
+        "development"
+      ]
+    },
+    {
+      "name": "React写真ギャラリーの操作感を整えるUIライブラリ活用案",
+      "genre": "article",
+      "url": "https://x.com/naka_1717/status/2138198413577482692",
+      "author": "naka_1717",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/naka_1717/status/2138198413577482692"
+      ],
+      "fetched_at": "2027-01-01T12:43:12.929825+00:00",
+      "path": "articles/2026-12-30-naka_1717-react-ui.md",
       "purposes": [
         "web-ui",
         "development"
@@ -186126,6 +186532,30 @@
       ]
     },
     {
+      "name": "ロボット開発を段階的に学ぶためのOSS技術ロードマップ",
+      "genre": "article",
+      "url": "https://x.com/AKhomssi/status/2138411561031004464",
+      "author": "AKhomssi",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138411561031004464"
+      ],
+      "fetched_at": "2027-01-01T12:34:11.505368+00:00",
+      "path": "articles/2026-12-30-akhomssi-oss.md",
+      "purposes": [
+        "robotics",
+        "data",
+        "hardware"
+      ]
+    },
+    {
       "name": "ローカル LLM のセキュリティ設定と Ollama の待ち受け確認・LAN運用手順",
       "genre": "article",
       "url": "https://zenn.dev/exapolicy/articles/4adcf0bf86130e",
@@ -201802,6 +202232,29 @@
       ]
     },
     {
+      "name": "無料・オープンソースツールを組み合わせたゲーム制作工程の検討",
+      "genre": "article",
+      "url": "https://x.com/bubblesoapfairy/status/2138846975852478585",
+      "author": "bubblesoapfairy",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bubblesoapfairy/status/2138846975852478585"
+      ],
+      "fetched_at": "2027-01-01T12:21:29.712434+00:00",
+      "path": "articles/2027-01-01-bubblesoapfairy-5d163274.md",
+      "purposes": [
+        "game",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "無料枠の実測から見る画像生成と decide コマンドの試用判断",
       "genre": "article",
       "url": "https://x.com/ShellGv/status/2138811534440902924",
@@ -202670,6 +203123,31 @@
       "path": "articles/2026-12-31-furuyan123456-ai-line.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成AIサービスの用途別候補を探すための一覧",
+      "genre": "article",
+      "url": "https://x.com/Orion_Vers7x/status/2138918588073296159",
+      "author": "Orion_Vers7x",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Orion_Vers7x/status/2138918588073296159"
+      ],
+      "fetched_at": "2027-01-01T12:22:35.819823+00:00",
+      "path": "articles/2027-01-01-orion_vers7x-ai.md",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "tts-audio",
+        "documents"
       ]
     },
     {
@@ -208145,6 +208623,30 @@
       "path": "articles/2026-12-31-stretchcloud-ai-28ca048686d28750.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "複数AIエージェントを協調させる構成と導入の進め方",
+      "genre": "article",
+      "url": "https://x.com/thegreatest_sv/status/2137957679242842159",
+      "author": "thegreatest_sv",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2137957679242842159"
+      ],
+      "fetched_at": "2027-01-01T12:45:33.012671+00:00",
+      "path": "articles/2026-12-29-thegreatest_sv-ai.md",
+      "purposes": [
+        "agent",
+        "development",
+        "business"
       ]
     },
     {
@@ -232194,6 +232696,40 @@
       ]
     },
     {
+      "name": "乔布斯.skill（Steve Jobs Skill）",
+      "genre": "coding-agent",
+      "url": "https://github.com/alchaincyf/steve-jobs-skill",
+      "repo": "alchaincyf/steve-jobs-skill",
+      "license": "MIT",
+      "stars": 1008,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-12-08",
+      "forks": 179,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの検証記録は作者による報告です。記載された評価結果の独立再現は確認していません。README末尾が入力内で途中までのため、完全なREADME本文との照合はできません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:20:04.414003+00:00",
+      "path": "entries/coding-agent/alchaincyf-steve-jobs-skill.md",
+      "summary": "READMEによると、Steve Jobsの判断方法を参照するAgent Skillsで、製品評価を「実物を見る、何かを一言で定義する、主要操作を試す、基本機能と装飾を分ける、削ってから改善する、全体を見る」の6段階で行い、機能・デザイン・操作性の観点から優先事項を整理します。7つの手法、5つの心的モデル、21件の事例",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Codex Slides",
       "genre": "coding-agent",
       "url": "https://github.com/nexu-io/codex-slides",
@@ -238317,6 +238853,40 @@
       ]
     },
     {
+      "name": "芒格.skill (munger-skill)",
+      "genre": "coding-agent",
+      "url": "https://github.com/alchaincyf/munger-skill",
+      "repo": "alchaincyf/munger-skill",
+      "license": "MIT",
+      "stars": 427,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-12-08",
+      "forks": 103,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 266,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の検証記録はREADME記載の作者報告。README自身が、封存題の差はノイズ範囲で、サンプルが小さく各条件1回と説明している。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:20:29.413928+00:00",
+      "path": "entries/coding-agent/alchaincyf-munger-skill.md",
+      "summary": "Charlie Mungerの思考枠組みを使って意思決定や計画を検討するAgent Skill。READMEでは逆向き思考、インセンティブ分析、複数の心的モデル、事例カードなどを含むと説明されている。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "OnlyShot",
       "genre": "coding-agent",
       "url": "https://github.com/A-cat-with-carrots/OnlyShot",
@@ -240770,6 +241340,41 @@
       ]
     },
     {
+      "name": "Naval.skill（纳瓦尔.skill）",
+      "genre": "coding-agent",
+      "url": "https://github.com/alchaincyf/naval-skill",
+      "repo": "alchaincyf/naval-skill",
+      "license": "MIT",
+      "stars": 290,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-12-08",
+      "forks": 75,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:20:32.829810+00:00",
+      "path": "entries/coding-agent/alchaincyf-naval-skill.md",
+      "summary": "READMEでは、Naval Ravikantの心的モデルや意思決定の枠組みを使って、キャリア選択、事業、欲望などの相談を分析するAgent Skillとして説明されています。掲載された応答例や「語録を繰り返さず認知フレームワークを使う」という説明は作者による提示であり、独立した性能検証ではありません。",
+      "purposes": [
+        "coding-agent",
+        "eval"
+      ]
+    },
+    {
       "name": "PandaDOS",
       "genre": "coding-agent",
       "url": "https://github.com/uniquechao/PandaDOS",
@@ -242944,6 +243549,42 @@
       ]
     },
     {
+      "name": "Rove",
+      "genre": "coding-agent",
+      "url": "https://github.com/Sma1lboy/rove",
+      "repo": "Sma1lboy/rove",
+      "license": "MIT",
+      "stars": 206,
+      "language": "TypeScript",
+      "created": "2026-05-09",
+      "updated": "2027-01-01",
+      "forks": 15,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 836735,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:30:14.329372+00:00",
+      "path": "entries/coding-agent/sma1lboy-rove.md",
+      "summary": "ターミナル向けのエージェント開発環境。複数のコーディングエージェントを同じ画面で扱い、セッションごとにGit worktreeとブランチを作成する。セッションの継続、レビュー、ブラウザーやデスクトップからのアクセス、スケジュール実行、Agent APIもREADMEに記載されている。",
+      "purposes": [
+        "coding-agent",
+        "development",
+        "system"
+      ]
+    },
+    {
       "name": "agent-startup-kit",
       "genre": "coding-agent",
       "url": "https://github.com/Blink-h/agent-startup-kit",
@@ -244549,6 +245190,43 @@
       ]
     },
     {
+      "name": "Mjolnir",
+      "genre": "coding-agent",
+      "url": "https://github.com/BrokkAi/mjolnir",
+      "repo": "BrokkAi/mjolnir",
+      "license": "GPL-3.0",
+      "stars": 147,
+      "language": "Go",
+      "created": "2026-05-18",
+      "updated": "2027-01-01",
+      "forks": 17,
+      "open_issues": 114,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 343736,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、既定では最近の会話テキストをBrokk運営のプロキシ経由でFastino GLiDEのホスト分類器Jevへ送信する。Settings → Privacyまたはconfig.tomlで無効化できると記載されている。送信対象の詳細はREADME記載のセキュリティページを参照。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:47:47.512088+00:00",
+      "path": "entries/coding-agent/brokkai-mjolnir.md",
+      "summary": "Mjolnirは、Claude Code、Codex、Kimi Code、Grok Build、Muse Code、OpenCode、DSH、Antigravity向けのターミナルダッシュボード兼バックグラウンドサービス。セッションを端末終了後も継続し、ローカル、コンテナ、SSH先、EC2で実行できるとREADMEに記",
+      "purposes": [
+        "coding-agent",
+        "ops",
+        "data",
+        "system"
+      ]
+    },
+    {
       "name": "SVG Live2D Studio",
       "genre": "coding-agent",
       "url": "https://github.com/YYY-ZSJ/svg-live2d",
@@ -245470,6 +246148,42 @@
         "coding-agent",
         "3d-motion",
         "model-serving"
+      ]
+    },
+    {
+      "name": "MrBeast.skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/alchaincyf/mrbeast-skill",
+      "repo": "alchaincyf/mrbeast-skill",
+      "license": "MIT",
+      "stars": 136,
+      "language": "Python",
+      "created": "2026-04-06",
+      "updated": "2026-10-13",
+      "forks": 37,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 168,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「漏洩した36ページの社内研修資料」などを調査素材として挙げていますが、各主張・数値・由来の独立した検証はこの資料だけでは確認できません。応答例や推奨指標はリポジトリ掲載内容として扱い、効果の実証とは区別してください。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:21:09.820403+00:00",
+      "path": "entries/coding-agent/alchaincyf-mrbeast-skill.md",
+      "summary": "MrBeastの動画制作手法を題材にした Agent Skill。READMEでは、タイトル・サムネイル・冒頭のHook・動画のテンポに関する手法と、CTR・平均視聴時間などの考え方を扱うと説明されています。4つのスクリプトとして、YouTube字幕取得、タイトルパターン分析、台本のリテンション確認、サムネイルとタイト",
+      "purposes": [
+        "coding-agent",
+        "video-gen",
+        "media"
       ]
     },
     {
@@ -262150,6 +262864,40 @@
       ]
     },
     {
+      "name": "muse-supermemory",
+      "genre": "coding-agent",
+      "url": "https://github.com/supermemoryai/muse-supermemory",
+      "repo": "supermemoryai/muse-supermemory",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 77,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Supermemoryの利用料金・利用上限・データ保持条件は添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:46:53.732955+00:00",
+      "path": "entries/coding-agent/supermemoryai-muse-supermemory.md",
+      "summary": "Muse Codeのセッション開始時にプロジェクト情報と最近の記憶を注入し、実質的なプロンプトごとにSupermemoryを検索、セッション終了時に会話内容を保存します。必要に応じてメモリの検索・保存・一覧表示を行うMCPツールも提供します。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "opencode-compaction-anchor",
       "genre": "coding-agent",
       "url": "https://github.com/kylebakerio/opencode-compaction-anchor",
@@ -262358,6 +263106,40 @@
       "fetched_at": "2026-12-29T09:51:19.549669+00:00",
       "path": "entries/coding-agent/dhruv-j11-agentpath.md",
       "summary": "Git上のPlaywrightテスト変更を監査し、skipの追加、検証条件の削除・緩和、ネットワーク応答のスタブ化など、テストを通過しやすくする17種類の変更を報告する。READMEによれば、旧テストを新しいビルドで再実行し、旧版が失敗して新版が成功する場合にPRチェックを失敗させる設定もできる。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Agentic Control Plane for Meta Muse Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/agentic-control-plane/muse-code-acp-plugin",
+      "repo": "agentic-control-plane/muse-code-acp-plugin",
+      "license": "MIT",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-08-18",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 54,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ版。READMEによると、対話セッションでの ask 往復と live PreToolUse payload は実モデル実行で未検証。実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:47:06.232414+00:00",
+      "path": "entries/coding-agent/agentic-control-plane-muse-code-acp-plugin.md",
+      "summary": "Muse Codeのツール呼び出し前にAgentic Control Planeへ問い合わせ、ポリシーに応じて許可・確認・拒否を返す。呼び出し後の出力スキャンと、セッションのレシート行・アクティビティログも扱う。ゲートウェイに接続できない場合、対話セッションは警告を出して fail open、無人実行ティアは fail",
       "purposes": [
         "coding-agent"
       ]
@@ -263520,6 +264302,40 @@
       ]
     },
     {
+      "name": "Cleanroom",
+      "genre": "coding-agent",
+      "url": "https://github.com/zariffromlatif/muse-cleanroom",
+      "repo": "zariffromlatif/muse-cleanroom",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-10-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 54365,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "漏えい防止、タスク完了、誤ブロック率、処理時間などの結果はREADMEに記載された作者側のデモ・ベンチマーク報告であり、独立した実測ではありません。READMEの添付本文は末尾が途中で切れているため、後半の記載は確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:47:11.435228+00:00",
+      "path": "entries/coding-agent/zariffromlatif-muse-cleanroom.md",
+      "summary": "READMEの説明では、CleanroomはMetaのMuse Code向けフックとして、未信頼入力の読み取り、秘密情報へのアクセス、外向き操作の状態を追跡します。秘密情報を含む操作を検出した場合や、3条件が同一セッションで揃った状態で外向き操作が行われる場合に、拒否または隔離モードでの書き換えを行う設計です。隔離モー",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Glide",
       "genre": "coding-agent",
       "url": "https://github.com/Siddhant-Kashyap/Heimdall",
@@ -263622,6 +264438,40 @@
       "fetched_at": "2026-12-28T19:43:58.672197+00:00",
       "path": "entries/coding-agent/invram-labs-invram.md",
       "summary": "READMEによると、低ビット重みのパッキングと復元、LoRA SFT、フルウェイト更新方式、検証器付きRLのスクリプトを提供。カスタムJSONLデータやPython検証器を使う例も掲載。",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "LitMuse",
+      "genre": "coding-agent",
+      "url": "https://github.com/wjgoarxiv/litmuse",
+      "repo": "wjgoarxiv/litmuse",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-10-21",
+      "updated": "2027-01-01",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 88,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 47767,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:47:27.932679+00:00",
+      "path": "entries/coding-agent/wjgoarxiv-litmuse.md",
+      "summary": "READMEによると、Muse Codeで依頼文の先頭にlitを付けると、完了条件の記述、テストの追加・実行、確認結果と未確認事項の報告を促す。status cardで作業段階を表示し、helper agentsやscriptsを利用する。hooksとagentsは利用者が承認するまで実行されない。",
       "purposes": [
         "coding-agent"
       ]
@@ -269496,6 +270346,41 @@
       "purposes": [
         "coding-agent",
         "development"
+      ]
+    },
+    {
+      "name": "muse-bot",
+      "genre": "coding-agent",
+      "url": "https://github.com/OpenSWE/muse-bot",
+      "repo": "OpenSWE/muse-bot",
+      "license": "MIT",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-10-25",
+      "updated": "2026-10-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 93,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はMuse Code向けに記憶・サンドボックス・マルチエージェント機能を追加するプラグイン群として紹介するが、READMEはmuse.aiエージェント用CLIと説明しており、挙げられたプラグイン機能を記載していない。両者の関係は不明。 元投稿は、Muse Codeに記憶・サンドボックス・マルチエージェント機能を加えるプラグインとして紹介しているが、添付READMEの対象はmuse.aiエージェント用CLIで、記載された機能も異なる。投稿の説明と本リポジトリの関係は確認できない。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:47:44.917770+00:00",
+      "path": "entries/coding-agent/openswe-muse-bot.md",
+      "summary": "muse.aiのエージェントをターミナルから操作するCLI。チャット、サイドチャット、フィード、目標、アイデア、セッションの閲覧・管理、ゲートウェイの258メソッド呼び出しに対応するとREADMEにある。各コマンドは標準出力にJSONを出力する。",
+      "purposes": [
+        "coding-agent",
+        "system"
       ]
     },
     {
@@ -318210,6 +319095,31 @@
       ]
     },
     {
+      "name": "Chánh Đại Components",
+      "genre": "link-inspiration",
+      "url": "https://chanhdai.com/components",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページに料金情報の記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページはコンポーネント数を52と表示しており、一覧は更新される可能性がある。料金の記載を確認できなかったため料金は不明。",
+      "type": "link",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138295661669830948"
+      ],
+      "fetched_at": "2027-01-01T00:00:00Z",
+      "path": "links/link-inspiration/chanhdai.com-ch-nh-i-components.md",
+      "summary": "Reactとshadcn/uiを使うWebプロジェクト向けの再利用可能なUIコンポーネントを探し、個別に追加するための公式カタログ。",
+      "purposes": [
+        "inspiration",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）",
       "genre": "link-inspiration",
       "url": "https://x.com/Y0urDumble/status/2113374545302200732",
@@ -321419,6 +322329,30 @@
       "fetched_at": "2026-12-28T00:00:00Z",
       "path": "links/link-service/88cha.com-88.md",
       "summary": "中国企業の企業情報や事業リスクなどを検索するウェブサービス。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AELDER",
+      "genre": "link-service",
+      "url": "https://aelder.dev/",
+      "pricing": "paid",
+      "pricing_detail": "従量課金。月額契約なし。公式ページでは残高へのチャージは$5からと案内。モデル別にトークン単価が設定され、料金は変更される場合がある。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サービスはベータ版で、モデル料金は予告なく変更される場合があると運営者が記載。節約率などの効果は運営者の表示で、独立検証していない。",
+      "type": "link",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RajanthaR/status/2138168364535058644"
+      ],
+      "fetched_at": "2027-01-01T12:55:15Z",
+      "path": "links/link-service/aelder.dev-aelder.md",
+      "summary": "複数のAIモデルを単一のAPIキーと残高から利用するサービス。",
       "purposes": [
         "unclassified"
       ]
@@ -325689,6 +326623,30 @@
       "summary": "テキストまたは画像から3Dモデルを生成するオンラインサービス。ゲーム素材、EC の商品画像、3Dプリント、映像のプリビズなどを想定している。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Tubi",
+      "genre": "link-service",
+      "url": "https://tubitv.com/",
+      "pricing": "free",
+      "pricing_detail": "公式ヘルプによるとコンテンツは常時無料で、映画・番組中の広告で運営。クレジットカード情報は求めないと説明。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可能地域は地域により異なる。登録なしで視聴できるかは確認できた公式資料で明示されていない。",
+      "type": "link",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Arina_sharmi/status/2126145135880864009"
+      ],
+      "fetched_at": "2027-01-01T12:47:45Z",
+      "path": "links/link-service/tubitv.com-tubi.md",
+      "summary": "広告付きで映画やテレビ番組を配信するサービス。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -341394,6 +342352,38 @@
       ]
     },
     {
+      "name": "muse-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/gustavomunix/muse-mcp",
+      "repo": "gustavomunix/muse-mcp",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 54,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138832622214103122"
+      ],
+      "fetched_at": "2027-01-01T12:48:07.471782+00:00",
+      "path": "entries/mcp-server/gustavomunix-muse-mcp.md",
+      "summary": "READMEによると、Muse Code CLI（muse exec）へ処理を委譲するstdio MCPサーバーです。muse_execで実行、muse_statusでMuseのバージョン・ログイン状態・利用可能なモデルIDを確認、muse_resumeで既存セッションを継続、muse_exportでセッションをJSO",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "polymarket-web3-intel-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/tomyjong-001/polymarket-web3-intel-mcp",
@@ -346166,6 +347156,43 @@
       "purposes": [
         "model-serving",
         "training"
+      ]
+    },
+    {
+      "name": "Archestra",
+      "genre": "model-serving",
+      "url": "https://github.com/archestra-ai/archestra",
+      "repo": "archestra-ai/archestra",
+      "license": "unknown",
+      "stars": 4517,
+      "language": "TypeScript",
+      "created": "2025-07-15",
+      "updated": "2027-01-01",
+      "forks": 1228,
+      "open_issues": 65,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1085192,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとDockerタグ latest は通常リリース候補を指します。本番環境では固定バージョンタグまたはHelm chartのバージョンを指定するよう案内されています。API由来のlicense値はunknownです。READMEのライセンス表記はAGPL 3.0 / Enterpriseですが、LICENSE本文は今回の資料に含まれていないため、適用条件は確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:31:33.330841+00:00",
+      "path": "entries/model-serving/archestra-ai-archestra.md",
+      "summary": "公式READMEでは、Anthropic、OpenAI、Azure、Bedrock、DeepSeekなどのプロバイダーに対応するLLMゲートウェイ、動的モデルルーティング、MCPゲートウェイ、エージェント実行環境、RAGナレッジベースなどを紹介しています。",
+      "purposes": [
+        "model-serving",
+        "agent",
+        "rag",
+        "language"
       ]
     },
     {
@@ -378120,6 +379147,38 @@
       ]
     },
     {
+      "name": "PhotoSwipe",
+      "genre": "other",
+      "url": "https://github.com/dimsemenov/PhotoSwipe",
+      "repo": "dimsemenov/PhotoSwipe",
+      "license": "MIT",
+      "stars": 25341,
+      "language": "JavaScript",
+      "created": "2011-04-07",
+      "updated": "2025-12-04",
+      "forks": 3254,
+      "open_issues": 176,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 30495,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/naka_1717/status/2138198413577482692"
+      ],
+      "fetched_at": "2027-01-01T12:42:44.230939+00:00",
+      "path": "entries/other/dimsemenov-photoswipe.md",
+      "summary": "READMEではPhotoSwipe v5をJavaScript製の画像ギャラリーおよびライトボックスと説明している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "listmonk",
       "genre": "other",
       "url": "https://github.com/knadh/listmonk",
@@ -384793,6 +385852,41 @@
       "path": "entries/other/google-or-tools.md",
       "summary": "組合せ最適化のためのソフトウェア群。公式READMEはCP-SATを含む制約プログラミングソルバー、線形計画ソルバー、ナップサックや経路探索などのアルゴリズムを挙げている。投稿者は、ゲーム面の空間占有・障害物・クリア条件を数理制約にし、CP-SATで解のない面を検査する使い方を提案している。",
       "purposes": [
+        "development"
+      ]
+    },
+    {
+      "name": "Arduino IDE 1.x",
+      "genre": "other",
+      "url": "https://github.com/arduino/Arduino",
+      "repo": "arduino/Arduino",
+      "license": "unknown",
+      "stars": 14737,
+      "language": "Java",
+      "created": "2010-09-17",
+      "updated": "2025-10-11",
+      "forks": 6924,
+      "open_issues": 733,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1387855,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はArduinoを最初のマイコンプロジェクト向けとして紹介しているが、このリポジトリのREADMEは学習順序や初心者向けの具体的な手順を確認できる資料ではない。IDE 1.xはactive developmentではないとREADMEに明記されている。添付READMEからライセンスを確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138411561031004464"
+      ],
+      "fetched_at": "2027-01-01T12:27:47.619597+00:00",
+      "path": "entries/other/arduino-arduino.md",
+      "summary": "READMEによると、Arduinoは簡単なI/OボードとProcessing/Wiring言語を実装する開発環境を基盤とするphysical computing platform。このリポジトリにはArduino IDE 1.xのコードが含まれる。",
+      "purposes": [
+        "hardware",
         "development"
       ]
     },
@@ -424911,6 +426005,42 @@
       ]
     },
     {
+      "name": "Bluepad32",
+      "genre": "other",
+      "url": "https://github.com/ricardoquesada/bluepad32",
+      "repo": "ricardoquesada/bluepad32",
+      "license": "unknown",
+      "stars": 1213,
+      "language": "C",
+      "created": "2020-11-09",
+      "updated": "2026-12-22",
+      "forks": 169,
+      "open_issues": 83,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 55,
+      "size_kb": 8326,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではBluepad32をApache 2.0としていますが、依存するBTstackはクローズドソース製品で商用利用する場合に別途商用ライセンスが必要と説明されています。ESP32とPico Wで条件が異なります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138411561031004464"
+      ],
+      "fetched_at": "2027-01-01T12:29:33.826448+00:00",
+      "path": "entries/other/ricardoquesada-bluepad32.md",
+      "summary": "Bluetoothゲームパッド、マウス、キーボードをプロジェクトで扱えます。READMEはESP32、ESP32-S3/C3/C5/C6/H2、Raspberry Pi Pico W/Pico 2 W、およびLinux/macOSのPOSIX環境を挙げ、ESP-IDF、Pico SDK、Arduino APIへの対応を",
+      "purposes": [
+        "development",
+        "hardware",
+        "network"
+      ]
+    },
+    {
       "name": "Klippain",
       "genre": "other",
       "url": "https://github.com/Frix-x/klippain",
@@ -449307,6 +450437,41 @@
       "purposes": [
         "3d-motion",
         "learning"
+      ]
+    },
+    {
+      "name": "Folded Paper Engine",
+      "genre": "other",
+      "url": "https://github.com/papercraftgames/folded-paper-engine",
+      "repo": "papercraftgames/folded-paper-engine",
+      "license": "MIT",
+      "stars": 179,
+      "language": "GDScript",
+      "created": "2025-09-23",
+      "updated": "2026-10-27",
+      "forks": 11,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 372957,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bubblesoapfairy/status/2138846975852478585"
+      ],
+      "fetched_at": "2027-01-01T12:24:35.110753+00:00",
+      "path": "entries/other/papercraftgames-folded-paper-engine.md",
+      "summary": "Blender内のカスタムパネルでプロパティやロジックを設定し、Godot側でゲームプレイ要素として読み込むBlender-to-Godotアドオン。READMEにはCharacters、Players、Triggers、Speakers、Physics、Holdable Itemsのほか、Sky Color、Fram",
+      "purposes": [
+        "3d-motion",
+        "game"
       ]
     },
     {
@@ -484444,6 +485609,42 @@
       ]
     },
     {
+      "name": "费曼.skill（Feynman Skill）",
+      "genre": "prompt-design",
+      "url": "https://github.com/alchaincyf/feynman-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「50+ runtime」対応や、提示された思考枠組みの効果はREADMEの作者による説明であり、独立した互換性確認・効果測定は未確認。",
+      "repo": "alchaincyf/feynman-skill",
+      "stars": 343,
+      "forks": 83,
+      "open_issues": 0,
+      "size_kb": 175,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:21:18.223074+00:00",
+      "path": "entries/prompt-design/alchaincyf-feynman-skill.md",
+      "summary": "READMEによると、フェインマンに着想を得た5つの心智モデル、8つの意思決定ヒューリスティック、表現スタイルをまとめたAgent Skill。例として「命名≠理解」「反自欺原則」「貨物崇拜検出」「具体から一般へ」などを挙げ、質問への応答でこれらの枠組みを使う構成を説明している。",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
+      ]
+    },
+    {
       "name": "Offensive AI Agent Prompts",
       "genre": "prompt-design",
       "url": "https://github.com/JoasASantos/Offensive-AI-Agent-Prompts",
@@ -484881,6 +486082,42 @@
         "web-ui",
         "coding-agent",
         "writing"
+      ]
+    },
+    {
+      "name": "张一鸣.skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/alchaincyf/zhang-yiming-skill",
+      "repo": "alchaincyf/zhang-yiming-skill",
+      "license": "MIT",
+      "stars": 193,
+      "language": "unknown",
+      "created": "2026-04-06",
+      "updated": "2026-10-13",
+      "forks": 51,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 152,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README's claims about research depth, runtime compatibility, and the behavior or quality of generated responses are not independently verified. The supplied README does not establish the skill's actual dependencies or runtime requirements beyond listing installation methods and runtimes.",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138591309636284512"
+      ],
+      "fetched_at": "2027-01-01T12:20:31.722345+00:00",
+      "path": "entries/prompt-design/alchaincyf-zhang-yiming-skill.md",
+      "summary": "Zhang Yimingを題材にしたAgent Skill。READMEでは、5つの心的モデルと7つの意思決定ヒューリスティックを使い、組織課題やAI戦略などの相談に応答する構成と説明されている。例として、小規模な検証から始める考え方や、表面的な問題を分解する回答を掲載。応答の本人らしさや分析効果は作者による説明・作例",
+      "purposes": [
+        "prompting",
+        "web-ui",
+        "agent"
       ]
     },
     {
@@ -495183,6 +496420,28 @@
       "path": "articles/2024-09-19-author-introducing-contextual-retrieval.md",
       "purposes": [
         "rag"
+      ]
+    },
+    {
+      "name": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2612.47326",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者による評価の報告であり、独立再現を確認していない。著者らはBioREDでQwen3.5-27BのF1が標準的なファインチューニング比で0.07改善し、supporting-entity precisionが0.54から0.68になったと報告している。適用先や別データでの効果は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/twryunosuke/status/2138783276601094191"
+      ],
+      "fetched_at": "2027-01-01T12:27:25.425645+00:00",
+      "path": "articles/2026-12-29-author-llm-extractor-errors-are-not-random-protagonist-bias-in-knowledge-graph-extracti.md",
+      "purposes": [
+        "rag",
+        "language"
       ]
     },
     {
@@ -517981,6 +519240,42 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "Ashen Engine",
+      "genre": "video-gen",
+      "url": "https://github.com/nkieswetter/ashen-engine",
+      "repo": "nkieswetter/ashen-engine",
+      "license": "unknown",
+      "stars": 279,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-27",
+      "forks": 61,
+      "open_issues": 6,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 1098,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oimatrixioYT/status/2138272498718228634"
+      ],
+      "fetched_at": "2027-01-01T12:36:57.424859+00:00",
+      "path": "entries/video-gen/nkieswetter-ashen-engine.md",
+      "summary": "Windows PC上で、AIコーディングエージェントにコードを書かせ、PCでレンダリングして3D映像を制作するエンジン。READMEには、橋の上を飛んで炎上する街へ進む8秒のFull HD映像と、水上の銅色のリングへ向かう5秒の映像を作る例があります。",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "coding-agent"
       ]
     },
     {
