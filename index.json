@@ -1,5 +1,5 @@
 {
-  "count": 18687,
+  "count": 18752,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -79487,6 +79487,28 @@
       ]
     },
     {
+      "name": "2Dピクセルゲームで海氷の破砕と浮力を表現する設計案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2139008962649272332",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2139008962649272332"
+      ],
+      "fetched_at": "2027-01-01T17:11:00.721083+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-2d-6356282a67c2799a.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "2Dピクセルゲームで立体的な雲抜け演出を作る着想",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138639869110857872",
@@ -80654,6 +80676,29 @@
       "path": "articles/2026-12-08-author-531-websites-try-to-trick-ai-coding-agents-into-handing-over-entire-git-reposito.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "5〜9歳向け点つなぎPDFの構成と制作方法",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138939863361782230",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138939863361782230"
+      ],
+      "fetched_at": "2027-01-01T17:17:13.622390+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-5-9-pdf.md",
+      "purposes": [
+        "documents",
+        "learning"
       ]
     },
     {
@@ -82529,6 +82574,27 @@
       "path": "articles/2026-12-28-author-ai-news-today-december-28-2026.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI News — Friday, January 1, 2027 | AI Briefing",
+      "genre": "article",
+      "url": "https://aibriefing.dev/2027-01-01/",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のCodex不具合、モデル終了日、料金変更などは記事の記述として扱う。個別項目の裏付け範囲は異なり、記事に記載されたすべての内容を独立に確認できたわけではない。River-1-Baseの規模・開発体制・費用はRiver AI自身の説明に基づく。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954744643351035"
+      ],
+      "fetched_at": "2027-01-01T17:32:48.453380+00:00",
+      "path": "articles/2027-01-01-author-ai-news-friday-january-1-2027-ai-briefing.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -86018,6 +86084,28 @@
       ]
     },
     {
+      "name": "AIアシスタントの継続作業を整える運用案",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138911431680823375",
+      "author": "yttySs",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138911431680823375"
+      ],
+      "fetched_at": "2027-01-01T17:08:48.718627+00:00",
+      "path": "articles/2027-01-01-yttyss-ai-c780b6615d34f37a.md",
+      "purposes": [
+        "assistant"
+      ]
+    },
+    {
       "name": "AIアニメーションの動きに速度包絡と2・3コマ打ちを使う",
       "genre": "article",
       "url": "https://x.com/ai3d_anime_lab/status/2137755728081489973",
@@ -87294,6 +87382,29 @@
       ]
     },
     {
+      "name": "AIエージェント構築で検討できるツール群",
+      "genre": "article",
+      "url": "https://x.com/Ayzacoder/status/2126160184838177017",
+      "author": "Ayzacoder",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ayzacoder/status/2126160184838177017"
+      ],
+      "fetched_at": "2027-01-01T17:13:23.219566+00:00",
+      "path": "articles/2026-11-27-ayzacoder-ai.md",
+      "purposes": [
+        "agent",
+        "automation"
+      ]
+    },
+    {
       "name": "AIエージェント用スキルの導入時に考慮する供給網リスク",
       "genre": "article",
       "url": "https://x.com/DidoofficialM/status/2126157963219849669",
@@ -87716,6 +87827,28 @@
       ]
     },
     {
+      "name": "AIコーディングエージェントの共有状態とマージ時の変更検知",
+      "genre": "article",
+      "url": "https://x.com/delimit_ai/status/2139002007897645378",
+      "author": "delimit_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/delimit_ai/status/2139002007897645378"
+      ],
+      "fetched_at": "2027-01-01T17:13:11.533297+00:00",
+      "path": "articles/2027-01-01-delimit_ai-ai.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AIコーディングエージェントをチーム化する設計の検討ポイント",
       "genre": "article",
       "url": "https://x.com/RealMarvelX/status/2138228967232483504",
@@ -88025,6 +88158,28 @@
       "purposes": [
         "video-gen",
         "learning"
+      ]
+    },
+    {
+      "name": "AIスキル配布元と更新履歴を確認する安全性チェック",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2138913717622591908",
+      "author": "okapi_fukugyo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2138913717622591908"
+      ],
+      "fetched_at": "2027-01-01T17:19:22.311948+00:00",
+      "path": "articles/2027-01-01-okapi_fukugyo-ai.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -88513,6 +88668,28 @@
       "purposes": [
         "training",
         "learning"
+      ]
+    },
+    {
+      "name": "AIモデルの利用動向を測る三つの指標",
+      "genre": "article",
+      "url": "https://x.com/yabarich/status/2139001143250588067",
+      "author": "yabarich",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yabarich/status/2139001143250588067"
+      ],
+      "fetched_at": "2027-01-01T17:14:11.830793+00:00",
+      "path": "articles/2027-01-01-yabarich-ai.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -89075,6 +89252,28 @@
       "risk_notes": "18+ / NSFWに関連。露骨な例・本文は転載しない。具体的手法、売上効果、教材内容・価格は未確認で成功例として断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI作業の安定化に向けた指示・検証・記録の運用案",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138938395187679715",
+      "author": "yttySs",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138938395187679715"
+      ],
+      "fetched_at": "2027-01-01T17:07:56.321421+00:00",
+      "path": "articles/2027-01-01-yttyss-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -89973,6 +90172,28 @@
         "video-gen",
         "agent",
         "prompting"
+      ]
+    },
+    {
+      "name": "AI学習教材をスキルツリーで探す方法と活用のヒント",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138954533556396105",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954533556396105"
+      ],
+      "fetched_at": "2027-01-01T17:34:18.423833+00:00",
+      "path": "articles/2027-01-01-h_a_t_a_r_a_k_e-ai-997445e8b57d368b.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -91574,6 +91795,28 @@
       ]
     },
     {
+      "name": "AI生成コードのリリース判断と実ログ分析を考える",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2138933262215180610",
+      "author": "ganfanren_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138933262215180610"
+      ],
+      "fetched_at": "2027-01-01T17:37:29.218028+00:00",
+      "path": "articles/2027-01-01-ganfanren_ai-ai-a4fb08fce450bf7d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI生成コードの性能改善案を根拠付きで検討するプロンプト",
       "genre": "article",
       "url": "https://x.com/beautysheep1/status/2138757101598253238",
@@ -91861,6 +92104,31 @@
       "path": "articles/2027-01-01-okapi_fukugyo-ai-35.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "AI画像を動きのあるランディングページに活用する制作案",
+      "genre": "article",
+      "url": "https://x.com/MengTo/status/2139001445425008741",
+      "author": "MengTo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/MengTo/status/2139001445425008741"
+      ],
+      "fetched_at": "2027-01-01T17:29:38.115891+00:00",
+      "path": "articles/2027-01-01-mengto-ai.md",
+      "purposes": [
+        "web-ui",
+        "learning",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -97099,6 +97367,30 @@
       ]
     },
     {
+      "name": "AnyWater：複数の描画環境で海の動きを共有する制作案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138923198796173595",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138923198796173595"
+      ],
+      "fetched_at": "2027-01-01T17:29:12.918737+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-anywater.md",
+      "purposes": [
+        "graphics",
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
       "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.10445",
@@ -102316,6 +102608,28 @@
       ]
     },
     {
+      "name": "Box2Dで学ぶピクセル表現の氷割りと物理パラメータ調整",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2139008486713286834",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2139008486713286834"
+      ],
+      "fetched_at": "2027-01-01T17:20:11.066434+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-box2d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "BraVista: A Visual Language Framework for Multi-Task EEG Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.09355",
@@ -103524,6 +103838,28 @@
       ]
     },
     {
+      "name": "CLIP Dropで漫画画像をレイヤー分離し、台詞を個別編集する用途",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138995140870148346",
+      "author": "FURUYAN123456",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138995140870148346"
+      ],
+      "fetched_at": "2027-01-01T17:29:31.929611+00:00",
+      "path": "articles/2027-01-01-furuyan123456-clip-drop.md",
+      "purposes": [
+        "graphics"
+      ]
+    },
+    {
       "name": "CLO 2026.2 新機能ウェビナー（日本語）の紹介記事",
       "genre": "article",
       "url": "https://3dnchu.com/archives/clo-2026-2-webinar/",
@@ -104372,6 +104708,25 @@
       "purposes": [
         "security",
         "data"
+      ]
+    },
+    {
+      "name": "CVE-2026-156884: Pexip Infinity Conferencing Nodeの入力検証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156884",
+      "published": "2027-01-01",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954858006986951"
+      ],
+      "fetched_at": "2027-01-01T17:36:39.437340+00:00",
+      "path": "articles/2027-01-01-author-cve-2026-156884-pexip-infinity-conferencing-node-e84e0d315d.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -105424,6 +105779,30 @@
       ]
     },
     {
+      "name": "Can Vision Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.01083",
+      "published": "2026-03-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや評価結果は論文著者による報告であり、独立した再現確認はしていない。コードとデータセットはarXivページ上で公開予定と記載されているが、当該ページでは配布先を確認できない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138680834173592038"
+      ],
+      "fetched_at": "2027-01-01T17:37:31.319273+00:00",
+      "path": "articles/2026-03-01-author-can-vision-language-models-assess-graphic-design-aesthetics-a-benchmark-evaluati.md",
+      "purposes": [
+        "eval",
+        "training",
+        "language",
+        "vision"
+      ]
+    },
+    {
       "name": "Can You Reshoot a Shot After the Fact? A Blender and AI Video Workflow for New Camera Angles",
       "genre": "article",
       "url": "https://www.bottlerocketcontent.com/blender-ai-video-new-camera-angle-existing-footage-happywan-edit-mode/",
@@ -106472,6 +106851,28 @@
       "purposes": [
         "agent",
         "eval"
+      ]
+    },
+    {
+      "name": "Chemist Warehouse website offline after records accessed",
+      "genre": "article",
+      "url": "https://www.1news.co.nz/2027/01/01/chemist-warehouse-website-offline-after-records-accessed/",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の会社説明はNineへの声明として引用されている。今回確認できた範囲では、Chemist Warehouse自身が公開した独立した告知は確認できていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:42:51.404616+00:00",
+      "path": "articles/2027-01-01-author-chemist-warehouse-website-offline-after-records-accessed.md",
+      "purposes": [
+        "web-ui",
+        "security"
       ]
     },
     {
@@ -119416,6 +119817,48 @@
       ]
     },
     {
+      "name": "Foxit Admin Console侵害とMicrosoft Entra連携シークレットの対応",
+      "genre": "article",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響を受けた顧客数、アクセスされたデータの全範囲、他の連携やFoxitシステムへの影響は記事公開時点で調査中。Huntressの試行・成功ログイン数は同社の観測として記事が引用しており、Foxit側の独立確認とは区別する。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:40:34.217783+00:00",
+      "path": "articles/2027-01-01-author-foxit-admin-console-microsoft-entra.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Foxit Admin Console侵害とMicrosoft Entra連携用シークレットへの対応",
+      "genre": "article",
+      "url": "https://www.scyscan.com/news/foxit-confirms-admin-console-breach-urges-microsoft-entra-users-to-revoke-app-secrets/",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響を受けた顧客数とアクセスされたデータの全範囲は調査中。Huntressのサインイン件数は同社が観測した範囲の報告であり、全顧客の被害総数ではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:41:13.417321+00:00",
+      "path": "articles/2027-01-01-author-foxit-admin-console-microsoft-entra-d38ddb2e2f9bc646.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "France Titresへの侵入とデータ侵害をめぐる確認済み情報・未確認の主張",
       "genre": "article",
       "url": "https://cybersixt.com/originals/france-titres-cyberattack-driving-licences",
@@ -120536,6 +120979,27 @@
       "path": "articles/2026-11-26-nft_chen-glm-5.5-gpu.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "GLOBISの不正アクセス・個人情報漏えいに関する初期報告（2026年12月28日）",
+      "genre": "article",
+      "url": "https://globis.com/news/security-update/notice-of-personal-data-breach-following-unauthorized-access-to-globis-systems-initial-report-as-of-500-p-m-jst-on-december-28-2026/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式発表時点で影響レコード数は確認中。投稿本文の25,441件という数字は、この英語版公式発表では確認できない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223"
+      ],
+      "fetched_at": "2027-01-01T17:45:06.309565+00:00",
+      "path": "articles/2026-12-28-author-globis-2026-12-28.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -122499,6 +122963,28 @@
       ],
       "fetched_at": "2026-12-31T11:13:05.520728+00:00",
       "path": "articles/2026-11-26-roundtablespace-gta-vi-rp.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GTA VIで倉庫の回収品を繰り返し売却する金策案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126326428790816940",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126326428790816940"
+      ],
+      "fetched_at": "2027-01-01T17:15:32.927486+00:00",
+      "path": "articles/2026-11-27-roundtablespace-gta-vi-63d38a94ba0fb9e4.md",
       "purposes": [
         "unclassified"
       ]
@@ -124707,6 +125193,28 @@
       ]
     },
     {
+      "name": "Godotでアクションの手触りを調整するためのモーション記述と状態管理の併用案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138930737030021426",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138930737030021426"
+      ],
+      "fetched_at": "2027-01-01T17:27:34.526068+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-godot-28ad3d6c79f30524.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "Godotでオープンワールド制作を試すための技術候補",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2125896092982051112",
@@ -124726,6 +125234,29 @@
       "path": "articles/2026-11-26-roundtablespace-godot.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "Godotで広大な自然地形を構成する際の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138945835144560738",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138945835144560738"
+      ],
+      "fetched_at": "2027-01-01T17:07:17.415981+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-godot.md",
+      "purposes": [
+        "game",
+        "graphics"
       ]
     },
     {
@@ -128527,6 +129058,28 @@
       ]
     },
     {
+      "name": "HaloPSAとPexip Infinityの脆弱性対応で確認する項目",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138954858006986951",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954858006986951"
+      ],
+      "fetched_at": "2027-01-01T17:36:24.015522+00:00",
+      "path": "articles/2027-01-01-h_a_t_a_r_a_k_e-halopsa-pexip-infinity.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "Handoff Debt: 中断されたコーディング作業の引き継ぎコスト",
       "genre": "article",
       "url": "https://arxiv.org/abs/2606.02875v2",
@@ -131130,6 +131683,28 @@
       "path": "articles/2026-11-08-author-i-let-agents-refactor-my-codebase-for-3-weeks.-then-i-read-the-code.-keiji-kanaz-a63b12d66e.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "I Turned AI Images Into an Animated Landing Page with Astra 6.3",
+      "genre": "article",
+      "url": "https://youtu.be/h5qUvs1aYhw",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画本文・字幕を取得できず、具体的な操作手順や関連スキルの動画内での使用状況は未確認。実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/MengTo/status/2139001445425008741"
+      ],
+      "fetched_at": "2027-01-01T17:30:01+00:00",
+      "path": "articles/2026-12-31-author-i-turned-ai-images-into-an-animated-landing-page-with-astra-6.3.md",
+      "purposes": [
+        "learning",
+        "animation"
       ]
     },
     {
@@ -137020,6 +137595,28 @@
       ]
     },
     {
+      "name": "Leaked.cxフォーラムのデータベース侵害と閉鎖",
+      "genre": "article",
+      "url": "https://pwn.watch/i/leaked-cx-forum-database-breach-dec-2026",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "侵入に使われた具体的な脆弱性や経路は公表されていない。記事の侵害概要は一次資料と一致するが、個別の追加分析や重大度評価は記事側の記述。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223"
+      ],
+      "fetched_at": "2027-01-01T17:47:08.927940+00:00",
+      "path": "articles/2026-12-28-author-leaked.cx.md",
+      "purposes": [
+        "data",
+        "security"
+      ]
+    },
+    {
       "name": "Lean verification of the Riemann Hypothesis",
       "genre": "article",
       "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
@@ -139210,6 +139807,30 @@
       "path": "articles/2026-12-29-mapte_fireball-magi-2-17a1b0d719550180.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "MAGI-2動画生成モデルの評価軸とローカル実行の最適化課題",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2137694857015824486",
+      "author": "mapte_fireball",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2137694857015824486"
+      ],
+      "fetched_at": "2027-01-01T17:46:10.225831+00:00",
+      "path": "articles/2026-12-28-mapte_fireball-magi-2.md",
+      "purposes": [
+        "video-gen",
+        "model-serving",
+        "training"
       ]
     },
     {
@@ -143784,6 +144405,28 @@
       ]
     },
     {
+      "name": "MiniMax M4の重み公開予告を評価計画に活かす",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138691422895460709",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138691422895460709"
+      ],
+      "fetched_at": "2027-01-01T17:30:23.627967+00:00",
+      "path": "articles/2026-12-31-nft_chen-minimax-m4.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MiniMax Plan 全档位上线自托管 DeepSeek Flash：按 DeepSeek 官方牌价计费，自报组合 token 成本降约 72%",
       "genre": "article",
       "url": "https://www.arex-research.com/articles/a4c4e629-c320-4e56-ad8d-264f9572e249",
@@ -145514,6 +146157,28 @@
       "path": "articles/2027-01-01-furuyan123456-muse-comfyui-ai.md",
       "purposes": [
         "graphics"
+      ]
+    },
+    {
+      "name": "MuseとHeyGenを使った短尺動画編集の省力化",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2126325746943873418",
+      "author": "tetumemo",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2126325746943873418"
+      ],
+      "fetched_at": "2027-01-01T17:28:25.717781+00:00",
+      "path": "articles/2026-11-27-tetumemo-muse-heygen.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -148395,6 +149060,27 @@
       ]
     },
     {
+      "name": "North Korea Shows Off an AI Chatbot",
+      "genre": "article",
+      "url": "https://www.38north.org/2026/11/north-korea-shows-off-an-ai-chatbot/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "基盤モデルがGemmaやQwen等である可能性、入力分類器の機能、政治的話題のフィルタリング能力は記事内の推測または未検証。公開利用の可否、実利用条件、実機での応答品質は確認されていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2126322657406730307"
+      ],
+      "fetched_at": "2027-01-01T17:07:07.320846+00:00",
+      "path": "articles/2026-11-18-author-north-korea-shows-off-an-ai-chatbot.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "North Moreauの施錠ガレージを開ける座り方の手順",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2137786944150987084",
@@ -149087,6 +149773,27 @@
       "purposes": [
         "data",
         "learning"
+      ]
+    },
+    {
+      "name": "Numerical Irregularities in ICLR 2027 Submissions",
+      "genre": "article",
+      "url": "https://eth-sri.github.io/blog/iclr2027-irregularities",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された個別事例や不正・過失に関する評価は著者らの調査・判断であり、ここでは独立に検証していない。投稿中のarXivリンク（2603.01083）は記事で扱うICLR投稿の裏付けとして一致せず、OpenReviewリンクは確認時に閲覧制限があり内容を照合できなかった。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138680834173592038"
+      ],
+      "fetched_at": "2027-01-01T17:36:55.607597+00:00",
+      "path": "articles/2026-12-18-author-numerical-irregularities-in-iclr-2027-submissions.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -164250,6 +164957,28 @@
       ]
     },
     {
+      "name": "SunPumpのTRX建てトークン発行と流動性移行の仕組み",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126324469308219403",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126324469308219403"
+      ],
+      "fetched_at": "2027-01-01T17:21:06.830994+00:00",
+      "path": "articles/2026-11-27-joejossy_12-sunpump-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "SunPumpのクリエイター向け機能とトークン発行支援の活用案",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2126304487165808783",
@@ -164289,6 +165018,50 @@
       ],
       "fetched_at": "2027-01-01T14:04:52.319752+00:00",
       "path": "articles/2026-11-27-joejossy_12-sunpump-594543cb0fc9712d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SunSwap V4でネイティブTRXペアと取引経路を扱う設計",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126324465449451641",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126324465449451641"
+      ],
+      "fetched_at": "2027-01-01T17:19:42.917016+00:00",
+      "path": "articles/2026-11-27-joejossy_12-sunswap-v4-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "SunSwap各世代の役割とルーターによる横断利用を考える",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126325010977444093",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126325010977444093"
+      ],
+      "fetched_at": "2027-01-01T17:11:10.407804+00:00",
+      "path": "articles/2026-11-27-joejossy_12-sunswap.md",
       "purposes": [
         "unclassified"
       ]
@@ -165154,6 +165927,28 @@
       ]
     },
     {
+      "name": "TRONでUSDTを使う際のTRX残高管理と活用案",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126324477378060647",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126324477378060647"
+      ],
+      "fetched_at": "2027-01-01T17:10:43.329437+00:00",
+      "path": "articles/2026-11-27-joejossy_12-tron-usdt-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRONでのアドレスポイズニングを避ける送金先確認の習慣",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138651529674371259",
@@ -165880,6 +166675,28 @@
       ]
     },
     {
+      "name": "TRON系サービスでのTRXの役割と保有用途",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126324456784024008",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126324456784024008"
+      ],
+      "fetched_at": "2027-01-01T17:22:22.820959+00:00",
+      "path": "articles/2026-11-27-joejossy_12-tron-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRON系ミームトークンの取引所上場に向けた連携と公開基準",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2126302448725737901",
@@ -165985,6 +166802,28 @@
       ],
       "fetched_at": "2026-12-31T22:25:31.707425+00:00",
       "path": "articles/2026-12-31-joejossy_12-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRXの取引手数料・ステーキング・Energy Rentalを横断して見る",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126324473221595570",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126324473221595570"
+      ],
+      "fetched_at": "2027-01-01T17:21:13.417663+00:00",
+      "path": "articles/2026-11-27-joejossy_12-trx-energy-rental.md",
       "purposes": [
         "unclassified"
       ]
@@ -167940,6 +168779,27 @@
     {
       "name": "The day’s tech, sifted: Jan 01, 2027",
       "genre": "article",
+      "url": "https://naspermushonga.co.uk/ai-today/2027-01-01",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の本文は確認できたが、指定されたnaspermushonga.co.ukのURLは取得できず、同日付で同内容の公開ページとして確認できたURLは https://sift.yasint.dev/2027-01-01.html 。登録URLと今回読めたページの対応関係は直接確認できていない。個別ニュースの公式発表すべては照合していない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954744643351035"
+      ],
+      "fetched_at": "2027-01-01T17:33:18.409882+00:00",
+      "path": "articles/2027-01-01-author-the-day-s-tech-sifted-jan-01-2027-762ce164335a621a.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "The day’s tech, sifted: Jan 01, 2027",
+      "genre": "article",
       "url": "https://sift.yasint.dev/2027-01-01.html",
       "published": "2027-01-01",
       "flags": [
@@ -169861,6 +170721,28 @@
       ]
     },
     {
+      "name": "Tregで複数SNS・ニュースを横断するAI情報収集の検討例",
+      "genre": "article",
+      "url": "https://x.com/naka_1717/status/2138909517874123178",
+      "author": "naka_1717",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/naka_1717/status/2138909517874123178"
+      ],
+      "fetched_at": "2027-01-01T17:20:37.115484+00:00",
+      "path": "articles/2027-01-01-naka_1717-treg-sns-ai.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Trellis 3のパーツ生成に期待される用途と公開状況への論点",
       "genre": "article",
       "url": "https://x.com/aiaicreate/status/2138824375675892101",
@@ -171258,6 +172140,28 @@
       "path": "articles/2026-11-26-joejossy_12-usdd-8a6a4a83d36495af.md",
       "purposes": [
         "development"
+      ]
+    },
+    {
+      "name": "USDDの供給・担保・利回りを追う年次スコアカード",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2137656585035956619",
+      "author": "joejossy_12",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2137656585035956619"
+      ],
+      "fetched_at": "2027-01-01T17:32:41.032814+00:00",
+      "path": "articles/2026-12-28-joejossy_12-usdd.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -174429,6 +175333,27 @@
       "path": "articles/2026-11-25-author-want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york.md",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Washoe County Responds to Cybersecurity Incident",
+      "genre": "article",
+      "url": "https://washoelife.washoecounty.gov/washoe-county/washoe-county-responds-to-cybersecurity-incident/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文冒頭の日付表記は「Dec. 28, 2027」だが、記事の公開日表示とページの掲載情報は2026年12月28日。年の不一致がある。情報がアクセスまたは漏えいしたかは発表時点で調査中。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223"
+      ],
+      "fetched_at": "2027-01-01T17:47:24.217401+00:00",
+      "path": "articles/2026-12-28-author-washoe-county-responds-to-cybersecurity-incident.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -177666,6 +178591,28 @@
       ]
     },
     {
+      "name": "XREAL AURAでAndroid XRのSpatial Environmentを試す際の調光設定",
+      "genre": "article",
+      "url": "https://x.com/tokufxug/status/2126325860362039738",
+      "author": "tokufxug",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tokufxug/status/2126325860362039738"
+      ],
+      "fetched_at": "2027-01-01T17:09:31.524181+00:00",
+      "path": "articles/2026-11-27-tokufxug-xreal-aura-android-xr-spatial-environment.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "XREAL AURAで動作するAndroid XRアプリでAnchorSpaceを使って3Dコンテンツを現実空間に固定する方法",
       "genre": "article",
       "url": "https://1planet.co.jp/tech-blog/xreal-aura-android-xr-oneplanet-2612-12",
@@ -178540,6 +179487,48 @@
       "path": "articles/2027-01-01-kanta13jp1-zanzibar-openfga-spicedb-rebac.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Zapier discloses internal Looker breach involving customer records and possible credential exposure",
+      "genre": "article",
+      "url": "https://forethreat.com/news/zapier-looker-analytics-breach-customer-data-credentials-dec-2026/",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響を受けた顧客数と、個々の認証情報が保持・使用されたかは未確定。記事は更新される可能性がある。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:42:29.124733+00:00",
+      "path": "articles/2026-12-31-author-zapier-discloses-internal-looker-breach-involving-customer-records-and-possible.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "ZapierのLooker不正アクセスと顧客記録・Zap設定データの照会",
+      "genre": "article",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響を受けた利用者数と、照会された記録の正確な範囲は記事時点で未確定。認証情報が個別に保存・使用されたかも確認されていない。事案の詳細はZapierの説明に基づく報道であり、独立した実測ではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:42:03.649638+00:00",
+      "path": "articles/2027-01-01-author-zapier-looker-zap.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -182728,6 +183717,28 @@
       ]
     },
     {
+      "name": "お金と経済を学ぶドキュメンタリー14作品の紹介",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138957238094139560",
+      "author": "yttySs",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138957238094139560"
+      ],
+      "fetched_at": "2027-01-01T17:08:30.734849+00:00",
+      "path": "articles/2027-01-01-yttyss-14.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "これから10年で人類が全勝しなければならないAI時代の7つの戦い",
       "genre": "article",
       "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
@@ -183023,6 +184034,28 @@
       "path": "articles/2026-12-24-author-ec-3-e2ace6b062.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "アクションゲーム向け剣撃エフェクトの視認性調整",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138938296885723593",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138938296885723593"
+      ],
+      "fetched_at": "2027-01-01T17:25:18.419513+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-9d410b18.md",
+      "purposes": [
+        "game"
       ]
     },
     {
@@ -185318,6 +186351,27 @@
       ]
     },
     {
+      "name": "グロービス「一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報）」",
+      "genre": "article",
+      "url": "https://globis.co.jp/security-news/14017/",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式日本語ページでは漏えい件数を精査中としており、投稿にある25,441件はこのページでは確認できない。投稿内のJAMSTEC、Leaked、Washoe Countyの各件は本記事の対象外で、ここでは裏取りしていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223"
+      ],
+      "fetched_at": "2027-01-01T17:44:45.933291+00:00",
+      "path": "articles/2026-12-28-author-10ae604b.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
       "genre": "article",
       "url": "https://ascii.jp/elem/000/004/455/4455142/",
@@ -187563,6 +188617,28 @@
       ]
     },
     {
+      "name": "スマホ向けRTSの密集戦で、隊形・射撃操作・入力テストを検討する",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138953399462752529",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138953399462752529"
+      ],
+      "fetched_at": "2027-01-01T17:06:35.723228+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-rts.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと",
       "genre": "article",
       "url": "https://www.docswell.com/s/DeNA_Tech/5X2N6P-2026-09-30-123841",
@@ -189157,6 +190233,29 @@
       ]
     },
     {
+      "name": "ピクセルゲームの天候・反射表現を題材と操作性に合わせて検討する",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138908087675150589",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138908087675150589"
+      ],
+      "fetched_at": "2027-01-01T17:20:51.715282+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-3a5e55c8.md",
+      "purposes": [
+        "game",
+        "graphics"
+      ]
+    },
+    {
       "name": "ファイルの原本を段階的に再確認するAI記憶手法",
       "genre": "article",
       "url": "https://x.com/OLDPANN/status/2137913927543759282",
@@ -189688,6 +190787,29 @@
       "purposes": [
         "security",
         "hardware"
+      ]
+    },
+    {
+      "name": "ブラウザ自動化で再読込を減らし、セレクターを自己修復する設計",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2137657591727862161",
+      "author": "stretchcloud",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/stretchcloud/status/2137657591727862161"
+      ],
+      "fetched_at": "2027-01-01T17:31:16.729487+00:00",
+      "path": "articles/2026-12-28-stretchcloud-73510531.md",
+      "purposes": [
+        "automation",
+        "web-ui"
       ]
     },
     {
@@ -203234,6 +204356,28 @@
       ]
     },
     {
+      "name": "情報漏えい事案の読み解き方と利用者の確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2137747581359059223"
+      ],
+      "fetched_at": "2027-01-01T17:46:06.527326+00:00",
+      "path": "articles/2026-12-29-h_a_t_a_r_a_k_e-a67089e3.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "情報漏えい報道の確度を見分ける実務上の注意点",
       "genre": "article",
       "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138119416349184010",
@@ -203295,6 +204439,28 @@
       ],
       "fetched_at": "2027-01-01T06:15:36.330062+00:00",
       "path": "articles/2027-01-01-h_a_t_a_r_a_k_e-b3f64412.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
+      "name": "情報漏洩ニュースから確認する連携認証情報と顧客データの扱い",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138954915066347961"
+      ],
+      "fetched_at": "2027-01-01T17:43:19.519713+00:00",
+      "path": "articles/2027-01-01-h_a_t_a_r_a_k_e-cbf374f9.md",
       "purposes": [
         "security"
       ]
@@ -207507,6 +208673,28 @@
       ]
     },
     {
+      "name": "漫画PNGの吹き出し・文字・線を確認しながら変換するCLIP Drop",
+      "genre": "article",
+      "url": "https://x.com/FURUYAN123456/status/2138970797280735634",
+      "author": "FURUYAN123456",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138970797280735634"
+      ],
+      "fetched_at": "2027-01-01T17:27:33.734601+00:00",
+      "path": "articles/2027-01-01-furuyan123456-png-clip-drop.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "漫画ページをKling 4.5でアニメ化する手順",
       "genre": "article",
       "url": "https://x.com/sulfursz/status/2132538983020409120",
@@ -207743,6 +208931,28 @@
       "purposes": [
         "agent",
         "ops"
+      ]
+    },
+    {
+      "name": "無料STGを継続更新するための段階的な演出改善",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138915632389468274",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138915632389468274"
+      ],
+      "fetched_at": "2027-01-01T17:07:38.517525+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-stg.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -210020,6 +211230,28 @@
       "path": "articles/2026-12-31-ai_hakase-e443e582.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "生成速度を比較する際の推論ベンチマーク条件",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2126160980271100194",
+      "author": "mapte_fireball",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2126160980271100194"
+      ],
+      "fetched_at": "2027-01-01T17:31:47.620026+00:00",
+      "path": "articles/2026-11-27-mapte_fireball-b5f5cb0d.md",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -271870,6 +273102,27 @@
       ]
     },
     {
+      "name": "9,4 Millionen Zeilen Code. Zwei Programmierer. Und keiner von uns liest den Code mehr.",
+      "genre": "coding-agent",
+      "url": "https://x.com/i/article/2135939679904059392",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "集計値と分析は著者が述べたもので、元ログや集計コードは記事内で提示されておらず独立検証・再現は未確認。著者自身もGoogleのログ欠損、Codexのサブエージェント識別、タスク難易度の差などを限界として挙げている。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138933262215180610"
+      ],
+      "fetched_at": "2027-01-01T17:36:09.535084+00:00",
+      "path": "articles/2026-12-24-author-9-4-millionen-zeilen-code.-zwei-programmierer.-und-keiner-von-uns-liest-den-code.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AI Character Studio",
       "genre": "coding-agent",
       "url": "https://github.com/houyu998/ai-character-studio",
@@ -272366,6 +273619,36 @@
         "coding-agent",
         "3d-motion",
         "game"
+      ]
+    },
+    {
+      "name": "Basil-1B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Rhine-AI/basil-1b",
+      "model": "Rhine-AI/basil-1b",
+      "license": "apache-2.0",
+      "downloads": 4149,
+      "likes": 78,
+      "created": "2026-12-08",
+      "updated": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク精度・速度は配布者が記載した測定結果で、独立した再測定は確認していない。H200での記載値を他の環境に一般化できるかは不明。",
+      "type": "model",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137683877279985678"
+      ],
+      "fetched_at": "2027-01-01T17:39:36Z",
+      "path": "models/coding-agent/rhine-ai-basil-1b.md",
+      "summary": "数学・コードを中心とする文章生成と推論を目的とした、1Bパラメータのブロック拡散言語モデル。公式モデルカードには Transformers を使う方法と、専用の basil-infer による単体・連続バッチ推論の例がある。評価値や生成速度は配布者の報告値。",
+      "purposes": [
+        "coding-agent",
+        "language",
+        "writing",
+        "model-design"
       ]
     },
     {
@@ -383727,6 +385010,41 @@
       ]
     },
     {
+      "name": "Docsify",
+      "genre": "other",
+      "url": "https://github.com/docsifyjs/docsify",
+      "repo": "docsifyjs/docsify",
+      "license": "MIT",
+      "stars": 31627,
+      "language": "JavaScript",
+      "created": "2016-11-20",
+      "updated": "2026-12-31",
+      "forks": 5782,
+      "open_issues": 113,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 52,
+      "size_kb": 31626,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137722016161468824"
+      ],
+      "fetched_at": "2027-01-01T17:43:51.562699+00:00",
+      "path": "entries/other/docsifyjs-docsify.md",
+      "summary": "Markdownファイルをウェブサイトとして表示するドキュメントサイトジェネレーター。静的HTMLの事前ビルドなしで利用でき、全文検索プラグイン、複数テーマ、プラグインAPI、絵文字に対応するとREADMEに記載されています。",
+      "purposes": [
+        "rag",
+        "web-ui"
+      ]
+    },
+    {
       "name": "HeroUI",
       "genre": "other",
       "url": "https://github.com/heroui-inc/heroui",
@@ -387652,6 +388970,41 @@
       "purposes": [
         "automation",
         "ops"
+      ]
+    },
+    {
+      "name": "MkDocs",
+      "genre": "other",
+      "url": "https://github.com/mkdocs/mkdocs",
+      "repo": "mkdocs/mkdocs",
+      "license": "BSD-2-Clause",
+      "stars": 22626,
+      "language": "Python",
+      "created": "2014-01-11",
+      "updated": "2025-10-20",
+      "forks": 2695,
+      "open_issues": 178,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 33238,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub上の直近30日・90日のコミット数はいずれも0件（2027-01-01取得）。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137722016161468824"
+      ],
+      "fetched_at": "2027-01-01T17:44:14.120383+00:00",
+      "path": "entries/other/mkdocs-mkdocs.md",
+      "summary": "Markdownファイルと単一のYAML設定ファイルから、プロジェクト文書向けの静的HTMLサイトを生成する。プラグインやMarkdown拡張で機能を拡張でき、組み込み・サードパーティ製テーマを利用できる。生成した文書は静的ファイルを配信できる場所に公開できる。",
+      "purposes": [
+        "web-ui",
+        "hardware"
       ]
     },
     {
@@ -422491,6 +423844,40 @@
       "fetched_at": "2026-12-09T06:35:18.000870+00:00",
       "path": "entries/other/silentely-esim-tools.md",
       "summary": "作者は、既存のGiffgaffまたはSimyo契約者向けに、物理SIMからeSIMへの切替、端末変更時のeSIM移行、QRコードとLPA文字列の生成に対応すると説明している。GiffgaffはSMS認証による有効化、または公式アプリで£10を支払済みの場合のeSIM取得、Simyoはアカウントログイン後の端末変更または",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Livegrep",
+      "genre": "other",
+      "url": "https://github.com/livegrep/livegrep",
+      "repo": "livegrep/livegrep",
+      "license": "unknown",
+      "stars": 2246,
+      "language": "C++",
+      "created": "2013-02-10",
+      "updated": "2026-12-20",
+      "forks": 205,
+      "open_issues": 62,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 8930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスの詳細をCOPYINGに案内していますが、その内容は今回の確認資料に含まれていないため、ライセンス条件は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2137678731325882860"
+      ],
+      "fetched_at": "2027-01-01T17:39:00.341234+00:00",
+      "path": "entries/other/livegrep-livegrep.md",
+      "summary": "公式READMEによると、Livegrepはソースリポジトリをインデックス化し、正規表現で対話的に検索するツールです。codesearchがソースコードを読み込み、インデックスを維持して検索を処理し、livegrepのWebインターフェースはcodesearchへTCP接続します。インデックスファイルを保存・再利用でき",
       "purposes": [
         "unclassified"
       ]
@@ -462262,6 +463649,40 @@
       ]
     },
     {
+      "name": "emad-ii/physics — Leanによる物理学の形式化",
+      "genre": "other",
+      "url": "https://github.com/emad-ii/physics",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは物理学上の広範な主張を述べているが、この確認では証明の妥当性や再現性を独立検証していない。Leanのバージョンやビルド手順などの実行条件も添付READMEからは確認できない。",
+      "repo": "emad-ii/physics",
+      "stars": 104,
+      "forks": 17,
+      "open_issues": 2,
+      "size_kb": 2069,
+      "language": "Lean",
+      "created": "2026-12-31",
+      "updated": "2027-01-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/EMostaque/status/2138747770043564228"
+      ],
+      "fetched_at": "2027-01-01T17:20:58.719139+00:00",
+      "path": "entries/other/emad-ii-physics.md",
+      "summary": "Leanで物理学に関する定理・導出を形式化するプロジェクト。READMEは「Determination.lean」の該当箇所に、著者が「The unique law of physics」と呼ぶ定理があると案内している。",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "OpenD2 (d2-web)",
       "genre": "other",
       "url": "https://github.com/Virtastic/d2-web",
@@ -466114,6 +467535,41 @@
       "summary": "READMEによると、love、career、health、wealth、travelなどのカテゴリで占い結果を生成するAPIです。GETエンドポイントを呼び出し、fortune、insight、timeframe、categoryなどを含むレスポンスを受け取る例が掲載されています。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Basil-1B",
+      "genre": "other",
+      "url": "https://github.com/Rhine-AI-Lab/basil",
+      "repo": "Rhine-AI-Lab/basil",
+      "license": "unknown",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-30",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 2554,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADMEに記載された作者報告で、独立した再測定は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137683877279985678"
+      ],
+      "fetched_at": "2027-01-01T17:40:33.822997+00:00",
+      "path": "entries/other/rhine-ai-lab-basil.md",
+      "summary": "Basil-1Bの推論、事前学習、教師ありファインチューニング、強化学習などの事後学習、モデルマージ、Temporal Self-Distillationを扱うコードを提供。READMEは数学・コード向けの1Bパラメータ拡散言語モデルと説明している。",
+      "purposes": [
+        "training",
+        "language"
       ]
     },
     {
@@ -481248,6 +482704,29 @@
       ]
     },
     {
+      "name": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "genre": "other",
+      "url": "https://arxiv.org/abs/2612.37545",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中の性能・計算量は著者らの報告であり、独立した再現や実測は確認していない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2137683877279985678"
+      ],
+      "fetched_at": "2027-01-01T17:39:13.937877+00:00",
+      "path": "articles/2026-12-22-author-basil-1b-building-a-reasoning-diffusion-language-model-with-resource-efficient-t.md",
+      "purposes": [
+        "training",
+        "language",
+        "model-design"
+      ]
+    },
+    {
       "name": "BiRefNet",
       "genre": "other",
       "url": "https://huggingface.co/ZhengPeng7/BiRefNet",
@@ -486221,6 +487700,40 @@
       "summary": "READMEは、住民が自分で学ぶ内容や発明を選び、LLMが住民の思考を担う文明シミュレーションとして紹介している。住民の個性・夢、村づくり、季節と時間の変化、集落から都市への発展、知識の記録などを備えると説明。1日のゲーム時間は15分。",
       "purposes": [
         "language"
+      ]
+    },
+    {
+      "name": "Pixel Physics Icebreaker",
+      "genre": "other",
+      "url": "https://github.com/dominonotesexpert/pixel-physics-icebreaker",
+      "repo": "dominonotesexpert/pixel-physics-icebreaker",
+      "license": "MIT",
+      "stars": 0,
+      "language": "HTML",
+      "created": "2027-01-01",
+      "updated": "2027-01-01",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 9992,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応環境・依存関係・MITライセンスの説明は提供されたREADMEの記述に基づき、独立した実行確認はしていません。README記載のブラウザー動作、60 FPS、移植性や再現性は未確認です。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2139008486713286834"
+      ],
+      "fetched_at": "2027-01-01T17:16:44.820541+00:00",
+      "path": "entries/other/dominonotesexpert-pixel-physics-icebreaker.md",
+      "summary": "READMEによると、Planck.js/Box2DのWeldJointで氷板の破壊を表現するブラウザー実験室があり、分割表示、衝撃波、6層の表示切替、物理パラメーター調整、操作モード、解像度切替を備えます。Godot 4向けのGDScriptとシェーダー、C++17のオフライン参照レンダラーも含むと説明されています。",
+      "purposes": [
+        "game"
       ]
     },
     {
