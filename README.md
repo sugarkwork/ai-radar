@@ -124,53 +124,53 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 17252 件** — リポジトリ 9474, プロンプト 25, リンク集 501, モデル 1029, 記事 6223
+**収録 17300 件** — リポジトリ 9482, プロンプト 25, リンク集 501, モデル 1030, 記事 6262
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 9474 |
+| リポジトリ | 9482 |
 | プロンプト | 25 |
 | リンク集 | 501 |
-| モデル | 1029 |
-| 記事 | 6223 |
+| モデル | 1030 |
+| 記事 | 6262 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
-| 用途未判定 | 2589 | `unclassified` |
-| 3D・モーション | 2502 | `3d-motion` |
-| コーディングエージェント | 2462 | `coding-agent` |
-| Web・UIデザイン | 1454 | `web-ui` |
-| モデル推論・配信 | 1415 | `model-serving` |
-| 言語モデル・自然言語処理 | 1384 | `language` |
-| 動画生成・編集 | 1365 | `video-gen` |
-| AIエージェント | 1281 | `agent` |
-| エージェント基盤・スキル開発 | 1042 | `agent-framework` |
+| 用途未判定 | 2605 | `unclassified` |
+| 3D・モーション | 2509 | `3d-motion` |
+| コーディングエージェント | 2466 | `coding-agent` |
+| Web・UIデザイン | 1455 | `web-ui` |
+| モデル推論・配信 | 1419 | `model-serving` |
+| 言語モデル・自然言語処理 | 1387 | `language` |
+| 動画生成・編集 | 1368 | `video-gen` |
+| AIエージェント | 1285 | `agent` |
+| エージェント基盤・スキル開発 | 1043 | `agent-framework` |
 | 音声認識・合成・音響 | 1000 | `tts-audio` |
+| ソフトウェア開発・テスト | 945 | `development` |
 | 作画・グラフィックデザイン | 944 | `graphics` |
-| ソフトウェア開発・テスト | 943 | `development` |
 | 画像生成・編集 | 830 | `image-gen` |
-| アニメーション・映像合成 | 825 | `animation` |
-| 制作素材・アセット | 730 | `assets` |
-| MCPサーバー | 719 | `mcp-server` |
-| 評価・ベンチマーク | 688 | `eval` |
-| モデル学習・調整 | 622 | `training` |
-| モデル設計・研究 | 596 | `model-design` |
-| データ分析・可視化 | 550 | `data` |
-| セキュリティ・プライバシー | 528 | `security` |
-| 金融・クオンツ | 521 | `finance-quant` |
+| アニメーション・映像合成 | 826 | `animation` |
+| 制作素材・アセット | 731 | `assets` |
+| MCPサーバー | 722 | `mcp-server` |
+| 評価・ベンチマーク | 689 | `eval` |
+| モデル学習・調整 | 626 | `training` |
+| モデル設計・研究 | 597 | `model-design` |
+| データ分析・可視化 | 551 | `data` |
+| セキュリティ・プライバシー | 529 | `security` |
+| 金融・クオンツ | 522 | `finance-quant` |
 | 文書処理・資料作成 | 482 | `documents` |
-| ゲーム開発 | 424 | `game` |
+| ゲーム開発 | 425 | `game` |
 | RAG・検索 | 388 | `rag` |
 | 対話AI・アシスタント | 385 | `assistant` |
 | メディア再生・変換 | 361 | `media` |
 | プロンプト設計 | 351 | `prompting` |
-| インフラ・運用 | 326 | `ops` |
+| インフラ・運用 | 327 | `ops` |
 | ハードウェア・組み込み | 314 | `hardware` |
 | 画像認識・マルチモーダル | 276 | `vision` |
 | 学習・教育 | 235 | `learning` |
-| ロボティクス・自動運転 | 233 | `robotics` |
+| ロボティクス・自動運転 | 234 | `robotics` |
 | 文章制作・編集 | 214 | `writing` |
 | 業務自動化 | 209 | `automation` |
 | 端末操作・システム管理 | 209 | `system` |
@@ -182,7 +182,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 科学・医療研究 | 123 | `science` |
 | 事業・マーケティング | 103 | `business` |
 | ネットワーク・通信 | 102 | `network` |
-| 法務・制度・ガバナンス | 58 | `policy` |
+| 法務・制度・ガバナンス | 59 | `policy` |
 
 JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従来の `genre` は互換用に保持しています。
 
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 15202 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 15247 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
