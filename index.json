@@ -1,5 +1,5 @@
 {
-  "count": 18491,
+  "count": 18527,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -83458,6 +83458,28 @@
       ]
     },
     {
+      "name": "AIでDeFiを扱う前に確認したいテスト環境とウォレットの安全策",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126303074130043328",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126303074130043328"
+      ],
+      "fetched_at": "2027-01-01T14:41:17.231678+00:00",
+      "path": "articles/2026-11-27-joejossy_12-ai-defi.md",
+      "purposes": [
+        "mcp-server"
+      ]
+    },
+    {
       "name": "AIでの3Dゲーム制作に使うリグ付きキャラクター・アニメーション素材の検討",
       "genre": "article",
       "url": "https://x.com/boo2ai/status/2138188842309984503",
@@ -86025,6 +86047,28 @@
       ]
     },
     {
+      "name": "AIエージェントで作ったサイトの公開前レンダリング確認",
+      "genre": "article",
+      "url": "https://x.com/__863__/status/2139002574212661271",
+      "author": "__863__",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/__863__/status/2139002574212661271"
+      ],
+      "fetched_at": "2027-01-01T14:31:49.732432+00:00",
+      "path": "articles/2027-01-01-863-ai.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "AIエージェントで商品広告画像と短尺動画を制作する活用例",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2138511643252600896",
@@ -86652,6 +86696,29 @@
       "path": "articles/2026-11-04-author-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "AIエージェントの調査・制作に使えるリポジトリや拡張の選び方",
+      "genre": "article",
+      "url": "https://x.com/AShyshko/status/2139002946188726607",
+      "author": "AShyshko",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AShyshko/status/2139002946188726607"
+      ],
+      "fetched_at": "2027-01-01T14:37:00.621819+00:00",
+      "path": "articles/2027-01-01-ashyshko-ai.md",
+      "purposes": [
+        "agent",
+        "graphics"
       ]
     },
     {
@@ -89997,6 +90064,28 @@
       ]
     },
     {
+      "name": "AI文章判定ツールを文章の著者確認に使う際の限界",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138685364130963938",
+      "author": "RoundtableSpace",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138685364130963938"
+      ],
+      "fetched_at": "2027-01-01T14:27:25.206332+00:00",
+      "path": "articles/2026-12-31-roundtablespace-ai-b73a106db9bed0aa.md",
+      "purposes": [
+        "learning"
+      ]
+    },
+    {
       "name": "AI日本語原稿を文の構造から推敲する「yomiyasu」の検討ポイント",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2126084842773447076",
@@ -90349,6 +90438,28 @@
       ]
     },
     {
+      "name": "AI株価予測を使った吉野家HDの分析と株主優待比較",
+      "genre": "article",
+      "url": "https://x.com/shiho_data/status/2126296491044241817",
+      "author": "shiho_data",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/shiho_data/status/2126296491044241817"
+      ],
+      "fetched_at": "2027-01-01T14:09:05.620034+00:00",
+      "path": "articles/2026-11-27-shiho_data-ai-hd.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "AI検索時代のサービスページに具体的に記載する項目",
       "genre": "article",
       "url": "https://x.com/Mieruca_kun/status/2120817431572840855",
@@ -90501,6 +90612,28 @@
       ]
     },
     {
+      "name": "AI活用の変化を振り返る年次記録と、過去記事を部品集として使う発想",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138957711891128536",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138957711891128536"
+      ],
+      "fetched_at": "2027-01-01T14:19:11.518457+00:00",
+      "path": "articles/2027-01-01-tetumemo-ai-76575a3052219711.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "AI活用の実例から考える、開発・創作・反復業務の進め方",
       "genre": "article",
       "url": "https://x.com/Karloeb0/status/2138882915765535054",
@@ -90564,6 +90697,28 @@
       ],
       "fetched_at": "2026-12-31T15:54:05.217889+00:00",
       "path": "articles/2026-12-31-tetumemo-ai-skills-14fde705c2736021.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI活用ナビで悩みに合う記事やSkillsを探す",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138982095355818001",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138982095355818001"
+      ],
+      "fetched_at": "2027-01-01T14:27:26.010534+00:00",
+      "path": "articles/2027-01-01-tetumemo-ai-skills.md",
       "purposes": [
         "unclassified"
       ]
@@ -100031,6 +100186,28 @@
       ]
     },
     {
+      "name": "BlenderでAI映像の空間・カメラ・光を継続利用する制作案",
+      "genre": "article",
+      "url": "https://x.com/shiwu0x0/status/2138994276835209492",
+      "author": "shiwu0x0",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/shiwu0x0/status/2138994276835209492"
+      ],
+      "fetched_at": "2027-01-01T14:36:08.714157+00:00",
+      "path": "articles/2027-01-01-shiwu0x0-blender-ai.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "BlenderでGPU物理シミュレーションを使い、布やソフトボディの試行を短縮する",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138092714302542075",
@@ -100120,6 +100297,29 @@
         "3d-motion",
         "coding-agent",
         "animation"
+      ]
+    },
+    {
+      "name": "Blenderでアニメ調とリアル調を混ぜた陰影を試す",
+      "genre": "article",
+      "url": "https://x.com/mako_reboot/status/2138994289179025659",
+      "author": "mako_reboot",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mako_reboot/status/2138994289179025659"
+      ],
+      "fetched_at": "2027-01-01T14:34:29.631973+00:00",
+      "path": "articles/2027-01-01-mako_reboot-blender.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -109305,6 +109505,73 @@
       "path": "articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "Coding Agentの回帰修復能力を評価し、テスト反馈を実行ループに組み込む",
+      "genre": "article",
+      "url": "https://x.com/JacobJiang12290/status/2139003125692297260",
+      "author": "JacobJiang12290",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JacobJiang12290/status/2139003125692297260"
+      ],
+      "fetched_at": "2027-01-01T14:28:59.309812+00:00",
+      "path": "articles/2027-01-01-jacobjiang12290-coding-agent.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Coding Agentの自動記憶を使う前に、ルールの置き場所と費用を見直す",
+      "genre": "article",
+      "url": "https://x.com/JacobJiang12290/status/2139003119929298989",
+      "author": "JacobJiang12290",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JacobJiang12290/status/2139003119929298989"
+      ],
+      "fetched_at": "2027-01-01T14:29:34.410951+00:00",
+      "path": "articles/2027-01-01-jacobjiang12290-coding-agent-aaadcc8266e63b36.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
+      "name": "Coding Agent向け低ビット量子化の長期タスク評価",
+      "genre": "article",
+      "url": "https://x.com/JacobJiang12290/status/2139003136639410511",
+      "author": "JacobJiang12290",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JacobJiang12290/status/2139003136639410511"
+      ],
+      "fetched_at": "2027-01-01T14:28:54.319404+00:00",
+      "path": "articles/2027-01-01-jacobjiang12290-coding-agent-a2e701134cccf339.md",
+      "purposes": [
+        "coding-agent",
+        "model-serving"
       ]
     },
     {
@@ -120860,6 +121127,28 @@
       ],
       "fetched_at": "2026-12-31T21:16:17.845452+00:00",
       "path": "articles/2026-12-29-roundtablespace-gta-6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GTA 6のギャングの隠れ家をまとめて確認する投稿",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2138760861586170016",
+      "author": "RoundtableSpace",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2138760861586170016"
+      ],
+      "fetched_at": "2027-01-01T14:26:11.823797+00:00",
+      "path": "articles/2026-12-31-roundtablespace-gta-6-5979f2e774c734fe.md",
       "purposes": [
         "unclassified"
       ]
@@ -147994,6 +148283,28 @@
       ]
     },
     {
+      "name": "Obsidianを複数のAIエージェントで共有する知識基盤として使う",
+      "genre": "article",
+      "url": "https://x.com/cutetoxicguy/status/2126300015484383666",
+      "author": "cutetoxicguy",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2126300015484383666"
+      ],
+      "fetched_at": "2027-01-01T14:13:56.513376+00:00",
+      "path": "articles/2026-11-27-cutetoxicguy-obsidian-ai.md",
+      "purposes": [
+        "agent"
+      ]
+    },
+    {
       "name": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
       "genre": "article",
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -150885,6 +151196,28 @@
       "path": "articles/2026-12-29-aiexplorertim-paperless-ngx.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "Parallax Mappingを使った髪の流れに沿うハイライト表現",
+      "genre": "article",
+      "url": "https://x.com/sazin_no_nakade/status/2138983580470497437",
+      "author": "sazin_no_nakade",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/sazin_no_nakade/status/2138983580470497437"
+      ],
+      "fetched_at": "2027-01-01T14:38:34.410492+00:00",
+      "path": "articles/2027-01-01-sazin_no_nakade-parallax-mapping.md",
+      "purposes": [
+        "assets"
       ]
     },
     {
@@ -157406,6 +157739,31 @@
       "path": "articles/2026-11-27-libinyaminai-rust.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Rust製Blender MCPによるAIモデリング工程の操作案",
+      "genre": "article",
+      "url": "https://x.com/Flaimarina/status/2138996584939676099",
+      "author": "Flaimarina",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Flaimarina/status/2138996584939676099"
+      ],
+      "fetched_at": "2027-01-01T14:34:20.734195+00:00",
+      "path": "articles/2027-01-01-flaimarina-rust-blender-mcp-ai.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "agent",
+        "animation"
       ]
     },
     {
@@ -167623,6 +167981,28 @@
       "purposes": [
         "training",
         "writing"
+      ]
+    },
+    {
+      "name": "ToysRustの小容量Windowsユーティリティを検討する視点",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2139001064917438895",
+      "author": "Ryrenz",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2139001064917438895"
+      ],
+      "fetched_at": "2027-01-01T14:31:31.410921+00:00",
+      "path": "articles/2027-01-01-ryrenz-toysrust-windows.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -181630,6 +182010,28 @@
       ]
     },
     {
+      "name": "ウォレット連携をミームトークンの利用者接点として捉える",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126302444925681952",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126302444925681952"
+      ],
+      "fetched_at": "2027-01-01T14:40:13.208479+00:00",
+      "path": "articles/2026-11-27-joejossy_12-8df5fc83.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "ウォーレン・バフェットの言葉を20個紹介するX記事",
       "genre": "article",
       "url": "https://x.com/noirinvestor/status/2127908142835183921",
@@ -182415,6 +182817,28 @@
       "path": "articles/2026-11-26-author-2-13.5-3-4.1.md",
       "purposes": [
         "finance-quant"
+      ]
+    },
+    {
+      "name": "カベスタニーの巨匠の匿名性と彫刻遺産をたどる視点",
+      "genre": "article",
+      "url": "https://x.com/arnaudmercier/status/2138964404536222115",
+      "author": "arnaudmercier",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2138964404536222115"
+      ],
+      "fetched_at": "2027-01-01T14:21:37.105960+00:00",
+      "path": "articles/2027-01-01-arnaudmercier-827e9803.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -184985,6 +185409,28 @@
       ]
     },
     {
+      "name": "スマホ利用中のAI使用量を確認する活用案",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138885477931548945",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138885477931548945"
+      ],
+      "fetched_at": "2027-01-01T14:23:01.124149+00:00",
+      "path": "articles/2027-01-01-tetumemo-ai-41ebea1896b3ade5.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "スマホ動画からMixamo対応3Dキャラクターへ動作を移す制作案",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138900532475408442",
@@ -185438,6 +185884,29 @@
       "path": "articles/2026-12-29-stretchcloud-ai-8358d4cae4dd4a9a.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "テクスチャベイク前にメッシュ数を見直す3Dモデル制作",
+      "genre": "article",
+      "url": "https://x.com/CorvusGMod/status/2138986024323707262",
+      "author": "CorvusGMod",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/CorvusGMod/status/2138986024323707262"
+      ],
+      "fetched_at": "2027-01-01T14:38:36.025252+00:00",
+      "path": "articles/2027-01-01-corvusgmod-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -191549,6 +192018,28 @@
       ]
     },
     {
+      "name": "保有額と利回りから運用全体の加重平均を再計算する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126305540393312567",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126305540393312567"
+      ],
+      "fetched_at": "2027-01-01T14:41:22.826805+00:00",
+      "path": "articles/2026-11-27-joejossy_12-9c9dbb71.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "俯瞰型ARPGで敵の被弾反応に物理歩行を使う設計案",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2137813372603396409",
@@ -193214,6 +193705,29 @@
       ]
     },
     {
+      "name": "動画から編集可能な3D環境を作るSceneAnythingの制作・シミュレーション用途",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2138892201962709502",
+      "author": "RealMarvelX",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2138892201962709502"
+      ],
+      "fetched_at": "2027-01-01T14:22:44.427742+00:00",
+      "path": "articles/2027-01-01-realmarvelx-3d-sceneanything.md",
+      "purposes": [
+        "3d-motion",
+        "robotics"
+      ]
+    },
+    {
       "name": "動画から編集可能な3D空間を作る研究展示の活用案",
       "genre": "article",
       "url": "https://x.com/21Sandwich_ovo/status/2138917821937492296",
@@ -194421,6 +194935,30 @@
       ]
     },
     {
+      "name": "単一RTX 3090での大規模モデル推論性能の検討",
+      "genre": "article",
+      "url": "https://x.com/crazyMLguy/status/2138846055861293138",
+      "author": "crazyMLguy",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138846055861293138"
+      ],
+      "fetched_at": "2027-01-01T14:27:52.917586+00:00",
+      "path": "articles/2027-01-01-crazymlguy-rtx-3090.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "hardware"
+      ]
+    },
+    {
       "name": "単一パス動画生成でループを作る時間位置エンコーディング案",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1yuy2s4/been_working_on_a_way_to_get_perfect_looping/",
@@ -194481,6 +195019,28 @@
       ],
       "fetched_at": "2026-12-31T01:29:52.226292+00:00",
       "path": "articles/2026-12-30-kashmirccq-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "単一動画から編集可能な3Dシーンを作る技術の用途と寸法確認の注意",
+      "genre": "article",
+      "url": "https://x.com/wawa340222/status/2138984700022780084",
+      "author": "wawa340222",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/wawa340222/status/2138984700022780084"
+      ],
+      "fetched_at": "2027-01-01T14:37:01.437387+00:00",
+      "path": "articles/2027-01-01-wawa340222-3d.md",
       "purposes": [
         "3d-motion"
       ]
@@ -197524,6 +198084,31 @@
       ]
     },
     {
+      "name": "定型スクレイピングのLLM呼び出しを減らす設計案",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138937022467432748",
+      "author": "stretchcloud",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138937022467432748"
+      ],
+      "fetched_at": "2027-01-01T14:20:31.116761+00:00",
+      "path": "articles/2027-01-01-stretchcloud-llm.md",
+      "purposes": [
+        "automation",
+        "language",
+        "agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "定期実行ボットの無駄な起動と古い承認を減らす運用案",
       "genre": "article",
       "url": "https://x.com/RealMarvelX/status/2126244037921272058",
@@ -199857,6 +200442,28 @@
       ],
       "fetched_at": "2026-12-31T03:37:54.534492+00:00",
       "path": "articles/2026-12-31-tetumemo-ai-skills.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "悩みに合うAI活用記事やSkillsを探すナビの紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138934113327534486",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138934113327534486"
+      ],
+      "fetched_at": "2027-01-01T14:39:46.421906+00:00",
+      "path": "articles/2027-01-01-tetumemo-ai-skills-5c67c92443c3fad9.md",
       "purposes": [
         "unclassified"
       ]
@@ -203265,6 +203872,29 @@
       "path": "articles/2026-11-17-author-1125.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "楽曲からMVを自動制作する工程設計と反復改善のヒント",
+      "genre": "article",
+      "url": "https://x.com/ahab_developer/status/2138998441300885742",
+      "author": "ahab_developer",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ahab_developer/status/2138998441300885742"
+      ],
+      "fetched_at": "2027-01-01T14:34:00.226289+00:00",
+      "path": "articles/2027-01-01-ahab_developer-mv.md",
+      "purposes": [
+        "video-gen",
+        "writing"
       ]
     },
     {
@@ -209108,6 +209738,28 @@
       ]
     },
     {
+      "name": "米国株調査に使う情報源を目的別に整理する",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2126152280663543934",
+      "author": "bkdgiffug",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2126152280663543934"
+      ],
+      "fetched_at": "2027-01-01T14:30:11.907052+00:00",
+      "path": "articles/2026-11-27-bkdgiffug-df8e8325.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
       "genre": "article",
       "url": "https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia",
@@ -211806,6 +212458,28 @@
       ]
     },
     {
+      "name": "複数のコーディングエージェントを並行運用し、同条件で比較する方法",
+      "genre": "article",
+      "url": "https://x.com/stretchcloud/status/2138952121978601631",
+      "author": "stretchcloud",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/stretchcloud/status/2138952121978601631"
+      ],
+      "fetched_at": "2027-01-01T14:38:35.932990+00:00",
+      "path": "articles/2027-01-01-stretchcloud-937c981d.md",
+      "purposes": [
+        "coding-agent"
+      ]
+    },
+    {
       "name": "複数のコーディングエージェントを統合・並行利用する手法",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2137894654016119294",
@@ -212094,6 +212768,28 @@
       "purposes": [
         "agent",
         "media"
+      ]
+    },
+    {
+      "name": "複数エージェント連携で空回りと誤操作を防ぐ停止・承認設計",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138843914312552646",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138843914312552646"
+      ],
+      "fetched_at": "2027-01-01T14:25:36.043695+00:00",
+      "path": "articles/2027-01-01-tetumemo-1d03ac36.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -212846,6 +213542,28 @@
       ],
       "fetched_at": "2026-12-30T08:31:25.418858+00:00",
       "path": "articles/2026-12-30-tetumemo-749b0186.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "記事を漫画と解説アニメにする制作案の紹介",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138934066028376121",
+      "author": "tetumemo",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138934066028376121"
+      ],
+      "fetched_at": "2027-01-01T14:21:12.051282+00:00",
+      "path": "articles/2027-01-01-tetumemo-8c0501f1.md",
       "purposes": [
         "unclassified"
       ]
@@ -215040,6 +215758,28 @@
       "path": "articles/2026-12-30-stretchcloud-ai-7e17896b073c0a99.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "長時間のコーディングエージェントで文脈劣化を抑える運用案",
+      "genre": "article",
+      "url": "https://x.com/CyberDanielAI/status/2139002454280921172",
+      "author": "CyberDanielAI",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/CyberDanielAI/status/2139002454280921172"
+      ],
+      "fetched_at": "2027-01-01T14:33:00.234223+00:00",
+      "path": "articles/2027-01-01-cyberdanielai-ce831d85.md",
+      "purposes": [
+        "coding-agent"
       ]
     },
     {
@@ -273397,6 +274137,41 @@
       ]
     },
     {
+      "name": "muse-setup-kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/rel-fix/muse-setup-kit",
+      "repo": "rel-fix/muse-setup-kit",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-30",
+      "updated": "2027-01-01",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 559,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象は主にMuseで、常駐文脈やクラウドブラウザなどの説明はMuse環境が前提。READMEに記載された機能・運用方法は独立した実機検証を示すものではなく、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/dongps88/status/2139003209368601068"
+      ],
+      "fetched_at": "2027-01-01T14:32:43.006267+00:00",
+      "path": "entries/coding-agent/rel-fix-muse-setup-kit.md",
+      "summary": "長期利用するエージェントの記憶・ルール・スキルを整理する雛形、スキル、ツールを提供。導入形は最小、完成形、記憶DB移行形から選び、記憶をSQLiteで管理する構成は記憶DB移行形に含まれる。READMEでは、記憶の検索・運用、ルールのカテゴリ分け、スキルの索引管理、取り込み候補の精査、配線確認ツールなどを説明している。",
+      "purposes": [
+        "coding-agent",
+        "data"
+      ]
+    },
+    {
       "name": "oh-my-musecode",
       "genre": "coding-agent",
       "url": "https://github.com/siddicky/oh-my-musecode",
@@ -297219,6 +297994,27 @@
       ],
       "fetched_at": "2026-12-31T14:13:50.730686+00:00",
       "path": "articles/2026-11-14-author-11-9-13-44-3-050.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
+      "name": "〖AEGIS_AI 株価予測〗今週5戦全勝のAIが吉野家HD（9861.T）を冷徹解析！マックVS吉野家、優待でお得なのはどっち？",
+      "genre": "finance-quant",
+      "url": "https://note.com/ikds/n/n165eafecca2b?sub_rt=share_pw",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は予測に使ったデータの取得元や算出手順、シナリオ確率の導出方法を示していないため、分析の再現性と主張の正確性は未確認。記事中の「今週5戦全勝」や各銘柄の数値・結果も著者の記述であり、独立に検証した実績ではない。記事には特定水準での損切り・エントリー等の行動提案が含まれる。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/shiho_data/status/2126296491044241817"
+      ],
+      "fetched_at": "2027-01-01T14:08:16.728251+00:00",
+      "path": "articles/2026-11-27-author-aegis_ai-5-ai-hd-9861.t-vs-41b9cc1327.md",
       "purposes": [
         "finance-quant"
       ]
@@ -355460,6 +356256,41 @@
       "purposes": [
         "model-serving",
         "model-design"
+      ]
+    },
+    {
+      "name": "Delta Inference Engine",
+      "genre": "model-serving",
+      "url": "https://github.com/musicurgy/delta-inference-engine",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の速度は開発者報告。READMEの表では192 GB時49.8 tok/s、64 GB時29.0 tok/sで、投稿の50 tok/s・30 tok/sとは数値が少し異なる。READMEでは速度に回答品質へ影響するショートカットを使用すると説明しているが、その詳細や品質への影響はここで確認できる範囲に含まれていない。",
+      "repo": "musicurgy/delta-inference-engine",
+      "stars": 120,
+      "forks": 17,
+      "open_issues": 3,
+      "size_kb": 71323,
+      "language": "C++",
+      "created": "2026-10-26",
+      "updated": "2027-01-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2138846055861293138"
+      ],
+      "fetched_at": "2027-01-01T14:24:42.012571+00:00",
+      "path": "entries/model-serving/musicurgy-delta-inference-engine.md",
+      "summary": "公式READMEによると、Windows上でDeepSeek-V4.1-Flash-1214（552 billion parameters）を単一のNVIDIA RTX GPUとシステムRAMで実行する。チャット画面とOpenAI・Anthropic互換APIを提供し、Ollama APIにも対応すると記載されている。",
+      "purposes": [
+        "model-serving",
+        "integration"
       ]
     },
     {
