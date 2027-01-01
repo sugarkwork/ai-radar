@@ -20,16 +20,38 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/google-antigravity/antigravity-sdk-python>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/google/adk-python>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sickn33/agentic-awesome-skills>。
+- [X: pyrongoza の投稿](https://x.com/pyrongoza/status/2138989617395470440)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: menzo_jp の投稿](https://x.com/menzo_jp/status/2139001981259940077)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2138977893573411163)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: kanta13jp1 の投稿](https://x.com/kanta13jp1/status/2138964890564124866)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: hegdedarsh の投稿](https://x.com/hegdedarsh/status/2139001653055705504)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2139002562372395042)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://x.com/Alibaba_Qwen/status/2138470285439598687>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ArtificialAnlys/status/2138558499407749511>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://x.com/elonmusk/status/2138747821062861268>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://x.com/elonmusk/status/2138751939575746665>。
+- [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2138972594984657176)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2138965236837462230)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2137841093198909726)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2138970354286756290)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ganfanren_ai/status/2138938699098497143>。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2138970037117747212)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2126315113766699401)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Zhuguan135351 の投稿](https://x.com/Zhuguan135351/status/2126320461613256836)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: Stellxv の投稿](https://x.com/Stellxv/status/2138981912635211897)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2138768535610589401)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2138764500056912123)
