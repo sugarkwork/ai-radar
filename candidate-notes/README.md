@@ -193,6 +193,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mitsuky68k の投稿](https://x.com/mitsuky68k/status/2137866952261652967)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: michaelnemtsev の投稿](https://x.com/michaelnemtsev/status/2138820805018505593)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: menghuanbiu の投稿](https://x.com/menghuanbiu/status/2137815348997136732)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: marvinmary99 の投稿](https://x.com/marvinmary99/status/2126174146631782601)
@@ -248,6 +250,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: flxrnc の投稿](https://x.com/flxrnc/status/2138690420200886751)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: flxrnc の投稿](https://x.com/flxrnc/status/2126058527173029951)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2137897675441742127)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: fengqing_tech の投稿](https://x.com/fengqing_tech/status/2138261336207528012)
@@ -372,6 +376,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ahab_developer の投稿](https://x.com/ahab_developer/status/2138164840200049047)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/Duo-1.2-distill-quant>。
+- [X: ahab_developer の投稿](https://x.com/ahab_developer/status/2137801646797447624)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ahab_developer の投稿](https://x.com/ahab_developer/status/2137801594943225919)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Venomz0_ の投稿](https://x.com/Venomz0_/status/2138653060557623600)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Venomz0_ の投稿](https://x.com/Venomz0_/status/2138470940338196786)
@@ -394,8 +402,12 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2137802578159444409)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Tech_Ai_Alan の投稿](https://x.com/Tech_Ai_Alan/status/2126177047764680717)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: SpaceXSI の投稿](https://x.com/SpaceXSI/status/2138737888007487986)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Sophia_Ai0 の投稿](https://x.com/Sophia_Ai0/status/2126178613393584488)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/oxylabs/web-api>。
 - [X: SolutionB2u の投稿](https://x.com/SolutionB2u/status/2126156842715824196)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SlipperyGem の投稿](https://x.com/SlipperyGem/status/2138678806546383340)
@@ -532,6 +544,8 @@
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2137896471542583301)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: EianLu の投稿](https://x.com/EianLu/status/2126199131341545556)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Eason__08 の投稿](https://x.com/Eason__08/status/2137904789447160314)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Eason__08 の投稿](https://x.com/Eason__08/status/2137842264982573250)
@@ -550,6 +564,11 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: BugNaR0k の投稿](https://x.com/BugNaR0k/status/2138770934303449508)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2126036308707455030)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/hesreallyhim/awesome-claude-code>。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2126096985950425230)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/neoclassic_tech/status/2126013424970961297>。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2126053097151885688)
