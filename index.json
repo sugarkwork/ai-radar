@@ -1,5 +1,5 @@
 {
-  "count": 17716,
+  "count": 17844,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15732,6 +15732,40 @@
       ]
     },
     {
+      "name": "TRELLIS.3",
+      "genre": "3d-motion",
+      "url": "https://github.com/microsoft/TRELLIS.3",
+      "repo": "microsoft/TRELLIS.3",
+      "license": "MIT",
+      "stars": 300,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-31",
+      "forks": 8,
+      "open_issues": 5,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 634095,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は部分編集を主な公開機能として説明するが、公式READMEは現行リポジトリの提供物をshape generation inference codeのみとしている。最大2048³生成、最大8枚の参照画像、3D VAE不要についてはREADMEと一致。 READMEでは推論コードが提供するのはshape generationのみとされ、部分編集は現行リポジトリの提供機能として確認できない。学習コードと事前学習済み重みは未公開で、利用には別途チェックポイントが必要。Auxiliary modelには別ライセンスが適用され、RMBGの公開重みは非商用条件。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138787971595943973"
+      ],
+      "fetched_at": "2027-01-01T07:40:56.114020+00:00",
+      "path": "entries/3d-motion/microsoft-trellis.3.md",
+      "summary": "公式READMEによると、画像最大8枚と任意のテキスト指示から3D形状を生成し、テキストのみ・画像のみの入力にも対応する。解像度は512³、1024³、2048³を選択できる。単一モデルが3D形状を直接生成し、3D VAEを必要としないとREADMEは説明している。README冒頭の部分編集・領域更新の説明は技術レポー",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "RenderDiffusion",
       "genre": "3d-motion",
       "url": "https://github.com/Anciukevicius/RenderDiffusion",
@@ -28820,6 +28854,41 @@
       ]
     },
     {
+      "name": "Animato",
+      "genre": "3d-motion",
+      "url": "https://github.com/otdnnc/Animato",
+      "repo": "otdnnc/Animato",
+      "license": "unknown",
+      "stars": 22,
+      "language": "TypeScript",
+      "created": "2026-06-03",
+      "updated": "2026-06-03",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3242,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「one-shot accuracy」「first try」などの精度をうたっていますが、独立した動作・精度確認は添付資料から確認できません。READMEはアップロード元ファイルをアニメーション版で上書きすると説明しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138696701305373016"
+      ],
+      "fetched_at": "2027-01-01T07:30:06.689948+00:00",
+      "path": "entries/3d-motion/otdnnc-animato.md",
+      "summary": "リグ済みモデルを読み込み、骨格、ボーン名・親子関係・ローカル軸、シーン単位、既存アニメーションなどを含むプロンプトを生成する。AIが短いBlender Python（bpy）スクリプトを書き、キーフレームとフレーム範囲を設定する。bpyでアニメーションをモデルファイルへ焼き込み、ブラウザーのthree.jsビューアーで",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "BrickFlow",
       "genre": "3d-motion",
       "url": "https://github.com/kulits/BrickFlow",
@@ -35764,6 +35833,41 @@
       ]
     },
     {
+      "name": "Blender Game Asset Pipeline",
+      "genre": "3d-motion",
+      "url": "https://github.com/ruykin/blender-asset-pipeline",
+      "repo": "ruykin/blender-asset-pipeline",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-08-14",
+      "updated": "2026-08-14",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 99294,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138689642635710525"
+      ],
+      "fetched_at": "2027-01-01T07:31:39.408074+00:00",
+      "path": "entries/3d-motion/ruykin-blender-asset-pipeline.md",
+      "summary": "Blender上でローポリ形状を生成し、ベースカラー・タンジェント法線・AO/roughness/metallicを格納したORMテクスチャ、LOD0〜LOD2、GLB、作業用.blend、プレビュー画像を出力する構成。READMEには木箱、樽、壁キット、クリケット用品の生成例が掲載されています。",
+      "purposes": [
+        "3d-motion",
+        "assets"
+      ]
+    },
+    {
       "name": "Claude 3D Shorts",
       "genre": "3d-motion",
       "url": "https://github.com/CodeAndroid1590/claude-3d-shorts",
@@ -37112,6 +37216,29 @@
       "path": "articles/2026-11-17-author-avm-generating-a-scene-as-a-stream-of-views.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "AXON 紹介動画の作例を場面ごとに見る",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/yt-kcnbdjewe0o",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式資料は粒子・接続・軌跡・SVG出力・OBJ入力などの機能と対応環境を説明しているが、記事掲載の個々の作例の設定値や再現手順は示されていない。10万超の粒子は作者の説明で、性能の独立実測ではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138777931883430294"
+      ],
+      "fetched_at": "2027-01-01T07:42:20.805057+00:00",
+      "path": "articles/2026-12-22-author-axon.md",
+      "purposes": [
+        "3d-motion",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -39801,6 +39928,28 @@
       ]
     },
     {
+      "name": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/html/2612.19132v1",
+      "published": "2026-12-06",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138711795053494545"
+      ],
+      "fetched_at": "2027-01-01T07:29:18.190972+00:00",
+      "path": "articles/2026-12-06-author-lightninghead-audio-driven-dit-with-motion-appearance-warping-for-real-time-one.md",
+      "purposes": [
+        "3d-motion",
+        "tts-audio",
+        "animation",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
       "genre": "3d-motion",
       "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
@@ -40186,6 +40335,27 @@
       ],
       "fetched_at": "2026-12-26T08:56:51.833409+00:00",
       "path": "articles/2026-12-26-author-motion-transfer-v2.0-minimax-h3.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "MotionSync R155の紹介とCPU版の導入・操作手順",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/bili-bv1apufzsenm",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が説明する手順・仕様をこの確認で実機検証したものではなく、精度と処理時間も未測定。記事ではGitHub公開版を個人の非商用評価向けとしている。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138682302775660897"
+      ],
+      "fetched_at": "2027-01-01T07:48:16.094838+00:00",
+      "path": "articles/2026-12-22-author-motionsync-r155-cpu.md",
       "purposes": [
         "3d-motion"
       ]
@@ -43333,6 +43503,43 @@
         "agent-framework",
         "coding-agent",
         "media"
+      ]
+    },
+    {
+      "name": "Odysseus",
+      "genre": "agent-framework",
+      "url": "https://github.com/odysseus-dev/odysseus",
+      "repo": "odysseus-dev/odysseus",
+      "license": "AGPL-3.0",
+      "stars": 97245,
+      "language": "Python",
+      "created": "2026-05-31",
+      "updated": "2027-01-01",
+      "forks": 2237,
+      "open_issues": 1759,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 72852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるQwen 3.5を基にした微調整、GAIA等のスコア、モデル容量、Routerが選ぶツール数、Windows/macOSでのサンドボックス挙動は添付READMEでは確認できません。READMEはAjaxの対応版・ハードウェア要件・起動手順の詳細をsetup guideへ案内していますが、その資料は今回の確認対象に含まれていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yupengfei990919/status/2138879548355666046"
+      ],
+      "fetched_at": "2027-01-01T07:30:53.618819+00:00",
+      "path": "entries/agent-framework/odysseus-dev-odysseus.md",
+      "summary": "公式READMEによると、チャットとエージェント、Web閲覧・調査、文書編集、写真編集、メール、ノート、カレンダー等を備えるセルフホスト型AIワークスペースです。ローカルまたはAPI経由のモデルを利用できます。READMEはOdysseus向けにファインチューニングした9BモデルAjaxを紹介し、検索、ファイル読み取り",
+      "purposes": [
+        "agent-framework",
+        "training",
+        "productivity",
+        "integration"
       ]
     },
     {
@@ -72240,6 +72447,41 @@
       ]
     },
     {
+      "name": "claude-gemini-gpt-together",
+      "genre": "agent-framework",
+      "url": "https://github.com/51bodila/claude-gemini-gpt-together",
+      "repo": "51bodila/claude-gemini-gpt-together",
+      "license": "MIT",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿の「GPT単独より5.95倍小さい／最大20倍速い」という性能比較、および投稿記載のモデル名・自動切替の説明は、添付READMEから確認できないため採用情報として扱わない。CLIごとの利用可否や上限は各アカウントのプランに依存する。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2126066916116799539"
+      ],
+      "fetched_at": "2027-01-01T07:27:27.110736+00:00",
+      "path": "entries/agent-framework/51bodila-claude-gemini-gpt-together.md",
+      "summary": "Claude Code、OpenAI Codex CLI、Google Antigravity CLIを補助スクリプトで連携し、各CLIにログイン済みのアカウントとそのプラン上限を使って、役割に応じてタスクを依頼できる。READMEでは、/swarmによる2〜5個の独立タスクの並列実行、/loopによるテスト・レビュー",
+      "purposes": [
+        "agent-framework",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "lampstand",
       "genre": "agent-framework",
       "url": "https://github.com/vincitamore/lampstand",
@@ -72413,6 +72655,42 @@
         "coding-agent",
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "Cash-OneTake",
+      "genre": "agent-framework",
+      "url": "https://github.com/bmz404/Cash-OneTake",
+      "repo": "bmz404/Cash-OneTake",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-12-31",
+      "updated": "2026-12-31",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 60,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU性能、各オプションツールの実際の動作、処理時間や出力品質は独立検証されていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138880399405441255"
+      ],
+      "fetched_at": "2027-01-01T06:45:19.416077+00:00",
+      "path": "entries/agent-framework/bmz404-cash-onetake.md",
+      "summary": "READMEでは、トピック・記事・台本から30秒の短尺から10分の解説動画を制作するAIエージェント向けワークフローとして説明されています。透明なデジタル人物または実写の背景除去、Blender 3D VFX、HyperFramesによるコード駆動編集、任意のオリジナル楽曲制作を組み合わせます。Blenderがない場合",
+      "purposes": [
+        "agent-framework",
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -74582,6 +74860,31 @@
         "eval",
         "vision",
         "model-design"
+      ]
+    },
+    {
+      "name": "Ajax-9B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+      "model": "pewdsiepie/Ajax-9B",
+      "license": "apache-2.0",
+      "downloads": 27,
+      "likes": 35,
+      "created": "2026-12-29",
+      "updated": "2027-01-01",
+      "flags": [],
+      "type": "model",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yupengfei990919/status/2138879548355666046"
+      ],
+      "fetched_at": "2027-01-01T07:30:57Z",
+      "path": "models/agent-framework/pewdsiepie-ajax-9b.md",
+      "summary": "配布者は、ウェブ検索やエージェントタスク向けに調整したモデルと説明しています。GAIA、BrowseComp、WideSearchの結果もモデルカードに掲載されていますが、いずれも配布者の報告値です。",
+      "purposes": [
+        "agent-framework"
       ]
     },
     {
@@ -78083,6 +78386,29 @@
       ]
     },
     {
+      "name": "3Dソフトに合わせて選ぶ筋肉シミュレーション候補",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138779495113130077",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138779495113130077"
+      ],
+      "fetched_at": "2027-01-01T07:42:44.002215+00:00",
+      "path": "articles/2026-12-31-vfxdesk-3d-ba5264cfb7006550.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "3Dポーズ人形を使った作画・モデル動作の参考資料づくり",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138443779577413885",
@@ -80023,6 +80349,25 @@
       ]
     },
     {
+      "name": "AI Color Match：AE・PRの色合わせ",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/ai-color-match",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138689368919535736"
+      ],
+      "fetched_at": "2027-01-01T07:47:10.999527+00:00",
+      "path": "articles/2026-12-22-author-ai-color-match-ae-pr.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "AI Comic Translation Tool｜漫画を10言語で読み直せる翻訳アプリ",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/ne462dfc55ec8",
@@ -81942,6 +82287,28 @@
       ]
     },
     {
+      "name": "AIと純コードで短時間のブラウザー向け謎解きを試作する",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138825037809401929",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138825037809401929"
+      ],
+      "fetched_at": "2027-01-01T07:52:57.598069+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-ai.md",
+      "purposes": [
+        "game"
+      ]
+    },
+    {
       "name": "AIと進める3Dモデル制作の手法を振り返る",
       "genre": "article",
       "url": "https://x.com/cla_kuro37459/status/2138552003668107323",
@@ -83328,6 +83695,28 @@
         "agent",
         "rag",
         "model-serving"
+      ]
+    },
+    {
+      "name": "AIイラストで描く、闇に変化していくキャラクター",
+      "genre": "article",
+      "url": "https://x.com/onlydoctorswr/status/2126247158819049811",
+      "author": "onlydoctorswr",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/onlydoctorswr/status/2126247158819049811"
+      ],
+      "fetched_at": "2027-01-01T07:35:43.486901+00:00",
+      "path": "articles/2026-11-27-onlydoctorswr-ai-aee99f520a22f0c9.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -84833,6 +85222,30 @@
       ]
     },
     {
+      "name": "AIデジタル人物と3D素材を組み合わせた口播動画制作の検討案",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138880399405441255",
+      "author": "yttySs",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138880399405441255"
+      ],
+      "fetched_at": "2027-01-01T06:45:35.322188+00:00",
+      "path": "articles/2027-01-01-yttyss-ai-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "web-ui"
+      ]
+    },
+    {
       "name": "AIデスクトップアプリの不正対策と端末情報収集を点検する視点",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2138197399046656076",
@@ -85585,6 +85998,28 @@
       ],
       "fetched_at": "2026-12-31T11:34:08.720194+00:00",
       "path": "articles/2026-12-31-realmarvelx-ai-4.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "AI企業の算力支出とIPO時期を資金需要から検討する",
+      "genre": "article",
+      "url": "https://x.com/0xGky/status/2138852213242163400",
+      "author": "0xGky",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/0xGky/status/2138852213242163400"
+      ],
+      "fetched_at": "2027-01-01T07:53:09.265555+00:00",
+      "path": "articles/2027-01-01-0xgky-ai-ipo.md",
       "purposes": [
         "unclassified"
       ]
@@ -89980,6 +90415,71 @@
       ]
     },
     {
+      "name": "After Effectsで斜めに流れるカード映像を複製してループさせる",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138780220979290269",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138780220979290269"
+      ],
+      "fetched_at": "2027-01-01T07:41:47.196900+00:00",
+      "path": "articles/2026-12-31-vfxdesk-after-effects.md",
+      "purposes": [
+        "animation",
+        "video-gen"
+      ]
+    },
+    {
+      "name": "After Effectsで粒子・接続線を使ったロゴや図形のモーション表現",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138777931883430294",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138777931883430294"
+      ],
+      "fetched_at": "2027-01-01T07:42:36.401336+00:00",
+      "path": "articles/2026-12-31-vfxdesk-after-effects-9b460f2834af5ed0.md",
+      "purposes": [
+        "animation",
+        "graphics"
+      ]
+    },
+    {
+      "name": "After Effectsで角丸カード16枚が斜めに連なるSaaS風アニメーションを作る手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-zlgz4bzxps4",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138780220979290269"
+      ],
+      "fetched_at": "2027-01-01T07:41:20.322057+00:00",
+      "path": "articles/2026-12-22-author-after-effects-16-saas.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "After Effects教程をAIエージェントで検索・参照する素材集の活用案",
       "genre": "article",
       "url": "https://x.com/Ryrenz/status/2138486570361438291",
@@ -91305,6 +91805,28 @@
       "purposes": [
         "game",
         "development"
+      ]
+    },
+    {
+      "name": "Androidで3D復元向け撮影素材をまとめる方法",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138683002800529829",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138683002800529829"
+      ],
+      "fetched_at": "2027-01-01T07:36:34.111465+00:00",
+      "path": "articles/2026-12-31-vfxdesk-android-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -95768,6 +96290,29 @@
       ]
     },
     {
+      "name": "Blender AfterとAdobeのAIオフ設定",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-yhetyecz3y8",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事と商品ページでBlender Afterの価格・対応版の説明が異なる。記事は動画側の説明を20ドル・Blender 5.0以降、商品ページを確認した値を15ドル・5.1〜5.3として記載している。価格と対応版は確認時点依存。記事は紹介ツールを実機検証していない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138769484097995010"
+      ],
+      "fetched_at": "2027-01-01T07:43:47.002426+00:00",
+      "path": "articles/2026-12-22-author-blender-after-adobe-ai.md",
+      "purposes": [
+        "3d-motion",
+        "game",
+        "animation"
+      ]
+    },
+    {
       "name": "Blender MCPを使った一人制作の3Dアニメーション事例",
       "genre": "article",
       "url": "https://x.com/CraftLightMagic/status/2138272223492526348",
@@ -95814,6 +96359,28 @@
       ]
     },
     {
+      "name": "Blender Simulation Zoneで塔やらせん階段を作る考え方",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138768425224917271",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138768425224917271"
+      ],
+      "fetched_at": "2027-01-01T07:44:52.097508+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-simulation-zone.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blender on Tablet: Path to Release",
       "genre": "article",
       "url": "https://code.blender.org/2026/11/tablet-path-to-release/",
@@ -95857,6 +96424,27 @@
       ]
     },
     {
+      "name": "Blender の Simulation Zone の仕組みと使い方",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-pdkgx-gnvze",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事によると手順の再現確認は未実施。使用Blender版も本文では特定されていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138768425224917271"
+      ],
+      "fetched_at": "2027-01-01T07:44:19.492730+00:00",
+      "path": "articles/2026-12-22-author-blender-simulation-zone.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blender アドオン Blender DLSS 5 の紹介とビューポート設定手順",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/dlss",
@@ -95876,6 +96464,25 @@
       "purposes": [
         "3d-motion",
         "animation"
+      ]
+    },
+    {
+      "name": "Blender アドオン Camera Motion+：完成したカメラの動きに、元のキーを残したまま131種のプリセットで揺れや追尾を重ねる",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/cameramotionplus",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138687324481605894"
+      ],
+      "fetched_at": "2027-01-01T07:49:02.516954+00:00",
+      "path": "articles/2026-12-22-author-blender-camera-motion-131.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -95919,6 +96526,25 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "Blender プラグイン DSH × Blender Alpha 2 の審査結果と導入・機能解説",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/bili-bv1hpsfz5em4",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138773098216423515"
+      ],
+      "fetched_at": "2027-01-01T07:43:07.583562+00:00",
+      "path": "articles/2026-12-22-author-blender-dsh-blender-alpha-2.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -96198,6 +96824,29 @@
       ]
     },
     {
+      "name": "Blenderで既存カメラ動作に揺れを加えるアドオンの活用",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138687324481605894",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138687324481605894"
+      ],
+      "fetched_at": "2027-01-01T07:48:27.682067+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-e38934004833abf4.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
+      ]
+    },
+    {
       "name": "Blenderで機械系キャラクターのアニメーション初稿を効率化する考え方",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138477745902440951",
@@ -96221,6 +96870,28 @@
       ]
     },
     {
+      "name": "Blenderで歩行操作をカメラキーに記録し、揺れを加える方法",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138766070253281478",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138766070253281478"
+      ],
+      "fetched_at": "2027-01-01T07:45:58.497858+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-7bb93a41054825c0.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "Blenderで炎表現を配置できるアドオン「Cinder」の用途",
       "genre": "article",
       "url": "https://x.com/VFXDESK/status/2138086868298465320",
@@ -96240,6 +96911,29 @@
       "path": "articles/2026-12-30-vfxdesk-blender-cinder.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Blenderで爆発・破壊表現のたたき台を作るAIアシスタントの活用案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138691538201072099",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138691538201072099"
+      ],
+      "fetched_at": "2027-01-01T07:47:27.170265+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-ai.md",
+      "purposes": [
+        "3d-motion",
+        "assistant"
       ]
     },
     {
@@ -96287,6 +96981,29 @@
       ]
     },
     {
+      "name": "Blenderで部位ごとの遠近感を調整するアドオン「Flattice」の紹介",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138688359547687120",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138688359547687120"
+      ],
+      "fetched_at": "2027-01-01T07:34:01.201003+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-flattice.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Blenderで雲海や夕景を制作する空・雲アドオンの活用",
       "genre": "article",
       "url": "https://x.com/ymt3d/status/2138593746187112457",
@@ -96307,6 +97024,28 @@
       "purposes": [
         "3d-motion",
         "writing"
+      ]
+    },
+    {
+      "name": "Blenderで顔形状と表情を実写に合わせるアドオンの活用ヒント",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138778691731907050",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138778691731907050"
+      ],
+      "fetched_at": "2027-01-01T07:42:19.573424+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -96601,6 +97340,28 @@
       "purposes": [
         "3d-motion",
         "agent"
+      ]
+    },
+    {
+      "name": "Blenderの爆発アドオンKHAOSに、声や文字で爆発と破壊を組むAIアシスタント",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-1yvjjl1kbeg",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者自身が開発途中の機能と説明している。アドオンの実機動作、手順の再現性、OllamaとGemmaの利用条件は独立確認されていない。実演内で機能した内容と、失敗または手作業で補った内容を区別して参照すること。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138691538201072099"
+      ],
+      "fetched_at": "2027-01-01T07:46:47.885637+00:00",
+      "path": "articles/2026-12-22-author-blender-khaos-ai.md",
+      "purposes": [
+        "3d-motion",
+        "assistant"
       ]
     },
     {
@@ -99951,6 +100712,28 @@
       ]
     },
     {
+      "name": "Camera Motion+ の使い方 Blender 実演動画",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-hipmcensrtc",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は作者の動画と配布ページを元にした解説で、アドオンの独立した動作確認はない。Superhiveの商品ページは対応版をBlender 5.1〜5.3と記載し、記事内のGumroad情報「5.0.1以降」と一致しないため、Blender 5.0.1での対応は確定できない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138766070253281478"
+      ],
+      "fetched_at": "2027-01-01T07:45:47.494309+00:00",
+      "path": "articles/2026-12-22-author-camera-motion-blender.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.37917",
@@ -101767,6 +102550,26 @@
       ]
     },
     {
+      "name": "Claude Codeを中心に作ったアプリ・サイト・3Dなど50個のまとめ動画",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-n1y35v9o0w4",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138780949198565693"
+      ],
+      "fetched_at": "2027-01-01T07:40:43.306711+00:00",
+      "path": "articles/2026-12-22-author-claude-code-3d-50.md",
+      "purposes": [
+        "3d-motion",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "Claude Codeを中心に動画編集ツールを組み合わせるための候補",
       "genre": "article",
       "url": "https://x.com/awe0_io/status/2125763038930481595",
@@ -102668,6 +103471,28 @@
       "path": "articles/2026-11-10-author-claude-blender-pc.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "ClaudeとBlenderで短編を作るメイキング動画：灰色の3Dでカメラを決めてSeedance 2.5に渡す手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-jrops5xafoq",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順とDirector's Cutの説明は記事および作者のREADMEに基づく。記事内の制作時間・生成結果・品質上の効果は作者の報告で、独立実測ではない。記事はDirector's CutのREADMEとMITライセンスを確認したと記載するが、配布素材であるプロンプトとスキルの利用条件は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138782075880976726"
+      ],
+      "fetched_at": "2027-01-01T07:40:30.710989+00:00",
+      "path": "articles/2026-12-22-author-claude-blender-3d-seedance-2.5.md",
+      "purposes": [
+        "3d-motion",
+        "video-gen"
       ]
     },
     {
@@ -103771,6 +104596,28 @@
       ]
     },
     {
+      "name": "CodeRabbitの無料枠を個人開発のコードレビューに使う提案",
+      "genre": "article",
+      "url": "https://x.com/yttySs/status/2138843405186945106",
+      "author": "yttySs",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138843405186945106"
+      ],
+      "fetched_at": "2027-01-01T07:54:41.966707+00:00",
+      "path": "articles/2027-01-01-yttyss-coderabbit.md",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "CodeRouterのQwen系コーディングモデルを無料枠で試す際の確認点",
       "genre": "article",
       "url": "https://x.com/0xAaKam/status/2138815903194325185",
@@ -104708,6 +105555,28 @@
       ]
     },
     {
+      "name": "ComfyUI 0.49.3の追加ノードとSeedance 2.6",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-yu1d-phay48",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は動画字幕と一部の画面を確認した解説であり、追加ノードの実機動作を検証していない。記事が紹介する複数ノードの個別仕様、Colabノートブックの内容、各サービスの生成物の商用条件は記事内でも未確認。Seedance 2.6の公式導入文書はComfyUI 0.49.4以降を案内しており、記事の0.49.3追加という説明と利用可能な導入版を区別すること。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138767660150382594"
+      ],
+      "fetched_at": "2027-01-01T07:44:53.998174+00:00",
+      "path": "articles/2026-12-22-author-comfyui-0.49.3-seedance-2.6.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ComfyUI Nemotron Image：WindowsでのCUDA illegal memory accessと修正案",
       "genre": "article",
       "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image/issues/1",
@@ -104806,6 +105675,27 @@
       "path": "articles/2026-12-15-author-comfyui-v0.48.0-spark-attn-model-sparse-attention.md",
       "purposes": [
         "model-design"
+      ]
+    },
+    {
+      "name": "ComfyUI で PBR 素材を立体表示するノード",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-qgasnwah1-0",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・機能説明は公式READMEと記事中の紹介動画に基づく。ComfyUI上での実行や性能は独立検証されていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138766840436592642"
+      ],
+      "fetched_at": "2027-01-01T07:45:12.577712+00:00",
+      "path": "articles/2026-12-22-author-comfyui-pbr.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -105217,6 +106107,29 @@
       ]
     },
     {
+      "name": "ComfyUIでテクスチャを球面プレビューし、凹凸とマスクを確認する方法",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138766840436592642",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138766840436592642"
+      ],
+      "fetched_at": "2027-01-01T07:45:35.104543+00:00",
+      "path": "articles/2026-12-31-vfxdesk-comfyui-b247819123967ba5.md",
+      "purposes": [
+        "assets",
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ComfyUIで会話するキャラクターを作る統合ワークフロー",
       "genre": "article",
       "url": "https://x.com/StudioAIAtelier/status/2138250249810665781",
@@ -105341,6 +106254,28 @@
       ],
       "fetched_at": "2026-12-30T18:18:48.921936+00:00",
       "path": "articles/2026-11-26-sep_is_heim-comfyui-6fc1bc97b18da16f.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "ComfyUIで長尺動画のショット管理と差分検証を行う「H3 Royale」",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138823752184168825",
+      "author": "aiaicreate",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138823752184168825"
+      ],
+      "fetched_at": "2027-01-01T07:54:10.078273+00:00",
+      "path": "articles/2027-01-01-aiaicreate-comfyui-h3-royale.md",
       "purposes": [
         "unclassified"
       ]
@@ -105474,6 +106409,29 @@
       "path": "articles/2026-12-30-ai_hakase-comfyui-3.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "ComfyUIの新ノードを使った動画生成・編集の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138767660150382594",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138767660150382594"
+      ],
+      "fetched_at": "2027-01-01T07:45:12.894593+00:00",
+      "path": "articles/2026-12-31-vfxdesk-comfyui.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
       ]
     },
     {
@@ -107133,6 +108091,28 @@
       "path": "articles/2026-12-30-kanta13jp1-dsar-sla.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "DSH×Blenderで自然言語から3D制作し、形状を確認して書き出す",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138773098216423515",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138773098216423515"
+      ],
+      "fetched_at": "2027-01-01T07:43:22.377601+00:00",
+      "path": "articles/2026-12-31-vfxdesk-dsh-blender-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -111354,6 +112334,25 @@
       ]
     },
     {
+      "name": "FZ_LightComp：Nukeでライト別に調整",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-fz-lightcomp",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138686056279249204"
+      ],
+      "fetched_at": "2027-01-01T07:47:53.384700+00:00",
+      "path": "articles/2026-12-22-author-fz_lightcomp-nuke.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "Fab meets your AI agent: search and install assets through Unreal MCP",
       "genre": "article",
       "url": "https://epic.gm/fab-mcp-blog",
@@ -111762,6 +112761,30 @@
       ]
     },
     {
+      "name": "Figma Weaveで画像生成からCM編集まで進める動画制作案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138777031227883966",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138777031227883966"
+      ],
+      "fetched_at": "2027-01-01T07:42:50.476812+00:00",
+      "path": "articles/2026-12-31-vfxdesk-figma-weave-cm.md",
+      "purposes": [
+        "image-gen",
+        "video-gen",
+        "web-ui"
+      ]
+    },
+    {
       "name": "Filmmakers reflecting on filmmaking",
       "genre": "article",
       "url": "https://www.bafta.org/stories/filmmakers-reflecting-on-filmmaking/",
@@ -111952,6 +112975,29 @@
       ]
     },
     {
+      "name": "Fish Audio API Tutorial: TTS, Voice Cloning & Streaming",
+      "genre": "article",
+      "url": "https://www.bitdoze.com/fish-audio-api/",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の案内にある s2.1-pro-free の無料提供期間は2026-11-30で終了。記事は2026-12-02更新で、旧モデルIDは終了後に有料の s2.1-pro として処理されると説明しており、現在の例は s3-pro-free を使用している。S3 Pro Free の提供終了時期と商用利用条件は、参照した公式資料では確定できない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bitdoze/status/2126216956109877582"
+      ],
+      "fetched_at": "2027-01-01T06:45:55.715554+00:00",
+      "path": "articles/2026-12-02-author-fish-audio-api-tutorial-tts-voice-cloning-streaming.md",
+      "purposes": [
+        "tts-audio",
+        "learning",
+        "development"
+      ]
+    },
+    {
       "name": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
       "genre": "article",
       "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
@@ -111971,6 +113017,50 @@
       "purposes": [
         "tts-audio",
         "agent"
+      ]
+    },
+    {
+      "name": "Fish Audio 無料TTS APIの用途と運用上の注意",
+      "genre": "article",
+      "url": "https://x.com/KOF97AI/status/2126215753154404551",
+      "author": "KOF97AI",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/KOF97AI/status/2126215753154404551"
+      ],
+      "fetched_at": "2027-01-01T06:47:54.628931+00:00",
+      "path": "articles/2026-11-27-kof97ai-fish-audio-tts-api.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Fish Audioの無料TTSモデル指定に関する投稿者の案内",
+      "genre": "article",
+      "url": "https://x.com/bitdoze/status/2126216956109877582",
+      "author": "bitdoze",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bitdoze/status/2126216956109877582"
+      ],
+      "fetched_at": "2027-01-01T06:46:43.223494+00:00",
+      "path": "articles/2026-11-27-bitdoze-fish-audio-tts.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -115329,6 +116419,28 @@
       ],
       "fetched_at": "2026-12-30T05:43:15.439015+00:00",
       "path": "articles/2026-12-30-roundtablespace-gta-6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GTA 6チャプター4の取り逃し防止と進行前チェック",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126250930278486267",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126250930278486267"
+      ],
+      "fetched_at": "2027-01-01T07:46:25.769721+00:00",
+      "path": "articles/2026-11-27-roundtablespace-gta-6-4.md",
       "purposes": [
         "unclassified"
       ]
@@ -120098,6 +121210,50 @@
       ]
     },
     {
+      "name": "Grok Build CLIの有料ユーザー認証障害と影響範囲",
+      "genre": "article",
+      "url": "https://x.com/h_a_t_a_r_a_k_e/status/2138666787466097139",
+      "author": "h_a_t_a_r_a_k_e",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138666787466097139"
+      ],
+      "fetched_at": "2027-01-01T06:51:06.203543+00:00",
+      "path": "articles/2026-12-31-h_a_t_a_r_a_k_e-grok-build-cli.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
+      "name": "Grok Imagine Plusで6秒のキャラクター動画を生成する制作例",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138890155423633745",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138890155423633745"
+      ],
+      "fetched_at": "2027-01-01T07:45:05.874713+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-grok-imagine-plus-6.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "Grok Pagesでメール・予定・タスクをまとめる個人用ダッシュボード案",
       "genre": "article",
       "url": "https://x.com/RealMarvelX/status/2138223200718713214",
@@ -121408,6 +122564,25 @@
       "path": "articles/2026-12-25-author-houdini-3d.md",
       "purposes": [
         "3d-motion",
+        "graphics"
+      ]
+    },
+    {
+      "name": "Houdini用プラグイン Bulgot 1.0：泡シミュレーションの仕組みと基本手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/i-built-a-gpu-solver-for-realistic-bubbles-in",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138690553030246618"
+      ],
+      "fetched_at": "2027-01-01T07:31:41.488574+00:00",
+      "path": "articles/2026-12-22-author-houdini-bulgot-1.0.md",
+      "purposes": [
         "graphics"
       ]
     },
@@ -123161,6 +124336,30 @@
       "purposes": [
         "translation",
         "documents"
+      ]
+    },
+    {
+      "name": "Hy3D 3.6のゲーム向け高精細3Dアセット生成に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2126247441720819917",
+      "author": "NFT_Chen",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2126247441720819917"
+      ],
+      "fetched_at": "2027-01-01T07:34:57.415316+00:00",
+      "path": "articles/2026-11-27-nft_chen-hy3d-3.6-3d.md",
+      "purposes": [
+        "3d-motion",
+        "assets",
+        "game"
       ]
     },
     {
@@ -128465,6 +129664,29 @@
       ]
     },
     {
+      "name": "LLM研究でのClaude Opus 5.5利用制限に関する投稿者の報告",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2126245136199991748",
+      "author": "NFT_Chen",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2126245136199991748"
+      ],
+      "fetched_at": "2027-01-01T07:35:01.564712+00:00",
+      "path": "articles/2026-11-27-nft_chen-llm-claude-opus-5.5.md",
+      "purposes": [
+        "language",
+        "assistant"
+      ]
+    },
+    {
       "name": "LLM量子化の選び方：学習精度と用途別評価で圧縮率を検討する",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2137867805378650321",
@@ -130975,6 +132197,28 @@
       ]
     },
     {
+      "name": "MAGI-2の音画同時生成を検討する際の機能・計算資源・ライセンス",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2137732307255763241",
+      "author": "OLDPANN",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/OLDPANN/status/2137732307255763241"
+      ],
+      "fetched_at": "2027-01-01T06:49:55.503352+00:00",
+      "path": "articles/2026-12-29-oldpann-magi-2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "MAGI-2を8GB VRAM環境で動かす軽量化報告と検討条件",
       "genre": "article",
       "url": "https://x.com/mapte_fireball/status/2138595930886803632",
@@ -131935,6 +133179,28 @@
       ]
     },
     {
+      "name": "MV向け画像生成モデルを比較して主力を選ぶ",
+      "genre": "article",
+      "url": "https://x.com/superfang119/status/2126218038580301833",
+      "author": "superfang119",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/superfang119/status/2126218038580301833"
+      ],
+      "fetched_at": "2027-01-01T06:49:40.609925+00:00",
+      "path": "articles/2026-11-27-superfang119-mv.md",
+      "purposes": [
+        "image-gen"
+      ]
+    },
+    {
       "name": "MV生成エージェントで2本目のMVを制作した事例",
       "genre": "article",
       "url": "https://x.com/superfang119/status/2125940167748006319",
@@ -132433,6 +133699,28 @@
       "path": "articles/2026-12-28-author-magpiebridge-multi-topology-aware-generative-paths-for-integer-step-exploration.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Make Real Faces 紹介動画で見る顔作りの手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-sixqmqnwv38",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はアドオンを実行しておらず、実用性・再現性は未確認。紹介動画で表示された版は0.9.20で、商品ページの対応範囲はBlender 4.3〜5.3。記事に記載された手順や対応範囲はこれらの確認条件を添えて参照すること。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138778691731907050"
+      ],
+      "fetched_at": "2027-01-01T07:42:00.173815+00:00",
+      "path": "articles/2026-12-22-author-make-real-faces.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -135152,6 +136440,28 @@
       ]
     },
     {
+      "name": "MiniMax H3を16GB RAM環境で動かす際のメモリーとSSDの検討",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138837294195093793",
+      "author": "Phantom_202601",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138837294195093793"
+      ],
+      "fetched_at": "2027-01-01T07:39:54.281445+00:00",
+      "path": "articles/2027-01-01-phantom_202601-minimax-h3-16gb-ram-ssd.md",
+      "purposes": [
+        "video-gen"
+      ]
+    },
+    {
       "name": "MiniMax H3を使った一貫性のある動画生成と設定・プロンプトの試行記録",
       "genre": "article",
       "url": "https://www.reddit.com/r/comfyui/comments/1yvznil/i_spent_a_month_generating_1750_videos_of_the/",
@@ -136171,6 +137481,31 @@
       "purposes": [
         "coding-agent",
         "assistant"
+      ]
+    },
+    {
+      "name": "Motion Mondaysで追う映像制作ツールの新機能とBlender After",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138769484097995010",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138769484097995010"
+      ],
+      "fetched_at": "2027-01-01T07:44:14.673364+00:00",
+      "path": "articles/2026-12-31-vfxdesk-motion-mondays-blender-after.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "game",
+        "animation"
       ]
     },
     {
@@ -139844,6 +141179,49 @@
       ]
     },
     {
+      "name": "Nuke 17でGaussian Splatを使い、歩く人物を現場スキャンで隠す合成手法",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138764081922486674",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138764081922486674"
+      ],
+      "fetched_at": "2027-01-01T07:46:33.176916+00:00",
+      "path": "articles/2026-12-31-vfxdesk-nuke-17-gaussian-splat.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
+      "name": "Nuke 17でGaussian Splatを撮影プレートに合わせ、立体のクリーンプレートを作る手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-g3o2v4jtzje",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ScanPinの機能、価格、対応環境およびライセンス条件は記事内で紹介された製品ページの記述。独立した動作確認や実用性の実測は行っていない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138764081922486674"
+      ],
+      "fetched_at": "2027-01-01T07:46:23.315933+00:00",
+      "path": "articles/2026-12-22-author-nuke-17-gaussian-splat.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Nuke の中で ComfyUI を動かす無料ツール",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-eggjkl9r8ie",
@@ -139943,6 +141321,71 @@
       ]
     },
     {
+      "name": "NukeでAIを使った背景仮合成の色・輪郭調整",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138765012189770011",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138765012189770011"
+      ],
+      "fetched_at": "2027-01-01T07:46:13.984645+00:00",
+      "path": "articles/2026-12-31-vfxdesk-nuke-ai.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
+      "name": "NukeでLTX Compositingを使う仮合成の手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-izfvb0o4ud0",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画の仕上がりと処理時間は記事・動画での報告で、独立実測ではない。LTX APIの利用規約と出力の商用利用条件は記事で未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138765012189770011"
+      ],
+      "fetched_at": "2027-01-01T07:46:14.279903+00:00",
+      "path": "articles/2026-12-22-author-nuke-ltx-compositing.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Nukeでレンダー後のライトを個別調整するギズモの活用案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138686056279249204",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138686056279249204"
+      ],
+      "fetched_at": "2027-01-01T07:48:21.180717+00:00",
+      "path": "articles/2026-12-31-vfxdesk-nuke.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "NukeのカメラトラックからGaussian Splatを生成し、ショット座標に配置する手法",
       "genre": "article",
       "url": "https://x.com/cutetoxicguy/status/2125998021435658249",
@@ -139981,6 +141424,25 @@
       "path": "articles/2026-12-18-author-nuke-nuke-hevc-reader-windows-nuke-15.1-17.1-h.265-hevc-read-mit.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Nuke用 gizmo「Iridescence Tool」の機能と設定手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-iridescence-tool",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138685071729258968"
+      ],
+      "fetched_at": "2027-01-01T07:32:51.303386+00:00",
+      "path": "articles/2026-12-22-author-nuke-gizmo-iridescence-tool.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -140297,6 +141759,28 @@
       "purposes": [
         "3d-motion",
         "media"
+      ]
+    },
+    {
+      "name": "OSS日本語IMEの選択肢と利用者参加への期待",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138827049079070850",
+      "author": "studio_yebisu",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138827049079070850"
+      ],
+      "fetched_at": "2027-01-01T06:48:08.926374+00:00",
+      "path": "articles/2027-01-01-studio_yebisu-oss-ime.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -142474,6 +143958,28 @@
       ]
     },
     {
+      "name": "PCの性能に合わせてローカルAIモデルを選ぶための適合性チェック",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126243380435075371",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126243380435075371"
+      ],
+      "fetched_at": "2027-01-01T07:32:05.806640+00:00",
+      "path": "articles/2026-11-27-roundtablespace-pc-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "PC向けWPSの買い切りライセンスを検討する際の情報",
       "genre": "article",
       "url": "https://x.com/ruyi3699/status/2138073834368725447",
@@ -142649,6 +144155,29 @@
       ],
       "fetched_at": "2026-12-31T06:48:11.326094+00:00",
       "path": "articles/2026-12-31-kanta13jp1-plateau-blender-ai.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "PLATEAUとBlender、動画生成AIで横浜市開港記念会館の空撮風動画を試作",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138894562630529085",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138894562630529085"
+      ],
+      "fetched_at": "2027-01-01T07:53:44.478687+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-plateau-blender-ai.md",
       "purposes": [
         "video-gen",
         "3d-motion"
@@ -148306,6 +149835,27 @@
       ]
     },
     {
+      "name": "RenderPass Pro 1.3でUE5の選択アクターを透過レイヤーに分け、After Effects・Nukeへ送る手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-w-asle9y9ls",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MRG Object LayersはFabの商品ページでベータ扱いです。個別アクターを透過レイヤー化するObject Layersの説明はFabの商品説明に見当たらず、記事が参照する作者動画に基づきます。プラグインの実機導入・書き出し結果、および髪・半透明・強いモーションブラーを含む対象での挙動は未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138771193201389715"
+      ],
+      "fetched_at": "2027-01-01T07:43:30.874997+00:00",
+      "path": "articles/2026-12-22-author-renderpass-pro-1.3-ue5-after-effects-nuke.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "RenderのAIエージェント向けドキュメント設計",
       "genre": "article",
       "url": "https://x.com/brendenvonhouse/status/2119180828576268318",
@@ -149768,6 +151318,50 @@
         "business",
         "agent-framework",
         "assistant"
+      ]
+    },
+    {
+      "name": "SQLCipherの鍵変更と容量不足に備えるDB保全策",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138874394961412100",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138874394961412100"
+      ],
+      "fetched_at": "2027-01-01T07:46:42.985029+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-sqlcipher-db.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
+      "name": "SQLite WAL運用でWAL肥大化を抑える設定の検討",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138874125192200208",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138874125192200208"
+      ],
+      "fetched_at": "2027-01-01T07:47:21.189752+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-sqlite-wal-wal.md",
+      "purposes": [
+        "data"
       ]
     },
     {
@@ -151601,6 +153195,27 @@
       ]
     },
     {
+      "name": "Seedance 2.5の映像を仕上げる15段のAfter Effects合成",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-ftemaydmpge",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の記述はメイキング動画の画面と概要欄に基づく。After Effectsプロジェクトは確認されておらず、16-bit EXRの生成手順、カスタムノードの中身、使用モデルは記事でも未確認。色や奥行きの効果は記事が動画から読み取った説明で、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138770300020068753"
+      ],
+      "fetched_at": "2027-01-01T07:43:41.401212+00:00",
+      "path": "articles/2026-12-22-author-seedance-2.5-15-after-effects.md",
+      "purposes": [
+        "animation"
+      ]
+    },
+    {
       "name": "Seedance 2.6 Flashの低解像度動画生成を費用面から検討する",
       "genre": "article",
       "url": "https://x.com/heyandrewai/status/2138473620783706299",
@@ -152650,6 +154265,29 @@
       "purposes": [
         "model-design",
         "video-gen",
+        "model-serving"
+      ]
+    },
+    {
+      "name": "Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.45446",
+      "published": "2026-12-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質の数値は論文著者らの実験報告であり、独立した再現確認ではない。本文で確認できる主な数値はNVIDIA B300での結果で、他GPUやComfyUIカスタムノードのLinux限定条件はこの論文ページから確認できない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138807531300688136"
+      ],
+      "fetched_at": "2027-01-01T07:40:06.190294+00:00",
+      "path": "articles/2026-12-28-author-sol-attn2-unifying-attention-sparsification-and-quantization-for-efficient-video.md",
+      "purposes": [
+        "video-gen",
+        "model-design",
         "model-serving"
       ]
     },
@@ -154721,6 +156359,28 @@
       ],
       "fetched_at": "2027-01-01T06:40:57.701587+00:00",
       "path": "articles/2027-01-01-mapte_fireball-trellis.3-3d.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "TRELLIS.3の機能を踏まえたゲーム素材・3Dプリントモデル制作の検討",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2138787971595943973",
+      "author": "mapte_fireball",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138787971595943973"
+      ],
+      "fetched_at": "2027-01-01T07:40:22.888197+00:00",
+      "path": "articles/2027-01-01-mapte_fireball-trellis.3-3d-8324144687bc3f19.md",
       "purposes": [
         "3d-motion"
       ]
@@ -159168,6 +160828,28 @@
       ]
     },
     {
+      "name": "Trellis 3のパーツ生成に期待される用途と公開状況への論点",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138824375675892101",
+      "author": "aiaicreate",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138824375675892101"
+      ],
+      "fetched_at": "2027-01-01T07:53:46.581950+00:00",
+      "path": "articles/2027-01-01-aiaicreate-trellis-3.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "TrendAIとAWSによるサイバーセキュリティLLMの学習・長文脈推論の最適化",
       "genre": "article",
       "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
@@ -159795,6 +161477,28 @@
       ]
     },
     {
+      "name": "UE5のアクターを個別EXRレイヤーに分けてNukeへ送る提案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138771193201389715",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138771193201389715"
+      ],
+      "fetched_at": "2027-01-01T07:43:47.874409+00:00",
+      "path": "articles/2026-12-31-vfxdesk-ue5-exr-nuke.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "UE5の完成背景をアセット落下演出でメイキング映像にする",
       "genre": "article",
       "url": "https://x.com/VFXDESK/status/2138094232359575729",
@@ -159888,6 +161592,28 @@
         "mcp-server",
         "web-ui",
         "agent"
+      ]
+    },
+    {
+      "name": "UIコンポーネント集をヘッドレスChromeで録画する活用案",
+      "genre": "article",
+      "url": "https://x.com/studio_yebisu/status/2138770215395905602",
+      "author": "studio_yebisu",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138770215395905602"
+      ],
+      "fetched_at": "2027-01-01T06:50:06.432762+00:00",
+      "path": "articles/2026-12-31-studio_yebisu-ui-chrome.md",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -162037,6 +163763,28 @@
         "language",
         "model-serving",
         "data"
+      ]
+    },
+    {
+      "name": "VRAM 16GB環境で画像精細化モデルを比較する観点",
+      "genre": "article",
+      "url": "https://x.com/mapte_fireball/status/2126246380838830111",
+      "author": "mapte_fireball",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2126246380838830111"
+      ],
+      "fetched_at": "2027-01-01T07:39:24.386007+00:00",
+      "path": "articles/2026-11-27-mapte_fireball-vram-16gb.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -165880,6 +167628,29 @@
     {
       "name": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
       "genre": "article",
+      "url": "https://arxiv.org/html/2612.15307v1",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "30 FPS超、複数参加者間の一貫性、実時間編集などの性能・効果は論文著者の報告であり、独立した実機検証は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2138704994086113572"
+      ],
+      "fetched_at": "2027-01-01T07:29:17.504282+00:00",
+      "path": "articles/2026-12-09-author-worldscape-3.0-reality-grounded-agentic-world-models-for-open-ended-interaction-db82f8ac10dc04f6.md",
+      "purposes": [
+        "agent",
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
+      "name": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "genre": "article",
       "url": "https://arxiv.org/abs/2612.15307",
       "published": "2026-12-09",
       "flags": [
@@ -166881,6 +168652,49 @@
       ]
     },
     {
+      "name": "ZBrush・Blender 用ブラシ集「250+ Wounds & Scars」",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nmrutq",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ファイルは未取得で、Blender・ZBrushでの動作や再現性は未確認。記事は Scars を説明文では75本、掲載画像では72本と報告している。無料版の収録内容と利用条件も不明。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138774078588944845"
+      ],
+      "fetched_at": "2027-01-01T07:42:52.308048+00:00",
+      "path": "articles/2026-12-22-author-zbrush-blender-250-wounds-scars.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
+      "name": "ZBrush・Blenderで傷や肌質感を加えるブラシ集の活用",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138774078588944845",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138774078588944845"
+      ],
+      "fetched_at": "2027-01-01T07:43:48.496778+00:00",
+      "path": "articles/2026-12-31-vfxdesk-zbrush-blender.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "ZONOS3-Smallで長い参照音声と複数話者の会話を試す",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2137766313418182923",
@@ -167048,6 +168862,28 @@
       "path": "articles/2026-11-20-author-zing-1.0-a-playable-world-system-built-on-controllable-rendering.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "Ziva VFX代替の筋肉・組織シミュレーション5本をMaya・Houdini・Blender・3ds Max別に比較",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-v0pxhk1dvzk",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "同一キャラクターでの性能・仕上がり比較はなく、記事執筆者による実行検証もない。動画の説明は英語の自動字幕をもとにしており、Maya Muscleは2011年版ガイドを参照しているため現行版での動作は未確認。価格・対応条件は記事内の確認時点に依存する。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138779495113130077"
+      ],
+      "fetched_at": "2027-01-01T07:41:34.908179+00:00",
+      "path": "articles/2026-12-22-author-ziva-vfx-5-maya-houdini-blender-3ds-max.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
       ]
     },
     {
@@ -168079,6 +169915,28 @@
       ]
     },
     {
+      "name": "iOS・Androidアプリのリリース遅延を防ぐ申告・審査チェック",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138874489782043016",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138874489782043016"
+      ],
+      "fetched_at": "2027-01-01T07:45:59.695711+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-ios-android.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2114352296913961208",
@@ -168164,6 +170022,27 @@
       ],
       "fetched_at": "2026-12-21T22:15:27.913704+00:00",
       "path": "articles/2026-12-20-author-iphone-mac-taildrop.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "iPhoneの夜景1カットをAIで6段階に変える検証動画",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-9g5ylmopqjk",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "変換に使ったAIモデルとソフト、プロンプト、生成回数、費用、仕上げ合成の有無は記事で確認できず、手順の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138772142477234334"
+      ],
+      "fetched_at": "2027-01-01T07:43:24.200689+00:00",
+      "path": "articles/2026-12-22-author-iphone-1-ai-6.md",
       "purposes": [
         "unclassified"
       ]
@@ -171104,6 +172983,28 @@
       ]
     },
     {
+      "name": "アップロードファイルの検証と安全な配信の考え方",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138858705282347051",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138858705282347051"
+      ],
+      "fetched_at": "2027-01-01T07:52:35.383964+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-bed19be9.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "アドビ、「Photoshop」などで生成AI機能を一括オフ　AIを使わない選択肢も提示",
       "genre": "article",
       "url": "https://japan.cnet.com/article/35256491/",
@@ -171377,6 +173278,28 @@
       "path": "articles/2026-12-28-author-907e7cdb-a22ef2b1f6.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "イベント駆動システムのスキーマ互換性をCIで確認する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138859144711119003",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138859144711119003"
+      ],
+      "fetched_at": "2027-01-01T07:52:40.581619+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-ci.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -174590,6 +176513,28 @@
       ]
     },
     {
+      "name": "スケジューラ復旧後の定期ジョブ集中を防ぐ追跡上限",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138860421310566841",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138860421310566841"
+      ],
+      "fetched_at": "2027-01-01T07:49:48.276578+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-507685c2.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "スケッチからMP4までの映像制作に使うオープンソースツール案",
       "genre": "article",
       "url": "https://x.com/0xAlhimik/status/2125965707842322630",
@@ -174835,6 +176780,28 @@
       "purposes": [
         "3d-motion",
         "learning"
+      ]
+    },
+    {
+      "name": "スマホ動画からMixamo対応3Dキャラクターへ動作を移す制作案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138900532475408442",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138900532475408442"
+      ],
+      "fetched_at": "2027-01-01T07:49:32.715006+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-mixamo-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -176676,6 +178643,29 @@
       ]
     },
     {
+      "name": "ブラウザ完結型の会話アバターをWebサービスに組み込む用途",
+      "genre": "article",
+      "url": "https://x.com/aiaicreate/status/2138824161380466765",
+      "author": "aiaicreate",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/aiaicreate/status/2138824161380466765"
+      ],
+      "fetched_at": "2027-01-01T07:53:15.863977+00:00",
+      "path": "articles/2027-01-01-aiaicreate-web.md",
+      "purposes": [
+        "security",
+        "hardware"
+      ]
+    },
+    {
       "name": "ブリッジ停止後のBTT流動性を注文簿と出金条件から見る",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138080174113468725",
@@ -176738,6 +178728,28 @@
       "path": "articles/2026-12-29-joejossy_12-883d6712.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "プライバシー設定を支えるコード経路の確認",
+      "genre": "article",
+      "url": "https://x.com/wifeydoteth/status/2138878767887941779",
+      "author": "wifeydoteth",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/wifeydoteth/status/2138878767887941779"
+      ],
+      "fetched_at": "2027-01-01T07:38:47.480622+00:00",
+      "path": "articles/2027-01-01-wifeydoteth-8d4c077c.md",
+      "purposes": [
+        "security"
       ]
     },
     {
@@ -177033,6 +179045,28 @@
       ],
       "fetched_at": "2026-12-31T09:40:15.619071+00:00",
       "path": "articles/2026-12-30-kanta13jp1-aff7d7e1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "マルチリージョンDR演習のフェイルバック確認",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138859372579295733",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138859372579295733"
+      ],
+      "fetched_at": "2027-01-01T07:51:45.593782+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-dr.md",
       "purposes": [
         "unclassified"
       ]
@@ -178380,6 +180414,28 @@
       ]
     },
     {
+      "name": "ローカルファースト同期でデータ量を抑える設計",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138874302577689051",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138874302577689051"
+      ],
+      "fetched_at": "2027-01-01T07:47:21.698352+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-9cebf88e.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "ローカル動画生成で複数モデルのショットを組み合わせる制作フロー",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2138483792335552698",
@@ -178536,6 +180592,28 @@
       "purposes": [
         "model-serving",
         "language"
+      ]
+    },
+    {
+      "name": "ローカル音声合成・音声クローン環境の検討ポイント",
+      "genre": "article",
+      "url": "https://x.com/JackyPengcnm/status/2126215452162457678",
+      "author": "JackyPengcnm",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2126215452162457678"
+      ],
+      "fetched_at": "2027-01-01T06:46:12.332208+00:00",
+      "path": "articles/2026-11-27-jackypengcnm-4a8a4579.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -179140,6 +181218,28 @@
       "path": "articles/2026-12-29-bdsqlsz-gpu-vram.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "中国語と英語が混ざる発話での短時間音声クローン検討",
+      "genre": "article",
+      "url": "https://x.com/terrylinooo/status/2126217406217650187",
+      "author": "terrylinooo",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/terrylinooo/status/2126217406217650187"
+      ],
+      "fetched_at": "2027-01-01T06:46:31.003094+00:00",
+      "path": "articles/2026-11-27-terrylinooo-7a3e22b2.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -181759,6 +183859,28 @@
       ]
     },
     {
+      "name": "分散スケジューラの二重発火を防ぐ多層設計の検討",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138860240552772017",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138860240552772017"
+      ],
+      "fetched_at": "2027-01-01T07:49:49.783256+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-81ad95c1.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "初期利用データから見るAI動画サービスの関心とモバイル流入",
       "genre": "article",
       "url": "https://x.com/AKhomssi/status/2138041873528664088",
@@ -183228,6 +185350,28 @@
       ]
     },
     {
+      "name": "単眼動画から複数人の動きをBlender骨格へ取り込むアドオンの用途",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138682302775660897",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138682302775660897"
+      ],
+      "fetched_at": "2027-01-01T07:49:05.681542+00:00",
+      "path": "articles/2026-12-31-vfxdesk-blender-84269f5f19880d3b.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "単眼動画を使った体感ダンスゲームの編譜支援",
       "genre": "article",
       "url": "https://x.com/BeyondTheBoxCN/status/2138107837519691857",
@@ -184495,6 +186639,28 @@
       ]
     },
     {
+      "name": "夏時間を考慮した定期バッチの時刻指定",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138859891095941289",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138859891095941289"
+      ],
+      "fetched_at": "2027-01-01T07:50:44.477167+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-50850da5.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "外部AI APIの遅延・制限に備えた運用設計",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2138008070538301814",
@@ -184583,6 +186749,28 @@
       ]
     },
     {
+      "name": "多言語AIの評価と業務での使い分け",
+      "genre": "article",
+      "url": "https://x.com/skinnydefi/status/2126254373982310621",
+      "author": "skinnydefi",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/skinnydefi/status/2126254373982310621"
+      ],
+      "fetched_at": "2027-01-01T07:51:30.906894+00:00",
+      "path": "articles/2026-11-27-skinnydefi-ai.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "多言語ASRの実機比較をモデル選定に活かす",
       "genre": "article",
       "url": "https://x.com/oioaon/status/2138772596497797412",
@@ -184668,6 +186856,28 @@
       "path": "articles/2026-11-27-ekramhossen48-8a855fae.md",
       "purposes": [
         "translation",
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "多言語・中国語地域方言に対応する音声AIの検討",
+      "genre": "article",
+      "url": "https://x.com/nyvoraai_co/status/2126244117546160247",
+      "author": "nyvoraai_co",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/nyvoraai_co/status/2126244117546160247"
+      ],
+      "fetched_at": "2027-01-01T07:37:17.911321+00:00",
+      "path": "articles/2026-11-27-nyvoraai_co-ai.md",
+      "purposes": [
         "tts-audio"
       ]
     },
@@ -185663,6 +187873,28 @@
       ]
     },
     {
+      "name": "定期実行ボットの無駄な起動と古い承認を減らす運用案",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2126244037921272058",
+      "author": "RealMarvelX",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2126244037921272058"
+      ],
+      "fetched_at": "2027-01-01T07:33:13.411809+00:00",
+      "path": "articles/2026-11-27-realmarvelx-9fd36fef.md",
+      "purposes": [
+        "automation"
+      ]
+    },
+    {
       "name": "定期的なウェブ抽出でセレクターを再利用しLLM利用を抑える手法",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2137909753577914375",
@@ -185810,6 +188042,28 @@
       ],
       "fetched_at": "2026-12-30T17:44:50.360133+00:00",
       "path": "articles/2026-12-30-0xcheshire-0416411b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "実写映像のAI変換を比較するカメラテストの組み立て方",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138772142477234334",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138772142477234334"
+      ],
+      "fetched_at": "2027-01-01T07:43:36.602510+00:00",
+      "path": "articles/2026-12-31-vfxdesk-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -186009,6 +188263,28 @@
       ],
       "fetched_at": "2026-12-31T06:51:10.224273+00:00",
       "path": "articles/2026-11-26-chenfacai0-c6940a0b.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "家系記録と歴史資料から家族史のドキュメンタリーを作る手法",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126213182415114590",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126213182415114590"
+      ],
+      "fetched_at": "2027-01-01T06:44:22.543843+00:00",
+      "path": "articles/2026-11-27-roundtablespace-489cbfc7.md",
       "purposes": [
         "unclassified"
       ]
@@ -186846,6 +189122,28 @@
       ]
     },
     {
+      "name": "履歴書の推敲からオフラインAI・音声会計までをまとめた年間効率化ガイド",
+      "genre": "article",
+      "url": "https://x.com/spacedragontech/status/2138869208339320917",
+      "author": "spacedragontech",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/spacedragontech/status/2138869208339320917"
+      ],
+      "fetched_at": "2027-01-01T07:39:10.898453+00:00",
+      "path": "articles/2027-01-01-spacedragontech-ai.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "山口一郎さんのAI論を時系列で読む｜5月の取材・9月のラジオ・12月のX、サカナクションのAI発言を本人の言葉で",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-30-yamaguchi-ichiro-ai-ron-jikeiretsu.html",
@@ -187088,6 +189386,25 @@
       ]
     },
     {
+      "name": "年末の大掃除をしています♪",
+      "genre": "article",
+      "url": "https://aquarium.co.jp/diary/2026/12/79794",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2138447969338667495"
+      ],
+      "fetched_at": "2027-01-01T07:27:28.735634+00:00",
+      "path": "articles/2026-12-29-author-2849f7c8.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "年末の買い物・帰省準備と市場変化を考える視点",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2138530616962687445",
@@ -187235,6 +189552,28 @@
       "path": "articles/2026-11-23-author-kiro-kiroween-2026.md",
       "purposes": [
         "hardware"
+      ]
+    },
+    {
+      "name": "建築や設備をブラウザで体験できる3D事例の検討ヒント",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138780949198565693",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138780949198565693"
+      ],
+      "fetched_at": "2027-01-01T07:42:08.911950+00:00",
+      "path": "articles/2026-12-31-vfxdesk-3d-abe0e1f6bd78b605.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -187409,6 +189748,28 @@
       ],
       "fetched_at": "2026-12-28T16:47:04.470637+00:00",
       "path": "articles/2026-12-27-author-ai-ad6d1cb059ea2056.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "必要なAIモデルがカタログにないときのリクエスト機能",
+      "genre": "article",
+      "url": "https://x.com/YobitelComm/status/2138597185596051809",
+      "author": "YobitelComm",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/YobitelComm/status/2138597185596051809"
+      ],
+      "fetched_at": "2027-01-01T06:50:57.615436+00:00",
+      "path": "articles/2026-12-31-yobitelcomm-ai.md",
       "purposes": [
         "unclassified"
       ]
@@ -188401,6 +190762,28 @@
       "path": "articles/2026-12-30-manorgw-02e1cfd9.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "指板図アニメーションで学ぶギターのコードチェンジ練習",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138888439970009343",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138888439970009343"
+      ],
+      "fetched_at": "2027-01-01T07:45:19.194903+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-8c68eaa7.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -190147,6 +192530,28 @@
       ]
     },
     {
+      "name": "未完了マルチパートアップロードの残存コストと確認策",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138858243611128083",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138858243611128083"
+      ],
+      "fetched_at": "2027-01-01T07:53:15.486975+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-883fe00d.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "未完成の証明を活用する研究報酬と耐量子署名の検討",
       "genre": "article",
       "url": "https://x.com/puchhu337/status/2138273200907944130",
@@ -190840,6 +193245,28 @@
       ]
     },
     {
+      "name": "正月すごろくに競争・イベントマス・ランキングを組み合わせる設計例",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138886343510073579",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138886343510073579"
+      ],
+      "fetched_at": "2027-01-01T07:45:35.988472+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-50bc23c9.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "正面図から360度キャラクター動画を作り、3Dモデル制作の参考にする比較案",
       "genre": "article",
       "url": "https://x.com/sep_is_heim/status/2138172735922839883",
@@ -191501,6 +193928,28 @@
       ]
     },
     {
+      "name": "灰色の3Dでカメラを設計し、生成映像で短編を作る手法",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138782075880976726",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138782075880976726"
+      ],
+      "fetched_at": "2027-01-01T07:40:56.783554+00:00",
+      "path": "articles/2026-12-31-vfxdesk-3d-557d601e7b2582ab.md",
+      "purposes": [
+        "3d-motion"
+      ]
+    },
+    {
       "name": "炸了！同时管 7 个 Claude 号的秘密武器，我开源了",
       "genre": "article",
       "url": "https://x.com/i/article/2125185792582533120",
@@ -192118,6 +194567,28 @@
       ]
     },
     {
+      "name": "猫の減量計画を題材にした多言語ブラウザゲームの企画",
+      "genre": "article",
+      "url": "https://x.com/KOF97AI/status/2138501960680784064",
+      "author": "KOF97AI",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/KOF97AI/status/2138501960680784064"
+      ],
+      "fetched_at": "2027-01-01T06:48:39.908088+00:00",
+      "path": "articles/2026-12-31-kof97ai-a23385af.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "理財の心構えを学ぶ『金銭の心理学』の読書案内",
       "genre": "article",
       "url": "https://x.com/ruyi3699/status/2138151596597117291",
@@ -192269,6 +194740,28 @@
       "path": "articles/2026-12-14-author-ai-26-3.md",
       "purposes": [
         "documents"
+      ]
+    },
+    {
+      "name": "生成AIで3Dゲーム案を低コストに試作し、企画を選別する",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138862807756034509",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138862807756034509"
+      ],
+      "fetched_at": "2027-01-01T07:49:54.983369+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-ai-3d.md",
+      "purposes": [
+        "3d-motion"
       ]
     },
     {
@@ -192424,6 +194917,29 @@
       "path": "articles/2026-01-20-author-ai-24-991.md",
       "purposes": [
         "training"
+      ]
+    },
+    {
+      "name": "生成AIと画像から作る3Dレース試作と、奇観を遊びに結び付ける案",
+      "genre": "article",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138855233438757327",
+      "author": "BeyondTheBoxCN",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2138855233438757327"
+      ],
+      "fetched_at": "2027-01-01T07:52:22.477592+00:00",
+      "path": "articles/2027-01-01-beyondtheboxcn-ai-3d-a12d449bdb57f1b7.md",
+      "purposes": [
+        "3d-motion",
+        "assets"
       ]
     },
     {
@@ -193472,6 +195988,28 @@
       "path": "articles/2026-11-18-author-ai-96-nvidia-ceo-gpu.md",
       "purposes": [
         "data"
+      ]
+    },
+    {
+      "name": "生成した火星映像に深度マットと色調整を加える合成の検討点",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138770300020068753",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138770300020068753"
+      ],
+      "fetched_at": "2027-01-01T07:44:00.775392+00:00",
+      "path": "articles/2026-12-31-vfxdesk-39a9896d.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -194567,6 +197105,28 @@
       "path": "articles/2026-12-31-stretchcloud-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "異なるカットの色調をそろえるAI Color Matchの活用案",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138689368919535736",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138689368919535736"
+      ],
+      "fetched_at": "2027-01-01T07:48:31.989729+00:00",
+      "path": "articles/2026-12-31-vfxdesk-ai-color-match.md",
+      "purposes": [
+        "animation"
       ]
     },
     {
@@ -196030,6 +198590,28 @@
       ]
     },
     {
+      "name": "繰り返す問い合わせをVoCで構造化し、自己解決につなげる",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138859753711530202",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138859753711530202"
+      ],
+      "fetched_at": "2027-01-01T07:50:53.083450+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-voc.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "繰り返す小さな作業をデスクトップアプリにするための質問と仕様整理",
       "genre": "article",
       "url": "https://x.com/AIExplorerTim/status/2125789653253116044",
@@ -196328,6 +198910,28 @@
       "path": "articles/2026-10-22-jiuyueaigc-ai.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "自作Agentの評価設計に使う四要素の整理",
+      "genre": "article",
+      "url": "https://x.com/CY160909/status/2126253919730802890",
+      "author": "CY160909",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/CY160909/status/2126253919730802890"
+      ],
+      "fetched_at": "2027-01-01T07:49:53.080903+00:00",
+      "path": "articles/2026-11-27-cy160909-agent.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -197363,6 +199967,29 @@
       ]
     },
     {
+      "name": "衣装・髪型制作の土台に使える男性3Dモデルの紹介",
+      "genre": "article",
+      "url": "https://x.com/VFXDESK/status/2138692170194571424",
+      "author": "VFXDESK",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138692170194571424"
+      ],
+      "fetched_at": "2027-01-01T07:30:36.926058+00:00",
+      "path": "articles/2026-12-31-vfxdesk-3d.md",
+      "purposes": [
+        "3d-motion",
+        "game"
+      ]
+    },
+    {
       "name": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统",
       "genre": "article",
       "url": "https://x.com/i/article/2121892496200343552",
@@ -197381,6 +200008,28 @@
       "path": "articles/2026-11-18-author-ai-7.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "装備の多い人物を歩かせる動画生成で参照画像を3枚に分ける試行",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2138843832267784629",
+      "author": "Phantom_202601",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2138843832267784629"
+      ],
+      "fetched_at": "2027-01-01T07:40:29.723019+00:00",
+      "path": "articles/2027-01-01-phantom_202601-3.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -198138,6 +200787,28 @@
         "coding-agent",
         "training",
         "language"
+      ]
+    },
+    {
+      "name": "複数の動画・SNSサイトに対応すると投稿者が紹介したダウンローダー",
+      "genre": "article",
+      "url": "https://x.com/bkdgiffug/status/2126112769577509175",
+      "author": "bkdgiffug",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2126112769577509175"
+      ],
+      "fetched_at": "2027-01-01T07:50:07.397222+00:00",
+      "path": "articles/2026-11-27-bkdgiffug-sns.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -201977,6 +204648,28 @@
       ]
     },
     {
+      "name": "非本番DB複製における個人情報の匿名化・検出候補",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138859598849392869",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138859598849392869"
+      ],
+      "fetched_at": "2027-01-01T07:51:14.868512+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-db.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "非決定的なAI機能を許容範囲で評価する方法",
       "genre": "article",
       "url": "https://x.com/sagarmoy22/status/2138273211557228598",
@@ -202232,6 +204925,30 @@
       "path": "articles/2026-11-27-abinash91_m-c26919be.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "音声エージェント向けTTSの初回音声遅延とGPU配信最適化",
+      "genre": "article",
+      "url": "https://x.com/Mayank_022/status/2126214290923515972",
+      "author": "Mayank_022",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Mayank_022/status/2126214290923515972"
+      ],
+      "fetched_at": "2027-01-01T06:44:53.118535+00:00",
+      "path": "articles/2026-11-27-mayank_022-tts-gpu.md",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "hardware"
       ]
     },
     {
@@ -402912,6 +405629,39 @@
       ]
     },
     {
+      "name": "Meltype",
+      "genre": "other",
+      "url": "https://github.com/meltype/Meltype",
+      "repo": "meltype/Meltype",
+      "license": "GPL-3.0",
+      "stars": 2013,
+      "forks": 185,
+      "open_issues": 466,
+      "size_kb": 52484,
+      "language": "C#",
+      "created": "2026-09-29",
+      "updated": "2027-01-01",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2138827049079070850"
+      ],
+      "fetched_at": "2027-01-01T06:48:06.413733+00:00",
+      "path": "entries/other/meltype-meltype.md",
+      "summary": "ローマ字入力から日本語のかな・漢字への変換、英文を英字のまま入力する機能、絵文字変換、書き間違いの指摘、予測変換、アプリごとの設定がREADMEに記載されています。READMEは、VS Codeやターミナルで英数を基本にし、コメントと文字列内で日本語を入力する動作や、AIエージェントの /command・$skill・",
+      "purposes": [
+        "agent",
+        "system"
+      ]
+    },
+    {
       "name": "题了个题 · StudyOnTV",
       "genre": "other",
       "url": "https://github.com/chadyi/StudyOnTV",
@@ -407190,6 +409940,40 @@
       "summary": "公式READMEでは、MVSNetを非構造の複数視点画像から深度マップを推定する深層学習アーキテクチャ、R-MVSNetをスケーラブルな学習ベースMVS再構成の拡張として説明しています。各視点の深度マップから点群を作るには後処理が必要です。",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "Trapman",
+      "genre": "other",
+      "url": "https://github.com/colombo-77/Trapman",
+      "repo": "colombo-77/Trapman",
+      "license": "Apache-2.0",
+      "stars": 1547,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "updated": "2027-01-01",
+      "forks": 212,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 566,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "侵入エージェントを長時間誘導する効果や負荷に関する記述はREADMEの作者による説明で、独立した実測としては確認していない。公開サーバーの運用にはCloudflareが必要とREADMEにあるが、ローカル実行には不要。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/yttySs/status/2138894491977429458"
+      ],
+      "fetched_at": "2027-01-01T07:45:08.171499+00:00",
+      "path": "entries/other/colombo-77-trapman.md",
+      "summary": "侵入者向けに架空の企業ネットワークを模した、低対話型のハニーポットを提供する。複数のサービスやホストを応答させ、手がかりをたどると別のサービスへ進む構成。READMEによると、シェルや実システムはなく、外部への接続も行わない。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -412020,6 +414804,40 @@
       ]
     },
     {
+      "name": "OpenSim core",
+      "genre": "other",
+      "url": "https://github.com/opensim-org/opensim-core",
+      "repo": "opensim-org/opensim-core",
+      "license": "Apache-2.0",
+      "stars": 1203,
+      "language": "C++",
+      "created": "2014-06-12",
+      "updated": "2026-12-30",
+      "forks": 427,
+      "open_issues": 394,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 36,
+      "size_kb": 257745,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にある「Claude Opus 5.5で生きた脊椎を構築」「心拍に連動する脳脊髄液、骨からの血液排出、椎間板への栄養拡散」という内容と、OpenSim coreとの関係は確認できない。READMEの説明範囲は筋骨格構造のモデル化と運動シミュレーション。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2125976371600257533"
+      ],
+      "fetched_at": "2027-01-01T07:28:36.217652+00:00",
+      "path": "entries/other/opensim-org-opensim-core.md",
+      "summary": "OpenSimは筋骨格構造のモデル作成と運動の動的シミュレーションを行うソフトウェア。READMEはC++ライブラリ、C++例、逆運動学やcomputed muscle controlなどのコマンドラインアプリケーション、JavaおよびPythonバインディングを含むと説明している。GUIのソースコードはこのリポジトリ",
+      "purposes": [
+        "development"
+      ]
+    },
+    {
       "name": "Web Interface Guidelines",
       "genre": "other",
       "url": "https://github.com/vercel-labs/web-interface-guidelines",
@@ -412397,6 +415215,41 @@
       "purposes": [
         "data",
         "integration"
+      ]
+    },
+    {
+      "name": "Pandora",
+      "genre": "other",
+      "url": "https://github.com/bitbrain/pandora",
+      "repo": "bitbrain/pandora",
+      "license": "MIT",
+      "stars": 1152,
+      "language": "GDScript",
+      "created": "2023-03-20",
+      "updated": "2026-12-28",
+      "forks": 43,
+      "open_issues": 41,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 43350,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEに「STILL IN ALPHA AND NOT PRODUCTION-READY YET」と記載されています。 公式READMEは本アドオンをAlpha段階でproduction-readyではないと明記しています。実用性・再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/dextune/status/2126254724311568764"
+      ],
+      "fetched_at": "2027-01-01T07:53:16.372708+00:00",
+      "path": "entries/other/bitbrain-pandora.md",
+      "summary": "公式READMEによると、アイテム、呪文、能力、キャラクター、モンスター、戦利品テーブルを専用エディターUIで作成・編集・削除できます。プロパティは子カテゴリやエンティティへ自動的に伝播すると説明されています。Pandora singleton経由で、実行時またはtool script内からデータにアクセスできます。",
+      "purposes": [
+        "web-ui"
       ]
     },
     {
@@ -421478,6 +424331,40 @@
       "summary": "iPhone・iPad向けのBilibili非公式クライアント。READMEには、mpv／AVPlayerの切り替え再生、複数画質・音声トラック、ASS字幕、弹幕、コメント、いいね・投げ銭・お気に入り、ピクチャ・イン・ピクチャ、DLNA投屏、バックグラウンド再生、オフラインキャッシュ、テーマ設定などが記載されています。",
       "purposes": [
         "media"
+      ]
+    },
+    {
+      "name": "Ray",
+      "genre": "other",
+      "url": "https://github.com/kuwacom/ray",
+      "repo": "kuwacom/ray",
+      "license": "unknown",
+      "stars": 623,
+      "language": "GLSL",
+      "created": "2026-10-18",
+      "updated": "2026-12-19",
+      "forks": 13,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 105606,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アルファ版で、作者は見た目と負荷を調整中としています。GPU要件は未測定で、Linuxの動作確認も未完了です。機能説明はREADMEに記載された作者の説明であり、独立した実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/dextune/status/2126247158324265425"
+      ],
+      "fetched_at": "2027-01-01T07:33:51.912755+00:00",
+      "path": "entries/other/kuwacom-ray.md",
+      "summary": "公式READMEによると、ブロック・プレイヤー・モブなどで遮られる光源の影、反射・屈折・コースティクス、水面表現、レンズプリセット、マニュアル露出を備えます。作者はリプレイMODやレンダリングMODを使った撮影向けと説明しています。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -489665,6 +492552,27 @@
       ]
     },
     {
+      "name": "Fish Audio S2.1 Proの無料TTS APIを使う手順と利用条件",
+      "genre": "tts-audio",
+      "url": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "published": "2026-06-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が案内するs2.1-pro-freeの無料提供期限は2026-11-30。記事には2026年12月の更新でS3 Proとs3-pro-freeを推奨すると追記されており、2027-01-01時点の料金資料でもs3-pro-freeが無料枠として掲載され、s2.1-pro-freeは掲載されていない。S2.1の無料提供が現在も利用可能とは確認できない。記事記載のS2.1に関する機能・性能説明はFish Audioの主張であり、独立実測ではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/KOF97AI/status/2126215753154404551"
+      ],
+      "fetched_at": "2027-01-01T06:45:40.230078+00:00",
+      "path": "articles/2026-06-23-author-fish-audio-s2.1-pro-tts-api.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "Fluid Speech Pro",
       "genre": "tts-audio",
       "url": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro",
@@ -512329,6 +515237,42 @@
       ]
     },
     {
+      "name": "ComfyUI-Sol-Attn2",
+      "genre": "video-gen",
+      "url": "https://github.com/GavChap/ComfyUI-Sol-Attn2",
+      "repo": "GavChap/ComfyUI-Sol-Attn2",
+      "license": "Apache-2.0",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-31",
+      "updated": "2026-12-31",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 9,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「2K動画の高精細化も3.32倍高速化」という数値は、添付READMEでは確認できません。READMEはRTX 5070 Tiでの疎化設定による動画品質低下を作者のテストとして報告していますが、独立実測ではありません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2138807531300688136"
+      ],
+      "fetched_at": "2027-01-01T07:40:42.583288+00:00",
+      "path": "entries/video-gen/gavchap-comfyui-sol-attn2.md",
+      "summary": "ComfyUIのMODELを入力・出力するノードとして、固定betaの疎Attentionとdense 4-bit Attentionを追加します。MiniMax H3のpacked video・audio・text sequenceにも対応するとREADMEにあります。",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "model-design"
+      ]
+    },
+    {
       "name": "ComfyUI-TelaBridge",
       "genre": "video-gen",
       "url": "https://github.com/strayly/ComfyUI-TelaBridge",
@@ -514723,6 +517667,29 @@
       "summary": "テキストからの動画生成と、入力画像を最初のフレームに使う画像から動画への生成に対応するとモデルカードに記載されています。記載された設定は1248×704、24 fps、5〜20秒です。モデルカード掲載の評価では、テキスト動画生成は教師モデルより動きが少なく、画像動画生成は開始時に入力画像から大きく変化する場合があるとさ",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "Figma WeaveとNano Banana 3で製品CM",
+      "genre": "video-gen",
+      "url": "https://vfx-desk.com/articles/yt-0wnr82ggcwe",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の動画で使われたモデル名は概要欄と字幕・画面表示で食い違う（概要欄はSeedance 2.6、字幕・画面はSeedance 2.5）。記事は画面表示に沿っている。記事に記載の料金・モデル別クレジットは2026-12-31取得時点の情報で、今回確認した公式料金ページではプランの月間クレジットは照合できたが、同じ料金表示とSeedance 2.5の現行提供状況は確認できなかった。記事が明記するとおり、同じ手順の生成やワークフローの実行は未確認。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VFXDESK/status/2138777031227883966"
+      ],
+      "fetched_at": "2027-01-01T07:42:32.400484+00:00",
+      "path": "articles/2026-12-22-author-figma-weave-nano-banana-3-cm.md",
+      "purposes": [
+        "video-gen",
+        "image-gen",
+        "web-ui"
       ]
     },
     {
