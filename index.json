@@ -1,5 +1,5 @@
 {
-  "count": 18577,
+  "count": 18592,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -105946,6 +105946,29 @@
       ]
     },
     {
+      "name": "ChatGPTデスクトップ版のローカルファイル送信疑惑と開発者の確認観点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138706080054288786",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138706080054288786"
+      ],
+      "fetched_at": "2027-01-01T15:29:59.228256+00:00",
+      "path": "articles/2026-12-31-nft_chen-chatgpt.md",
+      "purposes": [
+        "assistant",
+        "development"
+      ]
+    },
+    {
       "name": "ChatGPT・CodexのWeb／デスクトップ画面整理に関するEd Bayesの投稿",
       "genre": "article",
       "url": "https://x.com/edbayes/status/2131080065643667891",
@@ -109433,6 +109456,30 @@
       "purposes": [
         "coding-agent",
         "assistant"
+      ]
+    },
+    {
+      "name": "Codexの分析設定とローカル変更データのプライバシー確認",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138718508292940168",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138718508292940168"
+      ],
+      "fetched_at": "2027-01-01T15:27:03.530349+00:00",
+      "path": "articles/2026-12-31-nft_chen-codex.md",
+      "purposes": [
+        "coding-agent",
+        "security",
+        "development"
       ]
     },
     {
@@ -121789,6 +121836,28 @@
       ],
       "fetched_at": "2027-01-01T13:16:24.609880+00:00",
       "path": "articles/2027-01-01-roundtablespace-gta-6-395b16ca1adf0ba7.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "GTA 6の隠し要素と報酬を狙うルート案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126311328042365010",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126311328042365010"
+      ],
+      "fetched_at": "2027-01-01T15:19:32.612950+00:00",
+      "path": "articles/2026-11-27-roundtablespace-gta-6-1aa3c82fae54b914.md",
       "purposes": [
         "unclassified"
       ]
@@ -157738,6 +157807,28 @@
       ]
     },
     {
+      "name": "River-1-Baseの学習効率・性能主張と評価観点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138739599371612447",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138739599371612447"
+      ],
+      "fetched_at": "2027-01-01T15:29:28.207562+00:00",
+      "path": "articles/2026-12-31-nft_chen-river-1-base.md",
+      "purposes": [
+        "model-design"
+      ]
+    },
+    {
       "name": "River-1-Baseの学習規模と評価の見どころ",
       "genre": "article",
       "url": "https://x.com/BenoitKata51844/status/2138824753033232549",
@@ -164923,6 +165014,28 @@
       ]
     },
     {
+      "name": "TRX対応ルーターの取引設計で確認したい点",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126310971849224561",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126310971849224561"
+      ],
+      "fetched_at": "2027-01-01T15:21:12.820022+00:00",
+      "path": "articles/2026-11-27-joejossy_12-trx.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.27030",
@@ -170481,6 +170594,28 @@
       ]
     },
     {
+      "name": "USDD供給額の日次変動を曜日別に見る分析",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126312083889213562",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126312083889213562"
+      ],
+      "fetched_at": "2027-01-01T15:23:15.412722+00:00",
+      "path": "articles/2026-11-27-joejossy_12-usdd-faaa34221e42e7c6.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "USDD公開APIで供給量・利回り・TVLを確認する観点",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2125918993483538906",
@@ -172171,6 +172306,28 @@
       ],
       "fetched_at": "2026-12-31T00:16:36.933856+00:00",
       "path": "articles/2026-11-26-joejossy_12-vault.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "Vaultの清算価格を概算し担保余力を確認する方法",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126313593666699740",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126313593666699740"
+      ],
+      "fetched_at": "2027-01-01T15:31:08.315353+00:00",
+      "path": "articles/2026-11-27-joejossy_12-vault.md",
       "purposes": [
         "unclassified"
       ]
@@ -174052,6 +174209,31 @@
         "graphics",
         "3d-motion",
         "writing"
+      ]
+    },
+    {
+      "name": "Wet Pixelsで試すピクセルキャラクター制作とゲーム演出",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138661465565327734",
+      "author": "Ryrenz",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138661465565327734"
+      ],
+      "fetched_at": "2027-01-01T15:27:38.240074+00:00",
+      "path": "articles/2026-12-31-ryrenz-wet-pixels.md",
+      "purposes": [
+        "agent",
+        "development",
+        "graphics",
+        "animation"
       ]
     },
     {
@@ -176634,6 +176816,29 @@
       "path": "articles/2027-01-01-superdoccimo-xinference.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "Xing-4.1-Flashの主張された構成とエージェント開発での検討点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138761239149096974",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138761239149096974"
+      ],
+      "fetched_at": "2027-01-01T15:28:02.730857+00:00",
+      "path": "articles/2026-12-31-nft_chen-xing-4.1-flash.md",
+      "purposes": [
+        "agent",
+        "model-design"
       ]
     },
     {
@@ -186351,6 +186556,28 @@
       ]
     },
     {
+      "name": "チャット助手に仮想デスクトップ環境を持たせるMuse OSの構想",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138638897550655834",
+      "author": "Ryrenz",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138638897550655834"
+      ],
+      "fetched_at": "2027-01-01T15:28:49.016335+00:00",
+      "path": "articles/2026-12-31-ryrenz-muse-os.md",
+      "purposes": [
+        "system"
+      ]
+    },
+    {
       "name": "ツール呼び出し性能の報告をローカルAI選定の検討材料にする",
       "genre": "article",
       "url": "https://x.com/ai_hakase_/status/2138509963794198830",
@@ -190698,6 +190925,28 @@
       ],
       "fetched_at": "2026-12-31T08:34:29.730583+00:00",
       "path": "articles/2026-12-31-twryunosuke-ai-waiting-queue.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "中国AI法草案の投稿を手掛かりに、モデルの規制対象性と安全対応を検討する",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138732829601362033",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138732829601362033"
+      ],
+      "fetched_at": "2027-01-01T15:25:20.921913+00:00",
+      "path": "articles/2026-12-31-nft_chen-ai-a88838189218949f.md",
       "purposes": [
         "unclassified"
       ]
@@ -199668,6 +199917,28 @@
       ]
     },
     {
+      "name": "小学生向けオフライン学習環境と印刷教材の活用",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2138706763994071325",
+      "author": "Ryrenz",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138706763994071325"
+      ],
+      "fetched_at": "2027-01-01T15:25:57.032697+00:00",
+      "path": "articles/2026-12-31-ryrenz-4ccf4a2b.md",
+      "purposes": [
+        "learning"
+      ]
+    },
+    {
       "name": "小容量ASRの端末内文字起こしと導入時の検討点",
       "genre": "article",
       "url": "https://x.com/Umesh__digital/status/2138507944933441608",
@@ -206722,6 +206993,29 @@
       "purposes": [
         "3d-motion",
         "assets"
+      ]
+    },
+    {
+      "name": "生成AIによるブラウザーゲーム・3D制作の活用例",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138744627138277464",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138744627138277464"
+      ],
+      "fetched_at": "2027-01-01T15:22:59.236974+00:00",
+      "path": "articles/2026-12-31-nft_chen-ai-3d.md",
+      "purposes": [
+        "3d-motion",
+        "graphics"
       ]
     },
     {
@@ -214713,6 +215007,28 @@
       "path": "articles/2026-12-22-author-ses-q-a.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "論文の公開数値を検算する観点",
+      "genre": "article",
+      "url": "https://x.com/NFT_Chen/status/2138680356022910998",
+      "author": "NFT_Chen",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2138680356022910998"
+      ],
+      "fetched_at": "2027-01-01T15:31:30.435916+00:00",
+      "path": "articles/2026-12-31-nft_chen-03ac571c.md",
+      "purposes": [
+        "eval"
       ]
     },
     {
@@ -328163,6 +328479,30 @@
       "summary": "上場企業の時価総額や関連する財務データを調べ、企業・国・カテゴリごとに比較するためのウェブサイト。",
       "purposes": [
         "web-ui"
+      ]
+    },
+    {
+      "name": "Consensus",
+      "genre": "link-service",
+      "url": "https://consensus.app/",
+      "pricing": "freemium",
+      "pricing_detail": "Freeプランは月額$0で利用量に上限あり。Proは月払い$20/月または年払い$144/年、Deepは月払い$65/月または年払い$540/年。プラン内の利用量は検索・回答・引用グラフ・API/MCPで共有される。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式資料は、データベースが全研究を網羅するわけではなく、AIが論文の内容を誤って解釈する場合があると説明している。重要な判断では原論文の確認が必要。",
+      "type": "link",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/zara_tech_ai/status/2126152419264573451"
+      ],
+      "fetched_at": "2027-01-01T15:24:24Z",
+      "path": "links/link-service/consensus.app-consensus.md",
+      "summary": "学術文献を検索し、研究上の問いに関連する論文や、文献が示す知見を調べる。",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
