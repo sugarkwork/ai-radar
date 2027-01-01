@@ -78,6 +78,13 @@
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2126283214734197154)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2126277170645651492)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/garrix_wong/status/2123372939005612425>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2123755281557659663>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2126269878827180411)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2126266084206739769)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2126111324396728645)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2126103792748020189)
@@ -128,6 +135,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/poteto/status/2138743424945881331>。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138762334399324357)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138747622982869227)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/thsottiaux/status/2138705110570336332>。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138744240201183576)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2138633663193522276)
@@ -407,6 +416,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2138585630263144452)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: h_a_t_a_r_a_k_e の投稿](https://x.com/h_a_t_a_r_a_k_e/status/2138571947332317514)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: 外部サイト。
 - [X: gtsgrknjk の投稿](https://x.com/gtsgrknjk/status/2138185916925776343)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
 - [X: gold0_fx の投稿](https://x.com/gold0_fx/status/2126239045713875230)
@@ -570,6 +581,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2137798536242831794)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2126259075520647469)
+  - 公開に必須の根拠がそろっていません。
 - [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2126235940226273313)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: alex_prompter の投稿](https://x.com/alex_prompter/status/2137862497382314124)
@@ -684,6 +697,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2126289958101295245)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: TodayKan の投稿](https://x.com/TodayKan/status/2138930711713501234)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: TiagerBao の投稿](https://x.com/TiagerBao/status/2138629561483211031)
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: TheArthiAI の投稿](https://x.com/TheArthiAI/status/2137878019994005757)
@@ -867,8 +882,16 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138928214248690045)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138913114766913753)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138895498652336610)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。
+- [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138877884462772459)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138862808817398167)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2138832625880240188)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2137930390555754929)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Karloeb0 の投稿](https://x.com/Karloeb0/status/2137877541235105970)
