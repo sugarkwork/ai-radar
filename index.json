@@ -1,5 +1,5 @@
 {
-  "count": 18634,
+  "count": 18645,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -84413,6 +84413,28 @@
       ]
     },
     {
+      "name": "AIによるコード変更・研究データ処理の見落としを検出する観点",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2138951610692964390",
+      "author": "ganfanren_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138951610692964390"
+      ],
+      "fetched_at": "2027-01-01T16:10:09.218780+00:00",
+      "path": "articles/2027-01-01-ganfanren_ai-ai-011177fa81c2bbf4.md",
+      "purposes": [
+        "data"
+      ]
+    },
+    {
       "name": "AIによるモーション制作・動画編集の効率を検討する",
       "genre": "article",
       "url": "https://x.com/Leviwoyun/status/2138339837073555930",
@@ -87407,6 +87429,28 @@
       ]
     },
     {
+      "name": "AIクライアントの端末情報収集と第三者共有を調べる観点",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2138963705786495333",
+      "author": "ganfanren_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138963705786495333"
+      ],
+      "fetched_at": "2027-01-01T16:09:23.214023+00:00",
+      "path": "articles/2027-01-01-ganfanren_ai-ai-cea5bdd32fc712dd.md",
+      "purposes": [
+        "security"
+      ]
+    },
+    {
       "name": "AIクラウドソーシングのサイトを作りました｜AIを使える在宅の人に、会社が直接頼む「X-Direct Kurage ビジネス」",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-27-ai-crowdsourcing-xdirect-kurage-business.html",
@@ -88003,6 +88047,28 @@
       "path": "articles/2026-12-30-stretchcloud-ai-b6001a49377f660c.md",
       "purposes": [
         "security"
+      ]
+    },
+    {
+      "name": "AIデスクトップアプリの端末検査とデータ利用を確認する観点",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2138956739290845331",
+      "author": "ganfanren_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138956739290845331"
+      ],
+      "fetched_at": "2027-01-01T16:12:18.721562+00:00",
+      "path": "articles/2027-01-01-ganfanren_ai-ai-169c9ad1eb4ffb41.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -159129,6 +159195,28 @@
       ]
     },
     {
+      "name": "SNSハンドルを使った暗号資産送金の用途案",
+      "genre": "article",
+      "url": "https://x.com/Gusion_Zeka/status/2139002694492987882",
+      "author": "Gusion_Zeka",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Gusion_Zeka/status/2139002694492987882"
+      ],
+      "fetched_at": "2027-01-01T16:03:22.417330+00:00",
+      "path": "articles/2027-01-01-gusion_zeka-sns.md",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "SNS買収の動機と投稿データのAI学習をめぐる発言の整理",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2137913102662508909",
@@ -164586,6 +164674,28 @@
       ]
     },
     {
+      "name": "TRON DeFiでPermit2を使った承認回数・期限・一括管理を検討する",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126307955821666362",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126307955821666362"
+      ],
+      "fetched_at": "2027-01-01T16:03:01.704549+00:00",
+      "path": "articles/2026-11-27-joejossy_12-tron-defi-permit2.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "TRON Vaultの担保率を読む際の集計値と個別リスク",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2125903560093106580",
@@ -164908,6 +165018,28 @@
       ],
       "fetched_at": "2026-12-31T21:45:58.626318+00:00",
       "path": "articles/2026-12-31-joejossy_12-tron.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
+      "name": "TRONのスワップ失敗と手数料を考えるための基礎知識",
+      "genre": "article",
+      "url": "https://x.com/joejossy_12/status/2126309192067645454",
+      "author": "joejossy_12",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/joejossy_12/status/2126309192067645454"
+      ],
+      "fetched_at": "2027-01-01T16:05:22.329961+00:00",
+      "path": "articles/2026-11-27-joejossy_12-tron-7d44a5df3e99ddc8.md",
       "purposes": [
         "unclassified"
       ]
@@ -190166,6 +190298,29 @@
       ]
     },
     {
+      "name": "レビュー内の検証関連語を集計し、割合に合わせて説明グラフを修正する",
+      "genre": "article",
+      "url": "https://x.com/kanta13jp1/status/2138970270589215094",
+      "author": "kanta13jp1",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/kanta13jp1/status/2138970270589215094"
+      ],
+      "fetched_at": "2027-01-01T16:04:28.624188+00:00",
+      "path": "articles/2027-01-01-kanta13jp1-78944f2e.md",
+      "purposes": [
+        "agent",
+        "development"
+      ]
+    },
+    {
       "name": "レビュー記録から動作証明の候補を洗い出す方法",
       "genre": "article",
       "url": "https://x.com/kanta13jp1/status/2137994553856802852",
@@ -213770,6 +213925,28 @@
       "path": "articles/2026-12-30-thewallstlogic-ai-stratum.md",
       "purposes": [
         "coding-agent"
+      ]
+    },
+    {
+      "name": "複数AIエージェントの役割とトークン消費を見直す",
+      "genre": "article",
+      "url": "https://x.com/ganfanren_ai/status/2138974902439104558",
+      "author": "ganfanren_ai",
+      "published": "2027-01-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2138974902439104558"
+      ],
+      "fetched_at": "2027-01-01T16:02:26.241942+00:00",
+      "path": "articles/2027-01-01-ganfanren_ai-ai-82d27a59512591b9.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -296062,6 +296239,40 @@
       ]
     },
     {
+      "name": "Opening Range Probe (ORP)",
+      "genre": "finance-quant",
+      "url": "https://github.com/VincentWangCD1/spx-opening-range-probe",
+      "repo": "VincentWangCD1/spx-opening-range-probe",
+      "license": "MPL-2.0",
+      "stars": 39,
+      "language": "unknown",
+      "created": "2026-11-21",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 1686,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは内蔵アバターの権利が原権利者に属すると記載し、公開配布時の許諾確認を求めている。README記載の履歴統計・照合結果は作者の説明であり、独立検証は未確認。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/_zheergen/status/2138957921128194221"
+      ],
+      "fetched_at": "2027-01-01T16:07:06.709901+00:00",
+      "path": "entries/finance-quant/vincentwangcd1-spx-opening-range-probe.md",
+      "summary": "TradingViewで使うPine Script v6指標。開場後30分の高値・安値、突破後の初回リテスト、局所高安値の試し、MACDダイバージェンスを表示する。リアルタイム方向スコアと米東部時間10:30に固定する初動1時間スコアを併記する。READMEには過去60取引日の開場レンジ分位、過去5取引日の高値・安値、",
+      "purposes": [
+        "finance-quant"
+      ]
+    },
+    {
       "name": "Qullamaggie Setups Scanner",
       "genre": "finance-quant",
       "url": "https://github.com/axidzz/Qullamaggie-Setups",
@@ -333151,6 +333362,30 @@
       "purposes": [
         "ops",
         "integration"
+      ]
+    },
+    {
+      "name": "handles.link",
+      "genre": "link-service",
+      "url": "https://handles.link/",
+      "pricing": "freemium",
+      "pricing_detail": "送金にサービス手数料はなく、送信者はネットワーク手数料を負担。ハンドル連携にはネットワーク手数料とサービス側の手数料がかかり、確定前に画面で見積もりを確認できる。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式FAQによると、ハンドル連携にはネットワーク手数料とサービス側の手数料がかかり、金額はネットワークとプラットフォームによって異なる。独立セキュリティ監査は完了していないと公式FAQおよび利用規約に記載。",
+      "type": "link",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Gusion_Zeka/status/2139002694492987882"
+      ],
+      "fetched_at": "2027-01-01T16:07:36Z",
+      "path": "links/link-service/handles.link-handles.link.md",
+      "summary": "既存のソーシャルアカウントのハンドルをウォレットに紐づけ、ウォレットアドレスを直接共有せずに暗号資産を送受信する。",
+      "purposes": [
+        "finance-quant"
       ]
     },
     {
@@ -444209,6 +444444,41 @@
         "mcp-server",
         "web-ui",
         "graphics"
+      ]
+    },
+    {
+      "name": "Awesome Blood",
+      "genre": "other",
+      "url": "https://github.com/hashgraph-online/awesome-blood",
+      "repo": "hashgraph-online/awesome-blood",
+      "license": "Apache-2.0",
+      "stars": 550,
+      "language": "unknown",
+      "created": "2026-12-23",
+      "updated": "2027-01-01",
+      "forks": 299,
+      "open_issues": 121,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2649,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BloodはREADMEでearly pre-alphaとされ、1.0以前は後方互換性がない。所有権チェッカーには既知の不足があり、暗号とTLSは未監査で本番利用しないよう注意書きがある。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2138970755618533476"
+      ],
+      "fetched_at": "2027-01-01T16:02:40.912958+00:00",
+      "path": "entries/other/hashgraph-online-awesome-blood.md",
+      "summary": "Blood言語の公式リポジトリ、ドキュメント、コンパイラ／ツールチェーン、パッケージ、エディター、例、ベンチマークや検証資料などをカテゴリ別に探せる。READMEでは対象をAnomalyのBlood（anomalyco/blood、blood-lang.org）に限定している。",
+      "purposes": [
+        "eval",
+        "development"
       ]
     },
     {
