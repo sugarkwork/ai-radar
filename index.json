@@ -1,5 +1,5 @@
 {
-  "count": 17060,
+  "count": 17108,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31221,6 +31221,39 @@
       "fetched_at": "2026-12-26T22:33:20.246405+00:00",
       "path": "entries/3d-motion/jon-vii-voxel-bpy.md",
       "summary": "Blenderを起動せず、独自のbpy、mathutils、bmesh実装でBlender Pythonスクリプトを処理し、ボクセル、箱型、ローポリ素材を作成できます。CPUで静止画のコンタクトシートやアニメーションをレンダリングし、形状・テクセル配置・アニメーション・リグを検査して、GLB/glTF、OBJ、Magi",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
+      "name": "ComfyUI-3D-Camera-Motion-Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/javawock7618/ComfyUI-3D-Camera-Motion-Studio",
+      "repo": "javawock7618/ComfyUI-3D-Camera-Motion-Studio",
+      "license": "MIT",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-11-26",
+      "updated": "2026-12-29",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 100,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2126042726638727338"
+      ],
+      "fetched_at": "2027-01-01T00:36:43.831426+00:00",
+      "path": "entries/3d-motion/javawock7618-comfyui-3d-camera-motion-studio.md",
+      "summary": "Three.jsを使ったComfyUI内の3Dビューポートで、GLBモデルや基本図形・手続き型テンプレートを扱える。カメラと3Dオブジェクトの複数キーフレーム、区間ごとのイージング、FOV、変形を編集し、最大2,048フレームの画像列を出力できるとREADMEに記載されている。シーンやGLB素材、キーフレームプリセット",
       "purposes": [
         "3d-motion",
         "animation"
@@ -76329,6 +76362,30 @@
       ]
     },
     {
+      "name": "2026年末に紹介されたAI開発・Android・Windows向けオープンソース候補",
+      "genre": "article",
+      "url": "https://x.com/leovinci_ool/status/2138508242195996911",
+      "author": "leovinci_ool",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/leovinci_ool/status/2138508242195996911"
+      ],
+      "fetched_at": "2027-01-01T00:38:10.340846+00:00",
+      "path": "articles/2026-12-31-leovinci_ool-2026-ai-android-windows.md",
+      "purposes": [
+        "tts-audio",
+        "agent",
+        "web-ui"
+      ]
+    },
+    {
       "name": "2027年のAI予測を事業計画と権限設計に生かす視点",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2138006722296029574",
@@ -77543,6 +77600,28 @@
       "purposes": [
         "video-gen",
         "media"
+      ]
+    },
+    {
+      "name": "8GB VRAM環境を想定したAgnes 3.1 Flashの構成と用途",
+      "genre": "article",
+      "url": "https://x.com/rS_alonewolf/status/2138607351892783193",
+      "author": "rS_alonewolf",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138607351892783193"
+      ],
+      "fetched_at": "2027-01-01T00:36:42.312650+00:00",
+      "path": "articles/2026-12-31-rs_alonewolf-8gb-vram-agnes-3.1-flash.md",
+      "purposes": [
+        "unclassified"
       ]
     },
     {
@@ -83536,6 +83615,31 @@
       ]
     },
     {
+      "name": "AI・ロボット開発の動向と活用例：画像編集、エージェント、評価、運用",
+      "genre": "article",
+      "url": "https://x.com/markfenner/status/2138400023138471972",
+      "author": "markfenner",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/markfenner/status/2138400023138471972"
+      ],
+      "fetched_at": "2027-01-01T00:48:25.028761+00:00",
+      "path": "articles/2026-12-30-markfenner-ai.md",
+      "purposes": [
+        "image-gen",
+        "agent",
+        "robotics",
+        "rag"
+      ]
+    },
+    {
       "name": "AI並列開発でPRを省く統合ゲートと検証設計",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2138428185268387900",
@@ -84046,6 +84150,30 @@
       "purposes": [
         "video-gen",
         "prompting"
+      ]
+    },
+    {
+      "name": "AI動画制作で3D演出・動き・音楽・字幕を組み合わせる技術候補",
+      "genre": "article",
+      "url": "https://x.com/JustLikeBit/status/2126166880138174815",
+      "author": "JustLikeBit",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JustLikeBit/status/2126166880138174815"
+      ],
+      "fetched_at": "2027-01-01T00:34:05.425863+00:00",
+      "path": "articles/2026-11-27-justlikebit-ai-3d.md",
+      "purposes": [
+        "video-gen",
+        "3d-motion",
+        "media"
       ]
     },
     {
@@ -85771,6 +85899,29 @@
       "path": "articles/2026-11-26-yongongx-ai.md",
       "purposes": [
         "video-gen"
+      ]
+    },
+    {
+      "name": "AI画像・音声機能とサイト公開前の運用確認ポイント",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2138769255520952682",
+      "author": "tetumemo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/tetumemo/status/2138769255520952682"
+      ],
+      "fetched_at": "2027-01-01T00:26:36.514942+00:00",
+      "path": "articles/2026-12-31-tetumemo-ai-43a5c1d5515d63ac.md",
+      "purposes": [
+        "image-gen",
+        "tts-audio"
       ]
     },
     {
@@ -102191,6 +102342,29 @@
       ]
     },
     {
+      "name": "ComfyUI内の3Dカメラ予演をH3 Ref2VAの参照に使う案",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2126042726638727338",
+      "author": "Phantom_202601",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2126042726638727338"
+      ],
+      "fetched_at": "2027-01-01T00:34:46.012500+00:00",
+      "path": "articles/2026-11-26-phantom_202601-comfyui-3d-h3-ref2va.md",
+      "purposes": [
+        "3d-motion",
+        "animation"
+      ]
+    },
+    {
       "name": "ComfyUI動画生成の高速化を狙うHourglassの設定要点",
       "genre": "article",
       "url": "https://x.com/sunbaolong_2001/status/2138088312728596597",
@@ -111298,6 +111472,28 @@
       ]
     },
     {
+      "name": "GTA VIの予算・プレイスタイル別ロードアウト比較ツール案",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2126167883562532866",
+      "author": "RoundtableSpace",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2126167883562532866"
+      ],
+      "fetched_at": "2027-01-01T00:34:30.531774+00:00",
+      "path": "articles/2026-11-27-roundtablespace-gta-vi.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "GTA VIの倉庫を使ったゲーム内収益稼ぎの投稿",
       "genre": "article",
       "url": "https://x.com/RoundtableSpace/status/2125958505706164497",
@@ -111861,6 +112057,28 @@
       "path": "articles/2026-12-18-author-gemini-helium.md",
       "purposes": [
         "eval"
+      ]
+    },
+    {
+      "name": "Gemini Neonでアカウント紹介用の動效動画を作る活用案",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2126165944678625600",
+      "author": "Leviwoyun",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2126165944678625600"
+      ],
+      "fetched_at": "2027-01-01T00:29:32.433011+00:00",
+      "path": "articles/2026-11-27-leviwoyun-gemini-neon.md",
+      "purposes": [
+        "video-gen"
       ]
     },
     {
@@ -114391,6 +114609,27 @@
       "path": "articles/2026-12-30-author-google-2027-tpu-nvidia-ai-gpu-trendforce.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "GoogleのGemini 4モデルのコード窃取に関するReuters記事",
+      "genre": "article",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Googleの公表はコードコピーの取得を説明しているが、窃取物にモデル重みが含まれたかは確認できない。Reuters記事の直接ページは取得できず、記事本文はReuters配信の転載で照合した。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2138119416349184010"
+      ],
+      "fetched_at": "2027-01-01T00:28:11.749006+00:00",
+      "path": "articles/2026-12-29-author-google-gemini-4-reuters.md",
+      "purposes": [
+        "assistant"
       ]
     },
     {
@@ -139565,6 +139804,29 @@
       ]
     },
     {
+      "name": "Qwen-Audio-4-ASRの認識精度と料金を評価する際の観点",
+      "genre": "article",
+      "url": "https://x.com/DannyGrok/status/2138742375841185904",
+      "author": "DannyGrok",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/DannyGrok/status/2138742375841185904"
+      ],
+      "fetched_at": "2027-01-01T00:28:51.423985+00:00",
+      "path": "articles/2026-12-31-dannygrok-qwen-audio-4-asr.md",
+      "purposes": [
+        "tts-audio",
+        "eval"
+      ]
+    },
+    {
       "name": "Qwen-Audio-4-TTSの音声合成ベンチマーク順位に関する投稿",
       "genre": "article",
       "url": "https://x.com/lishishen7i/status/2138466924514431476",
@@ -139631,6 +139893,28 @@
       "purposes": [
         "tts-audio",
         "agent"
+      ]
+    },
+    {
+      "name": "Qwen-Audio-4の音声AIを会議記録や音声操作に活用する観点",
+      "genre": "article",
+      "url": "https://x.com/type_og3/status/2138749725142642744",
+      "author": "type_og3",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/type_og3/status/2138749725142642744"
+      ],
+      "fetched_at": "2027-01-01T00:27:52.610984+00:00",
+      "path": "articles/2026-12-31-type_og3-qwen-audio-4-ai.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -145298,6 +145582,28 @@
       ]
     },
     {
+      "name": "Simple English Wikipediaを英語学習の読み物として活用する",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138642079706210774",
+      "author": "Manorgw",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Manorgw/status/2138642079706210774"
+      ],
+      "fetched_at": "2027-01-01T00:35:03.618587+00:00",
+      "path": "articles/2026-12-31-manorgw-simple-english-wikipedia.md",
+      "purposes": [
+        "learning"
+      ]
+    },
+    {
       "name": "SingProbe Technical Report",
       "genre": "article",
       "url": "https://arxiv.org/abs/2608.30703",
@@ -148300,6 +148606,28 @@
       ]
     },
     {
+      "name": "TVBox関連ツール・接口の情報収集に使う観点",
+      "genre": "article",
+      "url": "https://x.com/shenxiankk/status/2126166373068116317",
+      "author": "shenxiankk",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/shenxiankk/status/2126166373068116317"
+      ],
+      "fetched_at": "2027-01-01T00:30:49.809382+00:00",
+      "path": "articles/2026-11-27-shenxiankk-tvbox.md",
+      "purposes": [
+        "web-ui"
+      ]
+    },
+    {
       "name": "Taalas-Style On-Chip Weights on a $250 FPGA: a Language Model at 60k tok/s",
       "genre": "article",
       "url": "https://www.mikeayles.com/blog/on-chip-llm-kv260/",
@@ -150538,6 +150866,27 @@
       ]
     },
     {
+      "name": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.46915",
+      "published": "2026-12-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者らが記載した実験結果で、独立した再現・実測は未確認。評価は論文記載のモデル・タスク・設定に基づき、一般のLLMや任意の文書量で同じ効果が得られることを示すものではない。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138735192378593611"
+      ],
+      "fetched_at": "2027-01-01T00:29:17.720073+00:00",
+      "path": "articles/2026-12-29-author-think-long-read-once-reasoning-models-still-pay-for-the-size-of-their-input.md",
+      "purposes": [
+        "unclassified"
+      ]
+    },
+    {
       "name": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
       "genre": "article",
       "url": "https://arxiv.org/html/2611.23751v1",
@@ -150996,6 +151345,28 @@
       ]
     },
     {
+      "name": "TinyASRのオフライン文字起こし用途と日本語精度の検討",
+      "genre": "article",
+      "url": "https://x.com/atch1993/status/2138769564456673496",
+      "author": "atch1993",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/atch1993/status/2138769564456673496"
+      ],
+      "fetched_at": "2027-01-01T00:26:08.315059+00:00",
+      "path": "articles/2026-12-31-atch1993-tinyasr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "TinyASRの小型・オフライン音声認識と開発用語の評価観点",
       "genre": "article",
       "url": "https://x.com/wquguru/status/2138198358141342150",
@@ -151018,6 +151389,28 @@
       ]
     },
     {
+      "name": "TinyASRの小型多言語音声認識設計と利用時の検討点",
+      "genre": "article",
+      "url": "https://x.com/carne_asado/status/2138355716746318026",
+      "author": "carne_asado",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/carne_asado/status/2138355716746318026"
+      ],
+      "fetched_at": "2027-01-01T00:48:43.925663+00:00",
+      "path": "articles/2026-12-30-carne_asado-tinyasr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "TinyASRの端末内音声認識と導入時のライセンス検討",
       "genre": "article",
       "url": "https://x.com/stretchcloud/status/2138388659476795638",
@@ -151035,6 +151428,28 @@
       ],
       "fetched_at": "2026-12-31T05:21:28.615866+00:00",
       "path": "articles/2026-12-30-stretchcloud-tinyasr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "TinyASRの端末内音声認識をオフライン利用で検討する",
+      "genre": "article",
+      "url": "https://x.com/ccccssssa/status/2138775205812256850",
+      "author": "ccccssssa",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ccccssssa/status/2138775205812256850"
+      ],
+      "fetched_at": "2027-01-01T00:28:57.519440+00:00",
+      "path": "articles/2026-12-31-ccccssssa-tinyasr.md",
       "purposes": [
         "tts-audio"
       ]
@@ -151107,6 +151522,29 @@
       "purposes": [
         "tts-audio",
         "media"
+      ]
+    },
+    {
+      "name": "TinyASR微調整モデルを使った軽量な音声文字起こしアプリの構成例",
+      "genre": "article",
+      "url": "https://x.com/VivekPa76085751/status/2138763119786963131",
+      "author": "VivekPa76085751",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/VivekPa76085751/status/2138763119786963131"
+      ],
+      "fetched_at": "2027-01-01T00:26:50.009231+00:00",
+      "path": "articles/2026-12-31-vivekpa76085751-tinyasr.md",
+      "purposes": [
+        "tts-audio",
+        "web-ui"
       ]
     },
     {
@@ -154931,6 +155369,28 @@
       ]
     },
     {
+      "name": "VoxCPM 2による多言語音声合成と表現豊かな音声生成の検討",
+      "genre": "article",
+      "url": "https://x.com/Zayvexai/status/2138677836747514078",
+      "author": "Zayvexai",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Zayvexai/status/2138677836747514078"
+      ],
+      "fetched_at": "2027-01-01T00:32:27.608717+00:00",
+      "path": "articles/2026-12-31-zayvexai-voxcpm-2.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "VoxRivetで3D生成からゲーム向けメッシュ整形まで行う際の検討点",
       "genre": "article",
       "url": "https://x.com/mapte_fireball/status/2138159363982307389",
@@ -155351,6 +155811,28 @@
       "path": "articles/2026-12-15-author-we-raised-15m-to-make-ai-free-for-everyone.md",
       "purposes": [
         "business"
+      ]
+    },
+    {
+      "name": "We replaced the retention team with MyClaw agents",
+      "genre": "article",
+      "url": "https://x.com/i/article/2125922003886764032",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のキャンペーンはMyClaw側が用意した30件の模擬会員データ、台本付き返信、デモ用台帳によるもの。実会員への送信や決済はなく、実運用での効果は確認されていない。X記事の直接取得はできず、本文と日付は公開インデックス上の転載表示およびMyClaw公式の関連フィールドノートと照合した。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AiwithYousaf/status/2126164037826392545"
+      ],
+      "fetched_at": "2027-01-01T00:26:34.213530+00:00",
+      "path": "articles/2026-11-26-author-we-replaced-the-retention-team-with-myclaw-agents.md",
+      "purposes": [
+        "agent",
+        "data"
       ]
     },
     {
@@ -156712,6 +157194,29 @@
       "path": "articles/2026-12-29-everydevai-whisper.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "Whisper系モデルをトルコ語音声認識へ適応するLoRA学習例",
+      "genre": "article",
+      "url": "https://x.com/ayazaltai/status/2138745732798595346",
+      "author": "ayazaltai",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/ayazaltai/status/2138745732798595346"
+      ],
+      "fetched_at": "2027-01-01T00:28:14.314429+00:00",
+      "path": "articles/2026-12-31-ayazaltai-whisper-lora.md",
+      "purposes": [
+        "tts-audio",
+        "training"
       ]
     },
     {
@@ -160500,6 +161005,29 @@
       "purposes": [
         "eval",
         "tts-audio"
+      ]
+    },
+    {
+      "name": "transcribe.cppで動かす多言語音声文字起こしモデルの検討",
+      "genre": "article",
+      "url": "https://x.com/HuggingModels/status/2138688389193044276",
+      "author": "HuggingModels",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/HuggingModels/status/2138688389193044276"
+      ],
+      "fetched_at": "2027-01-01T00:31:24.927014+00:00",
+      "path": "articles/2026-12-31-huggingmodels-transcribe.cpp.md",
+      "purposes": [
+        "tts-audio",
+        "model-serving"
       ]
     },
     {
@@ -166485,6 +167013,30 @@
       ]
     },
     {
+      "name": "トゥルク大学の多言語LLM・合成データ博士研究員募集",
+      "genre": "article",
+      "url": "https://x.com/MLScientistcom/status/2138272076980977978",
+      "author": "MLScientistcom",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/MLScientistcom/status/2138272076980977978"
+      ],
+      "fetched_at": "2027-01-01T00:50:11.762586+00:00",
+      "path": "articles/2026-12-30-mlscientistcom-llm.md",
+      "purposes": [
+        "language",
+        "agent",
+        "training"
+      ]
+    },
+    {
       "name": "トゥーン調キャラクターの雨天表現",
       "genre": "article",
       "url": "https://tech.sumzap.co.jp/entry/toon-character-rainy-look",
@@ -169607,6 +170159,28 @@
       ]
     },
     {
+      "name": "中英混在発話を音声認識の評価に反映する視点",
+      "genre": "article",
+      "url": "https://x.com/Brahma_tech_Uk/status/2138221262111703548",
+      "author": "Brahma_tech_Uk",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Brahma_tech_Uk/status/2138221262111703548"
+      ],
+      "fetched_at": "2027-01-01T00:50:03.116691+00:00",
+      "path": "articles/2026-12-30-brahma_tech_uk-c2055937.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "中英混在音声で音声入力ソフトを比較する試験方法",
       "genre": "article",
       "url": "https://x.com/wquguru/status/2137875884363423914",
@@ -170271,6 +170845,29 @@
       "path": "articles/2026-12-29-tetumemo-api.md",
       "purposes": [
         "tts-audio"
+      ]
+    },
+    {
+      "name": "会議向け多言語音声認識の評価と専門用語補正の検討",
+      "genre": "article",
+      "url": "https://x.com/belliedmonkey/status/2138275461553643803",
+      "author": "belliedmonkey",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/belliedmonkey/status/2138275461553643803"
+      ],
+      "fetched_at": "2027-01-01T00:50:04.437772+00:00",
+      "path": "articles/2026-12-30-belliedmonkey-285fd65c.md",
+      "purposes": [
+        "tts-audio",
+        "media"
       ]
     },
     {
@@ -170946,6 +171543,29 @@
         "agent",
         "eval",
         "training"
+      ]
+    },
+    {
+      "name": "公众号記事に動きを加えるSVG制作スキルの用途",
+      "genre": "article",
+      "url": "https://x.com/Ryrenz/status/2126165379550433449",
+      "author": "Ryrenz",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Ryrenz/status/2126165379550433449"
+      ],
+      "fetched_at": "2027-01-01T00:28:30.019666+00:00",
+      "path": "articles/2026-11-27-ryrenz-svg.md",
+      "purposes": [
+        "graphics",
+        "coding-agent"
       ]
     },
     {
@@ -174266,6 +174886,28 @@
       ]
     },
     {
+      "name": "多言語ASRの実機比較をモデル選定に活かす",
+      "genre": "article",
+      "url": "https://x.com/oioaon/status/2138772596497797412",
+      "author": "oioaon",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/oioaon/status/2138772596497797412"
+      ],
+      "fetched_at": "2027-01-01T00:25:16.312519+00:00",
+      "path": "articles/2026-12-31-oioaon-asr.md",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
       "name": "多言語ASR・音声合成・リアルタイム対話に向けたQwen-Audio-3.1の紹介",
       "genre": "article",
       "url": "https://x.com/NFT_Chen/status/2125818110087495827",
@@ -175778,6 +176420,29 @@
       ]
     },
     {
+      "name": "小容量ASRの端末内文字起こしと導入時の検討点",
+      "genre": "article",
+      "url": "https://x.com/Umesh__digital/status/2138507944933441608",
+      "author": "Umesh__digital",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Umesh__digital/status/2138507944933441608"
+      ],
+      "fetched_at": "2027-01-01T00:49:14.150752+00:00",
+      "path": "articles/2026-12-31-umesh__digital-asr.md",
+      "purposes": [
+        "tts-audio",
+        "development"
+      ]
+    },
+    {
       "name": "小容量の多言語音声認識モデルを録音機器や音声入力に活用する検討",
       "genre": "article",
       "url": "https://x.com/MaxForAI/status/2138063686925525314",
@@ -177196,6 +177861,28 @@
       ]
     },
     {
+      "name": "承認付き音声・テキスト操作でデスクトップを制御する提案",
+      "genre": "article",
+      "url": "https://x.com/gittrend_io/status/2138751953085628922",
+      "author": "gittrend_io",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/gittrend_io/status/2138751953085628922"
+      ],
+      "fetched_at": "2027-01-01T00:28:20.619031+00:00",
+      "path": "articles/2026-12-31-gittrend_io-d4c785c4.md",
+      "purposes": [
+        "automation"
+      ]
+    },
+    {
       "name": "技術者向けプロフィール帳の活用案",
       "genre": "article",
       "url": "https://x.com/peony__snow/status/2138115475594936750",
@@ -177984,6 +178671,28 @@
       "path": "articles/2026-12-31-cutetoxicguy-cad.md",
       "purposes": [
         "game"
+      ]
+    },
+    {
+      "name": "文章の説明から音声を作るVoxCPM2の用途と導入条件",
+      "genre": "article",
+      "url": "https://x.com/webtkdev/status/2138252512691937597",
+      "author": "webtkdev",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/webtkdev/status/2138252512691937597"
+      ],
+      "fetched_at": "2027-01-01T00:49:39.142861+00:00",
+      "path": "articles/2026-12-30-webtkdev-voxcpm2.md",
+      "purposes": [
+        "media"
       ]
     },
     {
@@ -179424,6 +180133,28 @@
       "path": "articles/2026-11-26-superfang119-e1a662d1.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "機密音声の文字起こしで端末内処理を検討する観点",
+      "genre": "article",
+      "url": "https://x.com/solovaultinfo/status/2138504281980325910",
+      "author": "solovaultinfo",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/solovaultinfo/status/2138504281980325910"
+      ],
+      "fetched_at": "2027-01-01T00:38:48.909371+00:00",
+      "path": "articles/2026-12-31-solovaultinfo-780753d0.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -182143,6 +182874,28 @@
         "3d-motion",
         "coding-agent",
         "translation"
+      ]
+    },
+    {
+      "name": "用途別に見る個人向けAIエージェントの選び方",
+      "genre": "article",
+      "url": "https://x.com/beautysheep1/status/2138093464600433053",
+      "author": "beautysheep1",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/beautysheep1/status/2138093464600433053"
+      ],
+      "fetched_at": "2027-01-01T00:30:28.121781+00:00",
+      "path": "articles/2026-12-30-beautysheep1-ai-d20acf5e10dd2e1e.md",
+      "purposes": [
+        "agent"
       ]
     },
     {
@@ -184996,6 +185749,28 @@
       "path": "articles/2026-10-19-author-knowledge-tracing.md",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "英語学習と科学読み物を組み合わせた雑誌の活用案",
+      "genre": "article",
+      "url": "https://x.com/Manorgw/status/2138773446792245357",
+      "author": "Manorgw",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Manorgw/status/2138773446792245357"
+      ],
+      "fetched_at": "2027-01-01T00:39:20.209868+00:00",
+      "path": "articles/2026-12-31-manorgw-d7c8b73b.md",
+      "purposes": [
+        "learning"
       ]
     },
     {
@@ -188018,6 +188793,30 @@
       ]
     },
     {
+      "name": "配信動画から短尺クリップを制作する工程とツールの検討",
+      "genre": "article",
+      "url": "https://x.com/sumitava26505/status/2126013587995205878",
+      "author": "sumitava26505",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/sumitava26505/status/2126013587995205878"
+      ],
+      "fetched_at": "2027-01-01T00:50:04.734035+00:00",
+      "path": "articles/2026-11-26-sumitava26505-3b3a8623.md",
+      "purposes": [
+        "video-gen",
+        "tts-audio",
+        "media"
+      ]
+    },
+    {
       "name": "配布モデルを推論ノードで試す際の照合・検証チェック",
       "genre": "article",
       "url": "https://x.com/joejossy_12/status/2138095806062166122",
@@ -188552,6 +189351,28 @@
       "path": "articles/2026-12-29-stretchcloud-ai.md",
       "purposes": [
         "agent"
+      ]
+    },
+    {
+      "name": "長時間音声の文字起こしでASR APIを比較する観点",
+      "genre": "article",
+      "url": "https://x.com/JoseCSancho/status/2138740503046746294",
+      "author": "JoseCSancho",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/JoseCSancho/status/2138740503046746294"
+      ],
+      "fetched_at": "2027-01-01T00:30:46.731549+00:00",
+      "path": "articles/2026-12-31-josecsancho-asr-api.md",
+      "purposes": [
+        "tts-audio"
       ]
     },
     {
@@ -189549,6 +190370,29 @@
       "path": "articles/2026-12-30-leviwoyun-mossdive.md",
       "purposes": [
         "3d-motion"
+      ]
+    },
+    {
+      "name": "音声エージェントと多言語音声処理向けQwen-Audio-4の検討メモ",
+      "genre": "article",
+      "url": "https://x.com/OLDPANN/status/2138775715067940938",
+      "author": "OLDPANN",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/OLDPANN/status/2138775715067940938"
+      ],
+      "fetched_at": "2027-01-01T00:26:35.707581+00:00",
+      "path": "articles/2026-12-31-oldpann-qwen-audio-4.md",
+      "purposes": [
+        "tts-audio",
+        "agent"
       ]
     },
     {
@@ -253263,6 +254107,26 @@
       ]
     },
     {
+      "name": "Human-Readable Values Improve Hallucination Detection by Decision Models",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.46346",
+      "published": "2026-12-29",
+      "flags": [],
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138757109294735758"
+      ],
+      "fetched_at": "2027-01-01T00:26:54.008593+00:00",
+      "path": "articles/2026-12-29-author-human-readable-values-improve-hallucination-detection-by-decision-models.md",
+      "purposes": [
+        "eval",
+        "agent"
+      ]
+    },
+    {
       "name": "INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2611.31255",
@@ -311954,6 +312818,41 @@
       ]
     },
     {
+      "name": "Cera",
+      "genre": "mcp-server",
+      "url": "https://github.com/lingobuilds/cera",
+      "repo": "lingobuilds/cera",
+      "license": "MIT",
+      "stars": 22,
+      "language": "TypeScript",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "forks": 4,
+      "open_issues": 4,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 1438,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン比較は開発元によるCera v0.1.1の特定ワークロードでの3回実行の中央値で、一般的な削減量やプロバイダー請求額を示すものではない。添付READMEは「How It Works」の途中で切れており、見えていない仕様は確認していない。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138696693050663200"
+      ],
+      "fetched_at": "2027-01-01T00:30:41.307995+00:00",
+      "path": "entries/mcp-server/lingobuilds-cera.md",
+      "summary": "READMEによると、複数のMCP対応エージェントがプロジェクト単位の記憶タブレットを共有できる。短いbriefの取得、変更確認、キーワード検索、ノートのID指定取得ができ、任意でローカルの意味検索も利用できる。Claude Code、Claude Desktop、Codex、Cursor、Antigravity、Ge",
+      "purposes": [
+        "mcp-server",
+        "coding-agent"
+      ]
+    },
+    {
       "name": "DCC Buddy for Houdini",
       "genre": "mcp-server",
       "url": "https://github.com/dcc-mcp/dcc-mcp-houdini",
@@ -333131,6 +334030,29 @@
       "path": "articles/2026-12-25-author-from-31-to-200-tok-s-muse-glimmer-1.5-30b-qat-int4-on-one-intel-arc-pro-b70.md",
       "purposes": [
         "model-serving"
+      ]
+    },
+    {
+      "name": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+      "genre": "model-serving",
+      "url": "https://arxiv.org/abs/2612.48743",
+      "published": "2026-12-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上とトークン一致率は論文著者による評価結果。独立した再測定や実機での動作は確認していない。記載された速度比較はNVIDIA H100上の評価条件に基づく。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138607601801707551"
+      ],
+      "fetched_at": "2027-01-01T00:36:05.060836+00:00",
+      "path": "articles/2026-12-30-author-gguflash-an-inference-engine-for-fast-lossless-speculative-decoding-of-quantized.md",
+      "purposes": [
+        "model-serving",
+        "language",
+        "model-design"
       ]
     },
     {
@@ -386185,6 +387107,40 @@
       ]
     },
     {
+      "name": "PositionBasedDynamics",
+      "genre": "other",
+      "url": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+      "repo": "InteractiveComputerGraphics/PositionBasedDynamics",
+      "license": "MIT",
+      "language": "C++",
+      "created": "2015-05-05",
+      "updated": "2026-12-22",
+      "forks": 402,
+      "open_issues": 13,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 9727,
+      "archived": false,
+      "stars": 2318,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138787311257333868"
+      ],
+      "fetched_at": "2027-01-01T00:49:10.511405+00:00",
+      "path": "entries/other/interactivecomputergraphics-positionbaseddynamics.md",
+      "summary": "剛体、変形体、流体、弾性ロッドなどを対象に、位置ベースの制約処理による物理シミュレーションを提供する。衝突検出、関節、モーター、OBJ/PLY対応、Pythonバインディングを含む。READMEは位置ベース方式を高速・安定・制御しやすい一方、力ベース方式より一般に精度が低く、視覚的な妥当性を得る方式と説明している。",
+      "purposes": [
+        "science"
+      ]
+    },
+    {
       "name": "Universal G-Code Sender",
       "genre": "other",
       "url": "https://github.com/winder/Universal-G-Code-Sender",
@@ -393569,6 +394525,40 @@
       ]
     },
     {
+      "name": "半導体製造概論 / Introduction to Semiconductor Manufacturing",
+      "genre": "other",
+      "url": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+      "repo": "chenwei810/Semiconductor_Manufacturing_Introduction",
+      "license": "unknown",
+      "stars": 1486,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-11-26",
+      "forks": 150,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2263,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表示は CC BY-NC-SA 4.0。非営利条件と継承条件があるため、利用時はライセンス本文を確認すること。リポジトリのGitHubライセンスメタデータは unknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2126169896270590442"
+      ],
+      "fetched_at": "2027-01-01T00:36:54.008745+00:00",
+      "path": "entries/other/chenwei810-semiconductor_manufacturing_introduction.md",
+      "summary": "砂からウェーハ、ファブでの製造、テスト、パッケージングを経てチップになるまでの流れを学べる。READMEには章ごとの用語欄と現場知見欄が案内されている。",
+      "purposes": [
+        "hardware"
+      ]
+    },
+    {
       "name": "Emoji Picker React",
       "genre": "other",
       "url": "https://github.com/ealush/emoji-picker-react",
@@ -395299,6 +396289,40 @@
       "summary": "画像の色や階調を、複数フィラメントの積層によるフルカラーFDMプリント向けに変換するツール。素材プロファイルを使った色合わせ、プレビューと元画像の比較、色・領域ごとのレシピやグラデーション調整に対応するとREADMEは説明している。3MFを出力し、スライサーで確認する手順も案内されている。",
       "purposes": [
         "unclassified"
+      ]
+    },
+    {
+      "name": "SOFA (Simulation Open-Framework Architecture)",
+      "genre": "other",
+      "url": "https://github.com/sofa-framework/sofa",
+      "repo": "sofa-framework/sofa",
+      "license": "LGPL-2.1",
+      "stars": 1329,
+      "language": "C++",
+      "created": "2016-05-31",
+      "updated": "2026-12-31",
+      "forks": 375,
+      "open_issues": 469,
+      "commits_30d": 90,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 388876,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるCodexを使った具体的な連携手順はREADMEに記載がなく、再現性は未確認。READMEでは通常のSOFAライセンスをLGPLとしつつ、アプリケーション／プロジェクトとチュートリアルはGPL、個別ライセンスファイルがあるディレクトリはその指定に従うとしているため、利用対象の条件を個別に確認すること。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/AKhomssi/status/2138787311257333868"
+      ],
+      "fetched_at": "2027-01-01T00:48:11.824943+00:00",
+      "path": "entries/other/sofa-framework-sofa.md",
+      "summary": "有限要素法（FEM）を基盤とする対話型物理シミュレーションのフレームワーク。変形挙動、表面表現、ソルバー、制約、衝突アルゴリズム等の主要パラメーターを変更でき、相互作用する物体の力学シミュレーションやアルゴリズム・数学モデルの比較に使えるとREADMEが説明している。",
+      "purposes": [
+        "science"
       ]
     },
     {
@@ -446066,6 +447090,35 @@
       ]
     },
     {
+      "name": "LLaDA3.0-Air-Preview",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "model": "inclusionAI/LLaDA3.0-Air-Preview",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含む対応言語の範囲はモデルカードで確認できない。速度値は配布者の評価結果で、独立実測ではない。",
+      "downloads": 214,
+      "likes": 43,
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "type": "model",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138726900432335310"
+      ],
+      "fetched_at": "2027-01-01T00:29:39Z",
+      "path": "models/other/inclusionai-llada3.0-air-preview.md",
+      "summary": "テキストと画像を入力できるvision-language model。モデルカードは、同一BF16モデルの自己投機デコーディング(Self-Spec)と通常の自己回帰デコーディング(AR)を比較し、一般タスクでend-to-end 3.27倍、vision-languageタスクで2.58倍と報告している。速度はワーク",
+      "purposes": [
+        "language",
+        "vision",
+        "model-design"
+      ]
+    },
+    {
       "name": "LOrE-RL-9B",
       "genre": "other",
       "url": "https://huggingface.co/HerrHruby/LOrE-RL-9B",
@@ -446262,6 +447315,41 @@
       "purposes": [
         "language",
         "vision"
+      ]
+    },
+    {
+      "name": "Local LLM Inference Wars — ガンダム機体図鑑",
+      "genre": "other",
+      "url": "https://github.com/LORE-AILabs/local-llm-gundam-catalog",
+      "repo": "LORE-AILabs/local-llm-gundam-catalog",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-12-31",
+      "updated": "2026-12-31",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 66,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者自身が正確性・最新性・完全性を保証しないと明記。内容は主に2026年12月時点の公開情報と著者の調査・比喩的解釈に基づく。各プロジェクトの現行仕様は個別の公式情報で確認が必要。リポジトリ本文はCC BY-NC 4.0で、商用利用不可。ガンダム関連の権利は各権利者に帰属し、公式承認を受けていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138643588733153328"
+      ],
+      "fetched_at": "2027-01-01T00:33:36.927804+00:00",
+      "path": "entries/other/lore-ailabs-local-llm-gundam-catalog.md",
+      "summary": "READMEによると、2026-12-31時点のローカルLLM推論プロジェクト321件を、独自のガンダム作品比喩で分類・紹介する。独立推論エンジン、フォーク・改修、演算基盤、研究実装、実行アプリ・サーバー、支援層を区別し、選定思想、読み方、注意点を説明する。性能ランキングではなく、比喩上の評価と実際の性能を区別する。",
+      "purposes": [
+        "model-serving",
+        "language"
       ]
     },
     {
@@ -457320,6 +458408,41 @@
       ]
     },
     {
+      "name": "Prompt Pilot",
+      "genre": "prompt-design",
+      "url": "https://github.com/PromptPilotCpt/Prompt_Pilot",
+      "repo": "PromptPilotCpt/Prompt_Pilot",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 279,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる48種類・2200超のプリセット、PNGへの設定保存と復元は、添付READMEでは確認できない。README記載の機能・手順を独立に実行検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/CY160909/status/2138763126229422084"
+      ],
+      "fetched_at": "2027-01-01T00:43:22.014241+00:00",
+      "path": "entries/prompt-design/promptpilotcpt-prompt_pilot.md",
+      "summary": "アイデアにスタイル、構図、被写体、環境、照明の選択を加えて拡張プロンプトを作成し、選択内容の要約も出力する。対応する選択肢では「random」を指定できる。",
+      "purposes": [
+        "prompting",
+        "web-ui"
+      ]
+    },
+    {
       "name": "ComfyUI Lighting Prompt Palette",
       "genre": "prompt-design",
       "url": "https://github.com/palealloy2999-prog/ComfyUI-Lighting-Prompt-Palette",
@@ -465691,6 +466814,33 @@
       ]
     },
     {
+      "name": "Reason2Vec-4B",
+      "genre": "rag",
+      "url": "https://huggingface.co/DataScience-UIBK/Reason2Vec-4B",
+      "model": "DataScience-UIBK/Reason2Vec-4B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルカードをWeb取得できず、GGUF版の有無と対象モデル固有の利用条件は確認できていない。公式READMEのBRIGHT数値は著者らの評価報告であり、独立した再測定ではない。",
+      "downloads": 26,
+      "likes": 1,
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "type": "model",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2138625217832607853"
+      ],
+      "fetched_at": "2027-01-01T00:34:39Z",
+      "path": "models/rag/datascience-uibk-reason2vec-4b.md",
+      "summary": "検索クエリと文書をベクトル化し、類似度で関連文書を順位付けする。公式READMEの例では、クエリにタスク指示を付け、正規化した最終トークン表現を使う。READMEは、BRIGHTで44.5 nDCG@10を得たと著者らが報告している。",
+      "purposes": [
+        "rag"
+      ]
+    },
+    {
       "name": "Recall: how a skill became our company brain",
       "genre": "rag",
       "url": "https://x.com/i/article/2118054956880244736",
@@ -473262,6 +474412,27 @@
       "fetched_at": "2026-12-24T14:22:15.338020+00:00",
       "path": "models/tts-audio/uezo-maid-k2-3481-multilingual.md",
       "summary": "日本語・英語・中国語のテキスト音声合成用モデル。作者はStyle-Bert-VITS2 2.7.0の通常版向けと説明しています。",
+      "purposes": [
+        "tts-audio"
+      ]
+    },
+    {
+      "name": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "genre": "tts-audio",
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "published": "2026-12-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ページ本文を直接取得できず、検索結果に表示された内容と公式資料で確認できた範囲を照合した。153言語、138言語・24方言、ベンチマーク順位や改善率などの数値は公式発表・評価条件を個別に確認できていないため、記事側の記述として扱う。",
+      "type": "article",
+      "added": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "https://x.com/Tyr_Nippon/status/2138755674276593949"
+      ],
+      "fetched_at": "2027-01-01T00:27:43.334788+00:00",
+      "path": "articles/2026-12-31-author-alibaba-qwen-releases-qwen-audio-4-live-asr-and-tts-voice-models.md",
       "purposes": [
         "tts-audio"
       ]
