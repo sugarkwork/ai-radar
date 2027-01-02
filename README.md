@@ -124,65 +124,65 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 20979 件** — リポジトリ 10268, プロンプト 27, リンク集 587, モデル 1114, 記事 8983
+**収録 21085 件** — リポジトリ 10291, プロンプト 27, リンク集 590, モデル 1114, 記事 9063
 
 | 掲載形式（1件につき1つ） | 件数 |
 |---|---:|
-| リポジトリ | 10268 |
+| リポジトリ | 10291 |
 | プロンプト | 27 |
-| リンク集 | 587 |
+| リンク集 | 590 |
 | モデル | 1114 |
-| 記事 | 8983 |
+| 記事 | 9063 |
 
 用途は複数指定できるため、合計は収録件数と一致しません。名称・概要・テーマなどから自動分類し、判断材料が足りないものは「用途未判定」としています。
 
 | 用途カテゴリ | 件数 | キー |
 |---|---:|---|
-| 用途未判定 | 3435 | `unclassified` |
-| 3D・モーション | 3049 | `3d-motion` |
-| コーディングエージェント | 2801 | `coding-agent` |
-| 動画生成・編集 | 1679 | `video-gen` |
-| AIエージェント | 1663 | `agent` |
-| Web・UIデザイン | 1655 | `web-ui` |
-| モデル推論・配信 | 1612 | `model-serving` |
-| 言語モデル・自然言語処理 | 1590 | `language` |
+| 用途未判定 | 3470 | `unclassified` |
+| 3D・モーション | 3062 | `3d-motion` |
+| コーディングエージェント | 2806 | `coding-agent` |
+| 動画生成・編集 | 1684 | `video-gen` |
+| AIエージェント | 1675 | `agent` |
+| Web・UIデザイン | 1662 | `web-ui` |
+| モデル推論・配信 | 1618 | `model-serving` |
+| 言語モデル・自然言語処理 | 1597 | `language` |
 | 音声認識・合成・音響 | 1168 | `tts-audio` |
-| ソフトウェア開発・テスト | 1130 | `development` |
+| ソフトウェア開発・テスト | 1136 | `development` |
 | エージェント基盤・スキル開発 | 1128 | `agent-framework` |
-| 作画・グラフィックデザイン | 1116 | `graphics` |
-| アニメーション・映像合成 | 995 | `animation` |
-| 画像生成・編集 | 994 | `image-gen` |
-| 制作素材・アセット | 819 | `assets` |
-| MCPサーバー | 813 | `mcp-server` |
-| 評価・ベンチマーク | 797 | `eval` |
-| モデル学習・調整 | 726 | `training` |
-| モデル設計・研究 | 687 | `model-design` |
-| データ分析・可視化 | 677 | `data` |
+| 作画・グラフィックデザイン | 1119 | `graphics` |
+| アニメーション・映像合成 | 999 | `animation` |
+| 画像生成・編集 | 998 | `image-gen` |
+| 制作素材・アセット | 820 | `assets` |
+| MCPサーバー | 816 | `mcp-server` |
+| 評価・ベンチマーク | 800 | `eval` |
+| モデル学習・調整 | 729 | `training` |
+| モデル設計・研究 | 689 | `model-design` |
+| データ分析・可視化 | 681 | `data` |
 | セキュリティ・プライバシー | 650 | `security` |
-| 金融・クオンツ | 602 | `finance-quant` |
-| 文書処理・資料作成 | 556 | `documents` |
-| ゲーム開発 | 551 | `game` |
+| 金融・クオンツ | 605 | `finance-quant` |
+| 文書処理・資料作成 | 558 | `documents` |
+| ゲーム開発 | 553 | `game` |
 | 対話AI・アシスタント | 455 | `assistant` |
-| RAG・検索 | 446 | `rag` |
-| メディア再生・変換 | 421 | `media` |
+| RAG・検索 | 452 | `rag` |
+| メディア再生・変換 | 422 | `media` |
 | ハードウェア・組み込み | 391 | `hardware` |
 | プロンプト設計 | 390 | `prompting` |
 | インフラ・運用 | 370 | `ops` |
-| 学習・教育 | 309 | `learning` |
-| ロボティクス・自動運転 | 302 | `robotics` |
+| 学習・教育 | 314 | `learning` |
+| ロボティクス・自動運転 | 305 | `robotics` |
 | 画像認識・マルチモーダル | 295 | `vision` |
-| 業務自動化 | 278 | `automation` |
+| 業務自動化 | 282 | `automation` |
 | 文章制作・編集 | 260 | `writing` |
 | 端末操作・システム管理 | 232 | `system` |
 | 翻訳・多言語化 | 209 | `translation` |
+| API連携・サービス統合 | 185 | `integration` |
 | 作業効率化 | 185 | `productivity` |
-| API連携・サービス統合 | 184 | `integration` |
 | ブラウザ・Web活用 | 172 | `web-tools` |
 | 作例・アイデア収集 | 168 | `inspiration` |
 | 科学・医療研究 | 156 | `science` |
 | 事業・マーケティング | 130 | `business` |
 | ネットワーク・通信 | 118 | `network` |
-| 法務・制度・ガバナンス | 74 | `policy` |
+| 法務・制度・ガバナンス | 75 | `policy` |
 
 JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従来の `genre` は互換用に保持しています。
 
@@ -190,7 +190,7 @@ JSONでは掲載形式が `type`、用途が `purposes`（配列）です。従�
 
 例：画像生成・編集に使える記事を探すには `jq '.items[] | select(.type == "article" and (.purposes | index("image-gen"))) | .path' index.json`
 
-⚑ 要確認 18778 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 18879 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
